@@ -1,0 +1,214 @@
+{
+  "source_id": "SP09",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Many published findings are false or do not replicate (Open Science Collaboration 2015)",
+      "kind": "empirical",
+      "use": "Establishes the scale of error the reform agenda targets",
+      "verdict": "fits",
+      "note": "OSC 2015: 36% of 100 psychology replications significant vs 97% of originals; effects shrank to under half. Caveat: failed replication is not proof of falsity.",
+      "sources": [
+        {
+          "url": "https://bps.org.uk/research-digest/what-happened-when-psychologists-tried-replicate-100-previously-published-findings",
+          "title": "What happened when psychologists tried to replicate 100 findings (BPS Research Digest)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In a sample of psychology articles, 1 shared analysis scripts, 26 materials, 4 raw data and 5 were preregistered (Hardwicke et al. 2022)",
+      "kind": "statistic",
+      "use": "Shows transparency practices that would catch error are rare",
+      "verdict": "fits",
+      "note": "Hardwicke et al.: 1/188 scripts, 26/183 materials (7 broken links), 4/188 raw data, 5/188 preregistered, 2014-2017 sample.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8785283",
+          "title": "Estimating the prevalence of transparency and reproducibility-related research practices in psychology (2014-2017)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Around half of journal articles wrongly treat a non-significant result as evidence of no effect (Amrhein et al. 2019)",
+      "kind": "statistic",
+      "use": "Grounds the statistical-misinterpretation theme",
+      "verdict": "fits",
+      "note": "51% of 791 articles in five journals misinterpreted non-significance.",
+      "sources": [
+        {
+          "url": "https://media.nature.com/original/magazine-assets/d41586-019-00857-9/d41586-019-00857-9.pdf",
+          "title": "Scientists rise up against statistical significance (Nature 2019)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "A manifesto for reproducible science (Munafò et al. 2017, Nature Human Behaviour)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7610724",
+      "relation": "Covers the same reform menu across methods, reporting, dissemination, reproducibility and incentives; SP09 reorganises it around bias vs mistakes and a research-cycle narrative",
+      "date": "2017-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Bias vs mistakes taxonomy of scientific error",
+      "description": "Error split into bias from extraneous pressures and mistakes in execution, mapped onto stages of the research cycle",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0306",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0288",
+      "relation": "describes"
+    },
+    {
+      "id": "K4",
+      "name": "Red Teams and co-pilots for in-lab quality control",
+      "description": "Independent internal critics or second analysts check a study before publication",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0471",
+      "apt": true,
+      "note": "In-principle acceptance before results"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0477",
+      "apt": true,
+      "note": "CONSORT reported to improve reporting quality; Cobo et al. masked trial"
+    },
+    {
+      "id": "A3",
+      "name": "Big-team science (Psychological Science Accelerator, SCORE)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Large collaborations that fund and run replication"
+    },
+    {
+      "id": "A4",
+      "name": "ReproducibiliTea grassroots journal clubs",
+      "kind": "institution",
+      "apt": true,
+      "note": "99 chapters in 20+ countries"
+    },
+    {
+      "id": "A5",
+      "ref": "PR-0466",
+      "apt": true,
+      "note": "Dutch move away from impact factors"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Top-down open-science mandates produce resistance, poor data sharing, weak preregistrations and badge-hacking",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named; recommends balancing top-down and bottom-up without showing how"
+    },
+    {
+      "id": "O2",
+      "text": "Bottom-up reform fails when workload is high and rewards are absent",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named"
+    },
+    {
+      "id": "O3",
+      "text": "Preprints that contain errors can cause harm in sensitive domains",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Suggests a short embargo and post-publication review for high-risk domains"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0646",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledges uneven transfer across fields and GDPR limits; no field-specific solution"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0647",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes many reforms are early-stage and unevaluated but still recommends them"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "cargo cult inference",
+      "where": "methodological reforms"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Largely restates the reform menu of P1; the bias/mistakes framing and research-cycle narrative (K1) are organisational rather than new mechanisms.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Recommendations are tied to working institutions, several with trial evidence (CONSORT, Registered Reports, big-team science).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A catalogue of practices across four themes; no single mechanism, sequencing or pilot design ties them together.",
+      "refs": [
+        "K1",
+        "K4",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names its main objections candidly but resolves only the preprint-harm one; mandate gaming and thin evidence for reforms remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Multi-author review with a recurring fictional researcher device; even, sectioned prose, little drama."
+  },
+  "first_public": "2023-07",
+  "first_public_basis": "Royal Society Open Science publication (Jul 2023, DOAJ); no earlier preprint date found"
+}

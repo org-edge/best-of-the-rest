@@ -1,0 +1,180 @@
+{
+ "source_id": "DX13",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-10-14",
+ "first_public_basis": "Judgment delivery date (in Kenya Law URL)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The 2020 Nubian Rights Forum judgment (para 852) held that the Data Protection Act applies to data collected under NIIMS, so the state is estopped from denying it",
+   "kind": "precedent",
+   "use": "One of two grounds (with purposive retrospectivity) for holding s.31 binds the Huduma card rollout",
+   "verdict": "unverifiable",
+   "note": "Secondary summaries confirm the 2020 court tied NIIMS processing to the DPA being operationalised, but none confirm the para 852 holding and one summary reads the opposite way; full 2020 text not reachable",
+   "sources": [
+    {
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/nubian-rights-forum-v-attorney-general",
+     "title": "Columbia Global Freedom of Expression: Nubian Rights Forum v AG",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.cliffedekkerhofmeyr.com/news/publications/2021/TMT/Technology-Media-Telecommunications-Alert-18-October-2021-High-Court-rules-that-the-Data-Protection-Act-has-a-retrospective-effect-.html",
+     "title": "Cliffe Dekker Hofmeyr: High Court rules that the DPA has retrospective effect",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Section 31 of Kenya's Data Protection Act 2019 (in force 25 Nov 2019) requires a DPIA before high-risk processing, submitted 60 days prior",
+   "kind": "empirical",
+   "use": "The legal duty whose breach makes the rollout decision ultra vires",
+   "verdict": "fits",
+   "note": "Act text confirms s.31(1) 'prior to the processing', s.31(5) sixty days, commencement 25 Nov 2019",
+   "sources": [
+    {
+     "url": "https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf",
+     "title": "Data Protection Act No. 24 of 2019 (ODPC)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "On 18 November 2020 the government announced nationwide Huduma card issuance from 1 December 2020 without a DPIA",
+   "kind": "empirical",
+   "use": "The impugned decision quashed by certiorari",
+   "verdict": "fits",
+   "note": "The Star reports the 18 Nov 2020 launch and 1 Dec issuance; announced by ICT CS Mucheru at the Machakos launch",
+   "sources": [
+    {
+     "url": "https://www.the-star.co.ke/news/2020-11-18-kenya-to-replace-national-ids-with-huduma-namba-cards-by-december-next-year",
+     "title": "The Star: Kenya to replace national IDs with Huduma Namba cards",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Nubian Rights Forum & 2 others v Attorney General & 6 others (High Court of Kenya, 30 Jan 2020)",
+   "url": "https://globalfreedomofexpression.columbia.edu/cases/nubian-rights-forum-v-attorney-general",
+   "relation": "The 2020 ruling made NIIMS conditional on a regulatory framework; this judgment goes further by applying the DPA's DPIA duty retrospectively to data already collected",
+   "date": "2020-01-30"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0036",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Retrospective reach of data protection duties over state ID data",
+   "description": "Data protection law giving effect to a constitutional privacy right binds state processing of data collected before the law commenced, so a DPIA is required before further processing or rollout",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0061",
+   "apt": true,
+   "note": "The same system and the prior ruling the court relies on"
+  },
+  {
+   "id": "A2",
+   "name": "Wilson v Secretary of State for Trade and Industry (presumption against retrospectivity as fairness)",
+   "kind": "case",
+   "apt": true,
+   "note": "Used correctly to frame retrospectivity as a question of fairness"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Applying a DPIA duty to data collected before the Act commenced is impermissibly retrospective",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Holds the Act's purpose and the pre-existing art. 31 right show intended retrospective reach; fairness favours the citizen"
+  },
+  {
+   "id": "O2",
+   "text": "Applicants must first exhaust the Data Commissioner complaint route",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Sustained against the individual applicant, overruled for the institute, which had no s.56 standing"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The judgment does not address exclusion; a DPIA alone need not cure it"
+  },
+  {
+   "id": "O4",
+   "text": "A DPIA ordered after collection may be a paper exercise with no power to halt or redesign the system",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Mandamus requires a DPIA but sets no standard or review of its quality; prohibition refused as moot"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "more of a bulwark against the excesses of the State",
+   "where": "para 107 / Held 19"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Extends the 2020 ruling and rights-first sequencing with a new step: retrospective application of the DPIA duty to state ID data already collected.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in the prior NIIMS ruling, the Act's text and apt retrospectivity case law.",
+   "refs": [
+    "A1",
+    "A2",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Certiorari and mandamus give a concrete, enforceable step, but nothing on the DPIA's content, review or consequences.",
+   "refs": [
+    "Q1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the two objections argued before it (retrospectivity, exhaustion) but leaves exclusion and the paper-DPIA risk open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Common-law judgment: numbered paragraphs, long quotations of authority, a first-person moment ('stand with the individual'), formal register."
+ }
+}

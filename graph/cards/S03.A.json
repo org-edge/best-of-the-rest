@@ -1,0 +1,201 @@
+{
+ "source_id": "S03",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "China's e-CNY has reached about 3.48 billion transactions worth about $2.4 trillion, showing the US is behind",
+   "kind": "statistic",
+   "use": "Part of the case that peer powers have national rails the US lacks",
+   "verdict": "overstated",
+   "note": "Figures match PBOC cumulative data, but e-CNY is about 0.2% of Chinese payments and still a pilot; weak evidence of a lead.",
+   "sources": [
+    {
+     "url": "https://www.piie.com/blogs/realtime-economics/2026/china-gives-state-backed-digital-cash-us-and-europe-should-take-note",
+     "title": "PIIE: China gives state-backed digital cash",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Federal agencies spent over $240 million in 2020-2023 on overlapping identity-verification contracts",
+   "kind": "statistic",
+   "use": "Evidence that the fragmented federal approach wastes money",
+   "verdict": "fits",
+   "note": "FAS states this figure; FAS itself is the cited source, not an audit.",
+   "sources": [
+    {
+     "url": "https://fas.org/publication/digital-public-infrastructure-act/",
+     "title": "FAS: A Digital Public Infrastructure Act Should Be America's Next Public Works Project",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Congress has failed twice to pass a Digital Identity Act",
+   "kind": "empirical",
+   "use": "Main reason states cannot wait for Washington",
+   "verdict": "fits",
+   "note": "Improving Digital Identity Act introduced 2020, reintroduced 2021 (and again in 2023); never enacted.",
+   "sources": [
+    {
+     "url": "https://foster.house.gov/media/in-the-news/us-congressmen-reintroduce-sweeping-digital-id-bill",
+     "title": "Rep. Foster: US congressmen reintroduce sweeping digital ID bill",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The federal government is too corrupt and incompetent to be relied on as a DPI partner",
+   "kind": "causal",
+   "use": "Premise for state-first sequencing",
+   "verdict": "unverifiable",
+   "note": "Asserted without evidence or measure.",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "FAS, A Digital Public Infrastructure Act Should Be America's Next Public Works Project",
+   "url": "https://fas.org/publication/digital-public-infrastructure-act/",
+   "relation": "Same three-rail US DPI with states as primary identity issuers, but federally led; Kilbane reverses the sequence so states build first and independently",
+   "date": "2025-12-08"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "State-first DPI in a federal system",
+   "description": "US states build their own identity, payment and data-exchange rails ahead of, and independent of, federal action, integrating federal components later",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0016",
+   "apt": true,
+   "note": "Model, with the caveat that India's centralised path does not transfer"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0038",
+   "apt": true,
+   "note": "Peer mandate for certified ID wallets by end 2026"
+  },
+  {
+   "id": "A3",
+   "name": "China e-CNY as national payment rail",
+   "kind": "case",
+   "apt": false,
+   "note": "A low-uptake CBDC pilot, not an open DPI rail; poor evidence the US is behind"
+  },
+  {
+   "id": "A4",
+   "name": "Federal harmonisation of driver's licence reciprocity and interstate banking",
+   "kind": "case",
+   "apt": true,
+   "note": "Precedent for later federal harmonisation of state-built systems"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "DPI should be built nationally, so states should wait for federal action",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Congress has stalled and state-owned rails stay independent of who holds federal power"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0044",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Fifty state builds risk fragmentation; deferred to later Commerce Clause harmonisation"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Privacy and state misuse deferred to later installments"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0042",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Adoption by agencies and businesses not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "retains operational independence regardless of who holds federal power",
+   "where": "Why States Cannot Wait for Washington"
+  },
+  {
+   "id": "Q2",
+   "text": "the difference between one integration and fifty",
+   "where": "The Stakes"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A new framing of US DPI as state-first and federally independent, departing from the federal-led FAS proposal that already gives states the issuer role.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "India, the EU wallet and past federal harmonisation are apt; e-CNY is a poor comparator.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "An introductory piece that names the three rails and defers design, ownership and sequencing to later installments.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers only the wait-for-Washington objection; fragmentation, privacy and adoption are deferred or missed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-brief register with bold thesis lines, audience-by-audience sections and a series roadmap; some loaded phrasing about the federal government."
+ },
+ "first_public": "2026-08-12",
+ "first_public_basis": "Substack post date"
+}

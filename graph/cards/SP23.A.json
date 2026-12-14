@@ -1,0 +1,237 @@
+{
+  "source_id": "SP23",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "ICLR submissions rose about 60% in a single year (2024 to 2025), passing 11,000",
+      "kind": "statistic",
+      "use": "Establishes reviewer overload as the driver of the crisis",
+      "verdict": "fits",
+      "note": "ICLR 2025 fact sheet: 11,603 submissions, 4,341 more than 2024 (about 59.8%).",
+      "sources": [
+        {
+          "url": "https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf",
+          "title": "ICLR 2025 Fact Sheet",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0608",
+      "use": "Cited to show review outcomes are noisy (16-23% of papers could go either way)"
+    },
+    {
+      "id": "C3",
+      "text": "More than 17.5% of computer science papers in 2024 were modified or produced with LLMs (Liang et al.)",
+      "kind": "statistic",
+      "use": "Motivates the LLM reference review and LLM-flagging stage",
+      "verdict": "overstated",
+      "note": "Liang et al. estimate LLM-modified content 'up to 17.5%' in CS abstracts/intros by Feb 2024: a corpus-level share of text, not a count of papers, and an upper figure.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2404.01268",
+          "title": "Liang et al. 2024, Mapping the Increasing Use of LLMs in Scientific Papers",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "CVPR 2025 allowed desk rejection of papers by reviewers flagged as highly irresponsible",
+      "kind": "precedent",
+      "use": "Shows venues already sanction reviewers, so accountability mechanisms are feasible",
+      "verdict": "fits",
+      "note": "CVPR 2025 changes page confirms the policy; the 19-paper count is checked separately (C5).",
+      "sources": [
+        {
+          "url": "https://cvpr.thecvf.com/Conferences/2025/CVPRChanges",
+          "title": "CVPR 2025 Changes",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "CVPR 2025 desk-rejected 19 papers authored by reviewers flagged as highly irresponsible",
+      "kind": "statistic",
+      "use": "Shows the reviewer-sanction precedent (A1) was actually enforced, not just announced",
+      "verdict": "fits",
+      "note": "Report of the CVPR 2025 opening remarks lists 19 desk rejections for irresponsible reviewing among over 200; 'might otherwise have been accepted' is the paper's inference.",
+      "sources": [
+        {
+          "url": "https://voxel51.com/blog/opening-remarks-from-cvpr-2025",
+          "title": "Voxel51: Opening remarks from CVPR 2025",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Goldberg et al. 2023, Peer Reviews of Peer Reviews: A Randomized Controlled Trial and Other Experiments (NeurIPS 2022)",
+      "url": "https://blog.ml.cmu.edu/2023/12/01/peer-reviews-of-peer-reviews-a-randomized-controlled-trial-and-other-experiments",
+      "relation": "Prior work evaluated review quality (finding length bias); this paper turns author evaluation into a standing staged-disclosure institution tied to credentials",
+      "date": "2023-11"
+    },
+    {
+      "id": "P2",
+      "title": "Publons / ReviewerCredits reviewer recognition",
+      "url": "",
+      "relation": "Existing review-credit platforms; paper adds quality-weighted badges and a reviewer impact score",
+      "date": "2012"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0290",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Staged-disclosure author feedback on reviews",
+      "description": "Authors rate reviews after seeing only summary, strengths and questions, before scores and weaknesses are released, so ratings cannot retaliate; ratings feed reviewer credentials and sanctions",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0285",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "CVPR 2025 irresponsible-reviewer desk-rejection policy",
+      "kind": "institution",
+      "apt": true,
+      "note": "Live reviewer-accountability sanction"
+    },
+    {
+      "id": "A2",
+      "name": "Publons and ReviewerCredits reviewer records",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working reviewer-credit platforms"
+    },
+    {
+      "id": "A3",
+      "name": "Conference reviewer awards (CVPR $100, ICLR registrations, Halls of Fame)",
+      "kind": "case",
+      "apt": true,
+      "note": "Existing small rewards, used as baseline"
+    },
+    {
+      "id": "A4",
+      "name": "NeurIPS 2021 consistency experiment",
+      "kind": "case",
+      "apt": true,
+      "note": "Evidence of review noise"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Authors will rate reviews by whether the review was favourable, retaliating against critical reviewers",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Two-stage disclosure: ratings are locked before weaknesses and scores are released"
+    },
+    {
+      "id": "O2",
+      "text": "Author feedback and scrutiny will deter reviewers from volunteering, worsening supply",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts rewards could offset this; no evidence"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0620",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Notes badges could reward lenient or long reviews; says the metric must reward thoroughness but gives no design"
+    },
+    {
+      "id": "O4",
+      "text": "Evidence that review quality is declining is anecdotal, from a vocal minority",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Calls for a survey; does not settle it"
+    },
+    {
+      "id": "O5",
+      "text": "Author ratings of review quality are themselves biased (by length, and by authors' expectations of the outcome), so they are a weak quality signal for credentials and sanctions",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Mentions the elongated-review bias but does not correct for it"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "transform the traditional one-way review system into a bi-directional feedback loop",
+      "where": "Abstract"
+    },
+    {
+      "id": "Q2",
+      "text": "This two-stage disclosure prevents retaliatory scoring",
+      "where": "Section 3"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Staged disclosure so authors rate reviews before seeing scores, plus an author-only LLM reference review, goes beyond prior review-quality experiments and credit platforms.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt working precedents (CVPR sanctions, Publons, reviewer awards, the NeurIPS experiment), all from ML or adjacent publishing; few from outside the field.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Detailed design with safeguards and a pilot path (survey, then workshop tracks), but no method to normalise ratings across accepted and rejected papers.",
+      "refs": [
+        "K2",
+        "Q2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Resolves retaliation by design and names the other objections openly, but leaves reviewer deterrence, gaming of badges and bias in author ratings open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Academic position paper; structured sections, cautious hedging, explicit alternative-views section."
+  },
+  "first_public": "2025-05",
+  "first_public_basis": "arXiv v1 (2505.04966)"
+}

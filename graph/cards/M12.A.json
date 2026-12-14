@@ -1,0 +1,124 @@
+{
+ "source_id": "M12",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0009",
+   "use": "'billions of transactions' on UPI as the evidence that payments are DPI's most mature area"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Eaves and Sandman, What is digital public infrastructure? (IIPP 2023)",
+   "url": "https://medium.com/iipp-blog/what-is-digital-public-infrastructure-6fbfa74f2f8c",
+   "relation": "fuller earlier definition; M12 restates the roads analogy and payments case at an introductory level",
+   "source_ref": "M01",
+   "date": "2023-04-05"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "kind": "institution",
+   "apt": true,
+   "note": "UPI as interoperable base layer; anecdotal observation of everyday use"
+  },
+  {
+   "id": "A2",
+   "name": "US FedNow instant payments",
+   "kind": "institution",
+   "apt": true,
+   "note": "comparable rail, noted as less widespread"
+  },
+  {
+   "id": "A3",
+   "name": "Public roads",
+   "kind": "analogy",
+   "apt": true,
+   "note": "generic infrastructure analogy"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "It is unproven that DPI works beyond payments (e.g. open commerce networks, transit)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "stated as an open question"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0005",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "UPI app concentration not mentioned"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "public infrastructure for digital goods and services",
+   "where": "definition"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "An intern's introductory reflection restating the standard DPI definition and the UPI example.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "UPI and FedNow are apt working precedents and roads a reasonable analogy, but they are used descriptively.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal or mechanism; describes UPI's QR-code use.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Only one open question is raised; governance, state power and app concentration are absent.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short first-person reflection with anecdote; simple sentences, no rhetorical flourish."
+ },
+ "first_public": "2023-09-12",
+ "first_public_basis": "Medium post date"
+}

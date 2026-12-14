@@ -1,0 +1,244 @@
+{
+  "source_id": "FW24",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In the OpenResearch study, $1,000/month recipients were about 2 points less likely to be employed and worked about 1.3 fewer hours a week, with effects concentrated among under-30s and single parents",
+      "kind": "statistic",
+      "use": "the headline result the post reinterprets",
+      "verdict": "fits",
+      "note": "Route Fifty report of the study: 1.3 fewer hours a week, mostly among under-30s; single parents more likely to have left jobs or cut hours.",
+      "sources": [
+        {
+          "url": "https://www.route-fifty.com/management/2024/07/results-biggest-study-guaranteed-income-programs-are-finally/398260/",
+          "title": "The results of the biggest study on guaranteed income programs are finally in",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Alaska's Permanent Fund Dividend did not reduce employment and raised part-time work by about 17%",
+      "kind": "statistic",
+      "use": "precedent that a permanent universal payment does not cut work",
+      "verdict": "fits",
+      "note": "Jones & Marinescu abstract: no effect on employment; part-time work up 1.8 points (17%).",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w24312",
+          "title": "Jones & Marinescu, Labor Market Impacts of Universal and Permanent Cash Transfers (NBER)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The broad body of cash-transfer and basic-income evidence shows no significant reduction in labour supply",
+      "kind": "empirical",
+      "use": "frames the OpenResearch work reduction as an outlier or a misreading",
+      "verdict": "overstated",
+      "note": "Alaska and Kenya support it, but the US SIME/DIME experiments found about 9% (husbands) and 18% (wives) work reductions.",
+      "sources": [
+        {
+          "url": "https://www.econlib.org/library/Enc/NegativeIncomeTax.html",
+          "title": "Negative Income Tax (Econlib)",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://conference.nber.org/conf_papers/f192616.pdf",
+          "title": "Banerjee et al., UBI short-term results in Kenya (NBER)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Recipients' extra doctor and dentist visits show improved preventive health care",
+      "kind": "causal",
+      "use": "part of the case that the pilot succeeded beyond work effects",
+      "verdict": "overstated",
+      "note": "Study found recipients about 10% more likely to visit an ER or dentist, but no overall improvement in health-care access or physical or mental health.",
+      "sources": [
+        {
+          "url": "https://www.route-fifty.com/management/2024/07/results-biggest-study-guaranteed-income-programs-are-finally/398260/",
+          "title": "The results of the biggest study on guaranteed income programs are finally in",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Vivalt et al., The Employment Effects of a Guaranteed Income (NBER w32719)",
+      "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+      "relation": "The study itself; the post reinterprets its subgroup results rather than adding evidence.",
+      "date": "2024-07"
+    },
+    {
+      "id": "P2",
+      "title": "Jones & Marinescu, Alaska Permanent Fund labour-market impacts (NBER w24312)",
+      "url": "https://www.nber.org/papers/w24312",
+      "relation": "Prior argument that community-wide permanent payments avoid work loss; the post leans on it for its saturation-pilot point.",
+      "date": "2018-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Saturation basic-income pilots",
+      "description": "Giving payments to a whole community rather than scattered individuals, so local spending and job-creation effects can be observed",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Alaska Permanent Fund Dividend",
+      "kind": "institution",
+      "apt": true,
+      "note": "Universal, permanent dividend with labour-market evidence."
+    },
+    {
+      "id": "A2",
+      "name": "MINCOME (Dauphin, Manitoba) saturation guaranteed-income experiment",
+      "kind": "case",
+      "apt": true,
+      "note": "Community-wide pilot with health effects."
+    },
+    {
+      "id": "A3",
+      "name": "US negative income tax experiments (1968-1982)",
+      "kind": "case",
+      "apt": true,
+      "note": "Apt, but their work-reduction results cut against the post's framing."
+    },
+    {
+      "id": "A4",
+      "name": "Finland basic income experiment (2017-2018)",
+      "kind": "case",
+      "apt": true,
+      "note": "Used to show welfare interactions dampen effects."
+    },
+    {
+      "id": "A5",
+      "name": "GiveDirectly Kenya UBI experiment",
+      "kind": "case",
+      "apt": true,
+      "note": "Large RCT."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0429",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Reframes the reduced hours as schooling, caregiving and longer job search, with subgroup data."
+    },
+    {
+      "id": "O2",
+      "text": "Pilots ignore taxes, so net transfers to higher earners are overstated",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Estimates the net boost after tax and argues marginal rates fall for low earners."
+    },
+    {
+      "id": "O3",
+      "text": "Recipients kept their existing welfare benefits, so pilot effects may not reflect a UBI that replaces welfare",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised as a reason effects were dampened; not tested."
+    },
+    {
+      "id": "O4",
+      "text": "Individual-level pilots cannot show community or macro effects such as local job creation or price rises",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argued, with saturation pilots proposed, but no evidence offered."
+    },
+    {
+      "id": "O5",
+      "text": "The OpenResearch study found no overall improvement in physical or mental health",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised; health gains are inferred from visits instead."
+    },
+    {
+      "id": "O6",
+      "text": "A national UBI's cost and financing at the scale of $1,000/month",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed beyond tax-rate arguments."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "basic income is basic freedom",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A reinterpretation of an existing study using familiar advocacy arguments; the saturation-pilot point is already established.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Many apt precedents (Alaska, MINCOME, Finland, Kenya, NIT experiments), though the NIT work results are used selectively.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Proposes universal cash replacing welfare plus saturation pilots, but funding and transition design are sketched only.",
+      "refs": [
+        "K2",
+        "O2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages the laziness and tax objections well; welfare stacking, macro effects, null health results and cost stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Polemical first-person advocacy: bold emphasis, rhetorical questions, long block quotes, a closing thought experiment."
+  },
+  "first_public": "2024-08-05",
+  "first_public_basis": "Substack post date"
+}

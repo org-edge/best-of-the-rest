@@ -1,0 +1,238 @@
+{
+  "source_id": "SP03",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Over 70% of bioRxiv preprints are later published in peer-reviewed journals, usually with minor differences",
+      "kind": "statistic",
+      "use": "Shows preprints can carry dissemination and journals can be reduced to review and curation",
+      "verdict": "fits",
+      "note": "Abdill & Blekhman found 67% of 2013-2016 bioRxiv preprints published by 2019; the over-70% figure is consistent with longer follow-up.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6510536",
+          "title": "Tracking the popularity and outcomes of all bioRxiv preprints (Abdill & Blekhman 2019)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Highly selective journals cost far more per article than their APCs suggest (Nature ~$30,000 vs APC above $10,000), versus ~$10 per preprint",
+      "kind": "statistic",
+      "use": "Cost asymmetry motivates separating cheap dissemination from costly evaluation",
+      "verdict": "fits",
+      "note": "Nature OA APC set at EUR 9,500 (~$11,390) and Springer Nature argued true costs exceed it; the $30k figure is the author's estimate.",
+      "sources": [
+        {
+          "url": "https://www.timeshighereducation.com/node/704626",
+          "title": "Nature's OA fee seems outrageously high - but many will pay it (THE)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "External refereeing became standard only in the late 20th century; Nature adopted it systematically in the 1970s",
+      "kind": "empirical",
+      "use": "Shows journal peer review is contingent and can be redesigned",
+      "verdict": "fits",
+      "note": "Baldwin: Nature had no systematic external refereeing until 1973; many journals adopted it in the 1970s-80s.",
+      "sources": [
+        {
+          "url": "https://scholarlykitchen.sspnet.org/2018/09/26/the-rise-of-peer-review-melinda-baldwin-on-the-history-of-refereeing-at-scientific-journals-and-funding-bodies/",
+          "title": "The Rise of Peer Review: Melinda Baldwin interview (Scholarly Kitchen)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "A proposal for the future of scientific publishing in the life sciences (Stern & O'Shea 2019, PLOS Biology)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6372143",
+      "relation": "Already proposed publish-then-review-then-curate; SP03 adds cost accounting, a verification-badge layer and a map of existing services",
+      "date": "2019-02"
+    },
+    {
+      "id": "P2",
+      "title": "Tracking the popularity and outcomes of all bioRxiv preprints (Abdill & Blekhman 2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6510536",
+      "relation": "Empirical base for preprint-first dissemination",
+      "date": "2018-09"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0289",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Overlay journal",
+      "description": "A journal that curates and certifies preprints hosted elsewhere, without hosting content itself",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Unbundled content verification badges",
+      "description": "Integrity checks (plagiarism, image manipulation, ethics, data availability) performed by servers or third parties and displayed as badges independent of acceptance",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "name": "Portable and cumulative peer review",
+      "description": "Reviews that travel with a manuscript across venues and accumulate over time, split into technical and contextual review",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "arXiv and bioRxiv preprint servers",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working low-cost dissemination at scale"
+    },
+    {
+      "id": "A2",
+      "name": "Discrete Analysis (arXiv overlay journal)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working overlay model"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0465",
+      "apt": true,
+      "note": "eLife dropping accept/reject after review"
+    },
+    {
+      "id": "A4",
+      "name": "Review Commons and other journal-independent review services",
+      "kind": "institution",
+      "apt": true,
+      "note": "Portable pre-journal review"
+    },
+    {
+      "id": "A5",
+      "name": "Neuroscience Peer Review Consortium",
+      "kind": "case",
+      "apt": true,
+      "note": "Cross-publisher review transfer that underperformed; used as a caution"
+    },
+    {
+      "id": "A6",
+      "ref": "PR-0464",
+      "apt": true,
+      "note": "PCI as independent preprint review"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Peer review should be abandoned entirely rather than redesigned",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Readers and funders need expert vetting; not every paper needs formal review, so review is targeted"
+    },
+    {
+      "id": "O2",
+      "text": "Open, signed review deters early-career researchers from criticising senior colleagues",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named only"
+    },
+    {
+      "id": "O3",
+      "text": "Authors will resist public 'metadata of failure' attached to their papers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Noted that authors rarely respond to PubPeer; no remedy"
+    },
+    {
+      "id": "O4",
+      "text": "The business model for decoupled review and curation is unresolved",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Explicitly set aside"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Brand-based prestige is criticised but how curation escapes recreating a brand hierarchy is not shown"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "stratified publisher silos [that] lock in submissions",
+      "where": "present"
+    },
+    {
+      "id": "Q2",
+      "text": "the mere label of something as 'peer reviewed' now has little value",
+      "where": "review"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Publish-review-curate was already proposed (P1); SP03 adds cost accounting and an unbundled verification layer (K3), a useful refinement rather than a new institution.",
+      "refs": [
+        "P1",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Every element is tied to a working service (preprint servers, overlay journal, eLife, Review Commons, PCI) and a failed one is used as a caution.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Specifies the functions, who performs each, rough costs and existing tooling, so it can be piloted piecemeal; business model is the missing part.",
+      "refs": [
+        "K2",
+        "K3",
+        "K4",
+        "O4"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages the main objections honestly and answers the abolitionist one, but early-career risk, author resistance, funding and prestige recreation stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Scholarly perspective with a long historical arc, tense-based section titles and boxed cost estimates; low drama."
+  },
+  "first_public": "2023-10",
+  "first_public_basis": "PLOS Biology publication (Oct 2023, DOAJ/InfoDocket)"
+}

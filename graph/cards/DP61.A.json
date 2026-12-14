@@ -1,0 +1,185 @@
+{
+  "source_id": "DP61",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Venice elected its Doge by ten rounds alternating lot and election (30, 9, 40, 12, 25, 9, 45, 11, 41), with 25 of 41 votes needed",
+      "kind": "precedent",
+      "use": "the central example of combining sortition with election",
+      "verdict": "fits",
+      "note": "matches Mowbray and Gollmann's reconstruction of the 1268 protocol and its approval thresholds",
+      "sources": [
+        {
+          "url": "https://gwern.net/doc/cs/security/2007-mowbray.pdf",
+          "title": "Mowbray and Gollmann (2007) Electing the Doge of Venice: analysis of a 13th century protocol",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Mixing lot and election in Venice reduced nepotism and factional capture compared with feudal neighbours",
+      "kind": "causal",
+      "use": "the claimed benefit of the Venetian method",
+      "verdict": "fits",
+      "note": "Mowbray and Gollmann find the protocol resists corruption by a faction and shortened Doge tenure; the comparison with neighbours is not tested",
+      "sources": [
+        {
+          "url": "https://gwern.net/doc/cs/security/2007-mowbray.pdf",
+          "title": "Mowbray and Gollmann (2007)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Research reported in the Guardian (2010) found random promotion gave better outcomes than promotion by merit or seniority",
+      "kind": "empirical",
+      "use": "answers the incompetence objection to sortition",
+      "verdict": "overstated",
+      "note": "Pluchino et al. is an agent-based simulation of the Peter principle in firms, not empirical evidence about selecting officials",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/0907.0455",
+          "title": "Pluchino, Rapisarda, Garofalo (2010) The Peter principle revisited",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Mowbray and Gollmann (2007) Electing the Doge of Venice: analysis of a 13th century protocol",
+      "url": "https://gwern.net/doc/cs/security/2007-mowbray.pdf",
+      "relation": "analyses the same protocol in more depth; the post adds a class critique",
+      "date": "2007"
+    },
+    {
+      "id": "P2",
+      "title": "Molinari (2020) How the Republic of Venice chose its Doge",
+      "url": "https://moodle.epfl.ch/pluginfile.php/2849029/mod_resource/content/1/Molinari2020_Article_HowTheRepublicOfVeniceChoseIts.pdf",
+      "relation": "existing historical treatment of the lot-election procedure",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0002",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Mixed lot-and-election selection",
+      "description": "Alternating random draws and approval votes to choose office holders, limiting both faction capture and unsuitable picks",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Venetian Doge election (1268 protocol)",
+      "kind": "institution",
+      "apt": true,
+      "note": "accurately described; the author also notes its oligarchic base"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0020",
+      "apt": true,
+      "note": "standard reference for sortition as democratic"
+    },
+    {
+      "id": "A3",
+      "name": "Jury duty",
+      "kind": "institution",
+      "apt": true,
+      "note": "the familiar modern case of selection by lot"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0029",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "answered with a simulation study and the Venetian vetting rounds, which apply to an elite pool only"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0036",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "the election rounds filter out the reluctant and unsuitable"
+    },
+    {
+      "id": "O3",
+      "text": "Selection procedures cannot overcome class rule; the Venetian system served an oligarchy and drifted to hereditary power",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "the author concedes this as the article's conclusion"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "outright unsuitable members are unlikely to be picked",
+      "where": "Doge procedure section"
+    },
+    {
+      "id": "Q2",
+      "text": "it was still a state run for the class interest of the oligarchs",
+      "where": "Council of Ten section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Retells a well-analysed protocol; the socialist reading that procedure cannot fix class rule is a modest framing beyond Mowbray and Gollmann.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Venice, Athens and juries are apt, accurately described precedents.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Describes Venice's mechanism in detail but proposes no design for today.",
+      "refs": [
+        "Q1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers reluctance via Venetian filtering; leaves competence and class-capture objections open by its own account.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explanatory history blog; numbered procedure walkthrough, conversational asides, mild polemical close."
+  },
+  "first_public": "2020-02-17",
+  "first_public_basis": "Medium post date"
+}

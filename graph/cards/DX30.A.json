@@ -1,0 +1,205 @@
+{
+ "source_id": "DX30",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-03",
+ "first_public_basis": "BCB Working Paper 619 date (RePEc); conference versions may predate it",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A one-standard-deviation rise in a bank's Pix usage raises its liquid-asset ratio by about 15 pp and cuts its loan ratio by about 28 pp (IV), making banks 'narrower'",
+   "kind": "causal",
+   "use": "The paper's core finding that instant payments reduce liquidity transformation",
+   "verdict": "overstated",
+   "note": "Direction fits the model and a later version of the paper, but IV estimates are about 7-13x OLS without explanation, and Sarkisyan's municipality-level study finds Pix raised deposits, lending and lowered loan rates at small banks; the paper cites but does not reconcile it",
+   "sources": [
+    {
+     "url": "https://mackinstitute.wharton.upenn.edu/2023/instant-payment-systems-and-competition-for-deposits/",
+     "title": "Sarkisyan (2023) Instant Payment Systems and Competition for Deposits (abstract)",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://mitsloan.mit.edu/centers-initiatives/mit-gcfp/how-do-instant-payments-reshape-banks-what-pix-reveals-about-liquidity-transformation-lending-risk-and-monetary-policy",
+     "title": "MIT Golub Center brief on the later version of the paper",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Pix raised the share of demandable (checking) deposits at banks more exposed to it",
+   "kind": "causal",
+   "use": "Household-side half of the model's mechanism",
+   "verdict": "fits",
+   "note": "Consistent with Sarkisyan's finding that Pix raised checking deposits, though his deposit gains were concentrated at small banks",
+   "sources": [
+    {
+     "url": "https://mackinstitute.wharton.upenn.edu/2023/instant-payment-systems-and-competition-for-deposits/",
+     "title": "Sarkisyan (2023) Instant Payment Systems and Competition for Deposits (abstract)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "For the median bank, 57-80% of gross Pix flows would have been nettable intraday under deferred settlement",
+   "kind": "statistic",
+   "use": "Quantifies the lost netting that drives higher liquidity needs",
+   "verdict": "unverifiable",
+   "note": "Computed from confidential central bank transaction data; no external source",
+   "sources": []
+  },
+  {
+   "id": "C4",
+   "text": "Higher Pix usage increased banks' share of subprime loans",
+   "kind": "causal",
+   "use": "Risk-taking implication for financial stability",
+   "verdict": "overstated",
+   "note": "Asserted in the introduction with no regression reported in this version; a later version by the same authors reports +18.6 pp per SD",
+   "sources": [
+    {
+     "url": "https://mitsloan.mit.edu/centers-initiatives/mit-gcfp/how-do-instant-payments-reshape-banks-what-pix-reveals-about-liquidity-transformation-lending-risk-and-monetary-policy",
+     "title": "MIT Golub Center brief on the later version of the paper",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Sarkisyan (2023) Instant Payment Systems and Competition for Deposits",
+   "url": "https://mackinstitute.wharton.upenn.edu/2023/instant-payment-systems-and-competition-for-deposits/",
+   "relation": "Studies Pix's effect on deposit competition; DX30 shifts focus to bank liquidity and lending and reaches an opposing lending result",
+   "date": "2023"
+  },
+  {
+   "id": "P2",
+   "title": "Li and Li (2021) Fedwire payment flow volatility and loan growth",
+   "url": "",
+   "relation": "Earlier evidence that payment-flow liquidity risk reduces lending; DX30 applies this to instant retail payments",
+   "date": "2021"
+  },
+  {
+   "id": "P3",
+   "title": "Duarte et al. (2022) BIS Bulletin 52 on Pix",
+   "url": "https://www.bis.org/publ/bisbull52.htm",
+   "relation": "Descriptive policy view of Pix's benefits; DX30 adds a banking-stability side effect",
+   "source_ref": "DX29",
+   "date": "2022-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Instant settlement narrows banks (lost netting raises liquidity demand)",
+   "description": "Real-time gross settlement of retail payments removes banks' ability to delay and net payments, raising their demand for liquid assets and reducing lending (liquidity transformation), with possible risk-shifting and implications for central-bank balance sheet size",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0040",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "The natural experiment studied"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0031",
+   "apt": true,
+   "note": "Policy relevance for US instant payments"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Pix usage is endogenous to bank type (IT capacity, customer base), biasing balance-sheet estimates",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Instruments with counterparty-caused (passive) timeouts, controls for size, capital and branches, bank and time fixed effects"
+  },
+  {
+   "id": "O2",
+   "text": "Other studies find Pix increased deposits and lending at small banks, contrary to a narrowing effect",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Cites Sarkisyan but does not reconcile the results"
+  },
+  {
+   "id": "O3",
+   "text": "IV estimates an order of magnitude above OLS suggest a weak or invalid exclusion restriction or a local effect",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "OLS called preliminary; gap not discussed"
+  },
+  {
+   "id": "O4",
+   "text": "The 2021-22 Selic tightening and post-COVID shifts could drive bond holdings and lending differently across banks over the short sample",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Time fixed effects absorb only common shocks"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The inability to delay payments increases banks' demand for holding liquid assets.",
+   "where": "Model / summary"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "First study linking retail instant payments to bank liquidity transformation, extending Fedwire liquidity work and contrasting with deposit-competition studies; builds on known liquidity theory",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in Pix as a natural experiment with an apt FedNow parallel; few other precedents",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A formal model with testable predictions, a stated instrument and transaction-level data tie the causal chain together; policy implications are brief",
+   "refs": [
+    "Q1",
+    "K1",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles the main endogeneity objection but leaves the conflicting deposit-competition evidence, the IV-OLS gap and rate-cycle confounding unaddressed",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "C1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Standard central-bank economics working paper: model, IV tables, appendix; dry, technical, no rhetoric"
+ }
+}

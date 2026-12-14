@@ -1,0 +1,184 @@
+{
+  "source_id": "AG45",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "OpenAI's o1 recently earned a gold medal on the International Olympiad in Informatics exam",
+      "kind": "empirical",
+      "use": "illustrates rapid capability growth that justifies binding regulation",
+      "verdict": "overstated",
+      "note": "Under competition rules (50 submissions) o1-ioi scored 213 points, 49th percentile; gold came only with relaxed limits of 10,000 submissions per problem.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2502.06807v1",
+          "title": "OpenAI: Competitive Programming with Large Reasoning Models",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2025-02"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "o1 is the first AI system that could materially help experts plan deployment of known biological threats, and passes about 80% of OpenAI research engineer interview questions",
+      "kind": "empirical",
+      "use": "evidence that dangerous and labour-replacing capability has arrived",
+      "verdict": "fits",
+      "note": "o1 system card rates biological risk Medium because the models can help experts with operational planning for reproducing a known threat; o1-preview scored ~80% on interview multiple-choice questions.",
+      "sources": [
+        {
+          "url": "https://cdn.openai.com/o1-system-card.pdf",
+          "title": "OpenAI o1 System Card",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Departing OpenAI employees were given a restrictive non-disparagement agreement on pain of losing vested equity, and could not discuss it",
+      "kind": "empirical",
+      "use": "core evidence that companies suppress dissent and that whistleblower protection is needed",
+      "verdict": "fits",
+      "note": "Reported widely; OpenAI later said it would not enforce the clauses and released former staff.",
+      "sources": [
+        {
+          "url": "https://www.engadget.com/openai-scraps-controversial-nondisparagement-agreement-with-employees-043750040.html",
+          "title": "Engadget: OpenAI scraps controversial nondisparagement agreement",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "SB 1047 protects employees who report safety concerns to government even when the concerns are not violations of law",
+      "kind": "empirical",
+      "use": "links his third recommendation to the bill",
+      "verdict": "fits",
+      "note": "The bill covered disclosures of risks of critical harm and misleading safety statements to the Attorney General or Labor Commissioner, with anti-retaliation relief. The bill was vetoed two days after the essay.",
+      "sources": [
+        {
+          "url": "https://kkc.com/blog/proposed-california-ai-bill-contains-whistleblower-provisions/",
+          "title": "Kohn, Kohn and Colapinto: Proposed California AI bill contains whistleblower provisions",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "A Right to Warn about Advanced Artificial Intelligence (open letter, June 2024)",
+      "url": "https://is.muni.cz/el/fi/jaro2024/IV130/um/A_Right_to_Warn_about_Advanced_Artificial_Intelligence_-_June_4__2024.pdf?lang=en",
+      "relation": "Earlier statement by current and former lab employees, including Saunders, of the whistleblower case; AG45 applies it to SB 1047",
+      "date": "2024-06-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "AI whistleblower protections",
+      "description": "Legal protection for AI lab employees who report safety risks to authorities, including risks that are not clearly illegal",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Mandatory publication of frontier safety and security protocols",
+      "description": "Requiring frontier developers to publish and follow their safety and security protocols, including protections against model theft",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0220",
+      "apt": true,
+      "note": "The bill being advocated; provisions described accurately"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI companies can be trusted to manage the risks of their own systems without binding regulation",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Rebutted with first-hand evidence: lax security, disbanded superalignment team, silencing of departing staff"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0252",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Cites OpenAI's claim that the bill would hurt innovation but does not answer it"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0268",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Publication of safety and security protocols is endorsed without addressing what must stay confidential"
+    },
+    {
+      "id": "O4",
+      "text": "State-level frontier AI rules create a patchwork and are the wrong level for regulating national-security-relevant technology",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "should not, and cannot, trust them to do that",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Personal advocacy for an existing bill, restating the Right to Warn case; the insider testimony is new evidence, not a new idea.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Rests on one bill and first-hand experience; no parallels from other sectors' whistleblower or security regimes.",
+      "refs": [
+        "A1",
+        "C3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Each of three recommendations is tied to a specific SB 1047 provision, but enforcement and fit beyond California are not discussed.",
+      "refs": [
+        "K1",
+        "K2",
+        "C4"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Rebuts the trust-us argument with evidence, but leaves innovation cost, confidentiality and jurisdiction objections open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "First-person testimony with a personal opening anecdote, plain sentences and a direct appeal to the Governor; human-typical, moderate drama."
+  },
+  "first_public": "2024-09-27",
+  "first_public_basis": "Medium post date"
+}

@@ -1,0 +1,133 @@
+{
+  "source_id": "FW01",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0457",
+      "use": "Headline estimate that LLMs are pervasive across occupations, the basis for the general-purpose technology argument"
+    },
+    {
+      "id": "C2",
+      "text": "Occupations with higher wages generally have higher exposure to LLMs",
+      "kind": "empirical",
+      "use": "Headline distributional finding: LLM impact falls more on higher-wage, higher-skill work than past automation",
+      "verdict": "fits",
+      "note": "Pew (2023), using a different method, finds the most AI-exposed workers earned $33/hour vs $20 in the least exposed. The paper itself notes exceptions among low-wage jobs.",
+      "sources": [
+        {
+          "url": "https://www.pewresearch.org/social-trends/2023/07/26/which-u-s-workers-are-more-exposed-to-ai-on-their-jobs/",
+          "title": "Pew Research Center (2023) Which U.S. workers are more exposed to AI on their jobs?",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Felten, Raj & Seamans, AI Occupational Exposure (AIOE) and language-modelling exposure (2021, 2023)",
+      "url": "https://www.arxiv.org/abs/2303.01157v1",
+      "relation": "Earlier occupation-level AI exposure index; FW01 builds an LLM-specific task rubric with direct vs software-enabled exposure and finds AIOE mostly uncorrelated",
+      "date": "2018"
+    },
+    {
+      "id": "P2",
+      "title": "Brynjolfsson, Mitchell & Rock, Suitability for Machine Learning (2018); Webb, The Impact of AI on the Labor Market (2020)",
+      "url": "",
+      "relation": "Task-based exposure measures FW01 compares against; its measure correlates with them but leaves 28-40% of variance unexplained",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0218"
+    },
+    {
+      "id": "K2",
+      "relation": "proposes",
+      "ref": "K-0227"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used to define the GPT criteria the paper tests; apt as a framework, though tested only on exposure not realised diffusion",
+      "ref": "PR-0364"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "The paper explicitly scopes its measure to feasibility and makes no adoption or displacement predictions",
+      "ref": "OB-0425"
+    },
+    {
+      "id": "O2",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Reports human-vs-GPT-4 agreement, uses both label sets, and treats neither as ground truth",
+      "ref": "OB-0426"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Post-dates the paper; not addressed",
+      "ref": "OB-0447"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "An LLM-specific rubric (direct vs software-enabled exposure) labelled at scale by both humans and GPT-4 is a new instrument beyond prior AI exposure indices, though the task-based approach itself is established.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Anchored in the GPT literature and compared against several prior exposure measures, but relies on one framework rather than several working precedents.",
+      "refs": [
+        "A1",
+        "P2"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A clear, replicable measurement method (rubric, labels, aggregation) that others can test against adoption data; it is a measurement, not a policy mechanism.",
+      "refs": [
+        "K1",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles subjectivity and the exposure-vs-displacement objection openly, but its predictive value is untested and later data show weak links to employment.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Dense academic economics prose, heavy on tables and caveats; no dramatic rhetoric."
+  },
+  "first_public": "2023-03-17",
+  "first_public_basis": "arXiv v1"
+}

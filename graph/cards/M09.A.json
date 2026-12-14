@@ -1,0 +1,183 @@
+{
+ "source_id": "M09",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Ranked choice voting is used statewide in Alaska and Maine and in more than 20 US cities",
+   "kind": "statistic",
+   "use": "shows structural electoral reform is already spreading",
+   "verdict": "fits",
+   "note": "FairVote: 24 cities and counties used RCV in 2023; Alaska and Maine statewide",
+   "sources": [
+    {
+     "url": "https://fairvote.org/report/2023-a-year-in-review/",
+     "title": "FairVote, Ranked choice voting in 2023: a year in review",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Democracy vouchers (Seattle) amplify underrepresented donors and make officials more responsive",
+   "kind": "causal",
+   "use": "evidence for public-financing innovation",
+   "verdict": "overstated",
+   "note": "Voucher users were more economically diverse than cash donors, but only about 4% took part and users still skewed older, whiter and richer; responsiveness not shown",
+   "sources": [
+    {
+     "url": "https://www.brennancenter.org/blog/democracy-vouchers-broadened-seattles-2017-donor-base",
+     "title": "Brennan Center, Democracy vouchers broadened Seattle's 2017 donor base",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0001",
+   "use": "Ireland's abortion assembly cited as citizens' assemblies leading to policy change"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "OECD, Innovative Citizen Participation and New Democratic Institutions (2020)",
+   "url": "https://one.oecd.org/document/GOV/PGC/OG%282020%293/en/pdf",
+   "relation": "catalogues the same deliberative innovations in more depth; the post is a US-focused tour adding electoral reforms and long-term governance",
+   "date": "2020-06"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0001",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0020",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Democracy innovation ecosystem (democracy entrepreneurs)",
+   "description": "Treat democratic reform like a venture portfolio: fund and nurture many experiments rather than only defend existing institutions",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0001",
+   "kind": "institution",
+   "apt": true,
+   "note": "abortion assembly leading to referendum"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0026",
+   "kind": "institution",
+   "apt": true,
+   "note": "climate assembly"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0036",
+   "kind": "institution",
+   "apt": true,
+   "note": "future generations commissioner as long-term governance model"
+  },
+  {
+   "id": "A4",
+   "name": "Seattle Democracy Voucher Program",
+   "kind": "institution",
+   "apt": true,
+   "note": "working public-financing scheme"
+  },
+  {
+   "id": "A5",
+   "name": "Japan Future Design role-play method",
+   "kind": "case",
+   "apt": true,
+   "note": "citizens deliberate as 'future generations'"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Structural reforms spread slowly and accept the existing system as given",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as a reason for broader innovation, not answered"
+  },
+  {
+   "id": "O2",
+   "text": "Inertia, cynicism and polarisation sap public appetite for democratic reform",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "answered with a portfolio-risk analogy only"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0001",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "notes adoption of recommendations is not mandated; no remedy"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Calling all American democracy entrepreneurs and angel investors.",
+   "where": "closing line"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A survey of known reforms already catalogued by the OECD and reform groups; the venture-portfolio framing is the only new element.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt, linked, working precedents across electoral, deliberative and long-term governance reforms.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A call to fund experimentation with no mechanism for choosing, testing or scaling reforms.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names barriers (slow diffusion, cynicism, ignored recommendations) but resolves none.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Adapted panel talk; upbeat, metaphor-led ('hospice', 'midwifing', angel investors), linked sources, list structure."
+ },
+ "first_public": "2023-07-17",
+ "first_public_basis": "Medium post date"
+}

@@ -1,0 +1,156 @@
+{
+  "source_id": "AG37",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0283",
+      "use": "core premise: negligence and its duty of reasonable care already reach AI developers"
+    },
+    {
+      "id": "C2",
+      "text": "In Garcia v. Character Technologies a court let a negligence claim against an AI chatbot developer proceed",
+      "kind": "precedent",
+      "use": "shows tort law already applies to AI products and is on a collision course with AI",
+      "verdict": "fits",
+      "note": "May 2025 ruling (M.D. Fla.) largely denied dismissal; negligence, product liability and failure-to-warn claims survived, based on foreseeable risk",
+      "sources": [
+        {
+          "url": "https://blog.ericgoldman.org/archives/2025/05/addiction-lawsuit-against-character-ai-can-proceed-garcia-v-character-technologies.htm",
+          "title": "Addiction lawsuit against Character AI can proceed (Goldman, Technology & Marketing Law Blog)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)",
+      "url": "https://papers.ssrn.com/abstract=4694006",
+      "relation": "Fuller legal analysis of AI tort liability; AG37 is a short explainer leaning toward expert-set standards of care rather than stricter liability",
+      "date": "2024-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0116",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Expert-maintained AI standards of care",
+      "description": "Independent experts set and regularly update what counts as reasonable care for AI developers, giving firms a clear, proactive way to comply and courts a benchmark",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Social media addiction negligence litigation",
+      "kind": "case",
+      "apt": true,
+      "note": "Directly analogous: intangible digital products, design-defect and duty-of-care theories"
+    },
+    {
+      "id": "A2",
+      "name": "Data breach negligence cases",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows courts judging reasonable care by feasible precautions a firm skipped"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0249",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes ex ante expert standards but does not show how they would be set or bind courts"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0254",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Expert standards offered as the answer, not developed"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0252",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised as a worry; left open"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0253",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised"
+    },
+    {
+      "id": "O5",
+      "text": "Expert-set standards of care with safe harbours can be captured by industry and narrow plaintiffs' access to court",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Calls for balancing expert clarity with plaintiffs' day in court, without a mechanism"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "tort law and AI are on a collision course",
+      "where": "opening"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A short explainer of negligence applied to AI; the expert-standards idea is pointed to (the author's own IVO proposal) rather than developed, and the ground is covered more fully by Weil.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Two apt litigation precedents from adjacent tech harms plus a live AI case.",
+      "refs": [
+        "A1",
+        "A2",
+        "C2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Names expert-maintained standards of care and a compliance path but leaves who sets them, how courts defer to them and how they update unspecified.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Raises the main objections (ex post timing, jury expertise, innovation, capture) but resolves none.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short policy newsletter; plain explanatory prose, a topical news hook, measured tone, ends with a call for balance."
+  },
+  "first_public": "2025-10-22",
+  "first_public_basis": "Substack post date"
+}

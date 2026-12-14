@@ -1,0 +1,167 @@
+{
+  "source_id": "FW02",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Access to a generative AI assistant raised customer-support resolutions per hour by about 14-15%, with roughly 34-36% gains for novice and low-skilled agents and little effect for the most skilled",
+      "kind": "empirical",
+      "use": "Core finding: AI raises productivity and compresses skill differences",
+      "verdict": "fits",
+      "note": "NBER abstract gives 14% average and 34% for novices; arXiv v2 preferred specification gives 15.2% and about 36%; versions differ slightly",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w31161",
+          "title": "Generative AI at Work (NBER w31161)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Gains persist during AI outages and grow with prior exposure, indicating workers learn durably from the AI rather than merely following it",
+      "kind": "causal",
+      "use": "Supports the claim that AI diffuses tacit best-practice knowledge",
+      "verdict": "fits",
+      "note": "Within-firm outage evidence supports it and the authors hedge that learning and adherence cannot be fully separated; Bastani et al. find the opposite (crutch effect) for students using unguarded GPT-4, a different setting",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2304.11771v2",
+          "title": "Generative AI at Work (arXiv v2)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html",
+          "title": "Bastani et al., Generative AI without guardrails can harm learning (PNAS 2025)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Noy and Zhang (2023), Experimental evidence on the productivity effects of generative AI, Science",
+      "url": "https://www.science.org/doi/10.1126/science.adh2586",
+      "relation": "Lab experiment on writing tasks; FW02 is a field study over a year in a real firm with outcome data",
+      "date": "2023-03"
+    },
+    {
+      "id": "P2",
+      "title": "Peng et al. (2023), The impact of AI on developer productivity: evidence from GitHub Copilot",
+      "url": "https://arxiv.org/abs/2302.06590",
+      "relation": "Controlled single-task experiment; FW02 adds heterogeneity by skill, learning and customer outcomes",
+      "date": "2023-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "AI skill compression",
+      "description": "Generative AI raises productivity most for novice and low-skilled workers, narrowing performance gaps by diffusing top performers' tacit practices",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Skill-biased technical change",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used as the contrast case: earlier IT complemented high-skill workers, whereas this tool helps low-skill workers most"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Findings come from one firm, one tool and one occupation and may not generalise",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation only"
+    },
+    {
+      "id": "O2",
+      "text": "Non-random timing of AI access could bias the estimates",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Staggered rollout driven by training and licence bottlenecks; Sun-Abraham event study and other estimators give similar results"
+    },
+    {
+      "id": "O3",
+      "text": "Firm-level productivity gains may not translate into higher wages or employment",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Paper notes it cannot observe wages or aggregate effects; estimates 12% fewer hours needed if demand is inelastic"
+    },
+    {
+      "id": "O4",
+      "text": "Top performers lose incentive to generate the novel solutions that train the model",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised as an open incentive and compensation question"
+    },
+    {
+      "id": "O5",
+      "text": "Gains may reflect dependence rather than learning, so skills could decay without the tool",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Outage analysis shows gains persist when the AI is unavailable"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "medium run impacts within a single firm",
+      "where": "limitations"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Among the first field evidence on generative AI at work, adding skill heterogeneity, learning and customer outcomes beyond lab or single-task experiments.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Anchored mainly against the skill-biased technical change literature; few working precedents beyond that contrast.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Clear mechanism (diffusing top performers' practices) tested through adherence, outages and text convergence, though learning and adherence are not fully separated.",
+      "refs": [
+        "K1",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles identification and dependence objections, but external validity, wage pass-through and training-data incentives are left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard empirical economics prose: measured, hedged, heavy on specifications and tables."
+  },
+  "first_public": "2023-04",
+  "first_public_basis": "arXiv v1 (23 Apr 2023) / NBER w31161 April 2023"
+}

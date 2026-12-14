@@ -1,0 +1,158 @@
+{
+  "source_id": "FW07",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "use": "core fact the paper's warning rests on",
+      "ref": "CL-0464"
+    },
+    {
+      "id": "C2",
+      "use": "rules out the main alternative explanations",
+      "ref": "CL-0465"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Yale Budget Lab, Evaluating the impact of AI on the labor market",
+      "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+      "relation": "echoes",
+      "date": "2025-10"
+    },
+    {
+      "id": "P2",
+      "title": "Eloundou et al., GPTs are GPTs (exposure measure)",
+      "url": "",
+      "relation": "Supplies the exposure measure; this paper adds realised payroll outcomes by age",
+      "date": "2023-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0218"
+    },
+    {
+      "id": "K2",
+      "relation": "extends",
+      "ref": "K-0219"
+    },
+    {
+      "id": "K3",
+      "relation": "proposes",
+      "ref": "K-0222"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "Young workers as an early signal is a reasonable framing, not evidence",
+      "ref": "PR-0374"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "Earlier automation waves also showed occupation-specific hollowing",
+      "ref": "PR-0375"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Interest-rate exposure control barely moves the estimate",
+      "ref": "OB-0434"
+    },
+    {
+      "id": "O2",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Excluding computer occupations and tech firms leaves estimate unchanged",
+      "ref": "OB-0464"
+    },
+    {
+      "id": "O3",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Holds in teleworkable and non-teleworkable jobs",
+      "ref": "OB-0465"
+    },
+    {
+      "id": "O4",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Pre-trend test from 2018 offered, but survey data show a much smaller gap and education control halves effect",
+      "ref": "OB-0466"
+    },
+    {
+      "id": "O5",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limit; adopter/non-adopter comparison proposed but not done",
+      "ref": "OB-0467"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "We interpret these facts as early, descriptive indicators",
+      "where": "conclusion"
+    },
+    {
+      "id": "Q2",
+      "text": "The divergence instead reflects hiring",
+      "where": "fact 4"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "First high-frequency payroll evidence linking AI exposure to age-specific employment, with the automation/augmentation split; goes beyond exposure indices.",
+      "refs": [
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Anchors on earlier occupation-specific automation and an apt early-warning framing, but few explicit parallels.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Proposes why juniors are hit (codifiable knowledge) and a monitoring dashboard and causal designs, but the causal chain is untested.",
+      "refs": [
+        "Q1",
+        "Q2",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 4,
+      "reason": "Resolves the main macro, tech and remote-work alternatives; causation and survey-data discrepancy remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Plain academic prose, numbered facts, measured hedging; vivid title only."
+  },
+  "first_public": "2025-08",
+  "first_public_basis": "Stanford Digital Economy Lab working paper, first posted Aug 2025 (Aug 2026 revision is later)"
+}

@@ -1,0 +1,178 @@
+{
+  "source_id": "FW36",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The randomised National JTPA Study found no significant gains in employment, duration or earnings from training",
+      "kind": "empirical",
+      "use": "Key experimental evidence that US public retraining does not work",
+      "verdict": "overstated",
+      "note": "Adult women had significantly higher earnings at 18 and 30 months; adult men and youths did not, and GAO found no significant differences for any group by year five",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-HEHS-96-40/html/GAOREPORTS-HEHS-96-40.htm",
+          "title": "GAO/HEHS-96-40: JTPA long-term earnings and employment outcomes",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Trade Adjustment Assistance participants had lower employment than similar non-participants two years after layoff and were still slightly worse off four years later (Mathematica 2012)",
+      "kind": "empirical",
+      "use": "Second piece of evidence that targeted retraining for displaced workers underperforms",
+      "verdict": "fits",
+      "note": "Participants had lower employment for three years (indistinguishable by year four) and earned about $37,000 less over four years than the comparison group",
+      "sources": [
+        {
+          "url": "https://www.heritage.org/node/11709",
+          "title": "Heritage summary of the 2012 Mathematica/SPRA TAA evaluation",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.dol.gov/sites/dolgov/files/ETA/publications/ETAOP_2013_10_Participant_Impact_Report.pdf",
+          "title": "DOL ETAOP 2013-10 TAA participant impact report",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Card, Kluve & Weber, What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations (2018)",
+      "url": "https://academic.oup.com/jeea/article/16/3/894/4430618",
+      "relation": "Established synthesis that training effects are small short-run and larger long-run; FW36 applies a narrower US-only review to AI displacement",
+      "date": "2015-07"
+    },
+    {
+      "id": "P2",
+      "title": "Hyman, Can Displaced Labor Be Retrained? Evidence from Quasi-Random Assignment to Trade Adjustment Assistance (2018)",
+      "url": "",
+      "relation": "Finds positive long-run TAA earnings effects, contrary to the 2012 evaluation FW36 relies on",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0238",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0224",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0354",
+      "kind": "institution",
+      "apt": true,
+      "note": "The main US training system; apt as the institution AI displacement would rely on"
+    },
+    {
+      "id": "A2",
+      "name": "Trade Adjustment Assistance and the China Shock",
+      "kind": "case",
+      "apt": true,
+      "note": "Closest past case of policy response to concentrated displacement"
+    },
+    {
+      "id": "A3",
+      "name": "Job Training Partnership Act and National JTPA Study (1987-1992)",
+      "kind": "case",
+      "apt": true,
+      "note": "Randomised evidence on federal training; apt though mixed rather than null"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Retraining fails when there are too few good jobs to retrain into; the constraint is demand, not skills",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named as a reason for failure but no proposal addresses it"
+    },
+    {
+      "id": "O2",
+      "text": "Training effects are hard to measure because of selection, unmeasured traits and state variation",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Proposes RCT-style evaluations for programmes aimed at AI-displaced workers"
+    },
+    {
+      "id": "O3",
+      "text": "Sectoral, employer-linked training programmes show large earnings gains in RCTs, so the problem is programme design rather than retraining as such",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Mentions small employer co-designed trials but does not engage the sectoral RCT literature"
+    },
+    {
+      "id": "O4",
+      "text": "Quasi-experimental studies find positive long-run TAA earnings effects, contradicting the negative evaluation",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "How do I get a more secure, better paid job?",
+      "where": "Section on retraining goals"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A clear review of known US training evidence applied to AI; the four proposals are familiar from the active labour market literature.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Grounded in the history of US training institutions and the trade-displacement case, all apt parallels.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Four directions (forecasts, formats, evaluation, broader goals) without design, funding or delivery detail.",
+      "refs": [
+        "Q1",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the demand constraint but leaves it open, and misses the positive sectoral and long-run TAA evidence.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long explanatory Substack essay with history timeline, a hypothetical worker ('Tony'), and numbered proposals; measured tone."
+  },
+  "first_public": "2025-07-01",
+  "first_public_basis": "Substack post date"
+}

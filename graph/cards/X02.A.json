@@ -1,0 +1,399 @@
+{
+ "source_id": "X02",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Estonia's X-Road saves 2% of GDP a year (about EUR500 million), and its cost-benefit analysis showed efficiency gains alone repaid the investment within 3-5 years",
+   "kind": "statistic",
+   "use": "Headline evidence that DPI repays investment (Performance & Value; Justifying Public Investment)",
+   "verdict": "overstated",
+   "note": "Official estimates credit about 2% of GDP and 1,400 working years to Estonia's digital services as a whole, not to X-Road alone. EUR500m is not 2% of current GDP, and no source found for a 3-5 year payback",
+   "sources": [
+    {
+     "url": "https://www.belfercenter.org/publication/connected-digital-society-paving-ways-country-scale-digital-interoperability-estonia",
+     "title": "Belfer Center: Connected Digital Society (Estonia interoperability)",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://e-estonia.com/solutions/estonian-e-identity/id-card/",
+     "title": "e-Estonia: ID-card",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "US GPS cost about $12B to build and about $2B a year to run, and has produced $1.4T of economic benefit, about a 30x return",
+   "kind": "statistic",
+   "use": "Main traditional-to-digital investment precedent showing that platform value exceeds the business case",
+   "verdict": "overstated",
+   "note": "NIST/RTI estimate $1.4T cumulative private-sector benefit for 1984-2017 (2017 dollars). Set against build cost plus about three decades of operating cost, the multiple is roughly 15-20x, not 30x",
+   "sources": [
+    {
+     "url": "https://www.nist.gov/news-events/news/2019/10/economic-benefits-global-positioning-system-us-private-sector-study",
+     "title": "NIST: Economic benefits of GPS (RTI study)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Digital identity's economic benefit is estimated at 3-13% of GDP ($2.6T a year globally), and current digital identity implementations show 20x returns (Aadhaar: $1.5B invested, about $9B saved)",
+   "kind": "statistic",
+   "use": "Rests the claim that DPI is under-invested relative to its value",
+   "verdict": "overstated",
+   "note": "McKinsey's 3-13% is potential value by 2030 for seven countries assuming full coverage, explicitly not a forecast, and gives no $2.6T figure. The World Bank reports India's Aadhaar savings claim as about 9x cost, with undisclosed methods and unclear attribution. No source for 20x",
+   "sources": [
+    {
+     "url": "https://www.mckinsey.com/mgi/our-research/digital-identification-a-key-to-inclusive-growth",
+     "title": "McKinsey Global Institute: Digital identification, a key to inclusive growth",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://documents1.worldbank.org/curated/en/745871522848339938/text/Public-Sector-Savings-and-Revenue-from-Identification-Systems-Opportunities-and-Constraints.txt",
+     "title": "World Bank: Public Sector Savings and Revenue from Identification Systems",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Successful DPI keeps consumer use free and monetises commercial use: UPI is free to consumers but banking providers must pay, and Singpass charges commercial users",
+   "kind": "empirical",
+   "use": "Precedent for the Business Model and Monetisation recommendation (consumer free, commercial pays, staged monetisation)",
+   "verdict": "overstated",
+   "note": "At the time of writing UPI was zero-MDR for merchants and consumers; banks and fintechs absorbed costs with government incentives. Merchant fees came only in October 2026 for larger payments. The Singpass part was not checked",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits",
+     "title": "Al Jazeera: India to impose controversial fee for UPI instant payments",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "In California's 2000-01 electricity crisis wholesale prices spiked 500% and damage exceeded $40B because the market design had structural separation but no overall ecosystem governance",
+   "kind": "causal",
+   "use": "Main precedent for the ecosystem-level governance layer and the accountability-gap failure mode",
+   "verdict": "overstated",
+   "note": "Damage of $40-45B fits; prices rose about 800%. FERC and CAISO did oversee the market. Causes were flawed market rules (retail caps, ban on long-term contracts), supply shortfall and manipulation, not the absence of any ecosystem governance",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/2000%E2%80%932001_California_electricity_crisis",
+     "title": "2000-2001 California electricity crisis",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Mazzucato, Eaves, Vasconcellos (2024) DPI and Public Value",
+   "url": "https://discovery.ucl.ac.uk/10196645/7/Mazzucato_Digital_Public_Infrastructure_and_Public_Value.pdf",
+   "relation": "Public-value governance pillars and value measurement. X02 adds an explicit business-model and staged-monetisation dimension and Digital Integrators",
+   "source_ref": "J01",
+   "date": "2024-03"
+  },
+  {
+   "id": "P2",
+   "title": "Bauer et al. (2025) Unpacking DPI: TOE framework",
+   "url": "",
+   "relation": "Technological/organisational (PPP model)/environmental dimensions. X02's four dimensions overlap with them but put service model and business model first",
+   "source_ref": "J05",
+   "date": "2025"
+  },
+  {
+   "id": "P3",
+   "title": "Sankritik and Shetty (2025) hourglass model",
+   "url": "",
+   "relation": "Thin public core with competing private services above it, which is the same idea as X02's DPI/Digital Integrator split",
+   "source_ref": "J06",
+   "date": "2025"
+  },
+  {
+   "id": "P4",
+   "title": "Moore (1995) Creating Public Value",
+   "url": "",
+   "relation": "Strategic triangle (outcomes, legitimacy, capability), which X02 adopts for its Performance & Value dimension",
+   "date": "1995"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0005",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0009",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0023",
+   "relation": "describes"
+  },
+  {
+   "id": "K5",
+   "name": "Four-dimension DPI framework (service model, performance and value, governance, business model)",
+   "description": "Designs DPI across four interdependent dimensions at once, with Digital Integrators (commercial entities building consumer services on DPI) placed inside the governance and value frameworks, and governance at both ecosystem and entity level",
+   "relation": "proposes"
+  },
+  {
+   "id": "K6",
+   "name": "Staged DPI operator model (cost-based to revenue-share)",
+   "description": "Government owns and governs DPI early, with private operators paid on a cost basis; as adoption matures, consumer use stays free, commercial use is monetised and operators move to revenue-sharing",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Electricity unbundling into generation, transmission, distribution and retail",
+   "kind": "institution",
+   "apt": true,
+   "note": "The central analogy for separating infrastructure from commercial use"
+  },
+  {
+   "id": "A2",
+   "name": "California electricity crisis (2000-01)",
+   "kind": "case",
+   "apt": true,
+   "note": "Relevant to governing a separated market, but the lesson drawn is stretched (C5)"
+  },
+  {
+   "id": "A3",
+   "name": "Australia NBN switch from fibre to mixed copper (2013)",
+   "kind": "case",
+   "apt": true,
+   "note": "Political interference in a public DPI build"
+  },
+  {
+   "id": "A4",
+   "name": "Swedish and Dutch municipal open-access fibre",
+   "kind": "institution",
+   "apt": true,
+   "note": "Public network with competing ISPs, as in the DPI/Integrator split"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "NPCI non-profit operator with 400+ competing apps; the monetisation description is overstated (C4)"
+  },
+  {
+   "id": "A6",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Central-bank operation with neutrality rules"
+  },
+  {
+   "id": "A7",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Access logging as a safeguard against state overreach"
+  },
+  {
+   "id": "A8",
+   "ref": "PR-0034",
+   "apt": true,
+   "note": "Government-operated identity with universal in-person support"
+  },
+  {
+   "id": "A9",
+   "name": "ICANN multi-stakeholder governance",
+   "kind": "institution",
+   "apt": true,
+   "note": "Cross-border infrastructure governed without state control"
+  },
+  {
+   "id": "A10",
+   "name": "Vancouver taxi regulation and Uber",
+   "kind": "case",
+   "apt": true,
+   "note": "Regulatory capture by incumbents"
+  },
+  {
+   "id": "A11",
+   "name": "US GPS public provision",
+   "kind": "case",
+   "apt": true,
+   "note": "Platform value beyond the original business case; the return multiple is overstated (C2)"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A private operator's profit motive will push DPI away from public purpose",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cost-based contracts while DPI is young and public ownership of governance, with a staged move to revenue-sharing once value is understood"
+  },
+  {
+   "id": "O2",
+   "text": "Separated components leave nobody accountable for the whole ecosystem, so entities blame each other or exploit loopholes",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Two-level governance (ecosystem and entity) with legal authority over Digital Integrators and intent-based rules"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cites Estonia's access logs and penalties, but its own proposal to collect end-consumer identities from Integrators enlarges the risk and gets no specific safeguard"
+  },
+  {
+   "id": "O4",
+   "text": "Political interference and changes of government derail long DPI builds (e.g. NBN)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says DPI 'needs to be apolitical' with committed funding, which is a wish with no mechanism"
+  },
+  {
+   "id": "O5",
+   "text": "Governments with high debt cannot fund DPI up front",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes that 'the path forward is unclear'"
+  },
+  {
+   "id": "O6",
+   "text": "A monopoly DPI priced without regard to cost can extract rents from commercial users",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes that users may bypass a DPI priced too high, but sets no price-control rule"
+  },
+  {
+   "id": "O7",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Treats estimated and claimed value figures as established returns"
+  },
+  {
+   "id": "O8",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Presents Aadhaar only as inclusion"
+  },
+  {
+   "id": "O9",
+   "text": "The independent oversight body that mixes private-sector leaders into governance is itself open to the regulatory capture the post warns about",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The Framework is not prescriptive, it doesn't mandate specific solutions.",
+   "where": "The DPI Framework"
+  },
+  {
+   "id": "Q2",
+   "text": "The path forward is unclear",
+   "where": "Business Model: Funding Models"
+  },
+  {
+   "id": "Q3",
+   "text": "The DPI needs to be apolitical",
+   "where": "Business Model: Evolution and Adaptation"
+  },
+  {
+   "id": "Q4",
+   "text": "Pilot and Learn: Test integrated design at small scale before full deployment",
+   "where": "The Path Forward"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Every value figure in the investment case is taken at or above the top of its source and presented as a realised return. The World Bank's caveats on Aadhaar savings and the documented Aadhaar exclusion are not mentioned, nor is the thin causal evidence",
+   "refs": [
+    "C1",
+    "C2",
+    "C3",
+    "O7",
+    "O8"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The four dimensions overlap the public-value, TOE and hourglass frameworks already in the graph. The added Digital Integrator role inside governance and the staged cost-to-revenue-share operator model are a fresh synthesis, not a new institution",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K5",
+    "K6"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Rich, mostly apt precedents across electricity, fibre, payments, identity and internet governance. Two key precedents are drawn with stretched lessons (California's governance gap, UPI monetisation)",
+   "refs": [
+    "A1",
+    "A2",
+    "A4",
+    "A5",
+    "A9",
+    "C4",
+    "C5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Structured dimensions, a service-model template, two-level governance and a five-step roadmap with a pilot. It sets no rules for when to switch funding stages, how to price or which metrics to use, and it gives no worked application (deferred to later posts)",
+   "refs": [
+    "Q1",
+    "Q4",
+    "K5",
+    "K6"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Names many failure modes and resolves two with mechanisms (profit motive, accountability gaps). Political interference, fiscal limits, state overreach and monopoly pricing stay open, and the exclusion and causal-evidence objections are not raised",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O7",
+    "O8",
+    "Q2",
+    "Q3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long, even sections each ending in a key takeaway; frequent first-person advocacy ('I advocate'); repeated summary passages; Australian/British spelling mixed with American; little rhetorical drama"
+ },
+ "first_public": "2025",
+ "first_public_basis": "Substack post, year from candidates file (post page not reachable)"
+}

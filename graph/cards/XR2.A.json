@@ -1,0 +1,349 @@
+{
+ "source_id": "XR2",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Estonia's government estimates that digital signatures alone save about 2% of GDP a year and that X-Road saves over 1,300 years of working time annually, so efficiency gains alone justify its digital state",
+   "kind": "statistic",
+   "use": "Main evidence that DPI returns exceed traditional ROI and that efficiency gains alone can justify investment (Performance & Value)",
+   "verdict": "overstated",
+   "note": "Both figures are official claims (e-Estonia: 1,345 years; President Kaljulaid: signatures 'up to 2%'), but sources attribute the 2% variously to signatures or to all e-government, give no method, and the post's summary still credits X-Road with the 2%",
+   "sources": [
+    {
+     "url": "https://e-estonia.com/service/interoperability-services/",
+     "title": "e-Estonia: X-Road interoperability services",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.weforum.org/stories/2019/02/estonia-is-running-its-country-like-a-tech-company/",
+     "title": "WEF (Kaljulaid): Estonia is running its country like a tech company",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://discovery.ucl.ac.uk/10195776/1/Kattel_iipp-wp-2018-09_estonias_digital_transformation.pdf",
+     "title": "Kattel & Mergel (UCL IIPP 2018): Estonia's digital transformation",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "India invested about $1.5B in Aadhaar and its founding chair claimed about $9B in savings, but savings claims are contested: the World Bank's $11B a year estimate rested on a mis-cited source",
+   "kind": "statistic",
+   "use": "Evidence for the investment case for digital identity, offered with its own caveat",
+   "verdict": "fits",
+   "note": "Nilekani claimed $9B saved (2017); Scroll documents that the World Bank footnote cited a CGAP study that only gave $11B as total cash-transfer spending; the $1.5B cost figure was not checked separately",
+   "sources": [
+    {
+     "url": "https://www.biometricupdate.com/201710/uidai-chairman-says-aadhaar-helped-government-save-9b",
+     "title": "Biometric Update: Aadhaar helped government save $9B, says Nilekani",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://scroll.in/article/908903/why-indian-ministers-shouldnt-cite-world-bank-to-brag-about-11-billion-savings-from-aadhaar",
+     "title": "Scroll: Why Indian ministers shouldn't cite World Bank on $11B Aadhaar savings",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "A study for NIST estimated that GPS generated $1.4 trillion in benefits for the US private sector between 1984 and 2017, many times the cost of building and running it",
+   "kind": "statistic",
+   "use": "Anchors the claim that public digital foundations return far more than their cost and enable unforeseen innovation",
+   "verdict": "fits",
+   "note": "NIST/RTI report about $1.4T (2017$) over 1984-2017, measured against alternative technologies rather than no GPS; system cost is a small fraction of that",
+   "sources": [
+    {
+     "url": "https://www.nist.gov/news-events/news/2019/10/economic-benefits-global-positioning-system-us-private-sector-study",
+     "title": "NIST: Economic benefits of GPS for the US private sector",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0029",
+   "use": "Core of the monetisation model (consumer use free, commercial use paid) that the Business Model dimension recommends; reused check"
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0030",
+   "use": "California crisis is the main evidence for ecosystem-level governance and the accountability-gap failure mode; reused check"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Digital Public Infrastructure: a framework for conceptualisation and measurement (Eaves & Rao 2025)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10210968/1/Eaves_dpi_conceptualisation_and_measurement.pdf",
+   "relation": "J02 gives an attribute-based framework (functions, technology, public-interest values, adoption context) with no financing or business-model dimension; XR2 adds business model and service model and stresses designing them together",
+   "source_ref": "J02",
+   "date": "2025"
+  },
+  {
+   "id": "P2",
+   "title": "The DPI Approach: A Playbook (UNDP and India G20 Presidency 2023)",
+   "url": "",
+   "relation": "DX37's pillars (technology, governance, ecosystem) and plays cover much of XR2's governance and sustaining ground; XR2 differs in making the Digital Integrator and the staged business model explicit",
+   "source_ref": "DX37",
+   "date": "2023"
+  },
+  {
+   "id": "P3",
+   "title": "Exploring the Different Financing Models for DPI (Eaves & Kedia, ADBI 2024)",
+   "url": "",
+   "relation": "Earlier typology of DPI financing models; XR2's funding section overlaps and adds a staged cost-basis-to-revenue-share path",
+   "source_ref": "DX38",
+   "date": "2024"
+  },
+  {
+   "id": "P4",
+   "title": "Creating Public Value (Moore 1995)",
+   "url": "",
+   "relation": "XR2 adopts Moore's outcomes, legitimacy and capability triangle for its Performance & Value dimension",
+   "date": "1995"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0032",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0033",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0005",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0011",
+   "relation": "describes"
+  },
+  {
+   "id": "K5",
+   "name": "Central-bank-style insulation of DPI from political change",
+   "description": "Making DPI 'apolitical' through a statutory mandate and independent board, multi-year ring-fenced cross-party funding, conflict-of-interest rules for private overseers, cost-tied price review for commercial users of the monopoly core, and purpose limits with audit on data collected from integrators",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0052",
+   "apt": true,
+   "note": "Electricity unbundling as the template for separating DPI from Digital Integrators"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0053",
+   "apt": true,
+   "note": "Fair as an accountability-gap warning, though the causal account (CL-0163) is stretched"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "NPCI as a non-profit hybrid operator with neutral access for 400+ apps"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Central-bank operation with neutrality rules and evidence-led feature growth"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Multi-interface access to one exchange layer and citizen access logs"
+  },
+  {
+   "id": "A6",
+   "ref": "PR-0034",
+   "apt": true,
+   "note": "Government-operated identity with free citizen use and paid commercial use"
+  },
+  {
+   "id": "A7",
+   "ref": "PR-0056",
+   "apt": true,
+   "note": "Multi-stakeholder governance of cross-border infrastructure"
+  },
+  {
+   "id": "A8",
+   "ref": "PR-0057",
+   "apt": true,
+   "note": "Regulatory capture by incumbents"
+  },
+  {
+   "id": "A9",
+   "ref": "PR-0054",
+   "apt": true,
+   "note": "Political interference changing a long infrastructure build"
+  },
+  {
+   "id": "A10",
+   "ref": "PR-0055",
+   "apt": true,
+   "note": "Public open-access fibre with competing ISPs as a DPI/integrator split"
+  },
+  {
+   "id": "A11",
+   "ref": "PR-0058",
+   "apt": true,
+   "note": "Public provision whose benefits far exceeded cost"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0060",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "'Making it stick' proposes a statutory mandate, independent board and multi-year ring-fenced funding agreed across parties, as with central banks"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0063",
+   "resolved": true,
+   "raised_by_paper": false,
+   "how": "Adds conflict-of-interest rules for private-sector members of oversight bodies"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0059",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Free consumer access funded by public money early and by charges on commercial users later, shown in the digital library worked example"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0062",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Adds cost-tied price review, but the monetisation section still argues the monopoly can price free of any link to cost; the tension is left unreconciled"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Lists purpose limits, aggregation and audit, yet also proposes collecting the identity of ultimate consumers from Digital Integrators, which widens the surveillance surface"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0061",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes debt near 95% of GDP and says the path forward is unclear"
+  },
+  {
+   "id": "O7",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Adds counter-evidence (Jharkhand, NBN overrun, contested Aadhaar savings) but still asserts benefits well beyond ROI"
+  },
+  {
+   "id": "O8",
+   "text": "The integration claim is unfalsified: success cases (Estonia, India, Brazil, Singapore) are chosen on the outcome, and no failed DPI is shown to have neglected a dimension, so the framework's central insight is untested",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the strongest objection missed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "these four dimensions are deeply interdependent",
+   "where": "Integration"
+  },
+  {
+   "id": "Q2",
+   "text": "Being apolitical needs mechanisms, not just intent",
+   "where": "Business Model, Evolution and Adaptation"
+  },
+  {
+   "id": "Q3",
+   "text": "All succeeded by addressing all four Framework dimensions coherently",
+   "where": "Conclusion, From Theory to Practice"
+  },
+  {
+   "id": "Q4",
+   "text": "without getting too stuck in a direct link to cost",
+   "where": "Monetisation Strategies"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The four dimensions synthesise public-value, governance and financing work already in the graph (J02, DX37, DX38, Moore). The Digital Integrator role, the staged cost-basis-to-revenue-share operator model and the insulation package are useful additions, but no new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1",
+    "K2",
+    "K5"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Rich, mostly apt parallels from electricity, payments, identity, fibre, ICANN and taxi regulation, each tied to a specific design lesson. The California reading is stretched but still a fair warning.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A6",
+    "A10"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Mostly structured questions, with a five-step process, a staged operator model, insulation mechanisms and one worked example (digital library). Integration is asserted, not shown, and no test of the framework is proposed.",
+   "refs": [
+    "K2",
+    "K5",
+    "Q1",
+    "O8"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "The revision answers political interference, oversight capture and the access-versus-funding tension. Debt, pricing of the monopoly core, surveillance via integrator data, and the untested integration claim remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O8"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long, earnest framework essay with a repeated executive-summary layer, core-question lists, emoji takeaways and paired-dimension bullets; first-person advocacy ('I advocate'), Australian/British spelling mixed with US forms, some typos (ISO90001, Aadahaar), and template-like summary sections sitting beside looser personal asides."
+ },
+ "first_public": "2026-12",
+ "first_public_basis": "revised Substack post, dated 2026-12 per audit brief"
+}

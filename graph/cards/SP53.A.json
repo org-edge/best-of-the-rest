@@ -1,0 +1,118 @@
+{
+  "source_id": "SP53",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2022-05-08",
+  "first_public_basis": "post date in title (\"product update - 5/8/2022\")",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Fetching paper metadata from Crossref by DOI significantly improved ResearchHub's ability to ingest papers",
+      "kind": "empirical",
+      "use": "Only performance claim in the update; no figures given",
+      "verdict": "unverifiable",
+      "note": "Internal product claim with no data; no outside source can confirm or refute it."
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "TrueReview: A Platform for Post-Publication Peer Review (de Alfaro and Faella 2016)",
+      "url": "https://arxiv.org/pdf/1608.07878",
+      "relation": "Earlier design for scored post-publication review with incentives for reviewers; ResearchHub's v1 rating is simpler",
+      "date": "2016-08"
+    },
+    {
+      "id": "P2",
+      "title": "PubMed Commons (NCBI, discontinued 2018)",
+      "url": "https://ncbiinsights.ncbi.nlm.nih.gov/2018/02/01/pubmed-commons-to-be-discontinued/",
+      "relation": "Prior open post-publication commenting system closed for low participation; not mentioned",
+      "date": "2013-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Post-publication peer review",
+      "description": "Open review of papers after publication, by ratings or public comments, in place of or alongside pre-publication gatekeeping",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "relation": "describes",
+      "ref": "K-0292"
+    }
+  ],
+  "precedents": [],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Promises a moderation portal and to fight gamers; not yet built or described",
+      "ref": "OB-0620"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "",
+      "ref": "OB-0626"
+    },
+    {
+      "id": "O3",
+      "text": "Open post-publication review has historically drawn too little participation to matter",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "accelerating the pace of scientific research",
+      "where": "mission line"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Scored post-publication review restates earlier platforms such as TrueReview and PubMed Commons with no new design.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "No precedents cited; the failure of earlier commenting systems is ignored.",
+      "refs": [
+        "P2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A concrete feature (score plus comment) exists, but how ratings are weighted, who may rate or how rewards work is not described.",
+      "refs": [
+        "K1",
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Gaming is acknowledged only as an intention to fight it; rater quality and participation are not addressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Company changelog: bullet lists, casual tone ('a ton of updates'), screenshots; no argument as such."
+  }
+}

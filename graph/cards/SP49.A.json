@@ -1,0 +1,213 @@
+{
+  "source_id": "SP49",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2019",
+  "first_public_basis": "candidates year (Medium post; no finer date found in one search)",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0613",
+      "use": "Unspecified criteria make review outcomes inconsistent and unpredictable"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0612",
+      "use": "Formal pre-publication review is a recent (20th-century) practice, so replacing it is not radical"
+    },
+    {
+      "id": "C3",
+      "text": "A nominal fee of about US$1 per paper could fund a nonprofit open review and publishing platform",
+      "kind": "statistic",
+      "use": "Answers the funding objection and makes publishers unnecessary",
+      "verdict": "contradicted",
+      "note": "arXiv, which hosts papers without any review tooling, spent $6.7m in FY25 on roughly 250,000+ submissions a year (about $25 each; under $7 even in 2010); large post-publication review platforms cost up to about $200 per article. $1 is far below any observed cost.",
+      "sources": [
+        {
+          "url": "https://info.arxiv.org/about/reports/FY26_Budget_Public.pdf",
+          "title": "arXiv FY26 public budget (FY25 expenses $6.7m)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2025"
+        },
+        {
+          "url": "https://blog.arxiv.org/2024/11/04/arxiv-sets-new-record-for-monthly-submissions-again",
+          "title": "arXiv blog: record 24,226 submissions in October 2024",
+          "stance": "context",
+          "read": true,
+          "date": "2024-11-04"
+        },
+        {
+          "url": "https://info.arxiv.org/about/reports/whitepaper.html",
+          "title": "arXiv sustainability white paper (2010): effective cost under $7 per submission",
+          "stance": "context",
+          "read": true,
+          "date": "2010-01"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276192",
+          "title": "Grossmann & Brembs (2021) Current market rates for scholarly publishing services",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2021-07"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "F1000Research (2013) publish-then-review model with indexing after approved open reviews",
+      "url": "",
+      "relation": "Already publishes first and confers 'peer reviewed' status after approvals; SP49 adds reviewer karma, metareview, author anonymity until badge and revocable badges",
+      "source_ref": "",
+      "date": "2013"
+    },
+    {
+      "id": "P2",
+      "title": "Kriegeskorte (2012) Open evaluation: a vision for entirely transparent post-publication peer review and rating for science, Frontiers in Computational Neuroscience",
+      "url": "",
+      "relation": "Earlier vision of open post-publication evaluation with multiple rating criteria; SP49 is a concrete platform design along these lines",
+      "source_ref": "",
+      "date": "2012"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0289",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0298",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Revocable peer-review badge with reviewer karma",
+      "description": "Papers are published at once, earn a 'peer reviewed' badge after enough metareviewed reviews against chosen criteria, and can lose it later; reviewing earns karma that authors spend to request reviews",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0472",
+      "kind": "institution",
+      "apt": true,
+      "note": "Model for immediate open sharing"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0471",
+      "kind": "institution",
+      "apt": true,
+      "note": "Pre-registration via Center for Open Science as a feature the platform would support"
+    },
+    {
+      "id": "A3",
+      "name": "Music industry shift to digital distribution and rights migration",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used only for migrating older IP; loose but reasonable"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says tenure would use new signals (review counts, endorsements) but gives no transition path"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0620",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Fake accounts and reviews acknowledged; expects detection methods to emerge"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0632",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "US$1 fee asserted without costing"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0623",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Karma economy assumes enough reviewing supply; not addressed"
+    },
+    {
+      "id": "O5",
+      "text": "Newcomers without networks or karma cannot attract reviewers to their work",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Newcomers earn karma by reviewing others' work; advisors and collaborators help"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0625",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Metareviewers screen reviews for constructiveness before they are public"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a badge can be revoked",
+      "where": "step 9 of the proposed system"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Publish-then-review with badges exists (F1000Research) and open evaluation was envisioned earlier; the karma economy, metareview and revocable badge are a new combination.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable anchors in arXiv and pre-registration, but no examination of working publish-then-review venues.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A step-by-step design ties submission, reviewer matching, criteria, metareview, revision and badge revocation together; buildable as a pilot though funding is unproven.",
+      "refs": [
+        "K3",
+        "Q1",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Handles newcomers and harsh reviews, but gaming, reviewer supply, funding and career signals remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Personal essay, long walkthrough of a hypothetical manuscript, conversational, candid about feasibility."
+  }
+}

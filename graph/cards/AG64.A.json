@@ -1,0 +1,128 @@
+{
+  "source_id": "AG64",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0287",
+      "use": "premise for why a public counterweight is needed"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0288",
+      "use": "the mechanism by which a public option changes corporate AI"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "On the Need for an AI Public Option (Schneier and Sanders, Foreign Policy, June 2023)",
+      "url": "https://www.schneier.com/?p=67450",
+      "relation": "Same authors' earlier, fuller statement of the AI public option; this essay is a short restatement",
+      "date": "2023-06"
+    },
+    {
+      "id": "P2",
+      "title": "2024 Public AI White Paper (Public AI Network / Public Knowledge)",
+      "url": "https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf",
+      "relation": "echoes",
+      "date": "2024-08-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0123",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0217",
+      "apt": true,
+      "note": "A public provider coexisting with private competitors is the right shape for the claim, though postal services are a mature, low-tech market",
+      "kind": "analogy"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0218",
+      "apt": false,
+      "note": "Roads do not compete with private suppliers, so they do not support the price- and quality-setting mechanism claimed",
+      "kind": "analogy"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0261",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0262",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised; assumes democratic oversight solves this"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0264",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "tends to reflect the interests of tech billionaires and corporations",
+      "where": "opening"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A compressed restatement of the authors' own 2023 Foreign Policy proposal for an AI public option; nothing new is added.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Two loose infrastructure analogies; the postal service fits the shape of a public option, but roads do not support the price-setting mechanism and no tech-sector precedent is offered.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "A goal and a funding source; no design for who builds, governs or finances the models, or how they would reach parity.",
+      "refs": [
+        "C2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "No objection is raised; capacity, capture and dependence objections are all left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short op-ed register; brisk declarative sentences, one punchy closing line, few hedges, no evidence trail."
+  },
+  "first_public": "2024-03-14",
+  "first_public_basis": "essay date on Schneier on Security (New America roundtable)"
+}

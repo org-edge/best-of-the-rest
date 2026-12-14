@@ -1,0 +1,192 @@
+{
+ "source_id": "DX19",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-12",
+ "first_public_basis": "Linked as published by Schneier on Security on 2017-12-18; cyber.ee page shows a later 2021-07-07 republication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The ROCA flaw in Infineon-generated RSA keys made a 2048-bit Estonian ID-card key factorable in about 140 CPU-years, roughly USD 1,000 of electricity, with later attacks 5-25% faster",
+   "kind": "statistic",
+   "use": "establishes that the threat was practical, which justified abandoning RSA on 750,000 cards",
+   "verdict": "fits",
+   "note": "Researchers give 140.8 CPU-years (USD 20-40k on rented cloud); Bernstein and Lange confirm 5-25% faster attacks and argue owned or specialised hardware cuts cost by over 10x each, so a low-thousands figure is plausible",
+   "sources": [
+    {
+     "url": "https://crocs.fi.muni.cz/public/papers/rsa_ccs17",
+     "title": "CRoCS: ROCA vulnerable RSA generation (CVE-2017-15361)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://blog.cr.yp.to/20171105-infineon.html",
+     "title": "Bernstein and Lange: Reconstructing ROCA",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0032",
+   "use": "the remote update to ECC instead of a year-long physical card replacement, with certificate suspension keeping authentication safe"
+  },
+  {
+   "id": "C3",
+   "text": "Dependence on a single digital identity platform was the core continuity risk, so alternatives to the ID card and greater remote and physical replacement capacity are needed",
+   "kind": "causal",
+   "use": "the main lesson drawn for other eID systems",
+   "verdict": "fits",
+   "note": "Estonia's RIA lists continuity planning and electronic alternatives for the card's roughly 5,000 services; mobile-ID users rose by 26,000 during the crisis while only about 330,000 of 760,000 cards had been updated weeks in",
+   "sources": [
+    {
+     "url": "https://ria.ee/en/news/estonia-offers-recommendations-light-eid-vulnerability",
+     "title": "RIA: Estonia offers recommendations in the light of eID vulnerability",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://ria.ee/en/news/estonia-resolves-its-id-card-crisis",
+     "title": "RIA: Estonia resolves its ID-card crisis",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Nemec et al. (2017) The Return of Coppersmith's Attack (ROCA), ACM CCS",
+   "url": "https://crocs.fi.muni.cz/public/papers/rsa_ccs17",
+   "relation": "discovered and costed the flaw; DX19 describes the national remediation",
+   "date": "2017-10"
+  },
+  {
+   "id": "P2",
+   "title": "RIA (2018) Estonia offers recommendations in the light of eID vulnerability",
+   "url": "https://ria.ee/en/news/estonia-offers-recommendations-light-eid-vulnerability",
+   "relation": "echoes",
+   "date": "2018-05-14"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0039",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0022",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Cryptographic-primitive replacement planning for national eID",
+   "description": "Design and contract national eID so the signature algorithm can be swapped on issued cards in the field (e.g. RSA to ECC), with time-stamping to preserve validity of past signatures",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Estonia ROCA ID-card crisis and remote ECC migration (2017-18)",
+   "kind": "case",
+   "apt": true,
+   "note": "the case described"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0024",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "certificate suspension, remote re-keying and alternative eID means kept services running"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0069",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "the chip's second crypto library (ECC) allowed a field switch without new hardware"
+  },
+  {
+   "id": "O3",
+   "text": "Remote update infrastructure cannot cope with a mass simultaneous re-keying",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "admits distribution was the weak point; recommends more capacity without saying how"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0066",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "vendor supply-chain and notification failures (Infineon told months earlier) are not discussed"
+  },
+  {
+   "id": "O5",
+   "text": "Authorities understated attack costs and the risk to i-voting while vulnerable keys were live",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "cites Bernstein's faster attack but not the critique of official risk statements"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We had to abandon using RSA altogether.",
+   "where": "Response"
+  },
+  {
+   "id": "Q2",
+   "text": "The main weak point actually lay in the distribution",
+   "where": "Remote updates"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The first public account (Dec 2017) to turn the ROCA flaw into lessons for national eID: plan to replace cryptographic primitives across a live card base. That applies established crypto-agility practice to a new setting; Estonia's official recommendations (May 2018) echo it.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Grounded in the real Estonian case with technical detail, but no comparison with how other affected eID states (Slovakia, Spain) handled ROCA.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Explains the working remediation path (ECC switch, remote update, time-stamping) clearly, but the forward recommendations are brief and unspecified.",
+   "refs": [
+    "K3",
+    "Q1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Shows how single-point and vendor-bug risks were contained, but leaves update capacity open and omits supply-chain notification failures and the risk-communication critique.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short vendor engineering blog, first-person plural, plain technical prose, no hype."
+ }
+}

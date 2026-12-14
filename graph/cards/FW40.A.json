@@ -1,0 +1,233 @@
+{
+  "source_id": "FW40",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Farming fell from around a third of US employment in the early 20th century to about 2% by 2017 while output rose, with workers reallocated to other industries",
+      "kind": "statistic",
+      "use": "Lead historical precedent that productivity shocks reallocate rather than destroy work",
+      "verdict": "fits",
+      "note": "Agriculture was 40.2% of employment in 1900, 25.9% in 1920 and 1.6% in 2017",
+      "sources": [
+        {
+          "url": "https://www.epi.org/chart/afl-cio-fow-17-figure-h-agriculture-employment-as-a-share-of-total-employment-1800-2017/",
+          "title": "EPI chart: agriculture employment as a share of total employment, 1800-2017",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Firm surveys and labour-market data so far show little net employment effect from AI: over 90% of firms report no impact over three years, AI-related headcount cuts are rare, and the occupational mix is stable",
+      "kind": "empirical",
+      "use": "Main evidence that the job apocalypse is not visible in the data",
+      "verdict": "fits",
+      "note": "Atlanta Fed WP 2026-3 abstract: more than 80% of firms report no impact on employment or productivity; Census CES-WP-26-25: decreases in only 2% of firms; Yale Budget Lab: stability not disruption. Firms do expect -0.7% employment ahead",
+      "sources": [
+        {
+          "url": "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai",
+          "title": "Atlanta Fed WP 2026-3 Firm data on AI",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
+          "title": "Census CES-WP-26-25 The Microstructure of AI Diffusion",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+          "title": "Yale Budget Lab: Evaluating the impact of AI on the labor market",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Weaker hiring of young workers in AI-exposed occupations is largely explained by cyclical hiring and an ageing workforce rather than AI",
+      "kind": "causal",
+      "use": "Neutralises the strongest current evidence for AI displacement",
+      "verdict": "overstated",
+      "note": "Brynjolfsson et al. (Aug 2026 update) find early-career employment in exposed jobs 19% below trend, robust to interest-rate exposure and excluding tech, though shrinking with education controls and described as non-causal; first version Aug 2025 and the lab's Feb 2026 interest-rate update predate the post, so already overstated",
+      "sources": [
+        {
+          "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+          "title": "Brynjolfsson, Chandar, Chen: Canaries in the Coal Mine?",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2026-08"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0447",
+      "use": "Goldman Sachs and earnings-call ratios cited to show augmentation outweighs substitution"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Autor, Chin, Salomons, Seegmiller (2024) New Frontiers: The Origins and Content of New Work, 1940-2018",
+      "url": "https://nber.org/papers/w30389",
+      "relation": "Academic basis for 'most jobs are new'; the post applies the reallocation argument to AI with recent data",
+      "date": "2022-08"
+    },
+    {
+      "id": "P2",
+      "title": "Lump-of-labour fallacy rebuttals to technological unemployment (e.g. Autor 2015, Why Are There Still So Many Jobs?)",
+      "url": "",
+      "relation": "The post restates this standard argument with 2025-26 AI data",
+      "date": "2015-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0230",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0222",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "name": "Lump-of-labour fallacy",
+      "description": "The mistaken view that there is a fixed amount of work, so productivity gains must destroy jobs",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "US agricultural mechanisation and labour reallocation (1900-2017)",
+      "kind": "case",
+      "apt": true,
+      "note": "Apt for reallocation, though AI targets cognitive tasks broadly"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0364",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Electrification diffusion lag and Perez revolutions"
+    },
+    {
+      "id": "A3",
+      "name": "Travel agents and bookkeepers after the internet and spreadsheets",
+      "kind": "case",
+      "apt": true,
+      "note": "Occupation shrinks, adjacent work grows, wages hold"
+    },
+    {
+      "id": "A4",
+      "name": "Keynes's 15-hour workweek prediction",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used to show leisure forecasts failed"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI is already causing measurable mass job losses",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Firm surveys, Census microdata and Yale Budget Lab show little net effect so far"
+    },
+    {
+      "id": "O2",
+      "text": "AI substitutes for general cognition, so unlike past technologies there may be no new tasks left for humans",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts cognition demand has no ceiling and names frontiers, without evidence"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0438",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Attributed mostly to cycle and ageing, against contrary evidence"
+    },
+    {
+      "id": "O4",
+      "text": "Early-adoption data cannot rule out later displacement as diffusion and capabilities grow",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed, despite the post's own electrification diffusion-lag precedent"
+    },
+    {
+      "id": "O5",
+      "text": "AI gains concentrated among capital owners will not spread enough demand to re-employ displaced workers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says the rich will spend on services; no evidence"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "the weight of the data does not support the doomer claim.",
+      "where": "Data section"
+    },
+    {
+      "id": "Q2",
+      "text": "AI is not the end of work. It is the beginning of abundant intelligence.",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the lump-of-labour rebuttal and Autor's new-work findings with fresh 2026 data.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt historical precedents and recent firm and occupation cases.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Explains the demand-expansion channel, but offers no mechanism for the transition beyond a call for retraining.",
+      "refs": [
+        "Q2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the 'it is already happening' objection with data, but the 'AI is different' and diffusion-lag objections stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "VC newsletter essay, chart-heavy, combative headings, punchlines and 'not X but Y' turns; confident tone."
+  },
+  "first_public": "2026-05-06",
+  "first_public_basis": "Substack post date (a16z news)"
+}

@@ -1,0 +1,189 @@
+{
+ "source_id": "AG10",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The UK ranks third in the world for AI, behind the US and China, on the Global AI Index",
+   "kind": "statistic",
+   "use": "Frames the UK's position to protect, motivating a light-touch approach",
+   "verdict": "fits",
+   "note": "UK held third from 2019 until the August 2023 edition, after this March 2023 paper, when Singapore overtook it",
+   "sources": [
+    {
+     "url": "https://www.government-transformation.com/en/citizen-experience/uk-ranks-fourth-in-global-ai-index",
+     "title": "UK ranks fourth in Global AI index (2023)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The UK AI sector contributes about GBP 3.7bn GVA, with about GBP 10.6bn revenue and over 50,000 AI workers",
+   "kind": "statistic",
+   "use": "Economic stakes behind the pro-innovation framing",
+   "verdict": "fits",
+   "note": "Matches DSIT's AI Sector Study 2022",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2022/artificial-intelligence-sector-study-2022-ministerial-foreword-and-executive-summary",
+     "title": "DSIT AI Sector Study 2022",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Existing sector regulators, applying five non-statutory principles within their remits, can address AI risks without new legislation or a central AI regulator",
+   "kind": "causal",
+   "use": "The core design premise of the framework",
+   "verdict": "overstated",
+   "note": "Large areas (employment, public services, unregulated retail) have no regulator to apply the principles, and regulators get no new powers or funding; the paper itself concedes gaps",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2023/07/17/ada-lovelace-institute-report-on-uk-regulating-ai",
+     "title": "TechCrunch on Ada Lovelace Institute, Regulating AI in the UK",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Establishing a pro-innovation approach to regulating AI (UK policy paper, July 2022)",
+   "url": "https://www.gov.uk/government/publications/establishing-a-pro-innovation-approach-to-regulating-ai",
+   "relation": "Set out the context-based, regulator-led approach; the white paper adds the five principles, central functions and a sandbox plan",
+   "date": "2022-07-18"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Context-based, regulator-led AI regulation",
+   "description": "Regulate AI outcomes in context through existing sector regulators applying cross-cutting principles, rather than regulating the technology through a horizontal law",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Central functions for AI regulation",
+   "description": "Government-run monitoring, risk assessment, horizon scanning, sandboxes and interoperability work supporting decentralised regulators",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Existing UK sector regimes (Equality Act, UK GDPR, FSMA, MHRA medical devices)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Real regimes that already reach some AI uses"
+  },
+  {
+   "id": "A2",
+   "name": "Vallance Regulation for Innovation review and multi-regulator sandbox",
+   "kind": "institution",
+   "apt": true,
+   "note": "Builds on working FCA-style sandboxes"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0255",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Keeps principles non-statutory and only floats a later due-regard duty"
+  },
+  {
+   "id": "O2",
+   "text": "Fragmentation across regulators will create incoherent requirements",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Central functions for monitoring, risk register and coordination"
+  },
+  {
+   "id": "O3",
+   "text": "Some AI risks fall between regulators' remits",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged, assigned to future gap analysis"
+  },
+  {
+   "id": "O4",
+   "text": "Liability along the AI life cycle, especially for foundation models, is unclear",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Explicitly declines to intervene for now"
+  },
+  {
+   "id": "O5",
+   "text": "Existing regulators lack the funding, expertise and powers to apply the principles",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes uneven readiness; offers no new resources"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We will not put these principles on a statutory footing initially.",
+   "where": "Part 3"
+  },
+  {
+   "id": "Q2",
+   "text": "We are not proposing to intervene and make changes to life cycle accountability",
+   "where": "liability section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Develops the 2022 policy statement (P1) into a framework with principles and central functions; a distinct national model rather than a new institution.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Builds on several working UK regimes and sandbox practice.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Roles, central functions and a phased roadmap are set out, but enforcement, funding and the statutory trigger are left open.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Only coordination is answered; enforcement, gaps, liability and regulator capacity are named and deferred.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Government white paper: numbered sections, case-study boxes, consultation questions, upbeat 'pro-innovation' framing, even and formal."
+ },
+ "first_public": "2023-03-29",
+ "first_public_basis": "white paper publication date on GOV.UK"
+}

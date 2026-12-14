@@ -1,0 +1,207 @@
+{
+  "source_id": "AG39",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The 2015 cyberattack on Ukraine's power grid is an example of AI-enhanced cyber warfare",
+      "kind": "empirical",
+      "use": "Illustrates the security case for restricting AI compute",
+      "verdict": "contradicted",
+      "note": "The attack used spear-phishing, BlackEnergy and KillDisk malware and remote operator takeover of SCADA; no AI was involved.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2015_Ukraine_power_grid_hack",
+          "title": "2015 Ukraine power grid hack (Wikipedia)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2016"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "US export restrictions on Nvidia AI chips apply globally, excluding only the US, and applications are often rejected",
+      "kind": "empirical",
+      "use": "Central to the claim that the US is imposing a worldwide compute denial",
+      "verdict": "contradicted",
+      "note": "The October 2023 rules covered China, Macau and about 43 other listed countries plus firms headquartered in embargoed states, not the whole world.",
+      "sources": [
+        {
+          "url": "https://cset.georgetown.edu/article/bis-2023-update-explainer/",
+          "title": "The Commerce Department's 2023 export control update: an explainer (CSET)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2023-10"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Governments require cloud providers to run KYC checks, including stated purpose, on anyone renting GPUs",
+      "kind": "empirical",
+      "use": "Presented as an existing enforcement mechanism of compute restriction",
+      "verdict": "overstated",
+      "note": "At the time of writing (March 2024) the IaaS KYC rule was only a proposed rule (NPRM of January 2024), not in force; provider checks were mostly commercial and sanctions compliance.",
+      "sources": [
+        {
+          "url": "https://www.bis.gov/press-release/commerce-proposes-rule-advance-u.s.-national-security-interests-implement-biden-harris-administrations-ai",
+          "title": "Commerce proposes rule on IaaS customer identification (BIS)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2024-01-29"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "The Compute Divide in Machine Learning (Besiroglu et al., 2024)",
+      "url": "https://arxiv.org/abs/2401.02452v2",
+      "relation": "Documents unequal compute access with evidence and proposes public compute; the post reframes access as a fundamental right but without data or a delivery mechanism",
+      "date": "2024-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Freedom of compute (right to compute)",
+      "description": "Treating access to computing power for AI as a fundamental right, so that state restrictions on chips and cloud access need justification",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0134",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0122",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Church condemnation of the telescope",
+      "kind": "analogy",
+      "apt": false,
+      "note": "The Church condemned Copernican heliocentrism, not the telescope; the analogy is historically wrong"
+    },
+    {
+      "id": "A2",
+      "name": "Early-modern printing licences and press censorship",
+      "kind": "case",
+      "apt": true,
+      "note": "A real case of states controlling an information technology, though the motive differs from security export controls"
+    },
+    {
+      "id": "A3",
+      "name": "Suppression of coffeehouses in England and the Ottoman Empire",
+      "kind": "case",
+      "apt": false,
+      "note": "Domestic suppression of speech venues is a loose fit for export controls aimed at adversary militaries"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0231",
+      "apt": true,
+      "note": "The regime the post objects to, though mis-described"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Unrestricted access to frontier chips lets adversaries build military, surveillance and cyber-offense capability",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Listed as legitimate, then set aside with a call for balance; never rebutted"
+    },
+    {
+      "id": "O2",
+      "text": "A 'right to compute' names no duty-bearer or remedy: it is unclear who must supply compute to whom, and at whose cost",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "will actually own truth, history, and knowledge",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "Restricting access to compute power and AI could create war instead of preventing it",
+      "where": "Long-term impacts section"
+    },
+    {
+      "id": "Q3",
+      "text": "these restrictions apply globally",
+      "where": "Export Restrictions section"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "Recasts a conventional malware attack as AI warfare and describes country-specific export controls as global",
+      "refs": [
+        "C1",
+        "C2",
+        "Q3"
+      ]
+    },
+    {
+      "flag": "sensationalism",
+      "reason": "Claims compute control means owning truth and could cause war, with no chain of evidence",
+      "refs": [
+        "Q1",
+        "Q2"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Rights framing of the compute divide is a reframing; the access gap and public-compute remedies are already in the prior work.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Historical analogies are unsourced and partly wrong (telescope) or loose (coffeehouses).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No mechanism: ends with a call for balance and a list of hypothetical benefits.",
+      "refs": [
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Acknowledges the security objection without answering it and never asks who would owe the right.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long blog essay with headed lists, bold pull-quotes and a ten-item benefits list; grand claims, rhetorical framing, little sourcing."
+  },
+  "first_public": "2024-03-21",
+  "first_public_basis": "Substack post date"
+}

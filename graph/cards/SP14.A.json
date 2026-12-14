@@ -1,0 +1,191 @@
+{
+  "source_id": "SP14",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "GPT-4 found a deliberately inserted error in 7 of 13 short papers, while other LLMs tested found none",
+      "kind": "empirical",
+      "use": "Shows LLMs can help with targeted error detection",
+      "verdict": "fits",
+      "note": "Reported consistently in Shah's survey; small handcrafted sample, and later large studies confirm LLMs miss deep problems more than humans",
+      "sources": [
+        {
+          "url": "https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf",
+          "title": "Shah survey, AI reviewing section",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/html/2406.16253v3",
+          "title": "Du et al., LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "GPT-4 verified NeurIPS author-checklist answers with 86.6% accuracy, matching authors' own accuracy",
+      "kind": "empirical",
+      "use": "Supports narrow-task use such as checklist verification",
+      "verdict": "fits",
+      "note": "119 question-paper pairs, one labeller; half of errors were on figure-dependent items",
+      "sources": [
+        {
+          "url": "https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf",
+          "title": "Shah survey, AI reviewing section",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "LLM review judgements can be swayed by prompt injection and bombastic language in the manuscript",
+      "kind": "empirical",
+      "use": "Main reason LLMs should not be standalone reviewers",
+      "verdict": "fits",
+      "note": "Hidden 'give a positive review' prompts were later found in 18 arXiv manuscripts, confirming the attack is real",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2507.06185v1",
+          "title": "Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0623",
+      "use": "Conclusion that LLMs are assistants, not reviewers"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Yuan, Liu & Neubig 2022, Can We Automate Scientific Reviewing? (JAIR)",
+      "url": "",
+      "relation": "Generated whole reviews with fine-tuned models; SP14 instead tests a general LLM on targeted subtasks with planted ground truth",
+      "date": "2021-01"
+    },
+    {
+      "id": "P2",
+      "title": "Kang et al. 2018, A Dataset of Peer Reviews (PeerRead)",
+      "url": "",
+      "relation": "Prior ML on review prediction; SP14 moves from prediction to verification tasks",
+      "date": "2018-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Task-specific LLM review checks",
+      "description": "Using LLMs for narrow, verifiable review subtasks (planted-error detection, checklist verification) with constructed ground truth, rather than for holistic accept/reject judgement",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0477",
+      "apt": true,
+      "note": "NeurIPS author checklist as the task to verify"
+    },
+    {
+      "id": "A2",
+      "name": "Seeded-error manuscript studies of human reviewers (Godlee, Schroter, Baxt)",
+      "kind": "case",
+      "apt": true,
+      "note": "Same planted-error design applied to LLMs"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0618",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Demonstrates the vulnerability; offers no defence"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0615",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Restricts use to narrow subtasks with a human verifying output"
+    },
+    {
+      "id": "O3",
+      "text": "Tiny handcrafted test sets (13 papers, 10 abstract pairs, one labeller) may not generalise to real submissions",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0640",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Confidentiality of uploading manuscripts to commercial LLMs not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "LLMs have a promising use as reviewing assistants for specific reviewing tasks",
+      "where": "Abstract"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Moves from whole-review generation (Yuan et al.) to verifiable subtasks with planted ground truth: a new application of an existing seeded-error design.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Builds on established seeded-error trials and real conference checklists.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Identifies which subtasks work and releases test sets, but no workflow for integrating checks into review.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Openly reports failures and limits; resolves over-reliance by keeping humans in charge, but manipulation and generalisation stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Plain exploratory-study prose with many tables and prompt transcripts; candid about failures."
+  },
+  "first_public": "2023-06",
+  "first_public_basis": "arXiv v1 (identifier 2306.00622)"
+}

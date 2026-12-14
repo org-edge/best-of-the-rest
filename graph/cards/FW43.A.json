@@ -1,0 +1,161 @@
+{
+  "source_id": "FW43",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "use": "premise of the 'new feudalism' critique",
+      "ref": "CL-0475"
+    },
+    {
+      "id": "C2",
+      "use": "the harm that makes UBI undesirable",
+      "ref": "CL-0476"
+    },
+    {
+      "id": "C3",
+      "use": "why retraining, not income, is the answer",
+      "ref": "CL-0477"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Brookings, Work and meaning in the age of AI (2023)",
+      "url": "https://www.brookings.edu/wp-content/uploads/2023/01/Work-and-meaning-in-the-age-of-AI_Final.pdf",
+      "relation": "Earlier version of the work-gives-meaning argument against income-only responses",
+      "date": "2023-01"
+    },
+    {
+      "id": "P2",
+      "title": "Heritage Foundation, Why Universal Basic Income Is Still a Bad Idea",
+      "url": "https://www.heritage.org/markets-and-finance/commentary/why-universal-basic-income-still-bad-idea",
+      "relation": "echoes",
+      "date": "2026-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "critiques",
+      "ref": "K-0220"
+    },
+    {
+      "id": "K2",
+      "relation": "describes",
+      "ref": "K-0242"
+    },
+    {
+      "id": "K3",
+      "relation": "proposes",
+      "ref": "K-0243"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "Displaced workers did move into new work, though over decades and with hardship the post skips",
+      "ref": "PR-0370"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "Apt for long-run reabsorption",
+      "ref": "PR-0372"
+    },
+    {
+      "id": "A3",
+      "apt": false,
+      "note": "Loaded analogy; no chain of evidence that an income floor creates feudal dependency",
+      "ref": "PR-0379"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Narrows the critique to UBI justified by AI displacement",
+      "ref": "OB-0452"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Assumed true; the experimental evidence against it is not mentioned",
+      "ref": "OB-0429"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "",
+      "ref": "OB-0476"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "the whiff of a new feudalism",
+      "where": "body"
+    },
+    {
+      "id": "Q2",
+      "text": "We really don't need these people",
+      "where": "closing"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "selective_evidence",
+      "reason": "Rests on UBI causing idleness while ignoring the cash-transfer experiments that find little or no fall in work",
+      "refs": [
+        "C1",
+        "O2"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the dignity-of-work critique of UBI; the feudalism label is a framing, not a new mechanism.",
+      "refs": [
+        "P1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Historical transitions are loosely apt but hypothetical; the central feudalism analogy is inapt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "'Infrastructure to learn new skills' with no design, funding or delivery path.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only the anti-poverty objection is handled; the evidence on work and the timing gap are not.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short opinion piece; rhetorical questions, proverbs, punchline ending, loaded labels."
+  },
+  "first_public": "2024-06-19",
+  "first_public_basis": "Medium post date"
+}

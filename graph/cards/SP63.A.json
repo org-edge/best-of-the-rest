@@ -1,0 +1,157 @@
+{
+  "source_id": "SP63",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2026-05",
+  "first_public_basis": "KevinMD post month (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "NIH and NSF already pay honoraria to grant-panel peer reviewers, so paying reviewers is not new",
+      "kind": "precedent",
+      "use": "Main precedent for paying journal reviewers",
+      "verdict": "fits",
+      "note": "NIH paid reviewers about $200 per day (The Scientist); the author concedes grant panels differ from journal review",
+      "sources": [
+        {
+          "url": "https://www.the-scientist.com/big-bucks-for-peer-review-45062",
+          "title": "Big bucks for peer review (The Scientist)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0614",
+      "use": "Implicit premise that modest payment need not compromise integrity (asserted, not cited)"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0610",
+      "use": "Premise that publishers earn enough to pay reviewers"
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0624",
+      "use": "Premise that reviewing burden on academics is growing"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Heathers 2020-21, The 450 Movement (campaign for US$450 reviewer fees)",
+      "url": "",
+      "relation": "Same proposal, made earlier and more concretely",
+      "date": "2020-10"
+    },
+    {
+      "id": "P2",
+      "title": "Chetty, Saez & Sandor 2014, What Policies Increase Prosocial Behavior? An Experiment with Referees",
+      "url": "https://www.nber.org/papers/w20290",
+      "relation": "Experimental evidence on paying referees that SP63 does not cite",
+      "date": "2014-08"
+    },
+    {
+      "id": "P3",
+      "title": "Cotton et al. 2025, $250 reviewer incentive trial (Critical Care Medicine)",
+      "url": "",
+      "relation": "Tested exactly this proposal; not cited",
+      "date": "2025"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0290",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "NIH and NSF grant-panel reviewer honoraria",
+      "kind": "institution",
+      "apt": true,
+      "note": "Real and paid, though panels differ from journal review, as the author notes"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0636",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts modest honoraria need not compromise integrity; gives no evidence though trial evidence exists"
+    },
+    {
+      "id": "O2",
+      "text": "Paying every review at high-volume, high-rejection journals is unaffordable",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes selective payment but not who selects or on what basis"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0634",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0635",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Modest honoraria for peer review need not compromise integrity.",
+      "where": "Objections section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the 450 Movement's call for reviewer fees without adding a mechanism or evidence.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "One apt precedent (grant-panel honoraria); misses the directly relevant referee payment trials.",
+      "refs": [
+        "A1",
+        "P2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Options are listed (per-review fees, pooled publisher payments, selective payment) but no amounts, payer, selection rule or test.",
+      "refs": [
+        "Q1",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names integrity and cost objections without resolving them; cost pass-through and reviewer-pool limits are not raised.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short first-person op-ed, measured tone, even paragraphs, no data."
+  }
+}

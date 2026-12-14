@@ -1,0 +1,114 @@
+{
+  "source_id": "FW30",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "use": "the headline problem",
+      "ref": "CL-0450"
+    },
+    {
+      "id": "C2",
+      "use": "evidence that graduate hiring is drying up",
+      "ref": "CL-0466"
+    },
+    {
+      "id": "C3",
+      "use": "the causal thesis",
+      "ref": "CL-0463"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Aneesh Raman, NYT op-ed on AI and the bottom rung of the career ladder (May 2025)",
+      "url": "",
+      "relation": "Post restates this op-ed's thesis with added FT/NACE figures",
+      "date": "2025-05-19"
+    },
+    {
+      "id": "P2",
+      "title": "Brynjolfsson, Chandar & Chen, Canaries in the Coal Mine",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "relation": "echoes",
+      "source_ref": "FW07",
+      "date": "2025-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "describes",
+      "ref": "K-0222"
+    }
+  ],
+  "precedents": [],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Tariffs and uncertainty are named as factors but not weighed against AI",
+      "ref": "OB-0462"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "",
+      "ref": "OB-0435"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Breaking first is the bottom rung of the career ladder.",
+      "where": "body"
+    },
+    {
+      "id": "Q2",
+      "text": "AI is likely to push this trend further.",
+      "where": "body"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the Raman op-ed and FT reporting without a new framing or proposal.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "No precedents; only anecdotal examples from law, coding and retail.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No proposal or mechanism; ends on the problem.",
+      "refs": [
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Alternative explanations are not addressed.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short news-digest post; dramatic headline, quoted sources, chart, no conclusion beyond the framing."
+  },
+  "first_public": "2025-05-20",
+  "first_public_basis": "Substack post date"
+}

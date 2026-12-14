@@ -1,0 +1,174 @@
+{
+  "source_id": "AG54",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "On 16 November 2026 the US issued rules to stop China-linked firms obtaining advanced US AI compute via overseas data centres, adding licence requirements for chip exports to Singapore and Malaysia and stressing end-user identification",
+      "kind": "empirical",
+      "use": "The news peg showing policy shifting from controlling hardware location to controlling compute access",
+      "verdict": "fits",
+      "note": "BIS interim final rule: licences for overseas data centres serving China-headquartered customers above a threshold, plus Indonesia, Malaysia, Singapore, Thailand, Brazil.",
+      "sources": [
+        {
+          "url": "https://www.cp24.com/news/world/2026/11/16/trump-administration-moves-to-block-china-from-indirect-access-to-american-ai-technology/",
+          "title": "Trump administration moves to block China from indirect access to American AI technology (CP24/AP)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule",
+          "title": "Unpacking the remote access rule (CNAS)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0296",
+      "use": "Central thesis: controls on where chips are shipped do not control who uses the compute remotely"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Controlling access to advanced compute via the cloud (CSET, 2023)",
+      "url": "https://cset.georgetown.edu/article/controlling-access-to-advanced-compute-via-the-cloud/",
+      "relation": "Already set out the cloud loophole, the KYC gap and substitution risks; the post restates these for a general audience after the 2026 rule",
+      "source_ref": null,
+      "date": "2023"
+    },
+    {
+      "id": "P2",
+      "title": "Unpacking the remote access rule (CNAS, Nov 2026)",
+      "url": "https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule",
+      "relation": "echoes",
+      "source_ref": null,
+      "date": "2026-11-18"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0134",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0122",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0231",
+      "name": "US semiconductor export controls (October 2022 onward)",
+      "kind": "institution",
+      "apt": true,
+      "note": "The baseline regime whose physical-shipment logic the post says is outdated"
+    },
+    {
+      "id": "A2",
+      "name": "Beneficial-ownership checks in financial compliance",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Apt model for looking past the immediate customer to the ultimate user of compute"
+    },
+    {
+      "id": "A3",
+      "name": "Customs inspection of physical shipments",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used as the contrast case: border checks work for goods, not remote services"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Export controls push targeted countries to develop substitutes and efficiency gains, eroding the advantage they protect",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged via cited analyses; no answer beyond pairing controls with domestic investment"
+    },
+    {
+      "id": "O2",
+      "text": "Compliance burdens fall hardest on smaller data-centre operators in host countries and erode host-country sovereignty",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named, not resolved"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0280",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Notes customer-data collection raises privacy and confidentiality concerns, offers no safeguard design"
+    },
+    {
+      "id": "O4",
+      "text": "Remote-access rules that rely on exporters' knowledge, without a mandatory KYC standard or enforcement capacity, are easy to evade",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged; CNAS notes BIS has one export control officer for all of Southeast Asia"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "controlling the location of a processor is not the same as controlling access",
+      "where": "body"
+    },
+    {
+      "id": "Q2",
+      "text": "The border is no longer where the technology stops",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A clear explainer of the remote-access problem, but CSET mapped the same loophole and KYC fix in 2023.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable analogies to financial beneficial-ownership checks and customs, plus the 2022 export-control regime itself; no worked precedent of controlling a remote service.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Implied suggestions (data-centre scrutiny, provider KYC, allied coordination, stable rules) are listed without a mechanism or design.",
+      "refs": [
+        "Q1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names substitution, host-country burden and privacy objections but resolves none, and misses the enforcement-capacity gap.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explainer register with aphoristic punchlines ('The chips may remain exactly where they are'), even-length sections, balanced 'on the other hand' structure; reads as AI-assisted news analysis."
+  },
+  "first_public": "2026-11-17",
+  "first_public_basis": "Medium post date"
+}

@@ -1,0 +1,167 @@
+{
+  "source_id": "SP05",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Agentic AI reviewers match or beat top-rated human reviewers on composite per-item quality (GPT-5.2 60.0% vs 48.2%), but raise more factually incorrect criticisms",
+      "kind": "empirical",
+      "use": "Central finding: AI reviewers are competitive but error-prone, so should complement humans",
+      "verdict": "fits",
+      "note": "Paired tests with bootstrap CIs over 2,960 items rated by 45 experts; consistent with prior evidence that LLM feedback overlaps humans about as much as humans overlap each other. Raters' blinding to source is not clear from the text read.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.01783",
+          "title": "Liang et al. Can large language models provide useful feedback on research papers?",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Criticisms from different AI reviewers overlap far more than those of different humans (about 21% vs 3%), so AI panels would reduce the diversity of review",
+      "kind": "empirical",
+      "use": "Main reason AI should not replace human panels",
+      "verdict": "fits",
+      "note": "Prior work measured AI-human and human-human overlap (comparable, about 30%) but not AI-AI; the finding is new and not contradicted.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.01783",
+          "title": "Liang et al. Can large language models provide useful feedback on research papers?",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0613",
+      "use": "Low human-human overlap frames why humans are not a gold standard"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Liang et al. (2024) Can large language models provide useful feedback on research papers? (NEJM AI)",
+      "url": "https://arxiv.org/abs/2310.01783",
+      "relation": "Measured overlap of GPT-4 comments with human reviews; this paper rates each criticism for correctness, significance and evidence with domain experts",
+      "date": "2023-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Item-level expert evaluation of AI review",
+      "description": "Judging AI and human reviews by expert ratings of each atomic criticism (correctness, significance, evidence) rather than verdict agreement or treating human reviews as gold standard",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0479",
+      "apt": true,
+      "note": "Shows human review is noisy, so not a gold standard"
+    },
+    {
+      "id": "A2",
+      "name": "AAAI-26 AI review deployment on 22,977 submissions",
+      "kind": "case",
+      "apt": true,
+      "note": "Live use of AI review at a major venue"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI reviews were capped at five items while human reviews were not, biasing comparisons",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Compares per-item rates and coverage, not totals"
+    },
+    {
+      "id": "O2",
+      "text": "Results may not hold beyond Nature-family papers or for future models",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Listed as open questions"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0618",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; authors could tune papers to the released pre-submission reviewer"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0615",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Recommends augmentation but does not address de-skilling or confidentiality"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "complements to, not substitutes for, human reviewers",
+      "where": "abstract"
+    },
+    {
+      "id": "Q2",
+      "text": "AI reviewers overlap far more than humans do",
+      "where": "abstract"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Moves AI-review evaluation from verdict or overlap agreement to expert per-criticism ratings, revealing the correctness/significance trade-off and AI-AI homogeneity.",
+      "refs": [
+        "P1",
+        "K2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "NeurIPS consistency and the AAAI deployment are apt, but few precedents for how venues should combine AI and human reviewers.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Specific developer targets, a released benchmark and an open pre-submission tool give a testable path.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles the item-cap asymmetry; generalisation, gaming and de-skilling stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long empirical ML paper; heavy statistics, 'Takeaway' boxes, measured claims."
+  },
+  "first_public": "2026-05",
+  "first_public_basis": "arXiv v1 (identifier 2605.20668)"
+}

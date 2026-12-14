@@ -1,0 +1,241 @@
+{
+ "source_id": "S02",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Open e-KYC cuts customer onboarding cost from about $15-20 to about $0.12, a roughly 99% reduction",
+   "kind": "statistic",
+   "use": "core evidence for the transaction-cost mechanism at the identity layer",
+   "verdict": "fits",
+   "note": "India's Economic Survey 2023-24 reports e-KYC cost falling from about $12 (Rs 1,000) to 6 cents; magnitude matches though exact figures differ",
+   "sources": [
+    {
+     "url": "https://www.business-standard.com/amp/economy/news/economic-survey-dpi-brings-down-kyc-costs-to-rs-6-from-about-rs-1-000-124072201118_1.html",
+     "title": "Economic Survey: DPI brings down KYC costs to Rs 6 from about Rs 1,000",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Pix exceeded 42 billion annual transactions within three years and was adopted by over 80% of Brazilian adults",
+   "kind": "statistic",
+   "use": "evidence that public payment rails scale fast",
+   "verdict": "fits",
+   "note": "Matera's Pix-by-the-numbers (BCB data): over 42bn transactions in 2023, 87% of adults using Pix",
+   "sources": [
+    {
+     "url": "https://www.matera.com/hubfs/Pix-by-the-Numbers-Q42023.pdf",
+     "title": "Pix by the Numbers Q4 2023",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "India's JAM trinity removed over 40 million ghost accounts and saved over $33 billion cumulatively",
+   "kind": "causal",
+   "use": "evidence for the fiscal/welfare layer",
+   "verdict": "overstated",
+   "note": "Official savings estimates exist (Rs 3.48 lakh crore, 2009-2024) but come from a government-released BlueKraft report with undisclosed method and correlational attribution; the 40m ghost figure is not traceable",
+   "sources": [
+    {
+     "url": "https://www.tribuneindia.com/news/business/dbt-saves-rs-3-48-lakh-crore-records-16-fold-surge-in-beneficiaries-report",
+     "title": "DBT saves Rs 3.48 lakh crore, records 16-fold surge in beneficiaries: report",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A full DPI stack yields 44% cumulative real GDP expansion over baseline by 2040 (attributed to OECD, IDB and World Bank)",
+   "kind": "statistic",
+   "use": "headline macro claim behind the convergence thesis",
+   "verdict": "unverifiable",
+   "note": "No such estimate found; the nearest, UNDP/Dalberg, projects DPI could accelerate growth by up to 33% by 2030 in finance only",
+   "sources": [
+    {
+     "url": "https://www.undp.org/digital-innovation/blog/human-and-economic-impact-digital-public-infrastructure",
+     "title": "UNDP: The human and economic impact of DPI",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "India's Account Aggregator framework lowers MSME borrowing spreads by 300 to 500 basis points",
+   "kind": "statistic",
+   "use": "evidence for the data-exchange layer replacing collateral",
+   "verdict": "unverifiable",
+   "note": "Sources found report faster approvals and higher sanction rates via AA, not pricing; no spread estimate located",
+   "sources": [
+    {
+     "url": "https://www.accion.org/article/how-indias-account-aggregator-framework-is-changing-msme-lending/",
+     "title": "Accion: How India's Account Aggregator framework is changing MSME lending",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The human and economic impact of digital public infrastructure (UNDP and Dalberg, 2023)",
+   "url": "https://www.undp.org/digital-innovation/blog/human-and-economic-impact-digital-public-infrastructure",
+   "relation": "already argues DPI accelerates growth through lower transaction costs; S02 adds a convergence-speed claim with larger, unsourced numbers",
+   "date": "2023"
+  },
+  {
+   "id": "P2",
+   "title": "Indian Economic Survey 2023-24, DPI chapter",
+   "url": "https://www.business-standard.com/amp/economy/news/economic-survey-dpi-brings-down-kyc-costs-to-rs-6-from-about-rs-1-000-124072201118_1.html",
+   "relation": "source of the e-KYC cost-reduction framing",
+   "date": "2024-07-22"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0005",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "DPI as transaction-cost reduction for convergence",
+   "description": "Claim that public ID, payment and data rails let low-income economies compress decades of financial deepening by cutting verification, payment and contracting costs",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "e-KYC example"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "payments example"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "payments example"
+  },
+  {
+   "id": "A4",
+   "name": "India JAM trinity direct benefit transfers",
+   "kind": "institution",
+   "apt": true,
+   "note": "apt institution, though savings claimed for it are overstated"
+  },
+  {
+   "id": "A5",
+   "name": "India Account Aggregator framework",
+   "kind": "institution",
+   "apt": true,
+   "note": "consent-based data sharing for lending"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0005",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0006",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Transaction-cost framing of DPI is the UNDP and Economic Survey argument; the 5-7 year convergence claim is new but rests on unverifiable numbers.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Uses several apt working institutions across layers (Aadhaar e-KYC, UPI, Pix, JAM, Account Aggregator).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Layer-by-layer cost mechanism with a public-rails/private-apps split is coherent, but no path to pilot or measure convergence.",
+   "refs": [
+    "K3",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Raises none of the main objections: exclusion, surveillance, service-layer concentration, weak causal evidence or state capacity.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Confident macro-policy essay with figure captions citing institutions by homepage only; dense numbers, little hedging."
+ },
+ "first_public": "2026-09-04",
+ "first_public_basis": "Substack post date"
+}

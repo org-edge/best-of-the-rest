@@ -1,0 +1,152 @@
+{
+  "source_id": "AG57",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0315",
+      "use": "The core case that the bill is mild"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0306",
+      "use": "Whistleblower protection as one of the bill's main provisions"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0316",
+      "use": "Shows a frontier lab accepts the bill, undercutting claims it is unworkable"
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0317",
+      "use": "Answers the innovation objection"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Zvi Mowshowitz (2024) Guide to SB 1047",
+      "url": "https://www.lesswrong.com/posts/Z7pTfn4qqnKBoMi42/guide-to-sb-1047",
+      "relation": "Detailed provision-by-provision defence; Aaronson's post is a shorter personal endorsement adding the gradual-harm and federal-vs-feasible arguments",
+      "date": "2024-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0148",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0150",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0219",
+      "kind": "institution",
+      "apt": true,
+      "note": "Regulating AI like airplanes or boats: incremental safety regulation of risky technologies"
+    },
+    {
+      "id": "A2",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Liability falls on whoever failed reasonable care; courts sort it out",
+      "ref": "PR-0245"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "The $100M threshold reaches only Google, Meta, OpenAI, Anthropic and similar",
+      "ref": "OB-0307"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0274",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Treats the 'stalking horse' version as a slippery-slope argument that would rule out any AI regulation"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0300",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Concedes federal is better, but Congress is gridlocked and most major labs are within California's reach"
+    },
+    {
+      "id": "O4",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues the bill matters most if harms arrive gradually and visibly",
+      "ref": "OB-0308"
+    },
+    {
+      "id": "O5",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed, though it was a central argument of opponents",
+      "ref": "OB-0309"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a piece of tissue paper in the path of an approaching tank",
+      "where": "body"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "An endorsement of an existing bill; arguments largely mirror existing defences (Zvi's guide), with a modest new angle on gradual harms.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable but brief analogies to aviation and boat regulation and ordinary negligence.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Defends a concrete, legislated mechanism (threshold, safety plan, AG suits, whistleblowers) but describes it loosely and omits fine-tune and shutdown duties.",
+      "refs": [
+        "C1",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers innovation, capture, federal-preemption and doomer objections briefly; misses the open-weight objection.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conversational personal blog; parenthetical asides ('normal (normal?) professor'), hedges, wry humour, bold/italic emphasis, link list to explainers."
+  },
+  "first_public": "2024-09-04",
+  "first_public_basis": "blog post date"
+}

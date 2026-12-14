@@ -1,0 +1,229 @@
+{
+  "source_id": "DP66",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "US political spending is about $25 billion per election cycle, small relative to the stakes",
+      "kind": "statistic",
+      "use": "Rebuts the objection that politics is too saturated for a marginal intervention to matter",
+      "verdict": "overstated",
+      "note": "OpenSecrets puts 2024 federal spending at $15.9bn; $25bn needs state races and lobbying added. Order of magnitude holds.",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/live-update/election-news-2024/the-cost-of-this-election",
+          "title": "PBS NewsHour: The cost of this election (OpenSecrets)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Americans believe foreign aid is around a quarter of the federal budget when it is about 1%",
+      "kind": "statistic",
+      "use": "Example of a misperception an informed deliberative body could correct",
+      "verdict": "fits",
+      "note": "KFF February 2025 poll: average estimate 26%, actual about 1%.",
+      "sources": [
+        {
+          "url": "https://www.kff.org/global-health-policy/poll-finding/kff-health-tracking-poll-february-2025-the-publics-views-on-global-health-and-usaid/",
+          "title": "KFF Health Tracking Poll Feb 2025: views on global health and USAID",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The Trump administration cancelled PEPFAR, with best estimates of many thousands dead",
+      "kind": "causal",
+      "use": "Example of a high-stakes issue a standing citizens' body could have spoken on",
+      "verdict": "overstated",
+      "note": "PEPFAR was frozen and most HIV awards terminated, but not cancelled; Congress appropriated $4.8bn for FY2026. Death figures are model projections.",
+      "sources": [
+        {
+          "url": "https://www.kff.org/global-health-policy/fact-sheet/the-trump-administrations-foreign-aid-review-status-of-pepfar/",
+          "title": "KFF: The Trump Administration's Foreign Aid Review: Status of PEPFAR",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://www.cidrap.umn.edu/hivaids/pepfar-funding-cuts-will-lead-74000-excess-hiv-deaths-africa-2030-experts-warn",
+          "title": "CIDRAP: PEPFAR funding cuts will lead to up to 74,000 excess HIV deaths",
+          "stance": "context",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Randomly selected deliberative groups reliably reach broad, reasoned consensus",
+      "kind": "empirical",
+      "use": "Core premise that a sortition body's statements would carry weight",
+      "verdict": "fits",
+      "note": "Supported by cases such as the civil-society Burgerrat Demokratie (156 of 157 on core recommendation); the post names no studies itself.",
+      "sources": [
+        {
+          "url": "https://www.mehr-demokratie.de/en/mehr-wissen/citizens-assemblies/news/details-view/when-citizens-took-a-seat-at-the-table",
+          "title": "Mehr Demokratie: When citizens took a seat at the table",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Burgerrat Demokratie (2019), civil-society-run national citizens' assembly, Germany",
+      "url": "https://www.mehr-demokratie.de/en/mehr-wissen/citizens-assemblies/news/details-view/when-citizens-took-a-seat-at-the-table",
+      "relation": "Also independent of government and NGO-run, but one-off and single-topic; Government Watch is permanent, rotating and comments on any public matter",
+      "date": "2019"
+    },
+    {
+      "id": "P2",
+      "title": "Ostbelgien permanent Citizens' Council (2019)",
+      "url": "",
+      "relation": "Permanent sortition body but a state organ with agenda-setting role; the post explicitly contrasts its independence",
+      "date": "2019"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0002",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0003",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Independent standing sortition watchdog (Government Watch)",
+      "description": "Permanent, rotating, NGO-run citizens' body chosen by lot that issues public statements on any political matter without state mandate",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0002",
+      "apt": true,
+      "note": "Permanent sortition council, contrasted as state-run"
+    },
+    {
+      "id": "A2",
+      "name": "Paris permanent citizens' assembly (2021)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Second example of a standing sortition body, state-run"
+    },
+    {
+      "id": "A3",
+      "name": "Protest as public signal (\"perfected protest\")",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Frames the body as fixing protest's self-selection and lack of deliberation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A sortition commentary body will be seen as biased through selection, expert witnesses or facilitation",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Stresses fairness and its appearance and multiple pilots; no concrete safeguards"
+    },
+    {
+      "id": "O2",
+      "text": "Politicians, media and the public will ignore or dismiss the body's statements",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Cost-benefit: a few hundred thousand attentive voters already justify $12m a year"
+    },
+    {
+      "id": "O3",
+      "text": "Engaging in politics forces a philanthropic funder to take partisan sides",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Body aims at deliberative quality, not a side; supermajority rule for statements"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0003",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Funder or NGO control of remit and briefing is not discussed beyond bias perception"
+    },
+    {
+      "id": "O5",
+      "text": "Full-time 40-hour service for months self-selects who accepts, undermining representativeness",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Median-wage pay noted but acceptance bias not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "It would cost a few tens of millions to run for several years.",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "Absolute precision, both fairness and the appearance of fairness would be required",
+      "where": "Risk management"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Combines the independence of the NGO-run Burgerrat with the permanence of Ostbelgien into a standing, general-remit public commentator; this combination was not found in the prior work searched.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Names apt standing sortition bodies and a protest analogy, but draws on them briefly and cites no evidence on their public influence.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete size, pay, budget, supermajority rule, meta-assembly scaling and multiple pilots, but no pathway for statements to reach and move voters, which is the whole theory of change.",
+      "refs": [
+        "Q1",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Dismissal and partisanship objections are answered; bias perception is named but not designed against, and funder capture and self-selection are missed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "Q2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conversational, self-aware salesman tone with EA framing, back-of-envelope numbers and bulleted examples; informal asides."
+  },
+  "first_public": "2025-03-23",
+  "first_public_basis": "Substack post date"
+}

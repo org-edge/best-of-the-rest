@@ -1,0 +1,215 @@
+{
+  "source_id": "SP59",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2021-12-20",
+  "first_public_basis": "Retraction Watch post date (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Nearly 200 published articles, 29 of them in iJET, may have been brokered through the International Publisher paper mill",
+      "kind": "empirical",
+      "use": "Core finding: authorship slots sold by the mill reached real journals",
+      "verdict": "fits",
+      "note": "iJET later retracted 30 papers on the evidence Perron et al. supplied; MDPI had not acted at the time.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2022/07/05/our-deepest-apology-journal-retracts-30-likely-paper-mill-articles-after-investigation-published-by-retraction-watch",
+          "title": "'Our deepest apology': Journal retracts 30 likely paper mill articles",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Publisher_Ltd.",
+          "title": "International Publisher Ltd. (Wikipedia)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In 2019 Clarivate found 344 articles for sale on the site and sent a cease-and-desist letter",
+      "kind": "empirical",
+      "use": "Shows the mill was known and continued operating after a warning",
+      "verdict": "fits",
+      "note": "Clarivate's July 2019 letter to COPE listed 344 articles for sale; cease-and-desist sent that week.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2019/07/18/exclusive-russian-site-says-it-has-brokered-authorships-for-more-than-10000-researchers/",
+          "title": "Exclusive: Russian site says it has brokered authorships for more than 10,000 researchers",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Contracts on the mill's web server listed about 2,353 paper titles and 8,928 authorship positions",
+      "kind": "statistic",
+      "use": "Establishes the scale of the market",
+      "verdict": "fits",
+      "note": "Consistent with the company's own 2019 claim of 2,000+ articles and 10,000+ researchers; dataset released publicly.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2019/07/18/exclusive-russian-site-says-it-has-brokered-authorships-for-more-than-10000-researchers/",
+          "title": "Exclusive: Russian site says it has brokered authorships for more than 10,000 researchers",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Digital magic, or the dark arts of the 21st century: how can journals and peer reviewers detect manuscripts and publications from paper mills? (Byrne & Christopher 2020, FEBS Letters)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7648613",
+      "relation": "Detects mills from manuscript features; SP59 traces the sales side via contracts and archived listings",
+      "date": "2020"
+    },
+    {
+      "id": "P2",
+      "title": "Exclusive: Russian site says it has brokered authorships for more than 10,000 researchers (Retraction Watch 2019)",
+      "url": "https://retractionwatch.com/2019/07/18/exclusive-russian-site-says-it-has-brokered-authorships-for-more-than-10000-researchers/",
+      "relation": "First exposure of the same mill; SP59 adds systematic matching to published papers",
+      "date": "2019-07-18"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0294",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Temporal-precedence detection of brokered papers",
+      "description": "Matching titles advertised for sale (dated via web archives) to later-published papers, treating prior advertisement as the strict test of brokering",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0293",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Clarivate 2019 cease-and-desist against International Publisher",
+      "kind": "case",
+      "apt": true,
+      "note": "Prior indexer action against the same mill"
+    },
+    {
+      "id": "A2",
+      "name": "iJET editorial response (blacklist, new checks, editor workshops)",
+      "kind": "case",
+      "apt": true,
+      "note": "Journal-level response to the evidence"
+    },
+    {
+      "id": "A3",
+      "name": "Author contribution statements and authorship-change controls (ICMJE/CRediT-style)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Existing editorial controls the recommendations draw on"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Title matches between listings and published papers could be coincidental",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Strict temporal-precedence criterion via Wayback snapshots plus multiple anomaly indicators"
+    },
+    {
+      "id": "O2",
+      "text": "The evidence is indirect and circumstantial; contracts lack names and timestamps",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; framed as grounds for journal investigation, not proof"
+    },
+    {
+      "id": "O3",
+      "text": "Named authors may be victims of title theft rather than buyers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Reported an author's claim; not adjudicated"
+    },
+    {
+      "id": "O4",
+      "text": "Institutional publication quotas drive demand, so editorial controls alone will not shrink the market",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named in passing (Chinese and Russian requirements)"
+    },
+    {
+      "id": "O5",
+      "text": "The recommended controls (institutional email, signed ethics statements) are easily satisfied by genuine-staff buyers",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "only indirect and circumstantial evidence for potential fraud",
+      "where": "limitations"
+    },
+    {
+      "id": "Q2",
+      "text": "temporal precedence",
+      "where": "methods"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The mill was already exposed (P2) and detection literature exists (P1); the contract scraping plus temporal-precedence test (K2) is a fresh, reproducible method rather than a new institution.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Grounded in real enforcement and editorial responses and existing authorship controls, all apt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The detection method is concrete and replicable with released data, and five editorial controls are listed, but nothing shows the controls would stop buyers.",
+      "refs": [
+        "K2",
+        "Q2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles the coincidence objection rigorously and is candid about circumstantial evidence, but demand-side drivers and control evasion stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Investigative report in plain prose with case narratives and quoted publisher replies; cautious hedging, no drama."
+  }
+}

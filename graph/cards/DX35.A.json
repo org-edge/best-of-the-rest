@@ -1,0 +1,186 @@
+{
+ "source_id": "DX35",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-06-29",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Data protection law such as GDPR is not adopted or implemented uniformly, so a consent component must also work under lighter legal regimes",
+   "kind": "empirical",
+   "use": "Justifies policy-driven, jurisdiction-configurable consent",
+   "verdict": "fits",
+   "note": "UNCTAD: about 66% of countries have data protection laws, 50% in Africa and 43% in LDCs",
+   "sources": [
+    {
+     "url": "https://unctad.org/news/data-and-privacy-unprotected-one-third-countries-despite-progress",
+     "title": "UNCTAD: Data and privacy unprotected in one third of countries",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Common consent management platforms mainly serve organisations' compliance needs rather than the people consenting",
+   "kind": "empirical",
+   "use": "Motivates a human-centric alternative",
+   "verdict": "fits",
+   "note": "Nouwens et al. found only 11.8% of CMPs on top UK sites met minimal legal requirements; dark patterns ubiquitous",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2001.02479v1",
+     "title": "Nouwens et al. (2020) Dark Patterns after the GDPR",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Kantara standards provide a usable starting point for auditable consent records",
+   "kind": "precedent",
+   "use": "Anchors the standards driver",
+   "verdict": "fits",
+   "note": "Kantara Consent Receipt Specification v1.1 approved 2018 as a JSON consent record",
+   "sources": [
+    {
+     "url": "https://kantara.atlassian.net/wiki/spaces/archive/pages/3508790/Consent+Receipt+Specification",
+     "title": "Kantara Consent Receipt Specification",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "NITI Aayog Data Empowerment and Protection Architecture (DEPA) draft (2020)",
+   "url": "https://www.niti.gov.in/sites/default/files/2020-09/DEPA-Book.pdf",
+   "relation": "DEPA already specifies a machine-readable, revocable consent artefact for government-backed data sharing; GovStack generalises it as a reusable building block",
+   "date": "2020-08"
+  },
+  {
+   "id": "P2",
+   "title": "Kantara Consent Receipt Specification v1.1 (2018)",
+   "url": "https://kantara.atlassian.net/wiki/spaces/archive/pages/3508790/Consent+Receipt+Specification",
+   "relation": "Supplies the auditable consent record the article builds on",
+   "date": "2018"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0024",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0028",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Consent as a reusable e-government building block",
+   "description": "GovStack component that records auditable, withdrawable, tamper-proof consent against jurisdiction-specific data policies, reusable across government services and legal regimes",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "EU GDPR consent regime",
+   "kind": "institution",
+   "apt": true,
+   "note": "Legal driver; article notes uneven adoption elsewhere"
+  },
+  {
+   "id": "A2",
+   "name": "MyData human-centric personal data principles",
+   "kind": "institution",
+   "apt": true,
+   "note": "Normative driver"
+  },
+  {
+   "id": "A3",
+   "name": "Kantara Consent Receipt Specification",
+   "kind": "institution",
+   "apt": true,
+   "note": "Technical standard driver"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Individual notice-and-consent fails in practice: people cannot assess data uses and consent fatigue makes approvals meaningless",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the article treats better consent tooling as the remedy"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0045",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Collective alternatives are not discussed"
+  },
+  {
+   "id": "O3",
+   "text": "Consent is a weak basis for processing in government services, where refusal is not a real option",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "States consent is only one of several lawful bases and the block must support others"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "modalities of regulation",
+   "where": "drivers section (citing Lessig)"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Generalises DEPA's consent artefact and Kantara receipts into a reusable government building block; the framing is useful but close to prior work.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Names apt legal, normative and standards precedents, but no working deployment of the block itself.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Lists required properties (auditable, withdrawable, tamper-proof, policy-based) and defers the design to a separate specification.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the 'consent is the only basis' worry but not consent fatigue or collective-rights critiques.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short explainer with headed sections; plain, slightly promotional, light on argument."
+ }
+}

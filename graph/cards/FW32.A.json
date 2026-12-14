@@ -1,0 +1,166 @@
+{
+  "source_id": "FW32",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Unemployment among US college graduates aged 22-27 has risen to nearly 6%, above the national rate",
+      "kind": "statistic",
+      "use": "Opening evidence that the entry-level market is breaking",
+      "verdict": "fits",
+      "note": "Matches the Oxford Economics report (nearly 6% vs 4.2% national, May 2025).",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/college-graduate-unemployed-technology-artificial-intelligence",
+          "title": "CBS News: Rising number of college grads are unemployed (Oxford Economics)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "More than a quarter of US computer programming jobs vanished in two years",
+      "kind": "statistic",
+      "use": "Used as sign that AI is hitting tech entry jobs",
+      "verdict": "fits",
+      "note": "BLS data show a 27.5% drop; attribution is mixed (AI plus rate rises and post-boom correction), and developer jobs barely fell.",
+      "sources": [
+        {
+          "url": "https://www.ibj.com/articles/computer-programming-ranks-among-hardest-hit-occupations",
+          "title": "Washington Post via IBJ: Computer programming ranks among hardest-hit occupations",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://fred.stlouisfed.org/blog/2026/08/is-ai-reducing-employment-for-software-coders/",
+          "title": "FRED Blog: Is AI reducing employment for software coders?",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Dario Amodei projects AI could eliminate up to half of entry-level US jobs within five years",
+      "kind": "empirical",
+      "use": "Frames the scale of the threat",
+      "verdict": "overstated",
+      "note": "Amodei's prediction concerned entry-level white-collar jobs, not all entry-level jobs; it is a forecast, not evidence.",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+          "title": "Axios: Behind the Curtain: A white-collar bloodbath",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Derek Thompson, Young People Face a Hiring Crisis. AI Is Making It Worse.",
+      "url": "https://derekthompson.substack.com/p/young-people-face-a-hiring-crisis",
+      "relation": "Same diagnosis with more analysis; FW32 adds an NGO's council and salon response",
+      "source_ref": "FW28",
+      "date": "2025"
+    },
+    {
+      "id": "P2",
+      "title": "Oxford Economics (2025) Educated but unemployed",
+      "url": "https://www.oxfordeconomics.com/resource/educated-but-unemployed-a-rising-reality-for-us-college-grads/",
+      "relation": "Source of the core statistic; FW32 restates it",
+      "date": "2025-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0222",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Post-pandemic tech hiring contraction",
+      "kind": "case",
+      "apt": true,
+      "note": "Named as a parallel pressure on entry-level hiring"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0434",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Mentioned ('not just AI') but not weighed"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0435",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    },
+    {
+      "id": "O3",
+      "text": "Convening councils and salons gives no lever over employers' entry-level hiring decisions",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "We don't have all the answers yet.",
+      "where": "Closing"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the entry-level-ladder concern already set out in prior reporting; the AI4ALL council and salons are ordinary convening responses.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Only a passing reference to the post-pandemic contraction; no precedents for how education councils have changed hiring outcomes.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Proposals are a guidelines council and off-the-record dinners, with no account of how they would change employer hiring.",
+      "refs": [
+        "Q1",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Alternative explanations are mentioned but not weighed, and none of the main objections is answered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Organisational blog post: bold headers, bullet facts, one-line emphasis paragraphs, rhetorical questions, upbeat call to action."
+  },
+  "first_public": "2025-06-10",
+  "first_public_basis": "Substack post date"
+}

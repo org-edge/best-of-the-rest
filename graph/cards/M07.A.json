@@ -1,0 +1,169 @@
+{
+ "source_id": "M07",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Gilens & Page (2014): US policy tracks economic elites' preferences; average citizens have little independent influence",
+   "kind": "empirical",
+   "verdict": "overstated",
+   "note": "Elite tilt is found, but critics (Enns 2026; Bashir 2015) show affluent and middle preferences mostly coincide; 'no influence' depends on sampling only high-gap policies",
+   "sources": [
+    {
+     "url": "https://news.cornell.edu/node/332956",
+     "title": "Politicians are not ignoring you (Cornell, on Enns 2026)",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://journals.sagepub.com/doi/pdf/10.1177/2053168015608896",
+     "title": "Bashir 2015, Testing inferences about American politics",
+     "stance": "contradicts",
+     "read": false
+    }
+   ],
+   "use": "diagnosis that the system serves elites, not outcomes"
+  },
+  {
+   "id": "C2",
+   "text": "Plurality voting produces and sustains two-party dominance (Duverger's Law)",
+   "kind": "causal",
+   "use": "diagnosis of two-party lock-in",
+   "verdict": "fits",
+   "note": "53-country study finds plurality districts generally consistent with two-party competition, with exceptions",
+   "sources": [
+    {
+     "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/was-duverger-correct-singlemember-district-election-outcomes-in-fiftythree-countries/6FA32DFB3BDF6046F9ED0382029DE29F",
+     "title": "Was Duverger correct? (BJPolS)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Encrypted, distributed online voting with anonymous receipts and audits can be made secure enough for public elections",
+   "kind": "empirical",
+   "use": "first pillar of the reform",
+   "verdict": "contradicted",
+   "note": "National Academies (2018) advise no internet return of marked ballots until robust guarantees exist",
+   "sources": [
+    {
+     "url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report",
+     "title": "NASEM: Securing the Vote",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "OECD Regulatory Impact Assessment and evidence-based policymaking practice",
+   "url": "https://www.oecd.org/en/topics/regulatory-impact-assessment.html",
+   "relation": "ORPF pre-scoring of bills resembles RIA with a rights checklist; conditional authority tied to metrics is the added element",
+   "date": "1995"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Objective Rights-Based Policy Framework (ORPF)",
+   "description": "Scoring bills against eight criteria before passage, with periodic outcome review",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "internet voting",
+   "description": "Casting and returning ballots in public elections over the internet",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0002",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Duverger's Law and two-party systems",
+   "kind": "analogy",
+   "apt": true,
+   "note": "diagnosis, not anchor for the remedy"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Internet voting cannot yet be made secure, secret and verifiable",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "layered security, pilots, paper fallback; not shown sufficient"
+  },
+  {
+   "id": "O2",
+   "text": "Outcome metrics can be chosen or gamed politically (Goodhart's law)",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "Whoever scores bills under the framework becomes a point of capture",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "randomized citizen panels and AI bias checks named, not designed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The system becomes structurally addicted to conflict.",
+   "where": "diagnosis"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Combines familiar pieces (impact assessment, outcome dashboards, online voting) into a package; conditional authority is the only twist.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Remedies cite no working precedent; the only precedent anchors the diagnosis.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Phased plan and eight criteria are spelled out, but who scores, enforces 'conditional' authority and sets metrics is missing.",
+   "refs": [
+    "K1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Online voting risk is named but not answered; metric gaming is not raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "White-paper format with abstract and references; hedged academic phrasing, engineering metaphors, occasional flourish."
+ },
+ "first_public": "2026-03-20",
+ "first_public_basis": "Medium post date"
+}

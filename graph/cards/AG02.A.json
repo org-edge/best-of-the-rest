@@ -1,0 +1,190 @@
+{
+ "source_id": "AG02",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0290",
+   "use": "Shows compute is the main driver of frontier capability, making it a meaningful lever"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0293",
+   "use": "Underpins the claim that compute is excludable and governable at a few chokepoints"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Shavit (2023) What does it take to catch a Chinchilla? Verifying rules on large-scale neural network training via compute monitoring",
+   "url": "https://arxiv.org/abs/2303.11341",
+   "relation": "Shavit designs one verification mechanism; Sastry et al. synthesise compute's properties into a three-capacity framework (visibility, allocation, enforcement) with risks and guardrails",
+   "date": "2023-03"
+  },
+  {
+   "id": "P2",
+   "title": "Whittlestone & Clark (2021) Why and How Governments Should Monitor AI Development",
+   "url": "https://arxiv.org/abs/2108.12427",
+   "relation": "Earlier case for government monitoring; this paper grounds monitoring and control in the physical compute supply chain",
+   "date": "2021-08"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "relation": "proposes",
+   "ref": "K-0134"
+  },
+  {
+   "id": "K2",
+   "relation": "proposes",
+   "ref": "K-0138"
+  },
+  {
+   "id": "K3",
+   "relation": "proposes",
+   "ref": "K-0139"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0122",
+   "relation": "extends"
+  },
+  {
+   "id": "K5",
+   "ref": "K-0120",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Explicitly bounded: notes compute is not radioactive and weights can be copied, unlike fissile material",
+   "ref": "PR-0230"
+  },
+  {
+   "id": "A2",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working precedent for excluding actors from advanced compute",
+   "ref": "PR-0231"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0208",
+   "kind": "institution",
+   "apt": true,
+   "note": "Existing reporting threshold used as a visibility precedent"
+  },
+  {
+   "id": "A4",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Basis for multiparty control of large training runs",
+   "ref": "PR-0232"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0266",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Restricts claims to general-purpose frontier models and treats compute as a first-pass proxy only"
+  },
+  {
+   "id": "O2",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; proposes limiting controls to AI chips and using governable compute for defence, but concedes erosion",
+   "ref": "OB-0279"
+  },
+  {
+   "id": "O3",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Guardrails: exclude small-scale compute, narrow disclosures, privacy-preserving proofs",
+   "ref": "OB-0280"
+  },
+  {
+   "id": "O4",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Procedural safeguards proposed; governance of a CERN-for-AI left open",
+   "ref": "OB-0281"
+  },
+  {
+   "id": "O5",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Hardware measures offered as partial answer; acknowledged as serious and open",
+   "ref": "OB-0282"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "governing AI compute can play an important role in the governance of AI",
+   "where": "abstract"
+  },
+  {
+   "id": "Q2",
+   "text": "detectable, excludable, and quantifiable",
+   "where": "section 3"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Builds on monitoring and verification work (Whittlestone & Clark, Shavit) but sets out the first systematic compute-governance framework with three capacities, a property-based case and a menu of hardware mechanisms.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Explicit and bounded parallels to nuclear safeguards, export controls, the EO 14110 threshold and dual-authorisation, with the limits of the uranium analogy spelled out.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete mechanisms for each capacity (reporting, KYC, registry, networking caps, remote licences, multiparty control) with research directions; flagged as speculative sketches rather than pilot designs.",
+   "refs": [
+    "K2",
+    "K3",
+    "K4",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Unusually candid on risks; resolves privacy and proxy objections by narrowing scope, but leaves efficiency erosion, centralisation and evasion open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long multi-author policy report; measured, hedged academic prose, heavy footnoting, structured sections and tables; little rhetorical flourish."
+ },
+ "first_public": "2024-02-13",
+ "first_public_basis": "arXiv v1"
+}

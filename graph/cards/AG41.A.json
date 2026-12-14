@@ -1,0 +1,149 @@
+{
+  "source_id": "AG41",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "AWS, Microsoft Azure and Google Cloud hold about two-thirds of the cloud market",
+      "kind": "statistic",
+      "use": "establishes the concentration that justifies sector regulation",
+      "verdict": "fits",
+      "note": "Synergy puts the three at 68% of cloud infrastructure in Q2 2024; the post's $600bn market size mixes a broader spending metric (infrastructure TTM was about $297bn)",
+      "sources": [
+        {
+          "url": "https://techradar.com/pro/global-cloud-market-sees-another-huge-spending-spree-as-ai-demand-continues",
+          "title": "TechRadar on Synergy Research cloud market shares Q2 2024",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "An FTC report found hyperscalers prioritized scarce chip supply for AI firms they had invested in over smaller startups",
+      "kind": "empirical",
+      "use": "the main evidence of self-preferencing from vertical integration",
+      "verdict": "overstated",
+      "note": "FTC 6(b) staff report (Jan 2025) is hedged: partners' compute needs 'may' have crowded out startups; one internal document says GPUs went to a few large discounted customers, not identified as partners",
+      "sources": [
+        {
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/p246201_aipartnerships6breport_redacted.pdf",
+          "title": "FTC Staff Report on AI Partnerships & Investments 6(b) Study",
+          "stance": "context",
+          "read": true,
+          "date": "2025-01-17"
+        },
+        {
+          "url": "https://ftc.gov/news-events/news/press-releases/2025/01/ftc-issues-staff-report-ai-partnerships-investments-study",
+          "title": "FTC press release on the staff report",
+          "stance": "context",
+          "read": true,
+          "date": "2025-01-17"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Narechania & Sitaraman, An Antimonopoly Approach to Governing Artificial Intelligence (2023/2024)",
+      "url": "https://yalelawandpolicy.org/sites/default/files/YLPR/narechania_sitaraman_anantimonopolyapproach_ylpr_2024.pdf",
+      "relation": "already proposes structural separation, nondiscrimination and utility-style regulation for the AI cloud layer; the post summarises the same programme",
+      "date": "2023"
+    },
+    {
+      "id": "P2",
+      "title": "FTC Staff Report on AI Partnerships & Investments (2025)",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/p246201_aipartnerships6breport_redacted.pdf",
+      "relation": "documents the switching-cost and partnership concerns the post builds on",
+      "date": "2025-01-17"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Utility-style regulation of cloud computing",
+      "description": "Treat hyperscale cloud as a utility-like oligopoly subject to sector-specific rules: structural separation, neutrality, portability, critical-infrastructure designation",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Compute know-your-customer requirements",
+      "description": "Cloud and compute providers must identify and risk-assess customers renting large amounts of compute",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Sector-specific regulation of utility oligopolies (electricity, water)",
+      "kind": "analogy",
+      "apt": true,
+      "note": "reasonable but invoked generically; no specific case named"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Structural separation and neutrality rules could slow hyperscaler investment in AI capacity",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not addressed"
+    },
+    {
+      "id": "O2",
+      "text": "The cloud market is contestable: new GPU clouds and falling egress fees weaken the lock-in case",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not addressed; egress fees treated as fixed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "necessary input to developing AI",
+      "where": "national security section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A short announcement of a policy programme already set out in Narechania and Sitaraman; adds a cloud-specific list but no new mechanism.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Only a generic appeal to utility regulation with no named historical case.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Six policy headlines with no account of how each works in this post; detail is deferred to an unread linked paper.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Raises no counterarguments; investment and contestability objections are left open.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Brief, plain policy-brief register; signposted list of six proposals; no rhetorical flourishes."
+  },
+  "first_public": "2025-09-18",
+  "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,170 @@
+{
+ "source_id": "DX22",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-07-11",
+ "first_public_basis": "blog post date (URL)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "X-Road has run in production in Estonia since 2001 and now operates in over twenty independent environments worldwide",
+   "kind": "empirical",
+   "use": "Establishes the multi-ecosystem base whose operational data the post wants pooled",
+   "verdict": "fits",
+   "note": "Wikipedia confirms the 2001 launch; NIIS yearbook counts at least 19 countries at end 2021, consistent with 20+ environments by mid-2022",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/X-Road",
+     "title": "X-Road (Wikipedia)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://static1.squarespace.com/static/59ba41ee64b05fd6531f498d/t/6422d5bc7a7c680ecdbbbab7/1680004550724/NIIS_Yearbook_2021_final.pdf",
+     "title": "NIIS Yearbook 2021",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Analysis of Estonia's X-tee found a discrete threshold for ecosystem growth at about 50 connected data repositories",
+   "kind": "empirical",
+   "use": "The main evidence that operational data reveal ecosystem dynamics worth steering by",
+   "verdict": "fits",
+   "note": "Vassil (WDR 2016 background paper) states the threshold at 50 repositories, after which growth turns exponential; the finding is descriptive, not causal",
+   "sources": [
+    {
+     "url": "https://thedocs.worldbank.org/en/doc/165711456838073531-0050022016/original/WDR16BPEstonianeGovecosystemVassil.pdf",
+     "title": "Vassil, Estonian e-Government Ecosystem (WDR 2016 background paper)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Separate X-Road ecosystems can connect directly through non-transitive trust federation, which also needs legal and administrative agreements",
+   "kind": "empirical",
+   "use": "Explains why the 'ecosystem of ecosystems' is not yet technically linked",
+   "verdict": "fits",
+   "note": "Estonia and Finland connected their data exchange layers via federation on 7 Feb 2018",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/X-Road",
+     "title": "X-Road (Wikipedia)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Vassil, Estonian e-Government Ecosystem: Foundation, Applications, Outcomes (WDR 2016 background paper)",
+   "url": "https://thedocs.worldbank.org/en/doc/165711456838073531-0050022016/original/WDR16BPEstonianeGovecosystemVassil.pdf",
+   "relation": "Vassil analysed one ecosystem's usage data; the post proposes pooling operational metrics across all X-Road ecosystems to steer product strategy",
+   "date": "2016"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Operational-metrics commons across data-exchange ecosystems (ecosystem of ecosystems)",
+   "description": "Independent national X-Road deployments share usage, configuration, performance and sustainability metrics through an open data API ('share data and get data') so the platform is steered as a system of systems",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "The reference ecosystem"
+  },
+  {
+   "id": "A2",
+   "name": "Estonia-Finland X-Road federation (2018)",
+   "kind": "case",
+   "apt": true,
+   "note": "Working example of two ecosystems linked"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "National operators will not share operational metrics because they own them and have no obligation to share",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Offers a 'share data and get data' incentive but no evidence operators will join"
+  },
+  {
+   "id": "O2",
+   "text": "Pooled metadata on government data flows can reveal sensitive patterns and create a security target",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0048",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Steering strategy by usage metrics may favour large, data-sharing deployments; not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a connected ecosystem of ecosystems",
+   "where": "Main argument"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Moves from one-ecosystem usage analysis to a cross-ecosystem metrics commons with system-of-systems framing; a new application rather than a new institution.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt X-Road and Estonia-Finland federation precedents, but nothing from other platforms that pooled operational data.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete technical steps (metrics tool, open data API, data lake) but no governance for who shares what and why.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names operator reluctance but resolves no objection; security of pooled metadata is not considered.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Vendor-foundation blog: first-person strategy note, some jargon (SoS, data lake), long sentences, numbered next steps."
+ }
+}

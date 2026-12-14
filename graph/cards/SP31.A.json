@@ -1,0 +1,155 @@
+{
+  "source_id": "SP31",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "arXiv has begun requiring peer review for review articles and position papers, adding gatekeeping in response to AI-generated content",
+      "kind": "empirical",
+      "use": "Main example that open platforms drift back into journal-like gatekeeping",
+      "verdict": "fits",
+      "note": "arXiv CS (Oct 2025) requires prior acceptance at a peer-reviewed venue for reviews and position papers, citing LLM-made low-value surveys and moderator load; arXiv does not review them itself and the change is CS-only.",
+      "sources": [
+        {
+          "url": "https://blog.arxiv.org/?p=1740",
+          "title": "arXiv: Updated practice for review articles and position papers in CS",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0631",
+      "use": "Backs the assertion that journals cost billions"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Stern & O'Shea (2019) publish-review-curate proposal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6372143",
+      "relation": "PRC keeps a curation layer; Avasthi argues curation requests themselves rebuild the journal",
+      "date": "2019-02"
+    },
+    {
+      "id": "P2",
+      "title": "arXiv preprint server (unfiltered dissemination since 1991)",
+      "url": "https://blog.arxiv.org/?p=1740",
+      "relation": "Her model is arXiv-style openness extended to messy outputs (notebooks, nulls)",
+      "date": "1991-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0289",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0310",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Curation demand recreates the journal",
+      "description": "Each request for curation, consensus, ranking or quality filtering on open platforms rebuilds journal-style gatekeeping under a new name",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0472",
+      "apt": true,
+      "note": "Thirty-year unfiltered server and its recent CS gatekeeping change"
+    },
+    {
+      "id": "A2",
+      "name": "Social-media ranking algorithms resented by scientists",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used to show scientists want for research the editorial algorithms they reject elsewhere"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0616",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argues human gatekeepers cannot scale either, but offers no defence against floods beyond AI search"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0624",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes AI search and separate communication layers, untested"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised by a reader comment on tenure; not answered"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "You're rebuilding the journal system, one perfectly reasonable request at a time.",
+      "where": "body"
+    },
+    {
+      "id": "Q2",
+      "text": "The mess is the feature. We should stop trying to clean it up.",
+      "where": "closing"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A sharp reframing: curation requests, not journals as such, are the thing that recreates the system; builds on PRC and strong-link arguments rather than proposing a new institution.",
+      "refs": [
+        "P1",
+        "K3",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Only arXiv is a real precedent; the rest is anecdote (an unnamed meeting, unnamed builders).",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Calls to stop asking for filters and to use AI search; no design for how readers find reliable work.",
+      "refs": [
+        "Q2",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Engages the AI-flood worry but resolves neither it nor the career-incentive objection.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short essay, punchy one-line paragraphs, second-person address, aphoristic close; no data."
+  },
+  "first_public": "2025",
+  "first_public_basis": "candidates year; Substack post date not found in one search"
+}

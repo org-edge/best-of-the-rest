@@ -1,0 +1,226 @@
+{
+  "source_id": "SP55",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2022",
+  "first_public_basis": "candidates year (Works in Progress essay; no finer date found in one search)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Peer review became a standard journal requirement only in the 1970s-80s; Nature adopted systematic refereeing in the 1970s",
+      "kind": "empirical",
+      "use": "Shows journal peer review is a recent institution, not intrinsic to science",
+      "verdict": "fits",
+      "note": "Baldwin's history: Nature used no systematic external refereeing until 1973; many journals only in the 1970s-80s.",
+      "sources": [
+        {
+          "url": "https://scholarlykitchen.sspnet.org/2018/09/26/the-rise-of-peer-review-melinda-baldwin-on-the-history-of-refereeing-at-scientific-journals-and-funding-bodies/",
+          "title": "The rise of peer review: Melinda Baldwin interview",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Agreement between journal peer reviewers is low",
+      "kind": "empirical",
+      "use": "Undermines the idea that review gives a reliable quality verdict",
+      "verdict": "fits",
+      "note": "Meta-analysis finds mean ICC about 0.34 and kappa 0.17.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001856",
+          "title": "Bornmann, Mutz & Daniel 2010, reliability-generalization study of journal peer reviews",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Cash rewards and shorter deadlines speed up referee reports without reducing quality (Chetty, Saez & Sandor 2014)",
+      "kind": "causal",
+      "use": "Evidence that reviewer incentives can work",
+      "verdict": "fits",
+      "note": "JPubE field experiment: $100 for meeting a 4-week deadline cut review times; little or no effect on report quality.",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w20290",
+          "title": "What Policies Increase Prosocial Behavior? An Experiment with Referees at the JPubE",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Reviewers spent on the order of 100 million hours on peer review in 2020",
+      "kind": "statistic",
+      "use": "Shows the scale of unpaid labour journal review absorbs",
+      "verdict": "fits",
+      "note": "Aczel et al. estimate about 130 million hours in 2020; 'about 100 million' is conservative.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591820",
+          "title": "Aczel, Szaszi & Holcombe 2021, A billion-dollar donation",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Baldwin 2018, Scientific Autonomy, Public Accountability, and the Rise of Peer Review in the Cold War US",
+      "url": "https://www.Gwern.net/doc/statistics/peer-review/2018-baldwin.pdf",
+      "relation": "Essay draws on this history and adds a reform agenda around preprints and public review",
+      "date": "2018"
+    },
+    {
+      "id": "P2",
+      "title": "eLife 'publish, then review' model and F1000Research post-publication review",
+      "url": "",
+      "relation": "Essay surveys these existing models rather than proposing a new one",
+      "date": "2013"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0289",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Reviewer incentives",
+      "description": "Paying, crediting or nudging peer reviewers to improve speed or quality",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0465",
+      "apt": true,
+      "note": "Working example of preprint-first public review"
+    },
+    {
+      "id": "A2",
+      "name": "F1000Research post-publication review",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working open post-publication review"
+    },
+    {
+      "id": "A3",
+      "name": "Chetty-Saez-Sandor referee incentive experiment (JPubE)",
+      "kind": "case",
+      "apt": true,
+      "note": "Randomised evidence on reviewer incentives"
+    },
+    {
+      "id": "A4",
+      "name": "COVID-era open scrutiny (PubPeer, virological.org, Bik's critiques)",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows fast informal review outside journals"
+    },
+    {
+      "id": "A5",
+      "name": "Royal Society review history (1752 onward)",
+      "kind": "case",
+      "apt": true,
+      "note": "Historical lineage of refereeing"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Low reviewer agreement means peer review cannot give a reliable verdict on a paper",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Recasts disagreement as diversity and proposes partial, specialised reviews rather than single verdicts"
+    },
+    {
+      "id": "O2",
+      "text": "Reviewers are unpaid and overloaded, so more review will not get done",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Cites experimental evidence that rewards and deadlines raise speed without quality loss"
+    },
+    {
+      "id": "O3",
+      "text": "Without journal gatekeeping, readers and evaluators lose a cheap quality signal for preprints",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed beyond pointing to altmetrics and public reviews"
+    },
+    {
+      "id": "O4",
+      "text": "Open public review can amplify noise, pile-ons and reviewer harassment",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "reviews are neither a sign of consensus nor intellectual diversity",
+      "where": "reviewer variability section"
+    },
+    {
+      "id": "Q2",
+      "text": "the future is about thinking much bigger than journals.",
+      "where": "What does this mean for the future of peer review?"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A well-evidenced synthesis that joins the history of review to existing preprint and post-publication models; the reforms themselves exist already.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Anchored in several working, apt precedents: eLife, F1000Research, a randomised incentive experiment and COVID-era open scrutiny.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Lists reforms (public reviews, reviewer matching, incentives, tools) but no single design ties them together or says who funds and runs them.",
+      "refs": [
+        "K1",
+        "K2",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers reliability and reviewer-supply objections with evidence, but leaves the loss of a gatekeeping signal and the risks of open review unaddressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long-form magazine essay; measured, evidence-dense, historical narrative, few rhetorical flourishes."
+  }
+}

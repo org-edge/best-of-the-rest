@@ -1,0 +1,228 @@
+{
+  "source_id": "SP17",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In the NeurIPS 2014 experiment, a large share (about 57-60%) of papers accepted by one committee were rejected by the other",
+      "kind": "empirical",
+      "use": "Anchors the case that review outcomes are highly arbitrary at the margin",
+      "verdict": "fits",
+      "note": "Price's CACM write-up gives ~60% (vs 78% for random); Cortes & Lawrence find ~50% of score variance subjective",
+      "sources": [
+        {
+          "url": "https://cacm.acm.org/blogcacm/the-nips-experiment",
+          "title": "Price, The NIPS experiment",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/abs/2109.09774",
+          "title": "Cortes & Lawrence 2021",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0622",
+      "use": "Shows correctness checking by reviewers is weak"
+    },
+    {
+      "id": "C3",
+      "text": "Single-blind reviewers favour famous authors, top universities and companies (WSDM 2017 experiment)",
+      "kind": "empirical",
+      "use": "Evidence for author-identity bias and the case for blinding",
+      "verdict": "fits",
+      "note": "Tomkins et al. PNAS 2017: odds multipliers 1.63 (famous), 1.58 (top university), 2.10 (company); gender not significant",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5715744",
+          "title": "Tomkins, Zhang & Heavlin 2017, Reviewer bias in single- versus double-blind peer review (PNAS)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0609",
+      "use": "Evidence that LLM feedback can change reviewer behaviour"
+    },
+    {
+      "id": "C5",
+      "text": "Reviewers' scores for accepted conference papers are largely uncorrelated with the papers' later citations",
+      "kind": "empirical",
+      "use": "Supports the claim that review is poor at selecting the best research",
+      "verdict": "fits",
+      "note": "Cortes & Lawrence: no correlation for accepted papers, but a correlation for rejected papers later published",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2109.09774",
+          "title": "Cortes & Lawrence 2021",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Shah, Challenges, experiments, and computational solutions in peer review (CACM 2022)",
+      "url": "",
+      "relation": "The short version; the extended survey adds many sections including AI reviewing",
+      "date": "2022"
+    },
+    {
+      "id": "P2",
+      "title": "Tennant et al. 2017, A multi-disciplinary perspective on emergent and future innovations in peer review (F1000Research)",
+      "url": "",
+      "relation": "Earlier broad survey of peer-review innovations; SP17 is narrower (CS conferences) but more experimental and algorithmic",
+      "date": "2017"
+    },
+    {
+      "id": "P3",
+      "title": "Boudreau, Field Experiments in the Science of Science",
+      "url": "https://www.nber.org/system/files/chapters/c15342/c15342.pdf",
+      "relation": "echoes",
+      "source_ref": "SP18",
+      "date": "2025"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Algorithmic reviewer assignment and calibration",
+      "description": "Computational tools for peer review: similarity-based reviewer-paper matching, fairness-maximising assignment, randomised assignment against collusion, strategyproof partitioning and score calibration",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0285",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0286",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0479",
+      "apt": true,
+      "note": "Consistency experiments"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0483",
+      "apt": true,
+      "note": "WSDM blinding experiment"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0461",
+      "apt": true,
+      "note": "Assignment systems in use at conferences"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0462",
+      "apt": true,
+      "note": "ICLR LLM feedback trial"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Randomised reviewer assignment to stop collusion lowers expertise match",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Probability-capped randomisation trades a measured small loss in similarity for protection, with the cap tunable"
+    },
+    {
+      "id": "O2",
+      "text": "Double-blind review is ineffective because reviewers can guess authors",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Cites data that most reviews make no guess, and discusses the trade-off with preprint policies"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0618",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Names prompt injection and leniency; detection methods proposed but untested at scale"
+    },
+    {
+      "id": "O4",
+      "text": "Lack of ground truth on which papers should be accepted makes it impossible to validate any algorithmic fix",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as the main obstacle in the discussion"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Miscalibration causes arbitrariness and unfairness in the peer-review process",
+      "where": "Section 4"
+    },
+    {
+      "id": "Q2",
+      "text": "There is no 'ground truth' regarding which papers should have been accepted.",
+      "where": "Section 12"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A survey: synthesises and organises experiments and algorithms (many the author's own) rather than proposing a new institution; framing as problems plus computational fixes is distinctive against Tennant et al.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Every problem is tied to controlled experiments or deployed systems at named venues.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Specifies concrete algorithms (assignment, calibration, strategyproofing) many already deployed, but has no single end-to-end reform.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 4,
+      "reason": "Presents trade-offs for most fixes and answers key objections on randomisation and blinding; the ground-truth and LLM-manipulation problems remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "Q2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Clear academic survey prose, sectioned by problem, even-handed, minimal rhetoric."
+  },
+  "first_public": "2022",
+  "first_public_basis": "extended version first posted with the CACM 2022 article (search found CACM 2022 listing; read copy is a 2025 update)"
+}

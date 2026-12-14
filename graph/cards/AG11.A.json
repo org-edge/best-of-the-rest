@@ -1,0 +1,159 @@
+{
+ "source_id": "AG11",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0290",
+   "use": "Basis for projecting about 100x 2023 training compute by end-2026 and 10,000x by 2030 if trends continue"
+  },
+  {
+   "id": "C2",
+   "text": "One AI company raised its biological-risk rating for its best model from low to medium",
+   "kind": "empirical",
+   "use": "Evidence that malicious-use risk in biology is rising with capability",
+   "verdict": "fits",
+   "note": "OpenAI's o1 system card rates CBRN risk Medium, the same as o1-preview, under its Preparedness Framework.",
+   "sources": [
+    {
+     "url": "https://cdn.openai.com/o1-system-card-20241205.pdf",
+     "title": "OpenAI o1 System Card (Dec 2024)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "International Scientific Report on the Safety of Advanced AI: Interim Report (May 2024)",
+   "url": "https://arxiv.org/abs/2412.05282",
+   "relation": "Direct predecessor; the 2025 report updates the evidence (inference scaling, agents, o1/o3) and sharpens the evidence-dilemma framing",
+   "source_ref": null,
+   "date": "2024-05-17"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Evidence dilemma in AI policy",
+   "description": "Policymakers must choose between acting early on incomplete evidence, risking unnecessary measures, and waiting for evidence, risking unpreparedness if capabilities jump",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0131",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0138",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Rapid spread of AI-assisted academic cheating",
+   "kind": "case",
+   "apt": true,
+   "note": "Illustrates a harm moving from negligible to widespread within a year, the core of the evidence dilemma"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0239",
+   "name": "Frontier AI Safety Policies (company frameworks)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Developer threshold policies cited as early-warning risk management"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Much of the evidence on AI risk is not peer-reviewed or is held privately by companies, limiting what a scientific assessment can establish",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as an information gap; no remedy proposed"
+  },
+  {
+   "id": "O2",
+   "text": "Benchmarks and red-teaming are weak proxies for real-world capability and risk",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a limitation of current evaluation science"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0289",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Frames open-weight risk as marginal risk versus alternatives, without resolving irreversibility"
+  },
+  {
+   "id": "O4",
+   "text": "A consensus report that makes no policy recommendations may paper over disagreement and leave policymakers without guidance",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged beyond stating that experts continue to disagree"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Risk management techniques are nascent, but progress is possible.",
+   "where": "Key findings"
+  },
+  {
+   "id": "Q2",
+   "text": "AI does not happen to us: choices made by people determine its future.",
+   "where": "Key findings"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A large, careful synthesis updating the 2024 interim report; the evidence-dilemma framing is its main conceptual contribution.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Grounded in measured trends and some cases, including the cheating example and developer threshold policies, but few institutional parallels for the mechanisms it surveys.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "By design it recommends no policy; it surveys mechanisms (early warning, if-then commitments, hardware monitoring) and their limits without assembling them.",
+   "refs": [
+    "K2",
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Candid about uncertainty and disagreement, but those limits are acknowledged, not resolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Formal, hedged scientific-assessment prose with key-findings boxes and explicit uncertainty language; British spelling, very long."
+ },
+ "first_public": "2025-01-29",
+ "first_public_basis": "arXiv v1 (report released the same day)"
+}

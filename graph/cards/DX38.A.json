@@ -1,0 +1,264 @@
+{
+ "source_id": "DX38",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-06",
+ "first_public_basis": "first public as T20 India Policy Brief (TF2), same title and authors, June 2023; ADBI Policy Brief 2024-6 is a later version",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Brazil's Pix had a capital cost of only about $2 million (excluding some supporting operations)",
+   "kind": "statistic",
+   "use": "Main evidence that payment DPI can be cheap to build and that lifetime operating costs matter more than set-up costs",
+   "verdict": "overstated",
+   "note": "The central bank governor put Pix development at US$3-4 million, with banks bearing most implementation cost, and running costs at about US$10 million a year. The $2M figure understates even the central bank's own build cost",
+   "sources": [
+    {
+     "url": "https://www.infomoney.com.br/?p=1867377",
+     "title": "InfoMoney: Pix custou so US$ 4 milhoes, diz presidente do BC",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.infomoney.com.br/?p=2621019",
+     "title": "InfoMoney: Custo para manter Pix em operacao e de US$ 10 milhoes por ano",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Digital ID programmes cost on average about $1 per person",
+   "kind": "statistic",
+   "use": "Benchmark for the cost of identity DPI, used to argue costs are modest and comparable across countries",
+   "verdict": "overstated",
+   "note": "Sourced to one MOSIP interview. Close to Aadhaar's scale economics, but World Bank ID4D work cites about $4-11 per registrant for enrolment and credentials in a low-income country",
+   "sources": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/702641544730830097/pdf/Understanding-Cost-Drivers-of-Identification-Systems.pdf",
+     "title": "World Bank ID4D: Understanding Cost Drivers of Identification Systems",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "DPI financing falls into distinct models: UPI funded by an industry (bank) consortium and free to users; Pix funded by the central bank with merchant fees; Aadhaar funded wholly by government",
+   "kind": "empirical",
+   "use": "The typology on which the brief's argument and recommendations rest",
+   "verdict": "overstated",
+   "note": "Pix and Aadhaar fit. UPI's 'industry consortium' label misses that zero-MDR since 2020 is backed by central government incentives of Rs 1,389-3,631 crore a year (FY22-FY24), so UPI is partly government-financed",
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874",
+     "title": "PIB (Ministry of Finance): Incentive scheme for low-value BHIM-UPI transactions",
+     "stance": "contradicts",
+     "read": true,
+     "date": "2025-03"
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Thailand's PromptPay cost an estimated $100 million for an initial capacity of 200 transactions per second",
+   "kind": "statistic",
+   "use": "Second payment cost datapoint, used to show wide variation in DPI build costs",
+   "verdict": "unverifiable",
+   "note": "Sourced to a Bank of Thailand interview; no published cost figure for PromptPay found",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "New America DIGI: Financing Digital Public Infrastructure (funding models: government, philanthropy, intergovernmental, multilateral, diverse streams)",
+   "url": "https://www.newamerica.org/insights/financing-digital-public-infrastructure/current-dpi-funding-models/",
+   "relation": "A parallel typology of DPI funding sources; DX38 adds payment-system examples, lifetime-cost framing and G20 recommendations",
+   "date": "2022-12"
+  },
+  {
+   "id": "P2",
+   "title": "Moore (1995) Creating Public Value: strategic triangle",
+   "url": "",
+   "relation": "DX38 places financing inside Moore's operational-feasibility corner",
+   "date": "1995"
+  },
+  {
+   "id": "P3",
+   "title": "World Bank ID4D: Understanding Cost Drivers of Identification Systems",
+   "url": "https://documents1.worldbank.org/curated/en/702641544730830097/pdf/Understanding-Cost-Drivers-of-Identification-Systems.pdf",
+   "relation": "Detailed ID cost drivers; DX38 extends the cost question to payments and data exchange but with thinner data",
+   "date": "2018-12"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0009",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "DPI financing model typology (industry consortium, government-mandated fee-based, full-lifecycle government, external funding)",
+   "description": "Classifies DPI by who pays over the lifecycle, arguing that the financing choice shapes and can redefine the DPI's objectives, and that lifetime operating costs matter more than build cost",
+   "relation": "proposes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0022",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "Example of consortium financing; the funding description omits government incentives (C3)"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Central-bank-funded, fee-based model"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Full-lifecycle government funding, greenfield build"
+  },
+  {
+   "id": "A4",
+   "name": "Thailand PromptPay",
+   "kind": "institution",
+   "apt": true,
+   "note": "Payment DPI built on existing instant-payment rails; cross-border links"
+  },
+  {
+   "id": "A5",
+   "name": "MOSIP open-source ID platform reused across countries",
+   "kind": "institution",
+   "apt": true,
+   "note": "Reuse as a way to cut costs for smaller countries"
+  },
+  {
+   "id": "A6",
+   "ref": "PR-0015",
+   "apt": true,
+   "note": "Grid standardisation as the analogy for shifting competition to services"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Financing choices can redefine a DPI's objectives (e.g. fee recovery displacing inclusion)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named as the central reason financing matters; recommends linking financing to governance but gives no rule"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0062",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for governance against rent extraction and monopolisation without specifying it"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says private and industry-led models need oversight to prevent vendor lock-in"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0061",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes small low-income countries may not afford DPI; asks G20 for assistance without a mechanism"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0044",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Points to reuse of open-source DPGs (MOSIP) and regional shared models (East Caribbean, SADC, MERCOSUR)"
+  },
+  {
+   "id": "O6",
+   "text": "A cost repository depends on governments disclosing full lifetime and hidden subsidy costs, which they have little incentive to do; interview-sourced figures may understate costs",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The brief itself relies on single-interview figures (C1, C2, C4)"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "finance choices can redefine objectives",
+   "where": "Financing and objectives"
+  },
+  {
+   "id": "Q2",
+   "text": "The lifetime investment is much more critical than the funding required",
+   "where": "Costs"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A financing typology closely parallel to New America's funding-model work and ID4D cost analysis; the lifetime-cost framing and the link from financing to objectives via Moore's triangle are a useful synthesis, not a new institution",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents across ID and payments (UPI, Pix, Aadhaar, PromptPay, MOSIP); UPI's funding is mischaracterised",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "C3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Recommendations are a G20 cost repository, assistance and 'respect national choices'; no method for choosing or sequencing a financing model, pricing, or linking finance to governance",
+   "refs": [
+    "Q1",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names the main risks (objective drift, rent extraction, lock-in, affordability) but resolves only cost duplication via reuse; its own reliance on interview figures is the unraised weakness",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Compact policy-brief prose with numbered recommendations, footnoted interview sources and a framework diagram; little rhetoric"
+ }
+}

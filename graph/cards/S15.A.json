@@ -1,0 +1,211 @@
+{
+ "source_id": "S15",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "US Congress's approval rating is near 10%",
+   "kind": "statistic",
+   "use": "legitimacy crisis premise",
+   "verdict": "fits",
+   "note": "Gallup April 2026: 10%, near the 9% record low",
+   "sources": [
+    {
+     "url": "https://news.gallup.com/poll/708722/disapproval-congress-ties-record-high.aspx",
+     "title": "Gallup: Disapproval of Congress ties record high",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Congress has not passed all appropriations bills on time since fiscal 1997",
+   "kind": "statistic",
+   "use": "evidence of gridlock",
+   "verdict": "fits",
+   "note": "Pew confirms FY1997 was the last on-time year",
+   "sources": [
+    {
+     "url": "https://www.pewresearch.org/short-reads/2025/10/01/congress-has-long-struggled-to-pass-spending-bills-on-time/",
+     "title": "Pew: Congress has long struggled to pass spending bills on time",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The German Pirate Party, the main LiquidFeedback adopter, rose and collapsed (Berlin 8.9% in 2011 to 1.7% in 2016)",
+   "kind": "precedent",
+   "use": "honest record of liquid democracy's failures",
+   "verdict": "fits",
+   "note": "Berlin results confirmed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pirate_Party_of_Berlin",
+     "title": "Pirate Party of Berlin",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Ford, Delegative Democracy (2002)",
+   "url": "https://bford.info/deleg/",
+   "relation": "Ford's transitive delegation; Rutt adds pledge candidates, issue areas and paid delegates",
+   "date": "2002"
+  },
+  {
+   "id": "P2",
+   "title": "Blum & Zuber, Liquid Democracy: Potentials, Problems, and Perspectives (2016)",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jopp.12065",
+   "relation": "surveys the same mechanism and its problems",
+   "date": "2015"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "liquid democracy",
+   "description": "Voters vote directly on issues or delegate revocable, transitive proxies by issue area",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Democracy Allowance (paid proxy holders)",
+   "description": "Public funding per registered voter that follows each voter's proxies to delegates",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Demoex (Vallentuna, Sweden)",
+   "kind": "case",
+   "apt": true,
+   "note": "small-scale pledge-party trial"
+  },
+  {
+   "id": "A2",
+   "name": "German Pirate Party and LiquidFeedback",
+   "kind": "case",
+   "apt": true,
+   "note": "used as warning"
+  },
+  {
+   "id": "A3",
+   "name": "DAO token-weighted delegation",
+   "kind": "case",
+   "apt": true,
+   "note": "used as warning about plutocratic delegation"
+  },
+  {
+   "id": "A4",
+   "name": "US pledge-candidate campaigns (2012-2019)",
+   "kind": "case",
+   "apt": true,
+   "note": "none broke through"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Majorities stampede or tyrannise in direct issue voting",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "viscosity periods, second votes, supermajorities"
+  },
+  {
+   "id": "O2",
+   "text": "Unpaid delegates burn out or are captured",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "funded delegate model with disclosure rules"
+  },
+  {
+   "id": "O3",
+   "text": "Liquid democracy concentrates power in super-voters and celebrity delegates",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "disclose and alert rather than cap"
+  },
+  {
+   "id": "O4",
+   "text": "Delegation platforms face unresolved security and privacy-versus-audit trade-offs",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "left open"
+  },
+  {
+   "id": "O5",
+   "text": "Paying delegates per proxy rewards marketing for proxies, recreating campaign dynamics",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Solving problems does not pay. Posturing does.",
+   "where": "diagnosis"
+  },
+  {
+   "id": "Q2",
+   "text": "The software is the easy part.",
+   "where": "design"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Liquid democracy is old (Ford, Blum & Zuber); pledge candidates plus a per-voter Democracy Allowance is a new combination.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Uses several real trials, mostly failures, honestly as lessons.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Issue areas, pledges, viscosity, funding and a city-first rollout tie together; binding pledges remain unenforceable.",
+   "refs": [
+    "K2",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers stampede and burnout; super-voters, security and proxy marketing stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Punchy, declarative, fragments, sports metaphors, bold headers; polemical but self-critical."
+ },
+ "first_public": "2026-05-14",
+ "first_public_basis": "Substack post date"
+}

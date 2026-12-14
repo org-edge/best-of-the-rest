@@ -1,0 +1,169 @@
+{
+  "source_id": "SP22",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0610",
+      "use": "commercial capture of the journal (publishers' ~40% margins)"
+    },
+    {
+      "id": "C2",
+      "text": "Five commercial publishers hold over half of the academic journal market",
+      "kind": "statistic",
+      "use": "shows the journal was captured by an oligopoly",
+      "verdict": "fits",
+      "note": "Lariviere et al. 2015: top five publishers accounted for over 50% of papers published in 2013",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+          "title": "The Oligopoly of Academic Publishers in the Digital Era (Lariviere et al. 2015)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Wakefield's fraudulent MMR paper was tied to a business plan expecting up to $43 million a year from test kits",
+      "kind": "empirical",
+      "use": "example of fraud passing journal review with lasting harm",
+      "verdict": "fits",
+      "note": "Deer's BMJ 2011 investigation reports the business plan projected $43 million a year from diagnostic kits by year three",
+      "sources": [
+        {
+          "url": "https://www.disabilityscoop.com/2011/01/12/wakefield-make-millions/11910/",
+          "title": "Researcher Behind Debunked Autism-Vaccine Study Stood To Make Millions",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Since 2022 generative AI has made it cheap to produce plausible papers and reviews, which are now flooding scholarly venues",
+      "kind": "empirical",
+      "use": "the proximate cause of the journal's 'death'",
+      "verdict": "fits",
+      "note": "Pangram's ICLR 2026 analysis (vendor, non-zero false positives acknowledged) finds 21% of ~70,000 reviews fully AI-generated and several hundred fully AI-generated papers",
+      "sources": [
+        {
+          "url": "https://www.pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated",
+          "title": "Pangram predicts 21% of ICLR reviews are AI-generated",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Lariviere, Haustein and Mongeon 2015, The Oligopoly of Academic Publishers in the Digital Era",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+      "relation": "SP22 restates this critique of commercial capture in allegorical form",
+      "date": "2015-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0289",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Journal des Scavans and Philosophical Transactions (1665)",
+      "kind": "case",
+      "apt": true,
+      "note": "historical origin of the journal's dissemination and registration roles"
+    },
+    {
+      "id": "A2",
+      "name": "arXiv and PLOS as open-access challengers",
+      "kind": "institution",
+      "apt": true,
+      "note": "working alternatives that undercut the subscription model"
+    },
+    {
+      "id": "A3",
+      "name": "Wakefield MMR fraud in The Lancet",
+      "kind": "case",
+      "apt": true,
+      "note": "fraud passed review and caused lasting harm"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0624",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed; the essay assumes preprints and conferences can replace the journal's signal"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "notes that publish-or-perish still makes institutions discount arXiv, without a remedy"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "No flowers are expected, though AJ is still accepting paper submissions.",
+      "where": "Obituary"
+    },
+    {
+      "id": "Q2",
+      "text": "provided, free of charge, by the academics",
+      "where": "Section II"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "An obituary framing of familiar critiques (oligopoly, metrics, AI slop) already set out in P1 and in the publish-review-curate literature; no new idea.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Historical and current cases are real and apt, but they narrate decline rather than anchor any alternative.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No replacement is proposed beyond hints at conferences and replication.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Its own irony (journals still accept submissions) concedes the journal persists; the loss of a cheap quality signal is not addressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Satirical obituary with personified journal 'AJ'; dry British irony, long historical lists, some unsourced figures."
+  },
+  "first_public": "2025-12",
+  "first_public_basis": "arXiv v1 (2512.23915)"
+}

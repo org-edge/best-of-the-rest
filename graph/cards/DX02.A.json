@@ -1,0 +1,242 @@
+{
+  "source_id": "DX02",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "GOV.UK Verify failed, and was judged 'unachievable' by the IPA in July 2018, because technology was built before business processes and integration across government were understood",
+      "kind": "causal",
+      "use": "The central lesson: do not build identity technology before objectives, processes and roadmap are set",
+      "verdict": "fits",
+      "note": "NAO's 2019 investigation confirms the July 2018 IPA rating and attributes failure to unclear objectives, optimism bias, optional departmental adoption, HMRC needs (business, agents) it could not meet, and a 48% verification success rate",
+      "sources": [
+        {
+          "url": "https://www.nao.org.uk/wp-content/uploads/2019/03/Investigation-into-verify.pdf",
+          "title": "NAO (2019) Investigation into Verify",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Other countries mainly limit single-identifier risk through tokenisation and sector-specific identifiers",
+      "kind": "precedent",
+      "use": "The design lesson offered against the risks of a single identifier such as Aadhaar or the US SSN",
+      "verdict": "fits",
+      "note": "Austria's ssPIN is a one-way hashed, per-sector identifier that prevents direct cross-sector linking",
+      "sources": [
+        {
+          "url": "https://www.digitalaustria.gv.at/eng/insights/E-Gov-A-Z_EN/Key-technologies/Sector-specific-personal-identifier-ssPIN.html",
+          "title": "Digital Austria: Sector-specific personal identifier (ssPIN)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "GOV.UK One Login has been used by over 13 million people for more than 120 services",
+      "kind": "statistic",
+      "use": "Shows the current government identity route is scaling, framing the landscape the lessons apply to",
+      "verdict": "fits",
+      "note": "Civil Service World (Feb 2026) reports about 14 million users and 122 services; it also notes One Login ran about eight months without DIATF certification after a supplier's lapsed",
+      "sources": [
+        {
+          "url": "https://www.civilserviceworld.com/news/article/one-login-more-than-120-government-services-now-using-the-platform",
+          "title": "Civil Service World: One Login now in place for more than 120 government services",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Government Gateway remains the main tax login; only individuals are moving to One Login, and plans for businesses and agents remain unclear",
+      "kind": "empirical",
+      "use": "Evidence that fragmented, legacy identity persists and that end-to-end planning is missing",
+      "verdict": "fits",
+      "note": "HMRC's Feb 2026 announcement covers only new individual customers; existing Gateway users are to be contacted later, with no business or agent plan stated",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/news/hmrc-introducesgovukonelogin-for-new-customers",
+          "title": "GOV.UK: HMRC introduces GOV.UK One Login for new customers",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "NAO (2019) Investigation into Verify",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2019/03/Investigation-into-verify.pdf",
+      "relation": "The Verify lessons DX02 repeats; DX02 widens them to the whole UK identity ecosystem and international practice",
+      "source_ref": "DX01",
+      "date": "2019-03"
+    },
+    {
+      "id": "P2",
+      "title": "Austria sector-specific identifiers (ssPIN) design",
+      "url": "https://www.digitalaustria.gv.at/eng/insights/E-Gov-A-Z_EN/Key-technologies/Sector-specific-personal-identifier-ssPIN.html",
+      "relation": "The international technique DX02 recommends considering",
+      "date": "2004"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Digital identity as an interdependent ecosystem needing an end-to-end roadmap",
+      "description": "Verification, matching and linking are separate problems across public and private actors; without a single scope, purpose, business case and role split, disconnected identity solutions fail the end-to-end challenge",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0034",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "GOV.UK Verify (2016-2023)",
+      "kind": "case",
+      "apt": true,
+      "note": "Federated identity built ahead of departmental needs; closed 2023"
+    },
+    {
+      "id": "A2",
+      "name": "UK National Identity Scheme (2006-2010)",
+      "kind": "case",
+      "apt": true,
+      "note": "Fewer than 15,000 cards; cancelled"
+    },
+    {
+      "id": "A3",
+      "name": "UK Government Gateway (2001-present)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Long-lived legacy login still dominant for tax"
+    },
+    {
+      "id": "A4",
+      "name": "Austria sector-specific personal identifiers (ssPIN)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Tokenised identifiers limiting cross-sector linkage"
+    },
+    {
+      "id": "A5",
+      "ref": "PR-0010",
+      "apt": true,
+      "note": "Example of single-identifier risk"
+    },
+    {
+      "id": "A6",
+      "name": "US Social Security Number as de facto identifier",
+      "kind": "case",
+      "apt": true,
+      "note": "Single-identifier fraud risk"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0013",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Points to tokenisation and sector-specific identifiers used abroad"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0012",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Notes digital exclusion and the Post Office assisted route but sets no requirement"
+    },
+    {
+      "id": "O3",
+      "text": "Liability is unclear when a certified private identity provider fails or is defrauded",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Flags it as a decision government must make early"
+    },
+    {
+      "id": "O4",
+      "text": "Mixed government messaging on digital ID deters private investment and public confidence",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asks government to explain its role alongside the private sector"
+    },
+    {
+      "id": "O5",
+      "text": "A single up-front roadmap may repeat Verify's big-design failure, whereas service-led incremental adoption (One Login) is scaling",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "The report reads One Login's growth as context, not as evidence for incremental approaches"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "does not examine or evaluate the performance of any specific programmes",
+      "where": "Scope"
+    },
+    {
+      "id": "Q2",
+      "text": "did not resolve end-to-end identity processes across government",
+      "where": "Verify lessons"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Largely restates NAO's own 2019 Verify lessons and well-known international techniques; the ecosystem framing across public and private providers is a modest synthesis",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Grounded in three UK identity programmes and evidence from 12 audit institutions, with apt international comparisons",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Asks for scope, a business case, role clarity and risk assessment, but proposes no design or decision process",
+      "refs": [
+        "Q1",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Resolves single-identifier risk by pointing to tokenisation; exclusion, liability and private-sector confidence are named but left open, and the case for incrementalism is not engaged",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Neutral audit-office prose, numbered paragraphs and figures, heavily qualified, no rhetoric"
+  },
+  "first_public": "2026-09",
+  "first_public_basis": "NAO report publication month (URL path); candidates year 2026"
+}

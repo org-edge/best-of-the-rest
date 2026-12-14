@@ -1,0 +1,178 @@
+{
+  "source_id": "SP15",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0630",
+      "use": "Rationale for abandoning JIF, article influence score and h-index (core commitment 3). Note: CL-0065's check cites this agreement as a consensus statement; SP04 (read) gives independent support."
+    },
+    {
+      "id": "C2",
+      "text": "Peer review is the most robust known method of research quality assessment",
+      "kind": "empirical",
+      "use": "Justifies making qualitative peer review the primary basis of assessment (core commitment 2)",
+      "verdict": "overstated",
+      "note": "Quoted from a Global Research Council statement, not evidence. Peer review has low inter-rater reliability (mean ICC .34 across 48 studies) and documented biases; it may still beat metrics, but 'most robust' is not shown.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001856",
+          "title": "Bornmann, Mutz & Daniel (2010) A reliability-generalization study of journal peer reviews, PLOS ONE",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://knowledge.uchicago.edu/record/14775/files/aczel-et-al-2025-the-present-and-future-of-peer-review-ideas-interventions-and-evidence.pdf",
+          "title": "Aczel et al. (2025) The present and future of peer review, PNAS",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "San Francisco Declaration on Research Assessment (DORA, 2012)",
+      "url": "",
+      "relation": "Same core ask (drop journal-based metrics); CoARA adds a coalition, action plans and review deadlines",
+      "source_ref": "",
+      "date": "2013-05"
+    },
+    {
+      "id": "P2",
+      "title": "Hicks et al. (2015) The Leiden Manifesto for research metrics",
+      "url": "",
+      "relation": "Principles for responsible metric use; CoARA turns principles into institutional commitments",
+      "source_ref": "",
+      "date": "2015-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0288",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Coalition commitments with time-bound action plans",
+      "description": "Signatories (funders, universities, assessors) jointly commit to reform, publish an action plan within a year and reach a review checkpoint within five years, sharing practice through communities of practice",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0466",
+      "kind": "institution",
+      "apt": true,
+      "note": "DORA as the root declaration"
+    },
+    {
+      "id": "A2",
+      "name": "Leiden Manifesto, Hong Kong Principles and Metric Tide report",
+      "kind": "institution",
+      "apt": true,
+      "note": "Established principle sets the agreement builds on"
+    },
+    {
+      "id": "A3",
+      "name": "INORMS fair-ranking principles",
+      "kind": "institution",
+      "apt": true,
+      "note": "Basis for the stance on rankings"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Institutions that reform first lose out in rankings and competition while others keep using metrics",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Collective commitment by many signatories shares the cost of moving first"
+    },
+    {
+      "id": "O2",
+      "text": "Qualitative assessment takes far more expert time and effort than metrics",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asks that assessment work be recognised in careers; no estimate or plan for the load"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0644",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Peer review is presented as most robust without addressing its own reliability and bias"
+    },
+    {
+      "id": "O4",
+      "text": "A non-binding, self-assessed commitment allows symbolic signing without real change",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Trust-based public self-assessment chosen; no external audit"
+    },
+    {
+      "id": "O5",
+      "text": "Rankings remain unavoidable for benchmarking and are used by governments and students",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes rankings may be needed in some contexts; asks to avoid them in assessment"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "does not have any legally binding effect",
+      "where": "nature of the agreement"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The reform content restates DORA and Leiden; the new element is a coalition structure with deadlines, checkpoints and communities of practice.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Explicitly builds on several working principle sets and institutions already adopted by many organisations.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Defined governance (General Assembly, Steering Board, Secretariat), one-year action plans and a five-year review give a testable path, though compliance is self-reported.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Names first-mover, burden and ranking concerns and answers the first, but leaves peer review's own unreliability and symbolic signing open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal policy text; numbered principles and commitments, consensus register, no rhetoric."
+  },
+  "first_public": "2022-07",
+  "first_public_basis": "agreement publication (final text, file dated 2022-07-19)"
+}

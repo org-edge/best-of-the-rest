@@ -1,0 +1,195 @@
+{
+  "source_id": "FW15",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "NITI Aayog projects India's gig workforce to grow to about 23.5 million by 2029-30",
+      "kind": "statistic",
+      "use": "Establishes the scale and urgency of gig work policy",
+      "verdict": "fits",
+      "note": "NITI Aayog 2022: 7.7 million gig workers rising to 23.5 million (4.1% of workforce) by FY30",
+      "sources": [
+        {
+          "url": "https://indbiz.gov.in/indias-gig-economy-to-have-23-5-million-workers-by-2029-30-niti-aayog/",
+          "title": "India's gig economy to have 23.5 million workers by 2029-30: NITI Aayog",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Rajasthan's 2023 gig workers act established registration, a welfare board and fund financed by a fee on aggregators, and grievance redress",
+      "kind": "precedent",
+      "use": "Shows state-level regulation is feasible, anchoring the paper's recommendations",
+      "verdict": "fits",
+      "note": "Act creates a board, a welfare fund financed by a per-transaction fee, unique worker IDs and grievance rights; algorithmic transparency is not in the Rajasthan text reported",
+      "sources": [
+        {
+          "url": "https://theprint.in/india/rajasthan-assembly-passes-bill-for-formation-of-welfare-board-fund-for-platform-based-gig-workers/1684256",
+          "title": "ThePrint: Rajasthan assembly passes gig workers welfare bill",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The Code on Social Security (2020) recognises gig and platform workers but its gig provisions have not been notified",
+      "kind": "empirical",
+      "use": "Grounds the main recommendation that government activate the Code",
+      "verdict": "fits",
+      "note": "Accurate at the paper's September 2025 date; the Code came into force on 21 November 2025, so the recommendation has since been partly acted on",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2198746",
+          "title": "PIB: Code on Social Security comes into force",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Rosenblat & Stark, Algorithmic Labor and Information Asymmetries: A Case Study of Uber's Drivers (2016)",
+      "url": "",
+      "relation": "Foundational account of algorithmic management and opacity; FW15 applies the lens to Indian delivery, ride-hailing and dark stores with a Rawlsian test",
+      "date": "2016"
+    },
+    {
+      "id": "P2",
+      "title": "Fairwork India ratings (Oxford Internet Institute / IIIT Bangalore)",
+      "url": "https://fair.work/en/ratings/india/",
+      "relation": "Annual platform fairness ratings; FW15 proposes a government-backed version",
+      "date": "2020-12"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0244",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "Right to explanation and human review for platform workers",
+      "description": "A legal right for workers to an explanation of, and human review of, high-stakes automated decisions such as deactivation or pay deductions",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Unified Workers Interface as digital public infrastructure",
+      "description": "A government-run interoperable platform for registering gig workers and delivering portable social security and grievance services",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0237",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Rajasthan Platform Based Gig Workers (Registration and Welfare) Act 2023",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working state law with welfare fund and grievance redress"
+    },
+    {
+      "id": "A2",
+      "name": "Karnataka platform gig workers law (2025) with algorithmic transparency duties",
+      "kind": "institution",
+      "apt": true,
+      "note": "Directly relevant to the right-to-explanation proposal"
+    },
+    {
+      "id": "A3",
+      "name": "India's Code on Social Security (2020)",
+      "kind": "institution",
+      "apt": true,
+      "note": "National framework the paper asks to activate"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Sixteen worker interviews from two metro regions cannot represent India's gig workforce",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "No limitations section; findings presented as general"
+    },
+    {
+      "id": "O2",
+      "text": "Heavy regulation may raise platform costs and reduce gig opportunities for workers who would otherwise be unemployed",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes a pragmatic middle path, but does not show its measures avoid this cost"
+    },
+    {
+      "id": "O3",
+      "text": "State labour departments lack capacity to enforce algorithmic transparency and audit duties",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O4",
+      "text": "A unified worker database run as public infrastructure creates surveillance and data-protection risks",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies known algorithmic-management critiques to Indian blue-collar gig work with a Rawlsian test; the Unified Workers Interface as DPI is a fresh application.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Anchored in several working Indian state and national laws that are apt to its proposals.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete rights (explanation, human review) and institutions are named, but the UWI and Fair Work rating lack design, funding and enforcement detail.",
+      "refs": [
+        "K2",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the flexibility-vs-protection trade-off but resolves none of the main objections, including sample size and enforcement capacity.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Policy-report format with executive summary, interview vignettes and stakeholder-tagged recommendations; neutral tone."
+  },
+  "first_public": "2025-09",
+  "first_public_basis": "report date stated in the paper (Sept 2025); arXiv posting 2026-06 is later"
+}

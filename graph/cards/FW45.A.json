@@ -1,0 +1,173 @@
+{
+  "source_id": "FW45",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Past automation (looms, cars, computers) displaced specific occupations but raised overall wealth while employment shifted to new sectors",
+      "kind": "precedent",
+      "use": "Grounds the view that automation is not automatically a problem but harms some groups",
+      "verdict": "fits",
+      "note": "Mainstream view: automation both substitutes for and complements labour, so aggregate jobs persist while particular workers lose out.",
+      "sources": [
+        {
+          "url": "https://shapingwork.mit.edu/research/why-are-there-still-so-many-jobs-the-history-and-future-of-workplace-automation",
+          "title": "Autor (2015) Why Are There Still So Many Jobs?",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "A modest basic income would not lead most recipients to stop working",
+      "kind": "causal",
+      "use": "Answers the main work-disincentive objection to UBI",
+      "verdict": "fits",
+      "note": "US RCT evidence shows a moderate reduction (about 1.3 hours a week, 2 points participation), not withdrawal; developing-country trials show no systematic reduction.",
+      "sources": [
+        {
+          "url": "https://nber.org/papers/w32719",
+          "title": "Vivalt et al. (2024) NBER w32719",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.hks.harvard.edu/centers/cid/publications/faculty-working-papers/debunking-stereotype-lazy-welfare-recipient",
+          "title": "Banerjee et al. (2017) Debunking the Stereotype of the Lazy Welfare Recipient",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "If machines greatly reduce the need for human labour, the output they produce would make a UBI affordable",
+      "kind": "causal",
+      "use": "Answers the cost objection",
+      "verdict": "unverifiable",
+      "note": "Conditional on a future that cannot be checked; current net-cost estimates (about $539bn/yr for the US) depend on tax design the post does not address.",
+      "sources": [
+        {
+          "url": "https://weforum.org/agenda/2018/08/universal-basic-income-costs-far-less-than-you-think-heres-why",
+          "title": "WEF: UBI costs far less than you might think",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Autor (2015) Why Are There Still So Many Jobs?",
+      "url": "https://shapingwork.mit.edu/research/why-are-there-still-so-many-jobs-the-history-and-future-of-workplace-automation",
+      "relation": "Same historical argument, developed with evidence; FW45 adds a UBI recommendation",
+      "date": "2015-08"
+    },
+    {
+      "id": "P2",
+      "title": "Widerquist net-cost analysis of UBI (via WEF 2018)",
+      "url": "https://weforum.org/agenda/2018/08/universal-basic-income-costs-far-less-than-you-think-heres-why",
+      "relation": "Costs UBI concretely; FW45 only asserts affordability",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Mechanical loom and displaced hand weavers",
+      "kind": "case",
+      "apt": true,
+      "note": "Classic case of group-specific displacement amid aggregate gains"
+    },
+    {
+      "id": "A2",
+      "name": "Automobile and horse-carriage drivers",
+      "kind": "case",
+      "apt": true,
+      "note": "Occupational displacement example"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0429",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Answered by intuition ('people want to feel useful'), no evidence cited"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0445",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says it needs careful planning; no costing or financing"
+    },
+    {
+      "id": "O3",
+      "text": "Automation gains accrue to capital owners, so funding a UBI from them requires redistribution the market will not supply",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "there's certainly no need to panic",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the standard automation-history argument and the textbook case for UBI without a new element.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Historical displacement cases are apt, but no UBI or cash-transfer precedents are used for the proposal itself.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "UBI is named with a rough size ('enough for necessities') but no funding, level, phasing or interaction with existing programmes.",
+      "refs": [
+        "Q1",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the work and cost objections but answers them by intuition; the distribution-of-gains problem is not raised.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short conversational explainer; first person, rhetorical questions, plain language, heavy hedging."
+  },
+  "first_public": "2025-08-04",
+  "first_public_basis": "Medium post date"
+}

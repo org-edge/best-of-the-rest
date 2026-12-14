@@ -1,0 +1,207 @@
+{
+ "source_id": "DX39",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-10-10",
+ "first_public_basis": "Brookings article date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Digital infrastructure re-used across sectors and countries serves more users at near-zero marginal cost, so siloed one-off builds waste billions of dollars that LMICs cannot afford",
+   "kind": "causal",
+   "use": "the 're-use dividend' that motivates every proposal",
+   "verdict": "overstated",
+   "note": "Some case savings exist (Mojaloop in Rwanda and the Philippines, X-Road in Kyrgyzstan), but the DPGA's own review calls the evidence nascent and fragmented and notes reuse does not always yield immediate savings; the 'billions' figure is unsourced",
+   "sources": [
+    {
+     "url": "https://www.digitalpublicgoods.net/dpgs-for-dpi-building-open-digital-states.pdf",
+     "title": "DPGA: DPGs for DPI, building open digital states",
+     "stance": "context",
+     "read": true,
+     "date": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "MDB loans mirror vertical ministry budgets and accountability, which reinforces siloed digital systems",
+   "kind": "causal",
+   "use": "diagnosis that justifies redesigning MDB lending",
+   "verdict": "fits",
+   "note": "IEG's evaluation of World Bank technology work finds project teams with separate IT advice producing systems that do not talk to each other, with lending-volume and Global Practice competition discouraging collaboration",
+   "sources": [
+    {
+     "url": "https://ieg.worldbankgroup.org/node/29081",
+     "title": "IEG: Mobilizing Technology for Development (collaboration chapter)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Results-based financing with granular indicators is already being applied by the World Bank to DPI in Jordan",
+   "kind": "precedent",
+   "use": "shows the proposed continuous-development financing tool is workable",
+   "verdict": "fits",
+   "note": "Jordan People-Centric Digital Government PforR (USD 350m, 2024) has DLIs on digital ID adoption and privacy-by-design data sharing",
+   "sources": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/099071024102526590/text/P180291-e805f77c-f328-47bb-adaf-c3c7168fce3b.txt",
+     "title": "World Bank P180291 implementation status report",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "DPGA (2025) DPGs for DPI: building open digital states",
+   "url": "https://www.digitalpublicgoods.net/dpgs-for-dpi-building-open-digital-states.pdf",
+   "relation": "echoes",
+   "date": "2026-01"
+  },
+  {
+   "id": "P2",
+   "title": "IEG: Mobilizing Technology for Development",
+   "url": "https://ieg.worldbankgroup.org/node/29081",
+   "relation": "diagnoses fragmentation inside the World Bank; DX39 proposes lending-instrument fixes",
+   "date": "2021"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0029",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Re-use dividend financing",
+   "description": "Redesign MDB lending for digital infrastructure so reuse is the default: shared cross-ministry funding, smaller modular loans, results-based disbursement, operating-cost support and a default eligibility threshold for loans with a digital component",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0006",
+   "apt": true,
+   "note": "World Bank-supported rollout with private-sector partners"
+  },
+  {
+   "id": "A2",
+   "name": "World Bank Jordan People-Centric Digital Government PforR (2024)",
+   "kind": "institution",
+   "apt": true,
+   "note": "results-based financing applied to DPI"
+  },
+  {
+   "id": "A3",
+   "name": "IDB agriculture data-sharing protocol pilot",
+   "kind": "case",
+   "apt": true,
+   "note": "use-case building block; few details given"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0023",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "permissive licences, interoperability standards and vendor clauses that flow improvements back to shared code"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0027",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "MDBs to fund operating expenses and tie disbursement to effectiveness indicators"
+  },
+  {
+   "id": "O3",
+   "text": "Hard forks split shared code and erode the reuse dividend",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as a risk without a governance remedy"
+  },
+  {
+   "id": "O4",
+   "text": "Many governments lack the institutional capacity to adopt and run reused components",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "sandboxes and vendor marketplaces suggested, but capacity gap left open"
+  },
+  {
+   "id": "O5",
+   "text": "MDB staff incentives (lending volume, practice competition) will keep favouring large siloed loans whatever the instrument design",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "the internal incentive problem IEG documents is not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Ministry budgets and accountability lines typically flow vertically,",
+   "where": "Transforming incentives"
+  },
+  {
+   "id": "Q2",
+   "text": "Realizing the re-use dividend means moving from bespoke projects to shared infrastructure",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Reuse of DPGs and the fragmentation critique are established; the contribution is aiming them at MDB lending instruments as a package.",
+   "refs": [
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "A few apt cases (Ethiopia, Jordan PforR, IDB pilot), thinly described, with no example of a reuse-default lending rule in practice.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Four levers and three global options are sketched, but no sequencing, owner or pilot design; it reads as roundtable conclusions.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Lock-in and maintenance have proposed answers, but forks, capacity and MDBs' own lending incentives are left open, and the size of the dividend is asserted.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "C1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short policy blog summarising a roundtable; numbered levers, consensus tone, no data."
+ }
+}

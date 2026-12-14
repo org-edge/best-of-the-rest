@@ -1,0 +1,112 @@
+{
+  "source_id": "AG42",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0303",
+      "use": "Gives readers the compliance timeline, the guide's main practical takeaway"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0304",
+      "use": "Illustrates the scale that defines the GPAI category"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0305",
+      "use": "Argues every AI developer should care about the Act regardless of location"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "EU AI Act high-level summary (artificialintelligenceact.eu, Future of Life Institute)",
+      "url": "https://artificialintelligenceact.eu/high-level-summary/",
+      "relation": "Covers the same actors, risk tiers and timeline; the guide restates it with examples and adds no analysis",
+      "date": "2024-02-27"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "describes",
+      "ref": "K-0147"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0128",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "kind": "case",
+      "apt": true,
+      "note": "Reasonable parallel for extraterritorial reach, asserted without evidence for AI",
+      "ref": "PR-0240"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed; the guide raises no criticism of the Act",
+      "ref": "OB-0297"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "crucial element to consider for any AI developer or business",
+      "where": "introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "extra-EU countries will adopt similar regulations",
+      "where": "introduction"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "An explainer that restates the Act's structure as already summarised by official and FLI summaries; no new framing.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One precedent (GDPR/Brussels effect), plausible but asserted rather than developed.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "Proposes nothing; it describes the Act's mechanism, with an incorrect application timeline.",
+      "refs": [
+        "C1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "No objections or criticisms of the Act are considered.",
+      "refs": [
+        "O1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explainer with headers, bullets and bold key phrases; pointer emoji before question headings; informal ('and so on'); several typos ('AI Act Act', 'oblications')."
+  },
+  "first_public": "2024-07-14",
+  "first_public_basis": "Medium post date"
+}

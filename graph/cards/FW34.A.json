@@ -1,0 +1,252 @@
+{
+  "source_id": "FW34",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Goldman Sachs estimates about 40% of US jobs are at high risk of AI displacement within 10 years",
+      "kind": "statistic",
+      "use": "Establishes the scale of displacement that justifies a permanent $3,000/month UBI rather than a bridge",
+      "verdict": "misused",
+      "note": "Goldman's baseline is 6-7% of the US workforce displaced if AI is widely adopted (range 3-14%), described as transitory, and it is sceptical of large employment reductions over the next decade",
+      "sources": [
+        {
+          "url": "https://www.goldmansachs.com/insights/articles/how-will-ai-affect-the-global-workforce",
+          "title": "Goldman Sachs: How will AI affect the global workforce?",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Iceland, the UK and Microsoft Japan show a 32-hour week at full pay keeps workers attached to employment",
+      "kind": "precedent",
+      "use": "Supports pairing UBI with a 32-hour week in Phase 1",
+      "verdict": "overstated",
+      "note": "Iceland's trials cut hours to 35-36, mostly by one to three hours, not a four-day week; the UK pilot was self-selected with revenue data from 23 of 61 firms",
+      "sources": [
+        {
+          "url": "https://theconversation.com/the-success-of-icelands-four-day-week-trial-has-been-greatly-overstated-164083",
+          "title": "The Conversation: The success of Iceland's four-day week trial has been greatly overstated",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://www.npr.org/2023/02/21/1158507132/uk-study-companies-four-day-workweek",
+          "title": "NPR: UK study of companies on a four-day workweek",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Consolidating programmes would save $400-600B a year in administrative costs, helping cut net new spending to $1-1.5T",
+      "kind": "statistic",
+      "use": "Part of the cost case that makes a targeted $36,000/year UBI look affordable",
+      "verdict": "contradicted",
+      "note": "Administrative costs of the largest programme, Social Security, are about 0.4-0.6% of its roughly $1.5T outlay (under $10B); savings of $400-600B imply overheads far beyond anything reported",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/OACT/STATS/admin.html",
+          "title": "SSA Office of the Chief Actuary: Administrative expenses",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "By about 2032 AI and robotics will cut a household's living costs by about $21,500 a year (robotaxis at $0.20-0.40/mile, homes 70% cheaper), so a $36,000 UBI buys $57,500",
+      "kind": "causal",
+      "use": "The 'Great Deflation' is what turns UBI into universal high income",
+      "verdict": "unverifiable",
+      "note": "Forecasts with no source or model; cannot be checked either way"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Altman (2021) Moore's Law for Everything",
+      "url": "https://moores.samaltman.com/",
+      "relation": "Same core argument: AI drives costs down and a fund financed by taxes on companies and land pays every adult; the post adds a phased timeline, targeting and a public-inputs contract",
+      "date": "2021-03"
+    },
+    {
+      "id": "P2",
+      "title": "Alaska Permanent Fund Dividend (1982-)",
+      "url": "",
+      "relation": "Resource-rent dividend the Automation Dividend is modelled on",
+      "date": "1982"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0236",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Universal high income via technological deflation",
+      "description": "A fixed basic income becomes a high income in real terms as AI and robotics drive down the cost of transport, housing, food, energy and services",
+      "relation": "extends"
+    },
+    {
+      "id": "K4",
+      "name": "Automation Dividend contract",
+      "description": "Firms receiving public inputs (land, spectrum, energy access, tax credits, research) owe a contractual dividend, plus per-FTE-equivalent contributions for AI/robot labour, into a National Productivity Fund",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0360",
+      "apt": true,
+      "note": "Apt template for a rent-funded citizen dividend, though far smaller than $36,000/year"
+    },
+    {
+      "id": "A2",
+      "name": "GI Bill reintegration of WWII veterans",
+      "kind": "case",
+      "apt": true,
+      "note": "Used as a contrast: it worked because jobs existed"
+    },
+    {
+      "id": "A3",
+      "name": "COVID-19 direct payments (2020-2021)",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows rapid federal cash delivery at scale"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0359",
+      "apt": false,
+      "note": "Iceland's trials are cited as 32-hour full-pay evidence but cut hours to 35-36"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Taxing automation slows its deployment and delays the cost deflation the plan depends on",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says the dividend must be calibrated, without saying how"
+    },
+    {
+      "id": "O2",
+      "text": "Falling production costs need not pass through to consumer prices",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Calls for antitrust enforcement and public procurement, not developed"
+    },
+    {
+      "id": "O3",
+      "text": "A single national amount ignores large regional cost-of-living differences",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Geographically tiered payments"
+    },
+    {
+      "id": "O4",
+      "text": "Material abundance does not supply meaning or purpose",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Lists national service, exploration, science and art"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0455",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Firm and elite capture or avoidance of the dividend obligation not addressed"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0433",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Inflation from $1-1.5T of new spending during the 'valley' before deflation not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "The check doesn't get bigger. The world gets cheaper.",
+      "where": "Phase 3"
+    },
+    {
+      "id": "Q2",
+      "text": "It is not a solution. It is a bridge.",
+      "where": "Phase 1, 32-hour week"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "A Goldman Sachs estimate is reported at several times its actual size and with the opposite conclusion on decade-scale job loss",
+      "refs": [
+        "C1"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Closely follows P1 (deflation plus a capital-funded fund); the public-inputs dividend contract and phased timeline are modest additions.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3",
+        "K4"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Alaska, COVID payments and the GI Bill are apt, but the Iceland trial is misused as 32-hour evidence.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Phased plan with amounts, targeting, offsets and two funding routes, but Phase 3 rests on unmodelled deflation forecasts and the cost offsets do not hold.",
+      "refs": [
+        "C3",
+        "C4",
+        "K4",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Raises several objections but resolves only regional variation; capture, pass-through and inflation in the valley are open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Visionary, confident newsletter: bold thesis lines, short punchy paragraphs, 'not X but Y' couplets, rhetorical questions, many unsourced projections, promotes XPRIZE."
+  },
+  "first_public": "2026-03-29",
+  "first_public_basis": "Substack post date"
+}

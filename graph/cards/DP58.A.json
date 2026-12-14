@@ -1,0 +1,213 @@
+{
+  "source_id": "DP58",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Guerrero's lottocracy replaces a generalist legislature with ~20 single-issue lottery-selected legislatures of 300 members on staggered three-year terms (100 new members a year)",
+      "kind": "empirical",
+      "use": "the main lottocratic model the chapter evaluates",
+      "verdict": "fits",
+      "note": "matches Guerrero's 2021 illustration (300 members, 3-year terms, 100 rotating; 30 SILLs there); the 2024 book uses 20 SILLs of 450",
+      "sources": [
+        {
+          "url": "https://www.law.georgetown.edu/public-policy-journal/wp-content/uploads/sites/23/2021/09/Guerrero.pdf",
+          "title": "Guerrero, The Promise and Peril of Single-Issue Legislatures (2021)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections",
+          "title": "NDPR review of Guerrero, Lottocracy (2024)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Landemore's open democracy abolishes parliaments, parties and elections in favour of randomly selected open mini-publics",
+      "kind": "empirical",
+      "use": "the second model evaluated, set against Guerrero's",
+      "verdict": "overstated",
+      "note": "Landemore says mini-publics could supplement or even replace elected law-making and that parliaments would not disappear",
+      "sources": [
+        {
+          "url": "https://www.swissinfo.ch/eng/politics/parliaments-project-a-distorted-image-of-people-and-their-problems/46196520",
+          "title": "Swissinfo interview with Hélène Landemore",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0021",
+      "use": "the oligarchic-bias case for abolishing elections, reported from Landemore"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Guerrero, Lottocracy: Democracy Without Elections (2024)",
+      "url": "https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections",
+      "relation": "model summarised and critiqued",
+      "date": "2024"
+    },
+    {
+      "id": "P2",
+      "title": "Landemore, Open Democracy (2020)",
+      "url": "",
+      "relation": "model summarised and critiqued",
+      "date": "2020"
+    },
+    {
+      "id": "P3",
+      "title": "Lafont, Democracy without Shortcuts (2020)",
+      "url": "",
+      "relation": "source of the blind-deference objection and the advisory-only conclusion the chapter adopts",
+      "date": "2019"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0025",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0030",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0001",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0020",
+      "kind": "institution",
+      "apt": true,
+      "note": "Athenian offices filled by lot as the democratic method"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0027",
+      "kind": "institution",
+      "apt": true,
+      "note": "Landemore's service-like-jury-duty analogy"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0029",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "notes Guerrero's education requirements may not suffice and competence is contestable"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0046",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "reports Guerrero's budget assembly without endorsing it"
+    },
+    {
+      "id": "O3",
+      "text": "Multiple single-issue bodies may produce incoherent, overlapping policy",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "reports Guerrero's tu quoque about electoral policy swings"
+    },
+    {
+      "id": "O4",
+      "text": "One-term lottery legislators face a revolving door: with no re-election, they may sell influence for later rewards",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "notes enforcement of no-contact rules is hard"
+    },
+    {
+      "id": "O5",
+      "text": "Choosing which experts advise lottery bodies is contestable",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "each credential marker is contestable"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0035",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "restricts mini-publics to an advisory role that enriches, not replaces, public debate"
+    },
+    {
+      "id": "O7",
+      "text": "Delegating to mini-publics shrinks mass participation and leaves non-participants less informed",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "advisory mini-publics feed public debate instead of replacing it"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "experts on tap, not on top",
+      "where": "Objections to Open Democracy (quoting Landemore)"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A textbook survey of Guerrero, Landemore and their critics; its conclusion favouring advisory mini-publics follows Lafont.",
+      "refs": [
+        "P1",
+        "P2",
+        "P3",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Uses Athens and jury duty aptly, but no contemporary assemblies or empirical cases.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Describes Guerrero's design in detail (size, terms, pay, monitoring) but the chapter's own advisory alternative is not specified.",
+      "refs": [
+        "C1",
+        "O6"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages a wide range of objections fairly; its advisory conclusion answers the deference and participation worries but leaves competence, coherence, trade-offs and capture open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7"
+      ]
+    }
+  },
+  "style": {
+    "description": "Textbook excerpt; signposted sections, balanced 'X argues, Y replies' structure, citations by author-year, little rhetoric."
+  },
+  "first_public": "2024",
+  "first_public_basis": "no date shown on post and none in candidates file; cites Guerrero 2024, so not earlier than 2024"
+}

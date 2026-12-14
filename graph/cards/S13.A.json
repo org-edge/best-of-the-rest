@@ -1,0 +1,230 @@
+{
+ "source_id": "S13",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "British Columbia's 2004 Citizens' Assembly sent its STV proposal to a 2005 referendum, where it won majority support (57.7%)",
+   "kind": "empirical",
+   "verdict": "fits",
+   "note": "57.7% yes, but it failed the 60% threshold required to be binding",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/2005_British_Columbia_electoral_reform_referendum",
+     "title": "2005 British Columbia electoral reform referendum",
+     "stance": "supports",
+     "read": true
+    }
+   ],
+   "use": "example of an assembly sending reform straight to voters"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0001",
+   "use": "example of a hot-potato issue handed to citizens"
+  },
+  {
+   "id": "C3",
+   "text": "South Australia handed the nuclear-waste question to a citizens' jury, which rejected it",
+   "kind": "empirical",
+   "use": "hot-potato example for the peeling strategy",
+   "verdict": "fits",
+   "note": "350-member jury, about two-thirds opposed in 2016",
+   "sources": [
+    {
+     "url": "https://www.world-nuclear-news.org/Articles/Citizens-Jury-says-no-to-South-Australian-waste-di",
+     "title": "WNN: Citizens' Jury says no to South Australian waste disposal",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Citizens' assemblies often fail to get follow-through from elected officials",
+   "kind": "empirical",
+   "verdict": "overstated",
+   "note": "Failures exist (Bürgerrat's commission never formed; French convention ~20% adopted unchanged, 51% modified), but OECD data show most processes had over half their recommendations implemented",
+   "sources": [
+    {
+     "url": "https://eprints.soton.ac.uk/504708/1/Citizen_Deliberation_in_Germany_Lessons_from_the_B_rgerrat_Demokratie_.pdf",
+     "title": "Citizen Deliberation in Germany: Lessons from the Bürgerrat Demokratie",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.lse.ac.uk/granthaminstitute/publication/policy-impact-of-the-french-citizens-convention-for-the-climate-untangling-the-fate-of-the-citizens-recommendations/",
+     "title": "LSE Grantham: Policy impact of the French Citizens' Convention for the Climate",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.oecd.org/en/publications/2020/06/innovative-citizen-participation-and-new-democratic-institutions_11aa2baf/full-report/component-7.html",
+     "title": "OECD 2020 (see graph CL-0001: 76% of 55 processes had most recommendations implemented)",
+     "stance": "contradicts",
+     "read": false
+    }
+   ],
+   "use": "why advisory assemblies are not enough"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Bouricius, Democracy Through Multi-Body Sortition (2013)",
+   "url": "https://www.publicdeliberation.net/jpd/vol9/iss1/art11/",
+   "relation": "same multi-body design; this post adds a transition path",
+   "date": "2013"
+  },
+  {
+   "id": "P2",
+   "title": "Owen & Smith, Sortition, rotation, and mandate (2018)",
+   "url": "",
+   "relation": "proposes a sortition chamber with rotation; post rejects mixed chambers",
+   "date": "2018"
+  },
+  {
+   "id": "P3",
+   "title": "Gastil & Wright, Legislature by Lot (2019)",
+   "url": "",
+   "relation": "bicameral hybrid the post argues against",
+   "date": "2018"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0002",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0016",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "peeling transition",
+   "description": "Moving issue areas one at a time from elected bodies to decisive allotted bodies",
+   "relation": "proposes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0013",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "apt": true,
+   "note": "assembly to referendum",
+   "ref": "PR-0021"
+  },
+  {
+   "id": "A2",
+   "name": "Irish Citizens' Assembly (2016-18) and abortion referendum",
+   "kind": "institution",
+   "apt": true,
+   "note": "hot-potato handoff"
+  },
+  {
+   "id": "A3",
+   "name": "South Australia nuclear waste citizens' jury (2016)",
+   "kind": "case",
+   "apt": true,
+   "note": "hot-potato handoff"
+  },
+  {
+   "id": "A4",
+   "name": "Paris Commune (1871)",
+   "kind": "case",
+   "apt": true,
+   "note": "warning against sudden seizure"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Elected and allotted members in one chamber clash over legitimacy",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "separate single-issue bodies avoid head-to-head conflict"
+  },
+  {
+   "id": "O2",
+   "text": "Small committees drawn from a sortition chamber are unrepresentative",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "larger bodies or rotation"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0034",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "conflict-of-interest and hot-potato areas, charter commissions; commenters' doubt left unanswered"
+  },
+  {
+   "id": "O4",
+   "text": "Many separate bodies cannot coordinate budgets and trade-offs",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "start with low-budget bills; deferred"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a sortition democracy with an interconnected network of mini-publics",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Extends the author's multi-body sortition with a concrete issue-by-issue transition; the body design itself is prior work.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "BC, Ireland and South Australia are apt handoff precedents; the Commune is an apt warning.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Sequence, entry points and stewardship are clear; how decisive authority is legally transferred and budgets coordinated is missing.",
+   "refs": [
+    "K3",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves chamber conflict and representativeness; the core 'why would politicians yield' objection is only partly met.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Accessible first-person academic essay; hedged, scenario-driven, historical analogies, inline links."
+ },
+ "first_public": "2024-09-09",
+ "first_public_basis": "Substack post date"
+}

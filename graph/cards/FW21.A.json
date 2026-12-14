@@ -1,0 +1,176 @@
+{
+  "source_id": "FW21",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Removing the two-child limit is the lowest-cost route per point of poverty reduction among the modelled reforms (about £1.8bn, child poverty down 2.6pp)",
+      "kind": "statistic",
+      "use": "Grounds the ranking of incremental reforms by cost-effectiveness",
+      "verdict": "fits",
+      "note": "IFS estimates £3.4bn fully rolled out for about 500,000 fewer poor children (4pp); higher cost level because of roll-out, but a similar cost per point, so the ranking holds",
+      "sources": [
+        {
+          "url": "https://ifs.org.uk/articles/two-child-limit-poverty-incentives-and-cost",
+          "title": "IFS, The two-child limit: poverty, incentives and cost",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Reed and Lansley (2016), Universal Basic Income: an idea whose time has come? Compass",
+      "url": "https://www.compassonline.org.uk/publications/universal-basic-income-an-idea-whose-time-has-come/",
+      "relation": "Models a partial UBI alongside means-tested benefits; FW21 instead strengthens UC step by step",
+      "date": "2016"
+    },
+    {
+      "id": "P2",
+      "title": "Martinelli (2017), Assessing the case for a universal basic income in the UK, IPR Bath",
+      "url": "https://www.bath.ac.uk/publications/assessing-the-case-for-a-universal-basic-income-in-the-uk/",
+      "relation": "Shows the cost-adequacy trade-off of full UBI; FW21 responds with incremental reforms",
+      "date": "2017"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0220"
+    },
+    {
+      "id": "K2",
+      "name": "Incremental path to UBI",
+      "description": "Move an existing means-tested system towards universality, unconditionality and adequacy through costed steps rather than a big-bang UBI",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Iron triangle of benefit design",
+      "description": "Trade-off between generosity, low marginal effective tax rates and cost",
+      "relation": "describes"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0226",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "UK Child Benefit universality (1946-2012)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working universal benefit, used to argue for removing its means test"
+    },
+    {
+      "id": "A2",
+      "name": "UK single-tier State Pension",
+      "kind": "institution",
+      "apt": true,
+      "note": "Near-universal flat payment in the existing system"
+    },
+    {
+      "id": "A3",
+      "apt": true,
+      "note": "Live basic income pilot in the UK",
+      "ref": "PR-0363"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Accepted: reforms redistribute disincentives rather than remove them",
+      "ref": "OB-0446"
+    },
+    {
+      "id": "O2",
+      "text": "Static microsimulation ignores behavioural and labour-supply responses",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; authors doubt responses can be predicted"
+    },
+    {
+      "id": "O3",
+      "text": "Some reforms appear to raise poverty (elderly, Child Benefit means test)",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Explained as an artefact of a floating poverty line when the median rises"
+    },
+    {
+      "id": "O4",
+      "text": "Incremental reforms are not a real UBI",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues they advance UBI's normative aims and match how parties reform"
+    },
+    {
+      "id": "O5",
+      "text": "A 3pp basic and 6pp higher income tax rise may be politically infeasible",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "no ultimate solution to the so-called 'iron triangle' of benefit policy",
+      "where": "work incentives"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A new, costed incremental framing on top of well-known UK UBI modelling; individual reforms are familiar policy asks.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Anchored in several working UK institutions and a live pilot.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Each reform is specified, costed and financed with budget-neutral tax rates in an open model, ready to test; behaviour is not modelled.",
+      "refs": [
+        "K2",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles measurement and 'not real UBI' objections, but work incentives, behaviour and tax feasibility remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Policy working paper; plain, table-led, careful with caveats, British spelling."
+  },
+  "first_public": "2024-02",
+  "first_public_basis": "working paper release; IPR Bath launch blog post dated 2024-02-29"
+}

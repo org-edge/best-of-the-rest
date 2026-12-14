@@ -1,0 +1,165 @@
+{
+  "source_id": "SP43",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Journals sell prestige rather than truth, and peer review amounts to a popularity contest",
+      "kind": "causal",
+      "use": "The diagnosis that justifies replacing centralised review with a marketplace of ideas",
+      "verdict": "overstated",
+      "note": "Review decisions are noisy (about 23% of NeurIPS decisions flip between committees) but most authors report that review improves their papers; noise is not the same as popularity.",
+      "sources": [
+        {
+          "url": "https://blog.neurips.cc/2021/12/08/the-neurips-2021-consistency-experiment",
+          "title": "The NeurIPS 2021 Consistency Experiment",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://ils.unc.edu/courses/2015_fall/inls700_001/Readings/Ware2008-PRCPeerReview.pdf",
+          "title": "Ware M (2008) Peer review: benefits, perceptions and alternatives",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Ritchie's Science Fictions ignores COVID-era censorship and citizen scientists, so it defends establishment science too uncritically",
+      "kind": "empirical",
+      "use": "The basis for dismissing the book's reform agenda as insufficient",
+      "verdict": "overstated",
+      "note": "The book appeared on 14 July 2020, months into the pandemic, so most of the COVID-era controversies the post has in mind came after it was written.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Science_Fictions",
+          "title": "Science Fictions (Wikipedia)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Ritchie S (2020) Science Fictions",
+      "url": "https://en.wikipedia.org/wiki/Science_Fictions",
+      "relation": "The book under review; SP43 rejects its incremental reform agenda",
+      "date": "2020-07-14"
+    },
+    {
+      "id": "P2",
+      "title": "Mastroianni A (2022) The rise and fall of peer review",
+      "url": "https://www.experimental-history.com/p/the-rise-and-fall-of-peer-review",
+      "relation": "Earlier case against pre-publication review; SP43 adds a professional critic role and library forums",
+      "date": "2022-12"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Professional science critic",
+      "description": "A dedicated role, outside the research role, that evaluates scientific claims for the public, like a film or restaurant critic",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "University library as open review forum",
+      "description": "Libraries host pre- and post-publication review and revision open to the public and citizen scientists",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0295",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Film and restaurant critics",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Reasonable for an independent evaluator role, though science claims need specialist checking that criticism of taste does not"
+    },
+    {
+      "id": "A2",
+      "name": "PLOS (Public Library of Science)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Real open-access publisher offered as a seed for public libraries of science"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Who pays science critics, and how are they selected and kept independent of capture by industry or ideology?",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0625",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0626",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The professional science critic and library-as-forum are new framings, though they echo post-publication review and science sleuthing.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One loose analogy and PLOS; existing independent evaluators (sleuths, PubPeer) that would anchor the critic role are not used.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Roles are named but funding, selection, authority and how critiques feed back into the record are missing.",
+      "refs": [
+        "K1",
+        "K2",
+        "O1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "No objection is raised or answered, including capture of critics and noise in open forums.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Polemical book-review essay; rhetorical framing, social-media handles, no data."
+  },
+  "first_public": "2025-07-14",
+  "first_public_basis": "Substack post date"
+}

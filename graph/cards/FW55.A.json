@@ -1,0 +1,263 @@
+{
+  "source_id": "FW55",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Social Security's administrative overhead is under 1%, showing a universal cash programme can be cheap to run",
+      "kind": "statistic",
+      "use": "Backs the claim that UBI shrinks bureaucracy while a job guarantee grows it",
+      "verdict": "fits",
+      "note": "SSA reports administrative expenses of about 0.4-0.6% of total OASDI cost in 2021-2025",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/OACT/STATS/admin.html",
+          "title": "SSA Office of the Chief Actuary: Administrative expenses",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Only about 1 in 5 eligible people actually receive targeted benefits",
+      "kind": "statistic",
+      "use": "Central to the case that targeting fails and universality is needed",
+      "verdict": "contradicted",
+      "note": "Take-up is far higher for the main programmes: SNAP about 83% (2012), EITC about 73-85% by state, WIC 53-85%; the figure may fit TANF alone but not targeted benefits generally. The author admits it is unsourced",
+      "sources": [
+        {
+          "url": "https://www.brookings.edu/articles/cutting-poverty-by-increasing-program-participation/",
+          "title": "Brookings: Cutting poverty by increasing program participation",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Forecasters say about 50% of jobs could be lost to machines in the next couple of decades",
+      "kind": "statistic",
+      "use": "Sets the urgency that makes UBI the 'foundation' rather than an add-on",
+      "verdict": "misused",
+      "note": "Echoes Frey-Osborne's 47%, which measured technical automatability with no timeline and explicitly did not estimate actual job loss; task-based OECD estimates are about 14%",
+      "sources": [
+        {
+          "url": "https://www.oxfordmartin.ox.ac.uk/opinion/view/404",
+          "title": "Oxford Martin: Automation and the future of work, understanding the numbers",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Basic income experiments show higher graduation rates, more entrepreneurship, higher savings and fewer hospitalisations",
+      "kind": "empirical",
+      "use": "Evidence that unconditional cash is used productively, answering the 'handouts' objection",
+      "verdict": "overstated",
+      "note": "Mincome's 8.5% fall in hospital visits is quasi-experimental and contested; the large US RCT (OpenResearch) found entrepreneurial intentions but no rise in business starts and no human-capital gains",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mincome",
+          "title": "Mincome",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+          "title": "Vivalt et al. NBER w32719",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Of thousands of people asked what they would do with $1,000 more a month, 99% gave a good answer",
+      "kind": "statistic",
+      "use": "Anecdotal support that recipients would use UBI well",
+      "verdict": "unverifiable",
+      "note": "Author's own unrecorded interviews; no data published"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tcherneva (2020) The Case for a Job Guarantee",
+      "url": "",
+      "relation": "echoes",
+      "date": "2020"
+    },
+    {
+      "id": "P2",
+      "title": "Hoynes and Rothstein (2019) Universal Basic Income in the US and Advanced Countries",
+      "url": "https://www.nber.org/papers/w25538",
+      "relation": "echoes",
+      "date": "2019-02"
+    },
+    {
+      "id": "P3",
+      "title": "Widerquist (2017) The Cost of Basic Income: Back-of-the-Envelope Calculations",
+      "url": "https://widerquist.com/wp-content/uploads/2024/03/The-Cost-of-Basic-Income-Back-of-the-Envelope-Calculations-75.pdf",
+      "relation": "Net-cost argument the letter relies on informally ('the wealthy pay back more')",
+      "date": "2017"
+    },
+    {
+      "id": "P4",
+      "title": "Spross (2017) Why America needs both a UBI and a job guarantee (The Week)",
+      "url": "https://theweek.com/articles/700117/why-america-needs-both-ubi-job-guarantee",
+      "date": "2017-06-05",
+      "relation": "Already pairs a UBI with a job guarantee as complements; the letter adds Universal Basic Assets funding",
+      "found_by": "vocabulary"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0234",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "name": "Universal Basic Assets",
+      "description": "Funding a basic income from fees on shared assets such as land, pollution, spectrum and patents",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "US Social Security",
+      "kind": "institution",
+      "apt": true,
+      "note": "Apt example of a near-universal cash programme with low overhead"
+    },
+    {
+      "id": "A2",
+      "name": "New Deal public works programmes (WPA)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Apt precedent for the job-guarantee side; used to argue for both"
+    },
+    {
+      "id": "A3",
+      "name": "Bootstraps two-year cash trial (21 participants)",
+      "kind": "case",
+      "apt": false,
+      "note": "Author's own documentary project with 21 people, no control and no published results; not evidence for national policy"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Universal payments are wasteful because the rich receive them",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Net-transfer argument: higher earners pay back more in tax than they receive"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0458",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "UBI by automatic deposit needs little administration, citing Social Security overhead"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0433",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says UBI can be a net transfer and links elsewhere; no analysis"
+    },
+    {
+      "id": "O4",
+      "text": "UBI is politically infeasible",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Predicts grassroots growth"
+    },
+    {
+      "id": "O5",
+      "text": "Work gives dignity, structure and inclusion that cash cannot",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Separates 'work' from 'jobs' but does not answer the social-inclusion case for a job guarantee"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0429",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Labour-supply reductions not discussed"
+    },
+    {
+      "id": "O7",
+      "text": "A UBI sends more to middle-income than poor households compared with targeted programmes",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "misses no one",
+      "where": "Case for UBI first"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Spross (2017) had already argued UBI and a job guarantee are complements; the letter adds Universal Basic Assets funding but no new mechanism beyond P4 and P3.",
+      "refs": [
+        "P4",
+        "P3",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Social Security and the New Deal are apt, but the author's own 21-person trial is leaned on as evidence.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Delivery (automatic deposit) and funding sources are sketched, but no amount, cost or tax schedule is given.",
+      "refs": [
+        "K3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Addresses many objections in turn but resolves only waste and bureaucracy; inflation, feasibility, work effects and targeting stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7"
+      ]
+    }
+  },
+  "style": {
+    "description": "Emotional first-person open letter ('Dear Progressives', 'I love you'), conversational, numbered recommendations, many inline links, occasional profanity and hyperbole."
+  },
+  "first_public": "2018-06-12",
+  "first_public_basis": "Medium byline date"
+}

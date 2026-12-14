@@ -1,0 +1,168 @@
+{
+  "source_id": "AG35",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0286",
+      "use": "AI compute is concentrated in a few firms, the premise for public provision"
+    },
+    {
+      "id": "C2",
+      "text": "The 1930s Rural Electrification Administration extended electricity to rural America that private utilities had left unserved",
+      "kind": "precedent",
+      "use": "main historical precedent that public provision of infrastructure works",
+      "verdict": "fits",
+      "note": "About 10% of rural homes had power in 1935 and about 90% by 1945, via federal low-cost loans to farmer cooperatives",
+      "sources": [
+        {
+          "url": "https://www.history.com/news/new-deal-great-depression-rural-electrification",
+          "title": "History.com: How the New Deal brought electricity to rural America",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Public AI Network, Public AI White Paper (2024)",
+      "url": "https://zenodo.org/records/13914560/files/Public%20AI%20White%20Paper-15.pdf",
+      "relation": "already proposes public compute, open data and open models with public governance; the post restates this as 'Civic AI'",
+      "date": "2024-10"
+    },
+    {
+      "id": "P2",
+      "title": "Vanderbilt Policy Accelerator, The Global Rise of Public AI (2025)",
+      "url": "https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2025/05/05220054/The-Global-Rise-of-Public-AI.pdf",
+      "relation": "surveys public AI layers and institutions in more detail",
+      "date": "2025-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0123",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Civic AI Institutes",
+      "description": "Independent public bodies that steward shared AI infrastructure, convene stakeholders and act as custodians of trust, with a tiered ecosystem where private firms compete on applications above a public base",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Rural Electrification Administration (1935)",
+      "kind": "institution",
+      "apt": true,
+      "note": "public finance of under-served infrastructure; checked in C2"
+    },
+    {
+      "id": "A2",
+      "name": "ARPANET as state-funded precursor of the internet",
+      "kind": "case",
+      "apt": true,
+      "note": "apt for public seeding of a platform later built on privately"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0213",
+      "apt": true,
+      "note": "BBC as a chartered body with operational independence"
+    },
+    {
+      "id": "A4",
+      "name": "TCP/IP as an open protocol layer",
+      "kind": "analogy",
+      "apt": true,
+      "note": "fits the tiered public-base / private-application model"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "State-run infrastructure is slow and bureaucratic",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "answered only rhetorically: speed is 'redistributed', with no evidence"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0261",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "no funding model or cost estimate given"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0262",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "independence asserted via the BBC model, but capture risk not analysed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a latticework of compute, data, and models",
+      "where": "proposal section"
+    },
+    {
+      "id": "Q2",
+      "text": "stewards of infrastructure, conveners of stakeholders, and custodians of trust",
+      "where": "institutions section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Rebrands the public AI agenda (public compute, open data, open models) already set out in the Public AI white paper; the Civic AI Institute label adds little new.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt precedents (REA, ARPANET, BBC, TCP/IP) that match the proposed public-base model, though used briefly.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Sketches layers, institutions and a tiered ecosystem, but no funding, governance rules or pilot path.",
+      "refs": [
+        "K2",
+        "Q1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the bureaucracy and utopianism objections but answers them rhetorically; funding and capture left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Essayistic and aspirational; many abstract triads ('stewards, conveners, custodians'), no data, long paragraphs."
+  },
+  "first_public": "2025-07-11",
+  "first_public_basis": "Substack post date"
+}

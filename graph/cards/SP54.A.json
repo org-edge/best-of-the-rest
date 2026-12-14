@@ -1,0 +1,165 @@
+{
+  "source_id": "SP54",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2021",
+  "first_public_basis": "candidates year (Towards Data Science post; no finer date found in one search)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "At NIPS 2016 about 36% of reviewers were recruited from author volunteers/nominations, and about 7 in 10 of those new reviewers were PhD students",
+      "kind": "statistic",
+      "use": "evidence that reviewer pools are diluted with inexperienced reviewers as submissions grow",
+      "verdict": "fits",
+      "note": "Shah et al. 2018 table: volunteer pool 1,176 of 3,233 reviewers (36.4%), 827 of them students (about 70%)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1708.09794",
+          "title": "Design and Analysis of the NIPS 2016 Review Process (Shah et al.)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Posting a preprint on arXiv correlates with higher acceptance for papers by well-known authors, undermining double-blind review",
+      "kind": "empirical",
+      "use": "basis for the double-blind infringement issue",
+      "verdict": "fits",
+      "note": "Bharadhwaj et al. 2020 find a significant positive correlation on ICLR 2019-2020 data and explicitly disclaim causation; the article reports it as correlation",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2007.00177",
+          "title": "De-anonymization of authors through arXiv submissions during double-blind review",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Shah et al. 2018, Design and Analysis of the NIPS 2016 Review Process",
+      "url": "https://arxiv.org/pdf/1708.09794",
+      "relation": "SP54 summarises this and similar studies; adds no new data",
+      "date": "2017-08"
+    },
+    {
+      "id": "P2",
+      "title": "Bharadhwaj et al. 2020, De-anonymization of authors through arXiv submissions during double-blind review",
+      "url": "https://arxiv.org/pdf/2007.00177",
+      "relation": "source of the preprint-bias issue and the anonymous-arXiv fix SP54 repeats",
+      "date": "2020-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0290",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Randomised reviewer assignment",
+      "description": "Assign reviewers to papers at random (within competence) instead of by bidding, to block collusion and torpedo reviewing",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "NIPS 2016 and ICML 2020 open calls for author/self-nominated reviewers",
+      "kind": "case",
+      "apt": true,
+      "note": "documented expansion of reviewer pools"
+    },
+    {
+      "id": "A2",
+      "name": "ISCA 2019 collusion allegations (Huixiang Chen case)",
+      "kind": "case",
+      "apt": true,
+      "note": "used to illustrate bidding fraud; the article notes the official committee found no misconduct"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Banning or anonymising preprints slows the sharing of knowledge",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged as a cost, no resolution"
+    },
+    {
+      "id": "O2",
+      "text": "Random reviewer assignment lowers expertise match between reviewers and papers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged"
+    },
+    {
+      "id": "O3",
+      "text": "Reviewer courses and mentoring show little or no lasting effect on review quality",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed; the article relies on mentoring as a fix"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0648",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "named via the preprint-reputation finding, fixes only sketched"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "creaking under several years of exponentiating growth",
+      "where": "Reviewer recruitment (quoting Langford)"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Collects issues and fixes already documented in P1, P2 and conference blogs; no new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Grounded in documented ML conference cases that are apt, but the fixes themselves are not anchored in working precedents.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Each issue gets one or two candidate fixes (courses, random assignment, rankings, page limits) with no design or test path.",
+      "refs": [
+        "K1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Honestly names the trade-offs of its fixes but resolves none, and misses evidence that training does little.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Student blog summary of a preprint: numbered problem sections, bracketed citations, measured and modest tone."
+  }
+}

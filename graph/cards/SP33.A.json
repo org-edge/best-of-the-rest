@@ -1,0 +1,185 @@
+{
+  "source_id": "SP33",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Publication and citation rates differ sharply across disciplines, so single metrics such as impact factor or raw counts mislead when compared across fields",
+      "kind": "empirical",
+      "use": "Motivates a field-specific, multi-feature index and metric pluralism",
+      "verdict": "fits",
+      "note": "Leiden Manifesto principle 6 (account for field variation; top maths journals IF ~3 vs cell biology ~30).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leiden_Manifesto",
+          "title": "Leiden Manifesto (Wikipedia)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Electoral Studies (Elsevier) charges an APC of about $3,000 ($2,730, later $3,020), so JQD:DM's 133 free articles kept about $400,000 in academia",
+      "kind": "statistic",
+      "use": "Values diamond-OA editorship (A3) as money kept from publishers; supports a side argument, not the k-index itself",
+      "verdict": "fits",
+      "note": "A journal directory lists the APC at about EUR 3,090 (~$3,500), consistent with a rising fee near $3,000; Elsevier's price list is a spreadsheet not opened. $400k is an upper bound assuming every article would pay the APC.",
+      "sources": [
+        {
+          "url": "https://www.academicjobs.com/academic-journals/637",
+          "title": "AcademicJobs journal profile: Electoral Studies",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.letpub.com/journal-selector/journal/11754",
+          "title": "LetPub: Electoral Studies (APC not listed)",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://kevinmunger.substack.com/p/introducing-the-k-index",
+          "title": "SP33 post (re-read for the APC passage)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Ioannidis, Klavans & Boyack 2016, Multiple Citation Indicators and Their Composite across Scientific Disciplines (PLoS Biology)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4930269",
+      "relation": "Already combines total, single-author, first/last-author and co-author-adjusted (Hm) citations into one composite; the k-index adds methods citations, recency, outside reach and per-feature caps",
+      "date": "2016-07"
+    },
+    {
+      "id": "P2",
+      "title": "Hicks et al. 2015, The Leiden Manifesto for research metrics",
+      "url": "https://en.wikipedia.org/wiki/Leiden_Manifesto",
+      "relation": "Already argues for multiple indicators and against false precision",
+      "date": "2015-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0288",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Capped composite researcher metric (k-index)",
+      "description": "An open composite of citation features, each capped at a share of the score so no single behaviour can be maximised",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Research.com D-index",
+      "kind": "institution",
+      "apt": true,
+      "note": "Live rival metric used to show metrics are choices"
+    },
+    {
+      "id": "A2",
+      "name": "OpenAlex open bibliographic database",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working open data source for the index"
+    },
+    {
+      "id": "A3",
+      "name": "Journal of Quantitative Description: Digital Media (diamond OA)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used to show money kept in academia"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Adding another metric just adds to the competing standards rather than fixing anything (xkcd 'standards')",
+      "resolved": true,
+      "raised_by_paper": false,
+      "how": "The post's thesis answers it: pluralism of metrics is the point, since it denaturalises any single one"
+    },
+    {
+      "id": "O2",
+      "text": "The k-index weights are chosen by theory, not validated",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a caveat"
+    },
+    {
+      "id": "O3",
+      "text": "OpenAlex data quality (split author profiles, unverified journal coverage) distorts individual scores",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a caveat"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0620",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Caps stop maximising one feature but not gaming each (e.g. solo papers, methods self-citation)"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Deans can't read, but they can count.",
+      "where": "opening"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Composite indicators with solo-author and co-author-adjusted citations already exist (Ioannidis et al. 2016); the per-feature cap and 'outside reach' are small additions.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt references to live metric and data infrastructure, but no evidence on how metric pluralism has played out anywhere.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A concrete, computed index on open data for 36,000 scholars that others could test, though its weights are unvalidated.",
+      "refs": [
+        "K2",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "The pluralism argument meets the 'one more standard' objection, but validity, data quality and gaming stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Wry, self-aware academic blog; jokes, half-satirical framing, data screenshots, first person."
+  },
+  "first_public": "2026-08-24",
+  "first_public_basis": "Substack post date"
+}

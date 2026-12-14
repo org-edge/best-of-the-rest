@@ -1,0 +1,185 @@
+{
+ "source_id": "DX28",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-05",
+ "first_public_basis": "report publication date (World Bank Fast Payments Toolkit, May 2022)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0018",
+   "use": "reused check: mandatory participation of large institutions drove rapid adoption"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0015",
+   "use": "reused check: about 110 million people had made or received a Pix within about two years, the headline adoption evidence"
+  },
+  {
+   "id": "C3",
+   "text": "No existing legal provisions had to be amended to implement Pix; the central bank acted under its existing powers",
+   "kind": "empirical",
+   "use": "key transferable lesson: a central bank can build a fast payment rail without new legislation",
+   "verdict": "fits",
+   "note": "Legal commentary confirms Pix rests on Law 4.595/1964, Law 12.865/2013 and BCB Resolution 1/2020; the same piece notes a 2025 USTR challenge to the BCB's dual regulator-operator role",
+   "sources": [
+    {
+     "url": "https://www.migalhas.com.br/depeso/444289/a-legitimidade-do-banco-central-na-gestao-do-pix",
+     "title": "Migalhas: A legitimidade do Banco Central na gestao do Pix",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Individuals pay nothing to send Pix and merchant fees average about 0.15%",
+   "kind": "statistic",
+   "use": "cost advantage that explains merchant and consumer uptake",
+   "verdict": "overstated",
+   "note": "Free P2P sending fits, but BCB economists with the BIS put the average merchant cost at 0.22% per transaction (vs about 1% debit, 2.2% credit)",
+   "sources": [
+    {
+     "url": "https://www.infomoney.com.br/?p=1824394",
+     "title": "InfoMoney: Pix cheaper than cards for merchants, say BCB economists (Mar 2022)",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Pix volume exceeded TED and DOC combined, and by end-2021 Pix usage exceeded all other payment instruments",
+   "kind": "statistic",
+   "use": "shows Pix displaced incumbent instruments, not just added volume",
+   "verdict": "overstated",
+   "note": "Pix passed TED, DOC, cheque and boleto combined by mid-2021, but only overtook debit cards in January 2022 and credit cards in February 2022",
+   "sources": [
+    {
+     "url": "https://tecnoblog.net/456752/presidente-banco-central-pix-supera-doc-ted-cheque-boleto/",
+     "title": "Tecnoblog: Pix supera soma de TED, DOC e boleto",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.bloomberglinea.com/english/two-years-since-launching-pix-is-the-most-used-payment-method-in-brazil/",
+     "title": "Bloomberg Linea: Two years since launching, Pix is the most-used payment method in Brazil",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Duarte, Frost, Gambacorta, Koo Wilkens and Shin (2022), Central banks, the monetary system and public payment infrastructures: lessons from Brazil's Pix (BIS Bulletin 52)",
+   "url": "https://www.bis.org/publ/bisbull52.htm",
+   "relation": "the BIS bulletin already draws the central-bank-as-operator lessons; DX28 is a more detailed descriptive case in a standard toolkit format",
+   "date": "2022-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Central bank as owner-operator of a fast payment rail",
+   "description": "The central bank acts as regulator, overseer, operator and rulebook owner of a retail instant payment system, mandates participation of large institutions and prices at cost recovery",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "the case described"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0019",
+   "apt": true,
+   "note": "Pix messaging uses ISO 20022"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0051",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "describes payer authentication, transaction holds of up to 30-60 minutes, a shared fraud-marker database and the Special Refund Mechanism"
+  },
+  {
+   "id": "O2",
+   "text": "Admitting non-bank payment institutions brings technical, AML/CFT and cybersecurity risks",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "names the risks and sets sponsorship and capital rules, without evidence these suffice"
+  },
+  {
+   "id": "O3",
+   "text": "A central bank that both regulates and operates a payment rail competes unfairly with private payment providers",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "presents the dual role only as a strength; competition effects are reduced to the open-API rationale"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "none of the incumbent legal provisions had to be amended or modified",
+   "where": "legal framework"
+  },
+  {
+   "id": "Q2",
+   "text": "not interoperable with any pre-existing means of payment",
+   "where": "interoperability"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A descriptive case study; the central-bank-operator lessons were already drawn by the BIS and others.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "The case itself is a strong working precedent, but few comparisons to other fast payment systems are drawn.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Detailed, replicable design: mandatory participation threshold, RTGS settlement, alias directory, QR standards, pricing and fraud tools, with a two-year build timeline.",
+   "refs": [
+    "C3",
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Fraud and security risks are engaged with concrete tools; non-bank risks and the regulator-operator conflict are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Multilateral toolkit case study: structured chapters, tables of statistics, neutral to promotional tone; some internal inconsistencies in dates and shares."
+ }
+}

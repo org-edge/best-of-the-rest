@@ -1,0 +1,241 @@
+{
+  "source_id": "FW11",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About 40% of global employment is exposed to AI, about 60% in advanced economies, 40% in emerging markets and 26% in low-income countries",
+      "kind": "statistic",
+      "use": "Sets the scale of the problem and the cross-country divide the policy section rests on",
+      "verdict": "fits",
+      "note": "Correctly computed from the Felten-Raj-Seamans AIOE index on ILO occupation data; 'exposed' is a relative, method-dependent measure, and other methods give very different shares",
+      "sources": [
+        {
+          "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md",
+          "title": "IMF SDN/2024/001 (methodology section)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.oxfordmartin.ox.ac.uk/opinion/view/404",
+          "title": "Oxford Martin: Automation and the future of work, understanding the numbers",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+          "title": "ILO 2023: Generative AI and jobs",
+          "stance": "context",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Roughly half of exposed jobs in advanced economies may be negatively affected by AI, the rest may gain",
+      "kind": "statistic",
+      "use": "Headline risk figure behind the safety-net and retraining recommendations",
+      "verdict": "overstated",
+      "note": "The high/low complementarity split is made at the median of a relative index, so a roughly even split is largely built in by the threshold, not an empirical finding about harm",
+      "sources": [
+        {
+          "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md",
+          "title": "IMF SDN/2024/001 (C-AIOE categories, median thresholds)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In every modelled scenario AI raises capital-income and wealth inequality, even when total income rises for all",
+      "kind": "causal",
+      "use": "Grounds the call for redistributive fiscal policy and AI property-rights rules",
+      "verdict": "fits",
+      "note": "Follows from the calibrated task-based model in which high earners hold most capital; a model result, honestly labelled as such and conditional on calibration to UK labour-share change 1980-2014",
+      "sources": [
+        {
+          "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md",
+          "title": "IMF SDN/2024/001 (scenario section)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Over a third of workers leaving low-complementarity jobs move to higher-complementarity roles, with wage gains; non-college and older workers move less",
+      "kind": "empirical",
+      "use": "Supports the claim that reallocation is possible but uneven, motivating targeted retraining",
+      "verdict": "fits",
+      "note": "Drawn from Brazil and UK microdata in the note; consistent with Goldman Sachs's own finding that displacement effects tend to be transitory",
+      "sources": [
+        {
+          "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md",
+          "title": "IMF SDN/2024/001 (reallocation evidence)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.goldmansachs.com/insights/articles/how-will-ai-affect-the-global-workforce",
+          "title": "Goldman Sachs: How will AI affect the global workforce?",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Felten, Raj and Seamans (2021) Occupational, industry and geographic exposure to AI (AIOE)",
+      "url": "",
+      "relation": "Exposure index used directly; the note applies it globally rather than extending it",
+      "date": "2021"
+    },
+    {
+      "id": "P2",
+      "title": "Pizzinelli et al. (2023) Labor market exposure to AI: cross-country differences and distributional implications (IMF WP)",
+      "url": "",
+      "relation": "Source of the complementarity adjustment; the note largely summarises and extends it to 142 countries",
+      "date": "2023-10"
+    },
+    {
+      "id": "P3",
+      "title": "Oxford Insights (2022) Government AI Readiness Index",
+      "url": "",
+      "relation": "Close precursor of the note's AI Preparedness Index, which uses similar pillars",
+      "date": "2022-12"
+    },
+    {
+      "id": "P4",
+      "title": "Gmyrek, Berg and Bescond (2023) Generative AI and jobs (ILO)",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+      "relation": "Alternative augmentation-vs-automation exposure estimate the note cites",
+      "date": "2023-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0218",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0219",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "AI Preparedness Index (AIPI)",
+      "description": "Country index of digital infrastructure, innovation and economic integration, human capital and labour policy, and regulation, used to rank readiness to benefit from AI",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Decline in the UK labour share 1980-2014 (used to calibrate AI displacement)",
+      "kind": "case",
+      "apt": true,
+      "note": "Reasonable historical calibration for a capital-biased technology shock, though AI may differ"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0353",
+      "apt": true,
+      "note": "Earlier automation exposure literature (Autor, Acemoglu-Restrepo) used as the lineage of the method"
+    },
+    {
+      "id": "A3",
+      "name": "Occupational switching in Brazil and UK labour microdata",
+      "kind": "case",
+      "apt": true,
+      "note": "Observed mobility out of low-complementarity jobs anchors the reallocation argument"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0425",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Complementarity adjustment and explicit statement that exposure is not substitution"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0427",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation (static analysis, fixed task content); not modelled"
+    },
+    {
+      "id": "O3",
+      "text": "Median-split exposure categories are relative by construction, so headline shares of 'negatively affected' jobs depend on an arbitrary threshold",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "text": "Policy recommendations are a generic list without costing, sequencing or evidence that they work for AI-specific displacement",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "almost 40 percent of global employment is exposed to AI",
+      "where": "Executive summary"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A global synthesis applying P1 and P2 to 142 countries plus a readiness index close to P3; new application and framing rather than a new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "P3",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Grounded in apt historical and microdata precedents (labour-share decline, observed occupational switching, earlier automation literature).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The diagnostic model ties exposure, complementarity and inequality together clearly, but the policy side is a menu of goals without design or a path to test.",
+      "refs": [
+        "C3",
+        "O4"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages the main measurement objection and lists limitations candidly, but static-model and threshold objections remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Institutional staff-note prose: measured, hedged, chart-led, standard IMF structure with no rhetorical drama."
+  },
+  "first_public": "2024-01-14",
+  "first_public_basis": "IMF Staff Discussion Note publication date"
+}

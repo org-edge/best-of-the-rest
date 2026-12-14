@@ -1,0 +1,233 @@
+{
+  "source_id": "AG44",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The SEC treats 'AI washing' (false claims of using AI) as securities fraud and is enforcing against it",
+      "kind": "empirical",
+      "use": "shows existing law already reaches AI misrepresentation, supporting the doctrine-first approach",
+      "verdict": "fits",
+      "note": "SEC settled AI-washing charges against Delphia and Global Predictions in March 2024 ($400k), under the Advisers Act rather than the 1933 Securities Act the post names",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/newsroom/press-releases/2024-36",
+          "title": "SEC Press Release 2024-36: SEC charges two investment advisers with misleading statements about AI",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "No-fault compensation funds such as the US vaccine injury program handle residual harm from socially valuable but risky products",
+      "kind": "precedent",
+      "use": "anchors the pooled-compensation move for residual AI harms",
+      "verdict": "fits",
+      "note": "VICP is a no-fault alternative to tort since 1988, funded by a per-dose excise tax",
+      "sources": [
+        {
+          "url": "https://www.hrsa.gov/vaccine-compensation/about",
+          "title": "HRSA: About the National Vaccine Injury Compensation Program",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0284",
+      "use": "nuclear insurance pools cited as a model for pooled compensation"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Chopra & White, A Legal Theory for Autonomous Artificial Agents (2011)",
+      "url": "https://press.umich.edu/Books/A/A-Legal-Theory-for-Autonomous-Artificial-Agents",
+      "relation": "already proposes applying agency law to autonomous artificial agents",
+      "date": "2011"
+    },
+    {
+      "id": "P2",
+      "title": "Using Agency Law to Tame AI Agents (arXiv 2502.18359, 2025)",
+      "url": "https://arxiv.org/pdf/2502.18359",
+      "relation": "recent work on agency doctrine for LLM agents; the post adds capability-conditioned scienter and a traceability duty",
+      "date": "2025-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Agency law for AI agents",
+      "description": "Treat autonomous AI agents under agency doctrine: authority defined by permissions, scopes and capability grants, with principal liability",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Capability-conditioned scienter",
+      "description": "Deployer liability scales with what was known or knowable about a model's capabilities from evals and system cards; first surprise is a defence, later ones are not",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Architectural traceability duty",
+      "description": "A legal duty to build AI systems that can be investigated (audit logs, provenance, agent identity); illegibility is itself a breach",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0117",
+      "relation": "extends"
+    },
+    {
+      "id": "K5",
+      "ref": "K-0116",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Workers' compensation",
+      "kind": "institution",
+      "apt": true,
+      "note": "no-fault pooling for residual harm in a productive activity"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0210",
+      "apt": true,
+      "note": "strict liability for ultrahazardous activities"
+    },
+    {
+      "id": "A3",
+      "name": "National Vaccine Injury Compensation Program",
+      "kind": "institution",
+      "apt": true,
+      "note": "checked in C2"
+    },
+    {
+      "id": "A4",
+      "name": "CERCLA (Superfund) liability",
+      "kind": "institution",
+      "apt": true,
+      "note": "retroactive, joint liability for diffuse harms"
+    },
+    {
+      "id": "A5",
+      "name": "Restatement (Third) of Agency",
+      "kind": "institution",
+      "apt": true,
+      "note": "existing doctrine to extend"
+    },
+    {
+      "id": "A6",
+      "ref": "PR-0204",
+      "apt": true,
+      "note": "nuclear insurance pools"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0251",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "traceability duty makes the AI's role investigable; illegibility is a breach"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0252",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "examples where regulation created markets (HIPAA, PCI-DSS, SOC 2); concedes bad regulation exists"
+    },
+    {
+      "id": "O3",
+      "text": "A human is always in the loop, so the human bears responsibility",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "learned-intermediary doctrine fails when physicians cannot assess AI outputs, making them liability shields"
+    },
+    {
+      "id": "O4",
+      "text": "The agent only did what it was told, so the user is solely responsible",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "agency law and documented authority scopes allocate responsibility"
+    },
+    {
+      "id": "O5",
+      "text": "Insurers cannot price novel, correlated AI tail risks, so pooled compensation may be unavailable or underfunded",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Accountability isn't a metaphysical property of an agent.",
+      "where": "The Memo"
+    },
+    {
+      "id": "Q2",
+      "text": "The regulation is the market.",
+      "where": "The Frame Is the Problem"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Agency law for AI agents predates it (Chopra and White), but the four-move package with capability-conditioned scienter and a traceability duty is a fresh synthesis.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Several apt working precedents for each move: workers' comp, VICP, CERCLA, nuclear pools, strict liability, Restatement of Agency.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The four moves fit together and map to technical hooks (MCP permissions, audit logs), but there is no route to adoption by courts or legislatures.",
+      "refs": [
+        "K1",
+        "K2",
+        "K3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 4,
+      "reason": "Answers the main accountability-gap objections in turn; insurability of correlated tail risk is missed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long first-person lawyer's essay; memoir opening, punchy aphorisms, 'not X but Y' turns and italics for emphasis."
+  },
+  "first_public": "2026-05-05",
+  "first_public_basis": "Medium post date"
+}

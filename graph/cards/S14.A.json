@@ -1,0 +1,179 @@
+{
+ "source_id": "S14",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Elections attract a disproportionate number of people with special interests or narcissistic traits",
+   "kind": "empirical",
+   "use": "Part of the case that elections select the wrong people and should be replaced by lot",
+   "verdict": "overstated",
+   "note": "Research links narcissism to higher political participation, but the post gives no evidence on candidates or office-holders specifically.",
+   "sources": [
+    {
+     "url": "https://www.psu.edu/news/research/story/higher-narcissism-may-be-linked-more-political-participation",
+     "title": "Higher narcissism may be linked to more political participation (Penn State)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0022",
+   "use": "Support for the claim that sortition produces evidence-based decisions"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0021",
+   "use": "Elections favour those who can afford to campaign"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Bouricius, peeling strategy for incremental transfer of policy areas to sortition bodies",
+   "url": "",
+   "relation": "Cited by the post; the post applies it to constitutional reform first",
+   "date": "2013"
+  },
+  {
+   "id": "P2",
+   "title": "Guerrero, Against Elections: The Lottocratic Alternative (2014) / Lottocracy (2024)",
+   "url": "https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections",
+   "relation": "Full case for replacing elections with lot-selected bodies; the post adds an Article V convention route",
+   "date": "2014"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0002",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Sortition-based Article V constitutional convention",
+   "description": "Using state calling resolutions under Article V to convene a constitutional convention of randomly selected citizens",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0020",
+   "apt": true,
+   "note": "Classical selection by lot"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0022",
+   "apt": true,
+   "note": "Juries as long-standing lot-selected bodies"
+  },
+  {
+   "id": "A3",
+   "name": "US Article V convention procedure (never used)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Legal route the proposal relies on; untested"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0029",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Experts advise, citizens decide ('on tap, not on top')"
+  },
+  {
+   "id": "O2",
+   "text": "An Article V convention could propose harmful or runaway amendments",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Three-quarters of states must still ratify"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0034",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Argues state legislators are easier to lobby than Congress; no evidence or plan"
+  },
+  {
+   "id": "O4",
+   "text": "Elected state legislators have no incentive to call a convention whose aim is to replace elected politicians",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0035",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Elections are fundamentally inconsistent with democracy.",
+   "where": "The Politician Exit Ramp"
+  },
+  {
+   "id": "Q2",
+   "text": "Experts should be on tap, not on top.",
+   "where": "FAQ"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies existing lottocratic proposals (P1, P2) to a new route, an Article V convention of citizens chosen by lot.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Athens, juries and Article V are apt but general; no specific citizens' assembly is examined as a model.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Sample size, selection, running rules and how 34 states would be won are all deferred; only the legal route is named.",
+   "refs": [
+    "K2",
+    "A3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers competence and runaway-convention worries, but not the incentive problem for state legislators or the legitimacy objection.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy post with FAQ format; slogans and aphorisms, conversational, moderately dramatic."
+ },
+ "first_public": "2025-05-23",
+ "first_public_basis": "Substack post date"
+}

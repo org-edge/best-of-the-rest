@@ -1,0 +1,180 @@
+{
+  "source_id": "FW62",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "UC standard allowance from April 2023 is about £85/week for a single person and £134 for a couple aged 25+",
+      "kind": "statistic",
+      "use": "Baseline showing current adequacy gap",
+      "verdict": "fits",
+      "note": "£368.74 and £578.82 a month convert to about £85 and £134 a week",
+      "sources": [
+        {
+          "url": "https://www.youngwomenstrust.org/blog/how-benefits-will-increase-april-2023/",
+          "title": "How benefits will increase April 2023",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "JRF/Trussell Essentials Guarantee proposes about £120/week single and £200 couple",
+      "kind": "statistic",
+      "use": "Benchmark for an adequate floor",
+      "verdict": "fits",
+      "note": "JRF page now gives £120 single and £205 couple, uprated to 2026/27; consistent with the 2023 figure",
+      "sources": [
+        {
+          "url": "https://www.jrf.org.uk/social-security/guarantee-our-essentials-reforming-universal-credit-to-ensure-we-can-all-afford-the",
+          "title": "JRF: Guarantee our Essentials",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "4.2 million children were in poverty in 2021/22 official figures",
+      "kind": "statistic",
+      "use": "Scale of the problem",
+      "verdict": "fits",
+      "note": "HBAI relative poverty after housing costs, 29% of children",
+      "sources": [
+        {
+          "url": "https://cpag.org.uk/news/official-child-poverty-statistics-350000-more-children-poverty-numbers-will-rise",
+          "title": "CPAG: Official child poverty statistics",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "JRF and Trussell Trust, Guarantee our Essentials (2023)",
+      "url": "https://www.jrf.org.uk/social-security/guarantee-our-essentials-reforming-universal-credit-to-ensure-we-can-all-afford-the",
+      "relation": "One of the proposals the post summarises",
+      "date": "2023-02"
+    },
+    {
+      "id": "P2",
+      "title": "IPPR Scotland Minimum Income Guarantee (2021); Commission on Social Security (2022)",
+      "url": "",
+      "relation": "Reviewed proposals; post adds comparison, no new design",
+      "date": "2021"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Minimum income guarantee",
+      "description": "A defined income floor below which no household falls, with deductions and sanctions limited",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0220",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "name": "Independent body for setting benefit levels",
+      "description": "An arm's-length body to define adequacy and uprate benefits",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "UK pandemic furlough scheme and £20 UC uplift",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows the state can raise the floor quickly"
+    },
+    {
+      "id": "A2",
+      "name": "Wales basic income pilot for care leavers",
+      "kind": "institution",
+      "apt": true,
+      "note": "Mentioned as live experiment"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "UBI is too expensive and politically hard to sell",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues for a targeted guarantee instead"
+    },
+    {
+      "id": "O2",
+      "text": "Means-testing brings complexity, incomplete take-up and poverty traps",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says means-testing should be a last resort, without a design"
+    },
+    {
+      "id": "O3",
+      "text": "An individual rather than household basis is hard with a means test",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named only"
+    },
+    {
+      "id": "O4",
+      "text": "Cost and work-incentive effects of a higher floor",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A careful comparative review of existing MIG proposals; no new design.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable UK precedents (furlough, UC uplift, Welsh pilot).",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Compares mechanisms of others but proposes none of its own; direction only.",
+      "refs": [
+        "K1",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the hard problems candidly but leaves most unresolved, and omits cost and incentives.",
+      "refs": [
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Measured academic blog; long lists of proposals with figures, careful caveats, British spelling"
+  },
+  "first_public": "2023-05-22",
+  "first_public_basis": "blog post date"
+}

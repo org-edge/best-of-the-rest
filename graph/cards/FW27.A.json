@@ -1,0 +1,166 @@
+{
+  "source_id": "FW27",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Four-day week trials leave workers more exhausted, with a frantic pace and disorganised management",
+      "kind": "empirical",
+      "use": "Central reason for opposing the four-day week",
+      "verdict": "contradicted",
+      "note": "The largest UK pilot found lower burnout and stress and 56 of 61 firms continuing; a faster pace was reported, but not net exhaustion.",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2023/02/21/1158507132/uk-study-companies-four-day-workweek",
+          "title": "NPR: UK study of companies on a four-day workweek",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Four-day week trial samples are small and biased toward already flexible firms",
+      "kind": "empirical",
+      "use": "Grounds scepticism of positive trial results",
+      "verdict": "fits",
+      "note": "Independent critique notes self-selected, unrepresentative, mostly office-based participants and survey attrition.",
+      "sources": [
+        {
+          "url": "https://uts.edu.au/news/2023/03/challenging-hype-4-day-work-week",
+          "title": "UTS: Challenging the hype of the 4-day work week",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Covering a four-day week requires extra staff, which would lower salaries or raises",
+      "kind": "causal",
+      "use": "Economic objection to the model",
+      "verdict": "unverifiable",
+      "note": "Asserted without evidence; pilots largely ran 100-80-100 without new hires, so no wage evidence either way was found.",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "UTS (2023) Challenging the hype of the 4-day work week",
+      "url": "https://uts.edu.au/news/2023/03/challenging-hype-4-day-work-week",
+      "relation": "Evidence-based critique of trial design; FW27 offers a personal, less evidenced critique",
+      "date": "2023-03"
+    },
+    {
+      "id": "P2",
+      "title": "Autonomy / 4 Day Week UK pilot results (2023)",
+      "url": "https://www.npr.org/2023/02/21/1158507132/uk-study-companies-four-day-workweek",
+      "relation": "The evidence FW27 argues against without engaging",
+      "date": "2023-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0225",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0359",
+      "apt": false,
+      "note": "Characterised as producing frantic, disorganised work, contrary to their reported wellbeing outcomes"
+    },
+    {
+      "id": "A2",
+      "name": "Author's own fully remote job",
+      "kind": "case",
+      "apt": true,
+      "note": "Anecdote supporting remote work as the alternative"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Pilot evidence shows lower burnout and high continuation rates",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    },
+    {
+      "id": "O2",
+      "text": "The critique targets compressed hours, while most pilots cut hours (100-80-100)",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    },
+    {
+      "id": "O3",
+      "text": "Good planning can make a shorter week work",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Rebutted by assertion that urgent requests break plans"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "five calmer days",
+      "where": "Point 1"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "selective_evidence",
+      "reason": "Cites trial reports only for negatives while ignoring their main wellbeing and continuation findings",
+      "refs": [
+        "C1",
+        "A1"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates familiar objections (intensification, staffing, self-selection) already set out in evidence-based critiques.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Rests on personal anecdote; the one appeal to trials misrepresents them.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The alternative (more remote work, an occasional day off) is a preference, with no design or test.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Answers the one objection it raises by assertion and ignores the pilot evidence and the reduced-hours model.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Personal numbered-list polemic; first person, rhetorical questions, informal asides, closes by inviting disagreement."
+  },
+  "first_public": "2023-11-24",
+  "first_public_basis": "Substack post date"
+}

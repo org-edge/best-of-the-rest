@@ -1,0 +1,197 @@
+{
+ "source_id": "AG06",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "LLMs display emergent capabilities that appear unpredictably with scale, so application-agnostic audits cannot anticipate all risks",
+   "kind": "empirical",
+   "use": "Motivates why existing auditing procedures must be redesigned for LLMs and why model audits plus continuous application audits are needed",
+   "verdict": "superseded",
+   "note": "Fitted the evidence in Feb 2023 (Wei et al. 2022 emergence); Schaeffer et al. (Apr 2023) later showed many jumps are metric artefacts.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2206.07682",
+     "title": "Emergent Abilities of Large Language Models (Wei et al., 2022)",
+     "date": "2022-06-15",
+     "stance": "supports",
+     "read": false
+    },
+    {
+     "url": "https://arxiv.org/abs/2304.15004v2",
+     "title": "Are Emergent Abilities of Large Language Models a Mirage? (Schaeffer et al.)",
+     "stance": "contradicts",
+     "read": true,
+     "date": "2023-04-28"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Commercial gender classifiers were markedly less accurate for darker-skinned women",
+   "kind": "empirical",
+   "use": "Example showing why audits must test model performance across groups",
+   "verdict": "fits",
+   "note": "Gender Shades: error up to 34.7% for darker-skinned females versus 0.8% for lighter-skinned males.",
+   "sources": [
+    {
+     "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+     "title": "Gender Shades (Buolamwini and Gebru, 2018)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The (draft) EU AI Act lacks equivalents of governance and model audits for general-purpose LLMs",
+   "kind": "empirical",
+   "use": "Policy gap the blueprint is meant to fill",
+   "verdict": "fits",
+   "note": "True of the draft when written; the final Act's Article 55 later added model evaluation and adversarial testing for GPAI with systemic risk, in line with the recommendation.",
+   "sources": [
+    {
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55",
+     "title": "AI Act Article 55 (AI Act Service Desk)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Closing the AI accountability gap: an end-to-end framework for internal algorithmic auditing (Raji et al., 2020)",
+   "url": "https://arxiv.org/abs/2001.00973v1",
+   "relation": "Earlier lifecycle audit framework (SMACTR) for internal audits; this paper adds an external, three-level structure linking provider governance, the pre-trained model and downstream applications",
+   "source_ref": null,
+   "date": "2020-01"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Three-layered LLM auditing",
+   "description": "Coordinated external governance audits of providers, model audits of pre-trained LLMs and application audits of downstream products, with outputs from each layer feeding the others",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0141",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Financial statement auditing",
+   "kind": "institution",
+   "apt": true,
+   "note": "Mature model of independent, mandatory, standardised external audit"
+  },
+  {
+   "id": "A2",
+   "name": "Product certification and medical device regulators",
+   "kind": "institution",
+   "apt": true,
+   "note": "Existing sector bodies that could host application audits"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0227",
+   "name": "NYC Local Law 144 bias audits",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working example of mandated application-level algorithm audits"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Without a designated, independent audit institution and enforcement, audit claims cannot be verified",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Lists five possible auditor arrangements and their trade-offs but leaves the choice open"
+  },
+  {
+   "id": "O2",
+   "text": "Normative targets such as fairness and truthfulness are contested and hard to measure validly",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Pragmatist answer: refine practical operationalisations iteratively rather than wait for philosophical agreement"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0290",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges collusion risk, access limits and benchmark saturation without a remedy"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0289",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes open-source and personalised models could challenge the provider-centred approach"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "No auditing procedure is stronger than the institutions backing it.",
+   "where": "Section 6"
+  },
+  {
+   "id": "Q2",
+   "text": "External audits are required to ensure that LLMs are ethical",
+   "where": "Section 3.2"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A clear new synthesis: linking governance, model and application audits with feedback between them goes beyond Raji et al.'s internal lifecycle audit, but builds on established audit practice.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Explicit, apt parallels to financial audit, product certification, sector regulators and NYC LL144.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "The three layers, their outputs and hand-offs are specified, with recommendations to providers and policymakers; no pilot and the auditor institution is unspecified.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Limitations are candidly named and contested norms are answered, but who audits, auditor capture and open-weight models remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "Q1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic, systematic and heavily signposted ('seven claims', numbered sections); British spelling, measured tone, some repetition."
+ },
+ "first_public": "2023-02",
+ "first_public_basis": "arXiv v1 (month from arXiv identifier 2302.08500; abs page showed no submission history)"
+}

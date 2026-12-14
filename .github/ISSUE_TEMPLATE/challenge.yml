@@ -1,0 +1,17 @@
+name: Challenge a score
+description: Disagree with a score, a claim check or a classification
+title: "[Challenge] "
+labels: [challenge]
+body:
+  - type: input
+    id: source
+    attributes: {label: Source id, description: "From the reading list or data/sources.csv, e.g. J03"}
+    validations: {required: true}
+  - type: dropdown
+    id: what
+    attributes: {label: What do you disagree with?, options: [Idea score, How score, Evidence check (a claim verdict), Red flag, "Missing prior work", "Date (first public version)", Topic tagging]}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Why, description: "Point to the record you disagree with and the evidence. Every score links to its sources, so the disagreement can be specific."}
+    validations: {required: true}

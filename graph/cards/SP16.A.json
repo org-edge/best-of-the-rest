@@ -1,0 +1,202 @@
+{
+  "source_id": "SP16",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The Health Research Council of New Zealand has run partially randomised Explorer Grants since 2013; most surveyed applicants accept it, though 75% did not spend less time applying",
+      "kind": "empirical",
+      "use": "Shows partial randomisation is workable and acceptable in a live funder",
+      "verdict": "fits",
+      "note": "Liu et al. survey: 63% found lottery acceptable for Explorer Grants, 75% no change in preparation time; 39% response, funded applicants more positive.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6996170",
+          "title": "The acceptability of using a lottery to allocate research funding: a survey of applicants (Liu et al. 2020)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The Volkswagen Foundation's Experiment! lottery trial increased risky proposals and diversity, with 84% of recipients saying it encouraged risk",
+      "kind": "empirical",
+      "use": "Main evidence that partial randomisation achieves its aims",
+      "verdict": "fits",
+      "note": "Evaconsult evaluation: 84% of grantees say it encourages risk; women's share of awards rose from ~1/6 to ~1/4, partly demographic; grantee-only survey.",
+      "sources": [
+        {
+          "url": "https://www.volkswagenstiftung.de/en/news/news/everyone-equal-lottery-drum",
+          "title": "Everyone Is Equal in the Lottery Drum (Volkswagen Foundation)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Research Funding: the Case for a Modified Lottery (Fang & Casadevall 2016, mBio)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+      "relation": "Proposed the modified lottery; the handbook adds funder case studies, an experiment design toolkit and an implementation checklist",
+      "date": "2016-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Partial randomisation in grant funding",
+      "description": "Peer review identifies fundable proposals; a lottery selects among the grey-zone middle group, with clear winners funded directly",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Experimental research funding",
+      "description": "Funders run randomised, quasi-experimental and shadow-panel trials on their own selection processes across the grant cycle",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0300",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "HRC New Zealand Explorer Grants lottery",
+      "kind": "institution",
+      "apt": true,
+      "note": "Running since 2013, extended to other schemes"
+    },
+    {
+      "id": "A2",
+      "name": "Volkswagen Foundation Experiment! partial randomisation",
+      "kind": "institution",
+      "apt": true,
+      "note": "2017-2021 trial with external evaluation"
+    },
+    {
+      "id": "A3",
+      "name": "SNSF drawing of lots as tiebreaker (Postdoc.Mobility, then all schemes)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Bayesian ranking identifies grey zone"
+    },
+    {
+      "id": "A4",
+      "name": "FWF 1000 Ideas programme",
+      "kind": "institution",
+      "apt": true,
+      "note": "Jury plus lottery"
+    },
+    {
+      "id": "A5",
+      "name": "J-PAL and Education Endowment Foundation trial programmes",
+      "kind": "institution",
+      "apt": true,
+      "note": "Models for routine experimentation by funders in other fields"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Lotteries undermine merit-based decisions and may lower application quality",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Lottery applies only to proposals already judged fundable by peer review; a supplement, not an alternative"
+    },
+    {
+      "id": "O2",
+      "text": "Randomisation stigmatises winners and erodes trust in the funder",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Transparency measures: notarised, filmed draws, legal basis, option not to disclose who won by lot"
+    },
+    {
+      "id": "O3",
+      "text": "Evidence of benefit comes from small seed schemes and surveys of winners, so effects on research outcomes are unknown",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; urges proper evaluation but trials so far are not randomised against a control"
+    },
+    {
+      "id": "O4",
+      "text": "Partial randomisation does not reduce applicant effort, since most do not spend less time applying",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Reported from HRC survey without a remedy"
+    },
+    {
+      "id": "O5",
+      "text": "Applicants and panels may game the cut-off between direct funding and the lottery pool",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "useful supplement – but not an alternative",
+      "where": "lessons learned"
+    },
+    {
+      "id": "Q2",
+      "text": "is blind to quality",
+      "where": "lessons learned"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The modified lottery predates it (P1); the contribution is a practical framework for funder self-experimentation (K2) and synthesis of cases.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Built on several working funder schemes plus mature experimentation programmes in other fields, all apt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 5,
+      "reason": "Diagnose-design-evaluate process, decision points, experiment designs and a step-by-step checklist give a direct path to piloting.",
+      "refs": [
+        "K2",
+        "Q1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers merit and trust objections with design features, but evidence of outcome effects remains weak and applicant effort and gaming are unaddressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Practitioner handbook: structured parts, boxed case studies, checklists; neutral institutional tone."
+  },
+  "first_public": "2021-12",
+  "first_public_basis": "RoRI working paper, initial version Dec 2021 (figshare page); 2nd ed. June 2022"
+}

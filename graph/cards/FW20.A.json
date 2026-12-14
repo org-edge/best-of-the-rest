@@ -1,0 +1,164 @@
+{
+  "source_id": "FW20",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0455",
+      "use": "Benchmark the Compton results are contrasted with (global cash transfers do not reduce work)"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0453",
+      "use": "Closest US comparison, also finding reduced earned income and employment"
+    },
+    {
+      "id": "C3",
+      "text": "Stockton's SEED guaranteed income pilot found increased full-time employment among recipients",
+      "kind": "empirical",
+      "use": "Contrary US evidence the paper sets its findings against",
+      "verdict": "fits",
+      "note": "SEED reported full-time employment rising from 28% to 40% vs 5 points in controls; small sample (125 recipients), preliminary.",
+      "sources": [
+        {
+          "url": "https://www.npr.org/sections/money/2021/03/09/975009239/results-from-the-city-that-just-gave-away-cash",
+          "title": "NPR Planet Money: Results from the city that just gave away cash",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Vivalt et al. (2024) The Employment Effects of a Guaranteed Income (OpenResearch), NBER w32719",
+      "url": "https://nber.org/papers/w32719",
+      "relation": "Larger, longer US RCT with similar labour-supply reduction; FW20 adds a payment-frequency arm and housing-security outcomes",
+      "date": "2024-07"
+    },
+    {
+      "id": "P2",
+      "title": "Banerjee, Hanna, Kreindler, Olken (2017) Debunking the Stereotype of the Lazy Welfare Recipient",
+      "url": "https://www.hks.harvard.edu/centers/cid/publications/faculty-working-papers/debunking-stereotype-lazy-welfare-recipient",
+      "relation": "Developing-country null on work; FW20 finds a US exception",
+      "date": "2015"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0221",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0355",
+      "apt": true,
+      "note": "Compton is itself one of the short-term monthly guaranteed-income pilots"
+    },
+    {
+      "id": "A2",
+      "name": "Stockton SEED guaranteed income pilot",
+      "kind": "case",
+      "apt": true,
+      "note": "Direct US comparator"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0362",
+      "apt": true,
+      "note": "Global cash-transfer evidence used as benchmark"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0429",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Finds a modest, mostly insignificant participation drop and a significant earned-income fall; reports it rather than resolves it"
+    },
+    {
+      "id": "O2",
+      "text": "A 51% endline response rate may bias estimates",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as limitation"
+    },
+    {
+      "id": "O3",
+      "text": "Transfers coincided with COVID-era stimulus, confounding effects",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Randomisation means both arms received stimulus; contrast remains valid"
+    },
+    {
+      "id": "O4",
+      "text": "Small, time-limited transfers cannot show what a permanent or larger guaranteed income would do",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Household Responses to Guaranteed Income",
+      "where": "Title"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Adds a randomised payment-frequency arm and a US result that departs from the global pattern; an incremental but useful extension of the guaranteed-income RCT literature.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Explicitly benchmarks against several working programmes (global cash transfers, OpenResearch, Stockton, Chelsea), all apt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A clean RCT design with pre-specified arms; design implications (frequency, targeting) are testable, though not developed into a policy blueprint.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Candid on attrition and generalisability, and handles the stimulus confound by design, but the main limits are named rather than resolved.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard NBER empirical paper: neutral, table-heavy, carefully hedged on significance."
+  },
+  "first_public": "2024-11",
+  "first_public_basis": "NBER working paper issue date"
+}

@@ -1,0 +1,152 @@
+{
+  "source_id": "FW44",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "There are over two million call-centre workers in the US whose jobs AI could displace (Yang)",
+      "kind": "statistic",
+      "use": "Illustrates the scale of displacement",
+      "verdict": "fits",
+      "note": "BLS counts about 2.86 million customer service representatives (May 2023), consistent with 'over two million'",
+      "sources": [
+        {
+          "url": "https://www.bls.gov/oes/2023/may/oes434051.htm",
+          "title": "BLS OES, Customer Service Representatives, May 2023",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "AI displacement could be three to four times that of the early industrial revolution",
+      "kind": "statistic",
+      "use": "Grounds the claim that this transition differs from past ones",
+      "verdict": "unverifiable",
+      "note": "Unsourced comparison; no basis for the multiple found",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Yang (2018), The War on Normal People",
+      "url": "https://en.wikipedia.org/wiki/The_War_on_Normal_People",
+      "relation": "Source of the Freedom Dividend proposal the post summarises",
+      "date": "2018-04"
+    },
+    {
+      "id": "P2",
+      "title": "Paine (1797), Agrarian Justice",
+      "url": "https://en.wikipedia.org/wiki/Agrarian_Justice",
+      "relation": "Historic basic-income argument the post cites",
+      "date": "1797"
+    },
+    {
+      "id": "P3",
+      "title": "Banerjee et al. (2023), UBI short-term results from Kenya",
+      "url": "https://conference.nber.org/conf_papers/f192616.pdf",
+      "relation": "echoes",
+      "source_ref": "FW06",
+      "date": "2023-09"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "describes",
+      "ref": "K-0220"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Past industrial revolutions",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used as a contrast: past displacement created new jobs"
+    },
+    {
+      "id": "A2",
+      "name": "Paine and Spence basic income proposals",
+      "kind": "case",
+      "apt": true,
+      "note": "Intellectual precedent, not a working institution"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "UBI does not solve loss of purpose and meaning from work",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised rhetorically, no answer"
+    },
+    {
+      "id": "O2",
+      "text": "UBI is only part of a solution (Altman)",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Quoted, not developed"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed",
+      "ref": "OB-0445"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "no longer if AI is going to take our jobs, but simply when",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Summarises others' views and Yang's existing proposal.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Mentions industrial revolutions and Paine but no working UBI precedents or pilots.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No mechanism: UBI named, no design, financing or path beyond quoting Yang.",
+      "refs": [
+        "K1",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Objections are listed by quotation, none answered; financing ignored.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Collage of video quotes from public figures with brief linking prose; ends by inviting comments."
+  },
+  "first_public": "2023-04-25",
+  "first_public_basis": "Medium post date"
+}

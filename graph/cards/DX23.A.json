@@ -1,0 +1,231 @@
+{
+ "source_id": "DX23",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-08-15",
+ "first_public_basis": "report version stamp v20190815 in file name",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A Ramboll meta-analysis estimates net social value from common information exchange of about SEK 1.2 billion a year (906 million to 1.3 billion), with benefits exceeding costs after 3-5 years",
+   "kind": "statistic",
+   "use": "the only quantified case for the building-block programme",
+   "verdict": "unverifiable",
+   "note": "The Ramboll report is not published alongside; DIGG's own later benefit-method document stresses that such ex ante estimates rest on stacked assumptions and cannot be checked",
+   "sources": [
+    {
+     "url": "https://digg.se/download/18.129a4fef1939e2e1c1f12ebc/1651216374522/informationsutbyte_underlag_nyttoanalys_metod_20210129.pdf",
+     "title": "DIGG (2021): Informationsutbyte, underlag nyttoanalys metod",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Countries that succeeded with common building blocks mandated their use by public bodies (e.g. Finland's KaPa law) alongside central funding and governance",
+   "kind": "precedent",
+   "use": "grounds the proposal to put building-block duties in statute and require national initiatives to use them",
+   "verdict": "fits",
+   "note": "Finland's audit office confirms public organisations are as a rule obliged to use Suomi.fi services built under KaPA, while noting fragmented steering and users' limited influence",
+   "sources": [
+    {
+     "url": "https://vtv.fi/en/report/current-status-and-development-of-the-suomi-fi-services/",
+     "title": "NAOF Finland: Current status and development of the Suomi.fi services",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Denmark's free release of address data (from 2002) yielded about DKK 471 million in benefits in 2005-2009 against about EUR 2 million in costs",
+   "kind": "statistic",
+   "use": "evidence that open basic data delivers large returns, mostly to the private sector",
+   "verdict": "fits",
+   "note": "Independent value assessment gives EUR 62 million direct benefit 2005-2009 (about DKK 460 million) against about EUR 2 million cost",
+   "sources": [
+    {
+     "url": "https://opendatahandbook.org/value-stories/en/danish-address-registry/",
+     "title": "Open Data Handbook: Danish address registry",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Finland's KaPa programme cost about EUR 70 million against a EUR 120 million allocation",
+   "kind": "statistic",
+   "use": "shows a comparable building-block programme can be delivered within budget",
+   "verdict": "fits",
+   "note": "Finnish Ministry of Finance confirms KaPA completed on schedule and under budget; the exact figures were not found in the pages read",
+   "sources": [
+    {
+     "url": "https://vm.fi/en/-/kapa-ohjelman-palvelut-ovat-valmistuneet-aikataulussa-ja-alle-budjetin",
+     "title": "Ministry of Finance Finland: KaPA services completed on schedule and under budget",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Finland National Architecture for Digital Services (KaPA) programme, 2014-2017",
+   "url": "https://vm.fi/en/-/kapa-ohjelman-palvelut-ovat-valmistuneet-aikataulussa-ja-alle-budjetin",
+   "relation": "the nearest working model; DX23 adapts the mandated, centrally funded building-block approach to Sweden but rejects importing X-Road wholesale in favour of developing existing systems",
+   "date": "2014"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0037",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Statutory building-block responsibility in a decentralised administration",
+   "description": "Assigning legal, technical, semantic and organisational responsibility for each shared digital building block to named agencies by statute, funded by appropriations, with existing systems developed rather than replaced",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "studied in depth; the report rejects adopting it wholesale on Ramboll's advice"
+  },
+  {
+   "id": "A2",
+   "name": "Finland KaPA programme and Suomi.fi services",
+   "kind": "institution",
+   "apt": true,
+   "note": "mandated use, free connection, central funding"
+  },
+  {
+   "id": "A3",
+   "name": "Denmark basic data programme and Datafordeler",
+   "kind": "institution",
+   "apt": true,
+   "note": "free basic data with measured returns; programme delayed and expanded"
+  },
+  {
+   "id": "A4",
+   "name": "Singapore APEX government API gateway",
+   "kind": "institution",
+   "apt": true,
+   "note": "API-based reusable building blocks funded centrally at start"
+  },
+  {
+   "id": "A5",
+   "name": "Norway Altinn and ID-porten",
+   "kind": "institution",
+   "apt": true,
+   "note": "mandated national platforms with cost estimates"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0044",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "the whole proposal answers bilateral, sector-specific builds with shared building blocks and mandatory use"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0041",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "compares voluntary funding, usage charges and appropriations and recommends appropriations with named agency responsibility"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0065",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "notes authorities reluctant to share under GDPR and secrecy law and calls for a legal commission, without a design for the interim"
+  },
+  {
+   "id": "O4",
+   "text": "Benefits only appear once major actors adopt, so shared building blocks may stall short of critical mass",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "cites peer countries on critical mass and requires national initiatives to use blocks, but municipalities are not compelled"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "flags concentrated information and wider attack surface from federations and calls for per-block security analyses, which are not done"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Information provision in the public sector is not primarily a technical challenge.",
+   "where": "summary"
+  },
+  {
+   "id": "Q2",
+   "text": "the solution most likely to support the digitalisation of public administration",
+   "where": "funding options"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Adapts the Finnish and Danish building-block model to Sweden; the statutory responsibility split is a local institutional design rather than a new idea.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Systematic comparison of seven countries, several analysed in depth with costs, legal bases and governance, all apt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Names prioritised blocks, lead agencies, costed 2019-2022 assignments, a funding model and a legal-commission path, though cost-benefit analysis is deferred.",
+   "refs": [
+    "K3",
+    "Q2",
+    "C1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Fragmentation and funding objections are answered; data-sharing reluctance, critical mass and security are named but left to future work.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Translated Swedish government report: long, procedural, cautious, heavy on tables and appendices; no rhetoric."
+ }
+}

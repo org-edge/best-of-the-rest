@@ -1,0 +1,194 @@
+{
+  "source_id": "FW03",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0453",
+      "use": "Core finding: moderate reduction in employment and hours from $1,000/month over three years"
+    },
+    {
+      "id": "C2",
+      "text": "Household income excluding transfers fell about 29 cents per dollar transferred, with partners also cutting hours",
+      "kind": "statistic",
+      "use": "Extends the labour-supply effect to the household and sets the marginal propensity to earn used in the structural model",
+      "verdict": "fits",
+      "note": "Reported from linked UI records and surveys; magnitude larger than Mincome's small hours reductions but in the same direction, and the authors state the comparison with prior work",
+      "sources": [
+        {
+          "url": "https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+          "title": "Vivalt et al. NBER w32719",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mincome",
+          "title": "Mincome (labour-supply results, Hum and Simpson)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The transfer produced no detectable improvement in job quality or human capital; freed time went mainly to leisure",
+      "kind": "empirical",
+      "use": "Undercuts the common claim that cash lets people search for better jobs or train, which shapes the policy conclusion",
+      "verdict": "fits",
+      "note": "Pre-registered outcomes with tight confidence intervals (job-quality index effects above 0.028 SD ruled out); entrepreneurial intentions rose but business starts did not",
+      "sources": [
+        {
+          "url": "https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+          "title": "Vivalt et al. NBER w32719",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://fortune.com/2024/09/04/sam-altman-backed-study-guaranteed-income-widely-misinterpreted-ubi-personal-finance/",
+          "title": "Fortune: Sam Altman-backed study widely misinterpreted",
+          "stance": "context",
+          "read": false
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "US negative income tax experiments 1968-1980 (Robins 1985 synthesis)",
+      "url": "",
+      "relation": "Earlier randomised income-guarantee trials; this study fixes their selection, attrition and misreporting problems with admin data and high response rates",
+      "date": "1985"
+    },
+    {
+      "id": "P2",
+      "title": "Cesarini et al. (2017) The effect of wealth on individual and household labor supply: evidence from Swedish lotteries",
+      "url": "",
+      "relation": "Lottery-wealth estimates of labour supply; this study finds larger effects for a low-income US sample with monthly payments",
+      "date": "2015-11"
+    },
+    {
+      "id": "P3",
+      "title": "Hoynes and Rothstein (2019) Universal Basic Income in the US and Advanced Countries",
+      "url": "https://www.nber.org/papers/w25538",
+      "relation": "Review arguing pilots would do little to settle the main open questions; this study answers part of the labour-supply question directly",
+      "date": "2019-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0221",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0361",
+      "apt": true,
+      "note": "Explicitly compared, with their design flaws noted"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0360",
+      "apt": true,
+      "note": "Cited as a universal transfer with small labour effects; differences in size and universality acknowledged"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0355",
+      "apt": true,
+      "note": "Other US guaranteed-income pilots (Chelsea Eats, Baby's First Years) with little employment effect"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Self-reported survey outcomes may be biased by participants knowing they are in a cash study",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Main estimates rest on linked state UI earnings records and a $50/month control arm that keeps both groups engaged"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0444",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "General-equilibrium effects of a scaled-up programme flagged as future work"
+    },
+    {
+      "id": "O3",
+      "text": "A known three-year transfer may produce different behaviour from a permanent programme",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Discussed via the structural model, which over-smooths and cannot match the time pattern; persistence left to follow-up"
+    },
+    {
+      "id": "O4",
+      "text": "UI records miss gig and self-employment income, so measured earnings falls could partly be reclassification",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Survey measures that include self-employment and gig work give similar hours and income effects"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "does not appear offset by other productive activities",
+      "where": "Abstract / conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Not a new institution, but the largest, best-measured US RCT of guaranteed income, resolving known flaws of P1 and giving direct evidence on the question P3 said pilots would not settle.",
+      "refs": [
+        "P1",
+        "P2",
+        "P3",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Explicit, apt comparison with NIT experiments, Alaska's dividend and other US pilots, with differences stated.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Randomised design with admin and survey data plus a structural model that ties transfer size to earnings response; the experiment is itself the test, though no policy design is proposed.",
+      "refs": [
+        "C2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Measurement objections are answered with admin data, but scale-up general-equilibrium effects and temporary-vs-permanent behaviour remain open, as the authors concede.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard empirical economics working paper: dense, hedged, table-led, pre-registration language, no rhetoric."
+  },
+  "first_public": "2024-07",
+  "first_public_basis": "NBER working paper w32719 date"
+}

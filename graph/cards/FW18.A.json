@@ -1,0 +1,148 @@
+{
+  "source_id": "FW18",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "kind": "causal",
+      "text": "Algorithmic management increases gig workers' promotion-focused job crafting through a gameful experience",
+      "use": "the paper's positive pathway",
+      "verdict": "overstated",
+      "note": "Two-wave self-report from one sample cannot show causation; the AM literature finds mainly negative effects and treats gamification as control",
+      "sources": [
+        {
+          "url": "https://espace.curtin.edu.au/bitstream/handle/20.500.11937/85246/85088.pdf?sequence=3",
+          "title": "Parent-Rocheleau & Parker 2021, Algorithms as work designers",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://www.dare.uva.nl/id/5080a1aa-4903-471d-9a49-fa61d8f403fe",
+          "title": "Odds stacked against workers: datafied gamification on Chinese and American food delivery platforms",
+          "stance": "contradicts",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "kind": "causal",
+      "text": "Algorithmic management reduces gig workers' perceived job autonomy",
+      "use": "the prevention-focused pathway",
+      "verdict": "fits",
+      "note": "Review finds the effect on autonomy consistently negative",
+      "sources": [
+        {
+          "url": "https://espace.curtin.edu.au/bitstream/handle/20.500.11937/85246/85088.pdf?sequence=3",
+          "title": "Parent-Rocheleau & Parker 2021, Algorithms as work designers",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Parent-Rocheleau & Parker 2021, Algorithms as work designers",
+      "url": "https://espace.curtin.edu.au/bitstream/handle/20.500.11937/85246/85088.pdf?sequence=3",
+      "relation": "Maps AM to job demands/resources; this paper tests two paths with survey data",
+      "date": "2021"
+    },
+    {
+      "id": "P2",
+      "title": "Odds stacked against workers: datafied gamification on food delivery platforms",
+      "url": "https://www.dare.uva.nl/id/5080a1aa-4903-471d-9a49-fa61d8f403fe",
+      "relation": "Treats platform gamification as control, opposite to this paper's reading",
+      "date": "2021"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Algorithmic management",
+      "description": "Platform software that assigns, monitors, evaluates and rewards workers",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Job crafting",
+      "description": "Workers changing tasks, relations or meaning of their job on their own initiative",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Common-method bias in self-report data",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Two waves and Harman test; partial remedy"
+    },
+    {
+      "id": "O2",
+      "text": "Platform gamification is a control technique, so 'gameful experience' may mask exploitation",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "text": "Findings from Chinese delivery and ride-hailing workers may not generalise",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Listed as a limitation"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "algorithmic management increases gig workers' promotion-focused job crafting behaviors",
+      "where": "results"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies regulatory-focus job crafting to algorithmic management; a new pairing of known constructs.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "No precedents or working cases; purely construct-based.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Mediation paths are specified, but practical advice (transparency, gamification, CSE screening) is a list without a tested route.",
+      "refs": [
+        "Q1",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only common-method bias is addressed; the critical reading of gamification is not.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formulaic survey-study structure; hypotheses H1-H7, dense statistics, generic practical implications."
+  },
+  "first_public": "2024-10-15",
+  "first_public_basis": "journal publication date (Behav Sci 14(10):952); no earlier preprint found"
+}

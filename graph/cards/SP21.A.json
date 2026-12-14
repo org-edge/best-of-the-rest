@@ -1,0 +1,158 @@
+{
+  "source_id": "SP21",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The evidence base on whether open peer review (open identities, open reports, open participation) improves review or publication quality is very thin",
+      "kind": "empirical",
+      "use": "Premise for the whole call to action and research agenda",
+      "verdict": "fits",
+      "note": "The authors' own scoping review (52 studies 2017-2022) finds a dearth of studies on quality effects; some older RCTs (e.g. BMJ open identities) exist but do not answer the quality question.",
+      "sources": [
+        {
+          "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2024/03/21/lack-of-experimentation-has-stalled-the-debate-on-open-peer-review",
+          "title": "Lack of experimentation has stalled the debate on open peer review (LSE Impact Blog, 2024)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://tugraz.elsevierpure.com/en/publications/additional-experiments-required-a-scoping-review-of-recent-eviden/",
+          "title": "Additional experiments required: a scoping review of recent evidence on key aspects of open peer review",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "When given the option, male (and senior) reviewers are more likely to sign their reviews",
+      "kind": "empirical",
+      "use": "Illustrates how open identities may interact with power and status, motivating the stakeholder-implications strand",
+      "verdict": "fits",
+      "note": "Unsourced in the paper; a large journal study found male reviewers about 1.8x as likely to sign (5.6% signed overall). The seniority part was not confirmed by the page read.",
+      "sources": [
+        {
+          "url": "https://scholars.uky.edu/en/publications/which-peer-reviewers-voluntarily-reveal-their-identity-to-authors/",
+          "title": "Which peer reviewers voluntarily reveal their identity to authors?",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Ross-Hellauer T (2017) What is open peer review? A systematic review. F1000Research",
+      "url": "https://f1000research.com/articles/6-588",
+      "relation": "Earlier taxonomy of OPR forms; SP21 reuses the taxonomy and turns gaps into an agenda",
+      "date": "2017"
+    },
+    {
+      "id": "P2",
+      "title": "Ross-Hellauer T, Horbach SPJM (2022/2024) Additional experiments required: scoping review of open peer review evidence",
+      "url": "https://tugraz.elsevierpure.com/en/publications/additional-experiments-required-a-scoping-review-of-recent-eviden/",
+      "relation": "The agenda is distilled from this review; SP21 adds a core outcome set and a call to funders",
+      "date": "2022"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Open peer review",
+      "description": "Peer review with open identities, open reports and/or open participation",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Core outcome set for peer review research",
+      "description": "An agreed set of outcome measures (review quality, impact on the item, detection of problems, process measures) so studies of peer review innovations are comparable",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Core outcome sets in clinical trials (COMET)",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Borrowed directly from clinical research, where agreed outcomes make trials comparable"
+    },
+    {
+      "id": "A2",
+      "name": "Registered Reports",
+      "kind": "institution",
+      "apt": true,
+      "note": "Cited as a publishing innovation that was introduced alongside evaluation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Open identities may deter junior reviewers from criticising senior authors or invite reprisals and blunted criticism",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named as an untested fear to be studied, not answered"
+    },
+    {
+      "id": "O2",
+      "text": "Narrow standardisation of outcomes could suppress the diversity of review and publishing models",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Proposes a co-created, community-validated outcome set rather than a fixed metric"
+    },
+    {
+      "id": "O3",
+      "text": "Low adoption of open peer review and publisher reluctance to run randomised experiments on live journals make the proposed RCTs hard to do",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Largely restates the authors' own scoping review as an agenda; the core outcome set is a modest new application from clinical research.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Two apt precedents (core outcome sets, Registered Reports) but no working example of a funded peer review experiment programme.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A clear research agenda with methods (observational studies, RCTs) and an outcome set, but no plan for who funds, which journals take part or how data are shared.",
+      "refs": [
+        "K2",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only the standardisation worry is answered; reprisal fears and the practical barrier to experiments stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Measured academic perspective; even paragraphs, boxed agenda, no drama."
+  },
+  "first_public": "2023-10",
+  "first_public_basis": "journal publication date (PLOS Biology, Oct 2023)"
+}

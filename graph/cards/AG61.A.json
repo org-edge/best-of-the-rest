@@ -1,0 +1,215 @@
+{
+  "source_id": "AG61",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Courts have mostly held that software is not a 'product' for products liability, except when embedded in physical goods",
+      "kind": "empirical",
+      "use": "Explains why products liability is an uncertain route and why legislative clarification is proposed",
+      "verdict": "fits",
+      "note": "Practitioner review confirms historic reluctance (Restatement Third 'tangible personal property') with recent cases starting to shift",
+      "sources": [
+        {
+          "url": "https://www.reedsmith.com/en/perspectives/2025/08/courts-redefining-software-as-product-generates-new-risks",
+          "title": "Reed Smith: Courts redefining software as product generates new risks",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Frontier AI developers already face considerable negligence exposure under the general duty of reasonable care",
+      "kind": "empirical",
+      "use": "Grounds the claim that tort law already governs frontier AI before any regulation",
+      "verdict": "fits",
+      "note": "Legal commentary agrees negligence applies, though the Hand formula is hard to apply to AI harms",
+      "sources": [
+        {
+          "url": "https://lawreview.uchicago.edu/online-archive/holding-ai-accountable-addressing-ai-related-harms-through-existing-tort-doctrines",
+          "title": "Lior, Holding AI Accountable (U. Chicago Law Review Online, 2024)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/JQEeNgezmPBz6n2je/axrp-episode-28-tort-law-for-ai-risk-with-gabriel-weil",
+          "title": "AXRP 28: Tort law for AI risk with Gabriel Weil",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The Price-Anderson Act shows mandatory liability insurance with layered coverage can work for a catastrophic-risk industry",
+      "kind": "precedent",
+      "use": "Anchors the mandatory insurance proposal",
+      "verdict": "fits",
+      "note": "Price-Anderson does combine mandatory primary insurance and pooled secondary coverage; critics note its cap acts as a subsidy, which the article flags",
+      "sources": [
+        {
+          "url": "https://cato.org/regulation/winter-2002/determining-price-price-anderson",
+          "title": "Cato Regulation: Determining the Price of Price-Anderson",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Weil, Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (SSRN 4694006, 2024)",
+      "url": "https://papers.ssrn.com/abstract=4694006",
+      "relation": "Weil makes tort (strict liability plus punitive damages) the primary tool; this piece casts tort as subsidiary to regulation and focuses on negligence and statutory duties",
+      "source_ref": "AG63",
+      "date": "2024-01"
+    },
+    {
+      "id": "P2",
+      "title": "Lior, Holding AI Accountable: Addressing AI-Related Harms Through Existing Tort Doctrines (2024)",
+      "url": "https://lawreview.uchicago.edu/online-archive/holding-ai-accountable-addressing-ai-related-harms-through-existing-tort-doctrines",
+      "relation": "echoes",
+      "date": "2024-07-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Tort liability as AI governance",
+      "description": "Using negligence, strict and products liability to give AI developers incentives to manage risk",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Mandatory AI liability insurance",
+      "description": "Requiring frontier developers to hold liability insurance, possibly above solvency limits, so insurers price and police risk",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "Regulation-tort complementarity",
+      "description": "Regulation sets baseline duties of care; tort enforces and goes beyond them; compliance is evidence, not a safe harbour",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Price-Anderson Act (nuclear liability and insurance)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Mandatory insurance and pooling for a low-probability catastrophic industry; caveat that its cap is a subsidy"
+    },
+    {
+      "id": "A2",
+      "name": "Section 230 liability shield",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used as a warning against broad unconditional liability shields"
+    },
+    {
+      "id": "A3",
+      "name": "Negligence per se (safety-statute violation as evidence of negligence)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Standard doctrine linking regulation to tort, as the article proposes"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Tort law is slow, case-by-case and cannot substitute for ex ante regulation",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Accepts it and frames tort as a complement until and after regulation exists"
+    },
+    {
+      "id": "O2",
+      "text": "Catastrophic or extinction-scale harms exceed developers' resources, so liability cannot deter them",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Suggests insurance above solvency limits but does not show it is feasible"
+    },
+    {
+      "id": "O3",
+      "text": "Causation is hard to prove when AI's role in harm is invisible to victims",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Suggests clarifying burdens of proof, left to legislatures"
+    },
+    {
+      "id": "O4",
+      "text": "Dual regulatory and tort regimes or strict liability deter beneficial innovation",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Compliance counts as evidence of reasonable care; optimal mix left to study"
+    },
+    {
+      "id": "O5",
+      "text": "Diffuse societal harms (information ecosystem, elections) fit poorly in tort",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limit; no remedy offered"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "tort law has an important, albeit subsidiary, role to play",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "Regulation and tort liability should be seen as complementary instruments",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A careful synthesis applying existing tort doctrine to frontier AI; the complementarity framing and statutory duty list are a useful new arrangement, but the doctrines and the tort-for-AI idea predate it (Weil's SSRN paper).",
+      "refs": [
+        "P1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt legal precedents (Price-Anderson, Section 230, negligence per se) used precisely and with caveats.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete legislative levers (duties of care, burden of proof, punitive damages, mandatory insurance) are named, but they are a menu without design detail or a pilot path.",
+      "refs": [
+        "K2",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Unusually candid list of limits; it resolves the substitution and innovation objections but leaves catastrophic-scale harm, causation and diffuse harms open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Measured legal-policy register, long even paragraphs, numbered limitations; few rhetorical devices."
+  },
+  "first_public": "2024-05-24",
+  "first_public_basis": "Lawfare article date"
+}

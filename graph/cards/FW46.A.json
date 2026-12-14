@@ -1,0 +1,199 @@
+{
+  "source_id": "FW46",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A Harvard study of 285,000 firms found junior roles fell 23% at AI-adopting firms while senior roles rose 14%",
+      "kind": "statistic",
+      "use": "Central evidence that AI drives junior displacement",
+      "verdict": "misused",
+      "note": "Hosseini & Lichtinger estimate a roughly 9-10% relative decline in junior employment after six quarters; senior employment largely unchanged",
+      "sources": [
+        {
+          "url": "https://www.alejandrobarros.com/wp-content/uploads/2025/11/ssrn-5425555.pdf",
+          "title": "Hosseini & Lichtinger, Generative AI as Seniority-Biased Technological Change",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Stanford found entry-level hiring at the top 15 tech firms fell 25% in 2024",
+      "kind": "statistic",
+      "use": "Shows big-tech junior hiring collapse",
+      "verdict": "overstated",
+      "note": "The 25% figure is from SignalFire (VC firm, LinkedIn data), not Stanford; attribution adds unearned authority",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2025/05/27/ai-may-already-be-shrinking-entry-level-jobs-in-tech-new-research-suggests",
+          "title": "TechCrunch: AI may already be shrinking entry-level jobs in tech",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "BLS data show software developer employment fell 27.5% from 2023 to 2025",
+      "kind": "statistic",
+      "use": "Shows occupation-wide contraction",
+      "verdict": "misused",
+      "note": "The 27.5% fall is for computer programmers (CPS), a separate occupation; BLS projects developer growth",
+      "sources": [
+        {
+          "url": "https://fortune.com/2025/03/17/computer-programming-jobs-lowest-1980-ai/",
+          "title": "Fortune: computer programming jobs at lowest since 1980",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "AI takes over the routine tasks juniors did, so firms cut junior hiring rather than lay staff off",
+      "kind": "causal",
+      "use": "The causal mechanism of the thesis",
+      "verdict": "fits",
+      "note": "US payroll data show young-worker declines in AI-exposed jobs, through reduced hiring, where AI substitutes for tasks",
+      "sources": [
+        {
+          "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+          "title": "Canaries in the Coal Mine? Six Facts",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Hosseini & Lichtinger, Generative AI as Seniority-Biased Technological Change (2025)",
+      "url": "https://www.alejandrobarros.com/wp-content/uploads/2025/11/ssrn-5425555.pdf",
+      "relation": "The underlying finding, which the post inflates",
+      "date": "2025-09"
+    },
+    {
+      "id": "P2",
+      "title": "Brynjolfsson, Chandar & Chen, Canaries in the Coal Mine",
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+      "relation": "Stronger evidence for the same mechanism",
+      "date": "2025-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0222",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Senior burnout from absorbing junior work and AI-output review",
+      "description": "Cutting juniors shifts routine work and AI verification onto seniors, raising burnout and breaking the talent pipeline",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0364",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Raised as the counter-case that past technologies created more jobs"
+    },
+    {
+      "id": "A2",
+      "name": "Klarna reversing its AI hiring freeze (2025)",
+      "kind": "case",
+      "apt": true,
+      "note": "Relevant sign of limits to substitution"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0434",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts the decline is structural, not cyclical, without separating the causes"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0427",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Rebuts Pichai and history with unsourced 2025 data"
+    },
+    {
+      "id": "O3",
+      "text": "AI speeds juniors most, which could make them more valuable to hire",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Cites the GitHub 56% finding and Nadella but does not reconcile it"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Medical AI systems (like yours)",
+      "where": "Body text"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "Two headline statistics are inflated or attributed to the wrong occupation, overstating the scale of junior displacement",
+      "refs": [
+        "C1",
+        "C3"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the seniority-biased displacement thesis; the senior-burnout corollary is a modest addition.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt counter-precedents (past technologies, Klarna) engaged, though thinly.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A clear causal chain plus scenarios, but probabilities are unsupported and proposals are individual career advice.",
+      "refs": [
+        "C4",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Raises the main counterarguments but resolves none with sound evidence.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long listicle-style Medium post; dense stats, headers, scenario probabilities, some AI-typical phrasing and an out-of-place self-reference"
+  },
+  "first_public": "2026-02-15",
+  "first_public_basis": "Medium post date"
+}

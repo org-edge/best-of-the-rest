@@ -1,0 +1,201 @@
+{
+ "source_id": "DX20",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020",
+ "first_public_basis": "TalTech master's thesis; year from candidates file, no finer date found",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The 2017 ROCA flaw affected about 750,000 Estonian ID cards (those issued from October 2014), forcing a mass certificate renewal",
+   "kind": "statistic",
+   "use": "Establishes the scale of the crisis the governance analysis rests on",
+   "verdict": "fits",
+   "note": "Wikipedia gives more than 750,000 cards; ERR gives about 800,000 issued from 16 Oct 2014",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/ROCA_vulnerability",
+     "title": "ROCA vulnerability (Wikipedia)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://news.err.ee/642562/sports",
+     "title": "ERR: ID card producers won't explain delay in informing of security flaw",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Infineon was told of the flaw in February 2017, but Estonia learned of it only at the end of August 2017, mainly via the Czech researchers",
+   "kind": "empirical",
+   "use": "Grounds the finding that vendor and EU notification channels failed and the state lacks supply-chain control",
+   "verdict": "fits",
+   "note": "ERR and Wikipedia confirm the February disclosure to Infineon and RIA's late-August contact from the researchers",
+   "sources": [
+    {
+     "url": "https://news.err.ee/642562/sports",
+     "title": "ERR: ID card producers won't explain delay",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/ROCA_vulnerability",
+     "title": "ROCA vulnerability (Wikipedia)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Estonia took legal action against Gemalto over the ID cards",
+   "kind": "empirical",
+   "use": "Evidence of the vendor-dependence problem and the state bearing the losses",
+   "verdict": "fits",
+   "note": "PPA claimed EUR152 million, though on the ground that keys were generated off-chip rather than ROCA itself",
+   "sources": [
+    {
+     "url": "https://news.err.ee/864523/police-claim-152-million-from-id-card-producer-gemalto",
+     "title": "ERR: Police claim EUR152 million from ID card producer Gemalto",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Trust in i-voting held: the October 2017 local elections had the highest i-voter turnout in Estonian history",
+   "kind": "empirical",
+   "use": "Supports the claim that public trust in the eID and state survived the crisis",
+   "verdict": "fits",
+   "note": "Cybernetica reports a record 186,034 i-votes (31.7%) in the October local elections",
+   "sources": [
+    {
+     "url": "https://cyber.ee/resources/news/record-amount-of-i-votes-given-via-updated-internet-voting-software-during-estonian-local-municipality-elections",
+     "title": "Cybernetica: Record amount of i-votes in Estonian local elections",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "RIA, Estonia offers recommendations in the light of eID vulnerability (ROCA analysis, May 2018)",
+   "url": "https://ria.ee/en/news/estonia-offers-recommendations-light-eid-vulnerability",
+   "relation": "RIA's own analysis already covered notification gaps, continuity planning and procurement influence; the thesis re-analyses the same commissioned interviews and adds a single lead institution, dependency mapping and eID as a state obligation",
+   "date": "2018-05-14"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0019",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "State eID as a guaranteed obligation with sovereign supply-chain control",
+   "description": "Treating state-issued eID as basic infrastructure the state must guarantee: one lead institution, mapped dependencies, diversified certification, non-eID fallback and legal procedures for 'non-incident' vulnerabilities",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0063",
+   "apt": true,
+   "note": "The case studied"
+  },
+  {
+   "id": "A2",
+   "name": "SOG-IS mutual recognition with peer audits",
+   "kind": "institution",
+   "apt": true,
+   "note": "Contrasted with eIDAS as a model of real trust between member states"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0037",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Admits a narrative re-analysis of interviews commissioned by RIA, largely insiders, with no end-user voices"
+  },
+  {
+   "id": "O2",
+   "text": "A small state has too little leverage to control a global chip and card supply chain",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls it a continuous dilemma; no mechanism offered beyond diversification"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0024",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Recommends diversified certification providers and a non-eID backup authentication route"
+  },
+  {
+   "id": "O4",
+   "text": "Consolidating eID under one lead institution could slow the informal cross-agency cooperation that made the response work",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Praises the informal 'cooperation model' and also asks for formalisation without reconciling the two"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The government said that we can spend as much as is necessary",
+   "where": "p. 32, interview"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Builds on RIA's 2018 recommendations with a sharper governance framing (eID as state obligation, single lead institution, non-incident procedures).",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Deep in one well-documented case with SOG-IS as an apt contrast; little comparison with other states' eID crises.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A set of concrete recommendations, but not tied into an operating design or a path to test.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves the single-point-of-failure risk but leaves vendor leverage, sample bias and the formal-versus-informal tension open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic thesis: long, interview-quote driven, methodical sectioning, plain register with occasional non-native phrasing."
+ }
+}

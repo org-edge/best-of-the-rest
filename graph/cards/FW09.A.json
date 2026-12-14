@@ -1,0 +1,180 @@
+{
+  "source_id": "FW09",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Clerical work is by far the occupational group most exposed to generative AI automation",
+      "kind": "empirical",
+      "use": "Core finding driving the gender and income-group conclusions",
+      "verdict": "fits",
+      "note": "ILO's 2025 refined index with expert validation again finds clerical jobs most exposed; Eloundou et al. also find broad exposure across wage levels.",
+      "sources": [
+        {
+          "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+          "title": "ILO-NASK refined global index news release (2025)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/abs/2303.10130",
+          "title": "Eloundou et al., GPTs are GPTs",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Women are more than twice as exposed as men to generative AI automation, especially in high-income countries",
+      "kind": "statistic",
+      "use": "Grounds the gender-targeted policy recommendations",
+      "verdict": "fits",
+      "note": "2025 refined index reproduces the gap (9.6% vs 3.5% of female vs male employment in high-income countries).",
+      "sources": [
+        {
+          "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+          "title": "ILO-NASK refined global index news release (2025)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Generative AI's main effect on jobs is more likely augmentation than automation",
+      "kind": "causal",
+      "use": "Headline conclusion and basis for a transition-not-displacement policy frame",
+      "verdict": "fits",
+      "note": "Consistent with the 2025 update, which stresses transformation over elimination; both measure potential, not realised effects.",
+      "sources": [
+        {
+          "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+          "title": "ILO-NASK refined global index news release (2025)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Eloundou, Manning, Mishkin, Rock (2023) GPTs are GPTs",
+      "url": "https://arxiv.org/abs/2303.10130",
+      "relation": "Same GPT-4 task-scoring approach, US only; FW09 extends it to ISCO tasks globally and splits automation from augmentation",
+      "date": "2023-03"
+    },
+    {
+      "id": "P2",
+      "title": "Frey and Osborne (2013/2017) The Future of Employment",
+      "url": "https://www.oxfordmartin.ox.ac.uk/opinion/view/404",
+      "relation": "Occupation-level automatability; FW09 works at task level and adds augmentation",
+      "date": "2013-09"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Task-based AI exposure index",
+      "description": "Scoring occupational tasks for exposure to AI (often with LLM raters) and aggregating to occupations and labour markets",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Augmentation vs automation exposure",
+      "description": "Distinguishing occupations where AI could take over most tasks from those where it changes some tasks",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "ILO Convention 158 (consultation on technological dismissals)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Existing labour standard used as the vehicle for social dialogue on AI displacement"
+    },
+    {
+      "id": "A2",
+      "name": "Earlier automation-exposure estimates (Frey-Osborne, McKinsey, Goldman Sachs)",
+      "kind": "case",
+      "apt": true,
+      "note": "Used as comparison points for magnitudes"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Exposure indices measure technical potential, not realised job loss or adoption",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Explicitly frames results as upper-bound potential and lists adoption barriers"
+    },
+    {
+      "id": "O2",
+      "text": "Using GPT-4 to rate GPT exposure may bias scores toward techno-optimism",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Consistency tests address reliability, not validity; later fixed with expert validation in the 2025 update"
+    },
+    {
+      "id": "O3",
+      "text": "Task-exposure counts ignore new jobs and tasks created by the technology",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation only"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "most important impact of the technology is likely to be of augmenting work",
+      "where": "Abstract"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies the Eloundou GPT-scoring method globally and adds a useful automation/augmentation split and income and gender cuts; a new synthesis, not a new concept.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Anchors magnitudes against earlier estimates and proposals in existing ILO instruments, but precedents for its policy proposals are thin.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The measurement method is well specified, but the policy section is a list of goals (social dialogue, protection, care jobs) not tied to the findings by a mechanism.",
+      "refs": [
+        "Q1",
+        "A1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Frames results as an upper bound, answering the potential-vs-realised objection, but the LLM-rater validity and new-job objections stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal working-paper register, long methodical sections, heavy hedging; no drama."
+  },
+  "first_public": "2023-08",
+  "first_public_basis": "ILO Working Paper 96 publication date"
+}

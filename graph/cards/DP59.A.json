@@ -1,0 +1,167 @@
+{
+  "source_id": "DP59",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0022",
+      "use": "juries, deliberative polls and citizens' assemblies offered as proof citizens can handle complex policy"
+    },
+    {
+      "id": "C2",
+      "text": "Group deliberation in citizens' assemblies is prone to groupthink and information cascades, so a separate jury deliberating individually is needed as a check",
+      "kind": "causal",
+      "use": "justifies splitting proposal (group) and decision (individual policy jury) bodies",
+      "verdict": "overstated",
+      "note": "Group polarisation exists for like-minded unstructured groups, but structured deliberative polls show depolarisation; the post treats the risk as a given",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DEFB6F8D944ECDE77A5E80C3346D4DE/S0003055421000642a.pdf/is-deliberation-an-antidote-to-extreme-partisan-polarization-reflections-on-america-in-one-room.pdf",
+          "title": "Fishkin et al. 2021, Is deliberation an antidote to extreme partisan polarization?",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://hls.harvard.edu/bibliography/on-a-danger-of-deliberative-democracy",
+          "title": "Sunstein, On a danger of deliberative democracy",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Bouricius, Democracy Through Multi-Body Sortition (2013)",
+      "url": "https://delibdemjournal.org/article/id/428/",
+      "relation": "the post reviews Bouricius's book, which develops this earlier multi-body design; it adds a critique of single-chamber lottocracy but no new design",
+      "date": "2013"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0016",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0002",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0020",
+      "kind": "institution",
+      "apt": true,
+      "note": "Athenian distribution of power across lot-chosen bodies"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0027",
+      "kind": "institution",
+      "apt": true,
+      "note": "juries as a working model for short, mandatory, individual-verdict service"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0010",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "bounded tasks, time and resources; elected legislators do no better"
+    },
+    {
+      "id": "O2",
+      "text": "A single lot-chosen legislature would recreate a small oligarchy deciding everything",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "power split across many rotating bodies of different sizes and tasks"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0011",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "policy juries deliberate individually and vote by secret ballot"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0034",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "no transition or adoption path discussed"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0032",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "time burden named as a design trade-off; pay and support not addressed"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0002",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "cost and complexity of running many standing bodies not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "lazy hack",
+      "where": "critique of replacing legislatures with one lottery body"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A review that restates Bouricius's multi-body design, already published in 2013; its own contribution is the framing against single-chamber lottocracy.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable precedents (Athens, juries, citizens' assemblies) but used briefly, without detail on how they map to the design.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The design's parts (proposing assemblies, policy juries, councils) are described with sizes and roles, but interfaces, powers and a pilot path are missing from the post.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers competence, oligarchy and groupthink by design, but adoption, cost and service burden stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Newsletter book review; conversational, some rhetorical framing ('lazy hack'), bulleted design summary."
+  },
+  "first_public": "2026-05-26",
+  "first_public_basis": "Buttondown newsletter issue date"
+}

@@ -1,0 +1,174 @@
+{
+ "source_id": "DX21",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018",
+ "first_public_basis": "undated solution sheet, no date found; lower bound from content (governed by NIIS, founded 2017; Kyrgyzstan deployment 2018)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "X-Road is used in Estonia, Finland, Iceland, the Faroe Islands, Germany, El Salvador, Colombia, Argentina, Japan, Vietnam, Azerbaijan and Kyrgyzstan",
+   "kind": "empirical",
+   "use": "Evidence the solution is proven and transferable",
+   "verdict": "fits",
+   "note": "NIIS confirms Estonia, Finland, Iceland, Argentina (Neuquen), Germany, Japan; Azerbaijan and Kyrgyzstan confirmed separately; others not individually checked",
+   "sources": [
+    {
+     "url": "https://www.niis.org/blog/2020/3/30/x-road-implementation-models",
+     "title": "NIIS: X-Road implementation models",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://ereforms.gov.az/en/media/xeberler/azerbaijan-presented-as-a-leading-country-implementing-x-road-technology-2364",
+     "title": "Azerbaijan e-reforms: Azerbaijan implementing X-Road",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "X-Road is MIT-licensed open source governed by NIIS, with RIA holding the trademark",
+   "kind": "empirical",
+   "use": "Basis for reusability claims",
+   "verdict": "fits",
+   "note": "Central components released under MIT in 2016; NIIS founded by Estonia and Finland in 2017",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/X-Road",
+     "title": "Wikipedia: X-Road",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://privacyinternational.org/case-study/4737/id-systems-analysed-e-estonia-x-road",
+     "title": "Privacy International: ID systems analysed: e-Estonia/X-Road",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Security servers sign, time-stamp and log every message so logs can serve as evidence in court",
+   "kind": "empirical",
+   "use": "Supports trust and accountability claims",
+   "verdict": "fits",
+   "note": "NIIS docs: all messages time-stamped and logged to certify existence; legal weight depends on time-stamp policy",
+   "sources": [
+    {
+     "url": "https://nordic-institute.atlassian.net/wiki/spaces/XRDKB/pages/859209748/How+Is+the+Time-Stamping+Service+Used+in+X-Road",
+     "title": "NIIS: How is the time-stamping service used in X-Road",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Ansper, Buldas, Freudenthal, Willemson: X-Road architecture paper (cyber.ee)",
+   "url": "https://research.cyber.ee/~jan/publ/xroadares07final.pdf",
+   "relation": "Earlier technical description of the same architecture; this is a catalogue entry summarising it",
+   "date": "2007"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0029",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0022",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "The solution itself, in national use since 2001"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0024",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Peer-to-peer security servers; no central data store"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0027",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Governed and maintained by NIIS as a joint institution"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Linkage risks not discussed"
+  },
+  {
+   "id": "O4",
+   "text": "Transfer to other states depends on institutional prerequisites (PKI, trust services, legal basis, operator capacity) the solution does not supply",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Reuse and transferability section left empty"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A catalogue entry restating long-published X-Road architecture.",
+   "refs": [
+    "P1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Lists real deployments, an apt anchor, but without comparison or evidence of outcomes.",
+   "refs": [
+    "A1",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Architecture is complete and operational (central services, security servers, TSA, CA, federation), but no adoption path is given.",
+   "refs": [
+    "C3",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Structure answers single-point-of-failure and maintenance concerns; surveillance and transferability are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Template solution sheet; telegraphic fields, some left empty."
+ }
+}

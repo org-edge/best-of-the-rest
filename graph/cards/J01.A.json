@@ -1,0 +1,206 @@
+{
+ "source_id": "J01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-03",
+ "first_public_basis": "IIPP working paper 2024-05; UCL Bartlett publications listing March 2024",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0010",
+   "use": "headline case for the economic stakes of DPI"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0011",
+   "use": "main exemplar of a state-built DPI shaping a concentrated market"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0012",
+   "use": "shows that DPI's publicness depends on governance, not technology"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0013",
+   "use": "premise for the paper's attributes-versus-functions analysis"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Mazzucato, Mission Economy / Governing the economics of the common good (2023)",
+   "url": "",
+   "relation": "J01 applies Mazzucato's common-good pillars to DPI; the framework itself is prior",
+   "date": "2023"
+  },
+  {
+   "id": "P2",
+   "title": "Bozeman, Public Values and Public Interest (2007)",
+   "url": "",
+   "relation": "public-values vocabulary borrowed; J01's contribution is mapping it onto DPI attributes and functions",
+   "date": "2007"
+  },
+  {
+   "id": "P3",
+   "title": "Zuckerman, What is digital public infrastructure? (2020)",
+   "url": "",
+   "relation": "earlier argument that digital infrastructures are only accidentally public; J01 systematises it",
+   "date": "2020"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "relation": "extends",
+   "ref": "K-0004"
+  },
+  {
+   "id": "K2",
+   "relation": "proposes",
+   "ref": "K-0009"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "kind": "institution",
+   "apt": true,
+   "note": "state-built payment rail reshaping a concentrated market",
+   "ref": "PR-0007"
+  },
+  {
+   "id": "A2",
+   "kind": "institution",
+   "apt": true,
+   "note": "used as cautionary case of exclusion",
+   "ref": "PR-0010"
+  },
+  {
+   "id": "A3",
+   "kind": "institution",
+   "apt": true,
+   "note": "open data-exchange layer reused abroad",
+   "ref": "PR-0011"
+  },
+  {
+   "id": "A4",
+   "kind": "institution",
+   "apt": true,
+   "note": "lower transaction costs and wider access",
+   "ref": "PR-0005"
+  },
+  {
+   "id": "A5",
+   "kind": "case",
+   "apt": true,
+   "note": "DPI plus analogue access for vulnerable groups",
+   "ref": "PR-0012"
+  },
+  {
+   "id": "A6",
+   "kind": "institution",
+   "apt": true,
+   "note": "analogue access points for inclusion",
+   "ref": "PR-0013"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "combines attributes with functions under explicit public values",
+   "ref": "OB-0015"
+  },
+  {
+   "id": "O2",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "replaces it with explicit public values (Bozeman)",
+   "ref": "OB-0016"
+  },
+  {
+   "id": "O3",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledged; only general guardrails and analogue access proposed",
+   "ref": "OB-0012"
+  },
+  {
+   "id": "O4",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed beyond transparency pillar",
+   "ref": "OB-0013"
+  },
+  {
+   "id": "O5",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "pillars come with questions, not indicators",
+   "ref": "OB-0018"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "creating public value does not mean maximising public value",
+   "where": "Section 6"
+  },
+  {
+   "id": "Q2",
+   "text": "the common good is not a correction, but a bold objective",
+   "where": "Section 5.2"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A new application of Mazzucato's common-good framework and Bozeman's public values to DPI; the attributes/functions distinction is a useful synthesis rather than a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, working precedents (Pix, UPI, X-Road, Novissi, a2i) plus Aadhaar as a cautionary case.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Five governance pillars with guiding questions sketch how to steer DPI, but there are no indicators, decision rules or pilot path.",
+   "refs": [
+    "K2",
+    "Q2",
+    "O5"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles definitional objections well but leaves exclusion, state capture and measurability open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic working paper; long, even paragraphs, tables, heavy citation; little drama, a few aphoristic lines."
+ }
+}

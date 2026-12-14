@@ -1,0 +1,188 @@
+{
+  "source_id": "FW05",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "56 of 61 companies (92%) continued the four-day week after the UK pilot, 18 permanently",
+      "kind": "statistic",
+      "use": "headline evidence that the policy works for employers",
+      "verdict": "unverifiable",
+      "note": "Company self-report in the trial organisers' report; no independent data found. Continuation also reflects self-selected, committed firms.",
+      "sources": []
+    },
+    {
+      "id": "C2",
+      "text": "Company revenue rose 1.4% over the trial and about 35% against a prior period, showing productivity held up",
+      "kind": "statistic",
+      "use": "the business case: shorter hours without lost output",
+      "verdict": "overstated",
+      "note": "Based on 23-24 firms reporting; 1.4% is below ~10% UK inflation, and the split between the two comparisons is unexplained.",
+      "sources": [
+        {
+          "url": "https://www.constangy.com/employment-labor-insider/u-k-study-on-four-day-workweek-merits-scrutiny",
+          "title": "U.K. study on four-day workweek merits scrutiny (Constangy)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Resignations fell 57% and sick days 65% during the trial",
+      "kind": "statistic",
+      "use": "evidence of retention and health benefits for employers",
+      "verdict": "overstated",
+      "note": "Report itself says these trends are not statistically significant; small firm subsample and no control group.",
+      "sources": [
+        {
+          "url": "https://salford-repository.worktribe.com/OutputFile/1502677",
+          "title": "The results are in: the UK's four-day week pilot (full report)",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://www.constangy.com/employment-labor-insider/u-k-study-on-four-day-workweek-merits-scrutiny",
+          "title": "U.K. study on four-day workweek merits scrutiny (Constangy)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "71% of employees reported lower burnout and 39% less stress by the end of the trial",
+      "kind": "statistic",
+      "use": "the wellbeing case",
+      "verdict": "overstated",
+      "note": "Self-reported, before-after only, with response falling to 58% by endpoint; critics note responders likely skewed supportive.",
+      "sources": [
+        {
+          "url": "https://www.constangy.com/employment-labor-insider/u-k-study-on-four-day-workweek-merits-scrutiny",
+          "title": "U.K. study on four-day workweek merits scrutiny (Constangy)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Autonomy & Alda, Going Public: Iceland's Journey to a Shorter Working Week (2021)",
+      "url": "https://autonomy.work/portfolio/icelandsww/",
+      "relation": "Earlier public-sector trials by the same think tank; the UK pilot extends the approach to private firms across sectors.",
+      "date": "2021-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0225",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Typology of four-day week models (fifth-day stoppage, staggered, decentralised, annualised, conditional)",
+      "description": "Practical implementation patterns for cutting working time without cutting pay",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0359",
+      "apt": true,
+      "note": "Iceland 2015-2019 public-sector trials are the clearest prior case."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Small samples and falling survey response rates weaken the findings",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation."
+    },
+    {
+      "id": "O2",
+      "text": "Causality is unclear: before-after changes may reflect wider economic conditions",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged."
+    },
+    {
+      "id": "O3",
+      "text": "Self-selected firms with no control group cannot show effects for typical employers",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed."
+    },
+    {
+      "id": "O4",
+      "text": "Six months is too short to show long-term effects",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged."
+    },
+    {
+      "id": "O5",
+      "text": "Results from small marketing and professional-services firms may not transfer to shift-based or capital-intensive sectors",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "The trial was a resounding success.",
+      "where": "conclusions"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Extends the Iceland trials to a cross-sector private pilot and adds an implementation typology; the concept itself is established.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "One apt set of precedents (Iceland and other national pilots); the report relies on its own trial rather than wider comparison.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A worked pilot design (preparation, coaching, five implementation models, data collection) that others can repeat and test.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Limits are named but none resolved, and self-selection without a control group is not addressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Report format with charts and tables; promotional headline language ('resounding success') over careful methods sections."
+  },
+  "first_public": "2023-02",
+  "first_public_basis": "report publication date (results released Feb 2023)"
+}

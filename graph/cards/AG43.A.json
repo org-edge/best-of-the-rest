@@ -1,0 +1,213 @@
+{
+  "source_id": "AG43",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The Soviet Union signed the 1972 Biological Weapons Convention and then secretly built bioweapons at scale",
+      "kind": "precedent",
+      "use": "Shows arms-control style regimes fail against determined states, so AI compute controls would too",
+      "verdict": "fits",
+      "note": "Biopreparat was a covert offensive programme in breach of the BWC, revealed by defectors Pasechnik and Alibek.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biopreparat",
+          "title": "Biopreparat (Wikipedia)",
+          "stance": "supports",
+          "read": true
+        }
+      ],
+      "ref": "CL-0294"
+    },
+    {
+      "id": "C2",
+      "text": "Heavy ex ante compliance regimes such as GDPR raise costs that incumbents absorb better than smaller rivals, concentrating markets",
+      "kind": "causal",
+      "use": "Core basis for the claim that AI licensing would entrench Microsoft, Google and OpenAI",
+      "verdict": "fits",
+      "note": "Johnson, Shriver and Goldberg find GDPR raised web-technology vendor concentration by about 17%, favouring Google and Facebook.",
+      "sources": [
+        {
+          "url": "https://www.colorado.edu/business/faculty-research/2023/10/05/privacy-and-market-concentration-intended-and-unintended-consequences-gdpr",
+          "title": "Privacy and market concentration: intended and unintended consequences of the GDPR",
+          "stance": "supports",
+          "read": true
+        }
+      ],
+      "ref": "CL-0295"
+    },
+    {
+      "id": "C3",
+      "text": "Compute controls tied to physical chips can be evaded through underground chip markets and remote access",
+      "kind": "empirical",
+      "use": "Supports the enforcement objection to compute licensing and Know-Your-Cloud rules",
+      "verdict": "fits",
+      "note": "CSET (2023) found export controls did not cover cloud services; a 2026 rule still relies on exporter knowledge without a KYC standard.",
+      "sources": [
+        {
+          "url": "https://cset.georgetown.edu/article/controlling-access-to-advanced-compute-via-the-cloud/",
+          "title": "Controlling access to advanced compute via the cloud (CSET)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule",
+          "title": "Unpacking the remote access rule (CNAS)",
+          "stance": "context",
+          "read": true
+        }
+      ],
+      "ref": "CL-0296"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Is Telecom Licensing a Good Model for Artificial Intelligence? (Thierer, Medium)",
+      "url": "https://medium.com/@AdamThierer/is-telecom-licensing-a-good-model-for-artificial-intelligence-5246dc5a3cf0",
+      "relation": "echoes",
+      "source_ref": null,
+      "date": "2023-07-08"
+    },
+    {
+      "id": "P2",
+      "title": "Permissionless innovation and the proper governance default for AI (Thierer, R Street)",
+      "url": "https://www.rstreet.org/commentary/the-high-price-of-regulating-ai",
+      "relation": "echoes",
+      "source_ref": null,
+      "date": "2025-08-28"
+    },
+    {
+      "id": "P3",
+      "title": "Thierer, Permissionless Innovation: The Continuing Case for Comprehensive Technological Freedom (Mercatus Center)",
+      "url": "https://www.mercatus.org/system/files/Permissionless.Innovation.web_.pdf",
+      "date": "2014",
+      "relation": "sets out the ex post, anti-licensing default and the capture/incumbent-protection critique that the post applies to Microsoft's compute licensing proposal",
+      "found_by": "vocabulary"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0134",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0142",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0122",
+      "relation": "critiques"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0143",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Biological Weapons Convention and nuclear non-proliferation regime",
+      "kind": "institution",
+      "apt": true,
+      "note": "Apt for enforcement difficulty, though told only through its failures",
+      "ref": "PR-0233"
+    },
+    {
+      "id": "A2",
+      "name": "Regulatory capture of the Civil Aeronautics Board (Kahn, airline deregulation)",
+      "kind": "case",
+      "apt": true,
+      "note": "Classic case of a licensing regulator cartelising an industry",
+      "ref": "PR-0234"
+    },
+    {
+      "id": "A3",
+      "name": "GDPR compliance costs and market concentration",
+      "kind": "case",
+      "apt": true,
+      "note": "Empirically supported analogue for compliance costs favouring incumbents",
+      "ref": "PR-0235"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Only carves out critical infrastructure and military uses without explaining how frontier risks are handled",
+      "ref": "OB-0250"
+    },
+    {
+      "id": "O2",
+      "text": "Advanced AI compute depends on a few chokepoints (leading chipmakers, lithography, hyperscale clouds), making it more controllable than nuclear or bio materials",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged; the arms-control analogy assumes diffuse inputs",
+      "ref": "OB-0284"
+    },
+    {
+      "id": "O3",
+      "text": "Soft law, professional standards and multistakeholder bodies lack enforcement teeth against well-funded developers",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Asserted as sufficient without evidence",
+      "ref": "OB-0285"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a war on computing and computation more generally",
+      "where": "closing section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Applies the author's established permissionless-innovation and licensing-capture case (P3, 2014) to the new compute-licensing proposals; early and well documented but no new idea. P1 and P2 postdate the post and are echoes.",
+      "refs": [
+        "P3",
+        "K4"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt precedents (arms-control failures, CAB capture, GDPR concentration) are used explicitly, though the arms-control record is presented one-sidedly.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The alternative is a list of tools (red-teaming, liability, standards bodies, existing agencies) with no mechanism tying them together for frontier risks.",
+      "refs": [
+        "K4",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Its critique of licensing is strong, but the main objections to its own alternative (irreversible harms, compute chokepoints, weak soft law) are left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long, citation-dense policy essay; heavy name-dropping of proponents and critics, some loaded phrasing ('fantasy island', 'war on computing'), regular US spelling."
+  },
+  "first_public": "2023-05-29",
+  "first_public_basis": "Medium post date"
+}

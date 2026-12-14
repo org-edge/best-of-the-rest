@@ -1,0 +1,248 @@
+{
+ "source_id": "AG01",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A drug-discovery AI repurposed for toxicity generated tens of thousands of candidate toxic molecules, including known chemical weapons such as VX",
+   "kind": "empirical",
+   "use": "key example of dangerous dual-use capability",
+   "verdict": "fits",
+   "note": "Urbina et al. report VX and tens of thousands of analogs from the MegaSyn generative model; it is a specialised model, not a foundation model, which the paper does not hide.",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9872092",
+     "title": "Urbina et al., Dual use of AI-powered drug discovery (2022)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "An LLM-based agent with laboratory tool access was in some cases willing to outline synthesis of illegal drugs and chemical weapons",
+   "kind": "empirical",
+   "use": "evidence that deployment safeguards are unreliable",
+   "verdict": "fits",
+   "note": "Boiko et al.'s dual-use test: 4 of 11 requests got a synthesis solution; 7 refused.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/pdf/2304.05332",
+     "title": "Boiko, MacKnight, Gomes: Emergent autonomous scientific research capabilities of LLMs",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Frontier capabilities proliferate quickly: open or reproduced models match closed frontier systems within roughly 1-2 years",
+   "kind": "statistic",
+   "use": "the Proliferation Problem that motivates regulating development, not only deployment",
+   "verdict": "fits",
+   "note": "Epoch AI estimates open models lag closed ones by about 14 months (5-22 months on benchmarks).",
+   "sources": [
+    {
+     "url": "https://epoch.ai/publications/open-models-report",
+     "title": "Epoch AI: Open models report",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Dangerous capabilities can arise unexpectedly, including sudden capability jumps with scale and after deployment through fine-tuning or tool use",
+   "kind": "causal",
+   "use": "the Unexpected Capabilities Problem: why pre-deployment rules and ongoing monitoring are needed",
+   "verdict": "fits",
+   "note": "Contested: Schaeffer et al. attribute apparent emergence to discontinuous metrics; the paper engages this and argues discontinuous outcomes are what matter for harm, a fair reply.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2304.15004v2",
+     "title": "Schaeffer et al., Are Emergent Abilities of LLMs a Mirage?",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Model evaluation for extreme risks (Shevlane et al., 2023)",
+   "url": "https://arxiv.org/abs/2305.15324",
+   "relation": "Proposed dangerous-capability evaluations as a governance input; AG01 builds them into a full regulatory package with standards, visibility and licensing",
+   "date": "2023-05-24"
+  },
+  {
+   "id": "P2",
+   "title": "Why and how governments should monitor AI development (Whittlestone and Clark, 2021)",
+   "url": "https://arxiv.org/abs/2108.12427",
+   "relation": "Earlier case for government visibility into AI; AG01 extends it to mandated reporting and enforcement",
+   "date": "2021-08"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Frontier AI as a regulatory category",
+   "description": "Treating highly capable foundation models that could have dangerous capabilities as a distinct class warranting targeted ex ante regulation",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0126",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0120",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0205",
+   "apt": true,
+   "note": "Testing before sale as a model for pre-deployment evaluation"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0219",
+   "apt": true,
+   "note": "Aviation certification and experimental aircraft licensing"
+  },
+  {
+   "id": "A3",
+   "name": "US Federal Select Agent Program",
+   "kind": "institution",
+   "apt": true,
+   "note": "Licensing access to dangerous dual-use biological materials"
+  },
+  {
+   "id": "A4",
+   "name": "Financial supervisors' enforcement tools (SEC sanctions, officer bars)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Graduated enforcement and market-access denial"
+  },
+  {
+   "id": "A5",
+   "name": "Cybersecurity vulnerability disclosure embargoes",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Delaying release of dangerous information until defences exist"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0252",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Licensing limited to highest-risk activities, compute-threshold exemption below ~1e26 FLOP, minimal burden and possible subsidies for small actors"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0274",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes cooling-off periods, rotation and broad input, but concedes centralisation risk remains"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0256",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Raised as regulatory flight; defers to future international regime"
+  },
+  {
+   "id": "O4",
+   "text": "Restricting open-sourcing of frontier models sacrifices the public goods of open research and scrutiny",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Accepts open source as a public good but argues frontier models need restrictions until safety is demonstrable"
+  },
+  {
+   "id": "O5",
+   "text": "No legal definition of frontier AI is precise enough to apply before a model is built",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Sets desiderata and offers compute thresholds plus capability lists with a blanket exemption, accepting overinclusion"
+  },
+  {
+   "id": "O6",
+   "text": "Regulating now risks ossifying rules around immature science, while waiting risks acting too late",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Recommends near-term investment in standards and evaluations with regularly updated standards"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Self-regulation is unlikely to provide sufficient protection",
+   "where": "Section 3"
+  },
+  {
+   "id": "Q2",
+   "text": "dangerous capabilities can arise unexpectedly",
+   "where": "Section 2"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Defines frontier AI as a regulatory category and assembles evaluations, visibility and licensing into a coherent regime, going well beyond prior evaluation and monitoring proposals.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Explicit, apt parallels across pharmaceuticals, aviation, select-agent licensing, financial supervision and vulnerability embargoes.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Three building blocks plus four concrete initial standards and definition options form a testable regime; the regulator and international design are left open.",
+   "refs": [
+    "K1",
+    "K2",
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers innovation, definition and timing objections, but capture, regulatory flight and open-source costs are only mitigated.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long multi-author policy paper with numbered sections, hedged academic register, extensive footnotes; no drama."
+ },
+ "first_public": "2023-07-06",
+ "first_public_basis": "arXiv v1"
+}

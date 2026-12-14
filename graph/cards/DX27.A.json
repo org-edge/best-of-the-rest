@@ -1,0 +1,153 @@
+{
+ "source_id": "DX27",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-01",
+ "first_public_basis": "World Bank document ID date code; candidates year 2024",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Rwanda Digital Acceleration Project is financed by a EUR 86.5 million World Bank credit alongside USD 100 million AIIB co-financing, about USD 200 million in total",
+   "kind": "statistic",
+   "use": "scale of the financing behind the single digital ID and related components",
+   "verdict": "fits",
+   "note": "Reporting describes a USD 200 million project split equally between IDA and AIIB, with a later USD 19 million top-up after funds were repurposed",
+   "sources": [
+    {
+     "url": "https://www.biometricupdate.com/202610/new-world-bank-funding-to-support-rwandas-digital-id-rollout-crvs-digitization",
+     "title": "Biometric Update: New World Bank funding for Rwanda's digital ID rollout",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Digital ID funds cannot be disbursed until Rwanda gazettes a modified population registration and ID law incorporating the Principles on Identification and data protection requirements",
+   "kind": "causal",
+   "use": "the agreement's main safeguard mechanism for the single digital ID",
+   "verdict": "fits",
+   "note": "Rwanda enacted Law 029/2023 governing population registration in the national single digital identity system; whether it fully reflects the Principles was not checked",
+   "sources": [
+    {
+     "url": "https://citizenshiprightsafrica.org/en/rwanda-law-n-029-2023-of-14-06-2023-governing-population-registration-in-the-national-single-digital-identity-system/",
+     "title": "Citizenship Rights in Africa: Rwanda Law 029/2023 on the single digital identity system",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://documents1.worldbank.org/curated/en/371801496861423208/pdf/Principles-on-Identification-for-Sustainable-Development-Toward-the-Digital-Age.pdf",
+     "title": "World Bank: Principles on Identification for Sustainable Development",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "World Bank ID4D, Principles on Identification for Sustainable Development (2017)",
+   "url": "https://blogs.worldbank.org/digital-development/ten-principles-identification-sustainable-development",
+   "relation": "the agreement operationalises these principles as a legal disbursement condition rather than proposing anything new",
+   "date": "2017"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0036",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Legal-safeguard disbursement conditionality for digital ID",
+   "description": "Lenders release digital ID funds only after the borrower enacts ID legislation meeting stated identification and data protection principles",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "World Bank ID4D Principles on Identification",
+   "kind": "institution",
+   "apt": true,
+   "note": "incorporated by reference as the legal benchmark"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "funds digital literacy and a grievance mechanism, but sets no exclusion safeguard specific to ID enrolment or authentication"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "funds a data protection office and requires legal amendment, but has no independent oversight or use limits"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0064",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "a gazetted law satisfies the condition whether or not it is enforced"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "establish, publicize, maintain and operate an accessible grievance mechanism",
+   "where": "Schedule 2, Section G"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Standard World Bank financing terms applying the ID4D principles; no new idea is advanced.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Refers only to the Principles on Identification as benchmark; no working precedents are invoked.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Fully specified implementation: allocations by category, implementing units, disbursement conditions, reporting and deadlines.",
+   "refs": [
+    "C2",
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Exclusion and state misuse are addressed only by generic safeguards; paper compliance with the legal condition is not guarded against.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Legal financing agreement: defined terms, schedules, conditions; no argument or rhetoric."
+ }
+}

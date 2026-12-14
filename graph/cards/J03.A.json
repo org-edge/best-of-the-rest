@@ -1,0 +1,172 @@
+{
+ "source_id": "J03",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-04-01",
+ "first_public_basis": "Bennett Institute publication page 'Published on 1 April 2025'",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0016",
+   "use": "Illustrates the cost of lacking shared payment/data infrastructure for targeted transfers"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0017",
+   "use": "Evidence of DPI's inclusion effects (Findex figures right; rise mainly credited to Jan Dhan, many inactive accounts)"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0003",
+   "use": "Evidence that DPI can create duopolies, motivating competition policy"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Frischmann, Infrastructure: The Social Value of Shared Resources (2012)",
+   "url": "",
+   "relation": "Source of the attributes approach to infrastructure, applied here to DPI",
+   "date": "2012"
+  },
+  {
+   "id": "P2",
+   "title": "Mazzucato, Eaves & Vasconcellos, Digital public infrastructure and public value (UCL IIPP 2024)",
+   "url": "",
+   "relation": "Earlier IIPP framing of DPI as public value; this report adds an economic attributes analysis and a 3x3 value matrix",
+   "date": "2024-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0011",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0010",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Data exchange layer used as a working DPI case"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Associated with lower deposit concentration"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Used for both cost savings and exclusion risks"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0017",
+   "apt": true,
+   "note": "Reusable government building block"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "Used as evidence of duopoly risk"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Recommends competition policy alongside DPI but admits too few studies to say what works",
+   "ref": "OB-0021"
+  },
+  {
+   "id": "O2",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Hybrid physical access points, grievance redress and data-accuracy safeguards proposed",
+   "ref": "OB-0012"
+  },
+  {
+   "id": "O3",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Recommends reviewing procurement and standards; no mechanism",
+   "ref": "OB-0023"
+  },
+  {
+   "id": "O4",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Privacy and security safeguards listed as principles only",
+   "ref": "OB-0013"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Balancing the benefits of centralisation with the need for local",
+   "where": "Section 5.2 heading text"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies Frischmann's infrastructure economics (P1) to DPI and extends IIPP's public-value framing (P2) with a new measurement matrix.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Several working DPIs in different countries are used aptly, including for their failures.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Measurement framework and design principles are clear, but section 6 ends in open questions rather than a funding or governance mechanism to pilot.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Names the main risks candidly; resolves exclusion with concrete measures but leaves monopoly, lock-in and surveillance as open recommendations.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-report prose with dense referencing and tables; measured, hedged, no rhetorical drama."
+ }
+}

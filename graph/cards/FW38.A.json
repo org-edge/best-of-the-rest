@@ -1,0 +1,244 @@
+{
+  "source_id": "FW38",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Losses are felt roughly twice as strongly as equivalent gains (loss aversion), predicting resistance to a post-labour transition",
+      "kind": "empirical",
+      "use": "behavioural basis for the predicted political and psychological resistance and the framing remedies",
+      "verdict": "fits",
+      "note": "Brown et al. (JEL 2024) meta-analysis: mean loss-aversion coefficient 1.955.",
+      "sources": [
+        {
+          "url": "https://www.aeaweb.org/doi/10.1257/jel.20221698",
+          "title": "Brown, Imai, Vieider, Camerer: Meta-Analysis of Empirical Estimates of Loss Aversion (JEL)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Automation is moving from augmenting human work to replacing it, a qualitatively different terminal phase",
+      "kind": "causal",
+      "use": "premise that makes the whole post-labour framework necessary",
+      "verdict": "overstated",
+      "note": "Yale Budget Lab finds no clear economy-wide disruption since ChatGPT; Stanford finds substitution-linked hiring declines only for young workers, and calls them descriptive. Already overstated at posting: Humlum & Vestergaard (Apr 2025) found precise null effects on earnings and hours.",
+      "sources": [
+        {
+          "url": "https://bfi.uchicago.edu/working-paper/large-language-models-small-labor-market-effect/",
+          "title": "Humlum & Vestergaard: Large Language Models, Small Labor Market Effects (BFI WP)",
+          "date": "2025-04",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+          "title": "Yale Budget Lab: Evaluating the Impact of AI on the Labor Market",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2025-10"
+        },
+        {
+          "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine",
+          "title": "Brynjolfsson, Chandar, Chen: Canaries in the Coal Mine?",
+          "stance": "context",
+          "read": true,
+          "date": "2025-08"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Mass adoption of humanoid robots will arrive around 2040",
+      "kind": "empirical",
+      "use": "timing of the inflection point",
+      "verdict": "unverifiable",
+      "note": "A forecast taken from a video; no evidence either way.",
+      "sources": []
+    },
+    {
+      "id": "C4",
+      "text": "Public wealth funds such as Alaska's can pay citizen dividends without reducing work",
+      "kind": "precedent",
+      "use": "shows the wealth-fund tier of the pyramid is workable",
+      "verdict": "fits",
+      "note": "Jones & Marinescu: Alaska dividend had no effect on employment.",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w24312",
+          "title": "Jones & Marinescu, Alaska Permanent Fund labour-market impacts (NBER)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "David Shapiro, Post-Labor Economics (Substack essays and lectures; profiled in New Atlas)",
+      "url": "https://newatlas.com/technology/post-labor-economics-shapiro",
+      "relation": "The framework under review; FW38 adds second-order social, political and psychological analysis and research agendas.",
+      "date": "2023-08"
+    },
+    {
+      "id": "P2",
+      "title": "Altman, Moore's Law for Everything (American Equity Fund)",
+      "url": "https://www.cnbc.com/amp/2021/03/17/openais-altman-ai-will-make-wealth-to-pay-all-adults-13500-a-year.html",
+      "relation": "Earlier citizen-equity-fund proposal; FW38's decentralised county-level funds differ in governance.",
+      "date": "2021-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Post-labor economics",
+      "description": "Framework (Shapiro) in which automation ends wage labour as the main income source, replaced by a pyramid of UBI, public and collective wealth-fund dividends, personal assets and residual wages",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Decentralised (county-level) citizen wealth funds",
+      "description": "Local public wealth funds paying dividends, intended to be more transparent and capture-resistant than national funds",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0220",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0360",
+      "apt": true,
+      "note": "Working citizen dividend."
+    },
+    {
+      "id": "A2",
+      "name": "Norway Government Pension Fund Global",
+      "kind": "institution",
+      "apt": true,
+      "note": "Apt for governance of a large public fund, though it funds the budget rather than paying citizens directly."
+    },
+    {
+      "id": "A3",
+      "name": "Agricultural and industrial revolutions as a 'speciation event' analogy",
+      "kind": "analogy",
+      "apt": false,
+      "note": "Loose analogy; past revolutions created new work, which cuts against the post's thesis."
+    },
+    {
+      "id": "A4",
+      "name": "WALL-E as a picture of post-work dependence",
+      "kind": "analogy",
+      "apt": false,
+      "note": "Fiction, no chain of evidence."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Loss aversion and status-quo bias will produce political resistance to a post-labour transition",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes framing ('citizen inheritance') and opt-out enrolment, untested."
+    },
+    {
+      "id": "O2",
+      "text": "Elites will capture public wealth funds",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes county-level funds, with no evidence they resist capture better."
+    },
+    {
+      "id": "O3",
+      "text": "Without work, people face anomie and a scarcity of purpose",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Calls for identity strategies and research."
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0445",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Lists taxes on compute, robots, carbon and land without sizing them."
+    },
+    {
+      "id": "O5",
+      "text": "A Western post-labour model may not transfer to collectivist societies",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised as a research agenda."
+    },
+    {
+      "id": "O6",
+      "text": "Automation may keep creating new work, as past waves did, so mass displacement may not arrive",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Sidestepped by the post."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "the central problem for humanity shifts from production to distribution",
+      "where": "introduction"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A multi-disciplinary review of Shapiro's framework; county-level funds and second-order effects add something, but the core is Shapiro's and Altman's.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Alaska and Norway are apt; the civilisational and WALL-E analogies are not.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A layered income pyramid with a phased trigger (unemployment above 10%), opt-out enrolment and local funds is sketched; financing and governance are not worked out.",
+      "refs": [
+        "K1",
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names many objections across disciplines but resolves none, and sidesteps whether displacement will happen.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Academic, heavily headed essay with bolded jargon and per-discipline sections; hedged, then grandiose at the end; some AI-typical evenness."
+  },
+  "first_public": "2025-06-27",
+  "first_public_basis": "Substack post date"
+}

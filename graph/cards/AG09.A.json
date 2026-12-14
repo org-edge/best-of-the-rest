@@ -1,0 +1,167 @@
+{
+ "source_id": "AG09",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "There is no consensus on robust, verifiable methods for measuring AI risk and trustworthiness",
+   "kind": "empirical",
+   "use": "explains why the framework leaves metrics and risk tolerance to users and builds in iteration",
+   "verdict": "fits",
+   "note": "Stanford AI Index 2024 found no standard responsible-AI benchmark; leading developers test against different, narrow benchmarks",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2024/04/16/responsible-ai-metrics-benchmarks",
+     "title": "Responsible AI's yardstick mess (Axios, on Stanford AI Index 2024)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "NIST Cybersecurity Framework (2014; 1.1 2018)",
+   "url": "https://www.nist.gov/cyberframework",
+   "relation": "Structural template: voluntary core of functions, categories and subcategories with profiles; AI RMF applies it to AI with trustworthiness characteristics",
+   "date": "2014-02"
+  },
+  {
+   "id": "P2",
+   "title": "ISO 31000:2018 Risk management guidelines",
+   "url": "",
+   "relation": "Generic risk-management process the AI RMF adapts",
+   "date": "2018-02"
+  },
+  {
+   "id": "P3",
+   "title": "OECD Recommendation on AI (2019)",
+   "url": "",
+   "relation": "Source of much of the trustworthy-AI characteristic set",
+   "date": "2019-05"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "AI risk management framework (Govern, Map, Measure, Manage)",
+   "description": "A voluntary, sector-neutral process core for organisations to govern, map, measure and manage AI risks, tailored through profiles",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Trustworthy AI characteristics",
+   "description": "Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; fair with harmful bias managed, with explicit trade-offs",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "NIST Cybersecurity Framework",
+   "kind": "institution",
+   "apt": true,
+   "note": "Widely adopted voluntary framework with the same core-and-profile design"
+  },
+  {
+   "id": "A2",
+   "name": "NIST Privacy Framework",
+   "kind": "institution",
+   "apt": true,
+   "note": "Sister voluntary framework with the same structure"
+  },
+  {
+   "id": "A3",
+   "name": "ISO 31000 enterprise risk management",
+   "kind": "institution",
+   "apt": true,
+   "note": "Established risk-management standard the AI RMF folds into"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0258",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges the framework alone will not change culture or incentives; relies on senior commitment"
+  },
+  {
+   "id": "O2",
+   "text": "AI risk measurement is immature: metrics can be gamed, lab results may not transfer, opaque and third-party systems are hard to assess",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Lists the challenges; defers to future work"
+  },
+  {
+   "id": "O3",
+   "text": "Leaving risk tolerance to each organisation lets developers set it to suit themselves",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says tolerance must come from law, sector norms or the organisation; sets none"
+  },
+  {
+   "id": "O4",
+   "text": "Organisations can claim alignment with a non-prescriptive framework without substantive change (compliance theatre)",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not raised; no conformity assessment or evidence requirement"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "voluntary, rights-preserving, non-sector-specific, and use-case agnostic",
+   "where": "Executive summary / Part 1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies NIST's established framework design and ISO 31000 to AI, with a synthesis of trustworthiness characteristics; a new application rather than a new mechanism.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Explicitly built on working risk frameworks (CSF, Privacy Framework, ISO 31000), all apt, though it does not argue from their track record.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A well-specified process (functions, categories, subcategories, profiles, playbook) usable by organisations; no evaluation of effectiveness yet.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Candid about voluntariness, measurement and tolerance gaps, but resolves none, and compliance theatre is not considered.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Government standards prose; formal, structured, numbered categories, defined terms, no rhetoric."
+ },
+ "first_public": "2023-01-26",
+ "first_public_basis": "report publication date (NIST AI 100-1 release)"
+}

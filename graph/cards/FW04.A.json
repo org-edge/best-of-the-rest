@@ -1,0 +1,174 @@
+{
+  "source_id": "FW04",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "use": "key parameter; scales the TFP estimate directly",
+      "ref": "CL-0467"
+    },
+    {
+      "id": "C2",
+      "use": "key parameter for cost savings",
+      "ref": "CL-0468"
+    },
+    {
+      "id": "C3",
+      "use": "the aggregation framework",
+      "ref": "CL-0469"
+    },
+    {
+      "id": "C4",
+      "use": "lowers the TFP estimate to 0.53%",
+      "ref": "CL-0470"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Aghion & Bunel 2024, AI and Growth: Where Do We Stand?",
+      "url": "https://www.frbsf.org/wp-content/uploads/AI-and-Growth-Aghion-Bunel.pdf",
+      "relation": "echoes",
+      "date": "2024-06"
+    },
+    {
+      "id": "P2",
+      "title": "Acemoglu & Restrepo, Tasks, Automation and the Rise in US Wage Inequality (2022)",
+      "url": "https://economics.mit.edu/news/study-automation-drives-income-inequality",
+      "relation": "Task framework and pre-AI automation evidence the paper builds on",
+      "date": "2021-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0239"
+    },
+    {
+      "id": "K2",
+      "relation": "proposes",
+      "ref": "K-0240"
+    },
+    {
+      "id": "K3",
+      "relation": "describes",
+      "ref": "K-0218"
+    },
+    {
+      "id": "K4",
+      "relation": "describes",
+      "ref": "K-0219"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "Used for ripple effects and distributional predictions",
+      "ref": "PR-0376"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "Grounds the 'new bad tasks' welfare drag",
+      "ref": "PR-0377"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Uses a static 23%; raised by Aghion & Bunel",
+      "ref": "OB-0468"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as exclusions; not modelled",
+      "ref": "OB-0427"
+    },
+    {
+      "id": "O3",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Hard-task adjustment built in",
+      "ref": "OB-0469"
+    },
+    {
+      "id": "O4",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Shows which inputs those forecasts need and argues current evidence does not support them",
+      "ref": "OB-0470"
+    },
+    {
+      "id": "O5",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Treated as a further reason gains are near the bound",
+      "ref": "OB-0471"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "no more than a 0.66% increase in total factor productivity",
+      "where": "abstract"
+    },
+    {
+      "id": "Q2",
+      "text": "AI is predicted to widen the gap between capital and labor income",
+      "where": "abstract"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Applies Hulten aggregation to task-level AI evidence and adds the 'new bad tasks' welfare channel; the framework itself is prior work.",
+      "refs": [
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Explicitly anchored in pre-AI automation evidence and social-media welfare studies, both apt.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A transparent disciplining equation whose inputs can be updated and tested; policy direction (new tasks) is sketched.",
+      "refs": [
+        "C3",
+        "Q1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages big forecasts and easy-task bias, but the strongest objection, falling costs, is not answered and new tasks are excluded.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal economics paper; long, careful, heavily caveated; numbers presented as upper bounds."
+  },
+  "first_public": "2024-05",
+  "first_public_basis": "NBER working paper w32487 date"
+}

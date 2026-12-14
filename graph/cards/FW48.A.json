@@ -1,0 +1,193 @@
+{
+  "source_id": "FW48",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Self-driving cars already operate in dozens of cities (2023)",
+      "kind": "empirical",
+      "use": "Illustrates that automation of labour is already under way",
+      "verdict": "overstated",
+      "note": "In August 2023 the public could hail driverless robotaxis in three US cities; Cruise was testing in about 14 more",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2023/08/29/cities-testing-self-driving-driverless-taxis-robotaxi-waymo",
+          "title": "Axios: Robotaxis hit the accelerator in growing list of cities nationwide (Aug 2023)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "AI, robotics and automation will make human labour unnecessary for production, so jobs can become entirely voluntary",
+      "kind": "causal",
+      "use": "The premise on which the whole post-labour programme rests",
+      "verdict": "unverifiable",
+      "note": "A forecast offered without evidence; current labour data show no such trend yet",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Srnicek and Williams (2015) Inventing the Future: Postcapitalism and a World Without Work",
+      "url": "https://www.versobooks.com/books/2315-inventing-the-futurel",
+      "relation": "Earlier case for full automation, reduced work and UBI; the post restates it in a market-friendly frame",
+      "date": "2015"
+    },
+    {
+      "id": "P2",
+      "title": "Friedman's negative income tax",
+      "url": "",
+      "relation": "Existing redistribution instrument the post proposes to expand",
+      "date": "1962"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0233",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0220",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0235",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0373",
+      "kind": "institution",
+      "apt": true,
+      "note": "With Medicare, proposed as universal programmes to adapt"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0369",
+      "kind": "institution",
+      "apt": true,
+      "note": "Employee ownership as a way to share automation gains"
+    },
+    {
+      "id": "A3",
+      "name": "Unemployment insurance as a base for UBI",
+      "kind": "institution",
+      "apt": true,
+      "note": "Named only"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Displaced workers need support through the transition",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Severance and retraining named, not designed"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0454",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Skepticism and fear acknowledged; no response"
+    },
+    {
+      "id": "O3",
+      "text": "Automation lowers wage income and so consumer demand",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Monitoring and adaptive policy only"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0456",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Passion projects and community suggested"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0457",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0455",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; relies on renegotiating the social contract"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "The greatest constraint on productivity is the need for human labor.",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "This paradigm shift could enable a future where jobs are entirely voluntary.",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the post-work and full-automation programme with a list of standard redistribution tools.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Names reasonable existing institutions to adapt (Social Security, Medicare, ESOPs, NIT) without showing how they scale.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A list of policies and principles with no account of how they fit together, are funded or sequenced.",
+      "refs": [
+        "K1",
+        "O1",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Objections are listed but none are answered, and the premise that labour will become unnecessary is not defended.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "C2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Listicle-style Medium explainer: headings, bullet lists, recap section, optimistic tone, stock phrases ('paradigm shift'); AI-typical sets of points."
+  },
+  "first_public": "2023-08-31",
+  "first_public_basis": "Medium post date"
+}

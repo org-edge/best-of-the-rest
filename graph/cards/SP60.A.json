@@ -1,0 +1,192 @@
+{
+  "source_id": "SP60",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2023-10-23",
+  "first_public_basis": "LSE Impact Blog post date (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Indexed article output has grown much faster than the number of researchers (about 47% more Scopus/WoS articles in 2022 than 2016, with little growth in practising scientists)",
+      "kind": "statistic",
+      "use": "Defines the 'strain' the argument is about",
+      "verdict": "fits",
+      "note": "Matches the underlying preprint; the blog itself shows this only in a figure comparing articles with new PhDs.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2309.15884v2",
+          "title": "Hanson et al. The strain on scientific publishing (arXiv)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Special issues drive growth at some gold open access publishers (most of all MDPI) and are associated with shorter, more uniform turnaround times and lower rejection rates",
+      "kind": "empirical",
+      "use": "Main evidence for a publisher-side driver of growth",
+      "verdict": "fits",
+      "note": "The preprint reports special issues with reduced turnaround as the key growth route at some publishers; MDPI details are from the paper's figures.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2309.15884v2",
+          "title": "Hanson et al. The strain on scientific publishing (arXiv)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Journal impact factors have inflated year on year across all publishers",
+      "kind": "empirical",
+      "use": "Supports the Goodhart's-law argument that quality signals are degrading",
+      "verdict": "fits",
+      "note": "Reported in the preprint abstract as widespread impact factor inflation.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2309.15884v2",
+          "title": "Hanson et al. The strain on scientific publishing (arXiv)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Publisher business models, not only researcher behaviour, drive the growth in papers",
+      "kind": "causal",
+      "use": "The causal thesis behind calls to govern publishers",
+      "verdict": "overstated",
+      "note": "The evidence is correlational; the preprint itself says the authors 'suspect' funding pressure amplified special issues, and researcher-side demand and growth in non-Northern output are live alternatives.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2309.15884v2",
+          "title": "Hanson et al. The strain on scientific publishing (arXiv)",
+          "stance": "context",
+          "read": true,
+          "date": "2023-09"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Hanson MA, Gómez Barreiro P, Crosetto P, Brockington D (2023/2024) The strain on scientific publishing (arXiv; Quantitative Science Studies)",
+      "url": "https://arxiv.org/abs/2309.15884v2",
+      "relation": "The blog is a summary of this paper; ideas are the same",
+      "date": "2023-09"
+    },
+    {
+      "id": "P2",
+      "title": "Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502",
+      "relation": "Earlier publisher-level critique focused on concentration; SP60 adds growth, turnaround, special issues and impact inflation per publisher",
+      "date": "2015-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "The strain on scientific publishing",
+      "description": "Article output outpacing researcher numbers, driven partly by publisher growth tactics (special issues, fast uniform turnaround), straining review and degrading quality signals",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0299",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Goodhart's law",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Fits impact factor inflation as a metric that becomes a target"
+    },
+    {
+      "id": "A2",
+      "name": "Plan S transparency requirements",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working funder policy on publisher price and service transparency, extended to profitability"
+    },
+    {
+      "id": "A3",
+      "name": "University of California v Elsevier contract dispute",
+      "kind": "case",
+      "apt": true,
+      "note": "Real case of purchasers pushing back on publisher terms"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Growth in papers partly reflects a more inclusive, global research base and is not in itself a problem",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Accepted, then countered only with a warning about poor science"
+    },
+    {
+      "id": "O2",
+      "text": "Researcher demand under publish-or-perish, not publishers, is the main driver of volume",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asks funders to discourage publish-or-perish but does not separate the two causes"
+    },
+    {
+      "id": "O3",
+      "text": "Low-profit publishing needs a funding model; who pays for diamond or non-profit publishing at this scale is not shown",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "New publisher-level synthesis of growth, turnaround, special issues and impact inflation beyond earlier concentration studies; the blog adds little beyond the preprint.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt references to Goodhart's law, Plan S and the UC dispute, but no working model of low-profit publishing at scale.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Remedies are a list (discourage special issues, more transparency, funder pressure) with no mechanism or test.",
+      "refs": [
+        "A2",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the inclusiveness and researcher-demand objections but resolves neither.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Data-led blog summary of a preprint; figures carry the numbers, measured tone with a pointed close."
+  }
+}

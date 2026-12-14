@@ -1,0 +1,141 @@
+{
+  "source_id": "FW41",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "DoorDash delivery typically pays about $18-25 an hour",
+      "kind": "statistic",
+      "use": "the author's measure of what the work is worth",
+      "verdict": "overstated",
+      "note": "Matches Glassdoor's gross range, but a NerdWallet test netted about $10 an hour after fuel, before vehicle wear; the post does not net out costs. Gross-vs-net gap was knowable at posting; verdict does not rest on later events.",
+      "sources": [
+        {
+          "url": "https://www.nerdwallet.com/article/finance/how-much-does-doordash-pay",
+          "title": "How Much Does DoorDash Pay? I Tried Delivering to Find Out (NerdWallet)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2024-05"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "About 75% of app delivery orders come from chains rather than the small businesses the apps market",
+      "kind": "statistic",
+      "use": "the post's one systemic observation about the platforms",
+      "verdict": "unverifiable",
+      "note": "From the author's own ~300 deliveries; no data found either way.",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tindall, How Much Does DoorDash Pay? I Tried Delivering to Find Out (NerdWallet)",
+      "url": "https://www.nerdwallet.com/article/finance/how-much-does-doordash-pay",
+      "relation": "echoes",
+      "date": "2024-05"
+    },
+    {
+      "id": "P2",
+      "title": "Griesbach, Reich, Elliott-Negri & Milkman, Algorithmic Control in Platform Food Delivery Work (Socius)",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/2378023119870041",
+      "date": "2019",
+      "relation": "Interview study of app food-delivery couriers on pay, ratings and app control; FW41's first-person account adds anecdote, not analysis",
+      "found_by": "vocabulary"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0237",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0244",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "UPS signature-required alcohol deliveries",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Light comparison of delivery friction."
+    },
+    {
+      "id": "A2",
+      "name": "Pandemic praise for essential service workers, later withdrawn",
+      "kind": "case",
+      "apt": true,
+      "note": "Asserted, not evidenced."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Restaurant kitchen staff are also under pressure, so delays are not their fault",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged with partial sympathy."
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0460",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "The post shows the precarity but does not weigh it against the flexibility many gig workers value."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Eh, it's a living. Well, maybe not",
+      "where": "subtitle"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Griesbach et al. (2019) already documented couriers' experience of app pay, ratings and control; this first-person account adds detail but no new idea.",
+      "refs": [
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Two light comparisons (UPS, pandemic praise) are reasonable but not developed.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No proposal.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "No argument is made, so objections go unanswered.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Casual, profane, self-deprecating personal newsletter; slang, all-caps jokes, mock-formal headers, anecdote lists."
+  },
+  "first_public": "2023-04-17",
+  "first_public_basis": "Substack post date"
+}

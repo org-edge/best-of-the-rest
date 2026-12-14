@@ -1,0 +1,209 @@
+{
+  "source_id": "DP56",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "US policy tracks the preferences of affluent citizens rather than average voters (Gilens, Affluence and Influence)",
+      "kind": "empirical",
+      "use": "core evidence that elections are captured by the powerful",
+      "verdict": "overstated",
+      "note": "Replication critiques: affluent and median preferences correlate about 0.91, median-income citizens win nearly as often, and the model explains about 7% of policy variation",
+      "sources": [
+        {
+          "url": "https://medium.com/@omar.bashir/what-to-know-before-citing-gilens-and-page-2014-testing-theories-of-american-politics-8918e69ba0d7",
+          "title": "What to know before citing Gilens and Page (2014)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In America in One Room, Republican support for making undocumented immigrants leave before reapplying fell from 79% to 40% and for more low-skilled visas rose from 31% to 66%",
+      "kind": "statistic",
+      "use": "evidence that randomly selected citizens update views with information and deliberation",
+      "verdict": "fits",
+      "note": "Ms. Magazine report gives the same Republican shifts; the Democrat minimum-wage figures were not confirmed (overall 54% to 39%)",
+      "sources": [
+        {
+          "url": "https://msmagazine.com/2019/10/04/in-midst-of-polarized-times-a-hopeful-experiment-in-deliberative-democracy-shows-voters-can-agree-on-solutions-to-the-countrys-problems/",
+          "title": "This is proof: voters can agree on solutions (America in One Room)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "About 44% of US Congress members have net worth over $1 million, and Congress is overwhelmingly male and white",
+      "kind": "statistic",
+      "use": "evidence that elections yield unrepresentative legislators",
+      "verdict": "fits",
+      "note": "PolitiFact: 39-48% of members were millionaires depending on method; demographic shares unsourced in the post but direction uncontested",
+      "sources": [
+        {
+          "url": "https://politifact.com/factchecks/2020/jan/22/facebook-posts/yes-congress-has-disproportionate-share-millionair/",
+          "title": "Yes, Congress has a disproportionate share of millionaires",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Against Elections: The Lottocratic Alternative (Guerrero, Philosophy & Public Affairs, 2014)",
+      "url": "https://www.rutgers.edu/news/are-politics-broken-rutgers-philosopher-proposes-lottocracy",
+      "relation": "DP56 is a summary of this paper with a few added citations",
+      "date": "2014"
+    },
+    {
+      "id": "P2",
+      "title": "Lottocracy: Democracy Without Elections (Guerrero, 2024), NDPR review",
+      "url": "https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections",
+      "relation": "echoes",
+      "date": "2024"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0002",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Lottocracy: single-issue lottery-selected legislatures (SILLs)",
+      "description": "Guerrero's proposal to replace elected legislatures with many randomly selected, paid, single-issue bodies (e.g. 300 members, staggered three-year terms) that hear experts, consult and legislate",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0001",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Athenian sortition of magistrates and council",
+      "kind": "institution",
+      "apt": true,
+      "note": "historic lot-based office holding, though not single-issue legislatures"
+    },
+    {
+      "id": "A2",
+      "name": "British Columbia Citizens' Assembly on Electoral Reform (2004)",
+      "kind": "institution",
+      "apt": true,
+      "note": "learning phase with experts"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0001",
+      "apt": true,
+      "note": "abortion and marriage equality assemblies"
+    },
+    {
+      "id": "A4",
+      "name": "French Citizens' Convention for Climate (2019-20)",
+      "kind": "case",
+      "apt": true,
+      "note": "strong recommendations later diluted by politicians"
+    },
+    {
+      "id": "A5",
+      "name": "America in One Room deliberative poll (2019)",
+      "kind": "case",
+      "apt": true,
+      "note": "evidence of opinion change under deliberation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0010",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "pay and support to raise participation, pre-service training, and elected officials are not shown to be more competent"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0003",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "notes Guerrero leaves expert selection open; cites Abizadeh's bicameral suggestion without resolving"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0004",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "text": "Single-issue lottery legislatures cannot make cross-issue budget and priority trade-offs",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "humility of the chosen",
+      "where": "political equality section (quoting Barbara Goodwin)"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "A faithful summary of Guerrero's 2014 lottocracy paper; adds no new mechanism or concept.",
+      "refs": [
+        "P1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt precedents: Athenian lot, BC, Irish and French assemblies, and America in One Room.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Relays a concrete design (size, terms, pay, phases) but leaves expert selection, removal and links to other bodies open, and no pilot path beyond 'piecemeal' adoption.",
+      "refs": [
+        "K2",
+        "O2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the competence objection, but expert capture, accountability of unelected decision-makers and cross-issue coordination stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explanatory summary of a philosophy paper; plain academic-blog prose, headed sections, generous citations, little rhetoric."
+  },
+  "first_public": "2022-02-25",
+  "first_public_basis": "Substack post date"
+}

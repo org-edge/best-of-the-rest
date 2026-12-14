@@ -1,0 +1,178 @@
+{
+  "source_id": "AG27",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-04-05",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Frontier training costs keep rising, but the cost of reaching a fixed capability level falls sharply over time, so dangerous capabilities proliferate within a few years",
+      "kind": "empirical",
+      "use": "Load-bearing: it is why nonproliferation fails for fixed-capability misuse threats",
+      "verdict": "fits",
+      "note": "CNAS projects ~1000x cost fall for fixed capability within five years and 2-3 year lags for restricted actors; these are trend projections",
+      "sources": [
+        {
+          "url": "https://cnas.org/publications/reports/future-proofing-frontier-ai-regulation",
+          "title": "Scharre, Future-Proofing Frontier AI Regulation (CNAS, 2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "OpenAI's Deep Research system card says its models are on the cusp of meaningfully helping novices create known biological threats",
+      "kind": "empirical",
+      "use": "Evidence that the adaptation buffer for biorisk has already begun",
+      "verdict": "fits",
+      "note": "Quoted accurately; the card also says the average novice would not be fully enabled yet",
+      "sources": [
+        {
+          "url": "https://cdn.openai.com/deep-research-system-card.pdf",
+          "title": "OpenAI Deep Research System Card (Feb 2025)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Bernardi, Mukobi, Greaves, Heim, Anderljung, Societal Adaptation to Advanced AI (2024)",
+      "url": "https://arxiv.org/abs/2405.10295",
+      "relation": "Already proposes adaptation (avoid, defend, remedy) as a complement to capability-diffusion controls; Toner adds the frontier vs fixed-capability split and the 'buffer' timing frame",
+      "date": "2024-05"
+    },
+    {
+      "id": "P2",
+      "title": "Hendrycks, Schmidt, Wang, Superintelligence Strategy (2025)",
+      "url": "https://www.nationalsecurity.ai/",
+      "relation": "The nonproliferation regime Toner critiques",
+      "date": "2025-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Adaptation buffer",
+      "description": "The window between a dangerous capability first appearing at the frontier and becoming widely available, used to build societal defences",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "Societal adaptation / resilience to AI misuse",
+      "description": "Reducing harm from a given AI capability at a given level of diffusion through defences (biosecurity, cyber) rather than restricting access",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "AI nonproliferation",
+      "description": "Preventing malicious actors' access to dangerous AI capabilities via compute security, weight security and model safeguards",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Nuclear nonproliferation regime",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used as a disanalogy: nuclear thresholds have not fallen as AI costs do, which is the right comparison"
+    },
+    {
+      "id": "A2",
+      "name": "DNA synthesis screening (2023 US AI Executive Order)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Real chokepoint defence for biorisk"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI progress may be too fast for any adaptation buffer to suffice",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes chances would be poor; argues buffers still beat restriction"
+    },
+    {
+      "id": "O2",
+      "text": "Frontier models could themselves defend against attacks by weaker proliferated models",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Folds AI-enabled defence into the adaptation strategy"
+    },
+    {
+      "id": "O3",
+      "text": "The argument does not cover frontier-scale or loss-of-control risks",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Explicitly scopes the argument to fixed-capability misuse and keeps export controls for frontier clusters"
+    },
+    {
+      "id": "O4",
+      "text": "Defensive adaptation (vaccines, infrastructure hardening) may be too slow, costly or underfunded to deploy within the buffer",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Lists measures but gives no evidence they can be delivered in two to three years"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "But that's the wrong goal.",
+      "where": "Nonproliferation section"
+    },
+    {
+      "id": "Q2",
+      "text": "Delaying proliferation a little bit to stretch out our adaptation buffer",
+      "where": "Final section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Adaptation as complement to diffusion controls predates it; the buffer framing and frontier vs fixed-capability split are a sharp new framing of that prior work.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt use of the nuclear disanalogy and DNA synthesis screening, but few working precedents for buffer-timed defence.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Two levers (targeted delays on open release, capability forecasting) plus example defences; no owner, budget or test path.",
+      "refs": [
+        "K1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 4,
+      "reason": "Engages the strongest rival view and scopes carefully; speed of progress and deliverability of defences remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Plain, conversational analytic prose with footnotes and frank hedges; human-typical asides, little drama."
+  }
+}

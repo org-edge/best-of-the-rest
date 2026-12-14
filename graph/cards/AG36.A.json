@@ -1,0 +1,180 @@
+{
+  "source_id": "AG36",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Congress was considering a ten-year federal moratorium on state AI regulation",
+      "kind": "empirical",
+      "use": "Sets the stakes: without state liability, AI harms would go unaccountable",
+      "verdict": "fits",
+      "note": "Provision existed in the 2025 reconciliation bill; the Senate struck it 99-1 on 1 July 2025, after the piece framed it as pending",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/senate-pulls-ai-regulatory-ban-from-gop-bill-after-complaints-from-states",
+          "title": "Senate pulls AI regulatory ban from GOP bill (PBS)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Strict liability makes developers internalise the full social cost of their activities, giving optimal precaution",
+      "kind": "causal",
+      "use": "Core economic case for liability as the backbone of AI governance",
+      "verdict": "fits",
+      "note": "Standard law-and-economics result (Shavell), but only when injurers' assets cover the harm; the judgment-proof limit is not discussed",
+      "sources": [
+        {
+          "url": "https://www.nber.org/system/files/working_papers/w11781/w11781.pdf",
+          "title": "Shavell, Liability for Accidents (NBER w11781)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Rhode Island SB 358 would hold AI developers strictly liable for harms to non-users that would be torts if done by a human",
+      "kind": "empirical",
+      "use": "Concrete legislative vehicle for the proposal",
+      "verdict": "fits",
+      "note": "2025 S 0358 / H 5224 (Gu, Carson) make developers liable for harm to non-users unless the user intended or was negligent",
+      "sources": [
+        {
+          "url": "https://whatsupnewp.com/2025/03/sen-gu-rep-carson-introduce-bill-to-set-liability-standards-for-ai/",
+          "title": "Sen. Gu, Rep. Carson introduce bill to set liability standards for AI",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Weil, Tort law should be the centerpiece of AI governance (Lawfare, 2024)",
+      "url": "https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance",
+      "relation": "Same author's earlier and fuller case, which also proposed punitive damages for near misses and mandatory insurance; this piece is a shorter restatement aimed at the moratorium fight",
+      "date": "2024"
+    },
+    {
+      "id": "P2",
+      "title": "Shavell, Liability for Accidents",
+      "url": "https://www.nber.org/system/files/working_papers/w11781/w11781.pdf",
+      "relation": "General theory of strict liability that the piece applies to AI",
+      "date": "2005-11"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0116",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Pollution liability for harmful by-products of useful production",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Classic externality case; fits third-party harms from AI"
+    },
+    {
+      "id": "A2",
+      "name": "FDA pre-market drug approval",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used as a contrast case for ex ante regimes that need agreed risk judgements; fair contrast"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0252",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues developers keep strong incentives to invest after internalising risk and strict liability creates no varying compliance rules"
+    },
+    {
+      "id": "O2",
+      "text": "Judges and juries lack the technical expertise to adjudicate AI harms",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Liability harnesses developers' own expertise via incentives; courts need not set technical standards"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0250",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed: catastrophic harms beyond developer assets escape the deterrent; the author's insurance and punitive-damage ideas are absent here"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0249",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Ex post liability cannot prevent one-shot irreversible harms; not engaged"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "the buck should stop with the model developer",
+      "where": "SB 358 discussion"
+    },
+    {
+      "id": "Q2",
+      "text": "Make your systems safe enough to justify the liability exposure they create.",
+      "where": "closing"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the author's own earlier tort-centred case (P1) and standard strict-liability theory (P2) for a policy audience; the new element is tying it to the moratorium debate and SB 358.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Pollution externalities and the FDA contrast are reasonable, but there are few working precedents of strict liability for a general-purpose technology.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A specific statutory rule (SB 358's human-tort test with developer liability) is given, but insurance, damages for catastrophic cases and enforcement are left out.",
+      "refs": [
+        "C3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the innovation and expertise objections, but the judgment-proof and irreversible-harm objections, the strongest against liability-first governance, go unanswered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Op-ed register, rebuttal structure against a named critic, plain sentences, few intensifiers, a punchline close."
+  },
+  "first_public": "2025-06-12",
+  "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,155 @@
+{
+ "source_id": "M06",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Government failure stems mainly from institutional architecture rather than from the character of office holders",
+   "kind": "causal",
+   "use": "Premise for the whole CAPABLE framework",
+   "verdict": "unverifiable",
+   "note": "Asserted with no evidence or comparative test; stated at a level too general to check either way.",
+   "sources": []
+  },
+  {
+   "id": "C2",
+   "text": "Wales's Future Generations Commissioner is a long-term institution that works",
+   "kind": "precedent",
+   "use": "Only concrete example offered that the long-term orientation pillar is achievable",
+   "verdict": "overstated",
+   "note": "Audit Wales (2025) finds the Well-being of Future Generations Act raised prominence but is not driving the intended system-wide change.",
+   "sources": [
+    {
+     "url": "https://audit.wales/news/ten-years-well-being-future-generations-act-has-increased-prominence-not-driving-system-wide",
+     "title": "Audit Wales: Ten years on, Act has increased prominence but not driving system-wide change",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Smith, Democratic design for the long-term (Participo, 2021)",
+   "url": "https://medium.com/participo/democratic-design-for-the-long-term-b3c25a9212f0",
+   "relation": "Covers the same long-term institutions in more depth, including their failures and legitimacy limits that M06 omits",
+   "source_ref": "M05",
+   "date": "2021"
+  },
+  {
+   "id": "P2",
+   "title": "Gonzalez-Ricoy and Gosseries (eds), Institutions for Future Generations (OUP 2016)",
+   "url": "https://philarchive.org/archive/GONIFF",
+   "relation": "Prior catalogue of commissioners and long-term commissions that M06 lists without citation",
+   "date": "2016"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "CAPABLE governance framework",
+   "description": "Seven-pillar checklist: citizen legitimacy, accountability by design, performance delivery, adaptive learning, balanced power, long-term orientation, ethical statecraft",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0020",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0036",
+   "apt": false,
+   "note": "Presented as working; audit evidence says the regime is not delivering system-wide change"
+  },
+  {
+   "id": "A2",
+   "name": "Bank security controls (cameras, vaults, dual authorisation)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Illustrates structural rather than character-based accountability"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Structural reforms such as anti-corruption crackdowns or decentralisation can backfire and paralyse government",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged and answered only with a call for systems thinking"
+  },
+  {
+   "id": "O2",
+   "text": "The failures are the fault of politicians, not systems",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues the same failures recur across office holders, so architecture is the cause"
+  },
+  {
+   "id": "O3",
+   "text": "Long-term commissions shielded from electoral pressure lack democratic legitimacy",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not raised; M05 makes this critique of such offices"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Accountability Is Architecture, Not Character",
+   "where": "Insight #1 heading"
+  },
+  {
+   "id": "Q2",
+   "text": "Democracy is the source of authority. But institutions are the delivery system.",
+   "where": "Insight #2"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Repackages standard governance-reform items (audit, oversight, future-generations offices) under an acronym credited to an unnamed source; nothing beyond the prior catalogue.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "One real precedent, presented as a success the audit evidence does not support, plus an illustrative analogy.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "A list of pillars and citizen to-dos; adaptive learning and balanced power are named but never explained, with no path to test.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Rebuts the blame-the-politicians view but leaves backfire effects open and misses the legitimacy cost of insulated commissions.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Listicle self-help register: numbered insights, capitalised emphasis, punchy headings, 'not X but Y' lines and a closing reader question."
+ },
+ "first_public": "2026-03-25",
+ "first_public_basis": "Medium post date"
+}

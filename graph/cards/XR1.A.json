@@ -1,0 +1,329 @@
+{
+ "source_id": "XR1",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0028",
+   "use": "Scale evidence that fast payment rails (Pix, UPI) show the monetisation and inclusion criteria at work; reused check"
+  },
+  {
+   "id": "C2",
+   "text": "India's adult account ownership rose from 53% (2014) to 78% (2021) via Jan Dhan and cheap Aadhaar checks, and UPI turned those accounts into everyday payment tools",
+   "kind": "statistic",
+   "use": "Main evidence that public payment and identity rails achieved inclusion commercial networks had not (Inclusive Service and Market Failure criteria)",
+   "verdict": "fits",
+   "note": "Findex: 53% in 2014 (CGAP), 78% in 2021 (CGAP/FinDev); rise attributed mainly to PMJDY, with Aadhaar a cited factor; about a third of accounts were inactive, which the post does not mention",
+   "sources": [
+    {
+     "url": "https://cgap.org/node/3195",
+     "title": "CGAP: India Moves Toward Universal Financial Inclusion",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.findevgateway.org/blog/2022/11/what-findex-2021-tells-us-about-financial-inclusion-india",
+     "title": "FinDev Gateway: What Findex 2021 tells us about financial inclusion in India",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "UPI merchant payments were zero-fee from 2020, funded by banks and government incentives; from 15 October 2026 a 0.4% merchant fee applies above Rs 2,000, capped at Rs 300",
+   "kind": "empirical",
+   "use": "Live example of the 'evolution over time' of DPI monetisation that the Monetisation Challenge criterion relies on",
+   "verdict": "fits",
+   "note": "NPCI set 0.4% MDR on P2M payments above Rs 2,000 from 15 Oct 2026, capped at Rs 300 for payments of Rs 75,000 and over; it applies to established commercial merchants, with small-merchant tiers exempt, a nuance the post omits",
+   "sources": [
+    {
+     "url": "https://www.businesstoday.in/personal-finance/story/upi-mdr-of-0-4-on-transactions-above-rs2000-from-october-15-what-you-need-to-know-555709-2026-09-15",
+     "title": "Business Today: UPI MDR of 0.4% on transactions above Rs 2,000 from October 15",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.aljazeera.com/amp/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits",
+     "title": "Al Jazeera: India to impose controversial fee for UPI instant payments",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0031",
+   "use": "Jharkhand RCT is the post's evidence that DPI itself can exclude, which drives its fallback-channel requirement; reused check"
+  },
+  {
+   "id": "C5",
+   "text": "Europe's OpenWebSearch.eu project is piloting an open web index on which anyone can build search services",
+   "kind": "precedent",
+   "use": "The worked 'no' case: shows the test can rule out public web search yet still find a public component (an open index)",
+   "verdict": "fits",
+   "note": "EU-funded (about EUR 8.5m) project to develop and pilot the core of a European Open Web Index; it ran Sept 2022 to Feb 2026 and is now closed, so 'is piloting' is out of date",
+   "sources": [
+    {
+     "url": "https://cordis.europa.eu/project/id/101070014",
+     "title": "CORDIS: OpenWebSearch.EU project 101070014",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Digital public infrastructure and public value: what is 'public' about DPI? (Eaves, Mazzucato, Vasconcellos 2024)",
+   "url": "https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi",
+   "relation": "J01 grounds DPI's publicness in values and an active state; XR1 instead gives economic criteria applied per component, with a decision procedure",
+   "source_ref": "J01",
+   "date": "2024-03"
+  },
+  {
+   "id": "P2",
+   "title": "Infrastructure: The Social Value of Shared Resources (Frischmann 2012)",
+   "url": "",
+   "relation": "Frischmann's demand-side spillover theory (K-0017) justifies open access to shared infrastructure; XR1 adds supply-side criteria (scarcity, monetisation, criticality, inclusion) and a per-component test",
+   "date": "2012"
+  },
+  {
+   "id": "P3",
+   "title": "Information and Efficiency: Another Viewpoint (Demsetz 1969)",
+   "url": "https://chicagounbound.uchicago.edu/jle/vol12/iss1/2/",
+   "relation": "XR1's Step 3 comparative test is Demsetz's comparative-institution approach (against the 'nirvana' fallacy) applied to DPI; not new in itself",
+   "date": "1969"
+  },
+  {
+   "id": "P4",
+   "title": "The Economics of Shared Digital Infrastructures (Eaves, Coyle, Deshmukh 2025)",
+   "url": "",
+   "relation": "Values DPI's spillovers; XR1 uses a similar market-failure rationale but turns it into a go/no-go test",
+   "source_ref": "J03",
+   "date": "2025"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0031",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Candidate-to-decision test for public digital infrastructure (severity, least intrusive response, comparative institutional test)",
+   "description": "After the six criteria flag a candidate: rate each criterion's severity with evidence, match the strongest to the least intrusive public role (provision, public funding, resilience standards, universal service obligation), and build publicly only where state capacity, independent governance and committed funding beat regulation",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0005",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0010",
+   "relation": "extends"
+  },
+  {
+   "id": "K5",
+   "ref": "K-0004",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "UPI as a public switching layer with competing apps on top; fits the component split"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Pix as a central-bank rail; inclusion and fee-pressure lessons reasonably drawn, with the post noting the counterfactual is debatable"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Aadhaar used both for cheap identity checks and, via Jharkhand, as a warning on exclusion"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0066",
+   "apt": true,
+   "note": "ROCA crisis anchors the Critical Infrastructure criterion for identity"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0048",
+   "apt": true,
+   "note": "Opening GPS to civilians; the revision rightly re-files it as fixed cost and public good rather than resource scarcity"
+  },
+  {
+   "id": "A6",
+   "ref": "PR-0049",
+   "apt": true,
+   "note": "National fibre networks as natural monopolies under public coordination"
+  },
+  {
+   "id": "A7",
+   "ref": "PR-0051",
+   "apt": true,
+   "note": "Postal universal service as the model for inclusion obligations"
+  },
+  {
+   "id": "A8",
+   "ref": "PR-0046",
+   "apt": true,
+   "note": "Regulated electricity distribution monopolies as the resource-constraint template"
+  },
+  {
+   "id": "A9",
+   "ref": "PR-0050",
+   "apt": true,
+   "note": "Libraries and parks illustrate the value gap"
+  },
+  {
+   "id": "A10",
+   "name": "OpenWebSearch.eu open web index pilot (EU, 2022-26)",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows a public component (the index) inside a service the test says to regulate rather than build"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0056",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Section 9 concedes almost any service meets a criterion and adds severity rating, least-intrusive response and a comparative test; the web-search case shows the test saying no"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0057",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Step 3 builds publicly only where state capacity, independent governance and funding beat regulation, comparing imperfect markets with imperfect states"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0055",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts that most digital infrastructure escapes physical scarcity and rests the case for identity, payments and data on other criteria"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0012",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cites the Jharkhand RCT and makes fallback (non-digital) channels a requirement of the inclusion criterion"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named as a risk the test must count, but deferred to the Framework's governance dimension"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0058",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Private inclusion successes such as M-Pesa are not discussed; Step 2's least-intrusive principle could absorb them but the post does not test it"
+  },
+  {
+   "id": "O7",
+   "text": "Severity ratings (low, medium, high) have no thresholds or evidence standard and no named assessor, so whether the test says yes or no rests on the assessor's discretion and is open to motivated use",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the strongest objection missed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Almost any widely used digital service meets at least one",
+   "where": "Section 9"
+  },
+  {
+   "id": "Q2",
+   "text": "the test compares imperfect markets with imperfect states, not imperfect markets with ideal ones",
+   "where": "Section 9, Step 3"
+  },
+  {
+   "id": "Q3",
+   "text": "The verdict is to regulate, not build.",
+   "where": "Section 9, web search case"
+  },
+  {
+   "id": "Q4",
+   "text": "Rate each criterion low, medium or high, with evidence",
+   "where": "Section 9, Step 1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The six criteria restate classical public-economics rationales, and Step 3 is Demsetz's comparative-institution approach. What is new is applying them component by component with a least-intrusive-response step, which goes beyond J01's values framing and Frischmann's spillover theory: a useful synthesis, not a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt working precedents across payments, identity, fibre, postal service, electricity and an EU web-index pilot, each used for the criterion it fits. The revision re-files the weak GPS example honestly.",
+   "refs": [
+    "A1",
+    "A2",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A10"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A three-step procedure links criteria to graded public roles and is worked through on two cases (web search ruled out, fast payments split), which makes it testable on further cases. Severity thresholds and who applies the test are missing.",
+   "refs": [
+    "K2",
+    "Q3",
+    "Q4",
+    "C5"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "The revision resolves the two strongest earlier challenges (too low a bar, government failure) as well as the scarcity and exclusion objections. Surveillance is deferred, and the open-ended severity rating leaves the test open to motivated use.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O7"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long explanatory policy essay with repeated 'Public Infrastructure Context / Digital' paired sections, bullet lists and emoji-marked key questions; even, template-like paragraphs and some sets of three, with plainer, human-sounding caveats added in the revision (GPS, Pix counterfactual)."
+ },
+ "first_public": "2026-12",
+ "first_public_basis": "revised Substack post, dated 2026-12 per audit brief"
+}

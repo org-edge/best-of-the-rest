@@ -1,0 +1,167 @@
+{
+ "source_id": "M01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-04",
+ "first_public_basis": "Medium IIPP blog archive, April 2023",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0014",
+   "use": "motivates digital identity as a core DPI component"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0015",
+   "use": "shows a public payments rail can reach population scale fast"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Frischmann, Infrastructure: The Social Value of Shared Resources (2012)",
+   "url": "https://papers.ssrn.com/abstract=2000962",
+   "relation": "M01 applies Frischmann's 'shared means to many ends' theory to identity, payments and data exchange",
+   "date": "2012"
+  },
+  {
+   "id": "P2",
+   "title": "O'Reilly, Government as a Platform (Innovations, 2011)",
+   "url": "https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html",
+   "relation": "platform-government idea; M01 narrows it to three cross-domain rails with public-accountability conditions",
+   "date": "2011"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0010",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "kind": "institution",
+   "apt": true,
+   "note": "population-scale foundational ID",
+   "ref": "PR-0010"
+  },
+  {
+   "id": "A2",
+   "kind": "institution",
+   "apt": true,
+   "note": "central-bank run open payment rail",
+   "ref": "PR-0007"
+  },
+  {
+   "id": "A3",
+   "kind": "institution",
+   "apt": true,
+   "note": "federated, consent-based data exchange layer",
+   "ref": "PR-0011"
+  },
+  {
+   "id": "A4",
+   "kind": "analogy",
+   "apt": true,
+   "note": "precedent for treating a new network as essential infrastructure",
+   "ref": "PR-0014"
+  },
+  {
+   "id": "A5",
+   "kind": "analogy",
+   "apt": true,
+   "note": "illustrates foundational and interoperable design",
+   "ref": "PR-0015"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed; inclusion asserted as a principle without discussing authentication failures"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0019",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledged as emerging; invites feedback"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0020",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "says governance should include citizens and states need enforcement tools, but specifies no mechanism"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "society-wide, digital capabilities that are essential to participation in society and markets",
+   "where": "definition"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A clear synthesis: Frischmann's infrastructure theory and platform-government ideas narrowed to three rails plus four design principles. New framing, not a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Each component is tied to a working, apt precedent (Aadhaar, Pix, X-Road), and telecom and electricity analogies fit the 'essential network' argument.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Defines what DPI is and the properties it needs, but gives no governance, financing or accountability mechanism beyond listing options.",
+   "refs": [
+    "Q1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Contestation and governance gaps are acknowledged but not answered, and the surveillance/exclusion objection to digital ID is not raised.",
+   "refs": [
+    "O1",
+    "O4",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain explanatory policy-blog prose; even paragraphs, bulleted principles, few rhetorical devices; one inconsistency (a 'fifth' characteristic in the close)."
+ }
+}

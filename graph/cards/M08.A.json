@@ -1,0 +1,222 @@
+{
+ "source_id": "M08",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Trust in public institutions was at a low point in 2017",
+   "kind": "empirical",
+   "use": "the problem statement motivating new governance institutions",
+   "verdict": "fits",
+   "note": "Edelman 2017: trust in mainstream institutions lowest in the survey's history; government distrusted in 75% of countries.",
+   "sources": [
+    {
+     "url": "https://weforum.org/agenda/2017/08/trust-is-in-decline-around-the-world",
+     "title": "WEF summary of Edelman Trust Barometer 2017",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Challenge.gov has hosted over 740 challenges from more than 100 US federal agencies since 2010",
+   "kind": "statistic",
+   "use": "evidence that open innovation is already institutionalised",
+   "verdict": "fits",
+   "note": "White House (Aug 2016) reported 700+ competitions from 100+ agencies; 740 by 2017 is consistent.",
+   "sources": [
+    {
+     "url": "https://obamawhitehouse.archives.gov/blog/2016/08/10/public-sector-prizes-and-challenges-continue-grow-use-and-sophistication",
+     "title": "White House blog: Public sector prizes and challenges continue to grow",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Decide Madrid advances proposals to a vote once 1% of site visitors back them, and two citizen ideas were enacted in February 2017",
+   "kind": "empirical",
+   "use": "flagship example of distributed, citizen-initiated policy",
+   "verdict": "overstated",
+   "note": "The threshold is 1% of residents aged 16+, not of site visitors; two proposals were approved in a Feb 2017 vote (~212,000 participants, ~8% of eligible), which is approval, not enactment.",
+   "sources": [
+    {
+     "url": "https://oecd-opsi.org/innovations/decide-madrid/",
+     "title": "OECD OPSI: Decide Madrid",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://diario.madrid.es/blog/notas-de-prensa/mas-de-212-000-personas-participan-en-la-primera-votacion-ciudadana-de-madrid/",
+     "title": "Ayuntamiento de Madrid: first citizen vote results",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Blockchain mobile voting (Voatz), used at a Tufts student election and the Massachusetts Democratic convention, shows a viable decentralised voting model",
+   "kind": "precedent",
+   "use": "example of the shift from centralised to distributed governance",
+   "verdict": "superseded",
+   "note": "Uses are real (MIT confirms the 2016 Massachusetts Democratic Convention), but MIT's 2020 security analysis found vote alteration and privacy vulnerabilities. Fitted what was public in Dec 2017; the vulnerabilities were published in 2020.",
+   "sources": [
+    {
+     "url": "https://news.mit.edu/2020/voting-voatz-app-hack-issues-0213",
+     "title": "MIT News: MIT researchers identify security vulnerabilities in voting app",
+     "stance": "contradicts",
+     "read": true,
+     "date": "2020-02-13"
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "O'Reilly, Government as a Platform (Innovations, 2011)",
+   "url": "https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html",
+   "relation": "M08's 'gatekeeper to platform' and 'closed to open' shifts restate this; M08 bundles it with evidence-based policy and co-creation",
+   "date": "2011"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Government as a platform",
+   "description": "Government matches distributed data, expertise and services to needs rather than acting as gatekeeper",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Crowdlaw / collaborative co-creation",
+   "description": "Engaging citizen expertise (not just voice) in drafting policy and law through online platforms",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Challenge.gov federal prize platform",
+   "kind": "institution",
+   "apt": true,
+   "note": "working open-innovation platform"
+  },
+  {
+   "id": "A2",
+   "name": "Decide Madrid participatory platform",
+   "kind": "institution",
+   "apt": true,
+   "note": "real, though mechanism misdescribed"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0029",
+   "kind": "institution",
+   "apt": true,
+   "note": "vTaiwan as co-creation precedent"
+  },
+  {
+   "id": "A4",
+   "name": "UK What Works Network",
+   "kind": "institution",
+   "apt": true,
+   "note": "evidence-based policy centres"
+  },
+  {
+   "id": "A5",
+   "name": "Voatz blockchain mobile voting",
+   "kind": "case",
+   "apt": false,
+   "note": "later shown insecure; not a sound precedent for decentralised voting"
+  },
+  {
+   "id": "A6",
+   "name": "Chicago 49th Ward participatory budgeting",
+   "kind": "institution",
+   "apt": true,
+   "note": "distributed budgeting"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Online participation platforms draw small, unrepresentative and digitally literate participants, so 'distributed' input can amplify the already engaged",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  },
+  {
+   "id": "O2",
+   "text": "Internet and blockchain voting cannot yet meet security and ballot-secrecy requirements",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  },
+  {
+   "id": "O3",
+   "text": "The six shifts may conflict (e.g. expert evidence vs crowd co-creation) and depend on context",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledges context-dependence; no way to choose between shifts"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "What's needed, in short, is not simply #Resistance.",
+   "where": "introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A six-shift synthesis of the open-government and government-as-platform agenda; it bundles existing ideas rather than adding a mechanism.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Each shift has real working examples (Challenge.gov, What Works, vTaiwan, PB), but Voatz is an inapt precedent.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A list of directions with examples; no account of how the shifts connect, are resourced or are piloted together.",
+   "refs": [
+    "Q1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Representativeness of online participation and e-voting security are left out; the only caveat is context-dependence.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Manifesto-style listicle with hashtag framing; numbered shifts, dense example lists, 'not X but Y' construction."
+ },
+ "first_public": "2017-12-14",
+ "first_public_basis": "Medium post date"
+}

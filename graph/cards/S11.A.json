@@ -1,0 +1,204 @@
+{
+ "source_id": "S11",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Nordic rehabilitation-focused prisons give far lower recidivism and incarceration than the US",
+   "kind": "empirical",
+   "use": "Justifies the judiciary branch's Nordic-style sentencing and prison design",
+   "verdict": "fits",
+   "note": "Quasi-random judge assignment in Norway shows imprisonment cut five-year reoffending by 29 points; raw cross-country recidivism comparisons use different definitions.",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w22648",
+     "title": "Bhuller, Dahl, Løken & Mogstad, Incarceration, Recidivism and Employment",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Selection by lot from qualified pools resists capture better than election",
+   "kind": "causal",
+   "use": "Core premise for lot-selected judges and Senior Auditors",
+   "verdict": "unverifiable",
+   "note": "No comparative evidence on capture of lot-selected versus elected officials is offered, and none was found for office-holders with coercive power.",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Guerrero, Lottocracy: Democracy Without Elections (2024)",
+   "url": "https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections",
+   "relation": "Full lot-based institutional design; this post mixes lot with proxy (liquid) voting and adds an auditor branch",
+   "date": "2024"
+  },
+  {
+   "id": "P2",
+   "title": "Sun Yat-sen's five-power constitution and Taiwan's Control Yuan",
+   "url": "",
+   "relation": "Existing separate audit/censorate branch; the post makes it lot-selected with suspension power checked by referendum",
+   "date": "1906"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0002",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Lot-selected auditor branch",
+   "description": "A fourth branch of randomly selected Senior Auditors with full ledger access who can suspend officials for clear abuse, subject to a citizen vote within 60 days and court review",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "name": "Liquid (proxy) democracy with concentration caps",
+   "description": "Citizens cast votes directly or lend them to revocable proxy holders, with a 10% cap on any holder's share",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Swiss Federal Council (collegial executive)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Model for a five-minister executive without a president"
+  },
+  {
+   "id": "A2",
+   "name": "Taiwan Control Yuan",
+   "kind": "institution",
+   "apt": true,
+   "note": "Separate audit/impeachment branch; its record of weak influence is not discussed"
+  },
+  {
+   "id": "A3",
+   "name": "Roman censors",
+   "kind": "institution",
+   "apt": true,
+   "note": "Historical officials who reviewed conduct of citizens and senators"
+  },
+  {
+   "id": "A4",
+   "name": "Nordic day-fines and principle of normalcy in prisons",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working sentencing and prison practice"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0029",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Expertise held in non-political guilds; lot drawn from qualified pools"
+  },
+  {
+   "id": "O2",
+   "text": "Proxy (liquid) voting lets a few delegates accumulate most votes",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "10% cap per proxy holder and instant revocation"
+  },
+  {
+   "id": "O3",
+   "text": "An auditor power to suspend officials can be weaponised against legitimate officials",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Written finding, one use per Senior Auditor, automatic court review, prosecution for fake evidence, removal council"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0035",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0034",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Only says each reform can be adopted separately; no route past incumbents"
+  },
+  {
+   "id": "O6",
+   "text": "Replacing all taxes with a single transaction tax may not raise enough revenue without distortion",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Deferred to a later post"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "no institution that holds coercive power polices itself.",
+   "where": "How the pieces fit"
+  },
+  {
+   "id": "Q2",
+   "text": "It would rather risk removing a good official by mistake",
+   "where": "The Auditors"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Combines lottocracy (P1), liquid democracy and a censorate branch (P2) in a new way; the lot-selected auditor with referendum check is the most original part.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Explicit, apt parallels for each branch (Swiss council, Control Yuan, Roman censors, Nordic justice), though their weaknesses are not examined.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Unusually detailed rules tie the branches together, but funding is deferred and there is no transition or pilot path.",
+   "refs": [
+    "K2",
+    "K3",
+    "Q1",
+    "O6"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Anticipates self-interested responses (proxy concentration, weaponised suspensions) with concrete safeguards; legitimacy and adoption objections are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Constitutional-design exposition from a book; dense lists of rules, sets of principles, calm tone with occasional aphorism."
+ },
+ "first_public": "2026-11-21",
+ "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,182 @@
+{
+  "source_id": "SP45",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Selection for publication output favours low-effort, false-positive-prone methods, and statistical power in behavioural science has not risen since the 1960s",
+      "kind": "causal",
+      "use": "Theoretical engine of the publish-or-perish argument",
+      "verdict": "fits",
+      "note": "Smaldino and McElreath 2016: simulated labs evolve toward low effort; 44 power reviews 1960-2011 show mean power for small effects ~0.24 with no trend.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5043322",
+          "title": "The natural selection of bad science (Smaldino and McElreath 2016)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Competition to publish first shortens time spent and lowers the quality of protein structures, less so for scientists less driven by publication",
+      "kind": "empirical",
+      "use": "Main real-world evidence of incentive-driven quality loss",
+      "verdict": "fits",
+      "note": "Hill and Stein (now QJE 2025) find high-potential structures attract more competitors, are completed faster and are lower quality; weaker for less priority-focused depositors.",
+      "sources": [
+        {
+          "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2025/race-to-the-bottom-competition-and-quality-in-science/",
+          "title": "Race to the Bottom: Competition and Quality in Science (Kellogg summary)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Inventors are 23% less likely to cite the academic paper than its industry twin for the same discovery",
+      "kind": "statistic",
+      "use": "Suggests users perceive academic research as lower quality",
+      "verdict": "fits",
+      "note": "Bikard 2018 reports the 23% gap; the post correctly frames it as perception, not proven lower quality.",
+      "sources": [
+        {
+          "url": "https://www.london.edu/faculty-and-research/academic-research/m/made-in-academia-the-effect-of-academic-origin-on-the-exploitation-of-scientific-knowledge-by-inventors",
+          "title": "Made in academia (Bikard 2018), LBS summary",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "The natural selection of bad science (Smaldino and McElreath 2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5043322",
+      "relation": "Source of the theory; the post adds empirical studies to estimate how large the damage is",
+      "date": "2016-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Publish-or-perish incentives degrade research quality",
+      "description": "Rewarding publication counts and priority selects for faster, sloppier work and false positives",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Priority race in science",
+      "description": "Competition to publish a discovery first, trading care for speed",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Structural genomics consortia as a low-publication-pressure comparison group",
+      "kind": "case",
+      "apt": true,
+      "note": "Natural comparison isolating incentive effects"
+    },
+    {
+      "id": "A2",
+      "name": "Simultaneous academic-industry discovery twins",
+      "kind": "case",
+      "apt": true,
+      "note": "Holds the discovery fixed to compare institutional origin"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "The lab-evolution simulation is too stylised to show real-world harm",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Supplements it with field evidence from structural biology and patent citations"
+    },
+    {
+      "id": "O2",
+      "text": "Evidence comes from narrow settings (one field, 39 discovery pairs) and may not generalise",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged"
+    },
+    {
+      "id": "O3",
+      "text": "Inventors' lower citation of academic work may reflect bias, not lower quality",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Notes the interview evidence is qualitative"
+    },
+    {
+      "id": "O4",
+      "text": "Other causes of irreproducibility (low base rates, flexible analysis, field complexity) could explain most of the problem",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Flags incentives as one theory among several, without weighing them"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "continues to produce useful stuff",
+      "where": "conclusion"
+    },
+    {
+      "id": "Q2",
+      "text": "it could be better",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Restates known theory but synthesises three disparate empirical studies to judge magnitude, which the prior work does not do.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Two well-chosen natural comparisons anchor the causal claim beyond the simulation.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Clear causal chain from incentives to effort to quality, but no reform proposal or test is offered.",
+      "refs": [
+        "C1",
+        "C2",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Candid about limits and calibrates the conclusion; generalisation and rival explanations remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explainer-blog voice, measured and hedged, long paragraphs, figures from papers; human-typical asides."
+  },
+  "first_public": "2020-12-08",
+  "first_public_basis": "Substack post date"
+}

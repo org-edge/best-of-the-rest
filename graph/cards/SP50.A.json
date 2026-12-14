@@ -1,0 +1,172 @@
+{
+  "source_id": "SP50",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2015",
+  "first_public_basis": "candidates year (Medium post; no finer date found in one search)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The h-index roughly tracks the square root of a researcher's total citations, so it adds little beyond citation and paper counts",
+      "kind": "empirical",
+      "use": "Undercuts the h-index as an independent measure of quality",
+      "verdict": "fits",
+      "note": "Hirsch's own paper gives total citations = a h^2 with a between 3 and 5.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/physics/0508025",
+          "title": "Hirsch JE (2005) An index to quantify an individual's scientific research output",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The h-index reflects systematic gender differences in academia, with women scoring lower, so it should be used cautiously in promotion",
+      "kind": "empirical",
+      "use": "Main evidence that the metric encodes bias rather than merit",
+      "verdict": "fits",
+      "note": "Geraci et al. (2015, Scientometrics) find a gender gap in h-index in psychology and draw the same caution.",
+      "sources": [
+        {
+          "url": "https://ideas.repec.org/a/spr/scient/v105y2015i3d10.1007_s11192-015-1757-5.html",
+          "title": "Geraci L, Balsis S, Busch AJB (2015) Gender and the h index in psychology",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Lower publication counts and h-indices among Black and Hispanic scientists reflect cumulative experiences of discrimination, not merit",
+      "kind": "causal",
+      "use": "Supports the thesis that the h-index encodes structural exclusion rather than quality",
+      "verdict": "overstated",
+      "note": "Hopkins et al. (2013) find the gaps but offer discrimination only as a possible explanation; a Cornell study in the post's own bibliography finds the minority publishing gap shrinks after graduate school rather than accumulating.",
+      "sources": [
+        {
+          "url": "https://ideas.repec.org/a/spr/scient/v96y2013i2d10.1007_s11192-012-0893-4.html",
+          "title": "Hopkins et al. (2013) Disparities in publication patterns by gender, race and ethnicity, Scientometrics",
+          "stance": "supports",
+          "read": true,
+          "date": "2013"
+        },
+        {
+          "url": "https://core.ac.uk/download/5128222.pdf",
+          "title": "Citizenship, Gender, and Racial Differences in the Publishing Success of Graduate Students and Young Academics (Cornell)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Hirsch JE (2005) An index to quantify an individual's scientific research output. PNAS",
+      "url": "https://arxiv.org/pdf/physics/0508025",
+      "relation": "The original index; SP50 critiques its use in hiring",
+      "date": "2005-08"
+    },
+    {
+      "id": "P2",
+      "title": "Nielsen M (2008) Why the h-index is little use",
+      "url": "https://michaelnielsen.org/blog/why-the-h-index-is-virtually-no-use/",
+      "relation": "Earlier statistical critique that SP50 cites; SP50 adds the equity and mentoring-load argument",
+      "date": "2008"
+    },
+    {
+      "id": "P3",
+      "title": "Padilla AM (1994) Ethnic minority scholars, research, and mentoring: current and future issues ('cultural taxation')",
+      "url": "https://journals.sagepub.com/doi/10.3102/0013189X023004024",
+      "relation": "Earlier statement of the extra service and mentoring load on minority faculty",
+      "date": "1994-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "h-index",
+      "description": "Largest h such that h of a researcher's papers have at least h citations each",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0288",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Cumulative disadvantage in bibliometric evaluation",
+      "description": "Unequal resources, mentoring loads and discrimination depress publication and citation counts for marginalised groups, so metrics built on them encode the disadvantage",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Paradox of meritocracy in organisations (Castilla and Benard)",
+      "kind": "case",
+      "apt": true,
+      "note": "Experimental evidence that merit framing can increase bias; fits the argument"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Without metrics, hiring falls back on reputation and letters, which may be more biased than citation counts",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O2",
+      "text": "Field-, career-age- and co-author-normalised indices could correct much of the bias without dropping metrics",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Statistical critiques of the h-index and the minority mentoring-load argument both predate it; the contribution is joining them in an annotated bibliography.",
+      "refs": [
+        "P1",
+        "P2",
+        "P3",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One apt organisational precedent; no example of an institution that dropped the h-index and what followed.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No alternative evaluation method is proposed; the remedy is to stop trusting the metric and give marginalised researchers support.",
+      "refs": [
+        "K3",
+        "O1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "The obvious question of what replaces the metric, and whether that is fairer, is left open.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short personal essay plus annotated bibliography; direct, first-person, conversational asides."
+  }
+}

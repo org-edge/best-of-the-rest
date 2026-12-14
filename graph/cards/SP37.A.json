@@ -1,0 +1,189 @@
+{
+  "source_id": "SP37",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In a screen of about 20,000 biomedical papers, 3.8% had problematic images and at least half of those suggested deliberate manipulation",
+      "kind": "empirical",
+      "use": "main quantitative evidence that image manipulation is widespread",
+      "verdict": "fits",
+      "note": "Bik, Casadevall and Fang 2016 mBio: 20,621 papers, 3.8%, at least half suggestive of deliberate manipulation",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941872",
+          "title": "The prevalence of inappropriate image duplication in biomedical research publications",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "About 2% of scientists admit to fabricating or falsifying data, and many more report seeing colleagues do so",
+      "kind": "statistic",
+      "use": "establishes the base rate of misconduct",
+      "verdict": "fits",
+      "note": "Fanelli 2009: pooled 1.97% self-admission from 18 surveys; 14.12% know of a colleague",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2685008",
+          "title": "How Many Scientists Fabricate and Falsify Research? (Fanelli 2009)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Hindawi (Wiley) retracted over 8,000 papers in 2023",
+      "kind": "statistic",
+      "use": "shows paper mills reaching industrial scale",
+      "verdict": "fits",
+      "note": "Retraction Watch reports over 8,000 Hindawi retractions in 2023",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles",
+          "title": "Hindawi reveals process for retracting more than 8,000 paper mill articles",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "European biomedical retractions rose from about 11 per 10,000 papers in 2000 to nearly 45 per 10,000 in 2021",
+      "kind": "statistic",
+      "use": "shows misconduct is growing",
+      "verdict": "overstated",
+      "note": "the study reports 10.7 to 44.8 per 100,000 (not 10,000) for 2000 to 2020; the fourfold rise holds but the rate is misstated tenfold",
+      "sources": [
+        {
+          "url": "https://link.springer.com/10.1007/s11192-024-04992-7",
+          "title": "Biomedical retractions due to misconduct in Europe (Scientometrics 2024)",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://science.slashdot.org/story/24/05/31/1820249/biomedical-paper-retractions-have-quadrupled-in-20-years",
+          "title": "Biomedical paper retractions have quadrupled in 20 years",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Bik, Casadevall and Fang 2016, The prevalence of inappropriate image duplication in biomedical research publications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941872",
+      "relation": "SP37 popularises this and Bik's later work; adds no new analysis",
+      "date": "2016-04"
+    },
+    {
+      "id": "P2",
+      "title": "Fanelli 2009, How Many Scientists Fabricate and Falsify Research?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2685008",
+      "relation": "source of the base-rate figures SP37 repeats",
+      "date": "2009-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Science sleuthing (independent integrity detection)",
+      "description": "Outside researchers detecting image manipulation, plagiarism and fabrication in published papers",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Paper mills",
+      "description": "Businesses that fabricate and sell manuscripts and authorship",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Hindawi mass retractions (2023)",
+      "kind": "case",
+      "apt": true,
+      "note": "real case of paper-mill infiltration"
+    },
+    {
+      "id": "A2",
+      "name": "Raoult hydroxychloroquine paper and legal action against Bik",
+      "kind": "case",
+      "apt": true,
+      "note": "illustrates fast-tracked review and retaliation against sleuths"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Many image duplications are honest errors, not fraud",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "cites the finding that at least half showed deliberate manipulation and Bik's own caution"
+    },
+    {
+      "id": "O2",
+      "text": "Rising retractions may reflect better detection rather than more misconduct",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    },
+    {
+      "id": "O3",
+      "text": "Publisher staff checks cost money and may not catch sophisticated fakes",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "A profile retelling Bik's published findings and well-known cases (P1, P2); proposes nothing beyond them.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Grounded in real cases (Hindawi, Raoult) that are apt, but these illustrate the problem rather than anchor a remedy.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "Remedies are wishes (publishers should hire checkers, reviewers should be sceptical) with no mechanism.",
+      "refs": [
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Handles the honest-error objection but ignores detection bias in retraction trends and the cost of its remedy.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Narrative profile with personal asides, footnotes and a resource list; New Zealand spelling; plain, unhurried rhythm."
+  },
+  "first_public": "2025-12-21",
+  "first_public_basis": "Substack post date"
+}

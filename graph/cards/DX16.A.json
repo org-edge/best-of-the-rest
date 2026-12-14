@@ -1,0 +1,187 @@
+{
+ "source_id": "DX16",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-06",
+ "first_public_basis": "Access Now upload path 2018/06 (PDF file named 2018-05)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0012",
+   "use": "Main evidence that mandatory biometric ID causes harm (Aadhaar ration exclusion)"
+  },
+  {
+   "id": "C2",
+   "text": "Very few Aadhaar enrolees (by 2015) used the introducer route for people without documents, so Aadhaar did not give identity to many previously undocumented people",
+   "kind": "statistic",
+   "use": "Rebuts the inclusion argument for national digital ID",
+   "verdict": "fits",
+   "note": "UIDAI RTI reply: about 2.19 lakh of 835 million (0.03%); the paper's 0.3% is a tenfold misprint that understates its own point",
+   "sources": [
+    {
+     "url": "https://cms.thewire.in/law/most-aadhar-cards-issued-to-those-who-already-have-ids",
+     "title": "The Wire: Most Aadhaar cards issued to those who already have IDs",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0033",
+   "use": "Shows even a sophisticated, non-biometric eID suffered a population-scale security near-miss"
+  },
+  {
+   "id": "C4",
+   "text": "Tunisia's Interior Ministry withdrew its biometric ID bill in January 2018 after lawmakers adopted privacy amendments removing the central database",
+   "kind": "empirical",
+   "use": "Shows civil-society and legislative safeguards can reshape or stop a centralised biometric ID",
+   "verdict": "fits",
+   "note": "Techdirt (16 Jan 2018) reports the withdrawal after near-all privacy amendments were adopted",
+   "sources": [
+    {
+     "url": "https://www.techdirt.com/articles/20180116/09350939009/tunisias-plans-to-bring-own-national-aadhaar-biometric-id-system-halted-now.shtml",
+     "title": "Techdirt: Tunisia's plans for its own Aadhaar halted, for now",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "World Bank ID4D, Principles on Identification for Sustainable Development (2017)",
+   "url": "https://documents1.worldbank.org/curated/en/371801496861423208/pdf/Principles-on-Identification-for-Sustainable-Development-Toward-the-Digital-Age.pdf",
+   "relation": "Shares privacy-by-design and inclusion principles but the paper rejects the 'leapfrog' push to digital, biometric, central ID and argues for voluntary, decentralised, multiple IDs",
+   "date": "2017-02"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0036",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0006",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Voluntary, decentralised, multi-credential national ID",
+   "description": "No single mandatory ID; no central biometric database (biometrics on-card or on-device); identification separated from authentication; no central authentication logs",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Central biometric mandatory ID with documented exclusion and surveillance risk"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0063",
+   "apt": true,
+   "note": "Estonia's near-miss shows scale of risk in strong systems"
+  },
+  {
+   "id": "A3",
+   "name": "Tunisia biometric ID bill withdrawal (2016-18)",
+   "kind": "case",
+   "apt": true,
+   "note": "Legislative amendments removed the central database"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0062",
+   "apt": true,
+   "note": "Used only as an example of separating identifier from authenticator, not as a success"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0009",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Counters with UIDAI introducer data showing almost all enrolees already had documents"
+  },
+  {
+   "id": "O2",
+   "text": "Digital ID cuts welfare fraud, leakage and corruption",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls the benefits unproven but offers no evidence on leakage itself"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0024",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Recommends federated storage, on-card biometrics and no central authentication logs"
+  },
+  {
+   "id": "O4",
+   "text": "Voluntary, decentralised multiple IDs may be impractical for low-capacity states and leave the undocumented without any foundational ID",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; assumes states can deliver legal identity by other means"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "single point of failure",
+   "where": "Cybersecurity harms"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A synthesis of rights principles into a civil-society counter-model to the ID4D push; the parts exist in prior work, the combined stance is distinct.",
+   "refs": [
+    "P1",
+    "K1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt cases (Aadhaar, Estonia, Tunisia, UK Verify, Portugal on-card biometrics) each used for what it shows.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Detailed, specific safeguards across governance, privacy, security and biometrics, but no design for delivering foundational ID without the features it rejects, and no path to test.",
+   "refs": [
+    "K3",
+    "Q1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers inclusion and single-point-of-failure objections with evidence; leaves leakage benefits and low-capacity feasibility open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy report: case studies then numbered recommendation lists, firm normative tone, few rhetorical flourishes."
+ }
+}

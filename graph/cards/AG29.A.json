@@ -1,0 +1,122 @@
+{
+  "source_id": "AG29",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-05-12",
+  "first_public_basis": "LessWrong crosspost date; Substack page refused, hearing was 2025-05-08",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0318",
+      "use": "Key evidence for the thesis that industry and the political mood have turned against regulation"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0285",
+      "use": "The House E&C ten-year moratorium as evidence Congress may make things worse"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0319",
+      "use": "Supports the claim that safety has dropped out of the policy conversation"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tech Policy Press: Transcript, Sam Altman testifies at US Senate hearing on AI competitiveness",
+      "url": "https://techpolicy.press/transcript-sam-altman-testifies-at-us-senate-hearing-on-ai-competitiveness",
+      "relation": "The raw record; the post annotates it with commentary and a reading of the shift since 2023",
+      "date": "2025-05-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0149",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0142",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used to suggest the China race framing inflates the threat to justify policy, as the missile gap did",
+      "ref": "PR-0246"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0286",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Mocks the race framing but does not show light regulation is unnecessary for competing with China"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0299",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Shows the proposed preemption would also block deepfake and CSAM protections, so it is not a targeted fix"
+    },
+    {
+      "id": "O3",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Points out senators mischaracterised SB 1047's scope",
+      "ref": "OB-0310"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "We are instead hoping the Congress will not actively make things worse.",
+      "where": "summary"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Annotated commentary on a public transcript; the reading of Altman's reversal was widespread in coverage.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One apt but undeveloped analogy (missile gap); otherwise no precedents.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No proposal; the stated goal is that Congress not make things worse.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Rebuts the EU-style and patchwork claims, but does not engage the strongest version of the China-race case.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Sardonic live-blog commentary; numbered takeaways, long dramatised transcript with jokes, shorthand, pull quotes and a mock style guide."
+  }
+}

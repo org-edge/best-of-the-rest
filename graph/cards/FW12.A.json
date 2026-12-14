@@ -1,0 +1,197 @@
+{
+  "source_id": "FW12",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Cash-transfer and basic-income pilots in developing economies show limited negative labour-supply effects",
+      "kind": "empirical",
+      "use": "Motivates studying subtler effects (delay, formation) rather than labour collapse",
+      "verdict": "fits",
+      "note": "Banerjee, Niehaus and Suri find no systematic evidence that transfers discourage work; US evidence (OpenResearch) shows modest reductions, which the paper does not cite",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w25598.pdf",
+          "title": "Banerjee, Niehaus, Suri (2019) Universal Basic Income in the Developing World",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+          "title": "Vivalt et al. The Employment Effects of a Guaranteed Income (NBER w32719)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Demurrage (time-decaying) money works in practice, as the Chiemgauer regional currency shows",
+      "kind": "precedent",
+      "use": "Grounds the assumption that a decaying UBI currency can circulate",
+      "verdict": "fits",
+      "note": "Chiemgauer has run since 2003 with 8%/yr demurrage and ~600 businesses; evidence is mostly the founder's own account. Circles UBI, a decaying-currency UBI, saw businesses cash out ~90% and closed in 2024",
+      "sources": [
+        {
+          "url": "https://enviro.fss.muni.cz/media/3100367/theory-and-practice-of-a-local-currency.pdf",
+          "title": "Gelleri: theory and practice of a local currency (Chiemgauer)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fbloc.2024.1362939",
+          "title": "Universal basic income on blockchain: the case of Circles UBI (Frontiers 2024)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Gesell (1916) The Natural Economic Order",
+      "url": "",
+      "relation": "Origin of demurrage money; the paper applies it to UBI with a fiat/decaying dual-currency split",
+      "date": "1916"
+    },
+    {
+      "id": "P2",
+      "title": "Universal basic income on blockchain: the case of Circles UBI (Frontiers in Blockchain, 2024)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fbloc.2024.1362939",
+      "relation": "A live UBI paid in a 7%/yr decaying, non-convertible currency; the paper only footnotes such schemes and does not use its acceptance evidence",
+      "date": "2024"
+    },
+    {
+      "id": "P3",
+      "title": "Banerjee, Niehaus, Suri (2019) Universal Basic Income in the Developing World",
+      "url": "https://www.nber.org/papers/w25598.pdf",
+      "relation": "Empirical labour-supply evidence on cash UBI; the paper adds a structural model of a non-savable UBI",
+      "date": "2019-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Demurrage (time-decaying) currency",
+      "description": "Money that loses value on a fixed schedule to discourage hoarding and speed circulation (Gesell, Chiemgauer, Wörgl)",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Dual-currency UBI with an acceptance ratio",
+      "description": "UBI paid in a non-savable decaying currency alongside fiat wages, with the share of necessities payable in it as the policy lever",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Chiemgauer regional demurrage currency (Bavaria, 2003-)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Shows a decaying currency can circulate locally, though not as an unconditional transfer"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A rule-based agent simulation is not a proper economic model of choice",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Shows the procedural rules are equivalent to an argmax over an explicit utility function"
+    },
+    {
+      "id": "O2",
+      "text": "Merchant acceptance of a decaying, non-convertible currency is endogenous: sellers may refuse it, reprice or cash out (as in Circles UBI)",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Acceptance ratio treated as an exogenous policy parameter"
+    },
+    {
+      "id": "O3",
+      "text": "Simulated results are not validated against data and key parameters are not reported",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as structural analysis, not a forecast"
+    },
+    {
+      "id": "O4",
+      "text": "Excluding intrinsic motivation and social norms biases labour-participation results",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Excluded by design and noted as a limitation"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0430",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Relies on developing-country pilot evidence for a model framed generally"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Our results show that essential labor does not necessarily collapse under such a system.",
+      "where": "Abstract"
+    },
+    {
+      "id": "Q2",
+      "text": "The time-decaying currency effectively secures short-term consumption by design.",
+      "where": "Discussion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Modelling UBI as a non-savable decaying currency with an acceptance ratio as the lever is a new structural framing; Circles UBI exists in practice but without this analysis of labour timing and formation.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One apt precedent (Chiemgauer) and Gesell's idea; the closest working case, Circles UBI, is not used.",
+      "refs": [
+        "A1",
+        "P2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The dual-currency mechanism and agent choice are explicit, but parameters and horizon are unreported and there is no path to a pilot or test.",
+      "refs": [
+        "K3",
+        "O3",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only the modelling-form objection is answered; the decisive acceptance problem is assumed away.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Plain academic prose, heavily hedged, short; no drama; even paragraphs and some stock framing typical of AI-assisted drafting."
+  },
+  "first_public": "2026-02",
+  "first_public_basis": "arXiv v1"
+}

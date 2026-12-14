@@ -1,0 +1,167 @@
+{
+  "source_id": "SP48",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About half the referee reports the author received in 2025 were substantially or entirely AI-generated",
+      "kind": "statistic",
+      "use": "Establishes that the problem is large enough to need an editorial response",
+      "verdict": "unverifiable",
+      "note": "Personal sample, not checkable. Plausible against Pangram's ICLR 2026 analysis (21% fully AI-generated, over half with some AI involvement), but that is a different field and venue.",
+      "sources": [
+        {
+          "url": "https://pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated",
+          "title": "Pangram predicts 21% of ICLR reviews are AI-generated",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Pangram is the one AI-text detector that currently seems to work",
+      "kind": "empirical",
+      "use": "Basis for his own check of the suspect reports",
+      "verdict": "fits",
+      "note": "An independent UChicago/NBER evaluation found Pangram the only detector with near-zero false positives across thresholds and 2-4% false negatives.",
+      "sources": [
+        {
+          "url": "https://www.chicagobooth.edu/review/2025/december/do-ai-detectors-work-well-enough-trust",
+          "title": "Do AI detectors work well enough to trust? (Chicago Booth Review, on Jabarian and Imas)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Undisclosed AI-generated referee reports fail to supply the independent human judgement editors need and blur the signal peer review provides",
+      "kind": "causal",
+      "use": "The core diagnosis behind the proposal",
+      "verdict": "fits",
+      "note": "Evidence that AI reviews converge across papers and that human scores predict acceptance better than AI scores supports the loss-of-signal claim.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2605.03202",
+          "title": "Stop Automating Peer Review Without Rigorous Evaluation",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Liang W et al. (2023/2024) Can large language models provide useful feedback on research papers?",
+      "url": "https://arxiv.org/abs/2310.01783v1",
+      "relation": "Shows AI feedback overlaps with human reviews; SP48 instead uses an AI review as a baseline to measure what humans add",
+      "date": "2023-10-03"
+    },
+    {
+      "id": "P2",
+      "title": "Refine.ink AI manuscript review service",
+      "url": "https://refine.ink",
+      "relation": "Author-side AI review; SP48 moves the AI review to the editor and uses it as a counterfactual",
+      "date": "2025-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "AI-baseline differencing of referee reports",
+      "description": "The editor generates an AI report on a paper, then uses an LLM to assess what each human report adds beyond that baseline, and weights comments accordingly",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "AI-text detection screening of reviews (Pangram)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used as the current, detection-based alternative his proposal sidesteps"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "He notes detectors miss AI-drafted reports built from human notes; the scheme measures added content, so it does not depend on detection",
+      "text": "AI detectors miss reports drafted by AI from a referee's own notes, so detection-based policing fails"
+    },
+    {
+      "id": "O2",
+      "text": "Banning AI use is unfair to unpaid referees who reasonably use tools",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "The scheme does not ban AI-assisted reviewing"
+    },
+    {
+      "id": "O3",
+      "text": "An LLM's judgement of what a human report adds is itself unvalidated and depends on model and prompt, and referees could game it by pre-running the baseline",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "text": "Uploading confidential manuscripts to commercial LLMs may breach journal confidentiality policies",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Using an editor-run AI review as a counterfactual baseline to price human referee contributions was not found in the prior work searched; it reframes AI from threat to measuring instrument.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Rests on the author's own editorial experience and one detector; no precedent of baseline-differencing in review or elsewhere is offered.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A clear three-step editor workflow buildable with existing tools, but the key step (LLM judging marginal value) has no validation or pilot plan.",
+      "refs": [
+        "K2",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the detection and fairness objections neatly, but leaves gaming of the baseline and confidentiality open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short first-person economist's blog post; conversational, anecdote-led, no drama."
+  },
+  "first_public": "2025-11-26",
+  "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,170 @@
+{
+  "source_id": "DP51",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Legacy greedy panel-selection algorithms give some pool members near-zero selection probability; LEXIMIN raises the minimum probability substantially while meeting the same quotas",
+      "kind": "empirical",
+      "use": "core result: the case for replacing legacy selection rests on this fairness gap",
+      "verdict": "fits",
+      "note": "Shown on 10 real instances; later independent work calls Leximin the practical state of the art with substantial fairness gains",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/",
+          "title": "Flanigan et al. 2021, Nature (full text)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/html/2406.15009v2",
+          "title": "Fair, Manipulation-Robust, and Transparent Sortition (2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The LEXIMIN selection algorithm has been deployed in practice by several sortition organisations for 40+ citizens' assemblies",
+      "kind": "empirical",
+      "use": "shows the mechanism is usable, not only theoretical",
+      "verdict": "fits",
+      "note": "Harvard SEAS report confirms 40+ assemblies in Denmark, Germany, US, Belgium, UK; open source via Panelot",
+      "sources": [
+        {
+          "url": "https://seas.harvard.edu/news/2021/08/can-ai-make-democracy-fairer",
+          "title": "Can AI make democracy fairer? (Harvard SEAS)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Sortition Foundation LEGACY greedy stratified selection algorithm",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/",
+      "relation": "the benchmark: meets quotas but ignores individual selection probabilities; the paper adds an optimal fairness objective over panel distributions",
+      "date": "2020"
+    },
+    {
+      "id": "P2",
+      "title": "Bouricius, Democracy Through Multi-Body Sortition (2013)",
+      "url": "https://delibdemjournal.org/article/id/428/",
+      "relation": "conceptual sortition design work that assumes fair random selection; the paper supplies the selection machinery",
+      "date": "2013"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0002",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Maximally fair panel selection (LEXIMIN)",
+      "description": "Choose a distribution over quota-compliant panels that equalises individual selection probabilities as far as possible, then draw one panel",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Sortition Foundation and other practitioner panels (10 real instances)",
+      "kind": "case",
+      "apt": true,
+      "note": "real pools and quotas from six organisations used as test instances"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Volunteer pools are self-selected, so equal selection from the pool does not give equal end-to-end chances for the population",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged; only a back-of-envelope argument, pool formation not modelled"
+    },
+    {
+      "id": "O2",
+      "text": "Leximin selection is manipulable: pool members can misreport features to raise their chance of selection",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed; later work (2024) identifies it as a major weakness"
+    },
+    {
+      "id": "O3",
+      "text": "Complex optimised lotteries are hard for the public to verify, undermining the transparency of sortition",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "live lottery offered, but authors say turning output into a simple lottery needs further work"
+    },
+    {
+      "id": "O4",
+      "text": "Fairness to individuals may come at the cost of intersectional group representation",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "measured: two-feature group representation similar to legacy"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "substantially fairer",
+      "where": "results, nine of ten instances"
+    },
+    {
+      "id": "Q2",
+      "text": "further mathematical work",
+      "where": "discussion of uniform lotteries"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "A new, provably optimal selection framework that changes how panels are drawn, beyond the legacy quota-only algorithm; it refines rather than invents sortition itself.",
+      "refs": [
+        "P1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Tested on ten real panels from six working organisations and already in use; anchored in practice rather than analogy.",
+      "refs": [
+        "A1",
+        "C2"
+      ]
+    },
+    "mechanism": {
+      "score": 5,
+      "reason": "A complete, implemented algorithm with open-source tooling and deployment across 40+ assemblies.",
+      "refs": [
+        "C1",
+        "C2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles the intersectional worry, but self-selection, verifiable transparency and manipulability stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "Q2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal academic prose, technical and measured; no drama; standard journal structure."
+  },
+  "first_public": "2021-08-04",
+  "first_public_basis": "Nature online publication date; no earlier preprint identified"
+}

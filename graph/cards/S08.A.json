@@ -1,0 +1,195 @@
+{
+ "source_id": "S08",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "DPI as framed by the OECD, World Bank and UK government will merge banking, payments, tax, medical, educational and behavioural records into one government database for judging individuals",
+   "kind": "causal",
+   "use": "the central claim that DPI is a digital panopticon",
+   "verdict": "misused",
+   "note": "The cited OECD paper and UK blueprint describe shared interoperable components with safeguards and reuse of data, not a single merged database; the leap is asserted, not shown",
+   "sources": [
+    {
+     "url": "https://www.oecd.org/en/publications/digital-public-infrastructure-for-digital-governments_ff525dc8-en.html",
+     "title": "OECD, Digital public infrastructure for digital governments (2024)",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html",
+     "title": "UK DSIT, A blueprint for modern digital government (2025)",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The UK blueprint's 'elevate leadership' point reflects the Nazi Fuhrerprinzip",
+   "kind": "precedent",
+   "use": "links UK digital government reform to fascism",
+   "verdict": "misused",
+   "note": "The blueprint means digital leaders on executive committees and a senior Government Chief Digital Officer, nothing resembling a leader principle",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html",
+     "title": "UK DSIT, A blueprint for modern digital government (2025)",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "About 70% of India's urban sewage flows untreated into rivers and lakes",
+   "kind": "statistic",
+   "use": "used to argue India's DPI success masks basic failures",
+   "verdict": "fits",
+   "note": "CSE (2024) reports only 28% of urban wastewater is treated; true but not evidence about DPI",
+   "sources": [
+    {
+     "url": "https://www.outlookbusiness.com/planet/sustainability/72-of-urban-wastewater-in-india-flows-into-water-bodies-land-untreated-report",
+     "title": "72% of urban wastewater in India flows untreated (CSE report)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Human Rights Watch, India: Top court OKs biometric ID program (2018)",
+   "url": "https://www.hrw.org/news/2018/09/27/india-top-court-oks-biometric-id-program",
+   "relation": "earlier evidence-based critique of digital ID harms; the speech generalises to a total-surveillance thesis without such evidence",
+   "date": "2018-09"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0006",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0004",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Nazi Gleichschaltung (forced coordination)",
+   "kind": "analogy",
+   "apt": false,
+   "note": "equated with 'whole-of-society' collaboration; no chain of evidence beyond shared wording"
+  },
+  {
+   "id": "A2",
+   "name": "Fuhrerprinzip (Nazi leader principle)",
+   "kind": "analogy",
+   "apt": false,
+   "note": "the author's gloss on a civil-service digital leadership reform"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0010",
+   "kind": "institution",
+   "apt": true,
+   "note": "correctly described as the template for DPI"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0009",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "inclusion benefits dismissed as lies, not engaged"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0008",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "safeguards in the cited frameworks are not mentioned"
+  },
+  {
+   "id": "O3",
+   "text": "Interoperable DPI can be federated and consent-based, so it does not require a single central database",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not considered"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "digital Panopticon",
+   "where": "title and framing"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "misrepresentation",
+   "reason": "Attributes to the OECD and UK documents a single-database design they do not describe, and reads 'elevate leadership' as Fuhrerprinzip",
+   "refs": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "flag": "sensationalism",
+   "reason": "Nazi analogies and 'fascist model' framing with no evidential chain to the policies described",
+   "refs": [
+    "A1",
+    "A2",
+    "Q1"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "DPI-as-surveillance is an established critique already in the graph and in evidence-based work like HRW's; the speech adds religious and Nazi framing, not a new idea.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 1,
+   "reason": "Its main analogies (Gleichschaltung, Fuhrerprinzip) are inapt; only the description of India's stack is accurate.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No mechanism for the alternative beyond rejecting DPI and calling for gold- and silver-backed money.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Ignores inclusion benefits, stated safeguards and federated designs entirely.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Transcribed speech; heavy drama, moral and religious framing, loaded historical analogies, long quoted policy passages."
+ },
+ "first_public": "2025-11-07",
+ "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,165 @@
+{
+ "source_id": "M13",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The office of District Collector dates to 1772 under Warren Hastings, created mainly for land revenue",
+   "kind": "empirical",
+   "use": "Historical baseline for the hierarchical Collector-centred model",
+   "verdict": "fits",
+   "note": "Hastings created the office in 1772 (briefly abolished 1773, restored 1781).",
+   "sources": [
+    {
+     "url": "https://pubadmin.institute/administrative-system-at-state-and-district-levels/evolution-district-collectors-office-british-india",
+     "title": "Evolution of the District Collector's office in British India",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "District governance is now spread across statutory bodies (local bodies, parastatals, SPVs, regulators) not subordinate to the Collector",
+   "kind": "empirical",
+   "use": "Core premise of the authority-accountability mismatch",
+   "verdict": "fits",
+   "note": "The 2nd ARC 15th report (2009) likewise records multiple district agencies and parastatals and argues for a district council as third tier.",
+   "sources": [
+    {
+     "url": "https://accountabilityindia.in/mappinggovernance/wp-content/uploads/sources_pdf/ARC_15.pdf",
+     "title": "Second Administrative Reforms Commission, 15th Report: State and District Administration (2009)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Second Administrative Reforms Commission, 15th Report: State and District Administration (2009)",
+   "url": "https://accountabilityindia.in/mappinggovernance/wp-content/uploads/sources_pdf/ARC_15.pdf",
+   "relation": "Already diagnosed fragmented district authority and proposed redefining the Collector's role and strengthening district councils; Dube restates the mismatch for a general audience without engaging it",
+   "date": "2009"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Authority-accountability mismatch in networked governance",
+   "description": "Legal authority distributed across many statutory bodies while public accountability stays with one visible office",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "French prefect alongside elected local government",
+   "kind": "institution",
+   "apt": true,
+   "note": "Mentioned briefly as a comparator"
+  },
+  {
+   "id": "A2",
+   "name": "Singapore statutory boards",
+   "kind": "institution",
+   "apt": true,
+   "note": "Mentioned briefly as a comparator"
+  },
+  {
+   "id": "A3",
+   "name": "Japan prefectural and municipal structure",
+   "kind": "institution",
+   "apt": true,
+   "note": "Mentioned briefly as a comparator"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The analysis implies the Collector's office is weak or irrelevant",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Collector still convenes and coordinates; the issue is legal control"
+  },
+  {
+   "id": "O2",
+   "text": "The critique blames individual officers",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Framed as institutional, not personal"
+  },
+  {
+   "id": "O3",
+   "text": "Many agencies simply means harmful fragmentation",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "A modern economy needs multiple institutions; the problem is the mismatch"
+  },
+  {
+   "id": "O4",
+   "text": "Distributing accountability across many bodies diffuses blame further (problem of many hands); citizens need one answerable office",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; no mechanism proposed for who answers to citizens"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Authority has become distributed.",
+   "where": "Main article"
+  },
+  {
+   "id": "Q2",
+   "text": "Accountability has remained centralised.",
+   "where": "Main article"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates a diagnosis already in the 2nd ARC report, with an updated list of agencies and missions.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt international comparators, named in a sentence each with no lessons drawn.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Calls for a review and statutory coordination but specifies neither who would answer to citizens nor how.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Pre-empts misreadings of the argument, but misses the strongest objection that diffused accountability may worsen answerability.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Administrative-commentary prose, repetitive sections, short declarative pairs for emphasis, Indian English usage."
+ },
+ "first_public": "2026-08-03",
+ "first_public_basis": "Medium post date"
+}

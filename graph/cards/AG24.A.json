@@ -1,0 +1,171 @@
+{
+  "source_id": "AG24",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2024-10-10",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "With wording agreed in an adversarial collaboration, Californians favoured SB 1047 by 62% to 25%",
+      "kind": "statistic",
+      "use": "Shows broad public support, against the claim that the bill was unpopular or fringe",
+      "verdict": "fits",
+      "note": "AIPI poll designed with sceptic Dean Ball found 62% support, 25% oppose.",
+      "sources": [
+        {
+          "url": "https://theaipi.org/voters-support-sb1047-in-collaborative-poll/",
+          "title": "2.5x more voters support SB1047 than oppose it in collaborative poll (AIPI)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "SB 1047 passed the California Assembly 49-15 and the Senate 29-9",
+      "kind": "statistic",
+      "use": "Shows broad legislative support before the veto",
+      "verdict": "fits",
+      "note": "Sponsor's release gives the Assembly vote as 49-15 (CalMatters' early count said 48-15); Senate earlier passed 32-1 and concurred later.",
+      "sources": [
+        {
+          "url": "https://sd11.senate.ca.gov/news/senator-wieners-landmark-ai-bill-passes-assembly",
+          "title": "Senator Wiener's landmark AI bill passes Assembly",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://calmatters.org/economy/technology/2024/08/ai-safety-bill-california-legislature/",
+          "title": "CalMatters: AI safety bill passes California legislature",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Newsom's stated reason for the veto (size thresholds give a false sense of security) was insincere and the veto served donors and insiders",
+      "kind": "causal",
+      "use": "Supports the account that political influence, not the merits, defeated the bill",
+      "verdict": "unverifiable",
+      "note": "Motive inference from donor ties and the unserious fit of the stated reason; no source can establish motive either way.",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "California SB 1047 and AI safety regulation (Carnegie Endowment, Sept 2024)",
+      "url": "https://carnegieendowment.org/posts/2024/09/california-sb1047-ai-safety-regulation?lang=en",
+      "relation": "Neutral policy analysis of the bill; this post is a partisan insider account adding the coalition-strategy argument",
+      "source_ref": null,
+      "date": "2024-09"
+    },
+    {
+      "id": "P2",
+      "title": "California's SB 1047 Could Stop AI Startups Before they Even Start-Up (Chamber of Progress)",
+      "url": "https://medium.com/chamber-of-progress/californias-sb-1047-could-stop-ai-startups-before-they-even-start-up-613d5697c0a6",
+      "relation": "Opposing advocacy whose startup-harm claims this post disputes",
+      "source_ref": "AG52",
+      "date": "2024"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0148",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0127",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "Safety-left coalition for AI regulation",
+      "description": "Strategic alliance between AI-catastrophic-risk advocates and labour, ethics and progressive groups to pass AI legislation against industry opposition",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Uber stock jump after a California gig-worker ruling was reversed",
+      "kind": "case",
+      "apt": true,
+      "note": "Reasonable event-study contrast: material regulation moves stock prices, so the null reaction to the veto suggests low expected costs"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Allying AI-safety advocates with unions and 'ethics' activists invites broad, innovation-hostile AI regulation beyond catastrophic risk",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues the bill was already a narrow compromise that industry rejected anyway, so a broader coalition is a reasonable trade"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0267",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Dismisses Newsom's small-model argument as unserious rather than engaging whether compute is a good risk proxy"
+    },
+    {
+      "id": "O3",
+      "text": "A flat stock reaction to the veto may reflect expectations of a veto or immaterial short-term costs, not that the bill was harmless to industry",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Partly anticipated via the 33% prediction-market figure, but long-run innovation costs are not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a false sense of security about controlling this fast-moving technology",
+      "where": "quoting Newsom's veto letter"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Mainly a partisan history of the bill; the case for a safety-left coalition is a modest new strategic framing.",
+      "refs": [
+        "P1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Uses polling, vote counts and a stock-market event comparison as reasonable anchors, but few institutional precedents.",
+      "refs": [
+        "A1",
+        "Q1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The bill's mechanism is described rather than designed; the coalition strategy has no account of how it would hold together.",
+      "refs": [
+        "K1",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the coalition objection, but brushes aside the compute-as-proxy critique and imputes motives instead of engaging it.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conversational blog voice with asides, rhetorical questions and wry punchlines; long, personal and openly partisan."
+  }
+}

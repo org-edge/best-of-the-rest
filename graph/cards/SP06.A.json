@@ -1,0 +1,200 @@
+{
+  "source_id": "SP06",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About a quarter (226 of 878, 25.7%) of rodent-study articles in Bioengineered from 2010-2023 were problematic, mostly with duplicated images",
+      "kind": "statistic",
+      "use": "Shows the archive is heavily contaminated",
+      "verdict": "fits",
+      "note": "Retraction Watch reports the team's analysis found hundreds of papers with questionable images still unmarked; the publisher had hundreds under investigation.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2025/05/08/web-of-science-clarivate-delist-bioengineered-paper-mill-cleanup",
+          "title": "Retraction Watch: Web of Science delists Bioengineered",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Taylor & Francis stopped new paper-mill submissions to Bioengineered but took little visible editorial action on already-published flagged papers",
+      "kind": "empirical",
+      "use": "The core accusation motivating the call for an archive clean-up",
+      "verdict": "fits",
+      "note": "True when checked (March 2025); T&F said it had retracted 86 papers since 2022 and had hundreds under internal investigation, and later retracted more, so action lagged rather than being absent.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2025/05/08/web-of-science-clarivate-delist-bioengineered-paper-mill-cleanup",
+          "title": "Retraction Watch: Web of Science delists Bioengineered",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://retractionwatch.com/2026/11/03/bioengineered-retracts-119-more-papers-as-investigation-continues/",
+          "title": "Retraction Watch: Bioengineered retracts 119 more papers",
+          "stance": "context",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Bioengineered was delisted from Web of Science in April 2025",
+      "kind": "empirical",
+      "use": "External confirmation of the journal's compromised status",
+      "verdict": "fits",
+      "note": "Clarivate's April 2025 update removed it for failing quality criteria.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2025/05/08/web-of-science-clarivate-delist-bioengineered-paper-mill-cleanup",
+          "title": "Retraction Watch: Web of Science delists Bioengineered",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Richardson et al. (2025) The entities enabling scientific fraud at scale",
+      "url": "https://amaral.northwestern.edu/media/publication_pdfs/richardson-et-al-the-entities.pdf",
+      "relation": "echoes",
+      "source_ref": "SP07",
+      "date": "2025-08"
+    },
+    {
+      "id": "P2",
+      "title": "Nature (2023) Hindawi special-issue mass retractions",
+      "url": "https://media.nature.com/original/magazine-assets/d41586-023-03974-8/d41586-023-03974-8.pdf",
+      "relation": "A publisher-led archive clean-up already happened at Hindawi; this paper asks for the same at one T&F journal",
+      "date": "2023-12"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0294",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0293",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Retrospective archive clean-up after paper-mill infiltration",
+      "description": "Publishers systematically audit a compromised journal's back catalogue and correct or retract affected papers, not only tighten intake",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "ImageTwin AI image-duplication screening",
+      "kind": "institution",
+      "apt": true,
+      "note": "Tool used, with manual confirmation, to flag duplications"
+    },
+    {
+      "id": "A2",
+      "name": "PubPeer post-publication flagging",
+      "kind": "institution",
+      "apt": true,
+      "note": "Channel used to report each flagged article"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0627",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Counts verified image problems as 'problematic' without asserting fraud in each case"
+    },
+    {
+      "id": "O2",
+      "text": "The publisher has already fixed intake (screening, reviewer vetting), so further action is unnecessary",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Shows hundreds of already-published, still-cited flagged papers remain uncorrected"
+    },
+    {
+      "id": "O3",
+      "text": "Retracting published papers is slow and costly because authors are unresponsive or litigious",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged, no process proposed"
+    },
+    {
+      "id": "O4",
+      "text": "A rodent-only sample may not represent the whole journal",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0650",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; the audit itself was volunteer work"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "systematically identify all compromised articles in Bioengineered",
+      "where": "conclusions"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A careful single-journal audit applying established image forensics; publisher-led archive clean-up had precedent at Hindawi (P2).",
+      "refs": [
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Uses working tools (ImageTwin, PubPeer) and a documented journal history; little on how other clean-ups worked.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Asks the publisher to audit and act and release data, with no process, timeline or accountability.",
+      "refs": [
+        "K3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the intake-is-fixed and honest-error objections; the cost of retraction and sampling limits stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short, sober research letter; methods-led, careful caveats, firm closing request."
+  },
+  "first_public": "2025-03",
+  "first_public_basis": "arXiv v1 (identifier 2503.21267), before the Bioengineered version"
+}

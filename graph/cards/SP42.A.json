@@ -1,0 +1,230 @@
+{
+  "source_id": "SP42",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "NeurIPS submissions rose from 9,467 in 2020 to 21,575, and about 400 accepted papers were randomly rejected for lack of space",
+      "kind": "statistic",
+      "use": "Shows journals and conferences cannot keep pace with volume",
+      "verdict": "overstated",
+      "note": "Submission figures match the programme chairs; the chairs state venue capacity played a negligible role, so the random-rejection claim is disputed.",
+      "sources": [
+        {
+          "url": "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/",
+          "title": "Reflections on the 2025 Review Process from the Program Committee Chairs",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "eLife's reviewed-preprint model cost it its impact factor",
+      "kind": "empirical",
+      "use": "Shows that reforms inside journals lose prestige, motivating a prestige shift to scientists",
+      "verdict": "fits",
+      "note": "Web of Science paused eLife's SCIE indexing in Oct 2024, removing its JIF, because publication is decoupled from validation.",
+      "sources": [
+        {
+          "url": "https://elifesciences.org/inside-elife/16afe6ec/update-on-elife-s-indexing-status-at-web-of-science",
+          "title": "Update on eLife's indexing status at Web of Science",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "An open comment section open to all scientists can function as peer review",
+      "kind": "causal",
+      "use": "Load-bearing design premise replacing selected reviewers",
+      "verdict": "overstated",
+      "note": "Comments do carry critique, but only 7.3% of 2020 bioRxiv/medRxiv preprints drew any comment (median one), so coverage is thin without incentives.",
+      "sources": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2022.11.23.517621.full.pdf",
+          "title": "Mapping the content of comments on bioRxiv and medRxiv preprints",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Replacing academic journals (Brembs et al. 2023)",
+      "url": "https://zenodo.org/records/7974116/files/replacing_journals_05.pdf",
+      "relation": "Prior call to replace journals with scholar-run publishing infrastructure; this post instead hosts it on a commercial creator platform",
+      "date": "2023-05"
+    },
+    {
+      "id": "P2",
+      "title": "The eLife model: three-year update",
+      "url": "https://elifesciences.org/inside-elife/7da92a51/the-elife-model-three-year-update",
+      "relation": "echoes",
+      "date": "2026-03-17"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Substack Scholar (author-led publishing on a creator platform)",
+      "description": "Scholars self-publish open-access papers on a newsletter platform; verified-scholar comments serve as review and subscriber counts replace journal prestige",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0311",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0309",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "Non-profit OA journal; fees and prestige limits correctly noted",
+      "ref": "PR-0487"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "Instant, free publishing at scale",
+      "ref": "PR-0473"
+    },
+    {
+      "id": "A3",
+      "apt": true,
+      "note": "Shows the prestige cost of decoupling",
+      "ref": "PR-0465"
+    },
+    {
+      "id": "A4",
+      "name": "Social media recommendation algorithms as curators of prestige",
+      "kind": "analogy",
+      "apt": false,
+      "note": "Engagement algorithms reward attention, not validity; no evidence offered that they would sort good science"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Verified scholar accounts and a separate scholar-only comment section",
+      "ref": "OB-0652"
+    },
+    {
+      "id": "O2",
+      "text": "Subscriber counts and algorithmic reach reward popularity and self-promotion, not validity",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0655",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "DOIs and the bioRxiv precedent; persuasion still needed",
+      "ref": "OB-0643"
+    },
+    {
+      "id": "O5",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "",
+      "ref": "OB-0621"
+    },
+    {
+      "id": "O6",
+      "text": "Credential-gated commenting excludes qualified outsiders",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; advises caution"
+    },
+    {
+      "id": "O7",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argues prestige will shift to scientists via subscribers; untested"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "A comments section is peer review.",
+      "where": "proposal"
+    },
+    {
+      "id": "Q2",
+      "text": "Academics are glorified content creators.",
+      "where": "proposal"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Self-publishing with open review is established (Brembs et al., eLife); attaching prestige to scholars via subscribers on a creator platform is a new application.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Fair review of PLOS, preprint servers and eLife, but the key prestige mechanism rests on an inapt social-media analogy.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Fairly specific design (verification, versioning, DOIs, dual comments) and a pilot conversation, but how good work rises over popular work is left to algorithms.",
+      "refs": [
+        "K1",
+        "Q1",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Spam is handled; popularity bias, low participation and platform capture are not addressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7"
+      ]
+    }
+  },
+  "style": {
+    "description": "Energetic first-person blog: punchy one-liners, bold claims, numbered lists, British spelling."
+  },
+  "first_public": "2025-10-08",
+  "first_public_basis": "Substack post date (custom domain)"
+}

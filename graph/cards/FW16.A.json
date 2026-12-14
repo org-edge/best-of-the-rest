@@ -1,0 +1,170 @@
+{
+  "source_id": "FW16",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Federally funded (WIOA/WIA) training raises quarterly earnings of trainees by roughly $1,500-1,900 relative to matched job-search-only participants",
+      "kind": "causal",
+      "use": "Level effect underpinning the claim that AI-exposed workers are retrainable",
+      "verdict": "overstated",
+      "note": "Matching estimates sit above experimental evidence: the national WIA experiment found no detectable training effect at 30 months (inconclusive); meta-analysis supports positive medium-run training gains.",
+      "sources": [
+        {
+          "url": "https://mathematica.org/news/new-study-finds-positive-impacts-of-staff-assistance-inconclusive-evidence-of-training-effectiveness",
+          "title": "Mathematica: WIA Gold Standard 30-month findings",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://nber.org/papers/w21431",
+          "title": "Card, Kluve, Weber: What Works? (NBER w21431)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0446",
+      "use": "Explains why modal trainees come from highly exposed low-wage clerical and customer-service jobs"
+    },
+    {
+      "id": "C3",
+      "text": "Training returns for AI-exposed workers are concentrated in tight labour markets",
+      "kind": "empirical",
+      "use": "Conditions the policy implication on labour-market slack",
+      "verdict": "overstated",
+      "note": "Internal finding; sits against meta-analytic evidence that ALMPs show larger impacts in recessions, which the paper does not reconcile.",
+      "sources": [
+        {
+          "url": "https://nber.org/papers/w21431",
+          "title": "Card, Kluve, Weber: What Works? (NBER w21431)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Card, Kluve, Weber (2018) What Works? meta-analysis of ALMP evaluations",
+      "url": "https://nber.org/papers/w21431",
+      "relation": "General training returns; FW16 conditions returns on AI exposure of origin and destination occupations",
+      "date": "2015-07"
+    },
+    {
+      "id": "P2",
+      "title": "Eloundou et al. (2023/2024) GPTs are GPTs",
+      "url": "https://arxiv.org/abs/2303.10130",
+      "relation": "Supplies an exposure measure; FW16 adds a retraining-outcome dimension",
+      "source_ref": null,
+      "date": "2023-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0218",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "AI Retrainability (AIR) index",
+      "description": "Origin-occupation score combining the gain in AI intensity and the earnings return of realised training transitions",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "WIOA/WIA public workforce training system",
+      "kind": "institution",
+      "apt": true,
+      "note": "The actual programme whose records are analysed; directly relevant"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Matched non-experimental estimates of training returns are biased by selection into training (Ashenfelter dip)",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Exact matching plus comparing high- vs low-exposure groups differences out common selection bias"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0425",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged that SML predates generative AI and is potential exposure; robustness with LLM measure only"
+    },
+    {
+      "id": "O3",
+      "text": "Most training spells lack occupation codes, so the analysed sample may be unrepresentative",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Noted as limitation"
+    },
+    {
+      "id": "O4",
+      "text": "Experimental evaluations of WIA training found no detectable earnings effect",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "surprisingly resilient in adjusting to AI pressures",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "First link of large-scale public training records to AI exposure, and a new AIR index; builds on known ALMP and exposure work but the combination and index are new.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Grounded in the actual WIOA system and ALMP literature, but few external parallels for using the index in policy.",
+      "refs": [
+        "A1",
+        "P1"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The index is fully specified and usable for targeting training, but the route from index to programme design is only sketched.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles selection with a credible within-design comparison, but leaves the exposure-measure, sample-coverage and experimental-evidence objections open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard economics staff report: dense, technical, carefully hedged, preliminary-results caveats."
+  },
+  "first_public": "2025-09",
+  "first_public_basis": "NY Fed Staff Report 1165 date (Sept 2025 per Fed in Print listing; NBER w34174)"
+}

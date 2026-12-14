@@ -1,0 +1,175 @@
+{
+  "source_id": "SP12",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "GPT-4 review comments overlap with an individual human reviewer's about as much as two human reviewers overlap (30.85% vs 28.58% Nature journals; 39.23% vs 35.25% ICLR)",
+      "kind": "empirical",
+      "use": "Headline evidence that LLM feedback is substantive and paper-specific",
+      "verdict": "fits",
+      "note": "Measured overlap is sound and shuffle control shows specificity, but overlap is not quality: later work finds LLM reviews more generic, homogeneous and lenient",
+      "sources": [
+        {
+          "url": "https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf",
+          "title": "Shah survey, AI reviewing section",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/html/2406.16253v3",
+          "title": "Du et al., LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In a prospective study of 308 researchers, 57.4% rated GPT-4 feedback helpful and about 40% rated it as good as or better than at least some human reviewers",
+      "kind": "statistic",
+      "use": "Evidence that authors find the feedback useful",
+      "verdict": "fits",
+      "note": "Number reported as found; respondents self-selected, which the paper acknowledges",
+      "sources": [
+        {
+          "url": "https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf",
+          "title": "Shah survey (cites 57.4% helpful)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0623",
+      "use": "Paper's own caveat that feedback lacks in-depth methodological critique"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Liu & Shah 2023, ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing",
+      "url": "https://arxiv.org/pdf/2306.00622",
+      "relation": "Small-scale targeted tests; SP12 scales to thousands of papers and adds a user study",
+      "source_ref": "SP14",
+      "date": "2023-06"
+    },
+    {
+      "id": "P2",
+      "title": "Yuan, Liu & Neubig 2022, Can We Automate Scientific Reviewing?",
+      "url": "",
+      "relation": "Earlier automated review generation with fine-tuned models, evaluated on smaller sets",
+      "date": "2021-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Pre-submission LLM feedback for authors",
+      "description": "Authors obtain automated LLM feedback on drafts before submission, especially where timely expert feedback is unavailable, as a complement to peer review",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0480",
+      "apt": true,
+      "note": "Human reviews of the same manuscripts as benchmark"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0488",
+      "apt": true,
+      "note": "ICLR OpenReview corpus, stratified by decision"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0615",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Positions the tool for authors' pre-submission use, complementing rather than replacing expert review"
+    },
+    {
+      "id": "O2",
+      "text": "LLM feedback is generic and lacks in-depth critique of methods",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged in limitations; not fixed"
+    },
+    {
+      "id": "O3",
+      "text": "Self-selected user-study participants may overstate perceived usefulness",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged in limitations"
+    },
+    {
+      "id": "O4",
+      "text": "LLM reviews are homogeneous and lenient, so overlap with humans may come from common generic points rather than insight",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Shuffle control addresses paper-specificity, not depth or leniency"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "expert human feedback will still be the cornerstone of rigorous scientific evaluation",
+      "where": "Discussion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "First large-scale quantitative test of LLM feedback; a new application and scale relative to Liu & Shah and Yuan et al., not a new institution.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Benchmarked against real human reviews at 15 Nature journals and ICLR with a null control.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A working pipeline tested prospectively with 308 users gives a clear path to deployment for authors, though prompt and model are minimal.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Candid about genericness and selection bias; resolves the replacement worry by scoping to authors, but depth and leniency objections stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard empirical paper style, figure-led, careful hedging."
+  },
+  "first_public": "2023-10",
+  "first_public_basis": "arXiv v1 (identifier 2310.01783)"
+}

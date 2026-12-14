@@ -1,0 +1,217 @@
+{
+  "source_id": "FW57",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A $12k/year UBI for about 330M Americans costs about $3.96T a year, roughly a 40% increase on a $6.1T federal budget",
+      "kind": "statistic",
+      "use": "The cost gap is the main reason given for preferring a targeted NIT or EITC expansion",
+      "verdict": "overstated",
+      "note": "Arithmetic is right for gross cost, but most of the grant is taxed back from net contributors; Widerquist puts the net cost of a similar UBI near $539B a year, about one-sixth of gross",
+      "sources": [
+        {
+          "url": "https://widerquist.com/wp-content/uploads/2024/03/The-Cost-of-Basic-Income-Back-of-the-Envelope-Calculations-75.pdf",
+          "title": "Widerquist (2017) The Cost of Basic Income: Back-of-the-Envelope Calculations",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Replacing existing welfare one-for-one with a UBI is regressive, moving money from the most to the less disadvantaged",
+      "kind": "causal",
+      "use": "Shows UBI fails the 'safety net' goal it is often invoked for",
+      "verdict": "fits",
+      "note": "Hoynes and Rothstein find a UBI would send far more to middle-income and childless non-elderly households than current programmes",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w25538",
+          "title": "Hoynes and Rothstein (2019) Universal Basic Income in the US and Advanced Countries",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "A negative income tax is nearly economically identical to a UBI but can be targeted to the lowest earners",
+      "kind": "causal",
+      "use": "Lets the author argue that NIT keeps UBI's benefits at a fraction of the cost",
+      "verdict": "fits",
+      "note": "Standard equivalence: a UBI with a clawback tax and an NIT give the same net schedule; Widerquist's gross-vs-net analysis rests on the same identity",
+      "sources": [
+        {
+          "url": "https://widerquist.com/wp-content/uploads/2024/03/The-Cost-of-Basic-Income-Back-of-the-Envelope-Calculations-75.pdf",
+          "title": "Widerquist (2017) The Cost of Basic Income",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The EITC raised employment among low-skilled single mothers, accounting for up to a third of their 1990s employment growth",
+      "kind": "empirical",
+      "use": "Answers the work-incentive objection and supports building on the EITC",
+      "verdict": "fits",
+      "note": "CBPP summarises Meyer-Rosenbaum (more than half, 1984-96) and Grogger (most important single factor); 'up to a third' is conservative. Kleven (2019) disputes the extensive-margin effect",
+      "sources": [
+        {
+          "url": "https://www.cbpp.org/blog/the-eitc-our-strongest-tool-for-boosting-single-mothers-employment",
+          "title": "CBPP: The EITC, our strongest tool for boosting single mothers' employment",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.nber.org/system/files/working_papers/w26405/w26405.pdf",
+          "title": "Kleven (2019) The EITC and the Extensive Margin",
+          "stance": "contradicts",
+          "read": false
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Hoynes and Rothstein (2019) Universal Basic Income in the US and Advanced Countries",
+      "url": "https://www.nber.org/papers/w25538",
+      "relation": "Makes the same targeting and cost case against UBI with fuller modelling; the post is a lay restatement",
+      "date": "2019-02"
+    },
+    {
+      "id": "P2",
+      "title": "Friedman (1962) Capitalism and Freedom (negative income tax)",
+      "url": "",
+      "relation": "Origin of the NIT the post recommends",
+      "date": "1962"
+    },
+    {
+      "id": "P3",
+      "title": "Widerquist (2017) The Cost of Basic Income: Back-of-the-Envelope Calculations",
+      "url": "https://widerquist.com/wp-content/uploads/2024/03/The-Cost-of-Basic-Income-Back-of-the-Envelope-Calculations-75.pdf",
+      "relation": "Net-cost analysis the post does not engage, which undercuts its gross-cost comparison",
+      "date": "2017"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Negative income tax",
+      "description": "Income-tested transfer paid through the tax system that phases out as earnings rise; economically equivalent to a UBI plus a clawback tax",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0220",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Earned Income Tax Credit (US, 1975-)",
+      "kind": "institution",
+      "apt": true,
+      "note": "A working, partial NIT; the proposal is to widen it"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0361",
+      "apt": true,
+      "note": "Cited with Nixon's Family Assistance Plan, which the post misattributes to Reagan"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0429",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Keeps a work-conditioned EITC core, with evidence it raised employment"
+    },
+    {
+      "id": "O2",
+      "text": "UBI's simplicity and lack of verification costs outweigh NIT savings",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts the cost gap is large, without estimating administrative or error costs"
+    },
+    {
+      "id": "O3",
+      "text": "An annual, retrospective NIT fails people whose income collapses suddenly",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Proposes direct payments to the unemployed alongside the EITC expansion"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0443",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Gross-vs-net cost raised only by commenters"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0442",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "EITC take-up gaps and complexity not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "definitely incorrect",
+      "where": "NIT cost estimate footnote"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A lay restatement of P1's targeting and cost case and P2's NIT; the 'two EITC tweaks' framing is a modest application.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Anchored on apt working institutions (EITC) and the NIT experiments, despite misattributing the FAP.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A concrete reform path (bigger childless EITC plus payments to the unemployed) with rough costing, but the author admits the cost estimate is crude.",
+      "refs": [
+        "Q1",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers work-incentive and timing objections, but misses net cost and EITC take-up, the strongest replies from the UBI side.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Informal first-person blog post with bold takeaways, footnotes, heavy hedging and self-deprecation; 'hot take' framing."
+  },
+  "first_public": "2024-05-13",
+  "first_public_basis": "LessWrong post date"
+}

@@ -1,0 +1,169 @@
+{
+  "source_id": "SP39",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0620",
+      "use": "Consolidation: top five publishers control over half of journal content"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0610",
+      "use": "Elsevier's margins (more than double Netflix's) show extraction from unpaid labour"
+    },
+    {
+      "id": "C3",
+      "text": "Predatory journals publish as much as 20% of articles a year from over 10,000 journals, earning about $75 million on roughly half a million articles",
+      "kind": "statistic",
+      "use": "Shows the incentive system breeds exploitation",
+      "verdict": "overstated",
+      "note": "Shen & Bjork found about 420,000 articles in about 8,000 active journals and a $74m market, but for 2014; no 20% share appears in that study and the figures are a decade old.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s12916-015-0469-2",
+          "title": "Shen & Bjork (2015) 'Predatory' open access: a longitudinal study",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Lariviere, Haustein & Mongeon (2015) The oligopoly of academic publishers in the digital era",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+      "relation": "Same consolidation critique with original data; the post restates it",
+      "date": "2015-06"
+    },
+    {
+      "id": "P2",
+      "title": "Shen & Bjork (2015) predatory open access study",
+      "url": "https://link.springer.com/article/10.1186/s12916-015-0469-2",
+      "relation": "Source of the predatory-journal figures",
+      "date": "2015-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0299",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0290",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Profit regulation of scholarly publishers",
+      "description": "Capping or reviewing publisher profits, as with health-insurance rate review, or requiring for-profit journals to fund the research they publish",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0475",
+      "apt": true,
+      "note": "Origin of open, peer-checked debate"
+    },
+    {
+      "id": "A2",
+      "name": "NIH public access policy (grant-funded work free to the public)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working mandate on access"
+    },
+    {
+      "id": "A3",
+      "name": "ACA health-insurance rate review",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Regulated-profit model offered for publishers; plausible but untested here"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0476",
+      "apt": false,
+      "note": "Used as harm from publishing incentives, but it was individual fraud with a commercial motive, unrepresentative of the incentive problem"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0636",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Notes per-article pay could raise volume over quality; offers no safeguard"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0634",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O3",
+      "text": "Publishers provide real services (editorial management, production, indexing, archiving, integrity screening) that justify part of their charges",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "you cannot eat prestige",
+      "where": "body, quoting McManus"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the well-documented oligopoly and unpaid-labour critique; the profit-regulation analogy is the only fresh element.",
+      "refs": [
+        "P1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Phil Trans and NIH public access are apt, but Wakefield is a misfit example.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A list of options (pay authors or reviewers, NIH model, regulate profits) without design or path to test.",
+      "refs": [
+        "K3",
+        "A3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the gaming risk of payment but resolves nothing; publisher costs and fee pass-through are ignored.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explainer register, two authors, quotes from interviewees, historical opening; moderate drama."
+  },
+  "first_public": "2024-04-05",
+  "first_public_basis": "Substack post date"
+}

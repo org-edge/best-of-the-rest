@@ -1,0 +1,230 @@
+{
+ "source_id": "DX14",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-02-24",
+ "first_public_basis": "Privacy International post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Kenya's High Court (Jan 2020) halted NIIMS rollout until a comprehensive regulatory framework exists, struck down DNA and GPS collection as violating Article 31, but found exclusion risk insufficient to make NIIMS unconstitutional",
+   "kind": "empirical",
+   "use": "The ruling whose good and bad parts the whole article analyses",
+   "verdict": "fits",
+   "note": "Independent summaries confirm the halt pending a legal framework, the DNA/GPS finding under Article 31, and no Article 27 violation despite real exclusion risk",
+   "sources": [
+    {
+     "url": "https://ohrh.law.ox.ac.uk/high-court-of-kenya-suspends-implementation-of-biometric-id-system/",
+     "title": "OxHRH: High Court of Kenya suspends implementation of biometric ID system",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Kenyan government collected biometric data from about 36 million people in April-May 2019, before any adequate legal framework",
+   "kind": "statistic",
+   "use": "Shows the scale of data collected ahead of safeguards, the core of the 'cart before the horse' critique",
+   "verdict": "fits",
+   "note": "Presented as the government's own claim; OxHRH reports almost 40 million reportedly registered",
+   "sources": [
+    {
+     "url": "https://ohrh.law.ox.ac.uk/high-court-of-kenya-suspends-implementation-of-biometric-id-system/",
+     "title": "OxHRH: High Court of Kenya suspends implementation of biometric ID system",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Kenya's Data Protection Act 2019 falls short because the Data Commissioner's office lacks institutional and financial independence",
+   "kind": "empirical",
+   "use": "Grounds PI's view that the court's reliance on the new DPA is insufficient",
+   "verdict": "fits",
+   "note": "ARTICLE 19 made the same criticism: the ODPC was set up as a state agency rather than an independent constitutional commission, with unclear constitution",
+   "sources": [
+    {
+     "url": "https://article19.org/resources/kenya-protect-the-data-protection-framework",
+     "title": "ARTICLE 19: Kenya, protect the data protection framework",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "India still had no data protection law well over a year after its Supreme Court called for a robust regime in the Aadhaar case",
+   "kind": "precedent",
+   "use": "Comparative warning that courts' calls for safeguards are not followed by legislation",
+   "verdict": "fits",
+   "note": "The 2019 bill sat in committee and was withdrawn in 2022; India's DPDP Act passed only in August 2023",
+   "sources": [
+    {
+     "url": "https://fpf.org/blog/are-we-there-yet-the-long-road-to-nowhere-the-demise-of-indias-draft-data-protection-bill/",
+     "title": "FPF: The demise of India's draft data protection bill",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Access Now (2018) National Digital Identity Programmes: What's next?",
+   "url": "https://www.accessnow.org/wp-content/uploads/2018/06/Digital-Identity-Paper-2018-05.pdf",
+   "relation": "Already set out law-first, purpose limitation, non-mandatory enrolment and independent oversight; DX14 applies them to the Kenyan ruling",
+   "source_ref": "DX16",
+   "date": "2018-06"
+  },
+  {
+   "id": "P2",
+   "title": "Justice K.S. Puttaswamy v Union of India (Aadhaar judgment, 2018)",
+   "url": "",
+   "relation": "Earlier apex-court test of a biometric national ID; PI uses its aftermath as a warning",
+   "date": "2018-09-26"
+  },
+  {
+   "id": "P3",
+   "title": "World Bank Principles on Identification for Sustainable Development (2017)",
+   "url": "",
+   "relation": "Mainstream principles already calling for a legal framework, data protection and independent oversight",
+   "date": "2017-02"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Rights-first sequencing for biometric ID (legal framework and independent regulator before rollout)",
+   "description": "A national ID system may not collect or process biometrics until a specific purpose, an enforced data protection law, an independent regulator, exclusion redress and alternatives to enrolment are in place",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0006",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Kenya Huduma Namba / NIIMS and the 2020 High Court ruling",
+   "kind": "case",
+   "apt": true,
+   "note": "The case analysed"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Court-mandated safeguards not followed by legislation; money-bill passage limiting debate"
+  },
+  {
+   "id": "A3",
+   "name": "Argentina SIBIOS biometric system created by decree (2011)",
+   "kind": "case",
+   "apt": true,
+   "note": "Biometric ID introduced without parliamentary debate"
+  },
+  {
+   "id": "A4",
+   "name": "Pakistan NADRA database created under military rule",
+   "kind": "case",
+   "apt": true,
+   "note": "ID infrastructure built without democratic process"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Non-mandatory enrolment with alternatives for those who cannot or will not enrol, plus fast effective redress"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0024",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Argues a single system is a single point of failure but offers no alternative architecture"
+  },
+  {
+   "id": "O3",
+   "text": "A system whose purpose is defined circularly invites function creep",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Asks for a specific purpose but gives no test or enforcement route"
+  },
+  {
+   "id": "O4",
+   "text": "Governments may disregard court orders or treat safeguards as paper compliance (cards issued after the ruling)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Reported, with the petitioners' appeal; no remedy proposed"
+  },
+  {
+   "id": "O5",
+   "text": "Many people lack any documentation; a voluntary, narrowly scoped foundational ID may forgo inclusion and anti-fraud benefits and leave costly parallel systems",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The article weighs only the risks of NIIMS, not the government's service-delivery case"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "cart before the horse",
+   "where": "Framing of the ruling"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Its lessons (law first, purpose limitation, voluntary enrolment, independent regulator) restate Access Now's 2018 paper and the World Bank principles; new only in applying them to this ruling",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in a real court ruling with paragraph references, and in apt comparisons with Aadhaar, SIBIOS and NADRA",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A list of preconditions and lessons; no design for how purpose limits, redress or regulator independence would be enforced",
+   "refs": [
+    "K1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves exclusion with voluntary enrolment, but function creep, single-point failure and non-compliance stay open, and the government's inclusion case is not engaged",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy long-read organised as good/bad/lessons, dense with paragraph citations, occasional typos, measured tone"
+ }
+}

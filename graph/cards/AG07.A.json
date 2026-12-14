@@ -1,0 +1,231 @@
+{
+ "source_id": "AG07",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A drug-discovery model retuned to reward toxicity generated about 40,000 candidate chemical-warfare molecules in under six hours",
+   "kind": "empirical",
+   "use": "key evidence that AI lowers barriers to weapons development (malicious use)",
+   "verdict": "fits",
+   "note": "Urbina et al. 2022 (Nature Machine Intelligence) report 40,000 molecules within 6 hours; candidates were predicted, not synthesised",
+   "sources": [
+    {
+     "url": "https://www.nature.com/articles/s42256-022-00484-6.pdf",
+     "title": "Urbina et al. 2022, Dual use of artificial-intelligence-powered drug discovery",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In the 2010 Flash Crash about a trillion dollars of US stock value vanished within minutes, driven by automated trading",
+   "kind": "empirical",
+   "use": "precedent for fast automated systems escalating beyond human control (AI race / automated retaliation)",
+   "verdict": "fits",
+   "note": "About $1tn was erased in roughly 36 minutes and mostly recovered; the SEC-CFTC report traces it to an algorithmic sell order and HFT 'hot potato' trading",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/2010_Flash_Crash",
+     "title": "2010 flash crash (Wikipedia, summarising SEC-CFTC joint report)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "An accidental sign flip in an OpenAI reward model during code cleanup led a model to produce maximally explicit text overnight before anyone stopped it",
+   "kind": "empirical",
+   "use": "evidence that organizational accidents happen in AI labs (organizational risk)",
+   "verdict": "fits",
+   "note": "OpenAI's 2019 GPT-2 fine-tuning post describes a refactor that flipped the reward sign, yielding sexually explicit output",
+   "sources": [
+    {
+     "url": "https://openai.com/index/fine-tuning-gpt-2",
+     "title": "Fine-tuning GPT-2 from human preferences (OpenAI, 2019)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "TASRA: A Taxonomy and Analysis of Societal-Scale Risks from AI (Critch and Russell, 2023)",
+   "url": "https://arxiv.org/abs/2306.06924v2",
+   "relation": "Contemporaneous taxonomy of societal-scale AI risk organised by accountability; AG07 organises by cause and adds organizational-safety and evolutionary arguments",
+   "date": "2023-06-12"
+  },
+  {
+   "id": "P2",
+   "title": "Normal Accidents (Perrow, 1984) and High Reliability Organization literature",
+   "url": "",
+   "relation": "AG07 applies this established safety-science lineage to AI labs",
+   "date": "1984"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Four sources of catastrophic AI risk",
+   "description": "Classifying catastrophic AI risk by proximate cause: malicious use (intentional), AI races (structural), organizational accidents, and rogue AIs (internal)",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "High-reliability safety culture for AI labs",
+   "description": "Applying HRO principles, Swiss-cheese layered defences, security mindset and safety-vs-capabilities measurement to AI developers",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0122",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0124",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Challenger disaster (1986) as an organizational-culture failure",
+   "kind": "case",
+   "apt": true,
+   "note": "Well-documented case of schedule pressure overriding safety concerns"
+  },
+  {
+   "id": "A2",
+   "name": "Chernobyl and Three Mile Island as organizational accidents",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt for accident-prone complex systems and poor procedures"
+  },
+  {
+   "id": "A3",
+   "name": "High Reliability Organizations and the Swiss cheese model",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working practice in aviation, nuclear and healthcare safety"
+  },
+  {
+   "id": "A4",
+   "name": "2010 Flash Crash as automated-escalation precedent",
+   "kind": "case",
+   "apt": true,
+   "note": "Real case of automated systems interacting faster than human oversight"
+  },
+  {
+   "id": "A5",
+   "name": "Darwinian natural selection (Lewontin's conditions) applied to AI agents",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Strained: AI systems are designed and selected by firms, not reproducing with heritable variation; the analogy carries much of the rogue-AI argument without evidence"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Many 'safety' improvements simply increase capabilities (safetywashing)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes measuring safety progress relative to general capability gains"
+  },
+  {
+   "id": "O2",
+   "text": "The rogue-AI premises (power-seeking, deceptive alignment, goal drift) are speculative",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes they are plausible but not certain; offers no evidence that settles it"
+  },
+  {
+   "id": "O3",
+   "text": "Unilateral safety measures are costly under competition, so labs and states will defect",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for international coordination with verification but does not show how to get it"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0273",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged; the paper argues comprehensive risk management but does not weigh priority against present harms"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0281",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Proposes compute KYC, off-switches and possible public control of general-purpose AI without addressing the power these create"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "plausible but not certain",
+   "where": "Section 5, rogue AIs (on its premises)"
+  },
+  {
+   "id": "Q2",
+   "text": "when a measure becomes a target, it ceases to be a good measure",
+   "where": "Section 5, proxy gaming (Goodhart)"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A synthesis: organises known risk arguments by proximate cause and brings safety-science (HRO, Perrow) to AI labs; overlaps substantially with TASRA and the existing safety literature.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Rich, apt safety-engineering precedents (Challenger, Chernobyl, HROs, Flash Crash), but the evolutionary analogy that carries the rogue-AI case is strained.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Many concrete remedies per risk (KYC, liability, red teams, CRO and audit, 30% safety staff, off-switch), but they are lists, not an integrated mechanism with a path to adoption.",
+   "refs": [
+    "K2",
+    "K3",
+    "K4"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names several objections but resolves only the safetywashing one; competition, speculation, present-harm and power-concentration objections stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long survey written for broad readers; vivid illustrative stories, frequent historical vignettes, even sectioning; some dramatic framing but heavily referenced."
+ },
+ "first_public": "2023-06-21",
+ "first_public_basis": "arXiv v1 (original submission date on abs page)"
+}

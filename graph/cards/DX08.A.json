@@ -1,0 +1,193 @@
+{
+ "source_id": "DX08",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-02",
+ "first_public_basis": "NBER working paper w26744 issue date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In a randomised rollout across Jharkhand's PDS, Aadhaar-based biometric authentication did not reduce leakage or spending, raised beneficiary transaction costs (about 17%), and cut benefits for the 23% of households whose cards were not Aadhaar-seeded",
+   "kind": "empirical",
+   "use": "the core experimental result on which the leakage-versus-exclusion trade-off rests",
+   "verdict": "fits",
+   "note": "Independent summaries of the study report the same: no leakage reduction, higher transaction costs, about 10% benefit loss for unseeded households",
+   "sources": [
+    {
+     "url": "https://www.ischool.berkeley.edu/node/11212",
+     "title": "UC Berkeley iSchool: Identity Verification Standards in Welfare Programs",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://thewire.in/rights/aadhaar-pds-ration-cards-jharkhand-jpal",
+     "title": "The Wire: J-PAL study on Aadhaar-PDS link in Jharkhand",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Reconciliation (allocating grain by authenticated past distribution) cut leakage sharply but also cut what beneficiaries received; 1.5-2 million people lost PDS access at some point",
+   "kind": "empirical",
+   "use": "shows the stricter standard's exclusion cost at state scale, driving the policy conclusion",
+   "verdict": "fits",
+   "note": "Corroborated by independent summary (large drops in leakage and in benefits); the population-wide exclusion estimate rests on non-randomised event-study design and extrapolation, which the authors flag",
+   "sources": [
+    {
+     "url": "https://www.ischool.berkeley.edu/node/11212",
+     "title": "UC Berkeley iSchool: Identity Verification Standards in Welfare Programs",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0012",
+   "use": "reused check: Aadhaar-linked welfare has documented exclusion; this paper supplies the experimental version"
+  },
+  {
+   "id": "C4",
+   "text": "In the authors' earlier Andhra Pradesh study, biometric smartcards reduced leakage without harming beneficiaries, so implementation choices, not the technology, drive outcomes",
+   "kind": "precedent",
+   "use": "contrast that grounds the claim that design (overrides, gradual rollout) matters more than biometrics per se",
+   "verdict": "fits",
+   "note": "AP smartcard paper (AER 2016) reports less leakage, faster payments and strong beneficiary preference without reduced access",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w19999",
+     "title": "Building State Capacity: Evidence from Biometric Smartcards in India (NBER w19999)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Muralidharan, Niehaus and Sukhtankar (2016), Building State Capacity: Evidence from Biometric Smartcards in India",
+   "url": "https://www.nber.org/papers/w19999",
+   "relation": "the earlier study tested biometric payment delivery and found gains; DX08 tests a stricter verification standard in a food subsidy and finds exclusion costs without leakage gains",
+   "date": "2014-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Identity verification standard as leakage-exclusion trade-off",
+   "description": "Stricter per-transaction authentication in welfare reduces fraud only under some designs and always risks excluding genuine beneficiaries; the standard (overrides, periodic vs per-transaction checks, clean-slate transition) is the policy lever",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Aadhaar is the system under test"
+  },
+  {
+   "id": "A2",
+   "name": "Andhra Pradesh biometric smartcards for NREGS and pensions",
+   "kind": "case",
+   "apt": true,
+   "note": "randomised evaluation by the same authors; gradual, override-friendly rollout"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "measures exclusion directly and proposes concrete mitigations (manual overrides, completing seeding first, periodic list authentication, clean-slate reconciliation) backed by the AP contrast"
+  },
+  {
+   "id": "O2",
+   "text": "Reconciliation was not randomised, so its leakage and exclusion effects may be confounded",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "event-study design, placebo commodities and treatment assignment as an instrument for opening balances"
+  },
+  {
+   "id": "O3",
+   "text": "Findings from one state's food subsidy may not generalise to other programmes or states",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "argues the sample represents Jharkhand's districts but cannot speak beyond it"
+  },
+  {
+   "id": "O4",
+   "text": "Dealers and officials adapt to authentication by shifting losses or corruption onto beneficiaries",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "documents dealers passing opening-balance losses to beneficiaries and designs clean-slate reconciliation to remove that incentive"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "privacy and surveillance costs of per-transaction authentication logs are outside the paper's welfare accounting"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Identity Verification Standards in Welfare Programs",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "First large randomised test of a stricter identity verification standard in welfare; moves beyond the authors' own smartcard study by isolating the exclusion cost and the transition design as the levers.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in Aadhaar itself and an apt, experimentally evaluated contrast case (AP smartcards); few parallels outside India.",
+   "refs": [
+    "A1",
+    "A2",
+    "C4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Identifies the causal channels (unseeded cards without overrides, dealer opening balances) and gives testable design fixes with a rollout path, though the fixes themselves are not yet tested.",
+   "refs": [
+    "C1",
+    "C2",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Resolves the identification, self-interested dealer response and exclusion objections with evidence; external validity and privacy costs stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Standard empirical economics working paper: long, hedged, heavy on tables and robustness checks; no rhetorical drama."
+ }
+}

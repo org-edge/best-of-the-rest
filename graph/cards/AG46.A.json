@@ -1,0 +1,183 @@
+{
+  "source_id": "AG46",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In early 2023 researchers and industry leaders signed an open letter calling for a six-month pause on advanced AI training",
+      "kind": "empirical",
+      "use": "opening evidence that governance responses are reactive and binary",
+      "verdict": "fits",
+      "note": "FLI letter, March 2023, called for at least a six-month pause on systems beyond GPT-4; signed by Bengio, Russell, Musk, Wozniak and others.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pause_Giant_AI_Experiments:_An_Open_Letter",
+          "title": "Pause Giant AI Experiments: An Open Letter",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The UK AI Safety Institute assesses models at a single point in time (pre-deployment snapshot) rather than as evolving systems",
+      "kind": "empirical",
+      "use": "main example of the 'static product' blind spot",
+      "verdict": "fits",
+      "note": "AISI's published approach centres on pre-deployment testing of advanced systems; the snapshot characterisation is fair as a description of its main activity.",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations",
+          "title": "AI Safety Institute approach to evaluations",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The EU AI Act treats AI as static through fixed risk tiers and lacks ongoing, processual monitoring",
+      "kind": "empirical",
+      "use": "example for the 'processual reality' principle's 'current failure'",
+      "verdict": "overstated",
+      "note": "Risk classes are fixed at classification, but Art. 72 requires providers of high-risk systems to monitor performance actively and systematically over the system's lifetime.",
+      "sources": [
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-72",
+          "title": "AI Act Article 72: Post-market monitoring by providers",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2024-07-12"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "A Layered Model for AI Governance (Gasser and Almeida, 2017)",
+      "url": "https://dash.harvard.edu/handle/1/34390353",
+      "relation": "Earlier multi-layer (technical, ethical, social/legal) framing of AI governance; AG46 adds process, power and experiential dimensions but no new institution",
+      "date": "2017"
+    },
+    {
+      "id": "P2",
+      "title": "Polycentric and adaptive governance literature (Ostrom; agile governance)",
+      "url": "",
+      "relation": "AG46's 'polycentric governance' and 'adaptive regulatory frameworks' tools restate these without extension",
+      "date": "2010"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Adaptive AI governance",
+      "description": "Governance that monitors AI as an evolving process and updates rules over time rather than fixing them at the outset",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Multidimensional AI impact assessment",
+      "description": "Assessing AI systems jointly across technical, social, economic, political and experiential dimensions, including power relations",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "EU AI Act",
+      "kind": "institution",
+      "apt": false,
+      "note": "Used as an example of static governance, overlooking its lifecycle post-market monitoring duties"
+    },
+    {
+      "id": "A2",
+      "name": "UK AI Safety Institute pre-deployment testing",
+      "kind": "institution",
+      "apt": true,
+      "note": "Fair example of point-in-time evaluation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Holistic multidimensional assessment may be intractable or too costly for regulators and firms to operationalise",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; tools are named without method or cost"
+    },
+    {
+      "id": "O2",
+      "text": "Principles-based frameworks lack enforcement: who applies them, with what powers and sanctions",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "No institutional owner or enforcement path given"
+    },
+    {
+      "id": "O3",
+      "text": "Adding complexity to governance may slow decisions and invite capture by those best able to navigate it",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged that the approach adds complexity, but not answered"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Governance must address AI systems as evolving processes, not static products.",
+      "where": "First principles"
+    },
+    {
+      "id": "Q2",
+      "text": "Governance systems must evolve alongside the technologies they govern.",
+      "where": "First principles"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Ten principles largely relabel layered, adaptive and polycentric governance ideas already in the literature; the 'cognitive' framing is new language rather than a new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Examples are illustrative rather than working precedents for its proposals, and the EU AI Act is mischaracterised as static.",
+      "refs": [
+        "A1",
+        "A2",
+        "C3"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "Principles and named tools (resonance mapping, experiential impact projection) without any procedure, owner, or path to pilot.",
+      "refs": [
+        "Q1",
+        "Q2",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Tractability, enforcement and complexity objections are left open; the paper concedes added complexity without answering it.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long, evenly structured listicle with repeated 'current failure / new approach' pairs and 'not X but Y' constructions; AI-typical habits are prominent."
+  },
+  "first_public": "2025-05-19",
+  "first_public_basis": "Medium post date"
+}

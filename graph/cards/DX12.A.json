@@ -1,0 +1,196 @@
+{
+ "source_id": "DX12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-06-27",
+ "first_public_basis": "IMF working paper publication date (in URL)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Integrating a large closed-loop wallet with UPI roughly doubled P2M digital payment value in more fragmented districts and raised national P2M usage by over 50% in the following year",
+   "kind": "empirical",
+   "use": "the headline estimate of the value of interoperability on which the policy conclusion rests",
+   "verdict": "unverifiable",
+   "note": "Primary estimate from confidential incumbent data plus a model-based national extrapolation (first-decile zero-impact benchmark); no independent replication found",
+   "sources": [
+    {
+     "url": "https://conference.nber.org/conf_papers/f224910/f224910.slides.pdf",
+     "title": "NBER conference slides by the same authors",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Payments interoperability expands effective network size without forcing consolidation onto one private platform, so mandating it is a sound pro-usage, pro-inclusion policy for fragmented markets including other developing economies",
+   "kind": "causal",
+   "use": "the policy generalisation drawn from the Indian estimate",
+   "verdict": "overstated",
+   "note": "Holds for usage in the Indian demand-side setting, but evidence from African mobile money finds interoperability cut fees yet reduced rural network coverage and inclusion; the paper holds supply-side effects fixed",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/p/cpr/ceprdp/18124.html",
+     "title": "Brunnermeier, Limodio, Spadavecchia (2023) Mobile Money, Interoperability and Financial Inclusion",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "India's 2016 demonetisation cannot explain the post-integration adoption gains, because closed-loop wallet adoption fell back once the cash crunch eased",
+   "kind": "causal",
+   "use": "rules out the main confounder for the district-level identification",
+   "verdict": "overstated",
+   "note": "Crouzet, Gupta and Mezzanotti find demonetisation caused persistent, district-varying wallet adoption with no significant mean reversion, strongest near payment hubs, which bears on both the fragmentation measure and the hub-distance instrument",
+   "sources": [
+    {
+     "url": "https://www.kellogg.northwestern.edu/faculty/crouzet/html/papers/TechAdoption_published.pdf",
+     "title": "Crouzet, Gupta, Mezzanotti (2023) Shocks and Technology Adoption",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2023/shocks-and-technology-adoption-evidence-from-electronic-payment-systems",
+     "title": "Kellogg summary of Shocks and Technology Adoption",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Brunnermeier, Limodio and Spadavecchia (2023) Mobile Money, Interoperability and Financial Inclusion",
+   "url": "https://ideas.repec.org/p/cpr/ceprdp/18124.html",
+   "relation": "earlier causal study of interoperability mandates in African mobile money, finding supply-side costs; DX12 studies demand-side network gains from a single integration in India",
+   "date": "2023-05"
+  },
+  {
+   "id": "P2",
+   "title": "Crouzet, Gupta and Mezzanotti (2023) Shocks and Technology Adoption: Evidence from Electronic Payment Systems",
+   "url": "https://www.kellogg.northwestern.edu/faculty/crouzet/html/papers/TechAdoption_published.pdf",
+   "relation": "same Indian wallet setting, network complementarities in adoption; DX12 adds the fragmentation-versus-interoperability trade-off",
+   "date": "2019"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0012",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0005",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Interoperability as resolution of the network-effects vs fragmentation trade-off",
+   "description": "Interoperable payment rails pool users across platforms so total usage reaches the single-network level without consolidation, with gains rising in ex-ante fragmentation",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "the natural experiment studied"
+  },
+  {
+   "id": "A2",
+   "name": "Shared ATM networks and mobile-network interconnection (Ferrari et al.; Bjorkegren)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "established literature on network compatibility used to frame the model"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Post-integration gains reflect India's 2016 demonetisation shock rather than interoperability",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "argues wallet adoption reverted and uses hub-distance IV, but persistent demonetisation effects near hubs undercut both"
+  },
+  {
+   "id": "O2",
+   "text": "Platforms rebuild lock-in on interoperable rails through proprietary QR codes and referral schemes",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "notes RBI prohibited proprietary QR codes and argues interoperability needs ongoing enforcement"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "supply-side investment effects declared out of scope and held fixed in the model"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0021",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "cautions that app-level network effects can re-emerge but offers no remedy"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "interoperability raised total digital payment usage by over 50 percent",
+   "where": "Abstract"
+  },
+  {
+   "id": "Q2",
+   "text": "Most districts were relatively unified on one platform prior to integration",
+   "where": "Section 4.1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Network-compatibility theory and interoperability mandates are well studied; the contribution is new causal evidence from a UPI integration and the fragmentation-scaled gains result.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in UPI as a natural experiment and the compatibility literature (ATM networks, mobile interconnection), all apt, but no comparison case of a payment interoperability mandate outside India.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A formal model ties ex-ante fragmentation to pooled-network gains, tested with district DiD, event study and IV, and gives a concrete policy lever (mandated interoperability, ban on proprietary QR).",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles lock-in by QR codes, but the demonetisation confounder is answered with a claim contradicted by prior work, and supply-side investment and app concentration are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Standard economics working paper: formal model, propositions, regression tables; neutral, hedged prose."
+ }
+}

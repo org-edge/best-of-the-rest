@@ -1,0 +1,175 @@
+{
+ "source_id": "DP53",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0005",
+   "use": "shows the scale and backers of the DPI push the author wants opened to participation"
+  },
+  {
+   "id": "C2",
+   "text": "Grievance redress mechanisms are used mainly by privileged, formally educated men, so they individualise and skew complaints",
+   "kind": "empirical",
+   "use": "main evidence for redesigning redress toward collective action",
+   "verdict": "fits",
+   "note": "Consistent with Gram Vaani/NIPFP evidence: only 10% of RBI ombudsman complaints are rural, women hard to reach, 69% of surveyed users never complain; the Dvara and CNIL originals were not opened",
+   "sources": [
+    {
+     "url": "https://idronline.org/article/advocacy-government/the-grievance-redressal-process-for-banks-excludes-many-indians/",
+     "title": "The grievance redressal process for banks excludes many Indians",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "UN Universal DPI Safeguards Framework / 50-in-5 safeguards accelerator",
+   "url": "https://www.undp.org/digital/blog/putting-safeguards-action-50-5-and-dpi-safeguards-initiative-launch-accelerator-countries",
+   "relation": "the safeguards process DP53 critiques and proposes to make participatory",
+   "date": "2024"
+  },
+  {
+   "id": "P2",
+   "title": "Digital public infrastructure and public value: What is 'public' about DPI? (Eaves, Mazzucato, Vasconcellos, 2024)",
+   "url": "https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi",
+   "relation": "earlier argument for co-creation and public-value governance of DPI",
+   "date": "2024-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0009",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Collective data stewardship for DPI",
+   "description": "Replacing individual notice-and-consent with collective data rights and participatory stewardship of data flowing through public infrastructure",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Arnstein's ladder of citizen participation",
+   "kind": "analogy",
+   "apt": true,
+   "note": "warns participation can be tokenistic"
+  },
+  {
+   "id": "A2",
+   "name": "Dutch childcare benefits (toeslagenaffaire) risk-profiling scandal",
+   "kind": "case",
+   "apt": true,
+   "note": "algorithmic public systems causing mass harm"
+  },
+  {
+   "id": "A3",
+   "name": "India Bhashini language AI platform",
+   "kind": "institution",
+   "apt": true,
+   "note": "DPI-style AI translation"
+  },
+  {
+   "id": "A4",
+   "name": "Meta content-moderation policy changes (2025)",
+   "kind": "case",
+   "apt": true,
+   "note": "private control over infrastructure people rely on"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Broad participatory governance of DPI can slow deployment and be dominated by organised NGOs rather than affected people",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "text": "Collective data rights lack a legal vehicle and a clear answer to who represents the collective",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0009",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0020",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "notes the UN Secretariat keeps final decision power; asks for accountability without saying how"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "window dressing",
+   "where": "UN safeguards section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Brings participation, collective data rights and redress literature into the DPI debate; a new application of existing ideas, close to IIPP public-value work.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable precedents (Arnstein, Dutch benefits scandal, Bhashini) but few working examples of participatory DPI governance itself.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Lists features for the safeguards process (representative recruitment, convenings, responsiveness) without saying who decides, how input binds or how to pilot.",
+   "refs": [
+    "Q1",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Does not address cost and capture of participation, the legal form of collective rights, or DPI inclusion gains; accountability gap named but not resolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy op-ed with first-person practitioner experience, dense in-line citations to critical scholarship."
+ },
+ "first_public": "2025-01-30",
+ "first_public_basis": "Tech Policy Press post date"
+}

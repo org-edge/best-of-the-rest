@@ -1,0 +1,168 @@
+{
+  "source_id": "FW31",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0456",
+      "use": "Recent-grad unemployment rising from 3.9% (2022) to 5.8% (March 2025) is the core data point for the 'recession'."
+    },
+    {
+      "id": "C2",
+      "text": "Graduating into a downturn has lasting negative effects on earnings, family formation, health and mortality",
+      "kind": "causal",
+      "use": "why a temporary entry-level slump matters for a generation",
+      "verdict": "fits",
+      "note": "Schwandt & von Wachter (SIEPR brief): persistent income losses, fewer marriages, higher midlife mortality per point of entry unemployment.",
+      "sources": [
+        {
+          "url": "https://siepr.stanford.edu/publications/policy-brief/recession-graduates-long-lasting-effects-unlucky-draw",
+          "title": "Recession graduates: the long-lasting effects of an unlucky draw (SIEPR)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Law school applications rose 21% for 2025 as graduates escaped a bad job market",
+      "kind": "causal",
+      "use": "behavioural evidence that grads are fleeing the market",
+      "verdict": "overstated",
+      "note": "ABA Journal: applications up 22.9%, applicants 19.5%; analysts attribute only 8-20% of the rise to economic worries, more to the 2024 election and social issues.",
+      "sources": [
+        {
+          "url": "https://www.abajournal.com/web/article/elections-economy-and-social-issues-inspire-22.9-jump-in-law-school-applications",
+          "title": "Elections, economy and social issues inspire 22.9% jump in law school applications",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The entry-level hiring slump amounts to a generation-specific recession for Gen Z",
+      "kind": "empirical",
+      "use": "the post's framing and title",
+      "verdict": "overstated",
+      "note": "Yale Budget Lab sees only slightly faster divergence for young graduates, possibly a slowing market; the author admits the increases are modest.",
+      "sources": [
+        {
+          "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+          "title": "Yale Budget Lab: Evaluating the Impact of AI on the Labor Market",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://cew.georgetown.edu/resource/cew-blog-the-plight-recent-college-graduate/",
+          "title": "Georgetown CEW: The plight of the recent college graduate",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Schwandt & von Wachter, Socio-Economic Decline and Death: The Life-Cycle Impacts of Recessions for Labor Market Entrants (NBER w26638)",
+      "url": "https://www.nber.org/papers/w26638.pdf",
+      "relation": "The scarring literature the post applies to the 2023-2025 graduate market, adding cultural and political consequences.",
+      "date": "2020-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0222",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Labour-market entry scarring",
+      "description": "Entering the labour market in a downturn causes lasting losses in earnings, health and life outcomes",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Great Recession graduate cohorts (Millennials, c. 2009)",
+      "kind": "case",
+      "apt": true,
+      "note": "Apt scarring precedent, though 2025 conditions are much milder."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "The rise in graduate and youth unemployment is modest, not a recession",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Conceded; argues effects may last, without evidence."
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0434",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Doubted, not analysed."
+    },
+    {
+      "id": "O3",
+      "text": "Graduate unemployment reflects a general hiring slowdown and seasonal graduate supply, not a generational shock",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "The Gen Z Recession",
+      "where": "title"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Applies the established scarring literature to current graduate data; the political and isolation links are speculative add-ons.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "The Great Recession cohort is an apt but stronger shock than the current one.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No proposal; ends with an open question about re-engaging the generation.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Concedes the modest data and doubts the over-hiring explanation without answering either.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Witty first-person essay with dry asides, anecdotes, heavy hyperlinking and cultural commentary."
+  },
+  "first_public": "2025-06-30",
+  "first_public_basis": "Substack post date"
+}

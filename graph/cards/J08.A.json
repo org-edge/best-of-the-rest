@@ -1,0 +1,223 @@
+{
+ "source_id": "J08",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-02-14",
+ "first_public_basis": "Bennett Institute blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Two multinational-owned apps (PhonePe, Google Pay) hold about 85% of UPI's service layer while the public BHIM app has far lower usage",
+   "kind": "statistic",
+   "use": "main evidence that the DPI 'hourglass' yields market concentration rather than many private providers",
+   "verdict": "fits",
+   "note": "Inc42 (NPCI data): May 2024 PhonePe 48.6% + Google Pay 37% > 85%; later reports show the duopoly slipping just below 80%",
+   "sources": [
+    {
+     "url": "https://inc42.com/buzz/phonepe-google-pay-accounted-for-85-of-upi-transactions-in-may",
+     "title": "PhonePe, Google Pay accounted for 85% of UPI transactions in May",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.outlookbusiness.com/economy-and-policy/phonepe-google-pay-combined-upi-market-share-drops-below-80-for-first-time",
+     "title": "PhonePe Google Pay combined UPI share drops below 80% for first time",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Ethiopia's national digital ID (Fayda) registered only 6.4% of the population after three years",
+   "kind": "statistic",
+   "use": "main evidence that state capacity limits DPI rollout",
+   "verdict": "overstated",
+   "note": "Figure was stale by publication: World Bank reported 12m+ (about 10%) enrolled by Feb 2025 and 16.4m by June 2025, with enrolment accelerating; slow start is real but not a durable failure; already stale before the post: 11.4m (about 9%) by 28 Jan 2025, so kept as overstated",
+   "sources": [
+    {
+     "url": "https://www.worldbank.org/en/news/feature/2025/02/27/the-transformative-power-of-ethiopia-afe-digital-id-unlocking-a-better-future-for-all",
+     "title": "World Bank: The transformative power of Ethiopia's digital ID",
+     "stance": "context",
+     "read": true,
+     "date": "2025-02-27"
+    },
+    {
+     "url": "https://www.biometricupdate.com/202506/ethiopias-digital-id-chief-lays-out-roadmap-for-reaching-90m-enrollments-by-2027",
+     "title": "Ethiopia's digital ID chief lays out roadmap for 90m enrollments by 2027",
+     "stance": "context",
+     "read": true,
+     "date": "2025-06"
+    },
+    {
+     "url": "https://www.biometricupdate.com/202501/school-registration-adds-up-to-expanding-use-cases-of-ethiopias-digital-id",
+     "title": "Biometric Update: Fayda obtained by 11.4 million people (28 Jan 2025)",
+     "date": "2025-01-28",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Kuwait suspended electronic banking for about 60,000 people whose biometrics were unregistered",
+   "kind": "empirical",
+   "use": "example of exclusion when essential services are tied to biometric ID",
+   "verdict": "fits",
+   "note": "Biometric Update, 1 Oct 2024: about 60,000 Kuwaitis missed the 30 Sept deadline; banks froze cards and transactions",
+   "sources": [
+    {
+     "url": "https://www.biometricupdate.com/202410/kuwait-suspends-electronic-banking-for-60k-with-biometrics-unregistered",
+     "title": "Kuwait suspends electronic banking for 60k with biometrics unregistered",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Digital Public Infrastructures in 2025: Where Do We (All) Want to Go? (Luciano, Tech Policy Press, Jan 2025)",
+   "url": "https://techpolicy.press/digital-public-infrastructures-in-2025-where-do-we-all-want-to-go",
+   "relation": "earlier critique of DPI governance and private cloud power; J08 adds market-concentration and state-capacity evidence",
+   "source_ref": "DP53",
+   "date": "2025-01-30"
+  },
+  {
+   "id": "P2",
+   "title": "Digital public infrastructure and public value: What is 'public' about DPI? (Eaves, Mazzucato, Vasconcellos, IIPP WP 2024-05)",
+   "url": "https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi",
+   "relation": "already questioned what makes DPI 'public' and the private capture of value; J08 applies this with case data",
+   "date": "2024-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Digital public infrastructure (DPI)",
+   "description": "Shared, population-scale digital rails (identity, payments, data exchange) coordinated by the state as public infrastructure on which public and private services are built",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Hourglass model (public rails, private innovation)",
+   "description": "DPI design in which a thin public protocol layer supports many competing private service providers above it",
+   "relation": "critiques"
+  },
+  {
+   "id": "K3",
+   "name": "Open washing",
+   "description": "Presenting proprietary or unreleased components of a digital system as open source or open standards",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "India UPI (Unified Payments Interface)",
+   "kind": "institution",
+   "apt": true,
+   "note": "used as evidence of service-layer concentration"
+  },
+  {
+   "id": "A2",
+   "name": "Ethiopia Fayda digital ID",
+   "kind": "case",
+   "apt": true,
+   "note": "apt case of slow enrolment, though the figure used was dated"
+  },
+  {
+   "id": "A3",
+   "name": "Kuwait biometric banking mandate (2024)",
+   "kind": "case",
+   "apt": true,
+   "note": "service cut-off tied to biometric registration"
+  },
+  {
+   "id": "A4",
+   "name": "Brazil Pix",
+   "kind": "institution",
+   "apt": true,
+   "note": "cited as the promising counter-case of state coordination"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Service-layer concentration in UPI may be a transient adoption phase or market-share caps policy issue, not a flaw of the hourglass model itself",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "text": "Weak state capacity and exclusion afflict any national ID or e-government system, so they are not evidence against the DPI approach specifically",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "Demand-based, country-tailored DPI may slow rollout and leave the poorest states with no rails at all",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "public rails for private innovation",
+   "where": "market structure section (quoting DPI advocates)"
+  },
+  {
+   "id": "Q2",
+   "text": "open washing",
+   "where": "governance section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Synthesises governance, market-structure and state-capacity critiques already present in IIPP and Tech Policy Press work, adding concrete case data on hourglass concentration; new application rather than new concept.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt real cases on both sides (UPI concentration, Fayda, Kuwait cut-offs, Pix as counter-case), though the Ethiopia figure is dated.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Recommendations (demand-based approach, broader evaluation criteria, redesign for openness, diversified funding) are goals without a mechanism for how they would be implemented or tested.",
+   "refs": [
+    "Q1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Does not address whether concentration is inherent to DPI or a fixable policy choice, nor separate DPI-specific failures from generic state-capacity problems.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short, measured institutional blog post summarising a working paper; signposted sections, cautious hedging, no rhetorical drama."
+ }
+}

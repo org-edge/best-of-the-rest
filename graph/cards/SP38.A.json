@@ -1,0 +1,233 @@
+{
+  "source_id": "SP38",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "NeurIPS 2025 received over 27,000 submissions",
+      "kind": "statistic",
+      "use": "Shows review load has outgrown the volunteer system",
+      "verdict": "superseded",
+      "note": "Fitted reports at posting (27,000+ cited in May 2025); chairs later gave 21,575 valid main-track submissions (2025-09-30). The load point stands.",
+      "sources": [
+        {
+          "url": "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/",
+          "title": "Reflections on the 2025 Review Process from the Program Committee Chairs",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2025-09-30"
+        },
+        {
+          "url": "https://www.ctol.digital/news/ai-research-summit-neurips-2025-receives-record-breaking-27000-paper-submissions/",
+          "title": "NeurIPS 2025 Receives Record-Breaking 27,000 Paper Submissions (CTOL Digital)",
+          "date": "2025-05-20",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "NeurIPS 2025 can desk-reject the submissions of grossly irresponsible reviewers",
+      "kind": "empirical",
+      "use": "Shows venues now rely on coercion to get reviews done",
+      "verdict": "fits",
+      "note": "Responsible Reviewing Initiative allows desk rejection as a last resort; chairs confirmed 11 cases.",
+      "sources": [
+        {
+          "url": "https://blog.neurips.cc/2025/05/02/responsible-reviewing-initiative-for-neurips-2025/",
+          "title": "Responsible Reviewing Initiative for NeurIPS 2025",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/",
+          "title": "Reflections on the 2025 Review Process from the Program Committee Chairs",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Reviewers already use LLMs to write reviews despite rules against sharing submissions with LLMs",
+      "kind": "empirical",
+      "use": "Justifies sanctioned, governed LLM integration instead of prohibition",
+      "verdict": "fits",
+      "note": "Liang et al. estimate 6.5-16.9% of review text at major ML conferences was substantially LLM-modified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2403.07183v1",
+          "title": "Monitoring AI-Modified Content at Scale (Liang et al. 2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "What Can We Do to Improve Peer Review in NLP? (Rogers & Augenstein 2020)",
+      "url": "https://aclanthology.org/2020.findings-emnlp.112",
+      "relation": "Earlier diagnosis of conference review overload and incentive fixes; SP38 adds LLM integration and reviews-as-data",
+      "date": "2020-10"
+    },
+    {
+      "id": "P2",
+      "title": "The AI Conference Peer Review Crisis Demands Author Feedback and Reviewer Rewards (Kim et al.)",
+      "url": "",
+      "relation": "Same crisis framing with reviewer rewards; SP38 proposes monetising reviews via AI labs",
+      "source_ref": "SP23",
+      "date": "2025-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0290",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Peer reviews as licensed training data",
+      "description": "Venues sell or license expert review text to AI developers as reward-model annotations, compensating reviewers from the proceeds",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "name": "Prestige-shift consortium for journal venues",
+      "description": "A group of well-known researchers jointly commits its best work to a journal venue (e.g. TMLR) to close its prestige gap with conferences",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "TMLR and JMLR rolling-review journals",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working ML journal venues without conference deadline crunch"
+    },
+    {
+      "id": "A2",
+      "name": "ICLR public reviews on OpenReview",
+      "kind": "institution",
+      "apt": true,
+      "note": "Reviews already public and reusable"
+    },
+    {
+      "id": "A3",
+      "name": "Learning on Graphs (LOG) conference paying reviewers",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working paid-review precedent"
+    },
+    {
+      "id": "A4",
+      "name": "Distill.pub",
+      "kind": "case",
+      "apt": true,
+      "note": "Failed alternative venue, used as a caution"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0619",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Consortium of prominent researchers commits best work to TMLR"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0640",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Formal partnership with a model developer under no-training terms"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0618",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    },
+    {
+      "id": "O4",
+      "text": "Selling reviews to AI labs raises consent, conflict-of-interest and confidentiality problems for reviewers and authors",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0617",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Proposes showing AI-detector (Pangram) scores without addressing false positives"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "traditional venues are brands that allocate clout via artificial scarcity",
+      "where": "curation"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The overload diagnosis repeats P1 and P2, but licensing reviews as training data (K3) and a prestige-shift consortium (K4) are fresh applications.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3",
+        "K4"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Each proposal points to a working ML precedent (TMLR, OpenReview public reviews, LOG paid reviewing) and an apt failure (Distill).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Four concrete interventions with named actors, but no design of contracts, pricing, or how desk rejection by LLM would be validated.",
+      "refs": [
+        "K1",
+        "K3",
+        "K4"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the prestige and confidentiality objections, but ignores gaming of LLM reviewers, detector false positives and the ethics of selling reviews.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Informal practitioner blog with footnotes and lists; direct, mildly dramatic headline, otherwise plain."
+  },
+  "first_public": "2025-07-07",
+  "first_public_basis": "Substack post date"
+}

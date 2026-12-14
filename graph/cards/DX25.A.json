@@ -1,0 +1,181 @@
+{
+ "source_id": "DX25",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-03-01",
+ "first_public_basis": "DPGA blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Ethiopia's MOSIP-based Fayda digital ID had over 3.5 million registrations and 39 use cases in the pipeline",
+   "kind": "statistic",
+   "use": "the main evidence that the DPG route to national ID is working",
+   "verdict": "fits",
+   "note": "Consistent with later reporting of 9.1 million registrations by October 2024; the post gives no date and 3.5 million is only about 3% of the population, a point the post leaves out",
+   "sources": [
+    {
+     "url": "https://www.biometricupdate.com/202410/ethiopia-to-streamline-public-procurement-system-with-fayda-digital-id",
+     "title": "Biometric Update: Ethiopia to streamline public procurement with Fayda (Oct 2024)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0004",
+   "use": "reused check: Fayda's low share of the population after three years, the contrary reading of C1"
+  },
+  {
+   "id": "C3",
+   "text": "DHIS2 reached national scale by 2019 and 98% of multi-drug resistant TB patients are registered on the DHIS2 Tracker",
+   "kind": "statistic",
+   "use": "health-sector proof that open-source DPGs can run at national scale",
+   "verdict": "unverifiable",
+   "note": "Stop TB assessment confirms national DHIS2 adoption (2018, aggregate) and DR-TB tracker scale-up from 2023, but no source for the 98% figure was found",
+   "sources": [
+    {
+     "url": "https://tbassessment.stoptb.org/ethiopia.html",
+     "title": "Stop TB Partnership: Ethiopia digital TB surveillance assessment",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Proclamation 1284/2023 provides data protection safeguards (data minimisation, organisational safeguards) for the national ID",
+   "kind": "empirical",
+   "use": "answers privacy concerns about a national biometric ID",
+   "verdict": "fits",
+   "note": "1284/2023 is the Digital Identification Proclamation and does contain data minimisation, purpose limitation and consent provisions; commentators question whether consent is voluntary when services require Fayda",
+   "sources": [
+    {
+     "url": "https://cipit.strathmore.edu/?p=4868",
+     "title": "CIPIT: Ethiopia's Personal Data Protection Proclamation of 2024 and its budding digital identity regime",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Principles for Digital Development (2015 onward): reuse and improve, default to open, build for sustainability",
+   "url": "https://digitalprinciples.org/principle/build-for-sustainability/",
+   "relation": "already sets out open source, reuse and local sustainability; DX25 applies these to Ethiopia's experience and adds two-way contribution to DPG communities",
+   "date": "2015"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0029",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0019",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Local maintainer capacity as a condition of DPG adoption",
+   "description": "A country should adopt a digital public good only with local skills to maintain and evolve it (university pipelines, retained teams, upstream contribution), or the DPG will underperform and lose users",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0006",
+   "apt": true,
+   "note": "Fayda is the case described"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0060",
+   "apt": true,
+   "note": "MOSIP platform on which Fayda is built"
+  },
+  {
+   "id": "A3",
+   "name": "DHIS2 health information system in Ethiopia",
+   "kind": "case",
+   "apt": true,
+   "note": "national health data platform, open source"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0027",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "says adoption without local capacity burdens users and proposes university pipelines and early teams, with no evidence it has worked"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0022",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "exclusion from making Fayda a requirement for services is not discussed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "ethnic profiling and surveillance fears in a conflict-affected state are not raised"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "being a DPG does not compensate for a shortfall for the end user's need",
+   "where": "lessons learned"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates open-source and local-sustainability principles already in the digital development canon; the two-way contribution point is a modest addition.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Grounded in apt working cases (Fayda, MOSIP, DHIS2), all from one country and self-reported.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Lessons are a list (build local teams, use universities, collaborate South-South) without a mechanism, timeline or test.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Only the maintenance-capacity risk is raised, and not answered; exclusion and surveillance concerns about mandatory ID are absent.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Promotional co-authored blog post: upbeat, list-like principles, institutional voice, no counter-evidence."
+ }
+}

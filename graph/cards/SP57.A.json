@@ -1,0 +1,234 @@
+{
+  "source_id": "SP57",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2024",
+  "first_public_basis": "candidates year (Asimov Press original; no finer date found in one search)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Reviewers detect only about a quarter to a third of deliberately inserted errors in manuscripts (25, 15, 29 and 34% across four studies)",
+      "kind": "statistic",
+      "use": "Concedes the main weakness of peer review before arguing for strengthening rather than abolition",
+      "verdict": "fits",
+      "note": "Schroter et al. 2008 (JRSM): reviewers found about 2.6-3.1 of 9 major errors (29-34%); Elton also notes the narrow two-journal base.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2586872",
+          "title": "What errors do peer reviewers detect, and does training improve their ability to detect them? (Schroter et al. 2008)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In a 2008 survey of 3,040 scientists, about 90% said peer review improved their last paper, with presentation/writing the most cited gain",
+      "kind": "statistic",
+      "use": "Main evidence that peer review adds value to papers",
+      "verdict": "fits",
+      "note": "Ware 2008 (Publishing Research Consortium): 3,040 academics, ~90% said it improved their last paper; presentation suggestions most rated. Self-report, not outcome evidence.",
+      "sources": [
+        {
+          "url": "https://ils.unc.edu/courses/2015_fall/inls700_001/Readings/Ware2008-PRCPeerReview.pdf",
+          "title": "Ware M (2008) Peer review: benefits, perceptions and alternatives (PRC)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0608",
+      "use": "Elton cites NeurIPS resubmission agreement (~75% same decision) as evidence of reviewer noise, which he concedes"
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0613",
+      "use": "Low inter-reviewer agreement, conceded as a real weakness"
+    },
+    {
+      "id": "C5",
+      "text": "Involving experts in the initial appraisal of results curbs pathological science such as N-rays, polywater and cold fusion",
+      "kind": "causal",
+      "use": "Part of the 'peer review and bold ideas' case that expert vetting saves wasted effort",
+      "verdict": "overstated",
+      "note": "Fits cold fusion (announced by press conference before review), but polywater passed review at Science and Nature and about 300 N-ray articles were published; later expert scrutiny, not pre-publication vetting, ended them.",
+      "sources": [
+        {
+          "url": "https://undsci.berkeley.edu/cold-fusion-a-case-study-for-scientific-behavior/publication-by-press-conference/",
+          "title": "Understanding Science: cold fusion, publication by press conference",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.sciencehistory.org/distillations/the-rise-and-fall-of-polywater",
+          "title": "Science History Institute: The rise and fall of polywater",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/N-ray",
+          "title": "N-ray (Wikipedia)",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Polywater",
+          "title": "Polywater (Wikipedia)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Mastroianni A (2022) The rise and fall of peer review (Experimental History)",
+      "url": "https://www.experimental-history.com/p/the-rise-and-fall-of-peer-review",
+      "relation": "SP57 is a point-by-point reply defending reform over abolition",
+      "date": "2022-12"
+    },
+    {
+      "id": "P2",
+      "title": "Smith R (2006) Peer review: a flawed process at the heart of science and journals. J R Soc Med",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1420798",
+      "relation": "Classic catalogue of peer review flaws and evidence; SP57 covers the same ground with newer examples and a reform menu",
+      "date": "2006-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0295",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0285",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "Strengthen-not-abolish peer review",
+      "description": "Keep pre-publication expert review but add statistical reviewers, reporting checklists, image-integrity and automated checks, and test reforms experimentally",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Reporting checklists (CONSORT, STROBE, PRISMA, CLAIM)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working journal requirements that standardise what reviewers check"
+    },
+    {
+      "id": "A2",
+      "name": "Automated statistical consistency checks (StatCheck, GRIM)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Existing tools that catch reporting errors cheaply"
+    },
+    {
+      "id": "A3",
+      "name": "Pathological science cases (N-rays, polywater, cold fusion)",
+      "kind": "case",
+      "apt": false,
+      "note": "Used to show expert vetting prevents waste, but polywater appeared in Science (1969) and Nature, about 300 N-ray articles were published, and cold fusion bypassed review by press conference (checked: Science History Institute, Wikipedia N-ray, Berkeley Understanding Science); they show review failing or bypassed rather than working"
+    },
+    {
+      "id": "A4",
+      "name": "Initial rejections of the PCR and oxygen-sensing papers",
+      "kind": "case",
+      "apt": true,
+      "note": "Honest examples of review rejecting important work, used to concede a cost"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Peer review entrenches dominant research directions and stifles bold ideas (e.g. amyloid hypothesis)",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Conceded, then outweighed by claimed savings from avoiding dead ends"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0622",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Conceded with data; no fix offered beyond more reviewers and tools"
+    },
+    {
+      "id": "O3",
+      "text": "Peer review fails to catch fraud and the retraction process is too slow",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Proposes image-integrity screening, automated checks and statistical reviewers targeted at exactly these failures"
+    },
+    {
+      "id": "O4",
+      "text": "The proposed fixes (training, paying, publishing reviews) have shown only marginal benefit, so strengthening may not work either",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Admitted; calls for controlled experiments instead of answering"
+    },
+    {
+      "id": "O5",
+      "text": "Community post-publication review was the historical norm, so formal pre-publication review is the recent experiment that must justify itself",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised only by a commenter"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A well-argued defence of the status quo with a standard reform menu; adds newer examples to Smith's catalogue but no new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several working precedents (checklists, automated checks) and honest counter-cases, but the pathological-science cases do not show what they are used to show.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete tools that already run in some journals, plus a call for controlled experiments, but no integrated design or account of who pays.",
+      "refs": [
+        "K3",
+        "A1",
+        "A2",
+        "O4"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages the critic's case directly and answers the fraud objection, but concedes paradigm lock-in and noise without fixing them.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long-form essay, evidence-dense, many examples and asides; measured, few rhetorical flourishes."
+  }
+}

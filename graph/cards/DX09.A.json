@@ -1,0 +1,187 @@
+{
+ "source_id": "DX09",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-05",
+ "first_public_basis": "CIS report release; press coverage of it dated 2 May 2017",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Four Indian government welfare portals (NSAP, national NREGA, AP NREGA, AP Chandranna Bima) publicly disclosed roughly 130-135 million Aadhaar numbers and about 100 million bank account numbers",
+   "kind": "statistic",
+   "use": "the headline finding; the scale is what makes the security failure systemic rather than incidental",
+   "verdict": "fits",
+   "note": "Totals are the authors' sums of portal MIS counts, not records downloaded; UIDAI later confirmed 210 government sites had published Aadhaar numbers with bank details and ordered removal",
+   "sources": [
+    {
+     "url": "https://www.uidai.gov.in/images/news/Press_release_on_210_Websites_issue_ver_1_1_07122017.pdf",
+     "title": "UIDAI press release on 210 websites issue (Dec 2017)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.bloombergquint.com/law-and-policy/2017/05/02/aadhaar-details-of-135-crore-people-on-government-sites-centre-for-internet-and-society",
+     "title": "BloombergQuint: Aadhaar details of 13.5 crore people on government sites",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Aadhaar exposures came from government departments publishing seeded data by design, not from a breach of UIDAI's central repository, and UIDAI set no data-handling standards for these downstream databases",
+   "kind": "causal",
+   "use": "relocates the problem from the CIDR to the ecosystem of seeded databases, which is the report's core diagnosis",
+   "verdict": "fits",
+   "note": "UIDAI's own release calls the postings 'proactive disclosure under RTI' by departments and denies any CIDR leak; MeitY had to caution states after the Jharkhand case",
+   "sources": [
+    {
+     "url": "https://www.uidai.gov.in/images/news/Press_release_on_210_Websites_issue_ver_1_1_07122017.pdf",
+     "title": "UIDAI press release on 210 websites issue (Dec 2017)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://uidai.gov.in/images/news/centre_cautions_states_against_leak_of_Aadhaar_data_on_portals_26042017.pdf",
+     "title": "Centre cautions states against leak of Aadhaar data on portals (Apr 2017)",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Aadhaar numbers published alongside bank details, combined with weak AePS safeguards and liability terms, create a real risk of financial fraud against account holders",
+   "kind": "causal",
+   "use": "the harm that justifies calling the disclosures a security failure; UIDAI argued an Aadhaar number alone is harmless",
+   "verdict": "fits",
+   "note": "Predictive in 2017; by 2023 police and the Home Ministry reported AePS fraud using freely available Aadhaar numbers plus fingerprints cloned from registry documents",
+   "sources": [
+    {
+     "url": "https://scroll.in/article/1059347/stolen-fingerprints-empty-bank-accounts-how-customers-are-paying-for-gaps-in-aadhaar",
+     "title": "Scroll: Stolen fingerprints, empty bank accounts (Nov 2023)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.uidai.gov.in/images/news/Press_release_on_210_Websites_issue_ver_1_1_07122017.pdf",
+     "title": "UIDAI press release on 210 websites issue",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Jharkhand Directorate of Social Security website exposes Aadhaar and bank details of over 1 million pensioners (Apr 2017)",
+   "url": "https://www.privacyinternational.org/examples/824/jharkhand-government-website-leaks-personal-details-1-million-aadhaar-subscribers",
+   "relation": "single-portal exposure reported weeks earlier; DX09 documents the same pattern systematically across four national and state portals with a repeatable method",
+   "date": "2017-04"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Ecosystem data-handling duty for seeded identifiers",
+   "description": "Security of a foundational ID depends on standards (masking, de-identification, access control) binding every downstream database that seeds the ID number, not only the central repository",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "the case studied directly"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "UIDAI's central repository was never breached, so Aadhaar data is safe",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "agrees CIDR was not breached and argues the harm lies in downstream publication, which UIDAI failed to regulate"
+  },
+  {
+   "id": "O2",
+   "text": "An Aadhaar number alone cannot be misused without biometrics",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "shows numbers published with bank details and demographic data, and sets out AePS and APB fraud paths"
+  },
+  {
+   "id": "O3",
+   "text": "Publishing URLs and methods helps attackers and may expose researchers to IT Act liability",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "data removed or masked after notification and before publication; argues IT Act sections do not apply and liability rests with departments"
+  },
+  {
+   "id": "O4",
+   "text": "Beneficiary lists are published on purpose under RTI proactive disclosure and social-audit rules, so removing them reduces welfare transparency",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "calls for de-identification under NDSAP but never weighs the transparency purpose of the lists"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "these are, in fact, not cases of leaking of confidential data",
+   "where": "Publication of Aadhaar numbers by design"
+  },
+  {
+   "id": "Q2",
+   "text": "the UIDAI did not even deem these as important matters to be addressed",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Follows single-portal reports such as Jharkhand; its contribution is a systematic, repeatable audit and the reframing from 'leak' to by-design publication across the seeded ecosystem.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Anchored in direct documentation of Aadhaar portals and Indian law, but draws on no outside precedents for how other ID systems govern downstream data.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "No formal recommendations; points toward masking, de-identification standards, access controls and UIDAI-led standards without saying who enforces them or how.",
+   "refs": [
+    "Q2",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers UIDAI's no-breach and number-is-harmless replies and the disclosure-ethics objection, but ignores the RTI and social-audit transparency purpose behind the lists.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Technical audit prose with tables and screenshots, plus an FAQ-style clarification; dry, few rhetorical devices."
+ }
+}

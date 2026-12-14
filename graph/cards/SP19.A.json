@@ -1,0 +1,233 @@
+{
+  "source_id": "SP19",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About 300 journals offer Registered Reports, with at least one adopter at every major publisher",
+      "kind": "statistic",
+      "use": "Shows Registered Reports are a feasible, mainstream option for editors",
+      "verdict": "fits",
+      "note": "COS lists over 300 journals using Registered Reports, published by Elsevier, Wiley, Springer, Taylor & Francis, SAGE and others.",
+      "sources": [
+        {
+          "url": "https://cos.io/rr/",
+          "title": "Center for Open Science: Registered Reports",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Registered Reports are cited at least as often as standard articles and are rated higher on rigour and quality in masked comparisons",
+      "kind": "empirical",
+      "use": "Answers the worry that adopting Registered Reports costs a journal impact or quality",
+      "verdict": "fits",
+      "note": "Soderberg et al. (2021): RRs scored higher on rigour and overall quality across 19 criteria, with a guessed-identity check; citation evidence is thin (a 2023 Cardiff thesis finds few differences; the COS citation study is only registered).",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41562-021-01142-4",
+          "title": "Soderberg et al. (2021) Initial evidence of research quality of registered reports, Nature Human Behaviour",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://orca.cardiff.ac.uk/id/eprint/167686/2/Comparative%20Analysis%20of%20Registered%20Reports%20and%20Standard%20Research%20Literature%20final%20copy.pdf",
+          "title": "O'Mahony (2023) Comparative analysis of Registered Reports and standard literature (thesis)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://forrt.org/curated_resources/evaluating-registered-reports-a-naturali/",
+          "title": "Nosek et al. Evaluating Registered Reports: naturalistic comparative study of impact (registered plan)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Data said to be 'available upon request' are rarely actually provided",
+      "kind": "empirical",
+      "use": "Justifies mandating data sharing rather than relying on statements",
+      "verdict": "fits",
+      "note": "Gabelica et al. (2022): of 1,792 authors promising data on request, only 123 (6.8%) supplied it.",
+      "sources": [
+        {
+          "url": "https://www.Gwern.net/doc/statistics/bias/2022-gabelica.pdf",
+          "title": "Gabelica, Bojcic & Puljak (2022) Many researchers were not compliant with their published data sharing statement",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Nosek et al. (2015) Promoting an open research culture (TOP Guidelines), Science",
+      "url": "",
+      "relation": "Already offers journals tiered, modular open-science policy levels; SP19's 'buffet' is a practical editor-facing version with worries and how-tos",
+      "source_ref": "",
+      "date": "2015-06"
+    },
+    {
+      "id": "P2",
+      "title": "Chambers & Tzavella (2022) The past, present and future of Registered Reports, Nature Human Behaviour",
+      "url": "",
+      "relation": "Earlier guidance and evidence on Registered Reports that SP19 summarises for editors",
+      "source_ref": "",
+      "date": "2020"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Buffet approach to journal open-science policy",
+      "description": "Editors adopt open-science practices incrementally, choosing from a menu (data sharing, preregistration, Registered Reports, open review, replications, preprints) to fit field and resources",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "Registered Reports and results-masked review",
+      "description": "Peer review of protocol or introduction and methods before results, with in-principle acceptance independent of outcome",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0295",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0471",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working article type at about 300 journals"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0464",
+      "kind": "institution",
+      "apt": true,
+      "note": "PCI Registered Reports lets journals outsource RR review"
+    },
+    {
+      "id": "A3",
+      "name": "COS open-science badges",
+      "kind": "institution",
+      "apt": true,
+      "note": "Incentive for data and preregistration; evidence debated, which the paper notes"
+    },
+    {
+      "id": "A4",
+      "name": "Pottery barn rule for publishing replications of a journal's own articles",
+      "kind": "institution",
+      "apt": true,
+      "note": "Adopted by some journals (e.g. Royal Society Open Science)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Registered Reports are too slow or irrelevant for some fields",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Practices are optional; editors choose what fits the field"
+    },
+    {
+      "id": "O2",
+      "text": "Open-science checks add work for reviewers and editorial staff with little capacity",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; suggests outsourcing (PCI-RR) but capacity remains a constraint"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0629",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Publishing reports with optional rather than mandatory reviewer identities"
+    },
+    {
+      "id": "O4",
+      "text": "Qualitative and sensitive-data research does not fit preregistration, replication or open data",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Restricted-access sharing and not excluding replications; practices adapted by method"
+    },
+    {
+      "id": "O5",
+      "text": "Openness can conflict with equity and cost, e.g. open-access fees burden authors",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Lists green, gold and diamond options without resolving the cost trade-off"
+    },
+    {
+      "id": "O6",
+      "text": "Evidence that journal open-science policies improve credibility is thin (badges contested, data mandates do not ensure reproducibility)",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; many recommendations rest on the authors' experience"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "buffet approach",
+      "where": "introduction"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Close to the tiered TOP Guidelines and existing Registered Reports guidance; the contribution is a practical editor-facing synthesis with worries and responses.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Every practice is tied to working institutions and journal examples (Registered Reports, PCI-RR, badges, replication policies).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Concrete what/why/how for each practice, with templates and outsourcing options an editor could adopt directly; no plan to measure effects.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers fit-to-field, open-identity and qualitative-research worries, but capacity, cost and thin effectiveness evidence stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Practical guide with repeated what/why/how/worries structure; plain, even, list-heavy."
+  },
+  "first_public": "2024-02-16",
+  "first_public_basis": "journal publication date (Research Integrity and Peer Review); no earlier preprint found"
+}

@@ -1,0 +1,129 @@
+{
+  "source_id": "FW54",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About 70% of food stamp recipients work full-time, showing employers shift costs onto taxpayers",
+      "kind": "statistic",
+      "use": "Main evidence that companies profit while the public absorbs the costs of low pay",
+      "verdict": "misused",
+      "note": "GAO found about 70% of adult wage earners in SNAP and Medicaid worked full-time, not 70% of all recipients",
+      "sources": [
+        {
+          "url": "https://gao.gov/products/GAO-21-45",
+          "title": "GAO-21-45: Federal social safety net programs, millions of full-time workers rely on federal health care and food assistance",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Prassl, Humans as a Service: The Promise and Perils of Work in the Gig Economy (2018)",
+      "url": "",
+      "relation": "Develops the gig-work-as-piecework and misclassification argument in depth; FW54 restates it briefly",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Gig work as piecework and misclassification",
+      "description": "The view that platform gig work revives piece-rate pay and shifts employer risk onto workers classed as independent contractors",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0244",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0237",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Victorian piecework and sweated trades",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Reasonable parallel for per-task pay and shifted risk, though without evidence on earnings levels"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Many gig workers value flexibility and choose gig work over available employment",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Treated as marketing rather than answered"
+    },
+    {
+      "id": "O2",
+      "text": "Reclassifying gig workers as employees may cut flexibility and the number of gigs",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Gig work is just piecework under a rebrand.",
+      "where": "Core argument"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "Presents a statistic about working adult wage earners as if it applied to all food stamp recipients",
+      "refs": [
+        "C1"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the piecework and misclassification critique developed in prior work.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "The piecework parallel is apt and historically grounded, but it is the only precedent.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No policy mechanism; only individual exhortations.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Dismisses the flexibility objection and ignores reclassification trade-offs.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Opinion essay with sweeping history, sardonic asides and hyperbolic illustrations; punchy closing lines."
+  },
+  "first_public": "2023-06-08",
+  "first_public_basis": "Medium post date"
+}

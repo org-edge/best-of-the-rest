@@ -1,0 +1,170 @@
+{
+ "source_id": "S18",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Obama declined to investigate or prosecute any banker over the 2008 crash",
+   "kind": "empirical",
+   "use": "Evidence that elected leaders serve captured financial interests",
+   "verdict": "overstated",
+   "note": "Only one banker was jailed and no top executives were charged, but cases were investigated and two Bear Stearns managers were tried; DOJ cited lack of proof.",
+   "sources": [
+    {
+     "url": "https://features.marketplace.org/why-no-ceo-went-jail-after-financial-crisis/",
+     "title": "Why no CEO went to jail after the financial crisis (Marketplace)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Slaves sold for $400 in Libyan markets resulted from Obama, Hillary Clinton and oil-company lobbying",
+   "kind": "causal",
+   "use": "Illustration of elite capture producing atrocities",
+   "verdict": "overstated",
+   "note": "Migrant auctions at about $400 were documented in 2017 and post-2011 instability contributed, but EU migration policy and smugglers are also cited and no role for oil lobbying is shown.",
+   "sources": [
+    {
+     "url": "https://www.bustle.com/p/the-libyan-slave-trade-didnt-just-happen-its-been-enabled-for-years-6659275",
+     "title": "The Libyan slave trade didn't just happen (Bustle)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Paleolithic foragers became egalitarian because rigid hierarchies were maladaptive",
+   "kind": "empirical",
+   "use": "Grounds the claim that democracy is humanity's natural form and hierarchy an aberration",
+   "verdict": "fits",
+   "note": "Consistent with Boehm's reverse-dominance account of egalitarian foragers, though the mechanism is collective sanctioning of would-be dominants.",
+   "sources": [
+    {
+     "url": "https://www.psychologytoday.com/blog/freedom-learn/201105/how-hunter-gatherers-maintained-their-egalitarian-ways?amp",
+     "title": "How hunter-gatherers maintained their egalitarian ways",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Gilens & Page, Testing Theories of American Politics (2014)",
+   "url": "",
+   "relation": "Prior empirical case for elite capture of US policy; the post asserts capture without this evidence",
+   "date": "2014-09"
+  },
+  {
+   "id": "P2",
+   "title": "Lessig, Republic, Lost (2011)",
+   "url": "",
+   "relation": "Earlier argument that money-driven dependence is the root problem to fix before other reforms",
+   "date": "2011-10"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Syzygy (mutually protecting reform package)",
+   "description": "Adopting deliberative, direct, electoral, media and money-in-politics reforms together so each shields the others from entrenched opposition",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0001",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Paleolithic forager egalitarianism",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Used to argue hierarchy is not inevitable; distant from modern states"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0034",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Answered by the syzygy analogy, with no strategy"
+  },
+  {
+   "id": "O2",
+   "text": "Bundling many reforms widens the coalition needed and makes adoption harder than sequencing them",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Democracy is lethal to entrenched interests.",
+   "where": "Third Draft Democracy section"
+  },
+  {
+   "id": "Q2",
+   "text": "Not if you leave the problem-generator in place.",
+   "where": "Ten millennia section"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "sensationalism",
+   "reason": "Attributes Libyan slave markets to named politicians and oil lobbying with no chain of evidence.",
+   "refs": [
+    "C2"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Elite-capture diagnosis and the reform list restate prior work (P1, P2); 'syzygy' names an idea of complementary reforms without developing it.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "The only precedent is a distant forager analogy; no working instance of the reform package is cited.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "A list of reforms joined by a planetary metaphor; no sequencing, institutions or path to test.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Elite resistance is named but answered only by analogy; the coalition cost of bundling is not raised.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Polemical essay; long historical sweep, intensifiers, rhetorical punchlines, partisan asides."
+ },
+ "first_public": "2026-08-02",
+ "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,21 @@
+name: Nominate a piece
+description: Suggest a paper, report or post that belongs on a reading list
+title: "[Nominate] "
+labels: [nomination]
+body:
+  - type: input
+    id: url
+    attributes: {label: Link to the full text, description: "We score full texts only, not abstracts."}
+    validations: {required: true}
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options: [Digital public infrastructure, Digital government and services, Data governance and privacy, AI governance, Platform and competition regulation, Internet governance and standards, "Sortition and citizens' assemblies", Deliberation and participation, Election integrity, State capacity and public sector reform, Research and science governance, Future of work and basic income, Other]
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes: {label: Why it belongs, options: ["Canon: a work the field builds on", "Hidden gem: strong but under-read", "Missing protagonist: someone whose work the field should know"]}
+  - type: textarea
+    id: why
+    attributes: {label: What is the idea, and why is it good?, description: "One or two sentences. Popularity and credentials don't count; the idea does."}

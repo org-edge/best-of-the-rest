@@ -1,0 +1,178 @@
+{
+ "source_id": "S04",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Aadhaar has about 134 crore (1.34 billion) live identity numbers and over 170 billion authentication transactions",
+   "kind": "statistic",
+   "use": "shows a yes/no authentication utility can run at population scale",
+   "verdict": "fits",
+   "note": "UIDAI release (March 2026) gives about 134 crore live holders and over 17,000 crore authentications",
+   "sources": [
+    {
+     "url": "https://www.uidai.gov.in/images/Aadhaar_is_the_worlds_largest_biometric_identity_system_with_approximately_134_crore_live_Aadhaar_holders.pdf",
+     "title": "UIDAI: Aadhaar is the world's largest biometric identity system",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Over 270,000 Marylanders have added Maryland Mobile ID, but it is accepted at only a few venues and is not queryable by state agencies",
+   "kind": "empirical",
+   "use": "the gap the proposal fills: a credential with no verification utility behind it",
+   "verdict": "fits",
+   "note": "Route Fifty reports about 260,000 enrolled by Dec 2024 and acceptance limited to TSA, some BWI businesses and an age-check app",
+   "sources": [
+    {
+     "url": "https://route-fifty.com/emerging-tech/2024/12/how-maryland-expanding-use-mobile-ids/401599",
+     "title": "Route Fifty: How Maryland is expanding the use of mobile IDs",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Co-Develop, What is Digital Public Infrastructure?",
+   "url": "https://www.codevelop.fund/insights-1/what-is-digital-public-infrastructure",
+   "relation": "identity as a foundational DPI component is standard; the post applies it to a US state with a concrete build order",
+   "date": "2023"
+  },
+  {
+   "id": "P2",
+   "title": "Login.gov (GSA) shared federal identity verification service",
+   "url": "https://login.gov",
+   "relation": "an existing US verification utility; the post proposes a state-owned layer that could start on it",
+   "date": "2017-04"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0008",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Phased state identity verification utility",
+   "description": "A US state turns its mobile ID credential into a backend utility: yes/no verification API first, then a licensed-intermediary network, then narrow consented eKYC",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "the AUA/ASA/KUA structure and yes/no-before-eKYC sequence are a fair template, though scale and legal context differ"
+  },
+  {
+   "id": "A2",
+   "name": "Login.gov state unemployment pilots (Arkansas, Utah and others)",
+   "kind": "case",
+   "apt": true,
+   "note": "US evidence that shared verification can serve state benefits programmes"
+  },
+  {
+   "id": "A3",
+   "name": "ISO/IEC 18013-5 mobile driving licence and TSA acceptance",
+   "kind": "institution",
+   "apt": true,
+   "note": "the standard the Maryland credential already meets"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "phase one returns only yes/no, phase two routes all requests through one logged intermediary, eKYC limited to named agencies under consent and audit"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "notes the federal non-digital option but not what happens to those wrongly rejected"
+  },
+  {
+   "id": "O3",
+   "text": "Without a dedicated funding stream and single accountable owner, phases two and three will stall",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "deferred to later posts"
+  },
+  {
+   "id": "O4",
+   "text": "Agencies, counties and businesses may not adopt a state verification API even if it exists",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as the acceptance problem; no adoption incentives proposed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "sprawling point of exposure",
+   "where": "architecture section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Identity-first DPI and Aadhaar's sequencing are established; translating them into a phased US state utility built on an existing mDL is a new application.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt precedents from Aadhaar's architecture, Login.gov pilots and the mDL standard.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Three concrete phases with a low-cost first step on existing MVA and DoIT systems and a named funding source; governance deferred.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the centralisation and data-sharing risk by design but leaves exclusion, adoption and funding open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner policy post; numbered footnotes, plain sentences, phased plan; a few uncited round numbers."
+ },
+ "first_public": "2026-08-17",
+ "first_public_basis": "Substack post date"
+}

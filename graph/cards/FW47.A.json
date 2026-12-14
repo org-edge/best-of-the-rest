@@ -1,0 +1,162 @@
+{
+  "source_id": "FW47",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Microsoft Japan's four-day week trial raised productivity 20%, cut work stress 27% and improved work-life balance 45%",
+      "kind": "statistic",
+      "use": "The only external evidence offered that fewer days can raise output",
+      "verdict": "misused",
+      "note": "Microsoft Japan reported a 39.9% rise in labour productivity, plus less printing and electricity; the 20/27/45 figures are not in the reported results",
+      "sources": [
+        {
+          "url": "https://www.weforum.org/stories/2019/11/microsoft-4-day-work-week-productivity-increase",
+          "title": "WEF: Microsoft Japan four-day week productivity",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "After two months on a four-day week Mayday's development output rose 20%, sprint scope creep fell 88% and 36% reported better work-life balance",
+      "kind": "statistic",
+      "use": "The case's own result",
+      "verdict": "unverifiable",
+      "note": "Internal, self-reported figures with no baseline, sample size or method",
+      "sources": []
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0452",
+      "use": "Ford's 1926 five-day week as precedent that shorter weeks pay"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Microsoft Japan Work-Life Choice Challenge (2019)",
+      "url": "https://www.weforum.org/stories/2019/11/microsoft-4-day-work-week-productivity-increase",
+      "relation": "Prior corporate trial; Mayday adds an implementation playbook for a small remote team",
+      "date": "2019-10"
+    },
+    {
+      "id": "P2",
+      "title": "UK four-day week pilot (2022)",
+      "url": "https://www.npr.org/2023/02/21/1158507132/uk-study-companies-four-day-workweek",
+      "relation": "echoes",
+      "date": "2022-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0225",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Async-first operating model as enabler of reduced hours",
+      "description": "Cutting meetings, defining core hours and moving to asynchronous updates so output holds with fewer days",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0358",
+      "kind": "case",
+      "apt": true,
+      "note": "Valid historical anchor"
+    },
+    {
+      "id": "A2",
+      "name": "Microsoft Japan four-day week trial (2019)",
+      "kind": "case",
+      "apt": true,
+      "note": "Apt precedent, though its figures are misreported (C1)"
+    },
+    {
+      "id": "A3",
+      "name": "Basecamp and Bolt four-day weeks",
+      "kind": "case",
+      "apt": true,
+      "note": "Named only"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Over half of staff kept working outside company hours, so hours may not really have fallen",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Framed as voluntary, not tested"
+    },
+    {
+      "id": "O2",
+      "text": "Self-reported early results without baseline or control are open to novelty and Hawthorne effects",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O3",
+      "text": "A small remote software team does not generalise to customer-facing or shift work",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Work fills the space you give it",
+      "where": "Argument section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A company case study of a well-known idea; the async/meeting-audit playbook is practical but common in remote-work practice.",
+      "refs": [
+        "P1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt precedents (Ford, Microsoft Japan, Basecamp) though only Microsoft gets numbers, and those are wrong.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Concrete implementation steps (core hours, async updates, meeting audit, fixed sprint output) that others could pilot.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Acknowledges out-of-hours work but resolves no objection; measurement and generalisation left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Corporate blog post; headed sections, bullet lists, upbeat tone, history preamble"
+  },
+  "first_public": "2022-05-12",
+  "first_public_basis": "Medium post date"
+}

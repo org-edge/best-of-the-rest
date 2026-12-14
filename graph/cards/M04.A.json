@@ -1,0 +1,166 @@
+{
+ "source_id": "M04",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "DPI (digital ID, payments, data exchange) expands financial access, lowers transaction costs and enables direct benefit transfers",
+   "kind": "causal",
+   "use": "the central benefit claim; asserted without any cited source or example",
+   "verdict": "fits",
+   "note": "consistent with World Bank and UNDP evidence (account ownership growth, G2P reach), though causal attribution is loose",
+   "sources": [
+    {
+     "url": "https://blogs.worldbank.org/en/digital-development/how-digital-public-infrastructure-supports-empowerment-inclusion-and-resilience",
+     "title": "World Bank: How DPI supports empowerment, inclusion and resilience",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.undp.org/digital/blog/human-and-economic-impact-digital-public-infrastructure",
+     "title": "UNDP: The human and economic impact of DPI",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0023",
+   "use": "the paper's unsourced crisis-resilience claim rests on this kind of evidence"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "G20 Framework for Systems of DPI (2023)",
+   "url": "https://carnegieendowment.org/research/2023/09/decoding-the-g20-consensus-on-digital-public-infrastructure-a-key-outcome-of-indias-presidency",
+   "relation": "M04 restates the standard three-pillar ID/payments/data-exchange definition",
+   "date": "2023-09"
+  },
+  {
+   "id": "P2",
+   "title": "Eaves, Mazzucato, Vasconcellos: DPI and public value (2024)",
+   "url": "https://discovery.ucl.ac.uk/10196645/1/Eaves_iipp_wp_2024-05.pdf",
+   "relation": "already argues governance, not technology, makes DPI public; M04 adds a PKI/e-signature and cross-border trust emphasis",
+   "source_ref": "J01",
+   "date": "2024-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Interoperable cross-border trust layer for DPI",
+   "description": "Mutual recognition of digital identities, e-signatures, trust service providers and payments across borders, with crypto-agility",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0032",
+   "kind": "analogy",
+   "apt": true,
+   "note": "DPI likened to roads and electricity grids as shared enabling infrastructure"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Isolated national builds fragment systems, duplicate cost and weaken interoperability",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "layered architecture and open standards"
+  },
+  {
+   "id": "O2",
+   "text": "Scale without governance turns DPI into systemic risk",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "lists governance principles but no institution or mechanism"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0022",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "people without digital ID not addressed"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "one-line mention that open standards reduce lock-in"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Technology alone does not create effective DPI.",
+   "where": "Governance section"
+  },
+  {
+   "id": "Q2",
+   "text": "DPI is not merely technology. It is structural digital statecraft.",
+   "where": "The Real Takeaway"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the standard G20 three-pillar definition and the governance point already made in J01; only the PKI/cross-border trust emphasis is distinctive.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Only the roads/grid analogy; no named country systems, programmes or cases.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Lists architectural layers and governance principles as goals; no institutional design, sequencing or path to test.",
+   "refs": [
+    "Q1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers fragmentation with standards but ignores surveillance and exclusion and leaves systemic risk to 'governance'.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short practitioner explainer; bulleted lists, bold headings, 'not X but Y' closers and aphoristic one-liners."
+ },
+ "first_public": "2026-03-17",
+ "first_public_basis": "Medium post date"
+}

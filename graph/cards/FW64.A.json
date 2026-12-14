@@ -1,0 +1,164 @@
+{
+  "source_id": "FW64",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Jobs created under a job guarantee would be meaningless or punitive afterthoughts that harm participants' wellbeing",
+      "kind": "causal",
+      "use": "The core reason the author rejects the job guarantee",
+      "verdict": "contradicted",
+      "note": "The Gramatneusiedl (Marienthal) job guarantee pilot found strong wellbeing gains; participants felt more valued and their time more useful",
+      "sources": [
+        {
+          "url": "https://www.inet.ox.ac.uk/publications/universal-job-guarantee-boosts-wellbeing-eliminates-long-term-unemployment",
+          "title": "INET Oxford: Universal job guarantee boosts wellbeing, eliminates long-term unemployment",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Job_guarantee",
+          "title": "Wikipedia: Job guarantee",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The job guarantee is treated as central to Modern Monetary Theory",
+      "kind": "empirical",
+      "use": "Frames the post as a critique of MMT's main policy",
+      "verdict": "fits",
+      "note": "Tcherneva presents the job guarantee as MMT's proposal for full employment and price stability",
+      "sources": [
+        {
+          "url": "https://tools.bard.edu/wwwmedia/resources/files/985/WP%2002%20Tcherneva%20The%20Job%20Guarantee-%20MMT's%20Proposal%20for%20Full%20Employment%20and%20Price%20Stability.pdf",
+          "title": "Tcherneva, The Job Guarantee: MMT's Proposal for Full Employment and Price Stability",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tcherneva, The Job Guarantee: MMT's Proposal for Full Employment and Price Stability (Levy Institute)",
+      "url": "https://tools.bard.edu/wwwmedia/resources/files/985/WP%2002%20Tcherneva%20The%20Job%20Guarantee-%20MMT's%20Proposal%20for%20Full%20Employment%20and%20Price%20Stability.pdf",
+      "relation": "The design FW64 critiques; it already specifies bottom-up, community-proposed public-purpose work, which the post does not engage",
+      "date": "2024"
+    },
+    {
+      "id": "P2",
+      "title": "Kasy & Lehner, Employing the unemployed of Marienthal: evaluation of a guaranteed job program",
+      "url": "https://www.inet.ox.ac.uk/publications/no-2022-29-employing-the-unemployed-of-marienthal-evaluation-of-a-guaranteed-job-program",
+      "relation": "Empirical test of the wellbeing question FW64 argues from first principles",
+      "date": "2022"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0234",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "Planned public-goods employment as an alternative to a job guarantee",
+      "description": "Using long-term fiscal programmes for valuable public goods to create meaningful work by design rather than as a fallback",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Frankl's account of meaning and wellbeing (logotherapy)",
+      "kind": "analogy",
+      "apt": false,
+      "note": "A psychological theory applied to job guarantee work without any evidence that such work lacks meaning"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Job guarantee designs already call for community-proposed, public-purpose work, so meaninglessness is not inherent",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed in the post; dismissed in replies to comments"
+    },
+    {
+      "id": "O2",
+      "text": "Long-term public programmes do not absorb cyclical unemployment the way an automatic-stabiliser job guarantee does",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised by commenters; the author asserts automatic job provision is unrealistic without evidence"
+    },
+    {
+      "id": "O3",
+      "text": "Pilot evidence (Marienthal) shows job guarantee participants gain wellbeing and social inclusion",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised by commenters, not engaged in the post"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "This is why I do not think that we need a job guarantee",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "selective_evidence",
+      "reason": "Rejects the job guarantee on wellbeing grounds while ignoring the main pilot evaluation that measured wellbeing and found gains",
+      "refs": [
+        "C1",
+        "O3"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "The 'make-work lacks meaning' critique of job guarantees is long-standing; framing it through Frankl adds little beyond the prior design debate.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "Rests on one psychological analogy, judged inapt, and no institutional precedent for either the critique or the alternative.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "The alternative is a wish for long-term fiscal programmes, with no design, targeting or link to unemployment.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Leaves the design, stabiliser and pilot-evidence objections open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short first-person blog post, assertive, with long comment-thread debate; plain British spelling."
+  },
+  "first_public": "2026-03-30",
+  "first_public_basis": "blog post date (URL)"
+}

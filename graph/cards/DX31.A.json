@@ -1,0 +1,209 @@
+{
+ "source_id": "DX31",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-07-22",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Pix is used by about 93% of Brazilian adults and is rapidly displacing cash and cards",
+   "kind": "statistic",
+   "use": "Shows a public payment rail can win mass adoption",
+   "verdict": "fits",
+   "note": "93% figure is reported for adults (survey of ever-use); FGV data show about 63% used Pix monthly in 2024, still mass adoption",
+   "sources": [
+    {
+     "url": "https://www.warc.com/en/feed/pix%3A-brazilian-payment-technology-used-by-93%25-of-the-population-4508b82e73074850bace910f817cdeae",
+     "title": "WARC: Pix used by 93% of the population",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://tiinside.com.br/en/12/03/2025/in-2024--63%25-of-Brazilians-used-Pix-at-least-once-a-month/",
+     "title": "TI Inside: In 2024, 63% of Brazilians used Pix at least once a month",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Pix is free for individuals and costs merchants about 0.33% per transaction versus about 1.1% for debit and 2.3% for credit cards (IMF)",
+   "kind": "statistic",
+   "use": "Core evidence that a public rail beats private card networks on cost",
+   "verdict": "fits",
+   "note": "BIS-based reporting gives 0.22% vs over 1% debit and up to 2.2% credit; same order of magnitude, exact IMF figures not located",
+   "sources": [
+    {
+     "url": "https://www.businessday.co.za/bd/companies/2024-04-02-brazils-pix-payments-killing-cash-and-threatening-credit-cards/",
+     "title": "BusinessDay: Brazil's Pix payments killing cash and threatening credit cards",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Only 2% of Americans used crypto to buy something or make a payment in 2024",
+   "kind": "statistic",
+   "use": "Contrasts Pix's success with crypto's failure to deliver cheap, inclusive payments",
+   "verdict": "fits",
+   "note": "Fed SHED 2024: 8% used crypto, 2% to buy something or pay",
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-banking-and-credit.htm",
+     "title": "Federal Reserve SHED 2024: Banking and Credit",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The Trump administration treats Pix as unfair competition for US card companies",
+   "kind": "empirical",
+   "use": "Evidence that US incumbents and politics block a public payment rail",
+   "verdict": "fits",
+   "note": "USTR's July 2025 Section 301 notice cites Brazil 'advantaging its government-developed electronic payment services'",
+   "sources": [
+    {
+     "url": "https://public-inspection.federalregister.gov/2025-13498.pdf",
+     "title": "USTR Section 301 initiation notice on Brazil (Federal Register 2025-13498)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "What stops US government monitoring of transactions is law (the Right to Financial Privacy Act), so a public payment system with comparable protections would not add surveillance",
+   "kind": "causal",
+   "use": "His answer to the surveillance objection",
+   "verdict": "overstated",
+   "note": "RFPA's many exceptions and Bank Secrecy Act reporting already allow wide access; a central rail could also centralise transaction data",
+   "sources": [
+    {
+     "url": "https://www.cato.org/policy-analysis/right-financial-privacy",
+     "title": "Cato: The Right to Financial Privacy",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Federal Reserve FedNow Service (launched July 2023)",
+   "url": "https://frbservices.org/news/fed360/issues/071625/fednow-service-two-years-growth-innovation",
+   "relation": "The US already runs a public instant payment rail over private bank accounts; the post proposes the same thing without mentioning it",
+   "date": "2023-07"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0040",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0004",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "The central case, used accurately"
+  },
+  {
+   "id": "A2",
+   "name": "Zelle (US bank-owned P2P payments)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Fair comparison of user experience"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Answers with the RFPA, which understates existing exceptions"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0043",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Names industry power as the reason the US won't do it; offers no route around it"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0068",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Reports the 'unfair competition' charge but dismisses rather than answers it"
+  },
+  {
+   "id": "O4",
+   "text": "The US already has a public instant rail (FedNow) and private RTP; the gap is participation mandates, pricing and consumer front-ends, not a new system",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not mentioned"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "sort of like a publicly run version of Zelle",
+   "where": "Opening"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Pix's success and the public-rail case are well covered; the 'partial CBDC' framing against stablecoins adds little, and ignores FedNow.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Pix is an apt, well-evidenced precedent and Zelle a fair comparison, but there is one case and no US precedent.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "One-line proposal with no design for participation, pricing or how it differs from FedNow.",
+   "refs": [
+    "Q1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names privacy, incumbent and unfair-competition objections but resolves none, and misses FedNow entirely.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Columnist blog: conversational, partisan asides, jokes (crypto kidnapping), rhetorical question title, charts and links as evidence."
+ }
+}

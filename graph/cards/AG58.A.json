@@ -1,0 +1,179 @@
+{
+  "source_id": "AG58",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A 10% chance of extinction from advanced AI is a figure popular among researchers",
+      "kind": "statistic",
+      "use": "Motivates a halt by arguing such risk would be unacceptable elsewhere",
+      "verdict": "fits",
+      "note": "In the 2023 AI researcher survey 38-51% gave at least 10% to extinction-level outcomes, though medians were around 5%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2401.02843",
+          "title": "Grace et al., Thousands of AI Authors on the Future of AI (2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "AI chips are expensive, specialised, needed in thousands and made through a bottlenecked supply chain, making compute verifiable for a treaty",
+      "kind": "empirical",
+      "use": "Load-bearing for the verification and chip-consolidation mechanism",
+      "verdict": "fits",
+      "note": "Compute governance literature finds compute detectable, excludable, quantifiable and from a concentrated supply chain",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2402.08797",
+          "title": "Sastry et al., Computing Power and the Governance of AI (2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Deep learning is highly prone to producing misaligned agents and capabilities will outpace alignment, creating a point of no return",
+      "kind": "causal",
+      "use": "The premise for a halt lasting possibly decades",
+      "verdict": "unverifiable",
+      "note": "A forecast about future systems; no evidence can settle it either way now",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Miotti, An international treaty to implement a global compute cap for advanced AI (arXiv 2311.10748, 2023)",
+      "url": "https://arxiv.org/abs/2311.10748",
+      "relation": "Already proposed a treaty with a global compute cap and an enforcement agency; MIRI adds concrete FLOP and chip thresholds, chip consolidation and research restrictions",
+      "date": "2023-11"
+    },
+    {
+      "id": "P2",
+      "title": "Sastry et al., Computing Power and the Governance of AI (2024)",
+      "url": "https://arxiv.org/abs/2402.08797",
+      "relation": "Supplies the compute-verification toolkit the treaty relies on",
+      "date": "2024-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "International halt on superintelligence development",
+      "description": "A verified multilateral agreement, US-China led, capping training compute and restricting frontier research until safe development is possible",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0127",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Chip consolidation into monitored data centres",
+      "description": "Requiring AI chips above a small cap to sit in declared, monitored facilities to verify compute limits",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Nuclear arms control and nonproliferation verification",
+      "kind": "institution",
+      "apt": true,
+      "note": "Named generically; apt for verification of a physical chokepoint, though not developed in the post"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Banning frontier AI research also slows alignment research needed to end the halt",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised in comments; not answered in the post"
+    },
+    {
+      "id": "O2",
+      "text": "The US and China are unlikely to sign or stay in such an agreement",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Staging appendix and incentives for non-signatories, deferred to the full report"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0266",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Research restrictions are meant to cover algorithmic gains but the post gives no detail"
+    },
+    {
+      "id": "O4",
+      "text": "A global compute-monitoring regime risks enabling authoritarian surveillance",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Deferred to a planned follow-up post"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "There is likely a point of no return in AI development",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "Dangerous AI development by anyone anywhere threatens everyone everywhere.",
+      "where": "Non-signatories"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Treaty compute caps predate it (Miotti); the concrete 10^22/10^24 FLOP and 16-H100 thresholds and chip consolidation are a more specified version.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Arms-control precedent named only in one line; no specific regime (IAEA, CWC) is used to show the verification can work.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Specific thresholds, chip consolidation, verification and non-signatory incentives tie together; a staged path is mentioned but left to the report.",
+      "refs": [
+        "K1",
+        "K3",
+        "C2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "The post defers every major objection (feasibility, surveillance, research slowdown) to other documents; none resolved here.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Report-summary register, short declarative sentences, slogan-like lines; even sections, some sets of three."
+  },
+  "first_public": "2025-11-18",
+  "first_public_basis": "LessWrong post date"
+}

@@ -1,0 +1,157 @@
+{
+ "source_id": "DX05",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-08-07",
+ "first_public_basis": "18F blog post date (in URL)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "IARPA's ODIN programme and NIST's FRVT provide metrics and realistic expectations for testing identity-proofing technology",
+   "kind": "precedent",
+   "use": "Grounds the claim that partnering with test programmes makes buying evidence-based",
+   "verdict": "fits",
+   "note": "ODIN targets presentation-attack detection; FRVT benchmarks face matching, including demographic effects",
+   "sources": [
+    {
+     "url": "https://iarpa.gov/research-programs/odin",
+     "title": "IARPA ODIN programme",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf",
+     "title": "NIST IR 8280 FRVT Part 3: Demographic Effects",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Testing vendors with representative data before buying gave login.gov a clear view of vendor performance and a framework to balance usability, privacy and security",
+   "kind": "causal",
+   "use": "The post's central lesson and recommendation",
+   "verdict": "superseded",
+   "note": "Fitted what was public in Aug 2018; GSA OIG's 2023 report later showed login.gov never implemented the IAL2 biometric comparison and misled agencies",
+   "sources": [
+    {
+     "url": "https://gsaig.gov/content/gsa-misled-customers-logingovs-compliance-digital-identity-standards",
+     "title": "GSA OIG: GSA Misled Customers on Login.gov's Compliance (JE23-003)",
+     "stance": "contradicts",
+     "read": true,
+     "date": "2023-03"
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "DHS S&T Biometric Technology Rally (2018 onward)",
+   "url": "https://www.dhs.gov/science-and-technology/biometric-tech-rally",
+   "relation": "Government scenario testing of biometric vendors under operational conditions before acquisition; the post applies the same idea to remote document and selfie proofing via a draft SOW and RFQ",
+   "date": "2018-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Evidence-based technology buying",
+   "description": "Define metrics, test vendors on representative data with expert government test programmes, then issue a requirement shaped by the results before procurement",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0018",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "IARPA ODIN presentation-attack detection programme",
+   "kind": "institution",
+   "apt": true,
+   "note": "Source of spoofing metrics"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0059",
+   "apt": true,
+   "note": "NIST identity assurance framing that proofing must meet"
+  },
+  {
+   "id": "A3",
+   "name": "NIST Face Recognition Vendor Test (FRVT)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Independent face-matching benchmark"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Lab tests before purchase may not predict field performance or ensure compliance with identity assurance standards",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not raised; later OIG findings show the gap"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0026",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Tests used demographically matched look-alikes, but results and differential error rates are not reported"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Users without smartphones or valid documents are not discussed"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies pre-acquisition testing, already used by DHS's Biometric Rally, to remote identity proofing procurement with a draft-SOW-as-RFI step.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Uses several apt, working test programmes as anchors.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "The step sequence is clear (experts, questions, test design, RFI, RFQ), but metrics, thresholds and results are not given.",
+   "refs": [
+    "K1",
+    "C1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Demographic testing is mentioned without results, and the lab-to-field gap and exclusion are not addressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Government blog explainer; plain, procedural, upbeat, no figures."
+ }
+}

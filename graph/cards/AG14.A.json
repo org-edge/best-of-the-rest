@@ -1,0 +1,162 @@
+{
+ "source_id": "AG14",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Recent small models (e.g. Llama-3 8B, Aya 23 8B) outperform much larger earlier models such as Falcon 180B and BLOOM 176B",
+   "kind": "empirical",
+   "use": "Core evidence that training compute is a weak proxy for capability and hence risk",
+   "verdict": "fits",
+   "note": "Well documented across benchmarks; supporting reports are partly from the author's own lab, but the pattern is widely replicated.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2405.15032v2",
+     "title": "Aya 23: Open Weight Releases to Further Multilingual Progress",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.interconnects.ai/p/llama-3-and-scaling-open-llms",
+     "title": "Llama 3: Scaling open LLMs to AGI (Interconnects)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Post-training and inference-time enhancements can yield capability gains equivalent to more than 5x, sometimes 20x, training compute, and are not counted by training-FLOP thresholds",
+   "kind": "statistic",
+   "use": "Shows thresholds on training FLOP miss a large source of capability",
+   "verdict": "fits",
+   "note": "Davidson et al. (2023) abstract states most surveyed enhancements exceed 5x compute-equivalent, some exceed 20x.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2312.07413v1",
+     "title": "AI capabilities can be significantly improved without expensive retraining",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Training Compute Thresholds: Features and Functions in AI Regulation (Heim and Koessler, 2024)",
+   "url": "https://arxiv.org/abs/2405.10799v2",
+   "relation": "Heim and Koessler already argue thresholds should be an initial filter, not a sole determinant, paired with other metrics; Hooker pushes further to dynamic percentile thresholds and a multi-metric risk index",
+   "date": "2024-05"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Training compute thresholds",
+   "description": "Using a fixed training-FLOP figure (e.g. 10^25 or 10^26) to trigger regulatory obligations for AI models",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Dynamic percentile-based thresholds and risk index",
+   "description": "Replacing fixed FLOP cut-offs with a moving threshold (e.g. top 5-10% of models each year) and a composite index of several risk metrics",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "US Executive Order 14110 10^26 FLOP reporting threshold",
+   "kind": "institution",
+   "apt": true,
+   "note": "The regime the paper critiques; directly relevant"
+  },
+  {
+   "id": "A2",
+   "name": "EU AI Act 10^25 FLOP systemic-risk presumption",
+   "kind": "institution",
+   "apt": true,
+   "note": "Second live threshold regime examined, including how quantized models fall through"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Scale still reliably drives frontier capability (the bitter lesson), so compute remains a reasonable first-pass proxy for risk",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Concedes scale is a de-risked lever but shows that small models, data quality, post-training and inference compute break the compute-risk link enough to make a fixed proxy unreliable even as a filter"
+  },
+  {
+   "id": "O2",
+   "text": "Dynamic or multi-metric thresholds add technical overhead and reduce legal certainty compared with a single verifiable number",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a cost; no design given to keep the alternative predictable"
+  },
+  {
+   "id": "O3",
+   "text": "A composite risk index is harder to measure before training and easier for developers to game than compute, which is verifiable ex ante",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Paper invokes Goodhart's law against compute but does not apply the same test to its proposed index"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "shortsighted and likely to fail to mitigate risk",
+   "where": "Section 1"
+  },
+  {
+   "id": "Q2",
+   "text": "Compute thresholds could be much improved by moving to dynamic",
+   "where": "Section 5.2"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A careful synthesis of the empirical case against fixed FLOP thresholds; the 'filter, not determinant' position already exists in Heim and Koessler, though the percentile proposal adds something.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored firmly in the two live threshold regimes, but offers no working precedent from other fields for dynamic or index-based triggers.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Dynamic thresholds, a risk index and FLOP standardisation are sketched, but who computes the index and how it binds developers is left open.",
+   "refs": [
+    "Q2",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the scaling objection with evidence, but leaves the certainty and gaming costs of its own alternative unresolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic essay, measured tone, long sections with heavy citation; few rhetorical flourishes."
+ },
+ "first_public": "2024-07",
+ "first_public_basis": "arXiv v1 (month from arXiv identifier 2407.05694; abs page showed no submission history)"
+}

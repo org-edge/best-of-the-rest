@@ -1,0 +1,163 @@
+{
+ "source_id": "J02",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-01",
+ "first_public_basis": "IIPP working paper; UCL Bartlett publications listing January 2025",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0013",
+   "use": "motivates the need for a shared conceptualisation and measurement tool"
+  },
+  {
+   "id": "C2",
+   "text": "The G20 (2023) adopted DPI as an 'evolving concept' of shared, interoperable digital systems delivering services at societal scale",
+   "kind": "empirical",
+   "use": "anchors the paper's starting definition in an intergovernmental consensus",
+   "verdict": "fits",
+   "note": "G20 digital economy outcome document uses 'evolving concept' and allows open or proprietary solutions",
+   "sources": [
+    {
+     "url": "https://carnegieendowment.org/research/2023/09/decoding-the-g20-consensus-on-digital-public-infrastructure-a-key-outcome-of-indias-presidency",
+     "title": "Carnegie: Decoding the G20 consensus on DPI",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Eaves, Mazzucato, Vasconcellos: DPI and public value (UCL IIPP WP 2024-05)",
+   "url": "https://discovery.ucl.ac.uk/10196645/1/Eaves_iipp_wp_2024-05.pdf",
+   "relation": "J02 turns J01's attributes/functions discussion into a consensus attribute list and indicators",
+   "source_ref": "J01",
+   "date": "2024-03"
+  },
+  {
+   "id": "P2",
+   "title": "G20 Framework for Systems of DPI (2023)",
+   "url": "https://carnegieendowment.org/research/2023/09/decoding-the-g20-consensus-on-digital-public-infrastructure-a-key-outcome-of-indias-presidency",
+   "relation": "J02 refines the G20 definition and adds measurement",
+   "date": "2023-08"
+  },
+  {
+   "id": "P3",
+   "title": "World Bank GovTech Maturity Index (2020, 2022)",
+   "url": "",
+   "relation": "prior cross-country index of digital government components; J02 is narrower (ID, payments, data exchange) and attribute-based",
+   "date": "2020-10"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Attribute-based DPI measurement framework",
+   "description": "DPI defined by consensus attributes (foundational function, interoperability, accountability, safety, inclusion, institutional capacity) and measured by outcome-oriented indicators on national ID, payments and data exchange",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "G20 Framework for Systems of DPI (2023)",
+   "kind": "institution",
+   "apt": true,
+   "note": "intergovernmental definition used as the starting point"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0015",
+   "resolved": true,
+   "raised_by_paper": false,
+   "how": "indicators are outcome-oriented and include inclusion and accountability attributes"
+  },
+  {
+   "id": "O2",
+   "text": "The expert sample was a convenience sample and may be biased or too uniform",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledged as a limitation only"
+  },
+  {
+   "id": "O3",
+   "text": "Self-assessed indicators invite flattering or strategic reporting by governments",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "no verification step described"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "framework accepts proprietary code without a test for lock-in"
+  },
+  {
+   "id": "O5",
+   "text": "Under-resourced countries are under-represented, so the framework may not fit them",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "flagged for future research"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "DPI as an evolving concept",
+   "where": "Section 1, citing G20"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A useful operationalisation: consensus attributes and ~80 indicators for national ID, payment and data-exchange deployments, building on J01, the G20 framework and prior digital-government indices.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Rests on the G20 definition and expert consensus; no working measurement precedents or country cases are used to show the indicators discriminate.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Clear unit of analysis, attribute list, indicator tables and a route to data via self-assessment feeding an open map; testable, though weighting and verification are missing.",
+   "refs": [
+    "K2",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Outcome orientation answers the attributes-only critique, but sampling bias, self-report gaming and proprietary lock-in remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Methods-heavy working paper; long tables, grounded-theory vocabulary, some numbering errors and a duplicated sentence; no rhetorical flourish."
+ }
+}

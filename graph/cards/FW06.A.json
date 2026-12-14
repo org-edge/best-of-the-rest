@@ -1,0 +1,161 @@
+{
+  "source_id": "FW06",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0448",
+      "use": "Rebuts the 'laziness' objection to UBI (reused check)"
+    },
+    {
+      "id": "C2",
+      "text": "A lump sum of equal present value had similar or larger economic effects than a 2-year monthly stream, and a 12-year promise outperformed the 2-year stream",
+      "kind": "empirical",
+      "use": "Central design finding: structure and promised duration of transfers matter",
+      "verdict": "fits",
+      "note": "Confirmed by the implementer's summary; the paper itself calls cross-arm comparisons suggestive because it was not powered for them",
+      "sources": [
+        {
+          "url": "https://www.givedirectly.org/2023-ubi-results/",
+          "title": "GiveDirectly, 2023 UBI results",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Haushofer and Shapiro (2016), The short-term impact of unconditional cash transfers to the poor, QJE",
+      "url": "https://doi.org/10.1093/qje/qjw025",
+      "relation": "Earlier Kenyan GiveDirectly RCT of one-off transfers; FW06 adds a long promised horizon and compares lump sum with streams",
+      "date": "2013"
+    },
+    {
+      "id": "P2",
+      "title": "Egger et al. (2022), General equilibrium effects of cash transfers: experimental evidence from Kenya, Econometrica",
+      "url": "https://doi.org/10.3982/ECTA17945",
+      "relation": "Measures GE spillovers of large lump sums; FW06 tests a universal, village-wide UBI design",
+      "date": "2019-12"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0220"
+    },
+    {
+      "id": "K2",
+      "relation": "proposes",
+      "ref": "K-0221"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "GiveDirectly one-off cash transfer RCTs in Kenya",
+      "kind": "case",
+      "apt": true,
+      "note": "Same setting and implementer; basis for expected effects"
+    },
+    {
+      "id": "A2",
+      "name": "Conditional cash transfer programmes",
+      "kind": "institution",
+      "apt": true,
+      "note": "Compared with to frame design choices for policy"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Total labour unchanged; shift to self-employment",
+      "ref": "OB-0429"
+    },
+    {
+      "id": "O2",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Price and wage tables; wages rose through labour demand, with little price effect reported",
+      "ref": "OB-0433"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; later rounds pending",
+      "ref": "OB-0431"
+    },
+    {
+      "id": "O4",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Authors label comparisons suggestive",
+      "ref": "OB-0432"
+    },
+    {
+      "id": "O5",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed",
+      "ref": "OB-0430"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "no evidence of UBI promoting laziness",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "First large randomised test of a long-promised universal income with lump-sum and short-stream arms, beyond earlier one-off transfer RCTs.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Built on several working precedents: prior Kenyan cash-transfer RCTs and conditional cash transfer programmes.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Savings and credit constraints with lumpy investment explain the arm differences, with a formal model; credit is inferred not measured.",
+      "refs": [
+        "K2",
+        "O4"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Laziness and GE objections are answered, but horizon, power and external validity remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal working paper; dense tables, cautious claims, few rhetorical devices."
+  },
+  "first_public": "2023-09",
+  "first_public_basis": "working-paper date (NBER conference paper, Sept 2023 per FinDev Gateway listing)"
+}

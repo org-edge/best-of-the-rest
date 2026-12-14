@@ -1,0 +1,233 @@
+{
+  "source_id": "SP18",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0622",
+      "use": "Basis for the claim that review filters weakly on detecting errors (Baxt, Godlee seeded-error trials)"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0614",
+      "use": "Core of 'behaviour is elastic, judgement is not': incentives shift speed, not evaluation"
+    },
+    {
+      "id": "C3",
+      "text": "Short reviewer training, feedback and mentoring produce little or no lasting improvement in review quality",
+      "kind": "empirical",
+      "use": "Supports the claim that core evaluative judgement is inelastic to intervention",
+      "verdict": "fits",
+      "note": "Schroter et al. 2008 RCT found short training only slightly improved error detection (2.6 to 3.1 of 9 errors)",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2586872",
+          "title": "What errors do peer reviewers detect, and does training improve their ability to detect them?",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf",
+          "title": "Shah, Overview of challenges in peer review (training effects fade within six months)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Peer review filters out weak work reliably but ranks among competitive submissions poorly (re-review correlations about 0.5-0.7; near-universal rejection of clearly flawed or duplicate papers)",
+      "kind": "empirical",
+      "use": "Central synthesis claim that the institution is 'functioning'",
+      "verdict": "fits",
+      "note": "NeurIPS 2014 re-analysis: scores for accepted papers uncorrelated with later citations, but correlated for rejected papers; arbitrariness concentrated among accepted/borderline papers",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2109.09774",
+          "title": "Cortes & Lawrence, Inconsistency in Conference Peer Review: Revisiting the 2014 NeurIPS Experiment",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://cacm.acm.org/blogcacm/the-nips-experiment",
+          "title": "Price, The NIPS experiment (CACM blog)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The negativity asymmetry in Lane et al. (2022) peer-score updating is largely mechanical, from the 10-point scale cap",
+      "kind": "causal",
+      "use": "Reinterprets a key bias result to support the 'functioning institution' thesis",
+      "verdict": "unverifiable",
+      "note": "Author's own reanalysis of reported subgroup estimates; no independent replication found"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Jefferson et al. 2002/2007, Editorial peer review for improving the quality of reports of biomedical studies (Cochrane review)",
+      "url": "",
+      "relation": "Earlier systematic reviews of peer-review trials; SP18 restricts to field experiments in live systems and adds a design critique and the Q-A-R-S framework",
+      "date": "2002"
+    },
+    {
+      "id": "P2",
+      "title": "Shah, An Overview of Challenges, Experiments, and Computational Solutions in Peer Review",
+      "url": "https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf",
+      "relation": "Overlapping evidence base; SP18 is more methodological and more favourable to the institution",
+      "source_ref": "SP17",
+      "date": "2022"
+    },
+    {
+      "id": "P3",
+      "title": "Bruce et al. 2016, Impact of interventions to improve the quality of peer review of biomedical journals: systematic review and meta-analysis",
+      "url": "",
+      "relation": "Prior meta-analysis of interventions; SP18 adds the filter-vs-rank synthesis",
+      "date": "2016"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Q-A-R-S framework for peer-review experiments",
+      "description": "Classifying peer-review experiments by which factor is varied: submission quality (Q), author (A), reviewer (R) or system (S), to diagnose what designs can identify",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "Filter-not-rank view of peer review",
+      "description": "Peer review reliably screens out weak submissions but cannot reliably rank competitive frontier work; reforms should automate filtering and theorise ranking",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0297",
+      "relation": "extends"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0290",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0468",
+      "apt": true,
+      "note": "Cash and deadline incentives changed speed but not judgement"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0482",
+      "apt": true,
+      "note": "Cobo et al. statistical reviewer trial improved reporting quality"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0481",
+      "apt": true,
+      "note": "Sting studies used as evidence on screening"
+    },
+    {
+      "id": "A4",
+      "name": "Peters & Ceci (1982) resubmission of published papers",
+      "kind": "case",
+      "apt": true,
+      "note": "Reinterpreted given 80% base rejection rate"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0622",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues disagreement is concentrated among competitive submissions and expected when judging new knowledge; convergence on clear rejections is strong"
+    },
+    {
+      "id": "O2",
+      "text": "Peer review is biased by author identity and prestige",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argues identity effects admit several readings (rational inference vs favouritism); does not settle which, so bias concerns remain open"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0633",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Accepts the null results and redirects reform to speed, cost and automated filtering where effects are shown"
+    },
+    {
+      "id": "O4",
+      "text": "Filtering reliability is judged on obvious cases (stings, duplicates) and says little about missed errors in mid-quality papers that are accepted",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Seeded-error trials show most major errors missed, which sits uneasily with 'filters reliably'"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "the evidence points to a functioning institution",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "peer review evaluates new knowledge on the basis of existing knowledge",
+      "where": "Section 2"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Prior reviews (Jefferson, Bruce, Shah) catalogue the trials; the Q-A-R-S design taxonomy and the filter-not-rank synthesis are a genuinely new framing of the evidence.",
+      "refs": [
+        "P1",
+        "P3",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Rests on dozens of randomised field experiments in live journals, conferences and funders, each discussed in detail.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Gives concrete design proposals (factorial designs, item-level outcomes, randomised invitation order, larger reviewer pools) that are directly testable, though reform of ranking is left to future theory.",
+      "refs": [
+        "K1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages the main critiques (unreliability, cost, bias) directly, but the bias reading stays open and the tension with low error-detection rates is not addressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Dense academic economics prose, long paragraphs, heavy hedging, extensive tables; no drama."
+  },
+  "first_public": "2025",
+  "first_public_basis": "candidates year; NBER chapter draft, no finer date found in one search"
+}

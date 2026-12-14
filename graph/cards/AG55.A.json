@@ -1,0 +1,188 @@
+{
+  "source_id": "AG55",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The GovLab AI Localism database lists 153 examples of sub-national AI governance",
+      "kind": "statistic",
+      "use": "Evidence that local AI governance is active and innovative",
+      "verdict": "unverifiable",
+      "note": "GovLab pages describing the repository give no count; the live list could not be checked as of the post's date.",
+      "sources": [
+        {
+          "url": "https://blog.thegovlab.org/introducing-the-updated-ai-localism-repository-a-tool-for-local-ai-governance",
+          "title": "Introducing the Updated AI Localism Repository (GovLab)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The Global Citizens' Assembly on Climate produced only a few high-level statements and its concrete impact is hard to identify",
+      "kind": "empirical",
+      "use": "Main evidence that global deliberative exercises are too broad to implement",
+      "verdict": "fits",
+      "note": "Evaluators judged institutional impact probably limited and integration with COP weak; the post dates it 2022, though it ran in 2021.",
+      "sources": [
+        {
+          "url": "https://carnegieendowment.org/2023/02/14/global-citizens-assembly-on-climate-and-ecological-crisis-pub-88985",
+          "title": "Global Citizens' Assembly on the Climate and Ecological Crisis: evaluation (Carnegie)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Belgium has tried using a citizens' assembly to shape AI policy",
+      "kind": "precedent",
+      "use": "Shows national or sub-national AI assemblies are feasible",
+      "verdict": "fits",
+      "note": "The 2024 Belgian EU Council presidency convened 60 randomly selected citizens on AI policy.",
+      "sources": [
+        {
+          "url": "https://brusselstimes.com/956915/first-of-its-kind-belgian-presidency-organises-citizen-panels-about-ai",
+          "title": "First of its kind: Belgian Presidency organises citizen panels about AI (Brussels Times)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "AI Localism (Verhulst and Sloane, GovLab) and the AI Localism Repository",
+      "url": "https://blog.thegovlab.org/introducing-the-ai-localism-repository",
+      "relation": "The authors' own earlier concept; this post adds local and regional citizens' assemblies as the engagement vehicle and frames it for the Paris summit",
+      "date": "2020"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "AI localism",
+      "description": "Governance of AI by cities, regions and other sub-national bodies, close to where systems are deployed",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Local and regional AI citizens' assemblies",
+      "description": "Randomly selected, representative citizen bodies deliberating on AI deployment at local, regional or EU level, with experts and officials, to give decisions legitimacy and a social licence",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Global Assembly on the Climate and Ecological Crisis (2021)",
+      "kind": "case",
+      "apt": true,
+      "note": "Used as a cautionary case of global deliberation without an authority to act"
+    },
+    {
+      "id": "A2",
+      "name": "Belgian EU Council presidency citizens' panel on AI (2024)",
+      "kind": "case",
+      "apt": true,
+      "note": "Directly relevant pilot of an AI citizens' panel"
+    },
+    {
+      "id": "A3",
+      "name": "OECD AI Principles",
+      "kind": "institution",
+      "apt": true,
+      "note": "Example of non-binding global principles"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Global AI bodies and global assemblies lack an authority with enforcement power, so their outputs are not implemented",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Answered by locating engagement where a public authority with teeth exists"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0298",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Patchwork of local rules for systems deployed across jurisdictions is not addressed"
+    },
+    {
+      "id": "O3",
+      "text": "Local governments have no leverage over globally developed foundation models and the firms that build them",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed; the multi-layer model is asserted without saying how local decisions bind upstream developers"
+    },
+    {
+      "id": "O4",
+      "text": "Local capacity is uneven, so localism may widen gaps between well-resourced and poor communities",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Capacity-building programmes proposed, but without scale or funding"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "In short, trust is built through proximity",
+      "where": "Benefits, point 2"
+    },
+    {
+      "id": "Q2",
+      "text": "not as a rejection of globalism",
+      "where": "Closing section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Combines the authors' AI localism with citizens' assemblies into a local deliberative layer for AI; a new application of two existing ideas.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable precedents (Belgian AI panel, Global Assembly, OECD principles), but few working examples of local AI assemblies with real decision power.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Proposals are listed (assemblies, EU series, capacity building, local data governance) without how they link to decision-making or to global rules.",
+      "refs": [
+        "K2",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the enforcement weakness of globalism but leaves fragmentation, lack of leverage over developers and uneven capacity open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short advocacy blog post timed to a summit; numbered benefits and proposals, plain prose, one or two aphoristic lines."
+  },
+  "first_public": "2025-01-20",
+  "first_public_basis": "Medium post date (Data & Policy Blog)"
+}

@@ -1,0 +1,165 @@
+{
+  "source_id": "AG28",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-05-14",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0285",
+      "use": "the provision under attack: a ten-year bar on state AI law enforcement"
+    },
+    {
+      "id": "C2",
+      "text": "Pew (2025) finds about half of Americans more concerned than excited about AI and most doubtful government oversight will be adequate",
+      "kind": "statistic",
+      "use": "public demand for regulation that states are meeting",
+      "verdict": "fits",
+      "note": "Pew April 2025: 51% more concerned than excited; 62% lack confidence in government to regulate AI effectively. The post's 52%/67% figures appear to come from earlier Pew waves but the direction holds",
+      "sources": [
+        {
+          "url": "https://www.pewresearch.org/internet/2025/04/03/views-of-risks-opportunities-and-regulation-of-ai/",
+          "title": "Pew Research Center: Views of risks, opportunities and regulation of AI (2025)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Open letter from 62 state legislators in 32 states opposing AI preemption (IAPP, May 2025)",
+      "url": "https://iapp.org/news/a/us-senate-abandons-proposed-state-ai-law-as-compromise-falls-through",
+      "relation": "the same argument and many of the same signatories; the post adds rebuttals to the China-race case",
+      "date": "2025-05"
+    },
+    {
+      "id": "P2",
+      "title": "California Privacy Protection Agency letter opposing H.R. 8152 (ADPPA) preemption",
+      "url": "https://cppa.ca.gov/announcements/2022/20220815.html",
+      "date": "2022-08-15",
+      "relation": "Earlier state case against federal tech preemption: floor not ceiling, states keep innovating; the post carries it to AI and adds China-race rebuttals",
+      "found_by": "vocabulary"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Federal preemption of state AI law",
+      "description": "Congress barring or overriding state AI regulation (e.g. a ten-year moratorium) in favour of a single national rule or none",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "States as laboratories of AI regulation",
+      "description": "State legislatures fill federal gaps with AI laws (deepfakes, consumer protection), testing approaches before national rules",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Congress's failure to pass comprehensive federal privacy law",
+      "kind": "case",
+      "apt": true,
+      "note": "apt evidence that preemption without a federal standard leaves a vacuum"
+    },
+    {
+      "id": "A2",
+      "name": "Colorado AI Act (consumer protection against algorithmic discrimination)",
+      "kind": "institution",
+      "apt": true,
+      "note": "example of state law that would be blocked"
+    },
+    {
+      "id": "A3",
+      "name": "Tenth Amendment reservation of powers to states",
+      "kind": "institution",
+      "apt": true,
+      "note": "relevant, though the constitutional conflict is asserted rather than argued"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0286",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "argues US-China model gap is small and short-lived, compliance costs modest, and China regulates AI more"
+    },
+    {
+      "id": "O2",
+      "text": "A patchwork of 50 state AI laws burdens innovation and interstate deployment",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "the real alternative is no federal law, not a coherent national framework"
+    },
+    {
+      "id": "O3",
+      "text": "AI is interstate commerce, so state rules may be invalid or should yield to federal power",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "concedes industry will argue it; predicts litigation"
+    },
+    {
+      "id": "O4",
+      "text": "Large states (e.g. California) can set de facto national AI rules for out-of-state firms without national accountability",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "It's an abdication of responsibility",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "The floor-not-ceiling case against federal preemption was made for privacy law (P2, 2022); the post applies it to AI with China-race rebuttals, alongside a same-month legislators' letter (P1).",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Reasonable precedents (privacy-law vacuum, Colorado law, Tenth Amendment) though the constitutional point is asserted.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The ask is only to drop the moratorium; no positive design for state-federal coordination.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the China-race and patchwork objections, leaves interstate commerce and extraterritorial state rules open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Op-ed advocacy co-signed by legislators; quotes from allies, call to contact Congress, some loaded phrasing ('cut off at the knees')."
+  }
+}

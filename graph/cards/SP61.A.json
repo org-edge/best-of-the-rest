@@ -1,0 +1,185 @@
+{
+  "source_id": "SP61",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-06",
+  "first_public_basis": "Healthy Debate post month (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Elsevier, Springer Nature, Wiley and Taylor & Francis hold more than 50% of the academic publishing market",
+      "kind": "statistic",
+      "use": "Shows the system is controlled by a few commercial publishers",
+      "verdict": "fits",
+      "note": "Lariviere et al. (the linked source) count papers, not revenue: these four had about 50.2% of natural/medical papers in 2013 but about 48% in social sciences and humanities; borderline but fair.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+          "title": "The Oligopoly of Academic Publishers in the Digital Era (PLOS ONE 2015)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0610",
+      "use": "Elsevier 38% margin, above Apple, Google, Microsoft: publishers can afford to pay reviewers"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0624",
+      "use": "Reviewer shortage is the problem the proposals address",
+      "_created_here": true
+    },
+    {
+      "id": "C4",
+      "text": "Paying reviewers about US$200 per review would ease the reviewer shortage and spread the load",
+      "kind": "causal",
+      "use": "The main proposal",
+      "verdict": "overstated",
+      "note": "Trials show modest gains: a $250 offer raised completion 42% to 50% and sped reviews by a day, with no change in acceptance or quality; Chetty et al. found cash sped reports but barely moved agreement rates. No evidence it spreads load.",
+      "sources": [
+        {
+          "url": "https://peerreviewcongress.org/abstract/monetary-incentives-for-peer-review-at-a-medical-journal-a-quasi-randomized-experimental-study/",
+          "title": "Monetary incentives for peer review at a medical journal (Peer Review Congress)",
+          "stance": "context",
+          "read": true,
+          "date": "2025-09"
+        },
+        {
+          "url": "https://www.nber.org/papers/w20290",
+          "title": "Chetty, Saez & Sandor (2014) NBER w20290",
+          "stance": "context",
+          "read": true,
+          "date": "2014-08"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Chetty, Saez & Sandor (2014) What policies increase prosocial behavior? An experiment with referees at the Journal of Public Economics",
+      "url": "",
+      "relation": "Tested cash incentives for referees a decade earlier; SP61 restates the pay-reviewers proposal without engaging this evidence",
+      "source_ref": "",
+      "date": "2014-08"
+    },
+    {
+      "id": "P2",
+      "title": "Aczel, Szaszi & Holcombe (2021) A billion-dollar donation: estimating the cost of researchers' time spent on peer review",
+      "url": "",
+      "relation": "Prior quantification of unpaid review labour that underlies the plea",
+      "source_ref": "",
+      "date": "2021-11"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0290",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0295",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0478",
+      "kind": "institution",
+      "apt": true,
+      "note": "Dismissed as 'a joke'; apt as the existing alternative to pay"
+    },
+    {
+      "id": "A2",
+      "name": "Publisher profit margins compared with Apple, Google and Microsoft",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Margin comparison is factual and relevant to ability to pay"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "",
+      "ref": "OB-0634"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised by a reader comment; not answered",
+      "ref": "OB-0635"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "",
+      "ref": "OB-0636"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0629",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Proposes disclosing reviewer identities without addressing reprisal risk"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Science isn't a luxury; it's a public good.",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates long-standing proposals (pay reviewers, open review, count review in promotion) already tested or argued in prior work.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Anchors on publisher margins and failed credit schemes, but cites no working paid-review precedent.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A fee level is named but not who makes publishers pay, how quality is checked, or how payment interacts with growth.",
+      "refs": [
+        "C4",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Obvious holes (cost pass-through, volume growth, cash-motivated reviews) are left open; reader objections go unanswered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "First-person op-ed; anecdote-led, punchy lines ('tollbooth economics'), short paragraphs, rhetorical title question."
+  }
+}

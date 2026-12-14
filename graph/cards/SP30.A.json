@@ -1,0 +1,162 @@
+{
+  "source_id": "SP30",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In Bohannon's 2013 sting, a deliberately flawed paper sent to 304 open-access journals was accepted by about half (157), and by 82% of Beall's-list publishers that completed review",
+      "kind": "empirical",
+      "use": "Main evidence that predatory journals skip real peer review",
+      "verdict": "fits",
+      "note": "Figures match; the sting had no subscription-journal control, so it shows predatory practice, not that OA is worse. The post uses it for predatory journals only.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Peer_Review%3F",
+          "title": "Who's Afraid of Peer Review? (Wikipedia)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Of 243 SCIgen-generated nonsense papers found in the literature, only about 19% had been retracted or removed (Cabanac & Labbe 2021)",
+      "kind": "statistic",
+      "use": "Shows the literature fails to clean out fake papers",
+      "verdict": "fits",
+      "note": "243 papers from 19 publishers; 12 retracted, 34 silently removed (19%).",
+      "sources": [
+        {
+          "url": "https://ideas.repec.org/a/bla/jinfst/v72y2021i12p1461-1476.html",
+          "title": "Cabanac & Labbe 2021, Prevalence of nonsensical algorithmically generated papers (JASIST)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Beall 2012, Predatory publishers are corrupting open access (Nature)",
+      "url": "",
+      "relation": "The post restates Beall's definition and warnings for a lay and early-career audience",
+      "date": "2012-09"
+    },
+    {
+      "id": "P2",
+      "title": "Think. Check. Submit. checklist",
+      "url": "https://thinkchecksubmit.org/",
+      "relation": "The post's main advice is to use this existing checklist",
+      "date": "2015"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Predatory journals",
+      "description": "Publishers that charge author fees while skipping genuine peer review and editorial service, using deceptive marketing",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Bohannon 2013 open-access sting (Science)",
+      "kind": "case",
+      "apt": true,
+      "note": "Direct test of predatory review"
+    },
+    {
+      "id": "A2",
+      "name": "SCIgen 'Rooter' paper accepted by a conference (2005)",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows absent review at fee-taking venues"
+    },
+    {
+      "id": "A3",
+      "name": "Sokal hoax (Social Text, 1996)",
+      "kind": "case",
+      "apt": false,
+      "note": "Social Text was not peer reviewed and charged no fees; it is not evidence about predatory publishing"
+    },
+    {
+      "id": "A4",
+      "name": "Brood parasitism (cuckoos) and bird alarm calls",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Illustrative analogy for exploiting trust; explanatory only"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Open access itself is the problem",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Points to reputable OA journals such as PLOS One; the flaw is the fee-for-acceptance incentive"
+    },
+    {
+      "id": "O2",
+      "text": "Blacklists and whitelists are incomplete and contested, with grey areas",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; recommends using several lists, but no answer to grey cases"
+    },
+    {
+      "id": "O3",
+      "text": "Predatory behaviour is a spectrum that includes mainstream publishers (special-issue mills, mass retractions), so individual checklists miss much of the problem",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "An accessible explainer that restates Beall's concept and the Think. Check. Submit. advice without adding a new idea.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Stings and the SCIgen case are apt, but the Sokal hoax is not about predatory publishing.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Practical individual-level steps only; no mechanism addresses the incentives that create predators.",
+      "refs": [
+        "P2",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Separates OA from predation well, but list limitations and predatory behaviour by mainstream publishers are left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Personal, conversational Substack series post; anecdotes, nature analogies, footnotes, practical tips."
+  },
+  "first_public": "2025",
+  "first_public_basis": "candidates year; Substack post date not found in one search"
+}

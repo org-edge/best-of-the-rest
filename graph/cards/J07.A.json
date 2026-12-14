@@ -1,0 +1,184 @@
+{
+ "source_id": "J07",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-01",
+ "first_public_basis": "International IDEA discussion paper; PDF in upload folder 2026-01",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Ukraine's move of core state registries to the cloud kept government services running during the 2022 invasion",
+   "kind": "causal",
+   "use": "key example of resilient DPI design",
+   "verdict": "fits",
+   "note": "Registries backed up via AWS Snowball in Feb 2022; minister says migration saved government and economy",
+   "sources": [
+    {
+     "url": "https://www.nextgov.com/digital-government/2022/12/ukraine-tech-chief-cloud-migration-saved-ukrainian-government-and-economy/380328/",
+     "title": "Nextgov: Cloud migration saved Ukrainian government",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Over 20% of Reykjavik's population participates in Better Reykjavik",
+   "kind": "statistic",
+   "use": "evidence that participation DPI attracts real use",
+   "verdict": "fits",
+   "note": "OECD OPSI reports ~58% have ever participated; ~12.5% vote yearly in participatory budgeting",
+   "sources": [
+    {
+     "url": "https://oecd-opsi.org/innovations/better-reykjavik/",
+     "title": "OECD OPSI: Better Reykjavik",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Waag Futurelab, The Public Stack",
+   "url": "https://publicstack.net",
+   "relation": "the paper adapts Waag's layers and adds IDEA's four democracy categories and three new DPI functions",
+   "date": "2020"
+  },
+  {
+   "id": "P2",
+   "title": "UN Universal DPI Safeguards Framework (2024)",
+   "url": "",
+   "relation": "the paper reuses its risk list; adds democratic participation as a DPI function",
+   "date": "2024-09"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "democracy stack",
+   "description": "DPI layered on democratic values, adding information ecosystem, participation and consent as core functions",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "working data exchange and online voting"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0033",
+   "apt": true,
+   "note": "resilience under attack"
+  },
+  {
+   "id": "A3",
+   "name": "Better Reykjavik",
+   "kind": "institution",
+   "apt": true,
+   "note": "sustained civic participation platform"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0029",
+   "apt": true,
+   "note": "Alignment Assemblies on AI"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "layered safeguards proposed, but paper admits they may fail if democracy weakens"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0012",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "analogue alternatives, opt-outs, minimal ID linkage"
+  },
+  {
+   "id": "O3",
+   "text": "Technical systems cannot fix political problems (techno-solutionism)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledged; answer is civil society counterweight, not a mechanism"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "listed as a further research area only"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "This paper does not prescribe a single model or path for any country.",
+   "where": "Executive summary"
+  },
+  {
+   "id": "Q2",
+   "text": "systems cannot be built on the assumption that democracy will maintain itself",
+   "where": "3.2 Principles"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies Waag's public stack to DPI and adds participation, information and consent as DPI functions: a new framing of existing pieces.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, working precedents (Estonia, Ukraine, Reykjavik, Taiwan) back each proposed function.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Layers, tenets and principles, but no governance mechanism, owner or pilot path; it says it prescribes no model.",
+   "refs": [
+    "Q1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Names the main risks honestly, including backsliding, but resolves only exclusion.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Formal policy-report prose, numbered sections, principle lists; little drama, some sets of three."
+ }
+}

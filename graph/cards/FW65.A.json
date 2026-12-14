@@ -1,0 +1,183 @@
+{
+  "source_id": "FW65",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Monthly UBI in rural Kenya did not reduce total labour supply; it shifted work from wage labour to non-farm self-employment",
+      "kind": "empirical",
+      "use": "rebuts the laziness objection, the post's lead finding",
+      "verdict": "fits",
+      "note": "Interim NBER paper: total household labour did not fall; shift from wage work to self-employment, wages rose.",
+      "sources": [
+        {
+          "url": "https://conference.nber.org/conf_papers/f192616.pdf",
+          "title": "Banerjee, Faye, Krueger, Niehaus, Suri: Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "A lump sum beat short-term monthly UBI on most economic measures, making short-term monthly payments the least impactful design",
+      "kind": "empirical",
+      "use": "basis for telling governments to reconsider the most common cash-transfer design",
+      "verdict": "overstated",
+      "note": "Point estimates favour lump sum, but the paper says many arm-to-arm differences are not significant and the design was not powered for them.",
+      "sources": [
+        {
+          "url": "https://conference.nber.org/conf_papers/f192616.pdf",
+          "title": "Banerjee et al., UBI short-term results (NBER)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Short-term monthly UBI reduced depression more than the lump sum",
+      "kind": "empirical",
+      "use": "the one advantage the post grants monthly payments",
+      "verdict": "fits",
+      "note": "Paper: all arms reduced depression; LT and ST gains roughly twice the lump sum's.",
+      "sources": [
+        {
+          "url": "https://conference.nber.org/conf_papers/f192616.pdf",
+          "title": "Banerjee et al., UBI short-term results (NBER)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Jones & Marinescu, The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund (NBER w24312)",
+      "url": "https://www.nber.org/papers/w24312",
+      "relation": "Prior evidence on a permanent universal transfer; FW65 adds a randomised comparison of payment structures (monthly short, monthly long, lump sum).",
+      "date": "2018-02"
+    },
+    {
+      "id": "P2",
+      "title": "US negative income tax experiments, 1968-1982 (Econlib summary)",
+      "url": "https://www.econlib.org/library/Enc/NegativeIncomeTax.html",
+      "relation": "Earlier randomised guaranteed-income trials focused on work disincentives; FW65 varies timing and horizon of payments instead.",
+      "date": "1968"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Universal basic income",
+      "description": "Unconditional, regular cash payment to all individuals in a jurisdiction",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Cash-transfer payment design (lump sum vs monthly vs long-horizon)",
+      "description": "The idea that the timing, size and promised duration of cash transfers change their effects, not just the total amount",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Short-term monthly guaranteed-income pilots (most common design)",
+      "kind": "case",
+      "apt": true,
+      "note": "The post's point of comparison for its policy advice; apt."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Unconditional cash makes recipients work less (laziness / work disincentive)",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Randomised evidence of no fall in total labour supply."
+    },
+    {
+      "id": "O2",
+      "text": "Results from a low-income rural setting may not transfer to high-income countries",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged only."
+    },
+    {
+      "id": "O3",
+      "text": "Two-year interim results cannot show whether long-horizon UBI outperforms in the long run",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Defers to 7- and 12-year surveys."
+    },
+    {
+      "id": "O4",
+      "text": "Between-arm differences are statistically underpowered, so design rankings are uncertain",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised; the paper itself flags it."
+    },
+    {
+      "id": "O5",
+      "text": "Large cash injections may raise local prices, eroding real gains",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised; paper says price effects are imprecisely estimated."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "no evidence of UBI promoting 'laziness'",
+      "where": "findings"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "A randomised head-to-head of payment structures, including a 12-year arm, is new relative to single-design trials like Alaska and the NIT experiments.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Anchored in its own RCT and the common monthly-pilot design, but draws few external precedents.",
+      "refs": [
+        "A1",
+        "C1"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Credit-constraint and horizon effects are offered as the mechanism and the policy advice is concrete, but how governments would redesign programmes is not set out.",
+      "refs": [
+        "C2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Resolves the laziness objection with evidence; generalisability, interim timing and underpowered arm comparisons stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Plain explanatory NGO blog prose, short sections, measured tone, light on drama."
+  },
+  "first_public": "2023-12-06",
+  "first_public_basis": "GiveDirectly blog post date"
+}

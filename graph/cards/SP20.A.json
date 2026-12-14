@@ -1,0 +1,187 @@
+{
+  "source_id": "SP20",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Nature lets referees opt in to being named alongside published review reports",
+      "kind": "precedent",
+      "use": "Working model for the recommended opt-in referee identification",
+      "verdict": "fits",
+      "note": "Nature announced in Feb 2020 that authors may publish referee reports and referees may choose to be named.",
+      "sources": [
+        {
+          "url": "https://www.timeshighereducation.com/node/689269",
+          "title": "Nature shift signals new era of peer review transparency",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Researchers favour sharing and publishing review reports but most want to keep referee anonymity and oppose fully signed review",
+      "kind": "empirical",
+      "use": "Core survey finding that shapes the policy menu",
+      "verdict": "fits",
+      "note": "Matches Ross-Hellauer et al. 2017 (n=3,062): 59% back open reports, 68% open interaction, 51% think open identities worsen review.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728564",
+          "title": "Survey on open peer review: attitudes and experience (Ross-Hellauer et al. 2017)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Survey on open peer review: Attitudes and experience amongst editors, authors and reviewers (Ross-Hellauer et al. 2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728564",
+      "relation": "Cross-disciplinary attitude survey with similar results; this paper adds an economics sample and latent-class segments",
+      "date": "2017"
+    },
+    {
+      "id": "P2",
+      "title": "ML Researchers Support Openness in Peer Review But Are Concerned About Resubmission Bias",
+      "url": "https://arxiv.org/pdf/2511.23439",
+      "relation": "Parallel field-specific survey in machine learning",
+      "date": "2025-11"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0295"
+    },
+    {
+      "id": "K2",
+      "name": "Revision proposal stage before R&R",
+      "description": "Authors submit a plan of revisions for editor and referee comment before doing the work",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Nature transparent peer review with opt-in referee naming",
+      "kind": "institution",
+      "apt": true,
+      "note": "Directly models the opt-in identification recommendation"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "Model for publishing how manuscripts changed",
+      "ref": "PR-0467"
+    },
+    {
+      "id": "A3",
+      "name": "Independence of judgements in wisdom-of-crowds experiments (Lorenz et al. 2011)",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Grounds the concern that sharing reports mid-review reduces signal independence"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Recommends opt-in naming only, keeping default anonymity in line with respondents",
+      "ref": "OB-0629"
+    },
+    {
+      "id": "O2",
+      "text": "Sharing reports between referees during review undermines independent signals",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named, not designed around"
+    },
+    {
+      "id": "O3",
+      "text": "Stated attitudes say nothing about effects on review quality",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; calls for causal trials"
+    },
+    {
+      "id": "O4",
+      "text": "Sample over-represents European experimental economists and active commenters",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as exploratory"
+    },
+    {
+      "id": "O5",
+      "text": "Interactive review raises costs and lets well-connected authors pressure referees",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named only"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "most respondents support preserving anonymity for referees",
+      "where": "results"
+    },
+    {
+      "id": "Q2",
+      "text": "Anonymity is likely difficult to preserve in small disciplines",
+      "where": "discussion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Attitude surveys on open review exist (Ross-Hellauer 2017); the economics sample, item-level policies and latent-class segments are a new application.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Each recommendation is tied to a working journal practice or a relevant experimental finding.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A concrete policy menu journals could pilot, but no evaluation design or sequencing; segments suggest who would resist.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Objections are named candidly; only the anonymity concern is answered, by recommending opt-in.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "Q2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard empirical economics paper: tables, Likert means, hedged discussion; no rhetoric."
+  },
+  "first_public": "2025",
+  "first_public_basis": "MetaArXiv preprint dmgex v1; year only (candidates), no finer date found"
+}

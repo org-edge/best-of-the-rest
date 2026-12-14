@@ -1,0 +1,203 @@
+{
+ "source_id": "S05",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "India's UPI processes more transaction volume than Visa and Mastercard combined",
+   "kind": "statistic",
+   "use": "headline evidence of the scale an open public payment rail can reach",
+   "verdict": "contradicted",
+   "note": "Visa (257.5bn, FY2025) plus Mastercard (175.5bn, 2025) average ~1.19bn transactions/day vs UPI ~730m/day (Mar 2026); the outlet that ran this comparison retracted it.",
+   "sources": [
+    {
+     "url": "https://siliconcanals.com/sc-n-indias-upi-payment-system-now-processes-more-daily-transactions-than-visa-and-mastercard-combined-globally/",
+     "title": "Silicon Canals (corrected Oct 2026): UPI vs Visa and Mastercard",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Digital Public Goods Alliance recognised over 200 digital public goods as of 2025",
+   "kind": "statistic",
+   "use": "shows the size of the DPG lineage DPI draws on",
+   "verdict": "fits",
+   "note": "DPGA 2025 ecosystem report: over 220 verified DPGs.",
+   "sources": [
+    {
+     "url": "https://www.digitalpublicgoods.net/blog/2025-dpg-ecosystem-report",
+     "title": "DPGA 2025 DPG Ecosystem Report",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "India's 2023 G20 presidency secured endorsement of a framework for digital public infrastructure",
+   "kind": "empirical",
+   "use": "dates the term's rise and its multilateral endorsement",
+   "verdict": "fits",
+   "note": "New Delhi Leaders' Declaration 'welcomes' the G20 Framework for Systems of DPI as voluntary; 'endorsement' is fair.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2023/09/g20-new-delhi-declaration-digital-public-infrastructure-ai",
+     "title": "YourStory: G20 New Delhi Declaration on DPI",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Eaves and Sandman, What is digital public infrastructure? (IIPP 2023)",
+   "url": "https://medium.com/iipp-blog/what-is-digital-public-infrastructure-6fbfa74f2f8c",
+   "relation": "same three-rail definition; S05 adds lineage (e-gov, DPGs, civic tech) and a market-structure lens",
+   "source_ref": "M01",
+   "date": "2023-04-05"
+  },
+  {
+   "id": "P2",
+   "title": "Eaves, Mazzucato, Vasconcellos, What is 'public' about DPI? (IIPP WP 2024)",
+   "url": "https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi",
+   "relation": "public-value framing; S05 reframes the stakes as competition and market structure",
+   "date": "2024-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0005",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "DPI lineages as family resemblances (e-government, digital public goods, civic tech)",
+   "description": "DPI understood as overlapping with but distinct from e-government (efficiency), DPGs (open, global) and civic tech (participation): domestic, ecosystem-oriented, aimed at economic development",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "kind": "institution",
+   "apt": true,
+   "note": "UPI open rails with mandated bank interoperability; scale claim overstated but design precedent apt"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0007",
+   "kind": "institution",
+   "apt": true,
+   "note": "Pix and app competition"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0011",
+   "kind": "institution",
+   "apt": true,
+   "note": "X-Road as e-government lineage"
+  },
+  {
+   "id": "A4",
+   "name": "vTaiwan and Decidim civic-tech platforms",
+   "kind": "institution",
+   "apt": true,
+   "note": "civic-tech lineage of the DPI term"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as 'public infrastructure or state control?'; answer deferred to governance"
+  },
+  {
+   "id": "O2",
+   "text": "Open interoperable rails can enable collusion-like coordination or advantage early movers with privileged access",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named, not answered"
+  },
+  {
+   "id": "O3",
+   "text": "Mandated interoperability can weaken investment incentives and complicate security and fraud control",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as a political choice, not resolved"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0005",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "service-layer concentration on UPI (PhonePe/Google Pay) not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a tech stack where the public sector supplies an open and interoperable layer",
+   "where": "India Stack section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The family-resemblance map of DPI's three lineages and the framing of DPI as a market-structure choice are useful syntheses beyond M01 and the IIPP paper; no new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Well-chosen working precedents for each lineage (X-Road, UPI, Pix, vTaiwan, Decidim), though the UPI scale comparison is wrong.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "An agenda-setting introduction: it names design questions but proposes no mechanism.",
+   "refs": [
+    "Q1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names the main tensions (state control, coordination, interop costs) even-handedly but resolves none, and misses UPI's own app concentration.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Explainer-series voice ('writing as we learn'); boxed comparisons, three-part lists, question headings; moderate AI-typical sets of three."
+ },
+ "first_public": "2025-10-20",
+ "first_public_basis": "Substack post date"
+}

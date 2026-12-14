@@ -1,0 +1,193 @@
+{
+ "source_id": "DX17",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-01-12",
+ "first_public_basis": "Privacy International case study post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In 2011 Estonia issued 120,000 faulty ID cards usable without the PIN by whoever held them, and took 9 months to disclose it",
+   "kind": "empirical",
+   "use": "Main example for the transparency abuse section",
+   "verdict": "overstated",
+   "note": "RIA confirms about 120,000 cards issued in 2011 needed a security measure renewed (announced Sept 2012) and a university blog says details were not published; no source found for the PIN-bypass description or the 9-month figure, and RIA said cards were not compromised",
+   "sources": [
+    {
+     "url": "https://ria.ee/en/news/police-and-border-guard-board-renewing-id-cards-issued-2011",
+     "title": "RIA: PBGB renewing ID-cards issued in 2011",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://blog.cs.ut.ee/?p=3310",
+     "title": "University of Tartu CS blog on Estonian ID card incidents",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Card manufacturer Gemalto generated private keys on its own server and copied them to cards (some sharing a key), and was ordered to pay EUR2.2 million",
+   "kind": "empirical",
+   "use": "Main example that private contractors in ID systems escape scrutiny",
+   "verdict": "overstated",
+   "note": "Key generation outside the chip is confirmed; the EUR2.2M was a negotiated compromise settlement in Feb 2021, not a court order, and the larger 2017 ROCA flaw affecting about 750,000 cards is not described",
+   "sources": [
+    {
+     "url": "https://www.err.ee/1608099706/ppa-ja-gemalto-joudsid-kokkuleppele-ettevote-maksab-2-2-miljonit-eurot",
+     "title": "ERR: PPA and Gemalto reach settlement, company pays EUR2.2 million",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://blog.cs.ut.ee/?p=3310",
+     "title": "University of Tartu CS blog on Estonian ID card incidents",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://news.postimees.ee/6383968/cyber-lollygagging-cost-the-state-millions",
+     "title": "Postimees: Cyber lollygagging cost the state millions",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "A hacker obtained over 280,000 identity photos from a database held by Estonia's Information System Authority",
+   "kind": "empirical",
+   "use": "Security example of abuse",
+   "verdict": "fits",
+   "note": "286,438 photos taken from the KMAIS identity documents database in July 2021 via a query-validation flaw; no ID replacement needed",
+   "sources": [
+    {
+     "url": "https://therecord.media/estonia-says-a-hacker-downloaded-286000-id-photos-from-government-database",
+     "title": "The Record: Estonia says a hacker downloaded 286,000 ID photos",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "RIA (2018) Estonia offers recommendations in light of eID vulnerability",
+   "url": "https://ria.ee/en/news/estonia-offers-recommendations-light-eid-vulnerability",
+   "relation": "Official lessons from the 2017 crisis, including on supplier oversight; DX17 does not engage them",
+   "source_ref": "DX18",
+   "date": "2018-05-14"
+  },
+  {
+   "id": "P2",
+   "title": "Access Now (2018) National Digital Identity Programmes: What's next?",
+   "url": "https://www.accessnow.org/wp-content/uploads/2018/06/Digital-Identity-Paper-2018-05.pdf",
+   "relation": "Broader civil-society critique of digital ID; DX17 applies its transparency theme to Estonia",
+   "source_ref": "DX16",
+   "date": "2018-06"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Private contractor accountability in state digital ID",
+   "description": "Where private firms design, manufacture or operate state ID systems, governments must subject them to scrutiny, disclosure and liability so safeguards are not bypassed",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Described as decentralised, logged data exchange"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0044",
+   "apt": true,
+   "note": "Data embassies for duplication"
+  },
+  {
+   "id": "A3",
+   "name": "Estonian ID card manufacturing faults (2011 cards; Gemalto off-chip key generation)",
+   "kind": "case",
+   "apt": true,
+   "note": "The core abuse examples, partly mis-described"
+  },
+  {
+   "id": "A4",
+   "name": "Estonia identity photo database breach (2021)",
+   "kind": "case",
+   "apt": true,
+   "note": "Security incident at RIA"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for scrutiny of private contractors without a mechanism"
+  },
+  {
+   "id": "O2",
+   "text": "Estonia's incidents were found, fixed (including remote certificate renewal) and compensated without known fraud, which may show resilience rather than abuse",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed; the graph records remote renewal working (CL-0201)"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "an external private agent is not trampling on important safeguards",
+   "where": "Examples of Abuse: Transparency"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A short descriptive profile repeating known incidents and a standard transparency point already made in civil-society work",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Uses real Estonian incidents, but two are mis-described and the best-documented one (ROCA) is absent",
+   "refs": [
+    "A3",
+    "A4",
+    "C1",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal beyond 'ensure' private contractors are scrutinised",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No objection resolved; Estonia's own response and the evidence of recovery are not engaged",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Templated database-style case study with fixed headings, short factual paragraphs, a few loose dates"
+ }
+}

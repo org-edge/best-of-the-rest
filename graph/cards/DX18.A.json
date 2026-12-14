@@ -1,0 +1,187 @@
+{
+ "source_id": "DX18",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-05-14",
+ "first_public_basis": "RIA news item date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The ROCA flaw affected about 800,000 Estonian ID cards, a small share of at least 1 billion affected chips worldwide",
+   "kind": "statistic",
+   "use": "frames the incident as a global supply-chain failure rather than an Estonian one",
+   "verdict": "overstated",
+   "note": "Estonian count fits (about 750,000-760,000 in contemporaneous reports); researchers and ISOC estimated tens of millions of affected keys and millions of smart cards, not a billion chips",
+   "sources": [
+    {
+     "url": "https://www.internetsociety.org/blog/2017/11/roca-encryption-vulnerability/",
+     "title": "Internet Society: ROCA encryption vulnerability",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/ROCA_vulnerability",
+     "title": "Wikipedia: ROCA vulnerability",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Because Estonia could suspend certificates and let users renew them remotely from any computer with a card reader, users fixed the problem with little hassle and e-services stayed available",
+   "kind": "causal",
+   "use": "the main lesson: built-in remote remediation limited the impact",
+   "verdict": "fits",
+   "note": "Contemporary reporting confirms certificates (not cards) were invalidated from 3 November 2017 and renewal from home PCs was offered; the 'little hassle' judgement is the agency's own",
+   "sources": [
+    {
+     "url": "https://www.bankinfosecurity.com/estonia-invalidates-digital-certificates-over-crypto-crack-a-10440",
+     "title": "BankInfoSecurity: Estonia invalidates digital certificates over crypto crack",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "International notification mechanisms and vendor notices failed; Estonia learned of the flaw from a research group",
+   "kind": "empirical",
+   "use": "grounds the recommendation to fix vulnerability disclosure and eIDAS Article 19 notification",
+   "verdict": "fits",
+   "note": "The flaw was disclosed by the Masaryk/Enigma Bridge/Ca' Foscari team; the card vendor later claimed it had warned authorities in summer 2017, which Estonian leaders denied",
+   "sources": [
+    {
+     "url": "https://www.bankinfosecurity.com/estonia-invalidates-digital-certificates-over-crypto-crack-a-10440",
+     "title": "BankInfoSecurity: Estonia invalidates digital certificates over crypto crack",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://news.err.ee/871871/2019-european-elections",
+     "title": "ERR: Former ID card manufacturer Gemalto files against PPA",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Parsovs (2020), Estonian Electronic Identity Card: Security Flaws in Key Management (USENIX Security)",
+   "url": "https://www.usenix.org/conference/usenixsecurity20/presentation/parsovs",
+   "relation": "echoes",
+   "date": "2020-08"
+  },
+  {
+   "id": "P2",
+   "title": "Cybernetica, Solving the Estonian ID-card case",
+   "url": "https://cyber.ee/resources/news/cybernetica-case-study-solving-the-estonian-id-card-case",
+   "date": "2017-12",
+   "relation": "Already set out the same lessons months earlier: less reliance on one eID platform, remote and physical replacement capacity, vendor duties in a crisis, crypto agility",
+   "source_ref": "DX19",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Dutch Safety Board report on the DigiNotar certificate-authority breach (as reported by Computerworld)",
+   "url": "https://www.computerworld.com/article/1549012/dutch-government-unprepared-for-ssl-hack-report-says.html",
+   "date": "2012-06-28",
+   "relation": "Earlier official lessons from a national PKI compromise: unprepared continuity, over-dependence on a certificate supplier, slow mass certificate replacement",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0019",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Remote remediability of national eID credentials",
+   "description": "Designing a national eID so certificates can be suspended and re-issued remotely, keeping services running when the underlying crypto or chip fails",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "ROCA (Infineon RSA library) vulnerability, 2017",
+   "kind": "case",
+   "apt": true,
+   "note": "the incident itself, shared by ID schemes in Slovakia, Spain, Austria and others"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Governments cannot fix flaws in globally sourced technology they buy rather than build",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "proposes using purchasing power and certification, without saying how"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0051",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "shows remote suspension and update kept the shared eID rail usable after a crypto break"
+  },
+  {
+   "id": "O3",
+   "text": "Card vendors may breach security requirements (e.g. generating private keys off-chip) without the state detecting it",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not mentioned; later litigation and academic analysis showed off-chip key generation by the vendor"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Estonia Offers Recommendations in the Light of eID Vulnerability",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Its lessons (continuity planning, remote certificate replacement, vendor leverage) were already set out by Cybernetica months earlier and, for supplier dependence and continuity, by the 2012 DigiNotar review; the official account of notification failure adds little.",
+   "refs": [
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Rests on a single incident with no parallels from other schemes' responses or other fields.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Recommendations are goals (better notification, use purchasing power, openness) with no mechanism or responsible body specified.",
+   "refs": [
+    "O1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Shows the shared rail survived the incident, but leaves the procurement problem open and omits vendor non-compliance.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short government press release: plain, self-congratulatory in places, numbered recommendations, no data beyond counts."
+ }
+}

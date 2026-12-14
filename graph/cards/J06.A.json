@@ -1,0 +1,226 @@
+{
+ "source_id": "J06",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025",
+ "first_public_basis": "World Bank WDR 2025 background paper; year from candidates file, finer date not found",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Between 2008 and 2012 GDP rose 6% on average in EMDEs that adopted digital identification, vs 3% in advanced economies (Zandi, Singh and Irving 2013)",
+   "kind": "statistic",
+   "use": "economic case that core DPI rails pay off",
+   "verdict": "misused",
+   "note": "the cited Moody's study measures card payment usage (0.8% vs 0.3% GDP effect) and does not mention digital ID; the 6%/3% figures are not in it",
+   "sources": [
+    {
+     "url": "https://www.visa.com.sg/dam/VCOM/download/corporate/media/moodys-economy-white-paper-feb-2013.pdf",
+     "title": "Zandi, Singh, Irving (2013) The Impact of Electronic Payments on Economic Growth",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Within 18 months of launch more than 74% of Brazil's population was using Pix",
+   "kind": "statistic",
+   "use": "evidence that a mandated open rail scales fast",
+   "verdict": "overstated",
+   "note": "BIS reports 67% of adults signed up a little over a year after launch; rapid adoption is real but '74% of population using' is uncited and stretches sign-up into use",
+   "sources": [
+    {
+     "url": "https://www.bis.org/publ/bisbull52.htm",
+     "title": "BIS Bulletin 52: lessons from Brazil's Pix",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Brazil's central bank mandated participation of large banks in Pix, which drove rapid adoption",
+   "kind": "causal",
+   "use": "supports the mandate-the-waist recommendation",
+   "verdict": "fits",
+   "note": "BIS names mandatory participation of large banks as a key ingredient of Pix's success",
+   "sources": [
+    {
+     "url": "https://www.bis.org/publ/bisbull52.htm",
+     "title": "BIS Bulletin 52: lessons from Brazil's Pix",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0003",
+   "use": "open standards can still produce concentrated outcomes (UPI)"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Micah Beck, On the Hourglass Model (CACM 2019)",
+   "url": "https://arxiv.org/abs/1607.07183",
+   "relation": "the paper applies the Internet's spanning-layer argument to DPI standards policy without formalising it further",
+   "date": "2019-07"
+  },
+  {
+   "id": "P2",
+   "title": "Co-Develop, What is Digital Public Infrastructure?",
+   "url": "https://www.codevelop.fund/insights-1/what-is-digital-public-infrastructure",
+   "relation": "same ID/payments/data-exchange core; the paper adds standards economics and mandate-vs-market sequencing",
+   "date": "2022"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0005",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Mandated openness at the waist, market choice at the edges",
+   "description": "Regulators mandate open interfaces only for the shared core of DPI and leave components above and below to competition and market-driven migration",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Internet TCP/IP hourglass",
+   "kind": "analogy",
+   "apt": true,
+   "note": "the original thin-waist architecture; apt for interface design, less so for governance"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "mandated central-bank rail; used with both its success and its limits"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "open rail with concentrated service layer, used honestly as a caution"
+  },
+  {
+   "id": "A4",
+   "name": "Kenya M-Pesa and PesaLink interoperability mandate",
+   "kind": "case",
+   "apt": true,
+   "note": "private rail later forced into interoperability"
+  },
+  {
+   "id": "A5",
+   "name": "ISO 20022 payments messaging migration",
+   "kind": "case",
+   "apt": true,
+   "note": "used to argue market-driven rather than mandated migration"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0005",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "pairs open standards with competition policy and argues openness is a spectrum, not a guarantee"
+  },
+  {
+   "id": "O2",
+   "text": "Mandating standards may lock in immature technology or stifle core innovation",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "limits mandates to the shared core, favours market-driven migration (ISO 20022) and modular replaceable components"
+  },
+  {
+   "id": "O3",
+   "text": "Open-source DPI components suffer free-rider and maintenance gaps",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "suggests escrow, tendering and DPGA support but no funding model"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "exclusion from biometric ID is barely discussed"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "surveillance risk of linked rails not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Open standards can still lead to closed outcomes",
+   "where": "Challenges of open standards"
+  },
+  {
+   "id": "Q2",
+   "text": "a controlled center with freedom on the peripheries",
+   "where": "Global lessons"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the established hourglass argument to DPI standard-setting; the mandate-the-waist, market-at-the-edges rule is a useful synthesis rather than a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Several apt working precedents across payments, ID and health (Pix, UPI, M-Pesa, ISO 20022, TCP/IP), including cautionary uses.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete decision rule (which elements need network effects), a designated standards body, procurement and sequencing; lacks a test or pilot design.",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles lock-in and concentration objections but leaves exclusion, surveillance and maintenance funding open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-report register; numbered boxes and tables, hedged conclusions, some unsourced figures and citation slips."
+ }
+}

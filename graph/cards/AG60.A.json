@@ -1,0 +1,208 @@
+{
+  "source_id": "AG60",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The AI chip supply chain is highly concentrated (NVIDIA designs most AI chips, TSMC makes most leading-edge chips, ASML is the sole EUV supplier)",
+      "kind": "statistic",
+      "use": "premise that makes compute governance feasible",
+      "verdict": "fits",
+      "note": "ASML has a virtual monopoly on EUV; TSMC share estimates vary (about 67% below 7nm to ~90% at the leading edge), so the post's 90% is the high end",
+      "sources": [
+        {
+          "url": "https://www.nasdaq.com/articles/why-asml-and-tsmc-are-chokepoints-global-chipmaking",
+          "title": "Nasdaq: Why ASML and TSMC are the chokepoints in global chipmaking",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The UK ICO has fined only a tiny fraction of the tens of thousands of self-reported data breaches since 2018",
+      "kind": "statistic",
+      "use": "evidence that regulators rarely use enforcement powers, informing regulator design",
+      "verdict": "fits",
+      "note": "Exact 43 of ~50,000 not confirmed, but first-year figures were 29 penalties for 11,468 breach cases (0.25%), same order",
+      "sources": [
+        {
+          "url": "https://www.openaccessgovernment.org/data-breach-cases-fined-gdpr/64802/",
+          "title": "Open Access Government: data breach cases fined under GDPR",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Former OpenAI researcher Daniel Kokotajlo forfeited equity worth about 85% of his family's net worth to avoid a non-disparagement agreement",
+      "kind": "empirical",
+      "use": "motivates whistleblower protections",
+      "verdict": "fits",
+      "note": "Widely reported in May 2024; OpenAI later reversed the policy",
+      "sources": [
+        {
+          "url": "https://thezvi.substack.com/p/openai-exodus?open=false",
+          "title": "Zvi Mowshowitz, OpenAI: Exodus",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Anderljung et al., Frontier AI Regulation: Managing Emerging Risks to Public Safety (2023)",
+      "url": "https://arxiv.org/abs/2307.03718v4",
+      "relation": "covers standards, registration, licensing, evals and audits; the post is broader and organised by lifecycle stage",
+      "date": "2023-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Compute governance",
+      "description": "Governing AI through the concentrated chip and compute supply chain: registers, export controls, KYC, on-chip mechanisms",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0122",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0132",
+      "relation": "describes"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0136",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Banking customer due diligence and anti-money-laundering monitoring",
+      "kind": "institution",
+      "apt": true,
+      "note": "direct template for KYC and abuse monitoring"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0212",
+      "apt": true,
+      "note": "model for responsible disclosure and bug bounties"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0225",
+      "apt": true,
+      "note": "safety cases borrowed from nuclear and aviation"
+    },
+    {
+      "id": "A4",
+      "name": "Banking licences and clinical trial approvals",
+      "kind": "institution",
+      "apt": true,
+      "note": "analogy for licensing of training runs"
+    },
+    {
+      "id": "A5",
+      "name": "Canary releases in software deployment",
+      "kind": "analogy",
+      "apt": true,
+      "note": "model for progressive delivery"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0274",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "noted as a risk of licensing, not answered"
+    },
+    {
+      "id": "O2",
+      "text": "Watermarking and AI-content detection are not robust to deliberate removal or false marking",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged limitation"
+    },
+    {
+      "id": "O3",
+      "text": "Open-weight models cannot be recalled, watermarked or controlled after release",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged limitation"
+    },
+    {
+      "id": "O4",
+      "text": "Third-party audits are often ineffective in established industries and lack agreed standards",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged limitation"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Watermarking is generally not effective against actors who intentionally want to remove the watermarks.",
+      "where": "identifiers of AI content"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A useful synthesis organised by lifecycle stage; it catalogues known practices rather than proposing new ones, but the integrated map is broader than Frontier AI Regulation.",
+      "refs": [
+        "P1",
+        "K1",
+        "K4"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Each practice is tied to an apt working precedent from banking, cybersecurity, nuclear, aviation or software release.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Each practice says how it works, but there is no account of how they fit together or who should adopt which first.",
+      "refs": [
+        "K1",
+        "K2",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Candidly lists limitations for many practices but resolves none.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Reference-style catalogue with headers per practice, plain explanatory prose, heavy linking, British spelling, candid caveats."
+  },
+  "first_public": "2024-08-10",
+  "first_public_basis": "LessWrong post date"
+}

@@ -1,0 +1,170 @@
+{
+  "source_id": "AG53",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Amodei's 'Policy on the AI Exponential' proposes FAA-style mandatory third-party testing of models above a compute threshold, with government power to block deployment, government-authorised private evaluators, and a graduated job-displacement policy menu up to UBI funded by taxes on AI companies",
+      "kind": "empirical",
+      "use": "The whole post is a reading of this essay; its accuracy is the main thing the post offers",
+      "verdict": "fits",
+      "note": "Checked against the essay: each element, including the FAA model, regulatory markets, financial backing and wage insurance/UBI, is present.",
+      "sources": [
+        {
+          "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+          "title": "Policy on the AI Exponential (Dario Amodei)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Claude Mythos Preview 'scrambled the global cybersecurity landscape', showing frontier models now pose serious cyber risk",
+      "kind": "causal",
+      "use": "Presented as the trigger that makes binding regulation urgent now",
+      "verdict": "overstated",
+      "note": "Anthropic's red-team report shows large gains in exploit-writing, but the 'thousands of severe' findings are extrapolated from 198 reviewed reports, mostly unpublished and not independently verified; critics call it part marketing.",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/mythos-preview",
+          "title": "Claude Mythos Preview (Anthropic Frontier Red Team)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-claude-mythos-isnt-a-sentient-super-hacker-its-a-sales-pitch-claims-of-thousands-of-severe-zero-days-rely-on-just-198-manual-reviews",
+          "title": "Anthropic's Claude Mythos isn't a sentient super hacker, it's a sales pitch (Tom's Hardware)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Policy on the AI Exponential (Dario Amodei, 2026)",
+      "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+      "relation": "The post summarises this essay section by section; its only addition is the regulatory-moat caveat",
+      "date": "2026-06-10"
+    },
+    {
+      "id": "P2",
+      "title": "Anthropic, Third-party testing as a key ingredient of AI policy",
+      "url": "https://www.anthropic.com/news/third-party-testing",
+      "date": "2024-03-25",
+      "relation": "Already proposed legally required third-party testing for only the largest systems and named the regulatory-capture risk that the post's moat caveat raises",
+      "found_by": "vocabulary"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0120",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "FAA-style mandatory third-party testing of frontier models",
+      "description": "Licensing-like regime where models above a compute threshold must pass tests by government or government-authorised private evaluators (regulatory markets) before deployment",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Federal Aviation Administration certification",
+      "kind": "institution",
+      "apt": true,
+      "note": "Amodei's chosen model for pre-deployment certification; reasonable analogy for safety-critical products, relayed without examination"
+    },
+    {
+      "id": "A2",
+      "name": "California SB 1047 (2024)",
+      "kind": "case",
+      "apt": true,
+      "note": "Cited as the earlier legislative attempt Amodei had mixed feelings about"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Compute-threshold certification regimes favour incumbent frontier labs and create a regulatory moat against startups",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised by the author as something readers should weigh; not answered"
+    },
+    {
+      "id": "O2",
+      "text": "The risk evidence motivating regulation is self-reported by a firm that would shape and benefit from the regime, and is not independently verified",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Mythos claims are relayed without scrutiny"
+    },
+    {
+      "id": "O3",
+      "text": "Fixed compute thresholds miss capable smaller models and post-training gains, so scope by compute may fail",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "substantial financial backing",
+      "where": "Opening, quoting the essay"
+    },
+    {
+      "id": "Q2",
+      "text": "scrambled the global cybersecurity landscape",
+      "where": "What changed section, quoting the essay"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A faithful same-day summary of Amodei's essay; its core testing proposal and the moat caveat were already set out in Anthropic's March 2024 third-party testing post.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Relays the FAA and SB 1047 parallels, which are reasonable, but adds no precedents of its own.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "The relayed mechanism (threshold, authorised evaluators, block power) is coherent, but funding, evaluator standards and thresholds are unspecified, as the post notes.",
+      "refs": [
+        "C1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the moat objection but resolves nothing, and passes over the unverified risk evidence and threshold weaknesses.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explainer register, section-by-section paraphrase with short headers; neutral, a few punchy summary lines."
+  },
+  "first_public": "2026-06-10",
+  "first_public_basis": "Medium post date"
+}

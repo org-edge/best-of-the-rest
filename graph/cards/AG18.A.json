@@ -1,0 +1,228 @@
+{
+  "source_id": "AG18",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-07-08",
+  "first_public_basis": "arXiv v1 submission date (written Sep 2024, first posted Jul 2025)",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0299",
+      "use": "Presents 10^26 FLOP as an emerging international standard on which domestic and international regimes can be indexed"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0293",
+      "use": "Supply-chain chokepoints (1-3 firms per step vs 6-59 for NSG goods) make a chips export-control regime feasible"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0300",
+      "use": "Answers the evasion objection to the Secure Chips Agreement"
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0301",
+      "use": "Motivates hundreds-of-billions-scale megaprojects that only states or alliances can fund"
+    },
+    {
+      "id": "C5",
+      "ref": "CL-0302",
+      "use": "Supports the claim that an IAEA-style body can achieve near-universal membership"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Ho et al. (2023) International Institutions for Advanced AI",
+      "url": "https://arxiv.org/abs/2307.04699",
+      "relation": "Ho et al. sketch four institution types (commission, governance organisation, frontier collaborative, safety project); Belfield indexes them to compute and adds phased pathways, a chips export agreement and an allied PPP modelled on the F-35",
+      "date": "2023-07"
+    },
+    {
+      "id": "P2",
+      "title": "Sastry, Heim, Belfield et al. (2024) Computing Power and the Governance of Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2402.08797",
+      "relation": "Supplies the compute-governance mechanisms; this paper assembles them into institutional designs",
+      "source_ref": "AG02",
+      "date": "2024-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0135",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0134",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0139",
+      "relation": "extends"
+    },
+    {
+      "id": "K4",
+      "relation": "proposes",
+      "ref": "K-0144"
+    },
+    {
+      "id": "K5",
+      "relation": "proposes",
+      "ref": "K-0145"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0228",
+      "kind": "institution",
+      "apt": true,
+      "note": "Safeguards, inspections and the dual mandate are explicitly mapped to AI"
+    },
+    {
+      "id": "A2",
+      "kind": "institution",
+      "apt": true,
+      "note": "Tiered allied public-private development programme used as the closest model for the PPP",
+      "ref": "PR-0238"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0214",
+      "kind": "institution",
+      "apt": true,
+      "note": "Model of modular collaborative growth"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0231",
+      "kind": "institution",
+      "apt": true,
+      "note": "Existing controls are the base of the Secure Chips Agreement"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Evaluations produce shared evidence and states already broadly agree frontier AI poses security risks",
+      "ref": "OB-0292"
+    },
+    {
+      "id": "O2",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Training is physical and expensive, monitorable through chips and data centres",
+      "ref": "OB-0293"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0278",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Accepts China is unlikely to join; regime starts allied-only, with a later 'New START for AI' floated"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0282",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Dismissed as small, a claim contradicted by later smuggling estimates (C3)"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0268",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Inspections limited to random chip or rack checks at the largest clusters"
+    },
+    {
+      "id": "O6",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Builds on NATO, AUKUS and Five Eyes security arrangements, strict security levels and US lead decision-making",
+      "ref": "OB-0294"
+    },
+    {
+      "id": "O7",
+      "ref": "OB-0281",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Phase 4 consolidation admitted to concentrate power; calls for strong oversight without specifying it"
+    },
+    {
+      "id": "O8",
+      "ref": "OB-0279",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Scenarios said to depend on scaling continuing; no answer if efficiency gains move capability off governable compute"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "progress is incremental and evolutionary",
+      "where": "abstract"
+    },
+    {
+      "id": "Q2",
+      "text": "relatively small and insignificant",
+      "where": "section 4, on chip diversion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "IAEA-for-AI and joint-project ideas exist (Ho et al.); new are the compute-indexed phased pathways, the Secure Chips Agreement and the F-35-style allied PPP as a synthesis.",
+      "refs": [
+        "P1",
+        "P2",
+        "K4",
+        "K5"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Explicit, apt and detailed mapping to IAEA safeguards, NPT export restrictions, CERN, the F-35 programme and existing export controls.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Each institution gets a phased path from pilot to scale with named verification tools; joint governance of the PPP and benefit-sharing remain unspecified.",
+      "refs": [
+        "K4",
+        "K5",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers several standard objections, but evasion rests on a contradicted claim, and China, power concentration and efficiency erosion stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long policy working paper; plain, structured prose with phase tables and many footnotes; hedged, presents itself as a contribution to debate; British spelling."
+  }
+}

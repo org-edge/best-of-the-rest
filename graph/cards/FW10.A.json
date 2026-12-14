@@ -1,0 +1,164 @@
+{
+  "source_id": "FW10",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "AI chatbot adoption had precise-zero effects on Danish workers' earnings and hours through 2024, ruling out effects above 1-2%",
+      "kind": "empirical",
+      "use": "Headline finding; the title's thesis rests on it",
+      "verdict": "fits",
+      "note": "Consistent with later US admin data finding no economy-wide displacement; effects there are concentrated in young-worker hiring, a channel outside this incumbent-worker design",
+      "sources": [
+        {
+          "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+          "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Chatbot users save about 2.8% of work hours, broadly in line with US survey estimates",
+      "kind": "statistic",
+      "use": "Sets the size of the productivity shock that pass-through is measured against",
+      "verdict": "fits",
+      "note": "Bick, Blandin & Deming report 5.4% for users and 1.4% across all workers; same order of magnitude",
+      "sources": [
+        {
+          "url": "https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity",
+          "title": "The Impact of Generative AI on Work Productivity (St Louis Fed)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Bick, Blandin & Deming: The rapid adoption of generative AI / time savings",
+      "url": "https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity",
+      "relation": "Survey-only time-savings estimates; FW10 links adoption surveys to administrative earnings registers",
+      "date": "2024-09"
+    },
+    {
+      "id": "P2",
+      "title": "Brynjolfsson, Chandar & Chen: Canaries in the Coal Mine",
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+      "relation": "echoes",
+      "date": "2025-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Low pass-through of AI time savings to earnings",
+      "description": "Time saved by generative AI so far shows up barely, if at all, in workers' earnings or hours",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "Firm complementary investment as precondition for AI gains",
+      "description": "AI productivity and labour-market effects depend on employer encouragement, training and reorganisation",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Randomised trials of chatbot productivity (customer support, writing tasks)",
+      "kind": "case",
+      "apt": true,
+      "note": "Used as contrast; the paper explains why task-level gains need not aggregate"
+    },
+    {
+      "id": "A2",
+      "name": "Freelance platform demand declines after ChatGPT",
+      "kind": "case",
+      "apt": true,
+      "note": "Used as contrast; explained by weaker job security and different exposure"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Too early: labour-market effects of a general-purpose technology may arrive with a lag",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Dynamic estimates bound effects within two years but cannot speak to later adjustment"
+    },
+    {
+      "id": "O2",
+      "text": "Adopters self-select, biasing difference-in-differences",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Employer-encouragement quasi-experiment and pre-trend checks give the same nulls"
+    },
+    {
+      "id": "O3",
+      "text": "AI effects may run through reduced hiring of young entrants rather than incumbents' earnings",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Workplace-level employment nulls do not rule out age-compositional shifts found in US data"
+    },
+    {
+      "id": "O4",
+      "text": "Danish labour-market institutions may not generalise to more flexible economies",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as rigidity that may delay effects"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "AI chatbots have had minimal impact on productivity and labor market outcomes to date",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "First study to link chatbot adoption surveys to administrative earnings registers with an encouragement-based quasi-experiment; prior work relied on surveys or RCTs.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Situates results against RCTs and freelance-platform studies and explains the divergence explicitly.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Clear identification design and an explanatory chain (low pass-through, firm complements) that is testable as data extend.",
+      "refs": [
+        "K2",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles selection well but leaves the hiring-channel and timing objections open.",
+      "refs": [
+        "O1",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal economics working paper; dense, hedged, long sentences, no rhetorical flourishes"
+  },
+  "first_public": "2025-04",
+  "first_public_basis": "BFI working paper 2025-56 date (April 2025)"
+}

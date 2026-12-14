@@ -1,0 +1,243 @@
+{
+  "source_id": "FW19",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About 350 federal investigators oversee safety compliance for roughly 500,000 US trucking companies",
+      "kind": "statistic",
+      "use": "Example of understaffed public functions a job guarantee could fill",
+      "verdict": "fits",
+      "note": "Trucking industry white paper gives about 300 investigators for about 700,000 carriers; the understaffing point holds and is if anything understated",
+      "sources": [
+        {
+          "url": "https://truckload.org/wp-content/uploads/2026/06/FMCSA-Modernization-Reform-TCA-White-Paper.pdf",
+          "title": "TCA FMCSA Modernization Reform white paper (2026)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Social Security's administrative costs are about 1% or less of benefits, against an average 12.4% for private insurers",
+      "kind": "statistic",
+      "use": "Answers the 'bloated bureaucracy' objection by showing public administration is lean",
+      "verdict": "overstated",
+      "note": "The 12.4% (Woolhandler and Himmelstein 2017) is private health-insurance overhead; comparing it with a pension programme mixes unlike products, and the apt public comparator (Medicare, about 1.4%) carries known caveats",
+      "sources": [
+        {
+          "url": "https://politifact.com/factchecks/2017/sep/20/bernie-sanders/comparing-administrative-costs-private-insurance-a/",
+          "title": "PolitiFact: Comparing administrative costs of private insurance and Medicare",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The US labour share of income has fallen to historic lows",
+      "kind": "statistic",
+      "use": "Part of the case that precarity is structural, not cyclical",
+      "verdict": "fits",
+      "note": "BLS: nonfarm business labour share 52.8% in Q2 2026, lowest since 1947",
+      "sources": [
+        {
+          "url": "https://www.bls.gov/opub/ted/2026/labor-share-at-its-lowest-level-52-8-percent-in-second-quarter-2026.htm",
+          "title": "BLS TED: Labor share at its lowest level, 52.8 percent in Q2 2026",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "In Argentina's Plan Jefes, women (most participants) preferred the paid public jobs to cash transfers, and the shift to cash-only Familias was a step backward",
+      "kind": "empirical",
+      "use": "Main precedent that guaranteed jobs are valued over cash and do useful work",
+      "verdict": "fits",
+      "note": "Women were 64-74% of participants and interviewees uniformly preferred Jefes work; evidence is the author's own qualitative fieldwork",
+      "sources": [
+        {
+          "url": "https://levyinstitute.org/wp-content/uploads/2024/02/wp_519.pdf",
+          "title": "Tcherneva and Wray, Gender and the Job Guarantee (Levy WP 519)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tcherneva and Wray, Employer of Last Resort Program: A Case Study of Argentina's Jefes de Hogar Program",
+      "url": "https://tools.bard.edu/wwwmedia/resources/files/1253/WP 41 - Employer of Last Resort Program - A Case Study of Argentina_s Jefes de Hogar Program - Tcherneva _ Wray.pdf",
+      "relation": "Earlier ELR/buffer-stock framing; this paper reframes the JG as a permanent labour standard and public-service build-out",
+      "date": "2005"
+    },
+    {
+      "id": "P2",
+      "title": "Kasy and Lehner, Employing the unemployed of Marienthal: evaluation of a guaranteed job program",
+      "url": "https://www.inet.ox.ac.uk/news/worlds-first-universal-job-guarantee-boosts-wellbeing-and-eliminates-long-term-unemployment/",
+      "relation": "Rigorous pilot evaluation (cost about EUR 30k per participant, wellbeing gains) that the paper mentions but does not use",
+      "date": "2023"
+    },
+    {
+      "id": "P3",
+      "title": "Tcherneva (2020) The Case for a Job Guarantee",
+      "url": "",
+      "relation": "Same author's book-length case; this paper shifts emphasis from stabiliser to labour standard",
+      "date": "2020"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Job guarantee / employer of last resort",
+      "description": "A standing public offer of a job at a set wage and benefits to anyone willing to work",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Job guarantee as labour standard (public option for employment)",
+      "description": "Using a permanent public job offer to set enforceable floors on wages, benefits, hours and dignity that private employers must match",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Argentina Plan Jefes de Hogar",
+      "kind": "institution",
+      "apt": true,
+      "note": "Large-scale direct employment programme; apt, though short-lived"
+    },
+    {
+      "id": "A2",
+      "name": "Marienthal (Gramatneusiedl) universal job guarantee pilot, Austria",
+      "kind": "case",
+      "apt": true,
+      "note": "Cited as a launch example; its evaluation results are not used"
+    },
+    {
+      "id": "A3",
+      "name": "French Territoires Zero Chomeur de Longue Duree",
+      "kind": "institution",
+      "apt": true,
+      "note": "Live local job guarantee"
+    },
+    {
+      "id": "A4",
+      "name": "New Deal direct public employment",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used only as a political-window example"
+    },
+    {
+      "id": "A5",
+      "name": "Postwar Scandinavian tripartite wage bargaining",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Model for a negotiated labour standard"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Job-guarantee work would be low-value make-work for the 'unemployable'",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Jefes and other programmes produced community-valued projects; failures traced to funding and political will"
+    },
+    {
+      "id": "O2",
+      "text": "A job guarantee would create a bloated bureaucracy",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Blames outsourcing and cites low public admin costs, using an overstated comparison"
+    },
+    {
+      "id": "O3",
+      "text": "A job guarantee at a $20-type wage floor would be inflationary",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserted structural not inflationary; refers to earlier work without developing it"
+    },
+    {
+      "id": "O4",
+      "text": "JG jobs would compete with and undercut existing public employees and unions",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes clean separation is impossible"
+    },
+    {
+      "id": "O5",
+      "text": "Cost, financing and fiscal scale of a permanent job guarantee are not specified, and a high public wage floor may destroy marginal private jobs",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "No cost estimate or funding model"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Precarity is the business model.",
+      "where": "Section on precarious work"
+    },
+    {
+      "id": "Q2",
+      "text": "The JG is the institutional mechanism that does both at once",
+      "where": "Proposal"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Reframes the established JG/ELR from countercyclical buffer to a permanent labour standard and public-service build-out; a new framing of the author's own prior work.",
+      "refs": [
+        "P1",
+        "P3",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt working precedents (Jefes, Marienthal, French zero-unemployment territories), though the strongest evaluation evidence is left unused.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "P2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Specifies wage floor, benefits, multi-level administration and target sectors, but no costing, financing or phasing.",
+      "refs": [
+        "K2",
+        "Q2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the make-work objection with case evidence; inflation, cost and bureaucracy objections are asserted away.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Advocacy working paper with punchy aphorisms and repetition, mixed with long policy paragraphs; human-typical, polemical in places."
+  },
+  "first_public": "2026-04",
+  "first_public_basis": "Levy Institute working paper cover date"
+}

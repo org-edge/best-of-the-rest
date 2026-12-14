@@ -1,0 +1,179 @@
+{
+  "source_id": "AG49",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "At the Paris summit JD Vance said the AI future would not be won by hand-wringing about safety",
+      "kind": "empirical",
+      "use": "Key evidence that the summit pivoted from safety to acceleration",
+      "verdict": "fits",
+      "note": "The line appears in the published speech text",
+      "sources": [
+        {
+          "url": "https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/",
+          "title": "Spectator: JD Vance's full speech on AI",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The US and UK declined to sign the Paris declaration on inclusive and sustainable AI",
+      "kind": "empirical",
+      "use": "Shows breakdown of the Bletchley-Seoul consensus",
+      "verdict": "fits",
+      "note": "Widely reported; over 60 others signed",
+      "sources": [
+        {
+          "url": "https://www.semafor.com/article/02/11/2025/us-uk-refuse-to-sign-ai-safety-declaration-at-international-summit",
+          "title": "Semafor: US, UK refuse to sign AI declaration",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://techcrunch.com/2025/02/11/as-us-and-uk-refuse-to-sign-ai-action-summit-statement-countries-fail-to-agree-on-the-basics",
+          "title": "TechCrunch: US and UK refuse to sign",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The IPCC-style International AI Safety Report by 100 experts was relegated from the summit's main agenda",
+      "kind": "empirical",
+      "use": "Illustrates safety science being sidelined",
+      "verdict": "overstated",
+      "note": "The report (100 experts, IPCC-inspired) was published in January explicitly to inform the summit; 'relegated to a side-event' is a characterisation not confirmed by the official framing",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/news/first-international-ai-safety-report-to-inform-discussions-at-ai-action-summit",
+          "title": "UK Gov: First International AI Safety Report to inform discussions at AI Action Summit",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Including affected communities and Global South voices is the only way to develop effective AI safety solutions",
+      "kind": "causal",
+      "use": "Load-bearing for the call to move participatory work into the mainstream",
+      "verdict": "unverifiable",
+      "note": "Asserted from humanitarian experience; no evidence linking participation to AI safety outcomes is offered",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Birhane et al., Power to the People? Opportunities and Challenges for Participatory AI (EAAMO 2022)",
+      "url": "https://arxiv.org/abs/2209.07572",
+      "relation": "Already sets out participatory AI and the risk of participation-washing; the post applies it to summit politics",
+      "date": "2022-09"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Participatory AI",
+      "description": "Involving affected communities in the design, development and governance of AI systems",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Bridging AI safety and AI ethics communities",
+      "description": "Joining catastrophic-risk safety work with fairness and harms-focused ethics work",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "IPCC assessment model",
+      "kind": "institution",
+      "apt": true,
+      "note": "Fair comparison for the international AI science report"
+    },
+    {
+      "id": "A2",
+      "name": "Haiti 2010 earthquake humanitarian response failures",
+      "kind": "case",
+      "apt": true,
+      "note": "Real case of top-down aid failing communities; transfer to AI is asserted, not shown"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Participation can become 'participation washing' with no real influence",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named but no safeguard proposed"
+    },
+    {
+      "id": "O2",
+      "text": "Broad inclusion slows urgent international safety agreements and dilutes focus",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "What's needed even more is funding to Global South researchers",
+      "where": "AI and the Global South"
+    },
+    {
+      "id": "Q2",
+      "text": "what organisation wants to be responsible for a disaster?",
+      "where": "Where do we go now?"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates established participatory AI and safety-ethics bridging arguments, applied to a summit recap.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "IPCC and humanitarian cases are real and reasonable, but the transfer to AI governance is not developed.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "Calls for funding, inclusion and bridging communities are goals without an institutional mechanism.",
+      "refs": [
+        "Q1",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Participation-washing is named but not answered; trade-offs with speed are not considered.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "First-person event reportage with a punning title, rhetorical questions and British spelling; human-typical."
+  },
+  "first_public": "2025-02-21",
+  "first_public_basis": "Medium post date"
+}

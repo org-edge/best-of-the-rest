@@ -1,0 +1,187 @@
+{
+  "source_id": "SP02",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0613",
+      "use": "Low inter-reviewer reliability (mean r about 0.34) is a core problem the review documents; Bornmann et al. 2010 meta-analysis opened and confirms ICC .34 across 48 studies"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0624",
+      "use": "Reviewer shortage (Publons invitation ratios) motivates incentive interventions"
+    },
+    {
+      "id": "C3",
+      "text": "Randomised trials of peer review interventions are few (24 in a network meta-analysis) and show only small effects",
+      "kind": "empirical",
+      "use": "Grounds the conclusion that the evidence base is thin and more trials are needed",
+      "verdict": "fits",
+      "note": "Gaudino et al. (2021, JAHA) network meta-analysis of 24 RCTs: reviewer-level interventions improved quality by SMD 0.20 and lengthened review (SMD 0.15); effects small.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8475712",
+          "title": "Gaudino et al. (2021) Effects of experimental interventions to improve the biomedical peer-review process",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Bruce et al. (2016) Impact of interventions to improve the quality of peer review of biomedical journals: a systematic review and meta-analysis, BMC Medicine",
+      "url": "",
+      "relation": "Earlier synthesis of RCT evidence on review interventions; SP02 widens to all fields and adds philosophical purpose and abandonment options",
+      "source_ref": "",
+      "date": "2016"
+    },
+    {
+      "id": "P2",
+      "title": "Tennant et al. (2017) A multi-disciplinary perspective on emergent and future innovations in peer review, F1000Research",
+      "url": "",
+      "relation": "Earlier broad survey of peer review innovations; SP02 is a more evidence-graded update",
+      "source_ref": "",
+      "date": "2017-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0295",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0290",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0296",
+      "relation": "extends"
+    },
+    {
+      "id": "K4",
+      "name": "Experimental evaluation of peer review",
+      "description": "Testing peer review interventions with randomised and quasi-experimental multi-journal trials rather than adopting them on intuition",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0464",
+      "kind": "institution",
+      "apt": true,
+      "note": "Community review of preprints"
+    },
+    {
+      "id": "A2",
+      "name": "Statistical reviewers added at medical journals",
+      "kind": "institution",
+      "apt": true,
+      "note": "Largest quality gain among trialled interventions"
+    },
+    {
+      "id": "A3",
+      "name": "Single- vs double-blind conference review experiment (WSDM 2017)",
+      "kind": "case",
+      "apt": true,
+      "note": "Reviewers seeing identities favoured famous authors and top institutions"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0478",
+      "kind": "institution",
+      "apt": true,
+      "note": "Source of reviewer-invitation and motivation data"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0629",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Discussed as mixed evidence; no design answer"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0631",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Presented as a provocative option with arguments both ways; left open"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0630",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Ethics, consent and representativeness of trials acknowledged; multi-journal trials suggested but not shown feasible"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0633",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as the state of evidence"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Peer review can turn a world of science into a remote island.",
+      "where": "abandonment discussion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "An evidence-graded synthesis that updates earlier surveys and meta-analyses; the abandonment discussion and call to clarify purpose are framing, not a new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "K4"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Each intervention is tied to working cases and trials: PCI, statistical reviewers, blinding experiments, Publons data.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Offers a menu and a research agenda (RCTs, multi-journal studies, public signed review data) but no integrated design to pilot.",
+      "refs": [
+        "K4",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the main objections honestly but by design resolves none, leaving trial feasibility and open-identity risks open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Multi-author review prose; measured, hedged, many short subsections, occasional quotable line."
+  },
+  "first_public": "2025-01-27",
+  "first_public_basis": "PNAS online publication date (UChicago repository record)"
+}

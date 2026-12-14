@@ -1,0 +1,174 @@
+{
+  "source_id": "AG30",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2026-07-17",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0307",
+      "use": "The case on which the whole column rests"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0308",
+      "use": "Shows the legal framework leaves citizen-facing accountability gaps the column wants filled"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0309",
+      "use": "Supports the viability of domestic models for Korean-language public service"
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0310",
+      "use": "Working example of community-governed AI, the column's proposed next step"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Public AI Network (2024) Public AI: Infrastructure for the Common Good (white paper)",
+      "url": "https://zenodo.org/records/13914560",
+      "relation": "Sets out the public AI vision (universal access, accountability, public goods); the column applies it to Korea and lists accountability conditions for a state-procured service",
+      "date": "2024-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0123",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "relation": "extends",
+      "ref": "K-0151"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0218",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used critically: the column notes roads have no sunset clause, so the programme falls short of infrastructure"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0216",
+      "kind": "institution",
+      "apt": true,
+      "note": "Libraries and a Library of Congress AI workstation pilot as a model for public access"
+    },
+    {
+      "id": "A3",
+      "kind": "case",
+      "apt": true,
+      "note": "Working small-scale case of community AI",
+      "ref": "PR-0242"
+    },
+    {
+      "id": "A4",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Frames public AI as society's pushback against commodification",
+      "ref": "PR-0243"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0262",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes a surveillance firewall and restriction disclosure, but notes the bidding documents are silent; no enforcement design"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0263",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Quality gap and two-tier service acknowledged; public benchmarking measures but does not close it"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argues it differs because use is free on state terms, then concedes the funding terms expect monetisation",
+      "ref": "OB-0301"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0277",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Calls for parliamentary authorisation of post-2028 funding, without a path to secure it"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0264",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Kakao's distribution control and reliance on Nvidia hardware noted, not answered"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "South Korea just became the first G20 country to treat AI as public infrastructure",
+      "where": "opening"
+    },
+    {
+      "id": "Q2",
+      "text": "Roads do not have a sunset clause.",
+      "where": "middle"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies the established public-AI framing to a new national case and adds a concrete accountability checklist plus a community-AI next step.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Apt mix of libraries, Te Hiku Media and Polanyi, with the roads analogy used critically to expose the programme's sunset.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Five concrete conditions (firewall, independent auditor with civil society, disclosure, quarterly benchmarks, parliamentary funding) but no design for the auditor's powers or enforcement.",
+      "refs": [
+        "O1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the main objections honestly but resolves none: surveillance, quality gap, firm subsidy, sunset and dependence stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Polemical column; short punchy sentences, rhetorical questions, 'That is not a road' contrasts, sardonic asides, hortatory close."
+  }
+}

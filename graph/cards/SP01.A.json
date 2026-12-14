@@ -1,0 +1,239 @@
+{
+  "source_id": "SP01",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Some commercial science publishers earn profit margins approaching 40%, close to big tech",
+      "kind": "statistic",
+      "use": "Grounds the charge that publishers extract rent from the credentialing function",
+      "verdict": "fits",
+      "note": "Larivière et al. report Elsevier STM margin 30.6-38.9% (2006-13), Springer 35%, T&F 35.7%; RELX group 2023 margin 33.1%.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+          "title": "The Oligopoly of Academic Publishers in the Digital Era (Larivière et al. 2015)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.relx.com/media/press-releases/year-2024/relx-2023-results",
+          "title": "RELX 2023 Results",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In 2015 about 70% of social science and 50% of natural science articles were published by four commercial firms",
+      "kind": "statistic",
+      "use": "Shows market concentration that underpins publisher power",
+      "verdict": "overstated",
+      "note": "The cited source finds the top five publishers held 51% of SSH and 53% of NMS papers in 2013; concentration is real but the 70% SSH figure is not the field-wide share.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+          "title": "The Oligopoly of Academic Publishers in the Digital Era (Larivière et al. 2015)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "About 2% of scientific papers published in 2022 appear to come from paper mills",
+      "kind": "statistic",
+      "use": "Shows perverse publication incentives produce large-scale fraud",
+      "verdict": "fits",
+      "note": "Adam Day (Clear Skies) estimated 1.5-2% of 2022 papers; unpublished, method undisclosed, possibly an underestimate.",
+      "sources": [
+        {
+          "url": "https://www.plagiarismtoday.com/2023/11/09/researcher-claims-2-of-published-papers-resemble-paper-mill-works/",
+          "title": "Researcher Claims 2% of Published Papers Resemble Paper Mill Works",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "The Oligopoly of Academic Publishers in the Digital Era (Larivière, Haustein, Mongeon 2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+      "relation": "Documented concentration and margins; SP01 adds a society-led reform agenda on top",
+      "date": "2015-06"
+    },
+    {
+      "id": "P2",
+      "title": "Biomedical publishing: Past historic, present continuous, future conditional (Sever 2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10547197",
+      "relation": "Same decoupling and preprint-review direction; SP01 adds society endorsement boards and metric menus",
+      "source_ref": "SP03",
+      "date": "2023-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Society-owned nonprofit journals with outsourced production",
+      "description": "Academies and learned societies own journals and contract technical providers, keeping revenue and control in the community",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "Preprint endorsement boards",
+      "description": "Societies or editorial boards endorse preprints on preprint servers in place of journal acceptance",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Responsible research assessment",
+      "description": "Replacing impact factor and h-index with broader criteria, metric menus and top-n output lists (DORA, Leiden Manifesto)",
+      "relation": "extends"
+    },
+    {
+      "id": "K4",
+      "name": "Publish-review-curate (decoupled publishing)",
+      "description": "Dissemination via preprint, then independent review and curation, decoupled from a journal accept/reject decision",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Editorial board exodus to found a new journal (Topology to Journal of Topology; NeuroImage to Imaging Neuroscience)",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows boards can move prestige; Topology closed three years later"
+    },
+    {
+      "id": "A2",
+      "name": "Peer Community In (PCI)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Free journal-independent review of preprints"
+    },
+    {
+      "id": "A3",
+      "name": "eLife reviewed-preprint model",
+      "kind": "institution",
+      "apt": true,
+      "note": "No accept/reject; public assessments"
+    },
+    {
+      "id": "A4",
+      "name": "DORA and Utrecht University dropping impact factor",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working evaluation reforms"
+    },
+    {
+      "id": "A5",
+      "name": "Psychonomic Society partnership with Springer Nature",
+      "kind": "case",
+      "apt": true,
+      "note": "Society keeps titles and revenue via a contract with a commercial provider"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Alternative venues lack prestige, so researchers will not use them while careers depend on journal brand",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named; prestige itself is called the root problem, but no route out is given"
+    },
+    {
+      "id": "O2",
+      "text": "Societies depend on journal revenue and cannot afford to switch models",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Proposes direct funding of societies through grants and institutional support"
+    },
+    {
+      "id": "O3",
+      "text": "New incentive schemes and metrics will be gamed in turn",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged, with paper mills as an example, not answered"
+    },
+    {
+      "id": "O4",
+      "text": "Pay-to-publish models make publication depend on funding rather than quality",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named as a risk of APC models"
+    },
+    {
+      "id": "O5",
+      "text": "Commercial publishers can buy or replicate new infrastructure (preprint servers, review platforms) and recapture the rent",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "publishing should be by scientists for scientists",
+      "where": "conclusion"
+    },
+    {
+      "id": "Q2",
+      "text": "science controls science",
+      "where": "proposals"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A clear synthesis of known critiques (P1) with a modest new element in society endorsement boards (K2); the rest extends decoupled publishing and responsible assessment.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Several apt working precedents across publishing and assessment: board exoduses, PCI, eLife, DORA and a society-publisher contract.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Proposals are concrete in parts (society ownership, endorsement, top-n lists) but no transition path, funding sizes or sequencing are given.",
+      "refs": [
+        "K1",
+        "K2",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only the society-revenue objection gets an answer; prestige lock-in and gaming are left open and publisher recapture is not raised.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Measured academic prose with historical case narratives; long paragraphs, few rhetorical devices."
+  },
+  "first_public": "2025-01-27",
+  "first_public_basis": "PNAS online publication date (UChicago repository record); no earlier preprint found"
+}

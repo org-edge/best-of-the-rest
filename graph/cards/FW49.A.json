@@ -1,0 +1,237 @@
+{
+  "source_id": "FW49",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0462",
+      "use": "Evidence that AI helps less-experienced workers most in the short run"
+    },
+    {
+      "id": "C2",
+      "text": "In a BCG field experiment, below-average consultants gained about 43% with GPT-4 versus about 17% for above-average ones",
+      "kind": "statistic",
+      "use": "Second pillar of the skill-compression evidence the author then argues will reverse",
+      "verdict": "fits",
+      "note": "Dell'Acqua et al. report ~43% and ~17% gains over own baseline, with 12.2% more tasks and 25.1% faster on average",
+      "sources": [
+        {
+          "url": "https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf",
+          "title": "Dell'Acqua et al. (2023) Navigating the Jagged Technological Frontier",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Acemoglu (2024) estimates AI will add only about 0.7% to productivity over a decade",
+      "kind": "statistic",
+      "use": "The estimate the author argues underrates AI's impact",
+      "verdict": "fits",
+      "note": "Acemoglu estimates no more than 0.66% TFP over ten years, possibly under 0.53%",
+      "sources": [
+        {
+          "url": "https://nber.org/papers/w32487",
+          "title": "Acemoglu, The Simple Macroeconomics of AI (NBER w32487)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Top materials researchers roughly doubled output with AI while the bottom third gained little (Toner-Rodgers 2024)",
+      "kind": "empirical",
+      "use": "Main evidence for the thesis that higher-skilled workers will ultimately benefit more",
+      "verdict": "superseded",
+      "note": "Accurately reported the Nov 2024 paper; MIT disowned it in May 2025, after the article",
+      "sources": [
+        {
+          "url": "https://economics.mit.edu/news/assuring-accurate-research-record",
+          "title": "MIT Economics: Assuring an accurate research record",
+          "stance": "context",
+          "read": true,
+          "date": "2025-05-16"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "About 60% of 2018 US jobs were in occupation types that did not exist in 1940 (Autor et al.)",
+      "kind": "statistic",
+      "use": "Supports the reinstatement (new tasks) channel",
+      "verdict": "fits",
+      "note": "Autor et al. state the majority of current employment is in specialties introduced after 1940",
+      "sources": [
+        {
+          "url": "https://nber.org/papers/w30389",
+          "title": "Autor, Chin, Salomons, Seegmiller, New Frontiers (NBER w30389)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Acemoglu (2024) The Simple Macroeconomics of AI",
+      "url": "https://nber.org/papers/w32487",
+      "relation": "Uses the same task framework; the article disputes its low estimate without a rival quantification",
+      "date": "2024-05"
+    },
+    {
+      "id": "P2",
+      "title": "Acemoglu and Restrepo (2019) Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+      "url": "",
+      "relation": "Source of the displacement/reinstatement/productivity framework the article explains",
+      "date": "2019-03"
+    },
+    {
+      "id": "P3",
+      "title": "Autor et al. (2024) New Frontiers: The Origins and Content of New Work",
+      "url": "https://nber.org/papers/w30389",
+      "relation": "Evidence for reinstatement the article cites",
+      "date": "2022-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0239",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0232",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "name": "Worker-relative AI performance classification",
+      "description": "Classifying, task by task, whether AI outperforms a worker at a given skill percentile (via benchmarks and PIAAC) to predict automation versus augmentation",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0364",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Electricity as drop-in replacement before factory redesign, explaining slow early gains"
+    },
+    {
+      "id": "A2",
+      "name": "ATMs and bank teller employment",
+      "kind": "case",
+      "apt": true,
+      "note": "Automation of a task with employment growth via branch expansion"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0356",
+      "kind": "case",
+      "apt": true,
+      "note": "Customer-support, consulting and coding RCTs"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Early evidence shows AI helps low-skilled workers most, contradicting a high-skill-bias forecast",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argued away via performance ceilings and the Toner-Rodgers study, now discredited"
+    },
+    {
+      "id": "O2",
+      "text": "Measured productivity gains from AI are small so far",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "General-purpose-technology lag, illustrated by electrification's delayed gains"
+    },
+    {
+      "id": "O3",
+      "text": "If AI does most work, human work becomes pointless",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts leisure and human-connection roles keep value"
+    },
+    {
+      "id": "O4",
+      "text": "The proposed worker-relative framework is not quantified or tested",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; no occupation ranking given"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0469",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Economists often underestimate AI's potential impact",
+      "where": "Executive summary"
+    },
+    {
+      "id": "Q2",
+      "text": "AI is like a tsunami",
+      "where": "Section on lower-skilled workers"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A clear synthesis of the task framework plus a modest new lens (AI versus worker percentile) not developed in the prior work cited.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt precedents: electrification, ATMs and tellers, and randomised AI productivity trials.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The classification idea is sketched but not operationalised; policy is a generic call for redistribution.",
+      "refs": [
+        "K3",
+        "O4"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the slow-productivity objection; the central high-skill-bias claim rests on discredited evidence.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "C4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Explainer essay with headings, charts and footnotes; some stock dramatic lines ('tsunami', 'unprecedented'); otherwise plain."
+  },
+  "first_public": "2024-11-25",
+  "first_public_basis": "TDS post date"
+}

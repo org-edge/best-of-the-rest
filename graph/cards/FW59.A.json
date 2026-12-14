@@ -1,0 +1,219 @@
+{
+  "source_id": "FW59",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Altman's proposed American Equity Fund, funded by taxes on large company value and land, would pay each US adult about $13,500 a year after ten years",
+      "kind": "statistic",
+      "use": "the main example of tech-elite UBI the post critiques",
+      "verdict": "fits",
+      "note": "CNBC: 2.5% annual taxes on company market value and land; $13,500 per adult in 10 years, assuming asset values roughly double.",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/amp/2021/03/17/openais-altman-ai-will-make-wealth-to-pay-all-adults-13500-a-year.html",
+          "title": "OpenAI's Sam Altman: AI will generate enough wealth to pay each adult $13,500 a year",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "UBI descends from market-liberal proposals: Friedman's negative income tax and Nixon's Family Assistance Plan, which failed in Congress",
+      "kind": "precedent",
+      "use": "lineage showing UBI as compatible with shrinking the state",
+      "verdict": "fits",
+      "note": "Econlib credits Friedman (with Lampman) and records FAP's failure; it does not confirm the post's 1940s Treasury origin detail.",
+      "sources": [
+        {
+          "url": "https://www.econlib.org/library/Enc/NegativeIncomeTax.html",
+          "title": "Negative Income Tax (Econlib)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The pace and form of automation reflect corporate and political choices and incentives, not technological necessity",
+      "kind": "causal",
+      "use": "core premise: displacement is shaped, so policy should shape it rather than compensate",
+      "verdict": "fits",
+      "note": "Acemoglu & Restrepo argue markets give no reason for an efficient automation balance, citing tax bias toward capital and other market failures.",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w25682.pdf",
+          "title": "Acemoglu & Restrepo, The Wrong Kind of AI? (NBER w25682)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "A UBI lets firms automate knowing the state will absorb displaced workers, encouraging more automation and concentration",
+      "kind": "causal",
+      "use": "the post's distinctive argument that UBI is not neutral but enabling",
+      "verdict": "unverifiable",
+      "note": "A theoretical moral-hazard argument; no evidence found either way, and the post cites none.",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Acemoglu & Restrepo, The Wrong Kind of AI? Artificial Intelligence and the Future of Labor Demand (NBER w25682)",
+      "url": "https://www.nber.org/papers/w25682.pdf",
+      "relation": "Already argues automation's direction is a policy choice; FW59 applies this to critique UBI as a response.",
+      "date": "2019"
+    },
+    {
+      "id": "P2",
+      "title": "Altman, Moore's Law for Everything (2021), as reported by CNBC",
+      "url": "https://www.cnbc.com/amp/2021/03/17/openais-altman-ai-will-make-wealth-to-pay-all-adults-13500-a-year.html",
+      "relation": "The proposal critiqued.",
+      "date": "2021-03-16"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "Directed technological change (shaping automation through policy)",
+      "description": "Technology's direction responds to incentives, institutions and power, so policy can steer it toward labour-complementing uses",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Redistribution of power over technology (worker voice, ownership, governance)",
+      "description": "Alternative to post-hoc income redistribution: sectoral bargaining, workplace democracy, employee ownership, data and IP rules that give workers control over technological change",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0361",
+      "apt": true,
+      "note": "Used for UBI's market-liberal lineage; apt."
+    },
+    {
+      "id": "A2",
+      "name": "Amazon warehouse and retail self-checkout automation as managerial strategy",
+      "kind": "case",
+      "apt": true,
+      "note": "Shows automation choices driven by labour-cost strategy."
+    },
+    {
+      "id": "A3",
+      "name": "2023 Hollywood writers' and actors' strikes winning terms on AI use",
+      "kind": "case",
+      "apt": true,
+      "note": "Union bargaining shaping technology adoption."
+    },
+    {
+      "id": "A4",
+      "name": "Employee ownership (ESOPs)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working ownership model, though small in scale."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "UBI still reduces inequality and helps displaced workers, so it is worth having",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Conceded; argued insufficient rather than answered."
+    },
+    {
+      "id": "O2",
+      "text": "UBI funded by progressive taxes on corporations or land already redistributes wealth",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues ownership and control over technology stay concentrated even so."
+    },
+    {
+      "id": "O3",
+      "text": "AI may not cause mass automation, so the debate is premature",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues the power question matters whatever the scale of automation."
+    },
+    {
+      "id": "O4",
+      "text": "Worker veto or bargaining over technology may slow productivity growth and raise consumer costs",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised."
+    },
+    {
+      "id": "O5",
+      "text": "No path is given for enacting sectoral bargaining or ownership reforms against the same concentrated power the post describes",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Shared prosperity requires not just redistribution of income, but redistribution of power",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies directed-technology and power arguments from Acemoglu and labour-law scholarship to a critique of tech-elite UBI; a sharp synthesis rather than a new institution.",
+      "refs": [
+        "P1",
+        "K2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Apt precedents across lineage (NIT/FAP), automation strategy (Amazon), bargaining (Hollywood strikes) and ownership (ESOPs).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Alternatives are a list of policy directions (industrial policy, sectoral bargaining, ESOPs, data rules) with no mechanism tying them together or a path to test.",
+      "refs": [
+        "K3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the progressive-funding and scale objections; leaves open productivity costs, political feasibility and why not both UBI and power reforms.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Academic-polemical blog prose, link-dense, short declarative paragraphs, some rhetorical questions and loaded terms like 'tech oligarchy'."
+  },
+  "first_public": "2025-05-07",
+  "first_public_basis": "blog post date"
+}

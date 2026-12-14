@@ -1,0 +1,152 @@
+{
+ "source_id": "DX24",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-04",
+ "first_public_basis": "MOSIP 1.1.5 docs release date (2021-04-23); page may also appear in earlier doc versions",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Avoiding proprietary frameworks, using open standards and encapsulating unavoidable proprietary parts behind replaceable interfaces keeps countries free of vendor lock-in",
+   "kind": "causal",
+   "use": "Core rationale for the whole set of principles",
+   "verdict": "overstated",
+   "note": "Design lowers switching costs (Philippines split tenders), but DIAL's review finds no country has yet switched vendors and top integrators resisted MOSIP",
+   "sources": [
+    {
+     "url": "https://dial.global/wp-content/uploads/2024/03/MOSIP-Lessons-Learned.pdf",
+     "title": "DIAL: MOSIP Lessons Learned",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://spectrum.ieee.org/countries-debate-openness-of-future-national-ids",
+     "title": "IEEE Spectrum: Countries debate openness of future national IDs",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Biometric devices and ABIS plug into MOSIP through standard interfaces under a provider model, so components can be swapped",
+   "kind": "empirical",
+   "use": "Shows the modular ecosystem approach is workable",
+   "verdict": "fits",
+   "note": "Philippines procured device readers, biometrics and integration in separate tenders; vendors such as Idemia integrated with MOSIP",
+   "sources": [
+    {
+     "url": "https://spectrum.ieee.org/countries-debate-openness-of-future-national-ids",
+     "title": "IEEE Spectrum: Countries debate openness of future national IDs",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://dial.global/wp-content/uploads/2024/03/MOSIP-Lessons-Learned.pdf",
+     "title": "DIAL: MOSIP Lessons Learned",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "World Bank ID4D: Principles on Identification for Sustainable Development (2017)",
+   "url": "https://id4d.worldbank.org/guide/1-principles",
+   "relation": "Principles already call for open standards and vendor/technology neutrality; MOSIP turns them into software architecture rules",
+   "date": "2017"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0029",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0023",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Modular open-source foundational ID platform",
+   "description": "Foundational ID built as open-source, API-first, loosely coupled modules behind standard interfaces so countries configure features and swap vendors (biometric devices, ABIS, UIN generator)",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0023",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Open standards, no proprietary frameworks, and encapsulation of any proprietary part behind replaceable interfaces"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0027",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: who maintains and funds the platform is not discussed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Encryption and 'zero-knowledge' services address breaches, not state function creep"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Configurability (e.g. turning off fingerprints) is mentioned but exclusion is not discussed"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies ID4D's openness and vendor-neutrality principles and standard service-oriented design to a foundational ID platform; the packaging is useful but the principles themselves are not new.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 1,
+   "reason": "The page names no precedent or comparator system; its claims rest on design assertion alone.",
+   "refs": [
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Each principle maps to concrete architectural choices (APIs, provider interfaces, swappable UIN generator and dedup), and the software is deployed, though the page gives no test or evaluation path.",
+   "refs": [
+    "C2",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers lock-in by design but leaves maintenance funding, surveillance and exclusion open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Terse bulleted design documentation; no rhetoric, no argument beyond principle statements."
+ }
+}

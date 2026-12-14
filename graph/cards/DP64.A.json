@@ -1,0 +1,201 @@
+{
+  "source_id": "DP64",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Few invitees agree to serve on large mini-publics (a few percent); the Brussels G1000 needed tens of thousands of calls to fill about 700 seats",
+      "kind": "statistic",
+      "use": "grounds the volunteer problem: lot-chosen bodies are self-selected and epistemically less diverse than claimed",
+      "verdict": "fits",
+      "note": "G1000 recruited by random-digit dialling with a ~3% acceptance rate; 704 attended. Jacquet's cases range 1-20%, so 'few percent' for large assemblies holds.",
+      "sources": [
+        {
+          "url": "https://participedia.net/case/485",
+          "title": "Participedia: G1000 Citizens' Summit",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://equalitybylot.com/2017/02/17/explaining-non-participation-in-deliberative-mini-publics/",
+          "title": "Equality by Lot: Jacquet, Explaining non-participation in deliberative mini-publics",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Guerrero's epistemic case against elections rests largely on US examples and evidence",
+      "kind": "empirical",
+      "use": "supports the claim that the critique of elections is one-sided and ignores electoral-system variation",
+      "verdict": "fits",
+      "note": "Guerrero's lottocracy argument is framed around the US Congress and US policy, with no comparative electoral evidence.",
+      "sources": [
+        {
+          "url": "https://equalitybylot.com/2014/02/04/alexander-guerrero-the-lottocracy/",
+          "title": "Equality by Lot: Alexander Guerrero, The lottocracy (excerpt)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Guerrero, Against Elections: The Lottocratic Alternative (2014)",
+      "url": "https://equalitybylot.com/2014/02/04/alexander-guerrero-the-lottocracy/",
+      "relation": "the target; DP64 rebuts its epistemic case while keeping advisory assemblies",
+      "date": "2014"
+    },
+    {
+      "id": "P2",
+      "title": "Umbers, Against Lottocracy (EJPT 2021)",
+      "url": "https://equalitybylot.com/2019/03/22/umbers-against-lottocracy/",
+      "relation": "earlier critique on inequality, lobbying and non-transfer of deliberation; DP64 adds the agency, volunteer-diversity and expert-deference arguments and constructive assembly design",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0025",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0001",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Epistemic (not just descriptive) diversity in lot-chosen bodies",
+      "description": "Demographic quotas and weighted lotteries secure descriptive but not epistemic diversity, because volunteers resemble each other and categories miss within-group differences",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Brussels G1000 citizens' summit (2011)",
+      "kind": "case",
+      "apt": true,
+      "note": "recruitment burden and self-selection"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0042",
+      "kind": "institution",
+      "apt": true,
+      "note": "valuable advisory assembly"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0037",
+      "kind": "institution",
+      "apt": true,
+      "note": "geographically dispersed sessions"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0026",
+      "kind": "case",
+      "apt": true,
+      "note": "tokenistic reserved seats for people in deep poverty"
+    },
+    {
+      "id": "A5",
+      "ref": "PR-0027",
+      "kind": "institution",
+      "apt": true,
+      "note": "compulsory service considered and rejected"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Elections are epistemic disasters (voter ignorance, capture, short-termism), so lot is epistemically superior",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "argues the evidence is US-centric and one-sided and that electoral rules (e.g. PR) change outcomes"
+    },
+    {
+      "id": "O2",
+      "text": "Compulsory service would cure volunteer self-selection in lot-chosen bodies",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "rejects compulsion as conflicting with democratic values and inviting dishonest participation"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0001",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "her advisory-assembly proposals do not address governments ignoring or cherry-picking recommendations"
+    },
+    {
+      "id": "O4",
+      "text": "Weighted lotteries and reserved agenda roles for disadvantaged groups abandon the equal-chance rationale of sortition and require someone to choose the groups",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "make modesty inescapable",
+      "where": "conclusion (citing van Parijs)"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Joins existing critiques of lottocracy (Umbers, Lafont) but adds the volunteer/epistemic-diversity point and constructive design suggestions for advisory assemblies.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Apt real cases (G1000, Irish, UK and French assemblies, jury duty) used to support specific points.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete design suggestions (weighted lotteries as tests, dispersed sessions, reporting dissent, agenda roles for disadvantaged groups) are sketched but not assembled into a tested design.",
+      "refs": [
+        "Q1",
+        "K3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the two main counters to its critique, but its own proposals are exposed to cherry-picking of advisory outputs and to the equal-chance objection.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Analytic political philosophy; dense citation, long qualified sentences, measured tone; some placeholder page references in the served text."
+  },
+  "first_public": "2023",
+  "first_public_basis": "Springer online-first year (DOI s11158-023); candidates year 2024 is the issue year"
+}

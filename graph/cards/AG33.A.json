@@ -1,0 +1,164 @@
+{
+  "source_id": "AG33",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Signatories of the EU GPAI Code of Practice get a de facto grace period: treated as acting in good faith, with AI Office enforcement from August 2026 and August 2027 for models already on the market",
+      "kind": "empirical",
+      "use": "the main incentive the post identifies for signing",
+      "verdict": "fits",
+      "note": "Commission FAQ says signatories need not implement everything at once and will be treated as acting in good faith; enforcement powers start Aug 2026, legacy models Aug 2027",
+      "sources": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/signing-general-purpose-ai-code-practice",
+          "title": "European Commission FAQ on signing the GPAI Code of Practice",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.kslaw.com/news-and-insights/no-stop-the-clock-for-the-eu-ai-act-and-a-belated-general-purpose-ai-code-of-practice-what-does-this-mean-to-you",
+          "title": "King & Spalding: No stop the clock for the EU AI Act",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The Commission ruled out any 'stop the clock' pause, so GPAI obligations apply from 2 August 2025",
+      "kind": "empirical",
+      "use": "answers whether lobbying for a delay would succeed",
+      "verdict": "fits",
+      "note": "Confirmed by law-firm summary of the Commission statement",
+      "sources": [
+        {
+          "url": "https://www.kslaw.com/news-and-insights/no-stop-the-clock-for-the-eu-ai-act-and-a-belated-general-purpose-ai-code-of-practice-what-does-this-mean-to-you",
+          "title": "King & Spalding: No stop the clock for the EU AI Act",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The GPAI Code was drafted by 13 independent expert chairs with input from about 1,000 stakeholders",
+      "kind": "statistic",
+      "use": "establishes the code's process legitimacy",
+      "verdict": "fits",
+      "note": "13 independent specialists and 1,000+ stakeholders confirmed",
+      "sources": [
+        {
+          "url": "https://www.kslaw.com/news-and-insights/no-stop-the-clock-for-the-eu-ai-act-and-a-belated-general-purpose-ai-code-of-practice-what-does-this-mean-to-you",
+          "title": "King & Spalding: No stop the clock for the EU AI Act",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "European Commission, General-Purpose AI Code of Practice and FAQ (July 2025)",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/signing-general-purpose-ai-code-practice",
+      "relation": "the primary document; the post summarises it accurately but adds little analysis",
+      "date": "2025-07-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Voluntary code of practice as compliance route",
+      "description": "A non-binding code whose signatories gain a presumption of good-faith compliance with binding AI Act duties (co-regulation)",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0128",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0291",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "cites the Commission: no stop the clock, no pause"
+    },
+    {
+      "id": "O2",
+      "text": "It is unclear whether providers can sign only some chapters of the code",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "flagged as open; the Commission later said opting out loses benefits for those chapters"
+    },
+    {
+      "id": "O3",
+      "text": "The code does not explain how to produce the training-data summary the AI Act requires",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "deferred to the AI Office"
+    },
+    {
+      "id": "O4",
+      "text": "Providers drafting their own systemic-risk commitments may water down obligations (regulatory capture of the code)",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "de facto grace period",
+      "where": "incentives section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "An accurate explainer of the Commission's code; it restates the primary document without a new idea.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "No precedents drawn, e.g. no comparison with GDPR codes of conduct or other co-regulation.",
+      "refs": [
+        "P1"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Explains clearly how the code operates (documentation form, chapters, enforcement timeline) but proposes nothing of its own.",
+      "refs": [
+        "K1",
+        "Q1",
+        "C1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the delay question; chapter-by-chapter signing and data summaries left open; capture of the drafting not considered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Newsletter explainer; structured headings and bullet lists, neutral tone, dense with dates; British spelling."
+  },
+  "first_public": "2025-07-13",
+  "first_public_basis": "Substack post date"
+}

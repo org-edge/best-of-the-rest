@@ -1,0 +1,184 @@
+{
+ "source_id": "S10",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Aadhaar, UPI and FASTag contributed about 0.9% of India's GDP in 2022 and DPI could reach 2.9-4.2% of GDP by 2030",
+   "kind": "statistic",
+   "use": "Main economic justification for calling India's DPI a blueprint",
+   "verdict": "fits",
+   "note": "Matches the Nasscom-Arthur D. Little report (an industry-body projection of potential, upper bound given as 4% or 4.2%); the post does not name the source.",
+   "sources": [
+    {
+     "url": "https://thefederal.com/category/business/contribution-of-digital-infra-to-gdp-to-triple-by-2030-from-09-pc-in-2022-nasscom-110962",
+     "title": "Contribution of digital infra to GDP to triple by 2030 from 0.9 pc in 2022: Nasscom",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "India signed MoUs to share the India Stack at no cost with eight countries including Armenia, Sierra Leone and Mauritius",
+   "kind": "empirical",
+   "use": "Evidence that the model is exportable",
+   "verdict": "fits",
+   "note": "Eight MoUs announced September 2023, open-source at no cost; signing an MoU is not adoption.",
+   "sources": [
+    {
+     "url": "https://www.communicationstoday.co.in/india-signs-mous-with-8-countries-to-offer-dpi/",
+     "title": "India signs MoUs with 8 countries to offer DPI",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Nasscom & Arthur D. Little, Digital Public Infrastructure of India: Accelerating India's Digital Inclusion (2024)",
+   "url": "https://thefederal.com/category/business/contribution-of-digital-infra-to-gdp-to-triple-by-2030-from-09-pc-in-2022-nasscom-110962",
+   "relation": "Source of the GDP figures; the post restates its conclusions",
+   "date": "2024-01"
+  },
+  {
+   "id": "P2",
+   "title": "G20 New Delhi Leaders' Declaration DPI framework (2023)",
+   "url": "",
+   "relation": "Official framing of DPI as exportable public infrastructure that the post echoes",
+   "date": "2023-09"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0005",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Identity layer"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "Payments layer"
+  },
+  {
+   "id": "A3",
+   "name": "China WeChat Pay / Alipay private payment ecosystems",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Contrast case: private walled gardens harder to export"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Mentions government-overreach critics; answers only that open APIs enable private innovation"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Aadhaar exclusion not mentioned"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0021",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "UPI duopoly not mentioned"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Projection treated as proof that DPI works"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "India views digital as 'public infrastructure,'",
+   "where": "Opening"
+  },
+  {
+   "id": "Q2",
+   "text": "a 180-degree shift from the West where digital roads are private",
+   "where": "Opening"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Declares DPI a working blueprint while ignoring documented Aadhaar exclusion and UPI concentration already recorded in the graph (CL-0018, CL-0004).",
+   "refs": [
+    "O2",
+    "O3"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the Nasscom-ADL figures (P1) and the G20 DPI framing (P2) with no new analysis.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt but single-country anchoring, with China as a reasonable contrast; no other working DPI is examined.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Asserts governments should build ID and payment rails like roads; no funding, governance or adoption mechanism for other countries beyond MoUs.",
+   "refs": [
+    "Q1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "The one objection raised is answered by assertion; exclusion, concentration and causal-evidence objections are ignored.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short newsletter post; bullet takeaways, bold 'Straight Talk' verdict, promotional tone, unsourced figures."
+ },
+ "first_public": "2024-02-29",
+ "first_public_basis": "Substack post date"
+}

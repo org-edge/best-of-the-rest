@@ -1,0 +1,165 @@
+{
+ "source_id": "M11",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "India's digital lockers hold over 5.6 billion verifiable certificates used by more than 152 million people",
+   "kind": "statistic",
+   "use": "headline evidence of DPI scale and success",
+   "verdict": "fits",
+   "note": "Unsourced in the post, but consistent with official DigiLocker figures (3.7bn documents in 2019, 9.4bn issuances to 435m users by Dec 2024)",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/DigiLocker",
+     "title": "DigiLocker (Wikipedia, citing official figures)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0012",
+   "use": "the post presents Aadhaar-linked benefits as inclusive (vendor example) without noting documented exclusion"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "OECD, Digital public infrastructure for digital governments (2024)",
+   "url": "https://www.oecd.org/en/publications/digital-public-infrastructure-for-digital-governments_ff525dc8-en.html",
+   "relation": "gives the same component definition of DPI; the post restates it for beginners",
+   "date": "2024"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "kind": "institution",
+   "apt": true,
+   "note": "identity layer example"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0005",
+   "kind": "institution",
+   "apt": true,
+   "note": "payments layer example"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0007",
+   "kind": "institution",
+   "apt": true,
+   "note": "payments layer example"
+  },
+  {
+   "id": "A4",
+   "name": "India Account Aggregator consent-based data sharing",
+   "kind": "institution",
+   "apt": true,
+   "note": "data exchange layer example"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0025",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "listed as a challenge, no answer"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "data privacy listed as a challenge, no answer"
+  },
+  {
+   "id": "O3",
+   "text": "DPI concentrates cybersecurity risk (phishing, breaches) on shared rails",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "listed only"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not raised"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a rookie's guide to DPI",
+   "where": "title"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Presents Aadhaar-enabled benefits as an inclusion success without mentioning the documented exclusion of eligible beneficiaries already recorded in the graph",
+   "refs": [
+    "C2",
+    "O4"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the standard three-layer DPI definition found in OECD and CDPI material.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt, standard precedents for each layer, but only named, not analysed.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Describes the layered architecture but proposes nothing to build, pilot or test.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Lists divide, cybersecurity and privacy as challenges without answers and omits exclusion.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Beginner explainer; friendly, illustrative persona (vendor 'Akshaya'), even short sections, promotional tone."
+ },
+ "first_public": "2025-08-20",
+ "first_public_basis": "Medium post date (metadata shows 2025-09-21 edit)"
+}

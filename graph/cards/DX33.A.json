@@ -1,0 +1,174 @@
+{
+ "source_id": "DX33",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-11-05",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Singapore's NDI platform must serve over 4 million users and thousands of public and private relying parties",
+   "kind": "statistic",
+   "use": "the scale that justifies shared multi-tenant stacks and the resilience design",
+   "verdict": "overstated",
+   "note": "Government factsheets give 3.8 million users (early 2020) and over 4 million (2021), but about 110 then 340 agencies and private organisations, not thousands",
+   "sources": [
+    {
+     "url": "https://www.smartnation.gov.sg/files/press-releases/2020/factsheet-national-digital-identity-28feb20.pdf",
+     "title": "Smart Nation: Factsheet on National Digital Identity (Feb 2020)",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.smartnation.gov.sg/files/press-releases/2021/factsheet-singpass-national-digital-identity.pdf",
+     "title": "Smart Nation: Factsheet on Singpass (2021)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "All systems eventually fail, even top cloud providers, so national ID must be designed to minimise and tolerate outages",
+   "kind": "causal",
+   "use": "premise for active/active multi-zone design, auto-scaling and auto-healing",
+   "verdict": "fits",
+   "note": "Singpass itself suffered about 10 hours of outages in February 2018 from a vendor software bug and a roughly four-hour disruption in January 2023",
+   "sources": [
+    {
+     "url": "https://www.theonlinecitizen.com/2018/03/19/software-bug-in-security-system-caused-outages-to-singpass-and-corppass",
+     "title": "TOC: Software bug in security system caused outages to SingPass and CorpPass",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://mothership.sg/2023/01/singpass-temporarily-down-cdc-vouchers",
+     "title": "Mothership: Singpass services disrupted after launch of CDC vouchers",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "NIST SP 800-207, Zero Trust Architecture (2020)",
+   "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+   "relation": "the post applies NIST zero-trust principles and standard cloud high-availability patterns to a national ID platform; no new architecture is proposed",
+   "date": "2019-09"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Shared multi-tenant government cloud stack for national digital identity",
+   "description": "Running several national ID products on common infrastructure stacks on a government commercial cloud, with per-tenant isolation, active/active multi-zone resilience and layered zero-trust controls",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0034",
+   "apt": true,
+   "note": "the system described"
+  },
+  {
+   "id": "A2",
+   "name": "NIST SP 800-207 zero trust architecture",
+   "kind": "institution",
+   "apt": true,
+   "note": "standard adopted for security design"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Shared multi-tenant stacks concentrate risk: one deployment or misconfiguration can take down every tenant",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "per-project configuration isolation, automated regression tests, zero-downtime deployment and self-service config"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0024",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "active/active across three availability zones with load balancing, auto-scaling and auto-healing; micro-segmentation limits blast radius"
+  },
+  {
+   "id": "O3",
+   "text": "Infrastructure redundancy does not protect against software or vendor bugs that fail every replica at once",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not discussed, though Singpass's 2018 outage came from a vendor software bug that hardware backup did not cover"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "dependence on commercial cloud providers for critical national ID is not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Even the best cloud service providers encounter outages.",
+   "where": "Resiliency"
+  },
+  {
+   "id": "Q2",
+   "text": "Never trust, always verify",
+   "where": "Security"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies standard cloud resilience and NIST zero-trust patterns to a national ID platform; useful public documentation but no new idea.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Only the system itself and the NIST standard; no comparison with other national ID platforms or past incidents.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete, working architecture with named zones, controls and deployment practices that others could replicate.",
+   "refs": [
+    "K2",
+    "Q1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers infrastructure-level failure and multi-tenant blast radius; software-level common-mode failure and cloud dependence are not addressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Engineering blog adapted from a webinar: headed sections, diagrams, practitioner jargon, plain and unshowy."
+ }
+}

@@ -1,0 +1,180 @@
+{
+  "source_id": "AG21",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-08-18",
+  "first_public_basis": "Cambridge Core published-online date",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0289",
+      "use": "Shows the compute threshold already captures a growing set of private models, so the category is not a narrow frontier carve-out"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0290",
+      "use": "Grounds the argument that a fixed compute threshold will be quickly outpaced and cannot stably track risk"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0291",
+      "use": "Supports the second consequence: privatised risk definition and a legitimacy deficit"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Hooker (2024) On the Limitations of Compute Thresholds as a Governance Strategy",
+      "url": "https://arxiv.org/abs/2407.05694",
+      "relation": "Hooker critiques compute as a risk proxy; Carey uses that critique but goes further, treating 'systemic risk' itself as a legal category that institutionalises uncertainty",
+      "date": "2024-07"
+    },
+    {
+      "id": "P2",
+      "title": "Ebers (2024) Truly Risk-Based Regulation of Artificial Intelligence: How to Implement the EU's AI Act",
+      "url": "https://resolve.cambridge.org/core/journals/european-journal-of-risk-regulation/article/truly-riskbased-regulation-of-artificial-intelligence-how-to-implement-the-eus-ai-act/E526C1D0D7368F9691082220609D60F4",
+      "relation": "Ebers critiques the Act's risk-based design generally; Carey focuses on the GPAI systemic-risk category, its financial-sector lineage and the Code of Practice delegation",
+      "date": "2024"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0120",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "relation": "critiques",
+      "ref": "K-0128"
+    },
+    {
+      "id": "K3",
+      "relation": "proposes",
+      "ref": "K-0130"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used to show the term's origin as endogenous cascading failure and how GPAI usage departs from it",
+      "ref": "PR-0221"
+    },
+    {
+      "id": "A2",
+      "kind": "institution",
+      "apt": true,
+      "note": "Parallel EU use of an undefined systemic-risk category",
+      "ref": "PR-0222"
+    },
+    {
+      "id": "A3",
+      "kind": "institution",
+      "apt": true,
+      "note": "Contrast between risk-based scope and risk-management obligations",
+      "ref": "PR-0223"
+    },
+    {
+      "id": "A4",
+      "kind": "case",
+      "apt": true,
+      "note": "Law fixed on science that later moved, like the compute threshold",
+      "ref": "PR-0224"
+    },
+    {
+      "id": "A5",
+      "ref": "PR-0209",
+      "kind": "institution",
+      "apt": true,
+      "note": "The 10^25 FLOP presumption is the object of critique"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues the flexibility comes at the cost of legal certainty and shifts definition to private actors, with the compute growth evidence showing the anchor will drift",
+      "ref": "OB-0270"
+    },
+    {
+      "id": "O2",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Accepts the point but notes obligations remain vague and voluntary practice is not accountable regulation",
+      "ref": "OB-0271"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0266",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raised as part of the critique (sub-threshold models in critical infrastructure), not answered with an alternative trigger"
+    },
+    {
+      "id": "O4",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "The paper names downstream obligations as an option but does not develop an alternative design",
+      "ref": "OB-0272"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "the AI Act's use of systemic risk generates more uncertainty than it resolves",
+      "where": "abstract/introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "attempts to regulate uncertain futures resulting in regulatory uncertainty",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Compute-threshold critique exists (Hooker) and risk-based regulation critiques exist (Ebers); the new contribution is reading GPAI 'systemic risk' as an empty formula that institutionalises uncertainty and privatises definition.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt parallels: financial systemic risk, the DSA's undefined systemic-risk category, GDPR, and a fisheries rule overtaken by science.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A diagnostic critique; it mentions downstream obligations as an option but offers no worked alternative mechanism or test.",
+      "refs": [
+        "Q1",
+        "O4"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the future-proofing and existing-documentation objections, but leaves the compute-proxy problem and the 'what instead?' objection open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Formal legal-academic prose with long sentences, theory citations (Luhmann, Black, Renn) and structured sections; few rhetorical devices; British spelling."
+  }
+}

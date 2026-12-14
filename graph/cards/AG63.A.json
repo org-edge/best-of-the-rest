@@ -1,0 +1,233 @@
+{
+  "source_id": "AG63",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Under negligence, a frontier developer is liable only for skipping specific proven precautions; courts would not ask whether building or releasing the system was reasonable at all",
+      "kind": "causal",
+      "use": "Core reason existing law under-deters and strict liability is needed",
+      "verdict": "fits",
+      "note": "Matches the standard narrow scope of negligence; commentators agree negligence is hard to establish against AI developers",
+      "sources": [
+        {
+          "url": "https://www.lesswrong.com/posts/JQEeNgezmPBz6n2je/axrp-episode-28-tort-law-for-ai-risk-with-gabriel-weil",
+          "title": "AXRP 28: Tort law for AI risk with Gabriel Weil",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://lawreview.uchicago.edu/online-archive/holding-ai-accountable-addressing-ai-related-harms-through-existing-tort-doctrines",
+          "title": "Lior, Holding AI Accountable (2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Anthropic's SB 1047 proposal would impose liability only after an actual catastrophe and only if the developer fell short of best practices",
+      "kind": "empirical",
+      "use": "Foil against which the author's stronger regime is argued",
+      "verdict": "overstated",
+      "note": "Anthropic's August 2024 letter ties liability to the quality of the safety plan and keeps pre-harm injunctive relief; the 'only after catastrophe' framing fits its earlier amendment requests, not its final position",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/wp-content/uploads/2024/08/anthropic-sb1047-letter.pdf",
+          "title": "Anthropic letter to Governor Newsom on SB 1047 (Aug 2024)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The Price-Anderson liability cap combined with strengthened nuclear regulation has stifled nuclear power development",
+      "kind": "causal",
+      "use": "Cautionary precedent for capping liability and relying on prescriptive regulation",
+      "verdict": "overstated",
+      "note": "Price-Anderson is widely analysed as a subsidy that encouraged nuclear power; the stifling effect is attributable to regulation and costs, not the cap",
+      "sources": [
+        {
+          "url": "https://cato.org/regulation/winter-2002/determining-price-price-anderson",
+          "title": "Cato Regulation: Determining the Price of Price-Anderson",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Weil, Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (SSRN 4694006, 2024)",
+      "url": "https://papers.ssrn.com/abstract=4694006",
+      "relation": "The author's own law-review paper; this essay is its popular version with no substantive additions",
+      "date": "2024-01"
+    },
+    {
+      "id": "P2",
+      "title": "van der Merwe, Ramakrishnan, Anderljung, Tort Law and Frontier AI Governance (Lawfare, May 2024)",
+      "url": "https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance",
+      "relation": "Treats tort as subsidiary to regulation and doubts strict liability; Weil makes strict liability plus punitive damages the centrepiece",
+      "source_ref": "AG61",
+      "date": "2024-05-24"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0116",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Punitive damages for uninsurable AI risk",
+      "description": "Awarding punitive damages in near-miss cases that reveal catastrophic, uninsurable risk, so expected liability reaches harms too large to compensate",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Frontier AI as an abnormally dangerous activity",
+      "description": "Treating frontier AI training and deployment like blasting or wild animals, attracting strict liability regardless of precautions",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0117",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Strict liability for abnormally dangerous activities (blasting, wild animals)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Doctrinally apt: liability despite reasonable care for activities with residual risk"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0204",
+      "apt": true,
+      "note": "Used as a cautionary case; the causal reading is overstated (C3) but the contrast between compensation and deterrence is apt"
+    },
+    {
+      "id": "A3",
+      "name": "Protection of Lawful Commerce in Arms Act (2005) gun-maker liability shield",
+      "kind": "institution",
+      "apt": true,
+      "note": "Illustrates Congress blocking liability as backdoor regulation, a real political risk for AI liability"
+    },
+    {
+      "id": "A4",
+      "name": "FDA pre-market approval",
+      "kind": "institution",
+      "apt": true,
+      "note": "Offered as backstop if warning shots are too rare"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0252",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Liability only slows rollout when expected harm rivals benefits, which is when caution is warranted"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0250",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Punitive damages in near-miss cases price in the uninsurable tail"
+    },
+    {
+      "id": "O3",
+      "text": "Near-miss warning shots may be too rare relative to catastrophes for punitive damages to deter",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes; proposes FDA-style approval as a backstop"
+    },
+    {
+      "id": "O4",
+      "text": "Developers can shift to lax jurisdictions (regulatory arbitrage)",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Foreign developers remain liable where harm occurs, but enforcement is admitted to be hard"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0253",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; other tools needed"
+    },
+    {
+      "id": "O6",
+      "text": "Courts and juries lack any reliable way to estimate catastrophic tail risk, so punitive awards would be arbitrary",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Calls for better estimation methods but does not show courts could do it; the strongest gap"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Your AI breaks it? You buy it.",
+      "where": "Title"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Punitive damages keyed to revealed uninsurable risk is a genuinely new mechanism in AI governance, though the essay restates the author's own earlier paper rather than adding to it.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Apt legal precedents from several fields (strict liability doctrine, PLCAA, FDA approval); the Price-Anderson reading is stretched but the analogy itself is relevant.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A coherent chain: strict liability plus punitive damages plus mandatory insurance, with backstops; the missing part is how courts would quantify tail risk.",
+      "refs": [
+        "K2",
+        "K3",
+        "K4",
+        "O6"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers innovation and uninsurability objections directly, but leaves warning-shot rarity, arbitrage, diffuse harms and tail-risk estimation open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Brisk op-ed register with a punning title, concrete hypotheticals, some 'not X but Y' contrasts; human-typical legal voice."
+  },
+  "first_public": "2024-09-10",
+  "first_public_basis": "Noema essay date"
+}

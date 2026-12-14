@@ -1,0 +1,171 @@
+{
+  "source_id": "AG56",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "OpenAI's Democratic Inputs to AI program sought and funded pilots of democratic processes for deciding AI behaviour rules",
+      "kind": "empirical",
+      "use": "context and funding route for the proposed pilot",
+      "verdict": "fits",
+      "note": "OpenAI awarded grants to 10 teams from nearly 1,000 applicants; FreeDAO was not among the named winners",
+      "sources": [
+        {
+          "url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
+          "title": "Democratic inputs to AI grant program update (OpenAI)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The Freeos/DAOScape platform supports KYC-verified one-person-one-vote participation with no gas fees and scales to large public polls",
+      "kind": "empirical",
+      "use": "the infrastructure the whole mechanism depends on",
+      "verdict": "unverifiable",
+      "note": "Asserted by the platform's own team; no independent evidence of scale, KYC robustness or usage found",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Democratic Inputs to AI (OpenAI call, May 2023)",
+      "url": "https://openai.com/index/democratic-inputs-to-ai/",
+      "relation": "The program this application answers; funded teams used deliberation and collective dialogues without blockchain",
+      "date": "2023-05-25"
+    },
+    {
+      "id": "P2",
+      "title": "Fair algorithms for selecting citizens' assemblies (Flanigan, Procaccia et al., Nature 2021)",
+      "url": "https://a16zcrypto.com/posts/videos/algorithms-for-fair-manipulation-robust-and-transparent-sortition",
+      "relation": "Established sortition-selection methods; AG56 uses simple random draw from a self-selected crypto user pool",
+      "date": "2021-08-04"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Sortition and citizens' assemblies",
+      "description": "Random selection of a representative mini-public to deliberate and recommend or decide policy",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Sortition-based DAO for AI policy",
+      "description": "A randomly selected, paid assembly within a blockchain DAO drafts AI policy, tests it in token-incentivised public polls and has it ratified on-chain",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Citizens' assemblies (e.g., Ireland)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working precedent for sortition-based deliberation on contested policy"
+    },
+    {
+      "id": "A2",
+      "name": "Fractal democracy in DAOs",
+      "kind": "institution",
+      "apt": true,
+      "note": "Real but small, experimental DAO practice; weak evidence of legitimacy or scale"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A pool of KYC'd crypto-platform users is not representative of the public affected by AI",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Raises representation; answers with KYC and outreach, which does not fix self-selection"
+    },
+    {
+      "id": "O2",
+      "text": "Participation washing: the process lends legitimacy without real influence",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Live-streaming and transparency offered; does not address influence"
+    },
+    {
+      "id": "O3",
+      "text": "Special interests could manipulate the process",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Random selection plus one-person-one-vote KYC limits capture and Sybil attacks"
+    },
+    {
+      "id": "O4",
+      "text": "Randomly selected participants may be poorly informed on technical AI questions",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Expert briefings, moderators and subject-matter advisors"
+    },
+    {
+      "id": "O5",
+      "text": "A DAO has no authority over AI developers, so its policies need not be adopted",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised"
+    },
+    {
+      "id": "O6",
+      "text": "Token payments for participation attract mercenary or low-effort participants and tie the process to a speculative token",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised"
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Combines established sortition with DAO tooling and token incentives for AI policy; a new application, though each part exists.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Citizens' assemblies are an apt, working precedent; fractal DAO democracy is real but small and unproven.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A detailed process (selection, deliberation, polling, ratification) with KPIs and a 500-participant pilot, but the link from DAO decisions to AI developers is missing.",
+      "refs": [
+        "K2",
+        "C2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Resolves manipulation and information objections, but representativeness, participation washing, authority and token incentives stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Grant-application format; promotional, list-heavy, platform branding, KPIs tables, some crypto jargon."
+  },
+  "first_public": "2023-06-23",
+  "first_public_basis": "Medium post date (page metadata shows a 2023-12-17 later edit)"
+}

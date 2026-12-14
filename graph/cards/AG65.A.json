@@ -1,0 +1,172 @@
+{
+  "source_id": "AG65",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0297",
+      "use": "the rename and Lutnick's statement are the event the piece interprets"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0298",
+      "use": "shows the rebrand aligns with industry's 'speed over scrutiny' asks"
+    },
+    {
+      "id": "C3",
+      "text": "Of 10,068 public comments on the AI Action Plan, about 41% of Big Tech submissions supported accelerationism while nearly 94% of civil society respondents focused on public interest, responsible AI and safety",
+      "kind": "statistic",
+      "use": "main evidence that the shift ignores public preferences",
+      "verdict": "overstated",
+      "note": "Authors' own working paper: 10,068 comments, but only 16 Big Tech submissions and 9,318 'civil society' comments (largely individuals), labelled by an LLM with ~85% inter-model agreement on worldview; the precise percentages were not found in the text read and overstate precision.",
+      "sources": [
+        {
+          "url": "https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/Final_AWP_261.pdf",
+          "title": "Carvao, Yashiro, Jeloka: M-RCBG Associate Working Paper 261",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "A proposed moratorium on state AI legislation was stripped from the budget reconciliation bill in the Senate",
+      "kind": "empirical",
+      "use": "evidence of political resistance to deregulation",
+      "verdict": "fits",
+      "note": "Senate voted 99-1 on 1 July 2025 to remove the ten-year moratorium.",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2025/07/01/us-senate-removes-controversial-ai-moratorium-from-budget-bill",
+          "title": "TechCrunch: US Senate removes controversial AI moratorium from budget bill",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "The People Have Spoken: analysis of AI Action Plan public comments (Carvao, Yashiro, Jeloka, M-RCBG AWP 261)",
+      "url": "https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/Final_AWP_261.pdf",
+      "relation": "Same authors' underlying analysis; AG65 applies it to the AISI rename as an op-ed",
+      "date": "2025-06-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Pluralist AI standards platform",
+      "description": "A national AI standards body in which national security, public safety and innovation are co-equal aims, with transparent standard-setting and public and academic participation",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0119",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0149",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "US AI Safety Institute (NIST, 2023-2025) mission",
+      "kind": "institution",
+      "apt": true,
+      "note": "Accurately described as the baseline being abandoned"
+    },
+    {
+      "id": "A2",
+      "name": "California multi-stakeholder regulatory organization bill (Sen. McNerney)",
+      "kind": "case",
+      "apt": true,
+      "note": "Cited as a live alternative model, not yet in operation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0286",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Framed as a cover for no regulation rather than answered"
+    },
+    {
+      "id": "O2",
+      "text": "A security-focused mandate is measurable and tractable, whereas a broad 'safety' mandate is vague and hard to hold to account",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes security is measurable but only asserts that it is too narrow"
+    },
+    {
+      "id": "O3",
+      "text": "A pluralist, multi-aim standards body may stall or be captured by whichever stakeholder dominates",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "language is never neutral",
+      "where": "Introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "platform for pluralism",
+      "where": "Recommendations"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "An op-ed applying the authors' own comment analysis to the rename; the 'platform for pluralism' idea restates multi-stakeholder adaptive governance.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Accurate account of AISI's mission and a live California alternative, but no working precedent for the proposed body.",
+      "refs": [
+        "A1",
+        "A2",
+        "C1",
+        "C2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Recommendations (transparent standards, preserve safety research, participation) are listed without structure, powers or process.",
+      "refs": [
+        "K1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "National-security and measurability objections are named but not answered; capture of a pluralist body is not considered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Op-ed register with slogan-like phrases ('speed over scrutiny', 'accelerating past accountability') and a rallying close; moderate drama."
+  },
+  "first_public": "2025-07-03",
+  "first_public_basis": "Tech Policy Press article date"
+}

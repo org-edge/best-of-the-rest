@@ -1,0 +1,188 @@
+{
+  "source_id": "SP58",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-04-09",
+  "first_public_basis": "Scholarly Kitchen post date (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0624",
+      "use": "reviewer fatigue: delays come from getting reviewers to accept"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0613",
+      "use": "journal review is already 'a roll of the dice', used to rebut the varying-standards objection"
+    },
+    {
+      "id": "C3",
+      "text": "Reviewers are already using generative AI to write peer reviews",
+      "kind": "empirical",
+      "use": "shows the human element has already left peer review",
+      "verdict": "fits",
+      "note": "over 30% of Organization Science reviews used some AI; Pangram estimates 21% of ICLR 2026 reviews fully AI-generated",
+      "sources": [
+        {
+          "url": "https://source.washu.edu/2026/05/analysis-reveals-ais-impact-on-research-journals/",
+          "title": "Analysis reveals AI's impact on research, journals (WashU)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated",
+          "title": "Pangram predicts 21% of ICLR reviews are AI-generated",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Pioneering journals could reach 100% GenAI-based peer review by 2026",
+      "kind": "causal",
+      "use": "frames Option 1 as imminent",
+      "verdict": "unverifiable",
+      "note": "a forecast from a cited commentary; no read source shows a journal running fully AI review",
+      "sources": []
+    },
+    {
+      "id": "C5",
+      "text": "Because institutional reputation is at stake, institutional review committees will review their own staff's papers carefully and without bias",
+      "kind": "causal",
+      "use": "the incentive that makes Option 2 work",
+      "verdict": "unverifiable",
+      "note": "asserted without evidence; commenters argue the opposite (institutions favour their own staff)",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "King 2024, Reimagining Peer Review Needs Publishers and Institutions to Collaborate More (Exchanges)",
+      "url": "https://exchanges.warwick.ac.uk/index.php/exchanges/article/view/1519",
+      "relation": "argues for an institutional role alongside publishers; SP58 moves review itself into institutions with a head-of-institution endorsement",
+      "date": "2024"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Institution-led pre-submission review with endorsement",
+      "description": "An institutional research review committee reviews staff manuscripts and the head of institution (or a funder) signs an endorsement; journals then check scope, edit and publish without external peer review",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0285",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0287",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Institutional ethics review committees (IRBs)",
+      "kind": "institution",
+      "apt": true,
+      "note": "working institutional pre-approval of research, though for ethics not scientific merit"
+    },
+    {
+      "id": "A2",
+      "name": "Institutional procurement, recruitment and examination committees",
+      "kind": "analogy",
+      "apt": false,
+      "note": "administrative committees do not need field-specific expert judgment, so they do not show institutions can assess research quality"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Institutions will be biased in favour of their own staff's papers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "asserts reputation stakes will prevent it and that publishers are biased too"
+    },
+    {
+      "id": "O2",
+      "text": "Institutional review standards will vary widely between rich and poor institutions",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "replies that journal review is already random"
+    },
+    {
+      "id": "O3",
+      "text": "Institutions lack the field-specific expertise and capacity to review every manuscript",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "redefines what the committee does without showing it can be done"
+    },
+    {
+      "id": "O4",
+      "text": "Independent and unaffiliated researchers would be excluded from publishing",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "says journals already require affiliations"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0649",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "institutions with publication quotas would have an incentive to endorse weak or milled papers; not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "nothing but a roll of the dice",
+      "where": "Reflection on objections"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Moves review from publishers to institutions with formal endorsement, beyond P1's call for collaboration and K-0004's society endorsement boards, but institutional pre-publication review is a known practice.",
+      "refs": [
+        "P1",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Ethics committees are a partial parallel; administrative committees are inapt, and working precedents of agency internal scientific review are not used.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Committee review, endorsement letter, light journal checks and a multi-institution rule are specified; who pays, how quality is audited and how rejected papers are handled are missing.",
+      "refs": [
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Raises the main objections but answers them by pointing to flaws in the current system rather than resolving them; institutional conflicts of interest are unanswered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Numbered reflections, first-person and provocative; rhetorical questions and 'so, what's next' framing."
+  }
+}

@@ -1,0 +1,223 @@
+{
+ "source_id": "DX34",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-10-19",
+ "first_public_basis": "report launch date (World Bank virtual launch event)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Singpass is used by about 97% of eligible residents (over 4.5 million), across more than 2,000 public and private services and over 350 million transactions a year",
+   "kind": "statistic",
+   "use": "The headline evidence that Singapore's NDI model works at population scale",
+   "verdict": "fits",
+   "note": "Matches the government's March 2022 factsheet; the 97% refers to citizens and PRs aged 15+, and all figures are government-reported",
+   "sources": [
+    {
+     "url": "https://www.mddi.gov.sg/newsroom/singpass-factsheet-02032022/",
+     "title": "Singpass factsheet (March 2022)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.tech.gov.sg/singapore-digital-government-journey/digital-identity",
+     "title": "GovTech: Digital Identity",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Myinfo consented data sharing cut application times by up to 80% on average and raised business approval rates by up to 15%",
+   "kind": "statistic",
+   "use": "Main evidence of value from the data-sharing layer (APEX plus Myinfo)",
+   "verdict": "fits",
+   "note": "Same figures in the government factsheet and press coverage; self-reported by GovTech with no independent evaluation, and 'up to' framing",
+   "sources": [
+    {
+     "url": "https://www.mddi.gov.sg/newsroom/singpass-factsheet-02032022/",
+     "title": "Singpass factsheet (March 2022)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.computerweekly.com/news/252524009/Inside-Singapores-national-digital-identity-journey",
+     "title": "Computer Weekly: Inside Singapore's national digital identity journey",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Singpass evolved incrementally from a 2003 password single sign-on to an app-based identity with signing, wallet and data sharing",
+   "kind": "empirical",
+   "use": "Grounds the first lesson: evolve gradually rather than solving everything at once",
+   "verdict": "fits",
+   "note": "Independent coverage confirms the 2003 launch and staged expansion",
+   "sources": [
+    {
+     "url": "https://www.computerweekly.com/news/252524009/Inside-Singapores-national-digital-identity-journey",
+     "title": "Computer Weekly: Inside Singapore's national digital identity journey",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Estonia X-Road data exchange (as compared in the report)",
+   "url": "",
+   "relation": "APEX is contrasted with X-Road: lighter onboarding, central gateway, no formal operator",
+   "date": "2001"
+  },
+  {
+   "id": "P2",
+   "title": "World Bank ID4D country case studies and Principles on Identification",
+   "url": "",
+   "relation": "Same genre of descriptive country case study; DX34 adds the API-exchange layer",
+   "date": "2017"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Consented attribute sharing from authoritative sources (Myinfo model)",
+   "description": "A government aggregator pulls verified attributes from source agencies through an API exchange and passes them, with per-transaction user consent, to approved public and private relying parties, instead of a central data store",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Government API exchange with provider-paid capacity units (APEX)",
+   "description": "A central gateway bridging intranet and internet zones where providers buy throughput units and consumers subscribe free, with common API standards",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0034",
+   "apt": true,
+   "note": "The case described"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Comparison for APEX"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0047",
+   "apt": true,
+   "note": "GovTech as a statutory board under the PMO"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0024",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "A central data store was rejected; Myinfo pulls from authoritative sources per transaction"
+  },
+  {
+   "id": "O2",
+   "text": "Countries without universal foundational ID face harder onboarding, so the model may not transfer",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Advises adapting rather than copying, without saying how"
+  },
+  {
+   "id": "O3",
+   "text": "Users do not want the government to see which services they share data with",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Decentralised and federated models are being explored"
+  },
+  {
+   "id": "O4",
+   "text": "On-premises capacity limits peak demand and cloud migration demands scarce security skills",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cloud redesign planned"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Function creep and state access risks are not discussed"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "APEX runs on a commercial API platform; dependency not treated as a risk"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "directly replicating their approach",
+   "where": "Lessons (advising against)"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A descriptive country case study in the established ID4D genre; Myinfo and APEX are documented, not proposed",
+   "refs": [
+    "P1",
+    "P2",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "The subject is itself a working precedent, documented in detail and compared aptly with X-Road",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Explains architecture, onboarding, consent, pricing units and governance of a working system with a staged path; transfer to other contexts is left to the reader",
+   "refs": [
+    "K2",
+    "K3",
+    "C3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves the central-store risk by design but leaves transferability, government visibility of sharing and scaling open, and does not raise function creep or vendor dependency",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long multilateral case-study report, technical and promotional in places, diagrams and fact boxes, no rhetoric"
+ }
+}

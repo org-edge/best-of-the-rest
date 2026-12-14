@@ -1,0 +1,159 @@
+{
+  "source_id": "SP44",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Of 22 comments in a multi-LLM meta-review of one fMRI preprint, 9 were nonsensical and 6 merely parroted the paper (as rated by the first author)",
+      "kind": "statistic",
+      "use": "The core evidence that AI review was weaker than human review on this paper",
+      "verdict": "unverifiable",
+      "note": "Internal coding by the paper's own first author; no external record exists to check it either way.",
+      "sources": []
+    },
+    {
+      "id": "C2",
+      "text": "LLM reviews produce convincing review-like text but are weaker than human reviewers at finding deep problems, so they need much more evaluation before use in real peer review",
+      "kind": "empirical",
+      "use": "The post's conclusion",
+      "verdict": "fits",
+      "note": "Consistent with later evidence that human scores predict acceptance better than AI scores and that AI reviews converge; but large studies find GPT-4 comment overlap with humans comparable to human-human overlap, which the post does not engage.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2605.03202",
+          "title": "Stop Automating Peer Review Without Rigorous Evaluation",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.01783v1",
+          "title": "Liang et al. Can large language models provide useful feedback on research papers?",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Liang W et al. (2023/2024) Can large language models provide useful feedback on research papers? A large-scale empirical analysis",
+      "url": "https://arxiv.org/abs/2310.01783v1",
+      "relation": "Large-sample overlap study; SP44 is a single-paper qualitative audit with a category scheme for AI comments",
+      "date": "2023-10-03"
+    },
+    {
+      "id": "P2",
+      "title": "Poldrack R (2025) Reviewing scientific papers with AI, Part 2: meta-review with multiple LLMs",
+      "url": "https://russpoldrack.substack.com/p/reviewing-scientific-papers-with",
+      "relation": "Introduces the tool that this post evaluates",
+      "date": "2025-05-21"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Multi-LLM meta-review",
+      "description": "Several LLMs review a paper under codenames and a further model merges them into a meta-review and concerns table",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Human journal reviews of the same manuscript as benchmark",
+      "kind": "case",
+      "apt": true,
+      "note": "Real reviews of the same preprint give a fair comparison point"
+    },
+    {
+      "id": "A2",
+      "name": "Dog-fooding (testing a tool on one's own work)",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Fair description of the evaluation design"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A single paper is not enough to judge AI review",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; promises more systematic work"
+    },
+    {
+      "id": "O2",
+      "text": "Human reviews were condensed by another LLM before comparison, so the comparison itself depends on AI",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Noted, not addressed"
+    },
+    {
+      "id": "O3",
+      "text": "The rater of the AI comments was the paper's own first author, unblinded to source, so ratings may favour human critiques",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0618",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The four-way category scheme (nonsensical, parroting, minor-new, shallow-aligned) is a useful new framing on top of large overlap studies, but the evaluation itself is a case study.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Benchmarks against real reviews of the same paper but cites no wider evidence on AI reviewing.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A working open tool and a concrete pre-submission use, but no test design for the stronger claim about real review.",
+      "refs": [
+        "K2",
+        "O1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Caveats are named honestly but none is resolved, and rater bias goes unmentioned.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Lab-notebook blog post; long pasted model output, plain tone, explicit caveats."
+  },
+  "first_public": "2025-05-29",
+  "first_public_basis": "Substack post date"
+}

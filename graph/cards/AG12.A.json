@@ -1,0 +1,178 @@
+{
+ "source_id": "AG12",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Meta restricted LLaMA weights to approved researchers, but they leaked within about a week",
+   "kind": "empirical",
+   "use": "Shows that access restrictions are fragile, so democratising use and development has hard-to-reverse consequences",
+   "verdict": "fits",
+   "note": "Released to researchers 24 Feb 2023; a 4chan torrent link appeared about a week later.",
+   "sources": [
+    {
+     "url": "https://www.deeplearning.ai/the-batch/how-metas-llama-nlp-model-leaked",
+     "title": "How Meta's LLaMA NLP model leaked (The Batch)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "BLOOM was built by over 1,000 volunteer researchers and works in 46 languages",
+   "kind": "empirical",
+   "use": "Example of democratising AI development through open collaboration",
+   "verdict": "fits",
+   "note": "BigScience: 1,000+ researchers from 70+ countries; 46 natural and 13 programming languages.",
+   "sources": [
+    {
+     "url": "https://bigscience.huggingface.co/blog/bloom",
+     "title": "BLOOM (BigScience blog)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The De-democratization of AI: Deep Learning and the Compute Divide in AI Research (Ahmed and Wahed, 2020)",
+   "url": "https://arxiv.org/abs/2010.15581",
+   "relation": "Treats democratisation narrowly as access to compute for research; this paper separates four meanings and subordinates access to democratic governance",
+   "source_ref": null,
+   "date": "2020-10"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Four meanings of AI democratisation",
+   "description": "Democratising AI use, development, profits and governance are distinct and can conflict; democratic governance should decide which forms of access are desirable",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0154",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0137",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0205",
+   "name": "FDA pre-market drug approval",
+   "kind": "institution",
+   "apt": true,
+   "note": "Model of an expert regulator deciding access to risky products"
+  },
+  {
+   "id": "A2",
+   "name": "Meta Community Forum deliberative pilots",
+   "kind": "case",
+   "apt": true,
+   "note": "Working example of a firm using representative deliberation on platform governance"
+  },
+  {
+   "id": "A3",
+   "name": "BigScience BLOOM open collaborative model development",
+   "kind": "case",
+   "apt": true,
+   "note": "Working example of democratised development"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0275",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues democratisation of governance should decide access, using staged release and structured access rather than equating democratisation with openness"
+  },
+  {
+   "id": "O2",
+   "text": "Self-selected participatory processes have weak legitimacy and are unrepresentative",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Recommends representative deliberation through sortition-based assemblies"
+  },
+  {
+   "id": "O3",
+   "text": "Democratic governance bodies only apply within national borders, while AI's effects are global",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named as a limitation, not resolved"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0295",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged: nothing binds labs to follow deliberative outputs"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "AI democratisation is not inherently good",
+   "where": "Section 1"
+  },
+  {
+   "id": "Q2",
+   "text": "AI democratisation is a multifarious and sometimes conflicting concept",
+   "where": "Abstract"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A useful new framing that separates four meanings and ranks governance above access; a conceptual synthesis rather than a new institution.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working examples: FDA-style regulation, Meta's deliberative pilots, BLOOM and documented model leaks.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Names concrete methods (staged release, structured access, sortition assemblies) and how governance should gate access, but not how decisions bind developers.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves the openness-versus-misuse and self-selection objections, but leaves cross-border legitimacy and enforceability of deliberative outputs open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Clear academic taxonomy with tables of goals and methods; British spelling, balanced and measured, little rhetoric."
+ },
+ "first_public": "2023-03",
+ "first_public_basis": "arXiv v1 (month from arXiv identifier 2303.12642; abs page showed no submission history)"
+}

@@ -1,0 +1,134 @@
+{
+  "source_id": "AG31",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-07-21",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The Commission's GPAI guidelines define general-purpose AI models as those trained with more than 10^23 FLOP that can generate language, images or video",
+      "kind": "empirical",
+      "use": "Sets the scope of the obligations the issue reports",
+      "verdict": "fits",
+      "note": "Commission news release of 18 July 2025 states the 10^23 FLOP indicative criterion",
+      "sources": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-providers-general-purpose-ai-models",
+          "title": "Commission publishes guidelines for providers of GPAI models",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Meta declined to sign the GPAI Code of Practice, calling it overreach that will stunt growth",
+      "kind": "empirical",
+      "use": "Main industry reaction reported",
+      "verdict": "fits",
+      "note": "Joel Kaplan's LinkedIn post, reported 18 July 2025",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2025/07/18/meta-refuses-to-sign-eus-ai-code-of-practice",
+          "title": "TechCrunch, Meta refuses to sign EU's AI code of practice",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Commission publishes guidelines for providers of general-purpose AI models (18 July 2025)",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-providers-general-purpose-ai-models",
+      "relation": "Primary source the newsletter summarises; the issue adds no analysis of its own beyond curation",
+      "date": "2025-07-18"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0128",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Presumption of conformity via GPAI Code of Practice",
+      "description": "Signing and following the voluntary Code gives providers a presumption of compliance with AI Act Articles 53 and 55",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Frontier AI Safety Policies (company frameworks)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Quoted analysis likens the Code's Framework requirement to existing lab safety frameworks"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "The GPAI Code goes beyond the AI Act's scope and imposes disproportionate burdens that hurt legal certainty and growth",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Industry objections (Meta, ITI, CCIA) are reported without response"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0265",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised: providers helped shape the Code they are presumed to comply with"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "focus enforcement on monitoring signatories' adherence to the code",
+      "where": "signing invitation item"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "A news digest that restates primary Commission releases (P1) and others' analysis; no idea of its own.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Only one parallel, via the quoted analysis, to company safety frameworks.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "Proposes nothing; it describes the Code's mechanism as reported by others.",
+      "refs": [
+        "Q1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Reports objections from industry without answering any; capture concerns not raised.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Newsletter digest, neutral summaries with block quotes, bullet-like items, no authorial voice."
+  }
+}

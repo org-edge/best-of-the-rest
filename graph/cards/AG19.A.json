@@ -1,0 +1,199 @@
+{
+  "source_id": "AG19",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-05",
+  "first_public_basis": "arXiv v1 (month from identifier 2505.00616; abs page showed no history)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Voluntary AI standards such as the NIST AI RMF already carry legal force through tort law, as evidence of reasonable care",
+      "kind": "causal",
+      "use": "Central premise: documentation duties are already latent in negligence law",
+      "verdict": "overstated",
+      "note": "Courts may treat standards and custom as evidence of due care and can demand more than custom (T.J. Hooper), but no court has yet applied the AI RMF; 'legal force' stretches 'admissible evidence'",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_T.J._Hooper",
+          "title": "The T.J. Hooper (1932)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Price-Anderson-style liability caps for certified-compliant developers can incentivise voluntary adoption of rigorous safety standards",
+      "kind": "precedent",
+      "use": "Supports the proposed federal certification programme with capped liability",
+      "verdict": "overstated",
+      "note": "Price-Anderson's stated purpose was to encourage private investment, paired with mandatory licensing and a pooled insurance layer; it is not evidence that caps induce voluntary safety adoption",
+      "sources": [
+        {
+          "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/nuclear-insurance.html",
+          "title": "NRC Backgrounder on Nuclear Insurance",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Many frontier labs appear not to follow NIST GV-1.3-007 on plans to halt unacceptably risky development",
+      "kind": "empirical",
+      "use": "Shows the gap that disclosure and liability are meant to close",
+      "verdict": "unverifiable",
+      "note": "Rests on a cited secondary assessment; no primary audit of lab practice found",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Weil, Tort law should be the centerpiece of AI governance (Lawfare, 2024)",
+      "url": "https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance",
+      "relation": "Weil argues for strict liability and insurance; this paper instead works through negligence, documentation and a safe harbour",
+      "date": "2024-08"
+    },
+    {
+      "id": "P2",
+      "title": "Anderljung et al., Frontier AI Regulation (2023)",
+      "url": "https://arxiv.org/abs/2307.03718",
+      "relation": "Earlier proposal of standards, reporting and compliance mechanisms; this paper adds the tort route and a nuclear-style cap",
+      "date": "2023-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0116",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0118",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "Certified safe harbour with capped liability",
+      "description": "Federal certification of frontier developers' risk management in exchange for a liability cap, modelled on Price-Anderson",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0204",
+      "apt": false,
+      "note": "Used to argue caps buy voluntary safety; in fact caps sit alongside mandatory licensing and were meant to enable investment"
+    },
+    {
+      "id": "A2",
+      "name": "DO-178C aviation software assurance",
+      "kind": "institution",
+      "apt": true,
+      "note": "Documentation and third-party verification in a safety-critical software field"
+    },
+    {
+      "id": "A3",
+      "name": "CVE coordinated vulnerability disclosure",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working disclosure regime for software flaws"
+    },
+    {
+      "id": "A4",
+      "name": "Fukushima pre-accident 'strategic overlooking'",
+      "kind": "case",
+      "apt": true,
+      "note": "Illustrates costs of opacity in a high-hazard industry"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Documentation duties will slow AI progress",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues documentation enables trusted, sustainable deployment as in aviation"
+    },
+    {
+      "id": "O2",
+      "text": "Voluntary standards are unenforceable",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Relies on tort using standards as evidence, which C1 overstates"
+    },
+    {
+      "id": "O3",
+      "text": "A liability cap blunts deterrence and shifts catastrophic tail risk onto the public",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Paper concedes the cap does not limit actual harm but gives no answer"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0250",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed beyond noting tort acts ex post"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "current opacity serves no stakeholder's interests",
+      "where": "thesis"
+    },
+    {
+      "id": "Q2",
+      "text": "the cap on liability does not limit the actual risk of harm",
+      "where": "Price-Anderson discussion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Combines the tort-as-governance line (P1, K1) with a nuclear-style certification and cap (K3); a new synthesis rather than a new institution.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Several apt software and safety precedents (DO-178C, CVE, Fukushima), but the key Price-Anderson parallel is misapplied.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Documentation duties and a certified safe harbour are sketched, but who certifies, cap size and how compliance is verified are left open.",
+      "refs": [
+        "K3",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only the slowdown objection is answered; the paper itself notes caps leave harm unchanged and does not address moral hazard or catastrophic tails.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Academic, long, heavy on citations and case studies; even paragraphs, some stock phrasing, measured tone."
+  }
+}

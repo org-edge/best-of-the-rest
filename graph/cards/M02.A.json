@@ -1,0 +1,180 @@
+{
+ "source_id": "M02",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The 2025 State of DPI report finds at least 64 countries with DPI-like digital ID, 97 with DPI-like payments and 103 with DPI-like data exchange",
+   "kind": "statistic",
+   "use": "headline output of the mapping method",
+   "verdict": "fits",
+   "note": "Biometric Update's report on the IIPP 2025 State of DPI report gives the same counts",
+   "sources": [
+    {
+     "url": "https://www.biometricupdate.com/202511/global-but-uneven-progress-made-on-digital-public-infrastructure-iipp-report",
+     "title": "Global but uneven progress made on DPI: IIPP report",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "What do we know about the state of DPI in the world? Preliminary insights from the DPI Map (IIPP blog)",
+   "url": "https://medium.com/iipp-blog/what-do-we-know-about-the-state-of-dpi-in-the-world-preliminary-insights-from-the-dpi-map-51d5e49f299b",
+   "relation": "earlier DPI Map output; M02 explains the classification method behind it",
+   "date": "2024-07"
+  },
+  {
+   "id": "P2",
+   "title": "DPI conceptualisation and measurement (Eaves et al., UCL)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10210968/1/Eaves_dpi_conceptualisation_and_measurement.pdf",
+   "relation": "the attribute framework M02 operationalises into 48 variables",
+   "date": "2025"
+  },
+  {
+   "id": "P3",
+   "title": "World Bank ID4D global dataset",
+   "url": "https://id4d.worldbank.org/global-dataset",
+   "relation": "earlier cross-country dataset limited to identity; M02 covers three system types against normative attributes",
+   "date": "2017"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "DPI-like classification with work-in-progress tagging",
+   "description": "Counting systems as DPI-like only when public evidence shows normative attributes across 48 variables, tagging partial cases as work in progress rather than excluding them, updated quarterly",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Italy's dual digital identities (SPID and CIE)",
+   "kind": "case",
+   "apt": true,
+   "note": "illustrates differing governance of parallel ID systems"
+  },
+  {
+   "id": "A2",
+   "name": "Bosnia and Herzegovina single agency for ID and data-exchange registries",
+   "kind": "case",
+   "apt": true,
+   "note": "contrasting consolidated governance"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "early reference case"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "early reference case"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Counting DPI broadly dilutes the concept and overstates global progress",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "evidence threshold for inclusion plus a separate work-in-progress tag"
+  },
+  {
+   "id": "O2",
+   "text": "Uneven government transparency biases counts toward countries that publish documentation",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledged only"
+  },
+  {
+   "id": "O3",
+   "text": "Translation and local terminology lead to misclassification of systems",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "translation checks with contributors and government representatives"
+  },
+  {
+   "id": "O4",
+   "text": "National-only mapping misses sub-national DPI components",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as next step"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0015",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "will never be a perfect science",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Operationalises an existing attribute framework into a transparent, graded classification; a useful new method application rather than a new concept.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt illustrative country cases and builds on existing datasets, though few external parallels for the measurement method itself.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "P3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete method: 48 variables, evidence-based inclusion rule, work-in-progress tag, quarterly updates, translation checks and a feedback channel; testable and already running.",
+   "refs": [
+    "K2",
+    "O1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers over-counting and translation risks but leaves transparency bias, sub-national scope and the design-versus-outcome gap open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Explanatory methods blog in plain institutional prose, candid about limits, with concrete country vignettes."
+ },
+ "first_public": "2026-03-13",
+ "first_public_basis": "Medium post date"
+}

@@ -1,0 +1,162 @@
+{
+  "source_id": "FW23",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In the OpenResearch US trial, $1,000/month for three years reduced recipients' work (labour-force participation about 2 pp, about 1.3-1.4 fewer hours/week) and household earned income by at least about 21 cents per dollar transferred",
+      "kind": "statistic",
+      "use": "Core evidence that unconditional cash has a real work cost in a high-income setting",
+      "verdict": "fits",
+      "note": "Matches the first NBER version; the revised paper reports larger effects (participation -4.1 pp, household income -28 cents per dollar)",
+      "sources": [
+        {
+          "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+          "title": "Vivalt et al. The Employment Effects of a Guaranteed Income (NBER w32719)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The OpenResearch trial found no meaningful gains in job quality or human capital from unconditional cash",
+      "kind": "empirical",
+      "use": "Rebuts the claim that cash lets people search for better jobs or train",
+      "verdict": "fits",
+      "note": "Authors rule out even small job-quality improvements; no significant effect on degrees, larger point estimates for the young",
+      "sources": [
+        {
+          "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+          "title": "Vivalt et al. The Employment Effects of a Guaranteed Income (NBER w32719)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Vivalt, Rhodes, Bartik, Broockman, Miller (2024) The Employment Effects of a Guaranteed Income",
+      "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+      "relation": "The study under review; the post interprets rather than extends it",
+      "date": "2024-07"
+    },
+    {
+      "id": "P2",
+      "title": "Banerjee, Niehaus, Suri (2019) Universal Basic Income in the Developing World",
+      "url": "https://www.nber.org/papers/w25598.pdf",
+      "relation": "Developing-country evidence of no systematic work reduction, which the US result contrasts with",
+      "date": "2019-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0220",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "Child-targeted cash transfers ('give parents money')",
+      "description": "Directing unconditional cash to families with children rather than to all adults",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "OpenResearch unconditional cash RCT (Texas and Illinois, 2020-2023)",
+      "kind": "case",
+      "apt": true,
+      "note": "A large RCT of $1,000/month; apt for 'give people money', weaker for permanent, financed UBI, as the post says"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A temporary, untaxed, small-scale transfer cannot test a permanent, financed UBI (no inflation, tax or general-equilibrium effects)",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Accepted as a limit; the post calls it a weak test of UBI"
+    },
+    {
+      "id": "O2",
+      "text": "The trial ran through Covid and effects concentrate in subgroups, so the work reduction is overstated",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Reported (Santens) but not settled"
+    },
+    {
+      "id": "O3",
+      "text": "Working less is a benefit (leisure, care), not a cost",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues productive work has social value and recipients showed no offsetting gains in skills, job quality or wealth"
+    },
+    {
+      "id": "O4",
+      "text": "Work reductions reflect high effective marginal tax rates in existing welfare; a UBI replacing welfare would change incentives",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Noted, not analysed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Give Parents Money rather than Give People Money",
+      "where": "Conclusion"
+    },
+    {
+      "id": "Q2",
+      "text": "You have to squint to find any positive effects other than",
+      "where": "Results discussion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A careful reading of one study; the child-transfer conclusion is an existing policy idea.",
+      "refs": [
+        "P1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Anchored on a strong, apt RCT and its limits, with brief contrast to other evidence.",
+      "refs": [
+        "A1",
+        "P2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Interpretation, not a design; 'give parents money' is a direction with no mechanism.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Names the main counter-readings fairly and answers the 'less work is good' one; the external-validity and Covid objections stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long blog commentary built on block quotes, conversational, dry asides and irony; human-typical, uneven paragraphing."
+  },
+  "first_public": "2024-09-03",
+  "first_public_basis": "Substack post date"
+}

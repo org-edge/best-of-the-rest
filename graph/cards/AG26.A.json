@@ -1,0 +1,186 @@
+{
+  "source_id": "AG26",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-09-25",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Switzerland's Apertus, built by public institutions, is a fully open model trained on publicly available data and tailored to local languages",
+      "kind": "empirical",
+      "use": "proof of concept that a public-option model can be built",
+      "verdict": "fits",
+      "note": "Built by EPFL, ETH Zurich and CSCS; open weights, data and code; public data honouring opt-outs; 1,000+ languages incl. Swiss German",
+      "sources": [
+        {
+          "url": "https://ai.epfl.ch/?p=16335",
+          "title": "EPFL AI Center: Apertus, a fully open, transparent, multilingual language model",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "New York's Empire AI joined seven universities with the state to build shared AI compute sited at the University at Buffalo",
+      "kind": "empirical",
+      "use": "example of public compute infrastructure (the bottom layer of the stack)",
+      "verdict": "fits",
+      "note": "Seven founding institutions, $250m state capital grant, compute centre on UB campus",
+      "sources": [
+        {
+          "url": "https://www.governor.ny.gov/news/governor-hochul-launches-empire-ai-consortium-make-new-york-global-leader-artificial",
+          "title": "Governor Hochul launches Empire AI consortium (Apr 2024)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Vanderbilt Policy Accelerator, The Global Rise of Public AI (2025)",
+      "url": "https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2025/05/05220054/The-Global-Rise-of-Public-AI.pdf",
+      "relation": "source of the layered public-AI stack and the Empire AI example the post relies on",
+      "date": "2025-05"
+    },
+    {
+      "id": "P2",
+      "title": "Public AI Network, Public AI White Paper (2024)",
+      "url": "https://zenodo.org/records/13914560/files/Public%20AI%20White%20Paper-15.pdf",
+      "relation": "same proposal of public infrastructure, data and open models",
+      "date": "2024-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0123",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Public option (competing alongside private providers)",
+      "description": "A public provider that competes with private firms rather than replacing them, as USPS does with UPS/FedEx",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0215",
+      "apt": true,
+      "note": "USPS competing with UPS and FedEx: the core framing of a public option"
+    },
+    {
+      "id": "A2",
+      "name": "Empire AI (New York public research compute consortium)",
+      "kind": "institution",
+      "apt": true,
+      "note": "working public compute; checked in C2"
+    },
+    {
+      "id": "A3",
+      "name": "Apertus (Swiss public open LLM)",
+      "kind": "institution",
+      "apt": true,
+      "note": "working public model; the post itself notes it is too small to compete"
+    },
+    {
+      "id": "A4",
+      "name": "Public universities alongside private ones",
+      "kind": "analogy",
+      "apt": true,
+      "note": "apt for co-existence of public and private providers"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Government is incompetent at running services (the DMV stereotype)",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "points to USPS's logistics record; rudeness is not incompetence"
+    },
+    {
+      "id": "O2",
+      "text": "What 'democratically determined' goals and 'freely available' access mean in practice is unspecified",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "concedes the framework is hand-wavey"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0261",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "concedes Apertus is too small but offers no funding path"
+    },
+    {
+      "id": "O4",
+      "text": "Public digital projects are vulnerable to policy reversal and privatisation",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "raised only by a commenter (municipal Wi-Fi sold off)"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a bit hand-wavey",
+      "where": "proposal section"
+    },
+    {
+      "id": "Q2",
+      "text": "holds the door open",
+      "where": "response to market objection"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Popularises the public-AI stack from the Vanderbilt and Public AI papers; the Post Office framing is fresh but the content is not.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Apt, working precedents for each layer (USPS, public universities, Empire AI, Apertus).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Four layers named with no governance, funding or access rules; the author calls it hand-wavey.",
+      "refs": [
+        "Q1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Rebuts the competence stereotype but concedes the vagueness and scale gaps and misses political reversal.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conversational newsletter voice, personal backstory, humour (lunch-closed moderation), asides and long quoted excerpts."
+  }
+}

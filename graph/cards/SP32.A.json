@@ -1,0 +1,183 @@
+{
+  "source_id": "SP32",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0619",
+      "use": "Shows the scale a single publisher's contamination reached"
+    },
+    {
+      "id": "C2",
+      "text": "Wiley estimated in 2024 that 10-13% of submissions to its journals showed signs of paper-mill activity",
+      "kind": "statistic",
+      "use": "Shows prevalence at submission across a large publisher",
+      "verdict": "fits",
+      "note": "Wiley's pilot flagged 10-13% of ~10,000 monthly submissions across 270+ titles; flags are not rejections, and coverage is pilot journals only.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2024/03/14/up-to-one-in-seven-of-submissions-to-hundreds-of-wiley-journals-show-signs-of-paper-mill-activity",
+          "title": "Up to one in seven submissions to hundreds of Wiley journals flagged by new paper mill tool",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "About 400,000 papermilled articles exist in the literature (2024 European Journal of Public Health estimate)",
+      "kind": "statistic",
+      "use": "Sizes the contamination of the record",
+      "verdict": "fits",
+      "note": "The EJPH 2024 conference abstract (Abalkina) gives 'at least 400,000' citing an unnamed estimate; consistent with Day's ~70,000/year 2022 analysis.",
+      "sources": [
+        {
+          "url": "https://refubium.fu-berlin.de/handle/fub188/46493?show=full",
+          "title": "Commercialization of scientific misconduct: the challenge of paper mills (Abalkina, EJPH 2024)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.plagiarismtoday.com/2023/11/09/researcher-claims-2-of-published-papers-resemble-paper-mill-works/",
+          "title": "Researcher Claims 2% of Published Papers Resemble Paper Mill Works",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Digital magic, or the dark arts of the 21st century (Byrne & Christopher 2020, FEBS Letters)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7648613",
+      "relation": "Earlier account of paper mill features and detection; SP32 is a narrative overview adding recent cases",
+      "date": "2020-07"
+    },
+    {
+      "id": "P2",
+      "title": "Revealed: The inner workings of a paper mill (Perron et al. 2021)",
+      "url": "https://retractionwatch.com/2021/12/20/revealed-the-inner-workings-of-a-paper-mill",
+      "relation": "Primary investigation of a mill; SP32 summarises the phenomenon without new data",
+      "source_ref": "SP59",
+      "date": "2021-12-20"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0294",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0293",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0470",
+      "apt": true,
+      "note": "Hindawi special-issue infiltration and mass retraction"
+    },
+    {
+      "id": "A2",
+      "name": "United2Act paper mill statement",
+      "kind": "institution",
+      "apt": true,
+      "note": "Cross-stakeholder response the author critiques as weak"
+    },
+    {
+      "id": "A3",
+      "name": "Kraft papermaking and black liquor waste",
+      "kind": "analogy",
+      "apt": false,
+      "note": "Opening analogy carries no argumentative weight about how mills work"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Generative AI will make paper mill output harder to detect",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserted as a worry"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0638",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Special issues and guest editors identified as the weak point; no remedy proposed"
+    },
+    {
+      "id": "O3",
+      "text": "Relying on volunteer sleuths is unsustainable and exposes them to retaliation",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Described through whistleblower examples"
+    },
+    {
+      "id": "O4",
+      "text": "Institutional publication quotas drive demand, so detection alone will not shrink the market",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Attributed to human nature instead"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "self-appointed blackboard monitor of Science",
+      "where": "the heroes"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "A narrative overview of a phenomenon already well documented (P1, P2); proposes no new concept.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Real cases (Hindawi, United2Act, BMJ) are apt, but the opening analogy is decorative and judged inapt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No mechanism is offered; the only response discussed (United2Act) is dismissed without an alternative.",
+      "refs": [
+        "A2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Problems are listed but none answered, and the demand-side driver is waved off as human nature.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Chatty serialised blog with long footnotes, asides, nicknames and British spelling; human-typical irregular rhythm."
+  },
+  "first_public": "2025",
+  "first_public_basis": "candidates year; Substack post date not found in one search"
+}

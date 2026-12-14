@@ -1,0 +1,196 @@
+{
+  "source_id": "SP11",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Hyperauthorship has surged, with highly cited physicists averaging hundreds of coauthors per paper by 2019",
+      "kind": "empirical",
+      "use": "The causal mechanism offered for the h-index's decline",
+      "verdict": "fits",
+      "note": "Independent Nature Index analysis shows physical-science author counts quadrupling 2012-2016 and 1,000-author papers rising from zero to ~100.",
+      "sources": [
+        {
+          "url": "https://www.nature.com/nature-index/news/paper-authorship-goes-hyper",
+          "title": "Paper authorship goes hyper (Nature Index)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The h-index's rank correlation with award-based reputation in physics fell from about 0.34 in 2010 to about 0 by 2019",
+      "kind": "statistic",
+      "use": "Headline finding behind the title",
+      "verdict": "fits",
+      "note": "Primary result on 4,000 scientists with several robustness checks (other statistics, award subsets, excluding hyperauthors); no independent replication found. Minor 0.33/0.34 inconsistency between text and abstract.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2102.03234",
+          "title": "The h-index is no longer an effective correlate of scientific reputation",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Fractional counting (h-frac) restores the correlation and predicts future awards better than the h-index",
+      "kind": "empirical",
+      "use": "Supports the proposed remedy",
+      "verdict": "fits",
+      "note": "Shown in the paper's own data across four fields and two databases (mean tau 0.32 vs 0.16 in 2019); untested outside highly cited researchers.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2102.03234",
+          "title": "The h-index is no longer an effective correlate of scientific reputation",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Egghe 2008, Mathematical theory of the h- and g-index in case of fractional counting of authorship",
+      "url": "https://econpapers.repec.org/RePEc:bla:jamist:v:59:y:2008:i:10:p:1608-1616",
+      "relation": "h-frac is Egghe's fractional h-index; this paper's contribution is the large empirical test against awards",
+      "date": "2008"
+    },
+    {
+      "id": "P2",
+      "title": "h-index and its alternative: A Review",
+      "url": "https://arxiv.org/pdf/1811.03308",
+      "relation": "Surveys the many earlier coauthor-adjusted variants (hI, hm, hp) the paper tests against",
+      "date": "2018-11"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "critiques",
+      "ref": "K-0303"
+    },
+    {
+      "id": "K2",
+      "name": "Fractional citation counting (h-frac)",
+      "description": "Divide each paper's citations by its author count before computing the h-index",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Hyperauthorship",
+      "description": "Papers with hundreds or thousands of authors, concentrated in particle physics and large consortia",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Major scientific awards and academy memberships as a reputation benchmark",
+      "kind": "analogy",
+      "apt": true,
+      "note": "1,848 awards used as ground truth; a reasonable but biased proxy for peer recognition"
+    },
+    {
+      "id": "A2",
+      "name": "Earlier award-based validations of the h-index (Sinatra 2016, Ioannidis 2016)",
+      "kind": "case",
+      "apt": true,
+      "note": "Same validation design on smaller award sets"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Fractional credit penalises collaboration and team science",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Shows prolific collaborators keep high h-frac ranks; no penalty seen among top physicists"
+    },
+    {
+      "id": "O2",
+      "text": "Fractional indices are harsh on early-career researchers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Argues its simple scheme avoids the recursive cause, but does not test junior researchers"
+    },
+    {
+      "id": "O3",
+      "text": "Awards are a biased proxy for reputation, so correlation with awards may reward the same biases",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "text": "Results from highly cited scientists may not hold for typical researchers or for evaluation uses",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Robustness check on the bottom half by citations and with hyperauthors removed"
+    },
+    {
+      "id": "O5",
+      "text": "Equal splitting ignores author order and contribution, and invites gaming by trimming author lists",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "no longer an effective correlate of scientific reputation",
+      "where": "title"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The index is Egghe's (2008); the new contribution is a large, longitudinal empirical test showing when and why the h-index decoupled from reputation.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Validation design mirrors earlier award-based studies at much larger scale; hyperauthorship trend independently documented.",
+      "refs": [
+        "A1",
+        "A2",
+        "C1"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A precise, parameter-free formula with a demonstrated test; adoption by databases is straightforward, though not discussed.",
+      "refs": [
+        "K2",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Collaboration-penalty and generalisation objections answered with data; award bias, junior researchers and gaming remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Plain technical prose, many figures and robustness tables; no rhetoric beyond the assertive title."
+  },
+  "first_public": "2021-02",
+  "first_public_basis": "arXiv v1 (identifier 2102.03234)"
+}

@@ -1,0 +1,189 @@
+{
+  "source_id": "FW51",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "OpenAI's Industrial Policy for the Intelligence Age gives no funding mechanism, tax rate or specification of worker voice",
+      "kind": "empirical",
+      "use": "Core of the vagueness critique",
+      "verdict": "fits",
+      "note": "Coverage confirms no specific tax rate, no capitalisation of the wealth fund and no detail on worker representation",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/04/06/openais-vision-for-the-ai-economy-public-wealth-funds-robot-taxes-and-a-four-day-work-week/",
+          "title": "TechCrunch: OpenAI's vision for the AI economy",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0453",
+      "use": "OpenResearch UBI results cut both ways, undercutting OpenAI's UBI framing"
+    },
+    {
+      "id": "C3",
+      "text": "Morgan Stanley found AI-related job cuts gave UK firms an 8% net job loss in a year, twice the international average",
+      "kind": "statistic",
+      "use": "Shows displacement is already happening",
+      "verdict": "fits",
+      "note": "Survey of firms using AI for a year in five sectors, not economy-wide",
+      "sources": [
+        {
+          "url": "https://www.eweek.com/news/ai-job-losses-uk-morgan-stanley-report/",
+          "title": "eWeek: UK leads major economies in AI-related job losses",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "McKinsey estimates generative AI could automate activities taking up to 70% of employees' working time, hitting high-wage knowledge workers as hard as administrative staff",
+      "kind": "statistic",
+      "use": "Grounds the argument that AI displacement has a broader political constituency than past automation",
+      "verdict": "fits",
+      "note": "McKinsey: gen AI and other technologies could automate activities absorbing 60-70% of time, a technical potential; it puts half of work automated between 2030 and 2060. Main page refused (site error); overview page and Fast Company read.",
+      "sources": [
+        {
+          "url": "https://www.mckinsey.com/mgi/overview/2023/the-economic-potential-of-generative-ai-the-next-productivity-frontier",
+          "title": "McKinsey Global Institute (2023) The economic potential of generative AI (overview)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.fastcompany.com/90919913/pov-ai-corporate-profits-4-trillion-research",
+          "title": "Fast Company on McKinsey gen AI report",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "OpenAI, Industrial Policy for the Intelligence Age: Ideas to Keep People First (2026)",
+      "url": "https://openai.com/index/industrial-policy-for-the-intelligence-age/",
+      "relation": "The paper critiqued",
+      "date": "2026-04-06"
+    },
+    {
+      "id": "P2",
+      "title": "Gizmodo: OpenAI releases its vague vision for reorganizing society around superintelligence",
+      "url": "https://gizmodo.com/openai-releases-its-vague-vision-for-reorganizing-society-around-superintelligence-2000742906",
+      "relation": "Same-week press critique making the vagueness point",
+      "date": "2026-04-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Corporate agenda-setting in AI policy",
+      "description": "AI firms authoring the policy frame for the disruption they create, a form of pre-emptive regulatory capture",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0220",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0225",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "OpenResearch unconditional cash study",
+      "kind": "case",
+      "apt": true,
+      "note": "Funded by Altman; used fairly as ambiguous evidence"
+    },
+    {
+      "id": "A2",
+      "name": "Industry spending on pro-AI political action committees",
+      "kind": "case",
+      "apt": true,
+      "note": "Supports the capture concern"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Industry input is legitimate and some of OpenAI's proposals are sensible",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Concedes the content; objects to ownership of the debate, not the ideas"
+    },
+    {
+      "id": "O2",
+      "text": "The critique offers no alternative process or design for who should set the agenda",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed beyond calling for affected voices"
+    },
+    {
+      "id": "O3",
+      "text": "Conflict-of-interest critique judges the messenger rather than the proposals' merit",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "intentionally early and exploratory",
+      "where": "Quoting OpenAI"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "The vagueness and conflict-of-interest critique appeared in press coverage the same week; adds a design-practitioner voice.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt evidence (OpenResearch, PAC spending) but no precedents of how comparable policy agendas were set well.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "A critique with no proposed process or alternative; calls for inclusion without saying how.",
+      "refs": [
+        "O2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Fairly concedes merit in the proposals but leaves the ad hominem and no-alternative objections open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Essayistic Medium post; measured, linked sources, some rhetorical framing ('destination without a journey')"
+  },
+  "first_public": "2026-04-11",
+  "first_public_basis": "Medium post date"
+}

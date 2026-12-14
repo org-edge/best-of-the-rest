@@ -1,0 +1,169 @@
+{
+ "source_id": "DX26",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016",
+ "first_public_basis": "report year per candidates file; World Bank repository posting 2017-03",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The 2012 biometric voter registration produced about 2.7 million deduplicated entries, the most comprehensive adult register",
+   "kind": "statistic",
+   "use": "Proposed seed for the integrated system",
+   "verdict": "fits",
+   "note": "Carter Center: 2,692,635 registered voters, fingerprint matching, 9,890 possible duplicates flagged",
+   "sources": [
+    {
+     "url": "https://cartercenter.org/resources/pdfs/news/peace_publications/election_reports/sierra-leone-final-101613.pdf",
+     "title": "Carter Center: Sierra Leone 2012 elections final report",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "About 78% of children under five have their birth registered, but records are paper-based and unreliable",
+   "kind": "statistic",
+   "use": "Basis for digitising the birth register as the root of identity",
+   "verdict": "fits",
+   "note": "MICS 2010 reports 78% under-five birth registration",
+   "sources": [
+    {
+     "url": "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_sl2010a_eng.pdf",
+     "title": "Sierra Leone MICS 2010 report",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The national ID (NRS) covered only about 300,000 people, about 5% of the population, so identity was fragmented across five unlinked systems",
+   "kind": "statistic",
+   "use": "Core diagnosis motivating an integrated system",
+   "verdict": "unverifiable",
+   "note": "No independent count of NRS cardholders found; card's existence confirmed but not coverage",
+   "sources": [
+    {
+     "url": "https://www.ecoi.net/en/document/1138604.html",
+     "title": "ecoi.net: Sierra Leone national identity cards",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Gelb and Clark (2013) Identification for Development: The Biometrics Revolution (CGD WP 315)",
+   "url": "https://www.cgdev.org/sites/default/files/1426862_file_Biometric_ID_for_Development.pdf",
+   "relation": "General case for integrated biometric foundational ID; the diagnostic applies it to Sierra Leone with costed steps",
+   "date": "2013"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0008",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Integrated civil registration and ID merging functional registries",
+   "description": "Build a foundational ID by merging the best existing functional registers (voter, social security, national ID) and linking a digitised birth register under one autonomous agency with a unique number",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Sierra Leone NASSIT biometric social security register",
+   "kind": "case",
+   "apt": true,
+   "note": "Most reliable in-country register"
+  },
+  {
+   "id": "A2",
+   "name": "Sierra Leone 2012 NEC biometric voter register",
+   "kind": "case",
+   "apt": true,
+   "note": "Large deduplicated adult register"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Outreach through clinics and regional centres, offline fallbacks, child enrolment with re-enrolment"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cautions against lock-in in PPPs but gives no mechanism"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Recommends a data protection law, but merging registries' surveillance risk is not analysed"
+  },
+  {
+   "id": "O4",
+   "text": "An underfunded, understaffed state cannot sustain a costly integrated biometric system ($13.6m first phase) without long-term donor dependence",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Funding plans not reviewed; calls for budget plus donors"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies the standard ID4D integrated-ID template and the biometrics-for-development case to one country.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in working in-country registers, and the 2016 NCRA Act later created the recommended integrated agency.",
+   "refs": [
+    "A1",
+    "A2",
+    "K1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Costed, sequenced steps: lead agency, merge order, age-based credentials, digitisation cost and time, authentication; later implemented through the NCRA.",
+   "refs": [
+    "K2",
+    "C1",
+    "C2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves exclusion through outreach but leaves lock-in, surveillance and fiscal sustainability open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Multilateral diagnostic report; tables, neutral, some internal numeric inconsistencies."
+ }
+}

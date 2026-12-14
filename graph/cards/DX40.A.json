@@ -1,0 +1,221 @@
+{
+ "source_id": "DX40",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-01-30",
+ "first_public_basis": "MSC publication post date (microsave.net, 30 Jan 2026)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Brazil's Conecta.gov.br connected over 190 federal entities and 20 states, passed 2.4 billion transactions and saved about BRL 12.98 billion (USD 2.5 billion) cumulatively by 2025",
+   "kind": "statistic",
+   "use": "the largest quantified benefit offered for government data sharing",
+   "verdict": "fits",
+   "note": "Matches government figures (SERPRO/MGI: 2.55 billion transactions, about BRL 15 billion since 2020), but savings are the ministry's own estimate with no published method",
+   "sources": [
+    {
+     "url": "https://www.serpro.gov.br/menu/noticias/noticias-2026/conecta-gov-br-economia",
+     "title": "SERPRO: Conecta gov.br economia",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://agenciagov.ebc.com.br/noticias/202412/compartilhamento-de-dados-gera-economia-de-r-2-41-bilhoes-entre-janeiro-e-outubro-de-2024",
+     "title": "Agencia Gov: data sharing saves R$2.41 billion Jan-Oct 2024",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Cambodia's X-Road-based CamDX, behind the online business registration system, cut business registration from months to about eight working days",
+   "kind": "empirical",
+   "use": "shows a decentralised exchange in a low-income setting delivering a concrete service gain",
+   "verdict": "fits",
+   "note": "Secondary reporting gives eight working days and about 40% lower cost for the OBR system built on CamDX; the gain belongs to the whole single-portal reform, not the exchange alone",
+   "sources": [
+    {
+     "url": "https://suosdei.blogspot.com/2025/05/package-business-registration-has-been.html",
+     "title": "SUOSDEI: business registration reduced to eight days",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Uganda's UGhub, used by 68 government and 78 private entities, cut waits for passports, work permits and vehicle registration from days to hours",
+   "kind": "empirical",
+   "use": "case evidence that a service-bus exchange improves citizen-facing services",
+   "verdict": "fits",
+   "note": "DPGA/UNDP case study reports vehicle registration from months to hours and work permits from four weeks to three days; promotional, no independent evaluation",
+   "sources": [
+    {
+     "url": "https://digitalpublicgoods.net/blog/ughub-a-case-in-leveraging-open-source-to-build-digital-public-infrastructure/",
+     "title": "DPGA: UGHub case study",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "UNDP trusted data governance assessment framework for DPI",
+   "url": "https://www.undp.org/digital-innovation/blog/building-fairer-digital-future-starts-trusted-data-governance-assessment-framework-digital-public-infrastructure/",
+   "relation": "UNDP assesses data exchange on policy, institutions and configuration; DX40 adds a design typology and four LMIC case studies but no assessment method",
+   "date": "2025-11-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0035",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Data sharing system typology",
+   "description": "Classifies government data sharing systems by governance (voluntary vs mandated), financial model, data type, user category (G2G to C2B), participation structure and sector scope, with the once-only principle as the design goal",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "CamDX is modelled on X-Road"
+  },
+  {
+   "id": "A2",
+   "name": "Brazil Conecta.gov.br data-sharing hub",
+   "kind": "institution",
+   "apt": true,
+   "note": "mandated by decree, large scale"
+  },
+  {
+   "id": "A3",
+   "name": "Cambodia CamDX data exchange",
+   "kind": "institution",
+   "apt": true,
+   "note": "decentralised, fee-based for private members"
+  },
+  {
+   "id": "A4",
+   "name": "Mauritius InfoHighway",
+   "kind": "institution",
+   "apt": true,
+   "note": "publish/subscribe government intranet since 2016"
+  },
+  {
+   "id": "A5",
+   "name": "Uganda UGhub",
+   "kind": "institution",
+   "apt": true,
+   "note": "open-source enterprise service bus"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Agencies treat data as territory and lack incentives to share it",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "shows legal mandates (Brazil decree, Cambodia sub-decree) and nodal authorities overcoming it in practice"
+  },
+  {
+   "id": "O2",
+   "text": "Data sharing pilots depend on donor money with no financing for scale",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "recommends multi-year pooled funding and fee models but shows no case sustaining itself"
+  },
+  {
+   "id": "O3",
+   "text": "Public-sector data sharing proceeds without data protection law or with broad need-to-know exemptions",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "notes Cambodia and Mauritius gaps and recommends laws, without saying how sharing should proceed meanwhile"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0022",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "mentions exclusion risk from poor design but offers no safeguard"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "linking registries across government is not discussed as a surveillance or profiling risk"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Data sharing is one of the three key pillars of digital public infrastructure",
+   "where": "Executive summary"
+  },
+  {
+   "id": "Q2",
+   "text": "Many LMICs lack national data protection laws and interoperability frameworks",
+   "where": "Section 5.1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Synthesises established data-exchange practice (X-Road, once-only) and UNDP-style governance framing; the typology is a modest organising addition.",
+   "refs": [
+    "P1",
+    "K3",
+    "A1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Four working LMIC exchanges plus X-Road, all apt and described in operating detail, though evidence for each is self-reported.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Lists enablers (nodal authority, legal mandate, open standards, modular architecture) and stakeholder roles, but gives no sequencing or test path beyond calling for impact evaluations.",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Only agency territoriality is answered by the cases; funding, legal gaps and exclusion are named without answers, and surveillance from linking registries is not raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Consultancy white paper: tables, boxed case studies, stakeholder recommendation lists; promotional but measured tone."
+ }
+}

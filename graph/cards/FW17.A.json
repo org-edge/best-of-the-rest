@@ -1,0 +1,181 @@
+{
+  "source_id": "FW17",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0457",
+      "use": "Sizes the problem: about 19% of US workers have half or more of their tasks exposed to AI. The figure fits Eloundou et al., but the paper credits it to Felten et al. (2023)."
+    },
+    {
+      "id": "C2",
+      "text": "Poorly supported role transitions bring wage losses of 15-25% lasting five years (Hershbein & Kahn, 2018)",
+      "kind": "statistic",
+      "use": "the cost of not reskilling, central to the business case",
+      "verdict": "misused",
+      "note": "Hershbein & Kahn study rising skill requirements in vacancy postings after the Great Recession; they do not estimate displaced-worker wage losses.",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w22762",
+          "title": "Hershbein & Kahn, Do Recessions Accelerate Routine-Biased Technological Change? (NBER w22762)",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Reskilling AI-displaced employees beats replacement on retention, innovation and speed of AI deployment (e.g. 30-40% faster rollout, 23% more process innovation)",
+      "kind": "causal",
+      "use": "the core thesis that organisations should reskill rather than replace",
+      "verdict": "unverifiable",
+      "note": "Figures rest on citations whose titles do not match the claims, plus uncited cases; no independent evidence found either way.",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "AT&T Workforce 2020 reskilling programme (Fortune: Can AT&T Retrain 100,000 People?)",
+      "url": "https://fortune.com/longform/att-hr-retrain-employees-jobs-best-companies",
+      "relation": "A well-known corporate reskilling-over-replacement programme; the paper restates such practice as a five-part framework.",
+      "date": "2016-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0238",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Role-evolution mapping",
+      "description": "Openly mapping which tasks in a role AI will automate, so staff can plan transitions",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "AT&T Workforce 2020 / job evolution maps",
+      "kind": "case",
+      "apt": true,
+      "note": "Real large-scale reskilling programme."
+    },
+    {
+      "id": "A2",
+      "name": "Amazon Upskilling 2025",
+      "kind": "case",
+      "apt": true,
+      "note": "Real programme; outcomes not reported in the paper."
+    },
+    {
+      "id": "A3",
+      "name": "IBM New Collar apprenticeships",
+      "kind": "case",
+      "apt": true,
+      "note": "Real programme."
+    },
+    {
+      "id": "A4",
+      "name": "Unilever Flex Experiences as an AI-transition reskilling case",
+      "kind": "case",
+      "apt": false,
+      "note": "Uncited and described inconsistently; an internal gig-matching platform rather than evidence of AI-transition outcomes."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Employees facing AI displacement are anxious and resist change",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Psychological safety and transparent role mapping are proposed responses."
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0428",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised; the paper assumes training pays off."
+    },
+    {
+      "id": "O3",
+      "text": "Firms may find hiring new talent cheaper than retraining, and trained staff can be poached",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised."
+    },
+    {
+      "id": "O4",
+      "text": "Skills become obsolete faster than people can be retrained",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Continuous-learning infrastructure and internal talent marketplaces are proposed responses."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "The question is not whether AI will reshape knowledge work",
+      "where": "introduction"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "A load-bearing wage-loss statistic is attributed to a paper that does not contain it, and other figures cite mismatched sources.",
+      "refs": [
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Repackages established corporate reskilling practice (AT&T and others) into a five-part framework.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Several real corporate programmes, but one case is uncited and inconsistent and outcomes are rarely reported.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "A practical five-part organisational framework with staged transitions, but no measures, costs or test design.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers anxiety and obsolescence with proposals, but ignores weak experimental evidence on training returns and the poaching incentive.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Practitioner-academic prose with numbered frameworks, case boxes and even paragraph rhythm; AI-typical sets of three and stock openers."
+  },
+  "first_public": "2025-10-20",
+  "first_public_basis": "Preprints.org v1 posting date"
+}

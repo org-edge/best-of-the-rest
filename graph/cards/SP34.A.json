@@ -1,0 +1,149 @@
+{
+  "source_id": "SP34",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Journal peer review routinely takes many months, delaying publication",
+      "kind": "empirical",
+      "use": "Main grievance motivating reform",
+      "verdict": "fits",
+      "note": "Survey of authors (Huisman & Smits 2017) found about 17 weeks on average for the review process, about 25 weeks in economics; the author's 10-24 month cases are at the tail",
+      "sources": [
+        {
+          "url": "https://phys.org/news/2017-03-inefficient-scientific-peer-months-average.html",
+          "title": "Scientific peer review takes months on average (Huisman & Smits, via phys.org)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Journal submission portals give authors uninformative status labels that hide where a manuscript is stuck",
+      "kind": "empirical",
+      "use": "The 'left in the dark' thesis",
+      "verdict": "unverifiable",
+      "note": "Based on the author's own submissions; no systematic data found either way"
+    },
+    {
+      "id": "C3",
+      "text": "Reviewers often reject papers on unsound or ideological grounds",
+      "kind": "causal",
+      "use": "Supports replacing journal review with public commentary",
+      "verdict": "unverifiable",
+      "note": "Rests on the author's anecdotes and one quoted reviewer comment; general bias evidence concerns prestige, not ideology"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "F1000Research publish-then-review model (2013 onward)",
+      "url": "",
+      "relation": "Already implements public review, author responses, versioning and later indexing, which SP34 proposes",
+      "date": "2013-01"
+    },
+    {
+      "id": "P2",
+      "title": "Mastroianni, The rise and fall of peer review",
+      "url": "https://www.experimental-history.com/p/the-rise-and-fall-of-peer-review",
+      "relation": "Fuller argument against journal review",
+      "source_ref": "SP24",
+      "date": "2022-12"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0295",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0289",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Consumer product reviews as a model for scientific commentary",
+      "kind": "analogy",
+      "apt": false,
+      "note": "Product ratings are prone to manipulation and expertise-blind; no case made that they suit technical review"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0625",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed: who comments, and how quality is controlled"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed: why authors would use an unbranded platform"
+    },
+    {
+      "id": "O3",
+      "text": "Most papers attract no public comments, so open commentary cannot replace invited review",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "data be damned...perceptions trump data",
+      "where": "Quoted reviewer comment"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "The proposal restates the publish-then-review model F1000Research already runs; the portal-opacity complaint is a fair but minor point.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "No working precedents named; the one analogy (product reviews) is strained.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Sketches comment, revise and finalise steps but not who reviews, incentives, moderation or how 'final' is decided.",
+      "refs": [
+        "K1",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "No objections raised or answered; noise, prestige and participation problems are obvious and open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Personal grievance essay, first person, conversational, some rhetorical frustration; no data beyond own experience."
+  },
+  "first_public": "2026-01-13",
+  "first_public_basis": "Substack post date"
+}

@@ -1,0 +1,140 @@
+{
+  "source_id": "AG38",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Commerce Secretary Lutnick announced in June 2025 that the US AI Safety Institute would become the Center for AI Standards and Innovation, focused on security vulnerabilities, adversary AI and countering foreign regulation, saying innovators will no longer be limited by these standards",
+      "kind": "empirical",
+      "use": "The event the whole post interprets as a shift from safety to security and innovation",
+      "verdict": "fits",
+      "note": "News reports quote the same lines and list the same security, adversary and foreign-regulation tasks.",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/tech/tech-news/trump-administration-cuts-safety-ai-safety-institute-rcna211049",
+          "title": "Trump administration cuts 'Safety' from AI Safety Institute (NBC News)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "OpenAI's March 2025 AI Action Plan submission asked for freedom to innovate and proposed reimagining the AI Safety Institute as a single front door to the federal government",
+      "kind": "causal",
+      "use": "Links the rebrand to industry lobbying",
+      "verdict": "fits",
+      "note": "The submission proposes this, tentatively, as a way to run a voluntary federal-industry partnership; the causal link to the rebrand is suggested, not shown.",
+      "sources": [
+        {
+          "url": "https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf",
+          "title": "OpenAI response to OSTP/NSF RFI on an AI Action Plan",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan/",
+          "title": "OpenAI proposals for the US AI Action Plan",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "OpenAI response to OSTP/NSF RFI on an AI Action Plan (March 2025)",
+      "url": "https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf",
+      "relation": "OpenAI proposed the industry-partnered 'front door' model; the post endorses that direction and adds a call for Congress to authorise, fund and codify the body",
+      "date": "2025-03-13"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0133",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Statutory authorisation of a national AI standards institute",
+      "description": "Congress permanently authorising and funding the US AI standards body (AISI/CAISI) and codifying its mission, rather than leaving it to executive discretion",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "US AI Safety Institute strategic vision (May 2024)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used as the baseline mission against which CAISI is compared"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A security-only mandate drops sociotechnical harms that safety work used to cover",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Left as a closing question"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0276",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "The post endorses industry-partnered voluntary standards without addressing capture by the largest firms"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "A question remains whether security will be enough for a safe future.",
+      "where": "Closing line"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Commentary on a news event that broadly endorses OpenAI's proposed model; the codification ask is a modest addition.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Only precedent is the AISI's own earlier mission; no parallels from other standards bodies or fields.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Asks Congress to authorise, fund and codify with broader stakeholder input, but gives no structure, powers or mandate text.",
+      "refs": [
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Raises the security-versus-safety gap only as a question and leaves industry capture, an obvious hole in its endorsed model, unaddressed.",
+      "refs": [
+        "O1",
+        "O2",
+        "Q1"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short policy newsletter post; plain sentences, quotations from officials, closes on a rhetorical question."
+  },
+  "first_public": "2025-06-04",
+  "first_public_basis": "Substack post date"
+}

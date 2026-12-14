@@ -1,0 +1,336 @@
+{
+ "source_id": "X01",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Pix reached about 112 transactions per capita a year within two years, and UPI's annual value equals about 65% of India's GDP",
+   "kind": "statistic",
+   "use": "Shows that fee-free public payment rails drive mass adoption (Monetisation Challenge criterion)",
+   "verdict": "fits",
+   "note": "Pix had over 24bn transactions in 2022 (about 115 per head); UPI handled Rs200 lakh crore in FY24, roughly two-thirds of nominal GDP",
+   "sources": [
+    {
+     "url": "https://www.mobiletime.com.br/noticias/29/03/2023/em-2022-pix-contabiliza-24-bilhoes-de-transacoes/?swcfpc=1",
+     "title": "Em 2022, Pix contabiliza 24 bilhoes de transacoes",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2057013",
+     "title": "PIB Ministry of Finance: UPI FY2023-24 volume and value",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Pix and UPI charge no direct transaction fees, funding operations through adjacent services or public budgets; Brazil funds Pix partly from efficiency gains in government payments",
+   "kind": "empirical",
+   "use": "Core example for the Monetisation Challenge criterion and for the claim that public rails removed monopoly rents",
+   "verdict": "overstated",
+   "note": "Pix is free for individuals only; banks charge businesses for Pix (up to about R$10 or a percentage). No source ties Pix funding to government-payment efficiency gains. UPI was zero-MDR, but banks and fintechs carried the cost with government incentives",
+   "sources": [
+    {
+     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/relatorio_de_gestao_pix/pix_management_report_2023.pdf",
+     "title": "BCB Pix Management Report 2023",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://tecnoblog.net/comunidade/t/pix-custa-ate-r-10-para-clientes-pj-no-itau-bb-bradesco-e-santander/30896.md",
+     "title": "Pix custa ate R$10 para clientes PJ",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits",
+     "title": "India to impose controversial fee for UPI instant payments",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "98% of Estonian citizens have a digital ID regardless of income or location",
+   "kind": "statistic",
+   "use": "Main positive example for the Inclusive Service criterion",
+   "verdict": "fits",
+   "note": "e-Estonia reports 99% of residents hold an ID card",
+   "sources": [
+    {
+     "url": "https://e-estonia.com/solutions/estonian-e-identity/id-card/",
+     "title": "e-Estonia: ID-card",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "During the 2007 cyber attack on Estonia, protecting the digital identity system was a national priority",
+   "kind": "precedent",
+   "use": "Anchors identity as critical infrastructure (Critical Infrastructure criterion)",
+   "verdict": "overstated",
+   "note": "The 2007 DDoS hit media, bank and government websites; the eID crisis was the 2017 ROCA flaw in about two-thirds of cards. The point holds, but on the wrong event",
+   "sources": [
+    {
+     "url": "https://policyreview.info/articles/analysis/estonia-decision-making-aftermath",
+     "title": "Lessons from small and highly-digitalised Estonia (Internet Policy Review)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "UPI enabled hundreds of millions of previously excluded people to join the digital economy, which commercial payment networks had not achieved",
+   "kind": "causal",
+   "use": "Main digital example for the Inclusive Service criterion",
+   "verdict": "overstated",
+   "note": "Evidence shows UPI deepened formal-finance use among people who already had accounts; account access had already risen via Jan Dhan and Aadhaar e-KYC (see CL-0025)",
+   "sources": [
+    {
+     "url": "https://poverty-action.org/can-instant-payments-turn-account-access-financial-inclusion-evidence-india",
+     "title": "IPA: Can instant payments turn account access into financial inclusion?",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Economics of Shared Digital Infrastructures (Eaves, Coyle, Deshmukh 2025)",
+   "url": "https://www.bennettschool.cam.ac.uk/?p=17241",
+   "relation": "Gives an economic case for treating digital systems as public infrastructure (spillovers, scale, market shaping). X01 adds a per-criterion screening test drawn from classical infrastructure",
+   "source_ref": "J03",
+   "date": "2025"
+  },
+  {
+   "id": "P2",
+   "title": "Frischmann, Infrastructure: The Social Value of Shared Resources (2012)",
+   "url": "",
+   "relation": "Demand-side theory of when infrastructure should be openly shared. X01 reaches similar conclusions through supply-side market-failure categories without citing it",
+   "date": "2012"
+  },
+  {
+   "id": "P3",
+   "title": "Mazzucato, Eaves, Vasconcellos (2024) DPI and Public Value",
+   "url": "https://discovery.ucl.ac.uk/10196645/7/Mazzucato_Digital_Public_Infrastructure_and_Public_Value.pdf",
+   "relation": "Asks what is 'public' about DPI through public values. X01 asks the same question through classical rationales for public provision",
+   "source_ref": "J01",
+   "date": "2024-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0005",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0010",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "name": "Six-criterion test for public digital infrastructure",
+   "description": "A digital service (or component) qualifies as candidate DPI if it meets any one of: resource constraint, value gap, monetisation challenge, market failure, critical infrastructure, inclusive service; applied per component and per national context",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Regulated electricity distribution monopolies",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Standard natural-monopoly case for the Resource Constraint criterion"
+  },
+  {
+   "id": "A2",
+   "name": "US opening GPS to civilian use (1983 onward)",
+   "kind": "case",
+   "apt": true,
+   "note": "Public provision of a global, non-rival positioning service"
+  },
+  {
+   "id": "A3",
+   "name": "National broadband fibre networks (Australia NBN, Singapore NGNBN, NZ UFB)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Wholesale public fibre with retail competition"
+  },
+  {
+   "id": "A4",
+   "name": "Public libraries and parks",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Value gap analogy; apt as an analogy, but no working digital public library is cited"
+  },
+  {
+   "id": "A5",
+   "name": "Postal universal service obligation",
+   "kind": "institution",
+   "apt": true,
+   "note": "Cross-subsidised universal access"
+  },
+  {
+   "id": "A6",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "Neutral payment rail with competing apps"
+  },
+  {
+   "id": "A7",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Central-bank-run fast payments; fee details overstated (C2)"
+  },
+  {
+   "id": "A8",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Cross-agency coordination example"
+  },
+  {
+   "id": "A9",
+   "name": "2007 cyberattacks on Estonia",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt for digital critical infrastructure in general, but the identity detail belongs to the 2017 ROCA crisis (C4)"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Most digital infrastructure is virtual and escapes physical scarcity, so the natural-monopoly case for public infrastructure does not carry over",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows that network effects, coordination failure and lock-in create monopoly tendencies without physical scarcity"
+  },
+  {
+   "id": "O2",
+   "text": "Meeting a single criterion is too low a bar: almost any essential service (food, housing, search) qualifies, so the test does not discriminate",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says that thresholds are judgements and depend on context, but gives no severity test"
+  },
+  {
+   "id": "O3",
+   "text": "Showing a market failure does not show that public provision beats regulation or that government will do better (government failure, state capacity)",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0022",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Treats the digital divide as a reason for DPI, never as harm DPI can cause"
+  },
+  {
+   "id": "O6",
+   "text": "Private networks have achieved inclusion at scale (e.g. M-Pesa), so the Inclusive Service and Market Failure criteria may over-predict the need for public provision",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O7",
+   "text": "Inclusive free access conflicts with sustainable funding",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Names the tension and defers it to the Framework post"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "A digital service need only meet one criterion to qualify as potential DPI",
+   "where": "Abstract"
+  },
+  {
+   "id": "Q2",
+   "text": "Threshold Judgments: Each criteria involves judgment about severity and appropriate response.",
+   "where": "8. Summary"
+  },
+  {
+   "id": "Q3",
+   "text": "This component separation is fundamental",
+   "where": "Abstract"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The six criteria are the classical rationales for public provision (natural monopoly, public goods, externalities, universal service, critical infrastructure) applied to digital systems. Packaging them as a per-component screening test is a useful new framing, not a new concept",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Each criterion is anchored in apt physical-infrastructure precedents and working digital cases (UPI, Pix, X-Road, national fibre). The proposed new DPI types (digital public libraries, city twins) rest on analogy alone",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A6",
+    "A7"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Gives a key question per criterion and separates components, which is a usable screen. It lacks severity thresholds, any link from a criterion to a response (provide, regulate or mandate standards), and any test of the criteria against failed or private cases",
+   "refs": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Only the 'digital is virtual' objection is answered. The test's permissiveness, government failure, surveillance and DPI-caused exclusion are left open or not raised",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Even, textbook structure (context, digital, key question per criterion); headed lists, emoji key-question markers, some sets of three; plain register, few intensifiers"
+ },
+ "first_public": "2025",
+ "first_public_basis": "Substack post, year from candidates file (post page not reachable; cites World Bank 2025 and Eaves & Rao 2025)"
+}

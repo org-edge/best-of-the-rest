@@ -1,0 +1,174 @@
+{
+ "source_id": "S09",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0010",
+   "use": "headline economic case"
+  },
+  {
+   "id": "C2",
+   "text": "Mojaloop enables mobile payments for 730 million unbanked adults",
+   "kind": "statistic",
+   "use": "proof that DPGs already work at scale",
+   "verdict": "misused",
+   "note": "730 million is a 2030 projection of extra digital-payment users from DPI generally, not Mojaloop's current reach",
+   "sources": [
+    {
+     "url": "https://www.gatesfoundation.org/ideas/articles/digital-payments-financial-inclusion-mojaloop",
+     "title": "Gates Foundation: The Mojaloop moment",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Holochain has the advantages of blockchain with none of its drawbacks",
+   "kind": "empirical",
+   "use": "justifies the chosen platform",
+   "verdict": "unverifiable",
+   "note": "Promotional assertion; no performance or security evidence offered and none found at scale",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "UNDP, Accelerating the SDGs through Digital Public Infrastructure (compendium, 2023)",
+   "url": "https://www.undp.org/sites/g/files/zskgke326/files/2023-12/web_-_final_undp_dpi_x_sdg_compendium_dec2023.pdf",
+   "relation": "the post restates UNDP's DPI-for-SDGs case and adds Holochain and REA accounting",
+   "date": "2023"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "digital public goods (DPGs)",
+   "description": "Open-source software, data and standards released as public goods",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "governance-in-code",
+   "description": "Policy rules embedded in software that trigger automatic responses such as aid or tax changes",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Mojaloop / Tanzania Instant Payment System",
+   "kind": "case",
+   "apt": true,
+   "note": "real DPG deployment, though reach is overstated"
+  },
+  {
+   "id": "A2",
+   "name": "EU Digital Product Passport (ESPR)",
+   "kind": "institution",
+   "apt": true,
+   "note": "real regulatory driver for product data"
+  },
+  {
+   "id": "A3",
+   "name": "Gartner Hype Cycle",
+   "kind": "analogy",
+   "apt": false,
+   "note": "used to predict adoption; it is a marketing heuristic, not a forecast model"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "",
+   "ref": "OB-0047"
+  },
+  {
+   "id": "O3",
+   "text": "Automated governance-in-code removes discretion and accountability when rules misfire",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Holochain has most of the advantages of blockchain, with none of the drawbacks",
+   "where": "body"
+  },
+  {
+   "id": "Q2",
+   "text": "Let's get after it.",
+   "where": "closing"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "misrepresentation",
+   "reason": "Presents a 2030 projection for DPI in general as Mojaloop's current reach",
+   "refs": [
+    "C2"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates UNDP's DPI-for-SDGs case; Holochain and REA accounting add a tool choice, not a new mechanism.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Two real precedents, but the adoption forecast leans on the Hype Cycle, an inapt analogy.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Names components (Holochain, REA, product passports) but not who governs, funds or deploys them; counterfactuals stand in for a path.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No objection is engaged; surveillance, solutionism and automated-rule failure are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Promotional manifesto; alternates long claims with punchy one-liners, rhetorical 'What if' questions, superlatives, sets of three, some typos."
+ },
+ "first_public": "2024-11-15",
+ "first_public_basis": "Substack post date"
+}

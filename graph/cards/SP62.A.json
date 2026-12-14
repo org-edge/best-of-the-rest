@@ -1,0 +1,202 @@
+{
+  "source_id": "SP62",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2026-05",
+  "first_public_basis": "DSHR blog post month (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0621",
+      "use": "the flood thesis, illustrated with Pangram's ICLR 2026 analysis"
+    },
+    {
+      "id": "C2",
+      "text": "Submissions to Organization Science rose 42% after ChatGPT, driven by AI-assisted manuscripts, while writing quality fell",
+      "kind": "empirical",
+      "use": "evidence that AI raises volume at journals, not only at ML conferences",
+      "verdict": "fits",
+      "note": "WashU release on the editorial confirms the 42% rise, declining writing quality and that low-AI manuscripts were most likely published; the human-only decline is not reported there",
+      "sources": [
+        {
+          "url": "https://source.washu.edu/2026/05/analysis-reveals-ais-impact-on-research-journals/",
+          "title": "Analysis reveals AI's impact on research, journals (WashU)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2026.ed.v37.n3",
+          "title": "Organization Science editorial (2026)",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "arXiv now bans for one year authors who submit papers with incontrovertible evidence of unchecked LLM output, then requires prior peer-reviewed acceptance",
+      "kind": "precedent",
+      "use": "shows gatekeepers already adopting screening and sanctions",
+      "verdict": "fits",
+      "note": "The Scientist confirms the one-year ban and peer-reviewed-acceptance requirement; critics question enforceability",
+      "sources": [
+        {
+          "url": "https://www.the-scientist.com/arxiv-takes-the-first-step-to-combat-ai-slop-in-submissions-74586",
+          "title": "arXiv takes the first step to combat AI slop in submissions",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0625",
+      "use": "the proposal to screen submissions and reviews with Pangram assumes the detector works"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Gartenberg et al. 2026, More Versus Better (Organization Science editorial)",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2026/04/More-Versus-Better.pdf",
+      "relation": "documents the volume effect SP62 relies on; SP62 adds the DDoS framing and remedies",
+      "date": "2026-04"
+    },
+    {
+      "id": "P2",
+      "title": "Wei et al. 2025, The AI Imperative: Scaling High-Quality Peer Review in Machine Learning",
+      "url": "https://arxiv.org/pdf/2506.08134v3",
+      "relation": "earlier call for AI first-pass assistance; SP62 adds journal-owned domain models as a quality moat",
+      "source_ref": "SP08",
+      "date": "2025-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0285",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0301",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Submission flooding as denial-of-service",
+      "description": "Treating AI-generated submissions as a DDoS on review capacity, with defences from network security: cost asymmetry, effort balancing, automated first-pass filtering",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "name": "Journal-owned domain-trained first-pass AI reviewer",
+      "description": "Each journal trains a proprietary, domain-specific screening reviewer on its own data, protecting human reviewers and creating a quality advantage",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Email spam (1978 onward) and its filtering",
+      "kind": "analogy",
+      "apt": true,
+      "note": "same asymmetry of cheap production and costly filtering"
+    },
+    {
+      "id": "A2",
+      "name": "LOCKSS effort balancing against attrition attacks",
+      "kind": "analogy",
+      "apt": true,
+      "note": "working defence that makes requesters spend effort; author's own prior work"
+    },
+    {
+      "id": "A3",
+      "name": "arXiv one-year ban for unchecked LLM output",
+      "kind": "institution",
+      "apt": true,
+      "note": "working gatekeeper sanction"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0617",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "concedes a flag does not prove a paper wrong, yet still proposes auto-rejection above a threshold"
+    },
+    {
+      "id": "O2",
+      "text": "Giving authors the detector before submission lets them tune text until it passes",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0618",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed for the proposed AI first-pass reviewers"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0651",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "a commenter raises publication-count incentives; the post does not answer"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Clogging the scientific publishing pipeline has never been easier.",
+      "where": "Introduction"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "The DDoS and effort-balancing framing (K3) and journal-owned domain screening models as a moat (K4) are new twists on AI-assisted review (P2) and the volume diagnosis (P1).",
+      "refs": [
+        "P1",
+        "P2",
+        "K3",
+        "K4"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Spam filtering, LOCKSS effort balancing and arXiv's sanction are apt, working parallels for cheap-to-make, costly-to-filter attacks.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete steps (screen papers and reviews, auto-reject over a threshold, pre-submission check, train first-pass models), but thresholds, costs and who builds the models are left open.",
+      "refs": [
+        "K4",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Acknowledges detector limits but resolves no objection; evasion, gaming of AI screeners and incentive-driven demand are unanswered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Link-heavy blog post with long quoted excerpts, footnotes and a few typos; dry, security-engineer framing."
+  }
+}

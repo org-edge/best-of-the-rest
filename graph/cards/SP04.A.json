@@ -1,0 +1,186 @@
+{
+  "source_id": "SP04",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Journal-based and citation metrics (impact factor, h-index) are unsound measures of individual research quality",
+      "kind": "empirical",
+      "use": "Central thesis: decision-makers should give these metrics little weight",
+      "verdict": "fits",
+      "note": "Broad consensus position: CoARA agreement commits signatories to abandon JIF and h-index use, building on DORA and the Leiden Manifesto; IMU 2009 report not opened.",
+      "sources": [
+        {
+          "url": "https://www.eua.eu//downloads/news/2022_07_19_rra_agreement_final.pdf",
+          "title": "Agreement on Reforming Research Assessment (CoARA 2022)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Clarivate dropped mathematics from its 2023 Highly Cited Researchers list because the field's small size made citation manipulation easy",
+      "kind": "precedent",
+      "use": "Key example that gaming has become large-scale, and a warning for other fields",
+      "verdict": "fits",
+      "note": "Retraction Watch: Clarivate stopped including mathematics in 2023, citing the field's small number of papers and evidence of citation manipulation; maths returned in 2025.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2025/11/12/math-is-back-as-clarivate-boosts-integrity-markers-in-highly-cited-researchers-list/",
+          "title": "Math is back as Clarivate boosts integrity markers in Highly Cited Researchers list",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0611",
+      "use": "Paper mills among the prevalent gaming practices that make metrics manipulable"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Adler, Ewing & Taylor (2009) Citation Statistics, IMU/ICIAM/IMS report",
+      "url": "",
+      "relation": "Made the same statistical critique 17 years earlier; SP04 updates it with gaming evidence",
+      "source_ref": "",
+      "date": "2008-06"
+    },
+    {
+      "id": "P2",
+      "title": "Hicks et al. (2015) The Leiden Manifesto for research metrics, Nature",
+      "url": "",
+      "relation": "Already sets principles for responsible metric use; SP04 adds nothing beyond it",
+      "source_ref": "",
+      "date": "2015-04"
+    },
+    {
+      "id": "P3",
+      "title": "Agreement on Reforming Research Assessment (CoARA 2022)",
+      "url": "https://www.eua.eu//downloads/news/2022_07_19_rra_agreement_final.pdf",
+      "relation": "Institutional version of the same recommendations",
+      "source_ref": "SP15",
+      "date": "2022-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0288",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0294",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "Goodhart's law in research metrics",
+      "description": "Once citation metrics become targets for hiring, ranking and funding, researchers, journals and brokers game them and they stop measuring quality",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0466",
+      "kind": "institution",
+      "apt": true,
+      "note": "DORA cited as the established call to drop impact factor"
+    },
+    {
+      "id": "A2",
+      "name": "IMU/ICIAM/IMS Citation Statistics report (2009) and fraudulent-publishing report (2025)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Discipline bodies formally warning against metrics"
+    },
+    {
+      "id": "A3",
+      "name": "COPE guidance on citation manipulation (2019)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working procedure for journals"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Expert judgement is itself biased and unreliable, so replacing metrics with it trades one error for another",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O2",
+      "text": "Metrics are needed to evaluate at scale where expert time is scarce",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "text": "Metrics are objective while expert judgement is subjective",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues the objectivity is illusory once metrics are gamed and lack statistical grounding"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "large scale gaming of quantitative metrics",
+      "where": "main argument"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the 2009 IMU critique, DORA and the Leiden Manifesto; the update on gaming is a compilation of cited reports.",
+      "refs": [
+        "P1",
+        "P2",
+        "P3",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Apt institutional anchors (DORA, IMU reports, COPE), but no example of an organisation that dropped metrics and what followed.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Proposals are directions (less weight on metrics, more expert judgement, journal self-citation policies), with no design for how judgement replaces metrics.",
+      "refs": [
+        "Q1",
+        "C1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Rebuts the objectivity defence but ignores the bias of expert judgement and the scale problem.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Academic essay built from a chain of quoted sources; plain, measured, little original argument text."
+  },
+  "first_public": "2026-06",
+  "first_public_basis": "arXiv v1 (identifier 2606.03117)"
+}

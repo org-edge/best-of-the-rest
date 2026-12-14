@@ -1,0 +1,215 @@
+{
+  "source_id": "FW14",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Returns to wealth are heterogeneous and persistent across individuals (Fagereng et al. 2020), which drives wealth concentration",
+      "kind": "empirical",
+      "use": "Calibrates the return process that generates the model's wealth inequality, the main driver in its sensitivity analysis",
+      "verdict": "fits",
+      "note": "Norwegian tax records show ~500 bp p10-p90 return spread with a permanent individual component; the paper's AR(1) persistence of 0.92 is a modelling choice consistent with this",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w22822",
+          "title": "Fagereng, Guiso, Malacrino, Pistaferri, Heterogeneity and Persistence in Returns to Wealth",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Rising markups (De Loecker, Eeckhout and Unger) anchor an AI rent of about 25% of cognitive value added",
+      "kind": "statistic",
+      "use": "Sets the size of the AI rent behind headline results on revenue and foreign ownership",
+      "verdict": "fits",
+      "note": "Aggregate US markups rose from ~18% to ~67% over cost since 1980; the source does not measure AI rents, and the paper labels the 25% as illustrative and its magnitudes as fragile",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w23687",
+          "title": "De Loecker, Eeckhout, Unger, The Rise of Market Power and the Macroeconomic Implications",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0453",
+      "use": "Calibrates the labour-supply response to UBI in the income tax plus UBI scenario"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Korinek and Lockwood (2026) Public Finance in the Age of AI: A Primer (Brookings)",
+      "url": "https://www.brookings.edu/articles/public-finance-age-ai-primer",
+      "relation": "Conceptual case for shifting the tax base toward AI rents and capital; the paper builds a quantitative stock-flow model and separates robot returns from foreign-held AI rent",
+      "date": "2026-01"
+    },
+    {
+      "id": "P2",
+      "title": "Position: Token Taxes Can Mitigate AI's Economic Risks (arXiv 2603.04555)",
+      "url": "https://arxiv.org/pdf/2603.04555",
+      "relation": "Usage-based AI levy proposal; the paper tests this family of levies against erosion and territoriality",
+      "date": "2026-03"
+    },
+    {
+      "id": "P3",
+      "title": "Caiani et al. (2016) agent-based stock-flow consistent benchmark model",
+      "url": "",
+      "relation": "Modelling lineage; the paper adds automation, AI rent and behavioural taxation",
+      "date": "2016"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Source-based levy on foreign-held AI rent",
+      "description": "Taxing AI licence revenue or recognised domestic AI value at source (digital levy or withholding), since corporate, robot and residence-based wealth taxes miss rent booked abroad",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0228",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Ownership-regime-dependent automation tax policy",
+      "description": "The right policy for automation depends on whether the AI owner is domestic (inequality: progressive and wealth taxes) or foreign (base erosion: source levies)",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "UK 2% Digital Services Tax",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working source-based levy on digital revenue"
+    },
+    {
+      "id": "A2",
+      "name": "Robot tax proposals (Gates) and South Korea's 2017 cut to automation tax incentives",
+      "kind": "institution",
+      "apt": true,
+      "note": "Live precedents for taxing the physical automation channel"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0365",
+      "kind": "institution",
+      "apt": true,
+      "note": "Proceeds banked in a sovereign equity fund"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0463",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Modelled AI-supply response: output falls to about 78% but revenue still rises across tested rates; 'costly but not self-defeating'"
+    },
+    {
+      "id": "O2",
+      "text": "Firms can move compute offshore, so a levy tied to location fails",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Shows digital levy and withholding are invariant to compute location; reach depends on where rent is recognised"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0449",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Transfer pricing is the binding margin; requires anti-avoidance rules not modelled"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0450",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Retaliation, treaty caps and Pillar Two acknowledged as outside the model"
+    },
+    {
+      "id": "O5",
+      "text": "Model results are not matched to external data moments (factor shares, FDI stocks), and the AI rent is calibrated not estimated",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Stated; robust orderings separated from fragile magnitudes"
+    },
+    {
+      "id": "O6",
+      "text": "A frictionless wealth tax overstates what stock taxes can achieve",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Adds avoidance (elasticity 0.75) and capital flight calibrated to Brulhart et al. and Jakobsen et al."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "stock instruments compress the distribution, flow instruments do not.",
+      "where": "Results"
+    },
+    {
+      "id": "Q2",
+      "text": "the durable surplus is the foreign-held AI rent, a cross-border licence fee",
+      "where": "Abstract/introduction"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Separating a competitive robot return from a mobile foreign-held AI rent, and making policy depend on the ownership regime, goes beyond the conceptual and usage-levy proposals found.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt working precedents (UK DST, robot-tax policies, sovereign funds) plus empirically calibrated behavioural elasticities.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "C1"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "A fully specified stock-flow model ties the instruments to outcomes, with a concrete policy package; no pilot path and not validated against external moments.",
+      "refs": [
+        "K1",
+        "Q2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 4,
+      "reason": "Erosion, territoriality and wealth-tax frictions are tested and answered; profit shifting and retaliation remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Dense technical preprint with numbered findings, tables and many robustness sections; precise, low drama; some repetitive summary phrasing."
+  },
+  "first_public": "2026-06",
+  "first_public_basis": "arXiv v1"
+}

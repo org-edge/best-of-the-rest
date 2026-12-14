@@ -1,0 +1,209 @@
+{
+ "source_id": "J11",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-06-10",
+ "first_public_basis": "OECD report publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Of 55 representative deliberative processes with data, 76% had more than half their recommendations implemented, 36% all, 11% none",
+   "kind": "statistic",
+   "use": "Core evidence that mini-publics influence policy and are worth institutionalising",
+   "verdict": "fits",
+   "note": "Consistent with Font et al. (2018): about 36% of participatory proposals fully implemented in 39 Spanish processes; OECD itself flags small sample and possible cherry-picking.",
+   "sources": [
+    {
+     "url": "https://ddd.uab.cat/pub/artpub/2018/047e828849e1/Font_et_al_2018_cherry_accepted_version.pdf",
+     "title": "Font et al. 2018, Cherry-picking participation",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Irish Citizens' Assembly's recommendations led the government to call the abortion referendum",
+   "kind": "causal",
+   "use": "Flagship example that deliberative processes shape major decisions",
+   "verdict": "fits",
+   "note": "Independent accounts (Dryzek et al. 2019) describe the Irish Convention and Assembly as shaping the same-sex marriage and abortion referendums.",
+   "sources": [
+    {
+     "url": "https://lirias.kuleuven.be/retrieve/643122",
+     "title": "Dryzek et al. 2019, The crisis of democracy and the science of deliberation",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Mongolia's 2017 law requires a deliberative poll before certain constitutional amendments",
+   "kind": "precedent",
+   "use": "Example of the legal-requirement route to institutionalisation",
+   "verdict": "fits",
+   "note": "Law on Deliberative Polling enacted 9 Feb 2017; ConstitutionNet documents flaws (majority-appointed council, leading questions).",
+   "sources": [
+    {
+     "url": "https://constitutionnet.org/news/mongolias-flawed-experiment-deliberative-polling-constitutional-reform",
+     "title": "Mongolia's (flawed) experiment with deliberative polling in constitutional reform",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Smith, Democratic Innovations: Designing Institutions for Citizen Participation (2009)",
+   "url": "",
+   "relation": "Earlier typology of democratic innovations; OECD adds a 289-case comparative database restricted to random-selection processes",
+   "date": "2009"
+  },
+  {
+   "id": "P2",
+   "title": "Font, Smith, Galais & Alarcon, Cherry-picking participation (2018)",
+   "url": "https://ddd.uab.cat/pub/artpub/2018/047e828849e1/Font_et_al_2018_cherry_accepted_version.pdf",
+   "relation": "Prior study of the fate of participatory proposals; OECD extends implementation tracking to mini-publics across countries",
+   "date": "2018"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Representative deliberative process (mini-public)",
+   "description": "Randomly selected, demographically stratified group of citizens that learns, deliberates and makes recommendations to a public authority",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Sortition",
+   "description": "Selection of public decision-makers or advisers by lot",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Institutionalised deliberation",
+   "description": "Embedding mini-publics permanently: standing bodies, legal requirements to convene, or citizen-triggered rights",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Irish Citizens' Assembly (2016-18)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Led to abortion referendum; exit poll shows public awareness"
+  },
+  {
+   "id": "A2",
+   "name": "Ostbelgien permanent Citizens' Council (2019)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Standing sortition body that sets agendas for citizens' panels"
+  },
+  {
+   "id": "A3",
+   "name": "Oregon Citizens' Initiative Review",
+   "kind": "institution",
+   "apt": true,
+   "note": "Statutory panel evaluating ballot measures"
+  },
+  {
+   "id": "A4",
+   "name": "Mongolia deliberative polling law (2017)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Legal requirement route; later critiqued for lack of independence"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Authorities can ignore or cherry-pick mini-public recommendations, so influence is weak",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Good-practice principle requiring a public commitment to respond, plus monitoring and a citizens' advisory council for follow-up"
+  },
+  {
+   "id": "O2",
+   "text": "Deliberative processes are costly, slow and unsuited to urgent or binary decisions",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Scopes them to complex value-driven long-term questions; costs tabulated; institutionalisation argued to lower unit cost"
+  },
+  {
+   "id": "O3",
+   "text": "Organisers or commissioning governments can capture mini-publics through remit, information or facilitation",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Arm's-length coordination, transparency and independent evaluation principles"
+  },
+  {
+   "id": "O4",
+   "text": "Randomly selected bodies lack the democratic authorisation and accountability of elected representatives",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says mini-publics complement, not replace, voting; does not engage the legitimacy critique (e.g. Lafont) in depth"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "deliberative processes are not a panacea",
+   "where": "Executive summary"
+  },
+  {
+   "id": "Q2",
+   "text": "There is no 'one-size-fits-all' approach",
+   "where": "Chapter 6"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Typologies of democratic innovations existed (P1), but the 289-case comparative database, 12-model typology and good-practice principles are a substantial new synthesis.",
+   "refs": [
+    "P1",
+    "K1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Anchored in hundreds of working cases, with apt, explicit institutional precedents for each institutionalisation route.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Detailed design principles, cost and duration data and three institutionalisation routes give a testable path; evidence on wider impact is admitted to be thin.",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers cherry-picking, cost and capture with concrete safeguards; the legitimacy-versus-elections critique is only noted.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Institutional report prose; long, even sections, many boxes and tables; neutral, low drama."
+ }
+}

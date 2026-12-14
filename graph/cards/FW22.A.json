@@ -1,0 +1,190 @@
+{
+  "source_id": "FW22",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The median American's inflation-adjusted income in 2022 was about 50% higher than in 1974, despite large shifts in the job mix",
+      "kind": "statistic",
+      "use": "Historical evidence that automation and job shifts did not impoverish workers",
+      "verdict": "fits",
+      "note": "FRED real median personal income: 29,420 (1974) to 44,220 (2022), about +50%",
+      "sources": [
+        {
+          "url": "https://fred.stlouisfed.org/data/MEPAINUSA672N.txt",
+          "title": "FRED, Real Median Personal Income in the United States",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "If AI is limited by a producer-specific constraint such as compute, comparative advantage can keep human wages high even when AI is better at every task",
+      "kind": "causal",
+      "use": "The core mechanism of the post",
+      "verdict": "fits",
+      "note": "Consistent as a conditional: Korinek and Suh show wages can rise or collapse depending on task complexity and scarce factors; Smith frames it as possible, not certain",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2403.12107",
+          "title": "Korinek and Suh (2024), Scenarios for the Transition to AGI",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Korinek and Suh (2024), Scenarios for the Transition to AGI, NBER w32255",
+      "url": "https://www.nber.org/papers/w32255",
+      "relation": "echoes",
+      "date": "2024-03-18"
+    },
+    {
+      "id": "P2",
+      "title": "Cowen (2013), Average Is Over (horses and comparative advantage)",
+      "url": "https://en.wikipedia.org/wiki/Average_Is_Over",
+      "relation": "Smith answers Cowen's horse objection with the energy and land competition point",
+      "date": "2013-09"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Comparative advantage under AI",
+      "description": "Humans keep valuable work if AI faces producer-specific constraints (compute), so AI's opportunity cost leaves tasks for humans",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "AI-human resource competition",
+      "description": "The main risk is AI bidding up shared inputs such as energy and land, not taking tasks",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Executive and secretary (Samuelson/Mankiw typing example)",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Standard illustration of comparative advantage"
+    },
+    {
+      "id": "A2",
+      "name": "Horses displaced by motor vehicles",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Used for the failure case: competition for scarce inputs"
+    },
+    {
+      "id": "A3",
+      "name": "Colorado River agribusiness water use and 1870s Indian famines",
+      "kind": "case",
+      "apt": true,
+      "note": "Markets diverting local resources away from people"
+    },
+    {
+      "id": "A4",
+      "name": "Rust Belt and China shock adjustment",
+      "kind": "case",
+      "apt": true,
+      "note": "Slow worker adjustment when comparative advantage shifts"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Comparative advantage did not save horses; AI could bid away land and energy humans need",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Proposes caps or taxes on AI resource use, but is unsure they will be needed or adopted"
+    },
+    {
+      "id": "O2",
+      "text": "Compute will get exponentially cheaper, ending the constraint",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Abundance raises demand for AI's best uses, so opportunity cost persists"
+    },
+    {
+      "id": "O3",
+      "text": "AI owners capture most gains, raising inequality",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Flagged as a concern only"
+    },
+    {
+      "id": "O4",
+      "text": "Rapid shifts in comparative advantage leave displaced workers unable to retrain",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Flagged as a concern only"
+    },
+    {
+      "id": "O5",
+      "text": "The comparative-advantage wage could fall below subsistence even with full employment",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Touched on via Korinek and Suh update, not answered"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "send horses to the glue factory",
+      "where": "objections section (Cowen)"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies textbook comparative advantage to AI; the compute constraint and energy-competition framing add a useful twist over Cowen's horse argument.",
+      "refs": [
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt historical analogies and cases, including the failure case of horses.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Comparative-advantage mechanism clearly sketched, but whether compute stays scarce and human services stay in demand is asserted, not modelled.",
+      "refs": [
+        "K1",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages the strongest objections openly but resolves only the cheap-compute one.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conversational blog voice; long, digressive, worked toy numbers, rhetorical questions, updates appended."
+  },
+  "first_public": "2024-03-17",
+  "first_public_basis": "original Noahpinion post date (the 2026-03-28 repost states it)"
+}

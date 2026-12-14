@@ -1,0 +1,185 @@
+{
+ "source_id": "DX10",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-02-17",
+ "first_public_basis": "Tech Policy Press article date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Only about 0.01 percent of Aadhaar enrollees lacked prior identity documents, undercutting the system's original justification",
+   "kind": "statistic",
+   "use": "Shows the inclusion rationale for Aadhaar was weak",
+   "verdict": "overstated",
+   "note": "UIDAI RTI (2015) gives 0.03% (2.19 lakh of 83.5 crore) via introducers; direction holds, figure is a third of that, and UIDAI lacked data on those turned away",
+   "sources": [
+    {
+     "url": "https://cms.thewire.in/law/most-aadhar-cards-issued-to-those-who-already-have-ids",
+     "title": "The Wire: Most Aadhaar cards issued to those who already have IDs",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Aadhaar Act was passed as a Money Bill, limiting parliamentary scrutiny",
+   "kind": "empirical",
+   "use": "Evidence of weak democratic legitimacy",
+   "verdict": "fits",
+   "note": "Passed as Money Bill; Chandrachud J's dissent held this unconstitutional, majority upheld the Act with limits",
+   "sources": [
+    {
+     "url": "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/",
+     "title": "SC Observer: Puttaswamy (Aadhaar) judgment summary",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "India has signed DPI-sharing MoUs with at least ten countries including Kenya, Tanzania, Sierra Leone, Armenia and Colombia",
+   "kind": "empirical",
+   "use": "Shows Aadhaar-style DPI is being exported",
+   "verdict": "fits",
+   "note": "Minister listed ten including all five; later government count is 23",
+   "sources": [
+    {
+     "url": "https://www.lokmattimes.com/business/india-shared-its-successful-digital-public-infrastructure-with-10-countries-minister",
+     "title": "Lokmat Times: India shared DPI with 10 countries",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.digitalindia.gov.in/press_release/india-has-signed-mou-agreements-with-23-countries-for-cooperation-on-digital-public-infrastructure-dpi/",
+     "title": "Digital India: MoUs with 23 countries",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0012",
+   "use": "Domestic exclusion is the core harm the export narrative hides"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Civil society open letter: Aadhaar shouldn't be replicated in other countries (The Wire)",
+   "url": "https://thewire.in/rights/aadhaar-shouldnt-be-replicated-in-other-countries-200-citizens-50-organisations-write",
+   "relation": "Makes the same argument that Aadhaar's domestic harms should stop its export; the essay adds the rebranding-to-DPI framing",
+   "date": "2025-12-09"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0006",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0017",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0004",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "The case under examination"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0060",
+   "apt": true,
+   "note": "Vehicle through which Aadhaar-like architecture is exported"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0009",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Inclusion and payment gains are not weighed"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0006",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes failures are framed as implementation issues but does not show they are design-inherent"
+  },
+  {
+   "id": "O3",
+   "text": "The Supreme Court's Puttaswamy limits have fixed Aadhaar's main legal defects",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues the limits have proved porous in practice"
+  },
+  {
+   "id": "O4",
+   "text": "MOSIP and exported DPI differ from Aadhaar (modular, configurable, country-owned), so Aadhaar's domestic record does not transfer",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "MOSIP's design differences are not examined"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "only a negligible fraction of Aadhaar enrollees",
+   "where": "origins section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the civil-society case against exporting Aadhaar, adding the rebranding-to-DPI framing already in the graph's genealogy concept.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in apt, well-documented cases: Aadhaar itself and MOSIP as the export vehicle.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Calls for judging DPI on consent, accountability and legitimacy, with no mechanism, test or institution to do so.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the Supreme Court point but not inclusion gains, capacity confounds or MOSIP's design differences.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Op-ed essay; argumentative, paradox framing, moderate drama, long paragraphs."
+ }
+}

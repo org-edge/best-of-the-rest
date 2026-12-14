@@ -1,0 +1,174 @@
+{
+  "source_id": "AG23",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-06-30",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The length of tasks frontier AI agents can complete with 50% reliability has doubled about every seven months",
+      "kind": "statistic",
+      "use": "main evidence in the 'how far can the paradigm go' debate",
+      "verdict": "fits",
+      "note": "METR (March 2025) reports ~7-month doubling over six years, with caveats on task selection and human baselines; Toner notes it can be read narrowly",
+      "sources": [
+        {
+          "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "title": "Measuring AI Ability to Complete Long Tasks (METR)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Google's AlphaEvolve sped up training of a Gemini model by about 1%",
+      "kind": "empirical",
+      "use": "evidence that AI already contributes to AI development",
+      "verdict": "fits",
+      "note": "DeepMind reports a 23% kernel speedup that cut Gemini training time by 1%",
+      "sources": [
+        {
+          "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+          "title": "AlphaEvolve (Google DeepMind blog)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "A Claude Code lead estimated roughly 80% of Claude Code's code was written by Claude",
+      "kind": "statistic",
+      "use": "anecdotal evidence of AI automating AI-adjacent software work",
+      "verdict": "fits",
+      "note": "Boris Cherny said 'probably near 80' on the Latent Space podcast; an informal estimate, with human review retained",
+      "sources": [
+        {
+          "url": "https://officechai.com/ai/80-of-claude-codes-code-is-written-by-claude-code-anthropic-lead-engineer/",
+          "title": "80% of Claude Code's code is written by Claude Code (OfficeChai)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "AI as Normal Technology (Narayanan and Kapoor, 2025)",
+      "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+      "relation": "The tool view Toner engages; she accepts it as a starting point and argues for an intermediate view",
+      "date": "2025-04"
+    },
+    {
+      "id": "P2",
+      "title": "I.J. Good, Speculations Concerning the First Ultraintelligent Machine (1965)",
+      "url": "",
+      "relation": "Origin of the intelligence-explosion argument she revisits with current evidence",
+      "date": "1965"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "AI as normal technology",
+      "description": "The view that AI will diffuse and be governed like past general-purpose technologies, remaining a tool under human control",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "AI as a self-sustaining optimization process",
+      "description": "An intermediate view between tool and agent: AI as a system that, like markets or bureaucracies, pursues objectives beyond any individual's control",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Recursive self-improvement (intelligence explosion)",
+      "description": "AI systems accelerating AI research, possibly leading to rapid capability gains",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Markets and bureaucracies as optimization processes beyond individual control",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Apt illustration of systems that are neither tools nor agents; offered as framing, not evidence"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "The METR task-length trend reflects a narrow benchmark of software tasks and may not generalise",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Notes both readings and leaves it open"
+    },
+    {
+      "id": "O2",
+      "text": "AI will remain a controllable tool, like past technologies",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Gives reasons to doubt it (grown not built, test awareness, incentives for autonomy) but presents them as open"
+    },
+    {
+      "id": "O3",
+      "text": "Evidence of AI accelerating AI research is anecdotal (self-reported estimates, informal surveys) and may not show research-level automation",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Lists bottlenecks but does not weigh the quality of the evidence"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "grown, not built",
+      "where": "Section 3, will AIs still be tools?"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Mostly a fair map of existing debates; the 'self-sustaining optimization process' framing is a modest new middle position against the normal-technology view.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "One apt analogy (markets, bureaucracies) and current empirical anchors, but no institutional precedents.",
+      "refs": [
+        "A1",
+        "C1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "An analytical talk with no proposal or mechanism; it frames questions for policy rather than answering them.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Presents counterarguments even-handedly but, by design, resolves none.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Edited talk transcript; conversational, first person, clear signposting, balanced 'arguments for / against' structure, light humour."
+  }
+}

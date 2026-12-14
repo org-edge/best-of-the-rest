@@ -1,0 +1,213 @@
+{
+  "source_id": "SP07",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Suspected paper-mill products double about every 1.5 years, versus about 15 years for all publications, so fraud outpaces legitimate science",
+      "kind": "statistic",
+      "use": "Headline evidence that fraud is 'growing rapidly'",
+      "verdict": "fits",
+      "note": "Independent data show the same direction (retraction rate more than tripled in a decade, 10,000+ retractions in 2023); the paper concedes rising detection effort may inflate the trend.",
+      "sources": [
+        {
+          "url": "https://media.nature.com/original/magazine-assets/d41586-023-03974-8/d41586-023-03974-8.pdf",
+          "title": "Nature (2023): More than 10,000 research papers were retracted in 2023",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://statmodeling.stat.columbia.edu/2026/04/20/94/",
+          "title": "Statistical Modeling blog discussion of the study",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "At PLOS ONE, 45 of 18,329 editors (0.25%) handled 1.3% of articles but 30.2% of retractions, consistent with editor-author collusion",
+      "kind": "empirical",
+      "use": "Shows fraud is organised through editors, not lone authors",
+      "verdict": "fits",
+      "note": "PLOS does not dispute it and says it had already removed editors and retracted papers after its own editor-author network investigations.",
+      "sources": [
+        {
+          "url": "https://theplosblog.plos.org/?p=22661",
+          "title": "PLOS blog response to PNAS paper-mill study",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Only about 29% of suspected paper-mill products have been retracted, and indexers deindex about tenfold fewer journals than publish such output",
+      "kind": "statistic",
+      "use": "Shows current sanctions cannot keep pace",
+      "verdict": "fits",
+      "note": "Consistent with the Bioengineered case, where hundreds of flagged papers stayed unmarked while the journal was delisted.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2025/05/08/web-of-science-clarivate-delist-bioengineered-paper-mill-cleanup",
+          "title": "Retraction Watch: Web of Science delists Bioengineered",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Nature (2023) retraction record and Hindawi special-issue clean-up",
+      "url": "https://media.nature.com/original/magazine-assets/d41586-023-03974-8/d41586-023-03974-8.pdf",
+      "relation": "Documented scale of mill output; the paper maps the organisations (editors, brokers, hijacked journals) behind it",
+      "date": "2023-12"
+    },
+    {
+      "id": "P2",
+      "title": "Byrne & Christopher on paper mills in human gene research",
+      "url": "",
+      "relation": "Earlier detection of mill products by content; the paper adds network and editor-level statistics",
+      "date": "2020"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0294",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0293",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Fraud brokerages",
+      "description": "Intermediaries (e.g. ARDA) that route paper-mill products into compliant or hijacked journals and move between journals as they are deindexed",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "name": "Separation of detection, investigation and sanction in research integrity",
+      "description": "Remove detection, investigation and sanctioning of misconduct from conflicted parties (editors, employing institutions) and fund each at scale",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0470",
+      "apt": true,
+      "note": "Special-issue mill infiltration at scale"
+    },
+    {
+      "id": "A2",
+      "name": "Journal deindexing by Web of Science and Scopus",
+      "kind": "institution",
+      "apt": true,
+      "note": "Existing sanction shown to be too slow"
+    },
+    {
+      "id": "A3",
+      "name": "Defection in a public goods game",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Frames fraud as free-riding on shared trust"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0628",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a limitation; several indicators agree but detection effort is not controlled"
+    },
+    {
+      "id": "O2",
+      "text": "Statistical flagging of editors may implicate honest editors who handle high-risk fields",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Poisson binomial tests adjusted for time-varying base rates with FDR control"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0650",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Proposes funded, professional detection rather than isolated volunteers"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0651",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Links misconduct to incentives and inequality but gives no remedy"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0639",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; the data come mainly from high-risk venues"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "large, resilient, and growing rapidly",
+      "where": "title"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "reason": "Moves from counting mill papers to mapping the organisations (editor networks, brokers, journal hopping) and their growth, beyond prior content-based detection.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Hindawi and deindexing are apt working cases; the public-goods framing is a sound analogy.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Separating detection, investigation and sanction is sketched, but who runs and funds it is not designed.",
+      "refs": [
+        "K4",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Handles editor false positives and volunteer burnout; the detection-effort confound and venue selection remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Dense quantitative PNAS paper; many analyses, cautious limitations, a dramatic title."
+  },
+  "first_public": "2025-08",
+  "first_public_basis": "PNAS publication (Aug 2025, per EASE coverage); no preprint found"
+}

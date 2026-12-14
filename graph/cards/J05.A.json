@@ -1,0 +1,167 @@
+{
+ "source_id": "J05",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025",
+ "first_public_basis": "DGO 2025 proceedings; year from candidates file, finer date not found",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0013",
+   "use": "premise: DPI lacks an agreed definition, motivating the conceptualisation"
+  },
+  {
+   "id": "C2",
+   "text": "India's 2023 G20 presidency put DPI on the international policy agenda",
+   "kind": "empirical",
+   "use": "environmental-dimension evidence that policy context drives DPI",
+   "verdict": "fits",
+   "note": "New Delhi Leaders' Declaration para 56 welcomes the G20 Framework for Systems of DPI, the GDPIR repository and notes the One Future Alliance",
+   "sources": [
+    {
+     "url": "https://g20.utoronto.ca/2023/230909-declaration.html",
+     "title": "G20 New Delhi Leaders' Declaration",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Digital public infrastructure and public value: What is 'public' about DPI? (Eaves, Mazzucato, Vasconcellos, IIPP WP 2024-05)",
+   "url": "https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi",
+   "relation": "earlier conceptualisation of DPI and its public character; J05 adds a TOE-structured coding of 143 sources",
+   "date": "2024-03"
+  },
+  {
+   "id": "P2",
+   "title": "DPI conceptualisation and measurement (Eaves et al., UCL)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10210968/1/Eaves_dpi_conceptualisation_and_measurement.pdf",
+   "relation": "parallel attribute-based definition of DPI; J05 differs by using the TOE lens and public-private orchestration",
+   "date": "2025-01"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "TOE framework for DPI",
+   "description": "Conceptualising DPI as modular, layered socio-technical systems along technological (architecture, modularity), organisational (PPP model, orchestration) and environmental (policy context, public rationale) dimensions",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "listed identity case"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "listed data-exchange case"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "listed payments case"
+  },
+  {
+   "id": "A4",
+   "name": "EU Digital Identity (EUDI) Wallet",
+   "kind": "institution",
+   "apt": true,
+   "note": "listed as identity DPI; still in rollout"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0019",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "offers a definition but itself calls for clearer boundaries with DPGs, GovTech and data spaces"
+  },
+  {
+   "id": "O2",
+   "text": "Reviews of DPI built largely on promotional grey literature inherit its advocacy bias",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "acknowledged as a limitation; expert interviews planned"
+  },
+  {
+   "id": "O3",
+   "text": "A conceptual DPI framework coded from secondary sources is not validated against implementation outcomes",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "deferred to future work"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a 'one-size-fits-all' approach is not possible",
+   "where": "discussion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A new framing (TOE-structured socio-technical definition) of a concept already conceptualised by IIPP work; synthesis rather than a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Many apt cases (Aadhaar, X-Road, Pix, EUDI) but they are tabulated as examples, not analysed as parallels.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A descriptive framework and research agenda; no mechanism for design or governance choices and no test beyond planned interviews.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names its own limits (definition, source bias, no validation) honestly but resolves none, and does not address the thin impact evidence.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Standard conference-paper register: method section, coding tables, TOE headings, explicit limitations."
+ }
+}

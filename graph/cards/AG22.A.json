@@ -1,0 +1,167 @@
+{
+  "source_id": "AG22",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2026-06-30",
+  "first_public_basis": "SCRIPTed article publication date (submitted 17 Jun 2026; no preprint found)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "AI Act Article 99 fines reach 7% of global turnover for prohibited practices and 3% for other breaches, above GDPR's 4% ceiling",
+      "kind": "empirical",
+      "use": "Shows the enforcement backstop behind the allocation of duties",
+      "verdict": "fits",
+      "note": "Art. 99: EUR 35m/7% for Art. 5, EUR 15m/3% for operator obligations, EUR 7.5m/1% for misleading information",
+      "sources": [
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99",
+          "title": "AI Act Service Desk, Article 99",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The proposed AI Liability Directive, not yet enacted, would add a rebuttable presumption of causality to the liability layer",
+      "kind": "empirical",
+      "use": "Part of the claimed chain linking AI Act duties to civil liability",
+      "verdict": "contradicted",
+      "note": "The Commission announced withdrawal in February 2025 and confirmed it in July 2025, a year before this June 2026 article; the paper treats it as pending",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2025/07/31/eu-commission-confirms-ditching-of-ai-liability-and-patents-proposals",
+          "title": "Euronews, EU Commission confirms ditching of AI liability proposal",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Hacker, Engel and Mauer, Regulating ChatGPT and other Large Generative AI Models (2023)",
+      "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2023/03/regulating-chatgpt-and-other-large-generative-ai-models",
+      "relation": "Already proposed allocating duties by value-chain role (developer, deployer, user); this paper maps the enacted Act onto such roles and adds allocation principles",
+      "date": "2023-02"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0129",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Four principles for allocating AI duties",
+      "description": "Assign each duty to the actor holding the lever, judged by control, foreseeability, benefit and capability",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "EU New Legislative Framework for product safety",
+      "kind": "institution",
+      "apt": true,
+      "note": "The Act is built on it; apt for provider and deployer roles"
+    },
+    {
+      "id": "A2",
+      "name": "GDPR enforcement (EDPB Article 65 dispute resolution, one-stop-shop)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Fair comparator for AI Board powers"
+    },
+    {
+      "id": "A3",
+      "name": "Model cards and system cards",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working documentation practices for passing information downstream"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Industry calls for a moratorium or delay of AI Act enforcement",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues targeted standards and guidance address the burden better than blanket delay"
+    },
+    {
+      "id": "O2",
+      "text": "The threshold at which a fine-tuner becomes a provider is unclear",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Recommends a threshold but does not set one"
+    },
+    {
+      "id": "O3",
+      "text": "Logging duties conflict with GDPR data minimisation",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Article 6(1)(c) legal basis plus pseudonymisation"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0269",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Allocation by control assumes downstream actors can act on upstream risk; information asymmetry across the chain is not dealt with beyond contract clauses"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a chain of trust in which each actor knows its role",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Role-based value-chain allocation was proposed in P1 and is built into the Act; the four principles (K2) are a modest doctrinal framing.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Grounded in working EU regimes (NLF, GDPR enforcement) and documentation practice.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete recommendations (fine-tuner threshold, standard model cards, logging standard, contract clauses) but each is named rather than designed.",
+      "refs": [
+        "K2",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the delay and GDPR-conflict objections; the fine-tuner threshold and upstream information asymmetry remain open, and its liability layer rests on a withdrawn directive.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "C2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Doctrinal legal article, dense article citations, even sections, formal register, little rhetoric."
+  }
+}

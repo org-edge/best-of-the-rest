@@ -1,0 +1,202 @@
+{
+  "source_id": "FW61",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The US had about 350,000 telephone switchboard operators around 1950, and the job then largely disappeared",
+      "kind": "precedent",
+      "use": "Example that some technologies do eliminate jobs outright",
+      "verdict": "fits",
+      "note": "About 342,000 operators at Bell and independents in 1950 (plus private-switchboard operators), falling to about 40,000 by 1984 and under 2,000 by 2020",
+      "sources": [
+        {
+          "url": "https://conversableeconomist.com/2020/02/14/telephone-switchboard-operators-rise-and-fall/",
+          "title": "Conversable Economist: Telephone switchboard operators, rise and fall",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.history.com/articles/rise-fall-telephone-switchboard-operators",
+          "title": "History.com: Rise and fall of telephone switchboard operators",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "HITECH Act incentives and penalties took US hospitals from about 10% EHR adoption to near-universal adoption within a decade",
+      "kind": "precedent",
+      "use": "Precedent that public incentives can steer technology adoption, used to argue for steering AI toward pro-worker uses",
+      "verdict": "fits",
+      "note": "ONC data: basic EHR adoption 9.4% in 2008, certified EHR 96% by 2015; growth predated full incentives but HITECH is the standard explanation",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK612930/",
+          "title": "ONC data brief on hospital EHR adoption 2008-2015",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The US tax code favours investment in machinery over investment in workers' skills",
+      "kind": "empirical",
+      "use": "Supports the proposal to equalise tax treatment so firms do not over-automate",
+      "verdict": "fits",
+      "note": "Acemoglu, Manera and Restrepo find the US tax system biased toward capital and automation, with the bias growing",
+      "sources": [
+        {
+          "url": "https://www.nber.org/papers/w27052",
+          "title": "Acemoglu, Manera & Restrepo, Does the US Tax Code Favor Automation?",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Acemoglu, Autor & Johnson, Building pro-worker artificial intelligence (Hamilton Project, 2026)",
+      "url": "",
+      "relation": "FW61 summarises this report, adding the author's own job example and historical cases",
+      "date": "2026-02"
+    },
+    {
+      "id": "P2",
+      "title": "Acemoglu & Johnson, Power and Progress (2023)",
+      "url": "",
+      "relation": "Earlier statement of steering technology toward labour-complementing uses",
+      "date": "2023-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Pro-worker AI",
+      "description": "AI tools designed to make human skills more valuable by expanding worker capabilities rather than substituting for workers",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0231",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0230",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "HITECH Act incentives for electronic health records",
+      "kind": "institution",
+      "apt": true,
+      "note": "Shows incentives can drive adoption, though EHRs were a defined product and 'pro-worker AI' is harder to specify"
+    },
+    {
+      "id": "A2",
+      "name": "E-Rate subsidies for school and library internet",
+      "kind": "institution",
+      "apt": true,
+      "note": "Subsidy that achieved near-universal classroom connectivity"
+    },
+    {
+      "id": "A3",
+      "name": "Telephone switchboard operators and dial automation",
+      "kind": "case",
+      "apt": true,
+      "note": "Clear case of a job eliminated by technology"
+    },
+    {
+      "id": "A4",
+      "name": "Stethoscope and laser level as capability-expanding tools",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Illustrates complementarity"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "If AI can act like an expert it will simply replace experts",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues AI's unreliability as an autonomous actor makes collaboration more valuable than automation in many cases"
+    },
+    {
+      "id": "O2",
+      "text": "Firms' incentives and habits favour AI that substitutes for workers rather than complements them",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as a worry; policy nudges suggested without showing they outweigh cost-cutting incentives"
+    },
+    {
+      "id": "O3",
+      "text": "'Pro-worker' AI is hard to define and verify, so subsidies could be gamed or captured",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "AI will prove more effective at collaboration than at automation",
+      "where": "Quoting Acemoglu, Autor and Johnson"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A faithful summary of the Acemoglu-Autor-Johnson report, which itself extends directed technological change; little new beyond the author's job example.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt working precedents for both displacement and policy-steered adoption.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Names concrete levers (HITECH-style incentives, tax neutrality) but not how pro-worker tools would be identified or funded.",
+      "refs": [
+        "A1",
+        "C3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the replacement objection but leaves firm incentives and definitional capture open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Even-tempered economist blog: personal aside, long block quotes from the report, light commentary."
+  },
+  "first_public": "2026-03-02",
+  "first_public_basis": "blog post date (URL)"
+}

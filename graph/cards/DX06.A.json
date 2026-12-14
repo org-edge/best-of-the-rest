@@ -1,0 +1,183 @@
+{
+ "source_id": "DX06",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-10-16",
+ "first_public_basis": "GAO report publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "GSA's OIG found GSA misled customer agencies that Login.gov met NIST IAL2 and billed them over $10 million for IAL2 services",
+   "kind": "empirical",
+   "use": "Background that frames the whole audit and its recommendations",
+   "verdict": "fits",
+   "note": "OIG JE23-003 says GSA knowingly billed IAL2 customers over $10 million and misled them on compliance",
+   "sources": [
+    {
+     "url": "https://gsaig.gov/content/gsa-misled-customers-logingovs-compliance-digital-identity-standards",
+     "title": "GSA OIG: GSA Misled Customers on Login.gov's Compliance with Digital Identity Standards",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Login.gov lacked the NIST SP 800-63A verification step (physical or biometric comparison of the person to the ID), so it was not IAL2 compliant",
+   "kind": "empirical",
+   "use": "Core finding that drives the noncompliance analysis and pilot recommendations",
+   "verdict": "fits",
+   "note": "OIG states Login.gov never included a physical or biometric comparison",
+   "sources": [
+    {
+     "url": "https://gsaig.gov/content/gsa-misled-customers-logingovs-compliance-digital-identity-standards",
+     "title": "GSA OIG JE23-003 summary",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "GSA began a remote selfie (facial matching) pilot in May 2024 with few agencies and expanded in-person proofing at Post Offices",
+   "kind": "empirical",
+   "use": "Basis for the assessment of GSA's plans and the recommendation to set a pilot completion date",
+   "verdict": "fits",
+   "note": "GSA's April 2024 release announces the May selfie pilot with a handful of partners and USPS in-person expansion",
+   "sources": [
+    {
+     "url": "https://www.gsa.gov/about-us/newsroom/news-releases/general-services-administrations-logingov-pilot-04112024",
+     "title": "GSA news release, 11 April 2024",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "In October 2024 GSA announced independent IAL2 certification, with remote proofing using one-to-one selfie matching",
+   "kind": "empirical",
+   "use": "Grounds closing the pilot-completion recommendation",
+   "verdict": "fits",
+   "note": "GSA release of 9 Oct 2024 confirms the IAL2 option and one-to-one facial matching",
+   "sources": [
+    {
+     "url": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsas-logingov-announces-certification-of-ial2-10092024",
+     "title": "GSA's Login.gov announces certification of IAL2",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "21 of 24 CFO Act agencies use Login.gov; 12 cite IAL2 noncompliance, 9 technical issues and 8 cost uncertainty as challenges (SBA reports 30-40% account-creation failure)",
+   "kind": "statistic",
+   "use": "Evidence base for the first recommendation on technical challenges",
+   "verdict": "unverifiable",
+   "note": "Primary interview data from GAO's audit; no independent public source found to check the counts",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "GSA OIG, GSA Misled Customers on Login.gov's Compliance with Digital Identity Standards (JE23-003, 2023)",
+   "url": "https://gsaig.gov/content/gsa-misled-customers-logingovs-compliance-digital-identity-standards",
+   "relation": "GAO restates the OIG noncompliance finding and adds an all-agency survey and a leading-practice review of GSA's pilots",
+   "date": "2023-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0035",
+   "apt": true,
+   "note": "The audited system itself"
+  },
+  {
+   "id": "A2",
+   "name": "NIST SP 800-63-3 identity assurance levels",
+   "kind": "institution",
+   "apt": true,
+   "note": "The standard against which compliance is judged"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Surfaces SBA failure rates and VA's Section 508 gap but proposes nothing specific on exclusion beyond in-person proofing"
+  },
+  {
+   "id": "O2",
+   "text": "One-to-one facial matching raises demographic accuracy and biometric privacy concerns that a compliance audit should weigh",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed; pilot metrics cover match rates only"
+  },
+  {
+   "id": "O3",
+   "text": "Agencies face cost uncertainty from Login.gov's pricing",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Notes the July 2024 pricing model and judges it should reduce uncertainty"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "users had a 30-40 percent failure rate during account creation",
+   "where": "Technical issues"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Its central finding repeats the OIG report; the new parts are the agency survey and the pilot leading-practice check.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Judged against an apt standard (NIST 800-63) and the system's own record; no wider comparisons with other identity services.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Three concrete, concurred recommendations with owners, but they are process fixes (timeframes, a lessons-learned plan) rather than a design for the identity service.",
+   "refs": [
+    "Q1",
+    "C5"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves the cost-uncertainty issue but leaves exclusion open and ignores facial-matching bias and privacy.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Standard GAO audit prose: long, neutral, findings-then-recommendations, heavy footnoting, no rhetorical drama."
+ }
+}

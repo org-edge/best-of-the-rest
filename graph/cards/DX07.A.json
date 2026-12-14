@@ -1,0 +1,156 @@
+{
+ "source_id": "DX07",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-10",
+ "first_public_basis": "ANAO report publication month (upload path 2025-10)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The ANAO's 2022 audit found the DTA's ICT procurements ineffective and short of ethical requirements, prompting the reforms now tested",
+   "kind": "precedent",
+   "use": "Baseline the follow-up audit measures against",
+   "verdict": "fits",
+   "note": "2022 audit: all nine procurements ($54.5m) ineffective; eight recommendations accepted",
+   "sources": [
+    {
+     "url": "https://ia.acs.org.au/article/2022/dta-tech-procurement--ineffective--and--unethical-.html",
+     "title": "Information Age: DTA tech procurement 'ineffective' and 'unethical'",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The DTA was only partly effective: improvements were not embedded, and one sampled procurement treated suppliers unequally, falling short of the CPRs' ethical requirements",
+   "kind": "empirical",
+   "use": "The audit's central conclusion",
+   "verdict": "fits",
+   "note": "Trade press confirms findings and DTA dispute of the label; CPR 6.7 requires dealing with suppliers equitably",
+   "sources": [
+    {
+     "url": "https://www.techpartner.news/news/dta-partly-effective-in-ict-procurement-reforms-621108",
+     "title": "TechPartner News: DTA 'partly effective' in ICT procurement reforms",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.finance.gov.au/procurement-and-grants/procurement/procurement-policy/commonwealth-procurement-rules/efficient-effective-economical-and-ethical-procurement",
+     "title": "Commonwealth Procurement Rules: ethical procurement",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.dta.gov.au/media-releases/dtas-statement-implementation-procurement-reforms",
+     "title": "DTA statement on implementation of procurement reforms",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "ANAO Auditor-General Report No. 5 2022-23: Digital Transformation Agency's Procurement of ICT-Related Services",
+   "url": "https://www.anao.gov.au/sites/default/files/2022-10/Auditor-General_Report_2022-23_5.pdf",
+   "relation": "Original audit; this report is its follow-on, testing implementation of its and JCPAA recommendations on a new sample",
+   "date": "2022"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Audit-recommendation closure assurance",
+   "description": "Requiring documented closure evidence and audit committee scrutiny before an agency closes audit and parliamentary recommendations, so reforms are embedded rather than declared done",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "ANAO Report No. 5 2022-23 on DTA ICT procurement",
+   "kind": "case",
+   "apt": true,
+   "note": "Baseline audit"
+  },
+  {
+   "id": "A2",
+   "name": "Commonwealth Procurement Rules (CPR)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Standard the sample is tested against"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The audited agency disputes the 'partly effective' rating, saying it understates its improvements and that contact with a supplier only resolved an ambiguity",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Report sets out documentary evidence (undisclosed rate negotiation, unexplained price gap) and keeps its conclusion"
+  },
+  {
+   "id": "O2",
+   "text": "A sample of four procurements worth $2.1 million is too small to judge an agency's procurement practice",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Sample scope stated but representativeness not argued"
+  },
+  {
+   "id": "O3",
+   "text": "More probity paperwork (declarations, assurance steps) adds process burden without improving value for money",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "partly effective",
+   "where": "overall conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A follow-on compliance audit applying the 2022 audit's criteria to a new sample; useful evidence, little new idea.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in the prior audit and the CPRs, both apt and directly applicable.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Five specific, agreed recommendations with named controls (activity-specific declarations, ARC scrutiny of closure), testable in the next audit.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the agency's dispute with evidence but not sample size or burden objections.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Formal audit report; numbered findings, neutral, heavily procedural."
+ }
+}

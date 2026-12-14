@@ -1,0 +1,234 @@
+{
+ "source_id": "DX37",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-08",
+ "first_public_basis": "report publication date (UNDP upload folder 2023-08; candidates year 2023)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Through Pix, about 40 million Brazilians made their first-ever financial transfer",
+   "kind": "statistic",
+   "use": "Headline inclusion evidence for the DPI approach",
+   "verdict": "fits",
+   "note": "Stated by the central bank's director Pinho de Mello in October 2021; an official figure without a published definition",
+   "sources": [
+    {
+     "url": "https://www.contabeis.com.br/noticias/48957/pix-foi-ferramenta-de-1a-transferencia-bancaria-de-cerca-de-40-milhoes-de-pessoas/",
+     "title": "Contabeis: Pix was first bank transfer for about 40 million people",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Singapore's GovTech is estimated to spend US$3.3 billion (on DPI and digital government)",
+   "kind": "statistic",
+   "use": "Example of public budgets as the main financing instrument in the Sustaining play",
+   "verdict": "overstated",
+   "note": "The $3.3 billion is the whole government's projected FY23 ICT spend in Singapore dollars, not GovTech's own spend or a US dollar figure",
+   "sources": [
+    {
+     "url": "https://tech.gov.sg/media/media-releases/2023-05-24-government-projected-to-spend-on-ict-in-fy23",
+     "title": "GovTech: Government projected to spend more than $3 billion on ICT in FY23",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "UPI's network spans more than 450 banks and about 50 million merchants",
+   "kind": "statistic",
+   "use": "Scale evidence for interoperable payments DPI",
+   "verdict": "fits",
+   "note": "Consistent with over 600 banks by 2024 and about 340 million merchant QR codes; the merchant count is not confirmed directly",
+   "sources": [
+    {
+     "url": "https://www.kansascityfed.org/research/payments-system-research-briefings/the-role-of-nonbanks-and-fintechs-in-boosting-indias-upi-person-to-merchant-transactions/",
+     "title": "Kansas City Fed: nonbanks and fintechs in UPI P2M",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "India G20 Presidency (2023) DPI definition and framework",
+   "url": "",
+   "relation": "The playbook operationalises the G20 definition it quotes",
+   "date": "2023-08"
+  },
+  {
+   "id": "P2",
+   "title": "Co-Develop / Eaves et al. framing of DPI as ID, payments and data exchange",
+   "url": "",
+   "relation": "The narrowing of DPI to the India-influenced trio that DX37 adopts (CL-0044)",
+   "date": "2021"
+  },
+  {
+   "id": "P3",
+   "title": "World Bank ID4D and GovStack building-block guidance",
+   "url": "",
+   "relation": "Earlier implementation guidance on reusable components; DX37 adds governance and ecosystem pillars and plays",
+   "date": "2017"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "UNDP DPI approach (three pillars, six plays)",
+   "description": "Implementing DPI through open interoperable technology, robust governance and resilient local ecosystems, sequenced as six plays (unbundling, scoping, technology, institutions, sustaining, implementing) with checklists and three maturity stages",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0008",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Presented as scale success only"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "Interoperable payment network"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "Inclusion through free instant payments"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Data exchange backed by law"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0033",
+   "apt": true,
+   "note": "Donor-funded Diia (USAID $25M)"
+  },
+  {
+   "id": "A6",
+   "name": "Lessig's four modalities of regulation (market, norms, law, code)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Used to frame governance levers"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Privacy by design, data minimisation, federated architecture, granular consent and zero-trust design"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0059",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Lists financing instruments and their risks without choosing among them"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Recommends open standards and DPGs, but does not address dependence on foreign technical partners"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for independent oversight with no design for it"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Aadhaar shown only as enrolment success; documented welfare exclusion is not mentioned"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "A set of shared digital systems which are secure and interoperable",
+   "where": "Play 1, definition"
+  },
+  {
+   "id": "Q2",
+   "text": "Digitalization in countries is inevitable",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Packages the G20 definition and existing building-block guidance into plays and checklists; the three-pillar framing is a modest synthesis",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt working precedents across ID, payments, data exchange and sectors, though presented selectively as successes",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Six plays with scoping stages, maturity levels and checklists give a usable process, but no decision rules for financing, sequencing or governance design",
+   "refs": [
+    "K2",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Privacy and surveillance risks are met with concrete design principles; funding, lock-in and state misuse are named but left open, and exclusion evidence is not raised",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Glossy multilateral playbook: diagrams, callout case boxes, checklists, promotional tone, some internally inconsistent figures"
+ }
+}

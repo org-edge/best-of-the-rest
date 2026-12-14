@@ -1,0 +1,202 @@
+{
+  "source_id": "AG17",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-07",
+  "first_public_basis": "arXiv v1 (month from identifier 2507.09296; abs page not fetched)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Meta's Llama licence does not meet the Open Source Definition, so leading 'open' models rest on fragile, revocable terms",
+      "kind": "empirical",
+      "use": "Supports the claim that private open-weight releases are not a stable public good",
+      "verdict": "fits",
+      "note": "OSI states the Llama licence fails the OSD because of user and field-of-use restrictions.",
+      "sources": [
+        {
+          "url": "https://opensource.org/blog/metas-llama-2-license-is-not-open-source",
+          "title": "Meta's LLaMa license is not Open Source (OSI)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "BLOOM was trained on a French public supercomputer with CNRS support",
+      "kind": "precedent",
+      "use": "Existence proof that public compute can produce a large open model",
+      "verdict": "fits",
+      "note": "Trained on Jean Zay with CNRS/IDRIS, GENCI and ministry support.",
+      "sources": [
+        {
+          "url": "https://www.cnrs.fr/en/release-largest-trained-open-science-multilingual-language-model-ever",
+          "title": "Release of largest trained open-science multilingual language model ever (CNRS)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In May 2025 Llama 3.1-8B had about 6M monthly Hugging Face downloads versus about 29k for OLMo 2-7B, showing the most used open models come from well-capitalised firms",
+      "kind": "statistic",
+      "use": "Evidence that community and public open models lag corporate ones in adoption",
+      "verdict": "unverifiable",
+      "note": "A point-in-time download snapshot that cannot be reconstructed; the paper's Pythia link points to the 70M model, so the comparison is loosely specified.",
+      "sources": []
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Public AI White Paper (Public AI Network, 2024)",
+      "url": "https://zenodo.org/records/13914560",
+      "relation": "Already set out public access, public accountability and permanent public goods across the AI stack; this paper applies the case specifically to open-source AI and argues open source cannot win without it",
+      "date": "2024-10"
+    },
+    {
+      "id": "P2",
+      "title": "The Compute Divide in Machine Learning (Besiroglu et al., 2024)",
+      "url": "https://arxiv.org/abs/2401.02452v2",
+      "relation": "Earlier call for nationally sponsored compute with open science; this paper widens it to inference, post-training and governance",
+      "date": "2024-01"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0123",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0124",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "Public funding of inference and post-training",
+      "description": "Extending public AI support beyond pretraining to the ongoing cost of serving, fine-tuning and maintaining open models",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0214",
+      "apt": true,
+      "note": "Pooled public research institution resistant to capture"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0226",
+      "apt": true,
+      "note": "Example of outsourced public provision of compute"
+    },
+    {
+      "id": "A3",
+      "name": "BLOOM on the Jean Zay public supercomputer",
+      "kind": "case",
+      "apt": true,
+      "note": "Large open model trained on public compute"
+    },
+    {
+      "id": "A4",
+      "name": "GPT-SW3 (Sweden)",
+      "kind": "case",
+      "apt": true,
+      "note": "Public-option model built for an underserved language"
+    },
+    {
+      "id": "A5",
+      "name": "GPS, the internet and Hubble as publicly funded technologies",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Reasonable parallels for public provision of a general-purpose technology"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0260",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Access is not governance; private open releases can be revoked or re-licensed"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0259",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Regulation shapes behaviour but does not guarantee access or usability; cites Canada funding both"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0262",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Called a valid concern, answered only by noting well-governed public institutions exist"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0261",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "No cost estimates or funding model are given"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "If open source is to win, it must go public.",
+      "where": "Conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies the existing public-AI case to open source and adds the point that inference and post-training need public funding; the core idea is in the prior white paper.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt working precedents: CERN, NAIRR, BLOOM on public compute, GPT-SW3, and publicly funded GPS and internet.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Four principles and a typology of provision models are sketched, but no funding level, institution design or governance rules.",
+      "refs": [
+        "K3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the market and regulation alternatives well, but capture and cost objections are named and left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Position paper with tables and an alternative-views section; clear, a slogan-like title and conclusion, otherwise even academic tone."
+  }
+}

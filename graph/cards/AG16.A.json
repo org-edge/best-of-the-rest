@@ -1,0 +1,204 @@
+{
+ "source_id": "AG16",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "US export controls bar the most advanced Nvidia GPUs (A100, H100, later A800 and H800) from China, explaining China's reliance on older GPUs",
+   "kind": "causal",
+   "use": "Explains the US-China gap in the census",
+   "verdict": "fits",
+   "note": "2022 rules covered A100/H100; October 2023 rules extended to A800/H800",
+   "sources": [
+    {
+     "url": "https://www.nbcnews.com/news/world/us-curbs-export-ai-chips-nvidia-h800-china-rcna120976",
+     "title": "NBC, US curbs export of more AI chips including H800",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Norway requires data centres to register with the regulator, a model for compute transparency",
+   "kind": "empirical",
+   "use": "Shows the transparency remedy is practicable",
+   "verdict": "fits",
+   "note": "Norway's Electronic Communications Act requires registration with Nkom; existing operators by July 2025",
+   "sources": [
+    {
+     "url": "https://datacenterdynamics.com/en/news/norway-data-center-register",
+     "title": "DCD, Norway data center register",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Physical control of compute gives states a lever to govern AI training and deployment",
+   "kind": "causal",
+   "use": "Premise that location of compute translates into governance power",
+   "verdict": "fits",
+   "note": "Matches the detectability, excludability and quantifiability case for compute governance",
+   "sources": [
+    {
+     "url": "https://governance.ai/analysis/computing-power-and-the-governance-of-ai",
+     "title": "GovAI, Computing Power and the Governance of AI",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Sastry, Heim et al., Computing Power and the Governance of Artificial Intelligence (2024)",
+   "url": "https://governance.ai/analysis/computing-power-and-the-governance-of-ai",
+   "relation": "echoes",
+   "date": "2024-02-13"
+  },
+  {
+   "id": "P2",
+   "title": "A blueprint for building national compute capacity for artificial intelligence (OECD Digital Economy Papers No. 350)",
+   "url": "https://oecd.ai/en/compute-report",
+   "date": "2023-02-28",
+   "relation": "Maps and measures national AI compute capacity and its data gaps; AG16 adds the location of public-cloud GPU regions and ties it to which states can use compute as a governance lever",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "The De-democratization of AI: Deep Learning and the Compute Divide in AI Research (Ahmed and Wahed, 2020)",
+   "url": "https://arxiv.org/abs/2010.15581",
+   "date": "2020-10",
+   "relation": "Documents an unequal distribution of compute across institutions; AG16 moves the divide to countries and to governance capacity",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0134",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Compute North / Compute South / Compute Desert",
+   "description": "Classification of states by whether they host training-grade, deployment-only or no public cloud AI compute, and so by their compute-based governance options",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "US export controls on advanced AI chips",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working example of compute-based governance"
+  },
+  {
+   "id": "A2",
+   "name": "Norway data centre registration",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working registration regime"
+  },
+  {
+   "id": "A3",
+   "name": "US CLOUD Act and China's National Intelligence Law",
+   "kind": "institution",
+   "apt": true,
+   "note": "Show provider nationality also confers jurisdiction"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Region counts ignore GPU quantities, which are confidential",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Interviews indicate US regions hold more GPUs, which would strengthen the pattern"
+  },
+  {
+   "id": "O2",
+   "text": "Private clusters, government compute and custom accelerators like TPUs are excluded",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a limitation only"
+  },
+  {
+   "id": "O3",
+   "text": "Remote cloud access lets actors use compute abroad, so physical location gives limited leverage",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Adds provider nationality (CLOUD Act) as a second axis of jurisdiction"
+  },
+  {
+   "id": "O4",
+   "text": "A one-time October 2023 snapshot will date quickly as hyperscalers expand GPU regions",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Compute infrastructures are not situated evenly across the globe",
+   "where": "introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "the secrecy around compute infrastructures is out of step with the public interest",
+   "where": "discussion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Compute capacity measurement (P2) and the compute divide (P3) predate it, but the empirical geography of cloud GPUs and the North/South/Desert typology of governance capacity are new.",
+   "refs": [
+    "P2",
+    "P3",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in working regimes: export controls, Norway's registry and extraterritorial data laws.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Mainly descriptive; policy options per category (pre-training audits, deployment gatekeeping, registration) are sketched without design.",
+   "refs": [
+    "K2",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles the data-quantity and remote-access objections; scope gaps and the snapshot's shelf life remain.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic, empirical, measured; clear tables, one quotable line on compute as political power."
+ },
+ "first_public": "2023-12",
+ "first_public_basis": "SSRN first posting (abstract 4670764; month inferred from SSRN id range, before the AIES 2024 version)"
+}

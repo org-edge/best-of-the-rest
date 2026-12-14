@@ -1,0 +1,176 @@
+{
+  "source_id": "FW25",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0452",
+      "use": "Historical precedent that a cut in hours helped productivity and business"
+    },
+    {
+      "id": "C2",
+      "text": "Four-day week pilots across several countries were overwhelmingly positive: less stress and burnout, better productivity, retention and recruitment",
+      "kind": "empirical",
+      "use": "Main evidence that a 32-hour week works and should become standard",
+      "verdict": "overstated",
+      "note": "Pilot firms volunteered and there was no control group; UK revenue data came from 23 of 61 firms (+1.4%); Iceland's 'four-day week' was a 35-36 hour week",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2023/02/21/1158507132/uk-study-companies-four-day-workweek",
+          "title": "NPR: UK study of companies on a four-day workweek",
+          "stance": "context",
+          "read": true
+        },
+        {
+          "url": "https://theconversation.com/the-success-of-icelands-four-day-week-trial-has-been-greatly-overstated-164083",
+          "title": "The Conversation: Iceland's four-day week trial greatly overstated",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "US and Canada four-day week studies found average revenue rose 15%",
+      "kind": "statistic",
+      "use": "Business case that shorter hours pay for themselves",
+      "verdict": "unverifiable",
+      "note": "Cited second-hand from a Search Engine Journal interview; the 4 Day Week Global US/Ireland pilot reported about 8% over the trial, so the 15% source could not be traced",
+      "sources": [
+        {
+          "url": "https://www.shrm.org/topics-tools/news/report-us-ireland-four-day-workweek-pilot-huge-success",
+          "title": "SHRM: US/Ireland four-day workweek pilot report",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Autonomy / 4 Day Week Global (2023) The results are in: the UK's four-day week pilot",
+      "url": "",
+      "relation": "Source evidence the post relays without adding analysis",
+      "date": "2023-02"
+    },
+    {
+      "id": "P2",
+      "title": "Keynes (1930) Economic Possibilities for our Grandchildren",
+      "url": "",
+      "relation": "Earlier argument that technology should shorten the working week; the post's AI argument restates it",
+      "date": "1930"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0225",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0358",
+      "apt": true,
+      "note": "Apt historical precedent for a cut in standard hours"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0359",
+      "apt": true,
+      "note": "Relevant precedents, though their results are presented more strongly than the designs allow"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Most employers oppose shorter weeks, even compressed ones",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Attributes opposition to control and profit motives"
+    },
+    {
+      "id": "O2",
+      "text": "Demanding shorter hours during layoffs is tone-deaf",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Footnote concedes it, says workers should ask 'when we can'"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0441",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Recommends a true 32-hour week over compressed 4x10"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0459",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0440",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Working 5 days a week is outdated",
+      "where": "Opening"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the four-day-week advocacy case of P1 and Keynes's technology-and-leisure argument (P2) without a new mechanism or framing.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Ford 1926 and national pilots are reasonable precedents, though the pilots are overstated.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No path to adoption beyond expecting demand to grow; implementation is deferred to an HBR link.",
+      "refs": [
+        "Q1",
+        "O3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names employer opposition and timing but answers neither; selection bias and service-sector coverage are missed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Chatty personal newsletter: first person, 'lol'/'pls', parentheses, em dashes, tl;dr, jokey footnotes, heavy hyperlinking; human-typical."
+  },
+  "first_public": "2024-01-18",
+  "first_public_basis": "Substack post date"
+}

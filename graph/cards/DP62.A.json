@@ -1,0 +1,208 @@
+{
+  "source_id": "DP62",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Several hundred lot-based deliberative initiatives have run across democracies in the last decade (OECD)",
+      "kind": "statistic",
+      "use": "establishes the deliberative wave",
+      "verdict": "fits",
+      "note": "OECD 2020 collected close to 300 cases, accelerating since 2010",
+      "sources": [
+        {
+          "url": "https://www.oecd.org/en/publications/2020/06/innovative-citizen-participation-and-new-democratic-institutions_11aa2baf/full-report/component-7.html",
+          "title": "OECD 2020: Innovative Citizen Participation",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Germany's Bürgerrat Demokratie was meant to feed a government commission that never materialised",
+      "kind": "empirical",
+      "use": "example of assemblies stranded without political embedding",
+      "verdict": "fits",
+      "note": "Promised expert commission on democratic reform was never established",
+      "sources": [
+        {
+          "url": "https://eprints.soton.ac.uk/504708/1/Citizen_Deliberation_in_Germany_Lessons_from_the_B_rgerrat_Demokratie_.pdf",
+          "title": "Citizen Deliberation in Germany: Lessons from the Bürgerrat Demokratie",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "OECD, Innovative Citizen Participation and New Democratic Institutions (2020)",
+      "url": "https://www.oecd.org/en/publications/2020/06/innovative-citizen-participation-and-new-democratic-institutions_11aa2baf/full-report/component-7.html",
+      "relation": "focuses on institutionalisation; Youngs argues for political embedding beyond it",
+      "date": "2020-06"
+    },
+    {
+      "id": "P2",
+      "title": "Lafont, Democracy without Shortcuts (2019)",
+      "url": "",
+      "relation": "critique the report engages and partly accepts",
+      "date": "2019"
+    },
+    {
+      "id": "P3",
+      "title": "Parkinson & Mansbridge, Deliberative Systems (2012)",
+      "url": "",
+      "relation": "systemic turn; Youngs applies it to parties and movements",
+      "date": "2012"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0001",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0003",
+      "relation": "critiques"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0007",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "political embeddedness of citizens' assemblies",
+      "description": "Linking assemblies to parties, movements and consultations, not only formal institutional routes",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "permanent assembly",
+      "ref": "PR-0002"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "assembly feeding referendums",
+      "ref": "PR-0042"
+    },
+    {
+      "id": "A3",
+      "name": "Bürgerrat Demokratie (Germany, 2019)",
+      "kind": "case",
+      "apt": true,
+      "note": "stranded assembly"
+    },
+    {
+      "id": "A4",
+      "apt": true,
+      "note": "members formed their own civil society body",
+      "ref": "PR-0026"
+    },
+    {
+      "id": "A5",
+      "name": "Podemos and Five Star Movement digital party structures",
+      "kind": "case",
+      "apt": true,
+      "note": "drift to top-down control as a warning"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Assemblies must stay politically neutral to keep legitimacy",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "argues neutrality confines them pre-politically; some contestation is healthy"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "concedes; suggests pairing with mass participation",
+      "ref": "OB-0050"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0034",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "prior-legitimacy building suggested, no mechanism"
+    },
+    {
+      "id": "O4",
+      "text": "Embedding assemblies in parties invites partisan capture of the sortition process",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "most assemblies and panels are for now still one-off exercises.",
+      "where": "Institutionalization"
+    },
+    {
+      "id": "Q2",
+      "text": "The crucial question relates to the ultimate purpose of sortition.",
+      "where": "Political Embeddedness"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Applies the deliberative-systems view to assemblies' links with parties and movements; a new framing, not a new institution.",
+      "refs": [
+        "P1",
+        "P3",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Draws on many working and failed cases across Europe, all apt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Five broad guidelines, explicitly not templates; no design for party assemblies or coordination bodies.",
+      "refs": [
+        "K2",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages neutrality and Lafont-style critiques, resolving only the first; partisan capture of embedded assemblies is missed.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Measured think-tank prose; long sentences, hedges, numbered guidelines, no drama."
+  },
+  "first_public": "2022-12-08",
+  "first_public_basis": "Carnegie report publication date"
+}

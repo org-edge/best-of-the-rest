@@ -1,0 +1,140 @@
+{
+  "source_id": "AG48",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "About 13.5% of EU companies use AI",
+      "kind": "statistic",
+      "use": "Context for the EU's push to become an 'AI continent'",
+      "verdict": "fits",
+      "note": "Eurostat: 13.5% of EU enterprises with 10+ employees used AI in 2024, up from 8.0% in 2023.",
+      "sources": [
+        {
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250123-3",
+          "title": "Usage of AI technologies increasing in EU enterprises (Eurostat)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The AI Pact drew over 100 companies at launch and over 200 pledge signatories by June 2025, in a wider community of 2,000+ organisations",
+      "kind": "statistic",
+      "use": "Evidence that the AI Office's voluntary early-compliance work gained traction",
+      "verdict": "fits",
+      "note": "Commission reported 3,265 organisations and over 230 pledgers by December 2025, consistent with the June 2025 figure.",
+      "sources": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-pact-marks-one-year-progress-trustworthy-ai-europe",
+          "title": "AI Pact marks one year of progress (European Commission)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "AI Pact marks one year of progress towards trustworthy AI in Europe (European Commission)",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-pact-marks-one-year-progress-trustworthy-ai-europe",
+      "relation": "echoes",
+      "source_ref": null,
+      "date": "2025-12-15"
+    },
+    {
+      "id": "P2",
+      "title": "European Commission, Over a hundred companies sign EU AI Pact pledges to drive trustworthy and safe AI development",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/over-hundred-companies-sign-eu-ai-pact-pledges-drive-trustworthy-and-safe-ai-development",
+      "date": "2024-09-25",
+      "relation": "official account of the AI Pact and its pledges that the post describes from the inside",
+      "found_by": "institution"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0147",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0146",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "name": "AI Pact (voluntary early compliance with the EU AI Act)",
+      "description": "Commission-run voluntary pledges and network through which organisations commit to apply AI Act duties before they become binding",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Voluntary pledges and insider accounts cannot show whether the AI Office is effective or resisting industry influence",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Notes criticism from industry and civil society as healthy, without assessing it"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0296",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Describes getting large firms to agree as a 'rollercoaster' without addressing whether the Code was watered down"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "When one door opens more doors open",
+      "where": "takeaway 12"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "A personal reflection on working in the AI Office; it describes institutions (AI Pact, AI Office) already set out in the Commission's own earlier accounts (P2) and offers no new governance idea. P1 postdates the post and is an echo.",
+      "refs": [
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "No precedents or comparisons are used to support any claim about AI governance.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No mechanism is proposed; calls to action are invitations to apply for jobs and join consultations.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Main questions about effectiveness and industry influence are not engaged.",
+      "refs": [
+        "O1",
+        "O2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Personal, warm LinkedIn-style memoir; numbered takeaways, inspirational quotes, photo captions, some dating slips."
+  },
+  "first_public": "2025-06-25",
+  "first_public_basis": "Medium post date"
+}

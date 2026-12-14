@@ -1,0 +1,189 @@
+{
+  "source_id": "FW39",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Across multiple datasets there is no broad job loss in AI-exposed occupations since ChatGPT's release",
+      "kind": "empirical",
+      "use": "half of the 'wrong in both directions' thesis",
+      "verdict": "fits",
+      "note": "Yale Budget Lab: shares of workers by AI exposure stable; occupational mix only slightly faster-changing than past tech eras.",
+      "sources": [
+        {
+          "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+          "title": "Yale Budget Lab: Evaluating the Impact of AI on the Labor Market",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Stanford's Canaries study found about a 13% relative decline in early-career employment in AI-exposed occupations, nearer 20% for young software developers",
+      "kind": "statistic",
+      "use": "the other half of the thesis: damage concentrated at career entry",
+      "verdict": "fits",
+      "note": "Stanford: 22-25-year-olds in exposed jobs fell relative to peers (13% in the first release, 19% gap by mid-2026), via reduced hiring.",
+      "sources": [
+        {
+          "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine",
+          "title": "Brynjolfsson, Chandar, Chen: Canaries in the Coal Mine?",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "AI is undermining apprenticeship-style learning because it does the junior tasks through which people built skills",
+      "kind": "causal",
+      "use": "the mechanism behind the career-ladder concern and the proposals",
+      "verdict": "overstated",
+      "note": "Stanford finds declines where AI substitutes, but calls them descriptive, not causal; the gap weakens with education controls and some trends predate GenAI.",
+      "sources": [
+        {
+          "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine",
+          "title": "Brynjolfsson, Chandar, Chen: Canaries in the Coal Mine?",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Brynjolfsson, Chandar & Chen, Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI",
+      "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine",
+      "relation": "Source of the main finding; the post popularises it and adds a policy framing.",
+      "date": "2025-08"
+    },
+    {
+      "id": "P2",
+      "title": "Acemoglu & Restrepo, The Wrong Kind of AI? (NBER w25682)",
+      "url": "https://www.nber.org/papers/w25682.pdf",
+      "relation": "Already argues for steering AI toward augmenting rather than replacing humans, as Kinder proposes.",
+      "date": "2019-03"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0222",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "Human-improvement benchmark for AI",
+      "description": "Judging AI by whether it makes humans better at their work, rather than by whether it beats humans on benchmarks",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0371",
+      "apt": true,
+      "note": "1990s offshoring: harm visible locally before national data; apt warning about lagging indicators."
+    },
+    {
+      "id": "A2",
+      "name": "Traditional apprenticeship (junior workers learn by doing lower-stakes tasks)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Apt model of the pipeline at risk."
+    },
+    {
+      "id": "A3",
+      "name": "Welder-style formal training and certification for junior knowledge workers",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Reasonable, though not developed."
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI job-loss fears are overhyped; headline employment is fine",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Agrees on headline data, shows the damage is concentrated among early-career workers."
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0434",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged as 'maybe so' without analysis."
+    },
+    {
+      "id": "O3",
+      "text": "AI will soon replace most human work outright (AI 2027-style scenarios)",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Treated as one possible scenario."
+    },
+    {
+      "id": "O4",
+      "text": "Firms will not pay to train juniors when AI makes them uneconomic and trained workers can be poached",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not raised; 'change incentives' is left unspecified."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Why are we trying to 'best' humans?",
+      "where": "proposals"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Summarises the Canaries findings and the augmentation-first argument already made by Acemoglu and others.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Apt precedents in offshoring's lagging indicators and the apprenticeship model.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Proposals (welder-style training, new benchmarks, act now) are goals with no funding, incentive or delivery mechanism.",
+      "refs": [
+        "A3",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Handles the overhype objection with data; leaves over-hiring, replacement scenarios and training incentives open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Podcast-summary newsletter: short sections, pull quotes, 'not X but Y' framing, calls to agency."
+  },
+  "first_public": "2025-12-19",
+  "first_public_basis": "Substack post date"
+}

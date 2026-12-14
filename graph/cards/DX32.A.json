@@ -1,0 +1,210 @@
+{
+ "source_id": "DX32",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019",
+ "first_public_basis": "year per candidates file; no finer date found",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "US RTP settles through a pooled, prefunded joint account rather than individual settlement accounts",
+   "kind": "precedent",
+   "use": "example anchoring the settlement-model options (prefunding plus continuous settlement for low risk)",
+   "verdict": "fits",
+   "note": "Federal Reserve confirms RTP positions are backed by the RTP Prefunded Balance Account, a joint account at the New York Fed operated by The Clearing House",
+   "sources": [
+    {
+     "url": "https://federalreserve.gov/paymentsystems/files/interest_on_rtp_joint_balances.pdf",
+     "title": "Federal Reserve: Interest on RTP joint account balances",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "UK Faster Payments is a scheme that contracts its central platform from a separate operator (Vocalink)",
+   "kind": "precedent",
+   "use": "example of the scheme-contracts-platform model, offered as a way to avoid vendor lock-in risks of a scheme-run platform",
+   "verdict": "fits",
+   "note": "Pay.UK contracts Vocalink to provide FPS central infrastructure, recently extended into the 2030s; the long tenure also illustrates the lock-in the model is meant to avoid",
+   "sources": [
+    {
+     "url": "https://www.wearepay.uk/pay-uk-and-vocalink-extend-contracts/",
+     "title": "Pay.UK and Vocalink extend contracts",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Giving participating DFSPs voting authority over scheme rules can make decisions very slow, and volume-weighted votes favour large institutions",
+   "kind": "causal",
+   "use": "basis for recommending scheme authority with DFSP consultation rather than DFSP voting",
+   "verdict": "fits",
+   "note": "RBA consultation on Australian payments governance records the same complaints: slow, unauthoritative decisions and clearing-volume voting placing power with major banks",
+   "sources": [
+    {
+     "url": "https://www.rba.gov.au/payments-and-infrastructure/payments-system-regulation/past-regulatory-reviews/strategic-review-of-innovation-in-the-payments-system/summary-consultation/pay-sys-gov.html",
+     "title": "RBA: Strategic review of innovation in the payments system, payments system governance",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Bill & Melinda Gates Foundation, The Level One Project Guide: Designing a New System for Financial Inclusion",
+   "url": "https://www.meridian.org/wp-content/uploads/2016/12/1.-Level-One-Project_by-Bill-and-Melinda-Gates-Foundation.pdf",
+   "relation": "sets the L1P principles (open loop, push payments, same-day settlement, low cost); DX32 turns them into a structured menu of 15 scheme design decisions with options and trade-offs",
+   "date": "2016"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0012",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Payment scheme key-choices framework (Level One Project)",
+   "description": "Fifteen business decisions a real-time payment scheme must make (ownership, participation, scheme-platform relationship, rules authority, addressing, settlement, tiered access, fees, brand, exceptions), each with options judged against interoperability, collaboration and inclusion",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "cited for alias addressing without embedded meaning"
+  },
+  {
+   "id": "A2",
+   "name": "UK Faster Payments with Vocalink platform",
+   "kind": "institution",
+   "apt": true,
+   "note": "scheme contracts a platform operator"
+  },
+  {
+   "id": "A3",
+   "name": "US RTP (The Clearing House) prefunded joint account settlement",
+   "kind": "institution",
+   "apt": true,
+   "note": "continuous settlement on a pooled account; indirect access with transparency"
+  },
+  {
+   "id": "A4",
+   "name": "Mexico SPEI operated by Banco de Mexico",
+   "kind": "institution",
+   "apt": true,
+   "note": "central-bank-owned scheme running its own platform"
+  },
+  {
+   "id": "A5",
+   "name": "Visa and Mastercard conversion from member associations to companies",
+   "kind": "case",
+   "apt": true,
+   "note": "illustrates ownership model drift"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Member-vote governance of a payment scheme makes rule changes slow",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "recommends scheme authority with standing DFSP committees and comment periods"
+  },
+  {
+   "id": "O2",
+   "text": "Admission criteria and indirect (tiered) access can disadvantage smaller providers in a shared payment scheme",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "minimal eligibility criteria, non-discrimination rules, direct participation by default and transparency where access is indirect"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0023",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "flags lock-in under a scheme-run platform and lists alternatives, but gives no way to choose or exit"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0059",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "asks for near-zero fees and a 'not for loss' scheme but does not show how build and operating costs are covered"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0043",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "does not address why incumbent banks with card and interchange revenue would agree to open, low-cost rules"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "self-governance by DFSPs",
+   "where": "Ownership of the scheme"
+  },
+  {
+   "id": "Q2",
+   "text": "transaction irrevocability",
+   "where": "Exception management"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Turns the L1P principles into a systematic decision menu with options and trade-offs; a useful synthesis rather than a new institution.",
+   "refs": [
+    "P1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Each choice is anchored in several working schemes across countries (UPI, FPS, RTP, SPEI, card networks), all apt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Gives concrete design options and recommendations per decision that a scheme can adopt directly, though it stops short of a pilot path.",
+   "refs": [
+    "K2",
+    "C3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers slow governance and small-provider exclusion; lock-in, funding and incumbent resistance remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner reference document: numbered sections, options lists, neutral advisory tone with stated L1P preferences."
+ }
+}

@@ -1,0 +1,204 @@
+{
+  "source_id": "SP24",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0622",
+      "use": "Core evidence that review fails to catch errors"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0615",
+      "use": "Cost side: ~15,000 researcher-years per year"
+    },
+    {
+      "id": "C3",
+      "text": "Peer review, a huge untested intervention, shows no visible benefit: scientific productivity has stagnated and scientists rate pre-peer-review Nobel discoveries as good or better than later ones",
+      "kind": "causal",
+      "use": "Main argument that the intervention 'flopped'",
+      "verdict": "overstated",
+      "note": "The Collison-Nielsen survey and productivity-decline data exist, but neither attributes the trend to peer review; many confounders (burden of knowledge, field maturity, funding growth)",
+      "sources": [
+        {
+          "url": "https://marginalrevolution.com/marginalrevolution/2018/11/science-getting-less-bang-buck.html",
+          "title": "Science is getting less bang for its buck (Collison & Nielsen, via Marginal Revolution)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "When a journal editor asked authors for raw data, about half withdrew their manuscripts",
+      "kind": "empirical",
+      "use": "Shows reviewers cannot detect fabrication without data",
+      "verdict": "fits",
+      "note": "Miyakawa 2020: 21 of 41 manuscripts asked for raw data were withdrawn, 19 more rejected; one editor at one journal (Molecular Brain)",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/7033918",
+          "title": "Miyakawa 2020, No raw data, no science",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "ref": "CL-0612",
+      "use": "Historical claim that universal peer review is recent"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Heesen & Bright 2021, Is Peer Review a Good Idea? (British Journal for the Philosophy of Science)",
+      "url": "",
+      "relation": "Already argued for abolishing pre-publication review in favour of post-publication review; SP24 adds the strong-link framing and a popular evidence summary",
+      "date": "2020"
+    },
+    {
+      "id": "P2",
+      "title": "Smith 2006, Peer review: a flawed process at the heart of science and journals (JRSM)",
+      "url": "",
+      "relation": "Earlier catalogue of the same evidence (inserted errors, bias, cost)",
+      "date": "2006"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0308",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "name": "Science as a strong-link problem",
+      "description": "Scientific progress depends on the best work, not on suppressing the worst, so gatekeeping costs more than it saves",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0297",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0476",
+      "apt": true,
+      "note": "Retracted vaccine-autism paper stayed in a top journal for 12 years: review gave false assurance"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0475",
+      "apt": true,
+      "note": "Science functioned before universal peer review"
+    },
+    {
+      "id": "A3",
+      "name": "Author self-publishing a paper as an open PDF with data and code",
+      "kind": "case",
+      "apt": false,
+      "note": "One anecdote; readership is not evidence of quality control"
+    },
+    {
+      "id": "A4",
+      "name": "FDA inspector sniffing beef (false-assurance analogy)",
+      "kind": "analogy",
+      "apt": false,
+      "note": "Rhetorical analogy; no evidence that readers trust unreviewed work less or catch errors better"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0624",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Answers that review gives false confidence and proposes a disclaimer, but gives no evidence readers can filter better"
+    },
+    {
+      "id": "O2",
+      "text": "Peer review can be repaired (training, paying reviewers) rather than abandoned",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Notes that tested fixes such as training and payment have not improved quality, which the trial evidence supports"
+    },
+    {
+      "id": "O3",
+      "text": "Review does filter out much clearly weak work and authors report it improves papers, so dropping it loses real value",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged; filtering evidence (e.g. score-citation correlation for rejected papers) ignored"
+    },
+    {
+      "id": "O4",
+      "text": "Without gatekeeping, paper mills, predatory and AI-generated work would reach the public record unchecked",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; strong-link argument assumes bad work is harmless"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "In this biz, we call this a total flop.",
+      "where": "Cost section"
+    },
+    {
+      "id": "Q2",
+      "text": "INSPECTED BY A FANCY JOURNAL",
+      "where": "Some vetting beats none"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Abolishing pre-publication review was argued by Heesen & Bright and Smith; the strong-link framing is a fresh rhetorical lens but not a new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Uses real cases (Wakefield, pre-war science) but leans on an anecdote and a loaded analogy, both judged inapt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The alternative is 'publish openly with data', with no account of how readers, funders or hiring committees would evaluate work at scale.",
+      "refs": [
+        "K1",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Engages several objections in prose but resolves only the repair objection; the loss of filtering and the junk-flood risk are unanswered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Punchy, comic blog voice: short paragraphs, jokes, images, rhetorical questions, punchlines and capitalised stamps."
+  },
+  "first_public": "2022-12-13",
+  "first_public_basis": "Substack post date"
+}

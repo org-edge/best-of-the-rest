@@ -1,0 +1,141 @@
+{
+  "source_id": "FW42",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Oregon Community Credit Union ($3.5B) moved its member call centre to a 32-hour, four-day week at full pay in 2023, and absences fell sharply",
+      "kind": "empirical",
+      "use": "The single case on which the article rests",
+      "verdict": "fits",
+      "note": "Trade press confirms the $3.5B size and the 2023 call-centre pilot; unplanned time off fell by almost half and turnover was near zero in 16 weeks, though OCCU called results promising but not conclusive",
+      "sources": [
+        {
+          "url": "https://gowestassociation.org/?p=121668",
+          "title": "GoWest: OCCU's 4-day workweek pilot shows benefits for members and team",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.americanbanker.com/creditunions/news/occus-four-day-workweek-test-deemed-promising-but-not-conclusive",
+          "title": "American Banker: OCCU's four-day workweek test deemed promising but not conclusive",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "After the switch, average call-centre tenure rose from 9 months to 3.1 years, and OCCU is expanding the schedule to 15 departments and nearly 700 staff by 2027",
+      "kind": "statistic",
+      "use": "The 'real retention data' and expansion that the headline turns into a trend",
+      "verdict": "unverifiable",
+      "note": "No source is named; searches found only 2023 pilot coverage, not the tenure figure or expansion plan"
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "American Banker (2023) OCCU's four-day workweek test deemed promising but not conclusive",
+      "url": "https://www.americanbanker.com/creditunions/news/occus-four-day-workweek-test-deemed-promising-but-not-conclusive",
+      "relation": "Earlier reporting of the same case, with the caution the article drops",
+      "date": "2023"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0225",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "OCCU call-centre four-day week (2023-)",
+      "kind": "case",
+      "apt": true,
+      "note": "A real case, but one employer and one function"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0441",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Distinguishes true 32-hour weeks from 4x10 compressed schedules"
+    },
+    {
+      "id": "O2",
+      "text": "Return-to-office mandates suggest the four-day week trend is fading",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts the data say otherwise, citing only OCCU"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0453",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "One firm and one function cannot show a wider trend"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Real retention data from OCCU proves the 4-day workweek isn't slowing down",
+      "where": "Meta description / lede"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "One credit union's call-centre pilot is presented as proof of a wider labour-market trend (part presented as whole)",
+      "refs": [
+        "Q1",
+        "O3"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Re-reports a known case (P1) to promote a job directory; no new idea.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One apt case, but nothing else, and it is stretched to a trend.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No mechanism; the 'how to find' advice is a pointer to a paid directory.",
+      "refs": [
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Answers the compressed-schedule definitional point only; generalisability and the RTO counter-trend are unanswered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Short promotional Medium post: punchy paragraphs, bolded figures, emoji pointer, repeated calls to action for a Gumroad product."
+  },
+  "first_public": "2026-11-22",
+  "first_public_basis": "Medium post date"
+}

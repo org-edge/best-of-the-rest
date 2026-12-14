@@ -1,0 +1,176 @@
+{
+  "source_id": "SP46",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0626",
+      "use": "Main evidence that publishing volume has outrun science"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0616",
+      "use": "OA fees far above 3,000 euros contrasted with unpaid reviewing"
+    },
+    {
+      "id": "C3",
+      "text": "The growth in article volume reflects publish-or-perish pressure and feeds the reproducibility crisis",
+      "kind": "causal",
+      "use": "Links volume growth to declining quality, justifying the call to let the system collapse",
+      "verdict": "overstated",
+      "note": "Hanson et al. attribute much growth to publisher special-issue strategies amplifying pressure; the cited Ioannidis 2005 paper predates the growth and does not link volume to irreproducibility.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2309.15884",
+          "title": "The strain on scientific publishing (Hanson et al.)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "The Cost of Knowledge (Elsevier boycott, 2012)",
+      "url": "https://en.wikipedia.org/wiki/The_Cost_of_Knowledge",
+      "relation": "Earlier organised refusal to review for a for-profit publisher; the essay restates it as an individual pledge",
+      "date": "2012-01"
+    },
+    {
+      "id": "P2",
+      "title": "Replacing academic journals (Brembs et al. 2023)",
+      "url": "https://zenodo.org/records/7974116/files/replacing_journals_05.pdf",
+      "relation": "Fuller prior proposal to replace for-profit journals with institution-run non-profit infrastructure",
+      "date": "2023-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Reviewer boycott of for-profit publishers",
+      "description": "Researchers withhold unpaid review and editing labour from commercial publishers to force a non-profit model",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Institution-run in-house journals",
+      "description": "Each research institute runs a non-profit journal publishing only its own staff's work, so its reputation depends on filtering",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "Paid replication-based peer review",
+      "description": "Paid, named reviewers assigned to sections receive raw data and re-run part of the analysis",
+      "relation": "proposes"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0301",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "Working non-profit platform offered as an alternative outlet",
+      "ref": "PR-0473"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Individual refusals to review are a collective action problem: others fill the gap and the refuser bears the career cost",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O2",
+      "text": "Institution-only journals invite in-house favouritism rather than stricter filtering",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "text": "Requiring reviewers to replicate analyses multiplies review cost and shrinks reviewer supply",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "text": "A critique without a worked alternative cannot guide reform",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes building a new model is harder than breaking the old; offers only sketches"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0636",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a free lottery ticket for authors",
+      "where": "resubmission anecdote"
+    },
+    {
+      "id": "Q2",
+      "text": "I will no longer be part of it",
+      "where": "title"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Reviewer boycotts and institution-run publishing are established (Cost of Knowledge, Brembs et al.); only the paid replication-review idea adds a modest twist.",
+      "refs": [
+        "P1",
+        "P2",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "One apt precedent (bioRxiv) and personal anecdotes; no working case for institute journals or replication review.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Proposals are listed as goals; no funding, incentives or transition path for in-house journals or paid replication review.",
+      "refs": [
+        "K2",
+        "K3",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Collective action, favouritism and reviewer-supply objections go unaddressed; the one raised is conceded, not answered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "First-person essay, measured tone, long anecdotal paragraphs; human-typical asides and European spelling."
+  },
+  "first_public": "2024-01-23",
+  "first_public_basis": "original Daily Sceptic post date (Substack repost 2024-01-24)"
+}

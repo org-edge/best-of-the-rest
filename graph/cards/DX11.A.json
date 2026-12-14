@@ -1,0 +1,163 @@
+{
+ "source_id": "DX11",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-01-03",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The DEPA training framework treats fine-grained consent as impractical for AI training and leaves the customers whose data is used out of the architecture",
+   "kind": "empirical",
+   "use": "The core charge the post makes against DEPA training",
+   "verdict": "fits",
+   "note": "iSPIRT posts say seeking consent at training scale is neither practical nor effective; the repo describes TDPs, clean rooms and contracts with no data-principal role",
+   "sources": [
+    {
+     "url": "https://pn.ispirt.in/tag/depa-training/",
+     "title": "iSPIRT ProductNation: DEPA training posts",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://github.com/iSPIRT/depa-training",
+     "title": "iSPIRT depa-training GitHub README",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Under India's DPDP Act operators must collect consent for specific purposes, so DEPA training in its current form can get operators into legal trouble",
+   "kind": "causal",
+   "use": "The legal risk that makes the framework a 'false start'",
+   "verdict": "overstated",
+   "note": "Consent is the main ground, but the Act exempts publicly available data and has a research/statistical exemption, and DEPA uses de-identified data; the post ignores these",
+   "sources": [
+    {
+     "url": "https://fpf.org/blog/five-ways-in-which-the-dpdpa-could-shape-the-development-of-ai-in-india/",
+     "title": "FPF: Five ways the DPDPA could shape AI development in India",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)",
+   "url": "https://www.aeaweb.org/doi/10.1257/pandp.20181003",
+   "relation": "Already proposes paying individuals for data used to train AI; the post applies a thin version via DPI wallets without the collective bargaining that data-as-labor sees as necessary",
+   "date": "2018"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Individual data sale via DPI wallets for AI training",
+   "description": "Data fiduciaries return data to customers' digital wallets and AI developers buy it from them directly for a small fee or token gift, instead of B2B clean-room sharing",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0024",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0043",
+   "apt": true,
+   "note": "Account Aggregator's consent-first design is a fair contrast"
+  },
+  {
+   "id": "A2",
+   "name": "Market research incentives (lunch, gift cards for survey data)",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Survey incentives work for small samples; AI training needs population-scale data where per-person payment raises selection bias and cost"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0067",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "DEPA's own reason for moving beyond consent is not engaged"
+  },
+  {
+   "id": "O2",
+   "text": "Per-person paid opt-in yields small, self-selected training sets and high transaction costs, making useful models infeasible",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O3",
+   "text": "DPDP's research exemption and de-identification may make clean-room training lawful without fresh consent",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "can get the operators into trouble",
+   "where": "Legal conflict paragraph"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Asserts DPDP illegality while ignoring the Act's research and public-data exemptions and DEPA's de-identification",
+   "refs": [
+    "C2",
+    "O3"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Paying individuals for training data is the data-as-labor idea; routing it through DPI wallets is a small twist.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Account Aggregator is an apt contrast, but the only support for the alternative is a strained market-research analogy.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "The alternative is one sentence: no pricing, verification, aggregation or wallet design.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Leaves DEPA's own case against consent, selection bias and the legal exemptions unanswered.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short practitioner newsletter: punchy title, brief paragraphs, links in place of argument, conversational tone."
+ }
+}

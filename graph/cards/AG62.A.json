@@ -1,0 +1,208 @@
+{
+  "source_id": "AG62",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0292",
+      "use": "open models trail the frontier by months, so access restrictions buy little time"
+    },
+    {
+      "id": "C2",
+      "text": "In the 1990s crypto wars the US used export controls and a criminal investigation of PGP's Phil Zimmermann, later rolled back",
+      "kind": "precedent",
+      "use": "precedent that extraordinary restrictions on dual-use technology were costly and reversed",
+      "verdict": "fits",
+      "note": "The Zimmermann investigation was dropped in January 1996 without charges; export controls were later relaxed",
+      "sources": [
+        {
+          "url": "https://www.ieee-security.org/Cipher/Newsbriefs/1996/960214.zimmerman.html",
+          "title": "IEEE Cipher: Case closed on Zimmermann PGP investigation (1996)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Unlike enriched uranium, AI has no physical bottleneck that makes nonproliferation enforceable",
+      "kind": "causal",
+      "use": "the core reason nonproliferation is judged brittle for AI",
+      "verdict": "overstated",
+      "note": "True of weights and techniques after release, but frontier training depends on chokepoints (ASML EUV, TSMC, NVIDIA); the essay concedes export controls but understates this bottleneck",
+      "sources": [
+        {
+          "url": "https://www.nasdaq.com/articles/why-asml-and-tsmc-are-chokepoints-global-chipmaking",
+          "title": "Nasdaq: Why ASML and TSMC are the chokepoints in global chipmaking",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://epoch.ai/data-insights/open-closed-eci-gap",
+          "title": "Epoch AI: open-closed capability gap",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Narayanan & Kapoor, AI as Normal Technology (2025)",
+      "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+      "relation": "the authors' own earlier essay already argues for resilience over nonproliferation; this piece adds the three-factor definition of extraordinary intervention and the crypto-wars case",
+      "date": "2025-04-15"
+    },
+    {
+      "id": "P2",
+      "title": "Jones, The AI regulator's toolbox (2024)",
+      "url": "https://www.lesswrong.com/posts/EyEeznwJuQEgYERAk/the-ai-regulator-s-toolbox-a-list-of-concrete-ai-governance",
+      "relation": "lists societal adaptation as one practice among many",
+      "source_ref": "AG60",
+      "date": "2024-08-10"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0136",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Extraordinary-intervention test",
+      "description": "Rate a proposed AI intervention on three factors: precautionary (anticipated not demonstrated harm), burdens actors not responsible for harm, bypasses normal democratic process; more factors demand stronger justification",
+      "relation": "proposes"
+    },
+    {
+      "id": "K3",
+      "name": "AI nonproliferation",
+      "description": "Restricting the spread of frontier AI capabilities via licensing, open-weight limits, API restrictions and export controls",
+      "relation": "critiques"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0229",
+      "apt": true,
+      "note": "used as a contrast: nonproliferation worked partly because of a physical bottleneck"
+    },
+    {
+      "id": "A2",
+      "name": "1990s crypto wars (export controls, Clipper, Zimmermann case)",
+      "kind": "case",
+      "apt": true,
+      "note": "close analogue: dual-use software, restrictions later reversed; checked in C2"
+    },
+    {
+      "id": "A3",
+      "name": "Cybersecurity's absorption of automated vulnerability discovery (fuzzers, bug bounties)",
+      "kind": "case",
+      "apt": true,
+      "note": "shows defenders benefiting from open tools"
+    },
+    {
+      "id": "A4",
+      "name": "1995 bomb-making information bill after Oklahoma City",
+      "kind": "case",
+      "apt": true,
+      "note": "example of overbroad emergency speech restriction narrowed in passage"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI's risks are emergent and novel, so historical analogies mislead",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "cyber precedent shows a superhuman-tool transition was absorbed; concedes costs"
+    },
+    {
+      "id": "O2",
+      "text": "Restricting access buys time in the short run",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "open models trail by months, so the time bought is small"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0284",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "export controls mentioned as modest; chokepoint argument not fully answered"
+    },
+    {
+      "id": "O4",
+      "text": "In biosecurity the offence-defence balance may favour attackers, so resilience may not suffice",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "bio resilience measures listed but the balance is not argued"
+    },
+    {
+      "id": "O5",
+      "text": "US state capacity problems mean resilience measures will not actually be built",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "conceded as the reason resilience is neglected"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "not a silver bullet",
+      "where": "on access restrictions"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Extends the authors' AI as Normal Technology resilience case with a new three-factor test for extraordinary intervention and a crypto-wars lineage.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Several apt, specific precedents (crypto wars, cyber defence, nonproliferation, 1995 bill) closely matched to the argument.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Concrete resilience measures (AI red-teaming for hospitals and grids, wider bug bounties, DNA synthesis screening) but no funding or institutional path, which the authors admit is the gap.",
+      "refs": [
+        "K1",
+        "K2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers the novelty and time-buying objections, but compute chokepoints, the bio offence-defence balance and state capacity stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Measured academic-essay register, explicit concessions, footnotes, few intensifiers; structured as a reply to a named interlocutor."
+  },
+  "first_public": "2026-05-21",
+  "first_public_basis": "Knight First Amendment Institute essay date"
+}

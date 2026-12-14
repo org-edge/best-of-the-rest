@@ -1,0 +1,198 @@
+{
+  "source_id": "SP56",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-04-17",
+  "first_public_basis": "Scholarly Kitchen post date (URL)",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Only about 7% of bioRxiv and medRxiv preprints receive any public comment, with a median of one",
+      "kind": "statistic",
+      "use": "Main evidence that preprints get little scrutiny",
+      "verdict": "fits",
+      "note": "7.3% of 2020 preprints had a comment, median one; but 62% of comments contained substantive critique, which the post omits.",
+      "sources": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2022.11.23.517621.full.pdf",
+          "title": "Mapping the content of comments on bioRxiv and medRxiv preprints",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Preprints are covered in news media with their unreviewed status hidden or omitted",
+      "kind": "empirical",
+      "use": "Mechanism by which preprints mislead the public",
+      "verdict": "fits",
+      "note": "Of 468 early-pandemic news stories on preprints, 49% gave no preprint framing; only 15% said not peer reviewed.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944950/",
+          "title": "Fleerackers et al., news coverage of COVID-19 preprints",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Preprints erode public trust in science and serve an anti-science agenda",
+      "kind": "causal",
+      "use": "The headline thesis",
+      "verdict": "unverifiable",
+      "note": "No evidence of harm to trust is given and none was found either way; commenters note media use of preprints fell after the pandemic."
+    },
+    {
+      "id": "C4",
+      "text": "In the 1970s scientists defended NSF peer review against a hostile Congress",
+      "kind": "precedent",
+      "use": "Historical parallel casting defence of peer review as defence of science",
+      "verdict": "fits",
+      "note": "1975 hearings: Conlan and Helms pushed to release named reviewer reports; scientists and NSF defended anonymous review.",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/258382a0.pdf",
+          "title": "Nature 1975 report on NSF peer review hearings",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Mapping the content of comments on bioRxiv and medRxiv preprints",
+      "url": "https://www.biorxiv.org/content/10.1101/2022.11.23.517621.full.pdf",
+      "relation": "Source of the scrutiny statistic; documents low comment rates the post builds on",
+      "date": "2022-11"
+    },
+    {
+      "id": "P2",
+      "title": "Fleerackers et al., how news media frame preprints",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944950/",
+      "relation": "Prior empirical work on preprint misframing in media, which the post does not cite",
+      "date": "2022"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "critiques",
+      "ref": "K-0289"
+    },
+    {
+      "id": "K2",
+      "name": "Pre-publication double-blind small-panel review",
+      "description": "Traditional gatekeeping by a few blinded reviewers before any public release",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "1975 congressional challenge to NSF peer review",
+      "kind": "case",
+      "apt": false,
+      "note": "Congress demanded transparency of grant review; it bears on review openness, not on whether results should circulate before review"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Dismissed by analogy to social media rather than evidence",
+      "ref": "OB-0653"
+    },
+    {
+      "id": "O2",
+      "text": "Physics and mathematics have run on arXiv preprints for decades without loss of trust",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "text": "Preprint review services already add scrutiny without returning to gatekeeping",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O4",
+      "text": "Journal peer review itself misses errors and is captured by profit",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Concedes flaws, says fix rather than abandon, without saying how"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Preprints Serve the Anti-science Agenda",
+      "where": "title"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "sensationalism",
+      "reason": "Title and thesis tie preprints to an anti-science agenda with no chain of evidence for harm",
+      "refs": [
+        "Q1",
+        "C3"
+      ]
+    },
+    {
+      "flag": "selective_evidence",
+      "reason": "Ignores decades of preprint use in physics and maths and existing preprint review, the obvious contrary cases",
+      "refs": [
+        "O2",
+        "O3"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "Restates the standard case for pre-publication review; the low-scrutiny statistic and media concern are already documented.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "The single historical parallel concerns review transparency, not preprints, so it is judged inapt.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Proposes better evaluation tools and double-blind panels without saying how they would scale or be funded.",
+      "refs": [
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Main counter-arguments (arXiv experience, preprint review) are absent; raised ones are dismissed, not answered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Op-ed voice, loaded headline, rhetorical contrasts and appeals to history; short paragraphs."
+  }
+}

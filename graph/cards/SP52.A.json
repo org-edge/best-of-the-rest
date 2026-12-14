@@ -1,0 +1,193 @@
+{
+  "source_id": "SP52",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2023",
+  "first_public_basis": "candidates year (Medium post; no finer date found in one search)",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0610",
+      "use": "Core of the case that publishers extract value from unpaid labour (merged from CL-0025 after a duplicate was created)"
+    },
+    {
+      "id": "C2",
+      "text": "Nature's 2021 gold open-access APC is about US$9,500 (EUR 9,500)",
+      "kind": "statistic",
+      "use": "Shows author-side costs of OA that the platform claims to undercut",
+      "verdict": "fits",
+      "note": "Nature's 2021 APC was EUR 9,500 (the post writes US$9,500, a currency slip that understates it); consistent with CL-0015 (over $11,000).",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/d41586-020-03324-y.pdf",
+          "title": "Nature news (2020): Nature journals to charge up to EUR 9,500 for open access",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The on-chain platform costs about one thousandth of a traditional APC",
+      "kind": "empirical",
+      "use": "Main efficiency claim for the platform; no source given",
+      "verdict": "overstated",
+      "note": "By the post's own figures ($0.5-10 per paper vs $9,500) the fee is about 1/1000, but it covers gas and reviewer incentives only; full publishing services cost about $200-1,000 per article and even arXiv-style hosting tens of dollars.",
+      "sources": [
+        {
+          "url": "https://medium.com/coinmonks/desci-21cm-a-decentralized-platform-for-peer-reviewing-and-publishing-research-papers-6de7be9465e",
+          "title": "SP52 post: fee breakdown (gas plus incentive)",
+          "stance": "context",
+          "read": true,
+          "date": "2023"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276192",
+          "title": "Grossmann & Brembs (2021) Current market rates for scholarly publishing services",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2021-07"
+        },
+        {
+          "url": "https://info.arxiv.org/about/reports/FY26_Budget_Public.pdf",
+          "title": "arXiv FY26 public budget (FY25 expenses $6.7m)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2025"
+        },
+        {
+          "url": "https://blog.arxiv.org/2024/11/04/arxiv-sets-new-record-for-monthly-submissions-again",
+          "title": "arXiv blog: record 24,226 submissions in October 2024",
+          "stance": "context",
+          "read": true,
+          "date": "2024-11-04"
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Tenorio-Fornes et al. (2019) Towards a decentralized process for scientific publication and peer review using blockchain and IPFS",
+      "url": "",
+      "relation": "Same architecture (smart-contract review, IPFS storage); SP52 adds a concrete Polygon fee and 2-approval rule but no new mechanism",
+      "source_ref": "",
+      "date": "2019-01"
+    },
+    {
+      "id": "P2",
+      "title": "Orvium / ResearchHub / Pluto DeSci publishing platforms",
+      "url": "",
+      "relation": "Earlier blockchain publishing and reviewer-incentive platforms; SP52 is a small-scale variant",
+      "source_ref": "",
+      "date": "2018"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0291",
+      "relation": "proposes"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0290",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "arXiv preprint server",
+      "kind": "institution",
+      "apt": true,
+      "note": "Cited as free, widely used but unreviewed; apt as model for cheap dissemination"
+    },
+    {
+      "id": "A2",
+      "name": "Retired professor's copyright lawsuit against CNKI",
+      "kind": "case",
+      "apt": true,
+      "note": "Illustrates copyright held by aggregator rather than author"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; proposes future copyright-transfer deals with traditional journals, untested"
+    },
+    {
+      "id": "O2",
+      "text": "Immutable 'code is law' decisions leave no route to correct errors, fraud or reviewer misconduct",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O3",
+      "text": "Priority and plagiarism disputes",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Block timestamps give tamper-proof proof of submission time"
+    },
+    {
+      "id": "O4",
+      "text": "Long-term persistence depends on whoever pins the IPFS content",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Project runs gateways early on; Filecoin optional; no durable funding model"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "code is law",
+      "where": "decision rules"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A small implementation of the blockchain-review architecture already described in prior DeSci work; fee and approval rules are new detail, not a new institution.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Only arXiv and one copyright case anchor the idea; no working precedent of token- or contract-run review is examined.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Contract roles, fees, reviewer assignment and the two-approval rule are specified, but reviewer recruitment, editorial quality and indexing are missing.",
+      "refs": [
+        "Q1",
+        "C3"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Only priority disputes are answered; prestige lock-in, irreversibility and persistence stay open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Technical how-to prose with hype framing, long feature lists, some non-native English."
+  }
+}

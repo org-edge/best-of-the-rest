@@ -1,0 +1,197 @@
+{
+  "source_id": "AG52",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SB 1047's 10^26-operation covered-model threshold sits just above GPT-4 and will soon catch new developers, so the bill burdens AI startups",
+      "kind": "empirical",
+      "use": "The headline thesis that the bill stops startups before they start rests on the threshold's reach",
+      "verdict": "superseded",
+      "note": "Epoch puts GPT-4 near 3.6e25 FLOP; only a couple of models exceeded 1e26 by 2025, all from large, well-funded developers, not startups. At first_public the bill also covered models of similar capability below 1e26, so smaller developers could be caught; the June 2024 amendments removed that and added a $100M cost floor.",
+      "sources": [
+        {
+          "url": "https://epoch.ai/data-insights/models-over-1e25-flop",
+          "title": "Models over 1e25 FLOP (Epoch AI)",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2025-01-30"
+        },
+        {
+          "url": "https://thezvi.substack.com/p/sb-1047-is-weakened",
+          "title": "SB 1047 Is Weakened (Zvi Mowshowitz)",
+          "date": "2024-06-06",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "SB 1047 requires developers to build a self-destruct mechanism into models before training",
+      "kind": "empirical",
+      "use": "Used to portray the pre-development duties as extreme",
+      "verdict": "overstated",
+      "note": "The bill required the capability to promptly enact a full shutdown of the covered model, not a self-destruct; the framing stretches the text.",
+      "sources": [
+        {
+          "url": "https://www.beneschlaw.com/insight/california-senator-scott-wiener-introduced-new-bill-that-would-require-a-kill-switch-for-applicable-artificial-intelligence-models/",
+          "title": "Benesch: Wiener bill would require a kill switch for applicable AI models",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Bernstein v. Department of Justice (9th Cir. 1999) held restrictions on publishing encryption source code violate the First Amendment, the closest analogy to a prior restraint on AI code",
+      "kind": "precedent",
+      "use": "Anchors the constitutional objection to the bill",
+      "verdict": "overstated",
+      "note": "The panel did so hold, but the en banc court granted rehearing and withdrew the opinion in September 1999, so it is not binding precedent.",
+      "sources": [
+        {
+          "url": "https://globalfreedomofexpression.columbia.edu/cases/bernstein-v-department-of-justice/",
+          "title": "Bernstein v. Department of Justice (Columbia Global Freedom of Expression)",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Microsoft's New AI Regulatory Framework & the Coming Battle over Computational Control (Thierer, 2023)",
+      "url": "https://medium.com/@AdamThierer/microsofts-new-ai-regulatory-framework-the-coming-battle-over-computational-control-1bcc014272c0",
+      "relation": "Earlier statement of the same incumbents-versus-startups argument against compute-triggered licensing",
+      "source_ref": "AG43",
+      "date": "2023"
+    },
+    {
+      "id": "P2",
+      "title": "Misrepresentations of California's AI safety bill (Brookings)",
+      "url": "https://www.brookings.edu/articles/misrepresentations-of-californias-ai-safety-bill",
+      "relation": "echoes",
+      "source_ref": null,
+      "date": "2024-09-27"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0127",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "Pre-deployment safety duties for frontier developers (SB 1047 model)",
+      "description": "State-law duties on developers of covered models: safety and security protocols, shutdown capability, testing, certification and incident reporting, enforced by the Attorney General",
+      "relation": "critiques"
+    },
+    {
+      "id": "K3",
+      "name": "AI model code as protected speech",
+      "description": "The argument that restrictions on developing or publishing AI models are prior restraints on expression under the First Amendment",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Bernstein v. US Department of Justice (9th Cir. 1999), encryption code as speech",
+      "kind": "case",
+      "apt": false,
+      "note": "Opinion withdrawn on rehearing en banc; concerned publishing source code, not safety duties on deployed systems"
+    },
+    {
+      "id": "A2",
+      "name": "Reno v. ACLU, Brown v. EMA and Sorrell v. IMS Health on information as speech",
+      "kind": "case",
+      "apt": true,
+      "note": "Real First Amendment doctrine, though its reach to model training duties is untested"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "SB 1047's covered-model threshold reaches only the largest, best-funded developers, not startups",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Says the sponsor's claim is wrong because text covers more, without evidence of which startups would cross the threshold"
+    },
+    {
+      "id": "O2",
+      "text": "Safety-testing, security and shutdown duties regulate conduct, not expression, so code-as-speech doctrine may not apply",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not engaged"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0274",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "This is the paper's own thesis; it offers no evidence on compliance costs beyond the Appropriations note of 'significant' costs"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "dystopian visions better suited to cinema",
+      "where": "introduction"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "misrepresentation",
+      "reason": "The headline claim that the bill would stop startups and the 'self-destruct' framing both stretch the bill's scope and text beyond what it says",
+      "refs": [
+        "C1",
+        "C2"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Restates the familiar incumbents-versus-startups critique of compute-triggered regulation; the First Amendment angle on model code is a modest addition.",
+      "refs": [
+        "P1",
+        "K3"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Relies on First Amendment cases, but its 'closest analogy' (Bernstein) is a withdrawn opinion about publishing code, not safety duties.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "Proposes no alternative; it argues only that the bill should not pass as written.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "Does not answer the threshold-scope rebuttal with evidence and ignores the conduct-not-speech response to its constitutional argument.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Advocacy brief from an industry association; section headers as slogans, loaded phrasing ('self-destruct', 'dystopian'), dense bill-text paraphrase with links."
+  },
+  "first_public": "2024-05-09",
+  "first_public_basis": "Medium post date (Chamber of Progress)"
+}

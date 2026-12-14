@@ -1,0 +1,270 @@
+{
+  "source_id": "DP52",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Estonia's open-source X-Road is used by governments and companies in over 100 countries",
+      "kind": "statistic",
+      "use": "evidence that open DPI components travel and support sovereignty",
+      "verdict": "contradicted",
+      "note": "cited X-Road case-studies page gives no such count; other sources put adoption at about 20 countries",
+      "sources": [
+        {
+          "url": "https://x-road.global/case-studies",
+          "title": "X-Road case studies (the paper's cited source)",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://govinsider.asia/intl-en/article/estonias-x-road-data-exchange-in-the-worlds-most-digital-society",
+          "title": "GovInsider: Estonia's X-Road",
+          "stance": "contradicts",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Pix costs merchants on average 0.22% per transaction, versus up to 2.2% for credit cards in Brazil",
+      "kind": "statistic",
+      "use": "main evidence of DPI's economic savings",
+      "verdict": "fits",
+      "note": "figures trace to BIS work and are reported consistently in the press",
+      "sources": [
+        {
+          "url": "https://www.businessday.co.za/bd/companies/2024-04-02-brazils-pix-payments-killing-cash-and-threatening-credit-cards/",
+          "title": "Brazil's Pix payments killing cash and threatening credit cards",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Aadhaar-based e-KYC cut the cost of verifying a customer's identity in India from about $10-12 to about $0.20",
+      "kind": "statistic",
+      "use": "evidence of cost savings from digital ID",
+      "verdict": "fits",
+      "note": "India's Economic Survey 2024 says $12 to 6 cents; paper's figure is the same order of magnitude",
+      "sources": [
+        {
+          "url": "https://www.business-standard.com/amp/economy/news/economic-survey-dpi-brings-down-kyc-costs-to-rs-6-from-about-rs-1-000-124072201118_1.html",
+          "title": "Economic Survey: DPI brings down KYC costs",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "During COVID-19, countries with DPI reached about three times more beneficiaries with emergency cash transfers than those without",
+      "kind": "statistic",
+      "use": "evidence for DPI's resilience value",
+      "verdict": "fits",
+      "note": "World Bank G2Px: 51% vs 16% of population reached; cross-country association, not a causal estimate",
+      "sources": [
+        {
+          "url": "https://blogs.worldbank.org/en/digital-development/how-digital-public-infrastructure-supports-empowerment-inclusion-and-resilience",
+          "title": "World Bank: How DPI supports empowerment, inclusion and resilience",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "ref": "CL-0017",
+      "use": "evidence of inclusion gains alongside Aadhaar"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Eaves, Mazzucato, Vasconcellos: DPI and public value (UCL IIPP 2024)",
+      "url": "https://discovery.ucl.ac.uk/10196645/1/Eaves_iipp_wp_2024-05.pdf",
+      "relation": "DP52 shares the case base but reframes DPI around sovereignty, savings and resilience for governments including the UK",
+      "source_ref": "J01",
+      "date": "2024"
+    },
+    {
+      "id": "P2",
+      "title": "UNDP: The human and economic impact of DPI (2023)",
+      "url": "https://www.undp.org/digital/blog/human-and-economic-impact-digital-public-infrastructure",
+      "relation": "earlier economic case for DPI aimed at LMICs",
+      "date": "2023"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0004",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "DPI as digital sovereignty and resilience strategy",
+      "description": "Building shared, open public digital rails to reduce dependence on foreign vendors and single points of failure, including in advanced economies",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0011",
+      "kind": "institution",
+      "apt": true,
+      "note": "data exchange, plus data embassy for continuity"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0007",
+      "kind": "institution",
+      "apt": true,
+      "note": "low-cost public payment rail"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0010",
+      "kind": "institution",
+      "apt": true,
+      "note": "digital ID cost savings"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0005",
+      "kind": "institution",
+      "apt": true,
+      "note": "payments sovereignty, with private concentration noted"
+    },
+    {
+      "id": "A5",
+      "name": "Ukraine Diia continuity after 2022 invasion",
+      "kind": "case",
+      "apt": true,
+      "note": "resilience via federated data and cloud migration"
+    },
+    {
+      "id": "A6",
+      "name": "Kenya M-PESA mobile money",
+      "kind": "case",
+      "apt": false,
+      "note": "a private, proprietary Safaricom platform used as evidence for public DPI benefits"
+    },
+    {
+      "id": "A7",
+      "name": "Singapore Singpass national digital identity",
+      "kind": "institution",
+      "apt": true,
+      "note": "single login to 2,700+ services"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0013",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "lists legal safeguards, oversight and PETs without a mechanism"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0023",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "concedes cloud incumbency; asks governments to temper ambition"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0022",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "calls for equitable access only"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0024",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "federated design, data embassy and Diia examples show continuity under attack"
+    },
+    {
+      "id": "O5",
+      "text": "Upfront costs of DPI are high for constrained budgets",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "cost-benefit selection of first use cases, long-run savings, philanthropic and regional funding (MOSIP, EU)"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0014",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "associations (Findex, COVID transfers) presented as benefits without causal caveats"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "a way of building society-scale digital systems",
+      "where": "Summary"
+    },
+    {
+      "id": "Q2",
+      "text": "there is no such thing as happy vassalage",
+      "where": "Section 03, quoting Macron"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Reframes the established DPI case around sovereignty, resilience and advanced-economy (UK) adoption; a new application, not a new institution.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Rich set of working precedents (X-Road, Pix, Aadhaar, UPI, Diia, Singpass), but M-PESA is a private platform used as public-DPI evidence.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Four recommendations (mandate, capacity, use-case selection, networks) and a UK digital-ID worked example; institutional design and sequencing are sketched rather than specified.",
+      "refs": [
+        "K2",
+        "O5"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Names surveillance, exclusion, lock-in and cost; answers cost and single-point-of-failure concerns, leaves surveillance and causal evidence open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Think-tank report; numbered sections, boxed cases, dense statistics, measured tone with occasional quoted punchlines."
+  },
+  "first_public": "2025-10-27",
+  "first_public_basis": "report publication date (Chatham House PDF dated 2025-10-27)"
+}

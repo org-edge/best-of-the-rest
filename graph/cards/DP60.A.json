@@ -1,0 +1,253 @@
+{
+  "source_id": "DP60",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0008",
+      "use": "America in One Room and similar deliberative polls are used to argue that deliberation reduces polarisation"
+    },
+    {
+      "id": "C2",
+      "text": "Elections skew representation towards the wealthy, educated and well-connected",
+      "kind": "empirical",
+      "use": "premise for descriptive representation as sortition's main benefit",
+      "verdict": "fits",
+      "note": "Carnes: legislators from blue-collar jobs have never held more than about 2% of US congressional seats",
+      "sources": [
+        {
+          "url": "https://www.bostonfed.org/publications/communities-and-banking/2015/winter/viewpoint-seeking-more-working-class-americans-in-congress.aspx",
+          "title": "Carnes, Seeking more working-class Americans in Congress (Boston Fed)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Voters practise blind retrospection, punishing incumbents for events outside their control (Achen and Bartels), so electoral accountability is weak",
+      "kind": "causal",
+      "use": "the accountability critique of elections that sortition is offered to replace",
+      "verdict": "overstated",
+      "note": "The flagship shark-attack evidence did not replicate across 1872-2012 (Fowler and Hall); the post does not mention the dispute",
+      "sources": [
+        {
+          "url": "https://www.gsb.stanford.edu/index%2Ephp/faculty-research/publications/do-shark-attacks-influence-presidential-elections-reassessing",
+          "title": "Fowler and Hall, Do shark attacks influence presidential elections?",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://statmodeling.stat.columbia.edu/wp-content/uploads/2018/08/AchenBartelsResponse.pdf",
+          "title": "Achen and Bartels response",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Ordinary citizens in well-designed deliberative processes, given time, evidence and facilitation, reach considered judgements on complex policy",
+      "kind": "empirical",
+      "use": "the competence premise for giving lot-chosen bodies real power",
+      "verdict": "fits",
+      "note": "OECD review of 289 cases finds considered public judgements on complex trade-off issues, with caveats on urgent or binary questions",
+      "sources": [
+        {
+          "url": "https://one.oecd.org/document/GOV/PGC/OG%282020%293/en/pdf",
+          "title": "OECD, Innovative Citizen Participation and New Democratic Institutions (2020)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Permanent sortition bodies already exist: Ostbelgien's Citizens' Dialogue (2019) and Paris's standing citizens' assembly (2021)",
+      "kind": "precedent",
+      "use": "shows sortition can be institutionalised, not only one-off",
+      "verdict": "fits",
+      "note": "Both confirmed; Ostbelgien enshrined in law in 2019, Paris standing assembly created 2021",
+      "sources": [
+        {
+          "url": "https://www.mehr-demokratie.de/en/mehr-wissen/citizens-assemblies/news/details-view/when-sortition-becomes-an-institution",
+          "title": "When sortition becomes an institution (Mehr Demokratie)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Bouricius, Democracy Through Multi-Body Sortition (2013)",
+      "url": "https://delibdemjournal.org/article/id/428/",
+      "relation": "the post summarises Bouricius's multi-body model as one of several options rather than extending it",
+      "date": "2013"
+    },
+    {
+      "id": "P2",
+      "title": "OECD, Innovative Citizen Participation and New Democratic Institutions (2020)",
+      "url": "https://one.oecd.org/document/GOV/PGC/OG%282020%293/en/pdf",
+      "relation": "the OECD catalogues the same deliberative wave; the post adds an advocacy case and applications to nonprofits and Effective Altruism",
+      "date": "2020-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0002",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Multi-body sortition",
+      "description": "Bouricius's design dividing legislative work among several lot-chosen bodies (agenda council, drafting and review panels, policy juries, rules and oversight councils) of different sizes and methods",
+      "relation": "describes"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0003",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0001",
+      "kind": "institution",
+      "apt": true,
+      "note": "cited as leading to marriage equality and abortion legalisation"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0002",
+      "kind": "institution",
+      "apt": true,
+      "note": "permanent advisory citizens' body"
+    },
+    {
+      "id": "A3",
+      "name": "French Citizens' Convention for Climate (2019-20)",
+      "kind": "institution",
+      "apt": true,
+      "note": "used honestly, including that parliament weakened its proposals"
+    },
+    {
+      "id": "A4",
+      "name": "British Columbia Citizens' Assembly on Electoral Reform (2004)",
+      "kind": "institution",
+      "apt": true,
+      "note": "recommended STV, later rejected at referendum; cited fairly"
+    },
+    {
+      "id": "A5",
+      "name": "Jury duty",
+      "kind": "institution",
+      "apt": true,
+      "note": "standing sortition institution, noted as imperfect"
+    },
+    {
+      "id": "A6",
+      "name": "America in One Room deliberative poll (2019)",
+      "kind": "case",
+      "apt": true,
+      "note": "evidence of opinion change and depolarisation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Identifiable lot-chosen members can be lobbied or bribed once their identities are known",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "proposes stings and layered oversight assemblies, untested"
+    },
+    {
+      "id": "O2",
+      "text": "Many selected citizens will be unwilling or unable to serve, so bodies skew to volunteers with spare time",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "high pay, child and elder care, deferrals, mandatory short service with voluntary long service"
+    },
+    {
+      "id": "O3",
+      "text": "Short rotating terms lose continuity and institutional memory",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "raised by a commenter; reply limited"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0004",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "rotation and review panels offered as substitutes for electoral accountability, not shown to work"
+    },
+    {
+      "id": "O5",
+      "ref": "OB-0001",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "notes France's parliament weakened CCC proposals but offers no remedy beyond binding models"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Sortition is the only technology we have to democratically raise the competence",
+      "where": "introduction"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "A well-organised synthesis of existing sortition models (Bouricius, Abizadeh, hybrid chambers) with modest new applications to nonprofits and EA; no new mechanism.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several apt working precedents, used fairly including their failures (BC referendum, French CCC).",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Lists several concrete models (review panels, allotted electoral college, hybrid chamber) but does not specify one end to end or a pilot path; the cost comparison is internally inconsistent.",
+      "refs": [
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Engages objections in comments and answers the participation problem, but corruption, continuity and accountability remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Long, earnest explainer with numbered references and comment-thread replies; plain, little drama, some list-heavy sections."
+  },
+  "first_public": "2024-10-21",
+  "first_public_basis": "LessWrong post date"
+}

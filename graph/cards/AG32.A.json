@@ -1,0 +1,168 @@
+{
+  "source_id": "AG32",
+  "scorer": "A",
+  "read_depth": "full",
+  "first_public": "2025-07-15",
+  "first_public_basis": "Substack post date",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The Bletchley Declaration, signed by countries including the US and China, recognised potential for 'serious, even catastrophic, harm' from advanced AI",
+      "kind": "empirical",
+      "use": "baseline for the earlier international consensus she says has since stalled",
+      "verdict": "fits",
+      "note": "Text contains the phrase; US and China are among the countries represented.",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+          "title": "The Bletchley Declaration",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "At the Paris AI Action Summit JD Vance argued excessive regulation could kill a transformative industry, signalling a US deregulatory turn",
+      "kind": "empirical",
+      "use": "evidence that the political context has shifted against safety regulation",
+      "verdict": "fits",
+      "note": "Widely reported; PBS reports he warned excessive regulation could cripple the AI industry.",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/vance-rails-against-excessive-regulation-at-paris-ai-summit",
+          "title": "PBS: Vance rails against excessive regulation at Paris AI summit",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Many AI safety proposals would not hinder innovation as much as feared",
+      "kind": "causal",
+      "use": "supports reframing safety policy around growth priorities",
+      "verdict": "unverifiable",
+      "note": "Asserted without evidence; no systematic estimate of innovation costs of frontier safety rules was found either way."
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "4 ways to advance transparency in frontier AI development (Ball and Kokotajlo, 2024)",
+      "url": "https://www.thefai.org/posts/4-ways-to-advance-transparency-in-frontier-ai-development",
+      "relation": "Earlier bipartisan case for transparency as the first step in frontier AI regulation; AG32 reaches the same priority",
+      "date": "2024-10"
+    },
+    {
+      "id": "P2",
+      "title": "My techno-optimism / d/acc (Buterin, 2023)",
+      "url": "https://80000hours.org/podcast/episodes/vitalik-buterin-techno-optimism/",
+      "relation": "Source of defensive acceleration, which AG32 adopts rather than develops",
+      "date": "2023-11"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Transparency-first frontier AI regulation",
+      "description": "Making mandatory disclosure and government information-gathering powers the main near-term focus of frontier AI law, ahead of specific safety obligations",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Defensive acceleration (d/acc)",
+      "description": "Accelerating technologies that reduce specific risks (e.g. vaccines, cyber-defence) as an alternative or complement to restricting AI",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Bletchley Declaration (2023)",
+      "kind": "case",
+      "apt": true,
+      "note": "Accurate account of the earlier consensus"
+    },
+    {
+      "id": "A2",
+      "ref": "PR-0207",
+      "apt": true,
+      "note": "UK AISI cited as part of earlier progress"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Frontier labs lack incentives to accept transparency duties, and it is unclear what information should be disclosed",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised by a commenter; no answer visible in the post"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0252",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledges the innovation trade-off and asserts costs are smaller than feared, without evidence"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0268",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "if we don't address this information asymmetry",
+      "where": "Reflection on transparency"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "A reflective synthesis; its main recommendation (transparency first) and d/acc were already articulated elsewhere.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Grounded in accurate recent events and institutions, though few parallels are offered for the proposals themselves.",
+      "refs": [
+        "A1",
+        "A2",
+        "C1",
+        "C2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Priorities are sketched (transparency laws, incident reporting, defensive tech) without design of who discloses what to whom.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names the innovation trade-off and her own uncertainty but resolves no objection; lab incentives and trade secrets left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Personal, candid practitioner voice with hedges and open questions to readers; human-typical asides (maternity leave), little drama."
+  }
+}

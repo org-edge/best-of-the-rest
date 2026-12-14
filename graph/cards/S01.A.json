@@ -1,0 +1,189 @@
+{
+ "source_id": "S01",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "About 850 million people lack official ID and 3.3 billion lack digital ID usable for official online transactions (World Bank ID4D)",
+   "kind": "statistic",
+   "use": "establishes the size of the identity gap that DPI is meant to close",
+   "verdict": "fits",
+   "note": "ID4D site gives exactly these figures from the ID4D dataset",
+   "sources": [
+    {
+     "url": "https://id4d.worldbank.org/",
+     "title": "World Bank ID4D",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "UPI processes over 16 billion transactions per month",
+   "kind": "statistic",
+   "use": "evidence that DPI payment rails reach population scale",
+   "verdict": "fits",
+   "note": "Conservative: NPCI data show 21.63bn in Dec 2025 and over 228bn in 2025",
+   "sources": [
+    {
+     "url": "https://www.business-standard.com/industry/news/upi-ends-2025-strong-note-record-transactions-december-126010100687_1.html",
+     "title": "UPI ends 2025 strong with record 21.63 bn transactions",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Brazil's Pix settled 5.71 billion interbank transactions in December 2024 and R$22.12 trillion over 2024",
+   "kind": "statistic",
+   "use": "second scale example for fast-payment DPI",
+   "verdict": "fits",
+   "note": "Matches the Banco Central do Brasil SPI 2024 annual report",
+   "sources": [
+    {
+     "url": "https://www.bcb.gov.br/content/financialstability/spi_annual_reports/SPI_2024.pdf",
+     "title": "BCB SPI annual report 2024",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "G20 Framework for Systems of Digital Public Infrastructure (New Delhi Leaders' Declaration, 2023)",
+   "url": "https://g20.utoronto.ca/2023/230909-declaration.html",
+   "relation": "S01 restates the G20/World Bank playbook of ID, payments and data-exchange rails with safeguards; adds a suggested sequencing",
+   "date": "2023-09-09"
+  },
+  {
+   "id": "P2",
+   "title": "The human and economic impact of digital public infrastructure (UNDP and Dalberg, 2023)",
+   "url": "https://www.undp.org/digital-innovation/blog/human-and-economic-impact-digital-public-infrastructure",
+   "relation": "earlier statement of DPI development channels; UNDP itself notes the impact evidence is thin",
+   "date": "2023"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "DPI sequencing (ID, then G2P payments, then registries and data exchange)",
+   "description": "Rollout order in which inclusive identity comes first, a fast payment rail is seeded by government payments, then registries and a data-exchange layer",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "India Aadhaar digital ID",
+   "kind": "institution",
+   "apt": true,
+   "note": "scale example for identity"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "scale example for payments"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0007",
+   "apt": true,
+   "note": "scale example for payments"
+  },
+  {
+   "id": "A4",
+   "name": "World Bank G2Px initiative (digitising government-to-person payments)",
+   "kind": "institution",
+   "apt": true,
+   "note": "anchors the use of G2P payments to seed a rail"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Mandatory digital ID and biometric authentication exclude people who cannot enrol or authenticate",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "risk-tiered assurance, assisted and offline access, grievance redress"
+  },
+  {
+   "id": "O2",
+   "text": "Linked ID, payment and data rails enable surveillance and function creep",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "only a generic call to institutionalise safeguards"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0005",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "names market concentration as a risk but gives no remedy beyond open standards"
+  },
+  {
+   "id": "O4",
+   "text": "Rigorous evidence that DPI causes development gains (rather than accompanying them) is thin",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Largely restates the G20/World Bank/UNDP DPI playbook; the explicit sequencing is a modest addition already implicit in G2Px practice.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored on several working, apt precedents (Aadhaar, UPI, Pix, G2Px) with correct figures.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Gives a rollout order and role-specific actions for governments, lenders and vendors, but no costing, governance design or way to pilot and measure.",
+   "refs": [
+    "K2",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Exclusion is answered with concrete design measures, but surveillance and concentration get only generic safeguards and the causal-impact question is not raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-brief register with numbered channels and stakeholder recommendation lists; even, structured paragraphs typical of AI-assisted drafting."
+ },
+ "first_public": "2026-03-10",
+ "first_public_basis": "Substack post date"
+}

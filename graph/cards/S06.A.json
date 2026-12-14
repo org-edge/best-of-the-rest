@@ -1,0 +1,223 @@
+{
+ "source_id": "S06",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Only 13 US states offer a mobile driver's licence or digital ID, each implemented differently",
+   "kind": "statistic",
+   "use": "evidence of US identity fragmentation that motivates a federal standard",
+   "verdict": "fits",
+   "note": "ITIF (Sept 2024) lists 13 states and describes a stalled patchwork",
+   "sources": [
+    {
+     "url": "https://itif.org/publications/2024/09/23/path-to-digital-identity-in-the-united-states/",
+     "title": "ITIF, The Path to Digital Identity in the United States (2024)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "FedNow grew from 35 participating institutions at launch to about 800 a year later, under 9% of US banks",
+   "kind": "statistic",
+   "use": "shows slow voluntary uptake, motivating mandated or incentivised participation",
+   "verdict": "fits",
+   "note": "FXC Intelligence: 35 at launch, 800+ by June 2024 against a target of about 8,000 institutions",
+   "sources": [
+    {
+     "url": "https://www.fxcintel.com/research/press-releases/fednow-the-numbers-one-year-on",
+     "title": "FXC Intelligence, FedNow: the numbers one year on",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "US federal improper payments of about $236 billion in FY2023 stem largely from eligibility and documentation weaknesses that DPI would fix",
+   "kind": "causal",
+   "use": "the headline cost of fragmentation that the Act would recover",
+   "verdict": "overstated",
+   "note": "GAO confirms $236bn and 74% overpayments, but names fraud, recordkeeping and weak review as causes, not identity or data-sharing gaps specifically",
+   "sources": [
+    {
+     "url": "https://www.gao.gov/blog/federal-government-made-236-billion-improper-payments-last-fiscal-year",
+     "title": "GAO, Federal government made $236 billion in improper payments",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "US federal agencies spent over $240 million on identity verification services in FY2020-2023 (GAO-25-107000)",
+   "kind": "statistic",
+   "use": "administrative cost of duplicative identity proofing",
+   "verdict": "fits",
+   "note": "GAO: about $209m on commercial solutions plus $32.5m on Login.gov",
+   "sources": [
+    {
+     "url": "https://www.gao.gov/products/GAO-25-107000",
+     "title": "GAO-25-107000, Identity verification: Login.gov and commercial solutions",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "ITIF, The Path to Digital Identity in the United States (2024)",
+   "url": "https://itif.org/publications/2024/09/23/path-to-digital-identity-in-the-united-states/",
+   "relation": "ITIF proposes federal digital ID grants and standards; the post bundles ID with instant payments and consent-based data exchange into one Act",
+   "date": "2024-09"
+  },
+  {
+   "id": "P2",
+   "title": "Improving Digital Identity Act (2022)",
+   "url": "https://itif.org/publications/2024/09/23/path-to-digital-identity-in-the-united-states/",
+   "relation": "existing bill covering identity only, cited by the post as a precedent",
+   "date": "2020"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "US federal DPI Act",
+   "description": "Federal legislation setting standards and funding for federated privacy-preserving digital ID, universal real-time payments on FedNow and consent-based cross-sector data exchange",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "kind": "institution",
+   "apt": true,
+   "note": "benchmark for universal real-time payments"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0007",
+   "kind": "institution",
+   "apt": true,
+   "note": "benchmark for central-bank-run instant payments with mandated bank participation"
+  },
+  {
+   "id": "A3",
+   "name": "EU PSD2 open banking and EU Digital Identity Wallet",
+   "kind": "institution",
+   "apt": true,
+   "note": "federated consent and wallet models in a federal-style polity"
+  },
+  {
+   "id": "A4",
+   "name": "Login.gov",
+   "kind": "institution",
+   "apt": true,
+   "note": "existing US federal identity service the Act would build on"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A federal DPI scheme intrudes on state powers over identity (federalism)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "federation of trust, state grants and a joint governance council"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0013",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "pairwise pseudonymous identifiers, minimal data, audits, warrant requirements and selective disclosure"
+  },
+  {
+   "id": "O3",
+   "text": "Incumbents (identity vendors, credit bureaus, data-monetising banks) will resist",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "engage industry and a public-private task force; no analysis of their leverage"
+  },
+  {
+   "id": "O4",
+   "text": "Low public trust and partisan politics make a national DPI law unpassable",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "dual framing (anti-fraud, equity) and pilots; a reader's trust objection left unanswered"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "voluntary use noted but exclusion from enrolment or authentication failure not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "no universal digital identification system",
+   "where": "identity diagnosis"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the established three-layer DPI model to the US as a single statute, going beyond identity-only proposals like ITIF's and the Improving Digital Identity Act.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents (UPI, Pix, PSD2, EU wallet, Login.gov) mapped to specific pillars.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Names pillars, standards (NIST 800-63), responsible agencies and pilot starting points; governance board and funding are sketched rather than specified.",
+   "refs": [
+    "K2",
+    "C2",
+    "C4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Federalism and privacy are answered by design, but incumbent resistance, trust and exclusion remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-memo style, self-described opinionated; headings and bullets, plain and evidence-led, little drama."
+ },
+ "first_public": "2025-10-02",
+ "first_public_basis": "Substack post date"
+}

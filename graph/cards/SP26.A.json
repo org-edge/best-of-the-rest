@@ -1,0 +1,183 @@
+{
+  "source_id": "SP26",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Scientific journals cost roughly $10-25 billion a year in subscriptions and article fees",
+      "kind": "statistic",
+      "use": "Sizes the waste that justifies a funder exit from journals",
+      "verdict": "fits",
+      "note": "STM journal market about $10bn (2017) plus APCs to six publishers about $2.5bn (2023) support the lower end; the $25bn upper bound is loosely sourced but the range is plausible.",
+      "sources": [
+        {
+          "url": "https://researchprofessionalnews.com/rr-news-europe-infrastructure-2018-10-academic-journal-market-estimated-at-10bn-a-year",
+          "title": "Academic journal market estimated at $10bn a year (STM report)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/abs/2407.16551",
+          "title": "Estimating global article processing charges paid to six publishers 2019-2023",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0615",
+      "use": "Backs 'millions of scientist hours' spent on journal publishing each year"
+    },
+    {
+      "id": "C3",
+      "text": "Arcadia's no-journal experiment led researchers to publish null and failed results (Icebox) and gave faster, more useful public review",
+      "kind": "empirical",
+      "use": "The only working precedent offered that leaving journals improves science",
+      "verdict": "overstated",
+      "note": "Arcadia does publish iced projects (11 of 34 pubs), but its own review reports little public feedback and rests on a self-run survey of 21 staff with no significant change.",
+      "sources": [
+        {
+          "url": "https://thestacks.org/publications/perspective-icebox-lessons",
+          "title": "Arcadia: Icebox lessons perspective",
+          "stance": "context",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Stern & O'Shea (2019) A proposal for the future of scientific publishing in the life sciences (publish-review-curate)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6372143",
+      "relation": "PRC already proposed decoupling dissemination from journals; Chou adds a funder mandate to stop paying for journals",
+      "date": "2019-02"
+    },
+    {
+      "id": "P2",
+      "title": "Arcadia Science publishing experiment and Icebox (2022-2023)",
+      "url": "https://thestacks.org/publications/perspective-icebox-lessons",
+      "relation": "Same no-journal policy at one organisation; Chou extends it across Astera's funding and invites other funders",
+      "date": "2022"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0289",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Funder mandate against journal publication",
+      "description": "Funders require grantees not to publish funded work in traditional journals and fund open alternatives instead, removing the career risk of exit for their grantees",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Arcadia Science no-journal publishing policy and Icebox",
+      "kind": "institution",
+      "apt": true,
+      "note": "Direct precedent, though its evidence is self-reported"
+    },
+    {
+      "id": "A2",
+      "name": "LK-99 superconductor claim tested publicly within a month (2023)",
+      "kind": "case",
+      "apt": false,
+      "note": "A cheap, high-profile replication that drew global attention; routine findings get no such crowd, so it does not show open release gets ordinary work checked"
+    },
+    {
+      "id": "A3",
+      "name": "FAIR data principles (2016)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Used as baseline requirements for alternatives"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Answers only that funders now require it; hiring committees outside the funder still reward journal brands"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0632",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Admits a catch-22: no ready replacement; permanent archiving unsolved"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0624",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O4",
+      "text": "Scooping fears, weak review incentives and selective reporting are cultural and would persist without journals",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Raised by commenters; the post does not answer it"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "exactly zero",
+      "where": "opening, on scientists who think journals work well"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Publish-review-curate and Arcadia's policy already existed; the new step is a funder extending a no-journal mandate across its portfolio and recruiting other funders.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Arcadia is a direct precedent and FAIR a sound baseline, but LK-99 is a strained model for routine science.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "The lever (funding conditions) is concrete, but what replaces review, credit and archiving is left to tools still to be built.",
+      "refs": [
+        "K2",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Career risk and the missing replacement are named but not resolved; the cultural-causes objection is not engaged.",
+      "refs": [
+        "O1",
+        "O2",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Manifesto register; bulleted problem list, rhetorical framing ('enough is enough'), Abundance tie-in, invitations to other funders."
+  },
+  "first_public": "2025-06",
+  "first_public_basis": "Substack post date, month inferred from ORFG news item of 2025-06-11 reporting the policy"
+}

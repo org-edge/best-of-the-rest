@@ -1,0 +1,252 @@
+{
+ "source_id": "M10",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Hong Kong rose from about 30% of Britain's income per capita after 1945 to about 40% above it by 2017",
+   "kind": "statistic",
+   "use": "Main case for proprietary (landlord-style) governance with land revenue and low taxes",
+   "verdict": "fits",
+   "note": "VoxEU gives under 30% in 1950 and about 40% above Britain recently; attributing it to proprietary governance is a separate, unproven step.",
+   "sources": [
+    {
+     "url": "https://cepr.org/voxeu/columns/hong-kong-two-stage-economic-experiment",
+     "title": "VoxEU: Hong Kong, a two-stage economic experiment",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Classical Greece's roughly 1,000 competing city-states saw per capita consumption double and population grow 10-15x (Ober)",
+   "kind": "statistic",
+   "use": "Historical precedent that jurisdictional competition with exit drives institutional innovation and growth",
+   "verdict": "fits",
+   "note": "Ober reports 10-15x population growth and roughly doubled per capita consumption over about 500 years.",
+   "sources": [
+    {
+     "url": "https://news.stanford.edu/stories/2015/06/greek-economy-growth-061115",
+     "title": "Stanford: Ober on economic growth in ancient Greece",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Friendly societies covered about 9 million of the 12 million insured under Britain's 1911 National Insurance Act",
+   "kind": "statistic",
+   "use": "Precedent for non-territorial, voluntary layer-2 governance providing welfare",
+   "verdict": "fits",
+   "note": "Consistent with Green's finding that about three-quarters of the workforce was covered by friendly societies by 1910.",
+   "sources": [
+    {
+     "url": "https://fff.org/?p=6049",
+     "title": "Review of Green, Reinventing Civil Society",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Estonia delivers about 99% of administrative services online and offers e-residency",
+   "kind": "statistic",
+   "use": "Evidence that governance is deterritorialising",
+   "verdict": "fits",
+   "note": "e-Estonia now reports 100% of state services online.",
+   "sources": [
+    {
+     "url": "https://e-estonia.com/facts/",
+     "title": "e-Estonia: Facts and figures",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Hirschman, Exit, Voice, and Loyalty (1970), via Brad Taylor's extension",
+   "url": "",
+   "relation": "Source of the exit-voice frame; Warny adds the exit-as-downside-floor argument for radical reform and four trends raising exitability",
+   "date": "1970"
+  },
+  {
+   "id": "P2",
+   "title": "Srinivasan, The Network State (2022)",
+   "url": "https://a16z.com/podcast/balaji-srinivasan-on-the-network-state/",
+   "relation": "echoes",
+   "date": "2022-07-04"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Exit-driven institutional innovation",
+   "description": "Easier exit for people, capital and institutions caps reform downside and drives jurisdictional competition and experimentation",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Layered governance (territorial layer 1, non-territorial layer 2)",
+   "description": "Location-agnostic governance services layered over territorial states, by analogy with blockchain layers",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "name": "Proprietary governance",
+   "description": "Unitary landlord ownership of a community as residual claimant (MacCallum), in contrast to fractionated HOA ownership",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "name": "State-reinforced self-governance",
+   "description": "Government supplies knowledge and neutral infrastructure for communities to self-govern (Ostrom's institutional facilities)",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Hanseatic League",
+   "kind": "institution",
+   "apt": true,
+   "note": "Non-territorial league of towns with treaty and military capacity"
+  },
+  {
+   "id": "A2",
+   "name": "British friendly societies before 1911",
+   "kind": "institution",
+   "apt": true,
+   "note": "Voluntary mutual welfare at national scale"
+  },
+  {
+   "id": "A3",
+   "name": "Hong Kong under British rule as proprietary governance",
+   "kind": "case",
+   "apt": false,
+   "note": "Crown colony, not a single residual-claimant proprietor; growth has strong alternative explanations (entrepot role, refugee labour, British law)"
+  },
+  {
+   "id": "A4",
+   "name": "Estonia e-residency and data embassy",
+   "kind": "institution",
+   "apt": true,
+   "note": "Real non-territorial state services"
+  },
+  {
+   "id": "A5",
+   "name": "Classical Greek city-state system",
+   "kind": "case",
+   "apt": true,
+   "note": "Competing polities with mobility"
+  },
+  {
+   "id": "A6",
+   "name": "Taiwan g0v and vTaiwan",
+   "kind": "institution",
+   "apt": true,
+   "note": "State-reinforced civic tech self-governance"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Exit-centred governance serves the mobile and wealthy and abandons those who cannot leave (Weyl's exitocrat critique)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says exit is valued only as a spur to experimentation; distributional harm not answered"
+  },
+  {
+   "id": "O2",
+   "text": "Special economic zones and charter-style jurisdictions have mixed results, especially in Africa",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged, not answered"
+  },
+  {
+   "id": "O3",
+   "text": "Private community governance (HOAs, CIDs) is arbitrary and unresponsive",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Blamed on federal tax policy and fractionated ownership; no evidence"
+  },
+  {
+   "id": "O4",
+   "text": "Radical institutional reform is too risky (Burkean caution)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Exit sets a floor on the downside, changing the risk calculus"
+  },
+  {
+   "id": "O5",
+   "text": "Mobile capital and residents erode the tax base that funds public goods for those left behind",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "sets a floor",
+   "where": "When to be a radical?"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A wide synthesis of Hirschman, Tiebout, Ostrom and network-state ideas with an original layered-governance framing, but no concrete new institution.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Rich historical precedents (Hanse, friendly societies, Greek poleis, Estonia, g0v), though the Hong Kong case for proprietary governance is strained.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Three future directions are sketched; the author concedes they are speculative and defers details, with no path to pilot.",
+   "refs": [
+    "K2",
+    "K3",
+    "K4"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Many objections are named but only Burkean risk is answered; distributional and tax-base objections stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "Q1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long essay (~9000 words) with heavy citation, historical digressions and a stylised value-function model; earnest, exploratory, few rhetorical tricks."
+ },
+ "first_public": "2022-06-05",
+ "first_public_basis": "Medium post date"
+}

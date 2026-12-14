@@ -1,0 +1,217 @@
+{
+  "source_id": "SP13",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Fewer than 2% of preprints have accompanying public reviews",
+      "kind": "statistic",
+      "use": "Establishes the gap the recommendations aim to close",
+      "verdict": "fits",
+      "note": "Consistent with an analysis of 2020 bioRxiv/medRxiv preprints: 7.3% had any comment and only 6.7% of those came from organised review efforts.",
+      "sources": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2022.11.23.517621.full.pdf",
+          "title": "Mapping the content of comments on bioRxiv and medRxiv preprints",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Preprints from low-income countries are far less likely to reach a journal than those from high-income countries, correlated with funding",
+      "kind": "empirical",
+      "use": "Equity argument for recognising preprint review as an alternative to journal publication",
+      "verdict": "fits",
+      "note": "PreprintMatch: 61.1% of high-income vs 39.6% of low/lower-middle-income preprints published; funding associated. The ~20-point gap matches, absolute levels depend on the measure.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9994746/",
+          "title": "PreprintMatch: global inequities in scientific publication",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "The eLife model: three-year update (publish, review, curate)",
+      "url": "https://elifesciences.org/inside-elife/7da92a51/the-elife-model-three-year-update",
+      "relation": "echoes",
+      "date": "2026-03-17"
+    },
+    {
+      "id": "P2",
+      "title": "Evolving the preprint evaluation world with Sciety",
+      "url": "https://crossref.org/blog/evolving-the-preprint-evaluation-world-with-sciety/",
+      "relation": "echoes",
+      "date": "2025-06-17"
+    },
+    {
+      "id": "P3",
+      "title": "Recommendations on Recognizing Preprint Review from the ASAPbio Funder, Researcher, and Institution Working Group",
+      "url": "https://zenodo.org/records/7584319",
+      "date": "2023-01",
+      "relation": "Earlier working-group report giving stakeholder definitions and policy updates for recognising preprint review; SP13 extends this to publishers, reviewers and infrastructure with a fuller action list",
+      "found_by": "vocabulary"
+    },
+    {
+      "id": "P4",
+      "title": "Biomedical publishing: Past historic, present continuous, future conditional (Sever 2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10547197",
+      "date": "2023-10",
+      "relation": "Already argued for publish-then-review of preprints with decoupled curation; SP13 turns the direction into coordinated stakeholder commitments",
+      "source_ref": "SP03",
+      "found_by": "graph"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "extends",
+      "ref": "K-0289"
+    },
+    {
+      "id": "K2",
+      "name": "Recognition of preprint reviews in research assessment",
+      "description": "Funders and institutions count preprints and reviews of them in hiring, promotion and grants",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "apt": true,
+      "note": "Journal-agnostic review transferred to journals",
+      "ref": "PR-0474"
+    },
+    {
+      "id": "A2",
+      "apt": true,
+      "note": "Recommends preprints after review",
+      "ref": "PR-0464"
+    },
+    {
+      "id": "A3",
+      "apt": true,
+      "note": "Controlled vocabulary in place of accept/reject",
+      "ref": "PR-0465"
+    },
+    {
+      "id": "A4",
+      "name": "Copernicus interactive public discussion journals",
+      "kind": "institution",
+      "apt": true,
+      "note": "Long-running open discussion before final publication"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Named; relies on incentives from funders",
+      "ref": "OB-0623"
+    },
+    {
+      "id": "O2",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Definition requires verified identity and declared competing interests, plus moderation",
+      "ref": "OB-0625"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledged; leaves accept/reject recommendation as an open question",
+      "ref": "OB-0624"
+    },
+    {
+      "id": "O4",
+      "text": "Indexers and metrics providers may refuse to treat decoupled review as validation, costing authors credit",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    },
+    {
+      "id": "O5",
+      "text": "Readers and authors face information overload from scattered feedback",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Calls for search and summarisation tools"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0632",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": ""
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "cannot detect all of the problems in a study",
+      "where": "background"
+    },
+    {
+      "id": "Q2",
+      "text": "in its infancy",
+      "where": "conclusion"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Stakeholder definitions for preprint review were already drafted by the ASAPbio working group (P3) and the publish-review model argued in P4; SP13 is a broader, coordinated action list rather than a new mechanism.",
+      "refs": [
+        "P3",
+        "P4",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 5,
+      "reason": "Several apt, operating precedents with different decision models are described and compared.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 4,
+      "reason": "Concrete actions per actor plus metadata and identity requirements; adoption depends on funders, with no sequencing or evaluation plan.",
+      "refs": [
+        "K2",
+        "C2"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Most objections are named candidly; only bias/COI is answered by design, while scale, quality signal and indexer acceptance remain open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Committee consensus prose: boxes, definitions, recommendation lists; measured, many hedges."
+  },
+  "first_public": "2024-02",
+  "first_public_basis": "PLOS Biology publication (Feb 2024, DOAJ)"
+}

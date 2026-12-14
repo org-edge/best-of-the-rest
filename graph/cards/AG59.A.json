@@ -1,0 +1,201 @@
+{
+  "source_id": "AG59",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Open-source models are about four months behind the frontier",
+      "kind": "statistic",
+      "use": "Supports the claim that Europe has sovereignty routes other than building a CERN-style lab",
+      "verdict": "fits",
+      "note": "Epoch AI (May 2026) finds open-weight models lag closed frontier models by about four months on its capabilities index",
+      "sources": [
+        {
+          "url": "https://epoch.ai/data-insights/open-closed-eci-gap",
+          "title": "Epoch AI, open vs closed ECI gap",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Altman, Hassabis and Amodei have all called for IAEA-style oversight or enforcement of AI",
+      "kind": "empirical",
+      "use": "Shows industry-leader support for the proposed institution",
+      "verdict": "overstated",
+      "note": "Altman backs an IAEA-style international body; in July 2026 Hassabis proposed a FINRA-style standards body and Amodei an FAA-style federal agency",
+      "sources": [
+        {
+          "url": "https://axios.com/2026/07/16/ai-regulations-openai-anthropic-google",
+          "title": "Axios, AI godfathers converge on regulations",
+          "stance": "contradicts",
+          "read": true,
+          "date": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Framework agreements can come first with technical detail added later, as the Vienna Convention led to the Montreal Protocol",
+      "kind": "precedent",
+      "use": "Justifies agreeing red lines before verification methods exist",
+      "verdict": "fits",
+      "note": "Vienna Convention (1985) had no binding targets; Montreal Protocol (1987) added phase-outs",
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change/services/air-pollution/issues/ozone-layer/measures-protect/vienna-convention-montreal-protocol.html",
+          "title": "Canada, Vienna Convention and Montreal Protocol",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Ho et al., International Institutions for Advanced AI (2023)",
+      "url": "https://arxiv.org/abs/2307.04699",
+      "relation": "Already set out a standards-and-monitoring organisation alongside a collaborative research project; this post argues for prioritising the former",
+      "date": "2023-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0124",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "name": "IAEA for AI",
+      "description": "An international body that verifies compliance with agreed AI red lines, with standards enforced through national law",
+      "relation": "extends"
+    },
+    {
+      "id": "K3",
+      "name": "Binding AI red lines",
+      "description": "Internationally agreed prohibited capabilities or uses, verified independently",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "IAEA and NPT safeguards",
+      "kind": "institution",
+      "apt": true,
+      "note": "Apt for verification-backed red lines, though AI lacks a scarce physical material like fissile stock"
+    },
+    {
+      "id": "A2",
+      "name": "Chemical Weapons Convention and OPCW",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working treaty-plus-inspectorate model"
+    },
+    {
+      "id": "A3",
+      "name": "Vienna Convention to Montreal Protocol sequencing",
+      "kind": "case",
+      "apt": true,
+      "note": "Framework first, detail later"
+    },
+    {
+      "id": "A4",
+      "ref": "PR-0214",
+      "apt": true,
+      "note": "Used as a foil; fair description of CERN as research without enforcement"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "A pause plus a single joint frontier lab would be safer than a verification body",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Author would back it if credible but doubts labs would accept; argued, not resolved"
+    },
+    {
+      "id": "O2",
+      "text": "Europe needs its own frontier capacity for sovereignty",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Open models near the frontier, enforcing the AI Act and diplomacy are offered instead"
+    },
+    {
+      "id": "O3",
+      "text": "AI capabilities are far harder to verify than nuclear material: no physical signature, copyable weights, dual-use compute",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; the post gives no verification method"
+    },
+    {
+      "id": "O4",
+      "text": "Major powers, notably the US and China, will not accept intrusive inspections of frontier labs",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Momentum statements cited but no path to acceptance"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "red lines only matter if they can be independently verified",
+      "where": "argument for an institution"
+    },
+    {
+      "id": "Q2",
+      "text": "A CERN asks states to do the one thing they're worst at.",
+      "where": "CERN critique"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "The IAEA-for-AI and CERN-for-AI options were already set side by side in P1 and in industry proposals; the post's contribution is a prioritisation argument.",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Several working treaty-verification precedents (IAEA, OPCW, Vienna-Montreal) are apt for the sequencing argument.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Describes IAEA functions in general but gives no account of how AI red lines would be inspected or enforced.",
+      "refs": [
+        "Q1",
+        "K2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Handles the sovereignty objection, but the strongest objections, verifiability of AI and great-power refusal, are not raised.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Forum post, punchy one-liners, informal spellings ('wayyyy'), headers and bullets, 'not X but Y' framing."
+  },
+  "first_public": "2026-07-01",
+  "first_public_basis": "LessWrong post date"
+}

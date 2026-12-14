@@ -1,0 +1,216 @@
+{
+ "source_id": "AG03",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In a 2022 survey, 36% of researchers agreed AI could plausibly cause a catastrophe at least as bad as all-out nuclear war this century",
+   "kind": "statistic",
+   "use": "Motivates treating extreme risk as a live concern needing evaluation",
+   "verdict": "fits",
+   "note": "Figure matches the NLP Community Metasurvey (Michael et al. 2022); respondents were NLP researchers, a subset of AI researchers.",
+   "sources": [
+    {
+     "url": "https://iflscience.com/a-third-of-ai-researchers-think-ai-could-cause-catastrophic-outcomes-on-par-with-nuclear-war-this-century-65430",
+     "title": "A third of AI researchers think AI could cause catastrophic outcomes on par with nuclear war (IFLScience)",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://arxiv.org/abs/2208.12852v1",
+     "title": "What Do NLP Researchers Believe? Results of the NLP Community Metasurvey",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "General-purpose models develop new and sometimes unforeseen capabilities as they scale",
+   "kind": "empirical",
+   "use": "Why developers cannot rely on intent and must test for dangerous capabilities",
+   "verdict": "fits",
+   "note": "Well documented, though Schaeffer et al. argue apparent sharp emergence is partly a metric artefact; that tempers 'sudden' but not 'unintended'.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2304.15004v2",
+     "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://arxiv.org/abs/2201.11903v5",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Capability overhangs exist: chain-of-thought prompting substantially improved large-model reasoning after release",
+   "kind": "empirical",
+   "use": "Shows pre-deployment evaluations can underestimate capability, motivating post-deployment re-evaluation",
+   "verdict": "fits",
+   "note": "Wei et al. show large gains from prompting alone on existing large models.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2201.11903v5",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "ARC Evals ran pre-release self-proliferation evaluations on GPT-4 and Claude",
+   "kind": "precedent",
+   "use": "Shows extreme-risk evaluation is feasible in practice",
+   "verdict": "fits",
+   "note": "ARC's March 2023 write-up describes autonomous replication tests on both models, which they failed.",
+   "sources": [
+    {
+     "url": "https://www.lesswrong.com/posts/4Gt42jX7RiaNaxCwP/more-information-about-the-dangerous-capability-evaluations",
+     "title": "More information about the dangerous capability evaluations we did with GPT-4 and Claude (ARC Evals)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "ARC Evals dangerous capability evaluations of GPT-4 and Claude (2023)",
+   "url": "https://www.lesswrong.com/posts/4Gt42jX7RiaNaxCwP/more-information-about-the-dangerous-capability-evaluations",
+   "relation": "ARC ran one-off pre-release tests; this paper generalises them into a taxonomy of dangerous-capability and alignment evaluations and a governance pipeline for training, deployment, transparency and security",
+   "date": "2023-03"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Dangerous capability and alignment evaluations",
+   "description": "Empirical tests for whether a model could cause extreme harm (cyber-offense, manipulation, self-proliferation) and whether it is disposed to do so",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Evaluation-gated training and deployment",
+   "description": "Using extreme-risk evaluation results, from internal, external researcher and audit sources, to pause training, stage deployment, report and set security levels",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0205",
+   "apt": true,
+   "note": "Pre-release risk assessment in drug safety; apt for pre-deployment testing"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0219",
+   "apt": true,
+   "note": "Airliner certification cited as pre-release safety regime"
+  },
+  {
+   "id": "A3",
+   "name": "Gain-of-function research publication controversy",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt parallel for the hazard of publishing dangerous-capability results"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Latent or deceptively hidden capabilities mean evaluations give only lower bounds and may create false assurance",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a core limitation; mitigations (interpretability, re-evaluation) are research hopes"
+  },
+  {
+   "id": "O2",
+   "text": "Publishing evaluation results, datasets or elicitation methods can proliferate dangerous capabilities",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes high-level reporting, private held-out tests and restricted sharing of elicitation methods"
+  },
+  {
+   "id": "O3",
+   "text": "Developers will train models to pass known tests, giving superficial safety (Goodhart)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Held-out test sets kept by external evaluators and auditors"
+  },
+  {
+   "id": "O4",
+   "text": "Without binding rules, commercial pressure lets developers override or under-weight concerning evaluation results",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Mentions competitive pressure and that regulation may be needed, but leaves the framework largely voluntary"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Sufficiently concerning evaluation results should warrant delaying a scheduled training run",
+   "where": "Section 3.1"
+  },
+  {
+   "id": "Q2",
+   "text": "Model evaluation is a necessary but not sufficient strategy",
+   "where": "Section 5.1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Turns ARC's one-off tests into a general taxonomy and a full governance pipeline; the integration was new at the time, though built on existing evaluation practice.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt parallels to drug and aviation pre-release regimes and to the gain-of-function publication debate.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Clear pipeline from evaluation sources to training, deployment, transparency and security decisions, with concrete practices that labs could and did pilot.",
+   "refs": [
+    "Q1",
+    "K2",
+    "C4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves proliferation and teaching-to-the-test with concrete mitigations, but deceptive or latent capabilities and voluntary enforcement remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Multi-author technical policy paper; structured sections, tables and figures, sober tone, no rhetorical drama."
+ },
+ "first_public": "2023-05-24",
+ "first_public_basis": "arXiv v1"
+}

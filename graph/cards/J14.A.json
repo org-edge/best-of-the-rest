@@ -1,0 +1,223 @@
+{
+ "source_id": "J14",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024",
+ "first_public_basis": "UC Press open-access book; year from candidates file, finer date not found",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Facebook's 2009 site-governance vote fell far short of its 30% turnout threshold, so users' vote was not binding",
+   "kind": "empirical",
+   "use": "shows platform democracy offered as gesture ('democracy theatre') within implicit feudalism",
+   "verdict": "fits",
+   "note": "about 600,000 voted against a threshold of about 60 million active users",
+   "sources": [
+    {
+     "url": "https://phys.org/news/2009-04-facebook-users-vote-short-threshold.html",
+     "title": "Facebook users' vote ending way short of threshold",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Minecraft servers have a median lifetime of about eight weeks",
+   "kind": "statistic",
+   "use": "evidence that admin-run feudal communities are fragile, motivating institutional diversity",
+   "verdict": "fits",
+   "note": "Frey and Sumner's data give a median server lifetime of 2 (1-13) months; UC Davis reports most communities fail",
+   "sources": [
+    {
+     "url": "https://arxiv.org/pdf/2202.01317",
+     "title": "Governing online goods: maturity and formalization in Minecraft, Reddit and World of Warcraft communities",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.ucdavis.edu/news/internet-communities-can-teach-amateurs-build-personalized-governments",
+     "title": "UC Davis: Internet communities can teach amateurs to build governments",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Schneider, De Filippi, Frey, Tan, Zhang, Modular Politics: Toward a Governance Layer for Online Communities (2021)",
+   "url": "https://arxiv.org/abs/2005.13701v3",
+   "relation": "the book generalises the author's earlier modular-politics proposal into implicit feudalism, governable stacks and metagovernance",
+   "date": "2020-05"
+  },
+  {
+   "id": "P2",
+   "title": "Elinor Ostrom, Governing the Commons (1990)",
+   "url": "https://doi.org/10.1017/CBO9780511807763",
+   "relation": "community self-governance of shared resources; the book carries it into software design and platform policy",
+   "date": "1990"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Implicit feudalism",
+   "description": "Default online-platform design that gives founders and admins absolute power, leaves users only exit, and fills the absence of rules with admin power",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Governable stacks",
+   "description": "Layered sociotechnical systems (community, interface, infrastructure, ecology) that the communities using them can govern, judged by sovereignty, democracy and liberation",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "name": "Modular politics and metagovernance",
+   "description": "Composable, portable governance modules (e.g. CommunityRule, PolicyKit, Modpol) and the organisation of overlapping self-organised governance layers",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "name": "Exit to community",
+   "description": "Transferring ownership and control of a platform or startup from investors to its users and workers",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Debian, Apache and Python open-source governance",
+   "kind": "institution",
+   "apt": true,
+   "note": "working counter-examples with elected or constitutional governance"
+  },
+  {
+   "id": "A2",
+   "name": "Platform and tech cooperatives (May First, Social.coop)",
+   "kind": "institution",
+   "apt": true,
+   "note": "real member-governed infrastructure, small scale"
+  },
+  {
+   "id": "A3",
+   "name": "Porto Alegre participatory budgeting and Barcelona Decidim",
+   "kind": "institution",
+   "apt": true,
+   "note": "used for policy proposals on participation"
+  },
+  {
+   "id": "A4",
+   "name": "Rural electrification cooperatives (1930s US)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "public support for member-owned infrastructure, a strong parallel for procurement and finance proposals"
+  },
+  {
+   "id": "A5",
+   "name": "Facebook 2009 governance vote",
+   "kind": "case",
+   "apt": true,
+   "note": "cautionary case of hollow platform democracy"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Self-governance takes time and effort that most users do not want to spend",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "argues for tailoring, delegation, representation or sortition where suitable, and for social provisioning of governance work"
+  },
+  {
+   "id": "O2",
+   "text": "Self-governed spaces can be governed toward harm (e.g. extremist communities)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "accountability across communities and layered metagovernance, with Mastodon federation enforcement as example"
+  },
+  {
+   "id": "O3",
+   "text": "Feudal admin-led design may be more efficient and failure is acceptable for small communities",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "concedes, and argues for institutional diversity rather than replacing feudal designs everywhere"
+  },
+  {
+   "id": "O4",
+   "text": "Platform companies have no incentive to cede power; proposals depend on regulation that may not come",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "offers policy levers (liability, procurement, ownership limits, user board seats) without a path to their adoption"
+  },
+  {
+   "id": "O5",
+   "text": "Evidence that democratic online communities outperform admin-run ones is thin",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "efficacy questions explicitly deferred"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Implicit feudalism is primarily a matter of software design.",
+   "where": "Ch. 1, p. 18"
+  },
+  {
+   "id": "Q2",
+   "text": "Self-governance is not a solution; it is a practice for problem-solving",
+   "where": "Ch. 5, p. 125"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Implicit feudalism and governable stacks are new concepts beyond the author's earlier modular-politics paper and Ostrom's commons work; several policy levers are drawn from existing co-op and platform-governance thinking.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Many apt working precedents across open source, co-ops, participatory budgeting and infrastructure history.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete tools (CommunityRule, PolicyKit, Modpol), a layered design frame and named policy levers; no test of the larger policy package.",
+   "refs": [
+    "K2",
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Engages burden, harmful self-governance and efficiency objections; leaves political feasibility and efficacy evidence open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic-activist book; first-person anecdotes, wide humanities references, project-profile interludes, measured tone."
+ }
+}

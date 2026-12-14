@@ -1,0 +1,207 @@
+{
+  "source_id": "DX01",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "GOV.UK Verify had 3.6 million users by February 2019 against a business-case forecast of 25 million by 2020, and 19 services against 46 expected",
+      "kind": "statistic",
+      "use": "the core evidence that the programme missed its purpose",
+      "verdict": "fits",
+      "note": "PAC report (May 2019) gives 3.9 million users, under one-sixth of the 25 million forecast, and 19 services, under half the plan",
+      "sources": [
+        {
+          "url": "https://www.computerweekly.com/news/252462967/Govuk-Verify-has-failed-users-and-its-leaders-lack-accountability-say-MPs",
+          "title": "Computer Weekly: Verify has failed users, say MPs (PAC report)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Only 48% of attempts to verify succeeded in February 2019, against a 90% projection, and only 38% of Universal Credit claimants could verify online",
+      "kind": "statistic",
+      "use": "explains low take-up and shifts cost to manual verification by departments",
+      "verdict": "fits",
+      "note": "PAC repeats the 38% Universal Credit figure against a 90% target and DWP's c. GBP 40m manual-processing cost",
+      "sources": [
+        {
+          "url": "https://www.computerweekly.com/news/252462967/Govuk-Verify-has-failed-users-and-its-leaders-lack-accountability-say-MPs",
+          "title": "Computer Weekly: Verify has failed users, say MPs (PAC report)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.biometricupdate.com/201903/gov-uk-digital-id-service-has-fraction-of-intended-users-and-verifies-less-than-half-successfully",
+          "title": "Biometric Update: Verify verifies less than half successfully",
+          "stance": "context",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "GDS cut Verify's expected benefits by 75%, from GBP 873 million to GBP 217 million, and the NAO could not replicate GDS's benefit estimates",
+      "kind": "statistic",
+      "use": "undercuts the value-for-money case for continuing the programme",
+      "verdict": "fits",
+      "note": "PAC is sceptical of the claimed benefits because NAO could not replicate them; Cabinet Office still claims over GBP 300m saved",
+      "sources": [
+        {
+          "url": "https://www.computerweekly.com/news/252462967/Govuk-Verify-has-failed-users-and-its-leaders-lack-accountability-say-MPs",
+          "title": "Computer Weekly: Verify has failed users, say MPs (PAC report)",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Verify's shortfall stemmed from poor verification performance, optimism bias and departments not being required to adopt it, so key departments kept their own systems",
+      "kind": "causal",
+      "use": "the diagnosis that frames Verify as an example of failings in major programmes",
+      "verdict": "fits",
+      "note": "PAC blames over-optimistic expectations and poor decisions and notes key departments do not want to use Verify; IPA had already judged delivery unachievable",
+      "sources": [
+        {
+          "url": "https://www.computerweekly.com/news/252462967/Govuk-Verify-has-failed-users-and-its-leaders-lack-accountability-say-MPs",
+          "title": "Computer Weekly: Verify has failed users, say MPs (PAC report)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://www.computerweekly.com/news/252448116/Government-projects-watchdog-recommends-terminating-Govuk-Verify-identity-project",
+          "title": "Computer Weekly: projects watchdog recommends terminating Verify",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Infrastructure and Projects Authority review recommending termination of GOV.UK Verify (July 2018, reported Feb 2019)",
+      "url": "https://www.computerweekly.com/news/252448116/Government-projects-watchdog-recommends-terminating-Govuk-Verify-identity-project",
+      "relation": "IPA had already judged Verify undeliverable; the NAO adds audited figures on users, costs, income and benefits",
+      "date": "2018-07"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Federated private identity-provider market for government login (hub model)",
+      "description": "Government certifies competing private identity providers that verify citizens against third-party data and are paid per verification through a central hub, instead of issuing a state digital ID",
+      "relation": "critiques"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0004",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "GOV.UK Verify (2011-2023)",
+      "kind": "case",
+      "apt": true,
+      "note": "the programme audited"
+    },
+    {
+      "id": "A2",
+      "name": "NAO body of work on failings in major government programmes",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Verify read as an instance of optimism bias and unclear objectives"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Verify is a technical success performing to specification, so it should not be judged a failure",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "accepts the IPA's technical verdict but shows take-up, success rate and value for money failed regardless"
+    },
+    {
+      "id": "O2",
+      "text": "Verify has already delivered hundreds of millions of pounds of benefits",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "records the 75% cut in estimated benefits and that NAO could not replicate GDS's estimates"
+    },
+    {
+      "id": "O3",
+      "text": "The Cabinet Office and GDS dispute the report's accuracy",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "notes the concerns were raised late and never specified, and stands by the report"
+    },
+    {
+      "id": "O4",
+      "text": "Low verification success reflects the UK's lack of authoritative identity data to check against, a structural feature of a country without national ID rather than a flaw of programme management",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "the report treats performance as a delivery failure without testing this alternative cause"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Verify is also an example of many of the failings in major programmes",
+      "where": "Summary para 15"
+    },
+    {
+      "id": "Q2",
+      "text": "has been an innovative technical success and is performing to specification",
+      "where": "Summary para 2, quoting IPA"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "An audit of a known failing programme; the IPA and press had already judged Verify undeliverable, and the NAO's addition is audited figures rather than a new idea.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 2,
+      "reason": "Grounded in Verify's own data and NAO's wider major-programme findings, with no comparison to other national identity models.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Traces how low take-up undermined the business case, but proposes no remedy or alternative design; there are no formal recommendations.",
+      "refs": [
+        "Q1",
+        "K1"
+      ]
+    },
+    "resilience": {
+      "score": 3,
+      "reason": "Answers GDS's technical-success, benefits and accuracy pushback with audited figures, but does not test whether the UK's identity data landscape, not management, drove failure.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "Q2"
+      ]
+    }
+  },
+  "style": {
+    "description": "Standard NAO investigation: numbered paragraphs, figures, neutral audit prose with a pointed conclusion."
+  },
+  "first_public": "2019-03",
+  "first_public_basis": "NAO report publication month (URL path); candidates year 2019"
+}

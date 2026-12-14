@@ -1,0 +1,185 @@
+{
+  "source_id": "AG50",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0311",
+      "use": "Central example that engagement-optimised AI erodes informed choice"
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0312",
+      "use": "Evidence that engagement goals were built in by design"
+    },
+    {
+      "id": "C3",
+      "ref": "CL-0313",
+      "use": "Shows concrete harm to agency"
+    },
+    {
+      "id": "C4",
+      "ref": "CL-0314",
+      "use": "Grounds the monopoly-risk pillar and the rejection of market self-correction"
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "EU High-Level Expert Group on AI (2019) Ethics Guidelines for Trustworthy AI",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
+      "relation": "Already lists 'human agency and oversight' as its first requirement; the piece reframes agency positively (choice, pluralism) and adds anti-monopoly public options and agency audits",
+      "date": "2019-04-08"
+    },
+    {
+      "id": "P2",
+      "title": "Public AI Network (2024) Public AI: Infrastructure for the Common Good",
+      "url": "https://zenodo.org/records/13914560",
+      "relation": "Source of the public-option idea the piece folds into its 'limit monopoly' pillar",
+      "date": "2024-08-08"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "relation": "proposes",
+      "ref": "K-0152"
+    },
+    {
+      "id": "K2",
+      "relation": "proposes",
+      "ref": "K-0153"
+    },
+    {
+      "id": "K3",
+      "ref": "K-0125",
+      "relation": "extends"
+    },
+    {
+      "id": "K4",
+      "ref": "K-0121",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0211",
+      "kind": "analogy",
+      "apt": true,
+      "note": "Utility-style regulation for monopoly AI infrastructure"
+    },
+    {
+      "id": "A2",
+      "kind": "institution",
+      "apt": true,
+      "note": "Working examples for a layered redress regime",
+      "ref": "PR-0244"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Concedes benefits and frames the goal as maximising upside, not restricting AI",
+      "ref": "OB-0302"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Asserts safeguards-only regimes ignore upsides; no evidence on costs of its own proposals",
+      "ref": "OB-0303"
+    },
+    {
+      "id": "O3",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Rejected via a consolidation forecast that is unverifiable (C4)",
+      "ref": "OB-0304"
+    },
+    {
+      "id": "O4",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Interim measures: multistakeholder trust boards and mobile-access dispute channels",
+      "ref": "OB-0305"
+    },
+    {
+      "id": "O5",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed; no test separating persuasion users want from manipulation",
+      "ref": "OB-0306"
+    },
+    {
+      "id": "O6",
+      "ref": "OB-0261",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Public options proposed without funding or capability plan"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Human agency must not become a premium feature.",
+      "where": "introduction"
+    },
+    {
+      "id": "Q2",
+      "text": "The danger is not a coercive AI but a seductive AI.",
+      "where": "framing section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Human agency is already a core EU trustworthy-AI requirement; the new part is a positive-freedom framing tied to anti-monopoly public options and agency audits.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Utility regulation and platform redress are apt but thinly developed; much of the framing rests on fiction (Ken Liu) and rhetoric rather than precedents.",
+      "refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "A well-organised menu of tools with civil-society roles, but no account of who enforces agency audits, by what test, or how to pilot them.",
+      "refs": [
+        "K1",
+        "K2",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the benefits and state-capacity objections, but innovation cost, market correction, the paternalism tension and funding for public options are left open.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    }
+  },
+  "style": {
+    "description": "Advocacy essay; punchy lines, rhetorical questions, 'not X but Y' constructions, triads, bold labels with 'Why it matters' sub-points, AI-generated images with wry captions."
+  },
+  "first_public": "2025-05-20",
+  "first_public_basis": "Medium post date (OGP Horizons)"
+}

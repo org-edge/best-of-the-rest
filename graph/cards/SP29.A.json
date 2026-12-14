@@ -1,0 +1,206 @@
+{
+  "source_id": "SP29",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Authors paid about $1.06 billion in APCs to five large publishers in 2015-2018, $589.7m of it to Springer Nature and $221.4m to Elsevier",
+      "kind": "statistic",
+      "use": "Shows APC revenue is large enough to shape publisher incentives",
+      "verdict": "fits",
+      "note": "Matches Butler et al., The oligopoly's shift to open access (QSS 2023).",
+      "sources": [
+        {
+          "url": "https://www.enssib.fr/bibliotheque-numerique/documents/71704-the-oligopoly-s-shift-to-open-access.pdf",
+          "title": "Butler et al. 2023, The Oligopoly's Shift to Open Access",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "ref": "CL-0616",
+      "use": "Nature's APC (given as $12,290) illustrates fee levels"
+    },
+    {
+      "id": "C3",
+      "text": "For-profit publishers profit from rising paper volume, including LLM-generated papers, so they have no incentive to stop it",
+      "kind": "causal",
+      "use": "The post's central causal claim",
+      "verdict": "overstated",
+      "note": "APC incentives favour volume, but Wiley lost an expected $35-40m in a year after Hindawi paper-mill problems, so junk volume carries real costs for publishers; the post does not consider this.",
+      "sources": [
+        {
+          "url": "https://retractionwatch.com/2023/12/06/wiley-to-stop-using-hindawi-name-amid-18-million-revenue-decline",
+          "title": "Retraction Watch: Wiley to stop using Hindawi name amid $18 million revenue decline",
+          "stance": "contradicts",
+          "read": true
+        },
+        {
+          "url": "https://www.enssib.fr/bibliotheque-numerique/documents/71704-the-oligopoly-s-shift-to-open-access.pdf",
+          "title": "Butler et al. 2023",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Butler, Matthias, Simard, Mongeon & Haustein 2023, The Oligopoly's Shift to Open Access",
+      "url": "https://www.enssib.fr/bibliotheque-numerique/documents/71704-the-oligopoly-s-shift-to-open-access.pdf",
+      "relation": "Source of the APC incentive argument; the post extends it to LLM-generated papers",
+      "date": "2023"
+    },
+    {
+      "id": "P2",
+      "title": "Diamond open access movement (e.g. JMLR, Glossa)",
+      "url": "",
+      "relation": "The post's remedy restates the existing diamond OA programme",
+      "date": "2000"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "Diamond open access",
+      "description": "Journals free to read and free to publish, run by academics or institutions with no APCs",
+      "relation": "describes"
+    },
+    {
+      "id": "K2",
+      "name": "APC volume incentive",
+      "description": "Per-article charges reward publishers for publishing more papers, weakening quality filtering",
+      "relation": "extends"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "ref": "PR-0463",
+      "apt": true,
+      "note": "JMLR, founded after the Machine Learning board left Kluwer, is the post's lead example"
+    },
+    {
+      "id": "A2",
+      "name": "Journal of Quantitative Description: Digital Media (diamond OA)",
+      "kind": "institution",
+      "apt": true,
+      "note": "Author's own working no-APC journal"
+    },
+    {
+      "id": "A3",
+      "name": "Journal of Trial and Error setup guide",
+      "kind": "case",
+      "apt": true,
+      "note": "Practical template for founding a journal"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "Nothing is wrong: science just needs more papers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Rejected by assertion that review is strained"
+    },
+    {
+      "id": "O2",
+      "text": "Changing academic publishing is too complex to engineer",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues academia is small, federal and human-built, with working diamond journals as proof"
+    },
+    {
+      "id": "O3",
+      "text": "AI is just a productivity tool for researchers",
+      "resolved": true,
+      "raised_by_paper": true,
+      "how": "Argues delegation strips integrated understanding from research"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0619",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "Acknowledges academic complacency but offers no route around prestige"
+    },
+    {
+      "id": "O5",
+      "text": "Junk volume carries reputational and financial costs for publishers (e.g. Hindawi), which gives them a reason to police it",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "People literally built this thing.",
+      "where": "academia versus the market"
+    },
+    {
+      "id": "Q2",
+      "text": "every scientist is a middle manager",
+      "where": "AI-powered social science"
+    }
+  ],
+  "flags": [
+    {
+      "flag": "selective_evidence",
+      "reason": "The central claim ignores the well-publicised 2023 Hindawi case, in which paper-mill volume cost Wiley tens of millions.",
+      "refs": [
+        "C3",
+        "O5"
+      ]
+    }
+  ],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "Joins the known APC-incentive critique to the new problem of LLM-generated submissions; the remedy (diamond OA) already exists.",
+      "refs": [
+        "P1",
+        "P2",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Anchored in apt working diamond journals and a board-exodus precedent.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "'Publish directly' and 'use institutions deliberately' are directions, not a mechanism; funding, prestige and scale are not worked out.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Answers the complexity and productivity objections, but not the prestige barrier or the costs that junk imposes on publishers.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ]
+    }
+  },
+  "style": {
+    "description": "Opinionated academic blog voice; sardonic asides, one-line punches, cybernetics references, first-person examples."
+  },
+  "first_public": "2024-11",
+  "first_public_basis": "Substack post date, from Crooked Timber crosspost dated 2024-11-08"
+}

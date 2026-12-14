@@ -1,0 +1,224 @@
+{
+ "source_id": "S16",
+ "scorer": "A",
+ "read_depth": "full",
+ "claims": [
+  {
+   "id": "C1",
+   "use": "proof that electoral democracy serves elites",
+   "ref": "CL-0024"
+  },
+  {
+   "id": "C2",
+   "text": "Madison described the US design as excluding the people in their collective capacity",
+   "kind": "empirical",
+   "use": "evidence the Founders chose an oligarchic design",
+   "verdict": "fits",
+   "note": "Quote is genuine (Federalist 63); reading it as 'oligarchic' follows Manin and is contestable",
+   "sources": [
+    {
+     "url": "https://www.presidency.ucsb.edu/documents/federalist-no-63-the-senate-continued",
+     "title": "Federalist No. 63",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0001",
+   "use": "proof assemblies can resolve divisive issues"
+  },
+  {
+   "id": "C4",
+   "text": "Barcelona's Decidim drew over 8,000 accepted proposals in its first year, about 70% or more of those submitted",
+   "kind": "statistic",
+   "use": "evidence digital participation works at city scale",
+   "verdict": "fits",
+   "note": "10,860 proposals, 8,142 approved (~75%); many overlap",
+   "sources": [
+    {
+     "url": "https://medium.com/sidewalk-talk/how-barcelona-is-leading-a-new-era-of-digital-democracy-4a033a98cf32",
+     "title": "How Barcelona is leading a new era of digital democracy",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "About half of US Congress members are millionaires",
+   "kind": "statistic",
+   "use": "evidence of an elite legislature",
+   "verdict": "fits",
+   "note": "CRP: 268 of 534 in 2012 (50.2%)",
+   "sources": [
+    {
+     "url": "https://www.npr.org/sections/itsallpolitics/2014/01/10/261398205/majority-in-congress-are-millionaires",
+     "title": "NPR: Majority in Congress are millionaires",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Van Reybrouck, Against Elections (2016)",
+   "url": "",
+   "relation": "same argument: elections are aristocratic, sortition restores democracy",
+   "date": "2013"
+  },
+  {
+   "id": "P2",
+   "title": "Landemore, Open Democracy (2020)",
+   "url": "",
+   "relation": "the post's proposal is Landemore's model, summarised",
+   "date": "2020"
+  },
+  {
+   "id": "P3",
+   "title": "Manin, The Principles of Representative Government (1997)",
+   "url": "",
+   "relation": "source of the elections-as-aristocratic history",
+   "date": "1995"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0002",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0001",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "open democracy (Landemore)",
+   "description": "Paid, rotating allotted assemblies at several levels plus an agenda assembly and digital input",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "apt": true,
+   "note": "",
+   "ref": "PR-0042"
+  },
+  {
+   "id": "A2",
+   "apt": true,
+   "note": "omits that it failed the 60% threshold",
+   "ref": "PR-0021"
+  },
+  {
+   "id": "A3",
+   "apt": true,
+   "note": "",
+   "ref": "PR-0002"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0029",
+   "apt": true,
+   "note": "vTaiwan and Decidim"
+  },
+  {
+   "id": "A6",
+   "ref": "PR-0020",
+   "apt": true,
+   "note": ""
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0004",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as an open question"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0034",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "transition named as open"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0003",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "text": "Mini-publics hollow out parties and civil society and depoliticise contestation",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "vaccination against insurrection",
+   "where": "history section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates Manin, Van Reybrouck and Landemore for a general audience; adds Rojava and Kerala as examples only.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, working assembly and participation precedents.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Describes Landemore's design but leaves accountability, referendum links and transition open.",
+   "refs": [
+    "K3",
+    "O1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "No objection resolved; facilitator power and hollowing-out critiques not raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Essayistic advocacy; short punchy sentences, 'not X but Y' turns, sweeping hopeful close, book promotion."
+ },
+ "first_public": "2026-05-01",
+ "first_public_basis": "Substack post date"
+}

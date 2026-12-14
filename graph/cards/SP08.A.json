@@ -1,0 +1,201 @@
+{
+  "source_id": "SP08",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "NeurIPS submissions grew from 1,678 (2014) to 17,491 (2024), about 10x",
+      "kind": "statistic",
+      "use": "establishes the volume crisis that motivates AI assistance",
+      "verdict": "fits",
+      "note": "NeurIPS 2024 fact sheet gives 15,671 main-track plus 1,820 datasets-track submissions = 17,491; the 2014 base is main track only, so the ratio is slightly inflated (about 9.3x main track) but the growth claim holds",
+      "sources": [
+        {
+          "url": "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf",
+          "title": "NeurIPS 2024 Fact Sheet",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "About 23% of conference acceptance decisions are inconsistent depending on which committee reviews the paper (NeurIPS 2021 consistency experiment)",
+      "kind": "empirical",
+      "use": "shows current human review is noisy, so assistance could add value",
+      "verdict": "fits",
+      "note": "NeurIPS 2021 experiment: 203 of 882 duplicated papers (23.0%) accepted by only one committee; about 16% excluding borderline cases",
+      "sources": [
+        {
+          "url": "https://blog.neurips.cc/2021/12/08/the-neurips-2021-consistency-experiment",
+          "title": "The NeurIPS 2021 Consistency Experiment",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In a randomized ICLR 2025 study, 26.6% of reviewers given LLM feedback revised their reviews",
+      "kind": "empirical",
+      "use": "main working evidence that LLM assistance changes reviewer behaviour",
+      "verdict": "fits",
+      "note": "ICLR blog reports 26.6% updated reviews and 12,222 suggestions incorporated; effect on decision quality not shown",
+      "sources": [
+        {
+          "url": "https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/",
+          "title": "Leveraging LLM feedback to enhance review quality (ICLR blog)",
+          "stance": "supports",
+          "read": true
+        },
+        {
+          "url": "https://arxiv.org/abs/2504.09737v1",
+          "title": "Can LLM feedback enhance review quality? A randomized study of 20K reviews at ICLR 2025",
+          "stance": "supports",
+          "read": false
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Thakkar et al. 2025, Can LLM feedback enhance review quality? A randomized study of 20K reviews at ICLR 2025",
+      "url": "https://arxiv.org/abs/2504.09737v1",
+      "relation": "SP08 generalises this single reviewer-feedback agent into a full role map (authors, reviewers, ACs) plus a data agenda",
+      "date": "2025-04"
+    },
+    {
+      "id": "P2",
+      "title": "Cortes and Lawrence 2021, NeurIPS consistency experiment",
+      "url": "https://arxiv.org/abs/2306.03262v1",
+      "relation": "diagnosis of review noise that SP08 builds on; SP08 adds an AI remedy",
+      "date": "2021-09"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "name": "AI-assisted peer review",
+      "description": "LLMs support authors, reviewers and editors in review tasks, with humans keeping final judgment",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "name": "Peer review process data infrastructure",
+      "description": "Shared, ethically sourced datasets of review interactions, score changes and deliberations to train and evaluate review tools",
+      "relation": "proposes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Plagiarism and similarity scanners in journal workflows",
+      "kind": "institution",
+      "apt": true,
+      "note": "automated screening already accepted in editorial practice"
+    },
+    {
+      "id": "A2",
+      "name": "Automated reviewer-paper matching (Toronto Paper Matching System style)",
+      "kind": "institution",
+      "apt": true,
+      "note": "ML already used inside conference review"
+    },
+    {
+      "id": "A3",
+      "name": "ICLR 2025 LLM review feedback agent",
+      "kind": "case",
+      "apt": true,
+      "note": "working at-scale trial of LLM assistance to reviewers"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "text": "AI should be limited to non-evaluative tasks because of bias, de-skilling and integrity risks",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "answers only with human-final-judgment principle; de-skilling not addressed"
+    },
+    {
+      "id": "O2",
+      "text": "AI tools will be used to flood venues with generated papers and reviews, outweighing benefits",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "proposes detection and disclosure policies but concedes detection is unreliable"
+    },
+    {
+      "id": "O3",
+      "text": "AI-text detectors have high false-positive rates, especially for non-native English writers",
+      "resolved": false,
+      "raised_by_paper": true,
+      "how": "acknowledged, no remedy"
+    },
+    {
+      "id": "O4",
+      "text": "LLM reviewers can be gamed by authors (prompt injection, optimising for the model) and drift toward model preferences",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "not discussed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Empowering human experts, not diminishing them, is the goal.",
+      "where": "Section 8"
+    },
+    {
+      "id": "Q2",
+      "text": "emphasizes AI as an assistant, with humans retaining final judgment",
+      "where": "Section 7"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "reason": "AI help to reviewers was already trialled at scale (P1); the new part is the full role map and the call for a review-process data commons (K2).",
+      "refs": [
+        "P1",
+        "K1",
+        "K2"
+      ]
+    },
+    "anchoring": {
+      "score": 4,
+      "reason": "Cites three working precedents of automation inside review (similarity checks, reviewer matching, the ICLR feedback agent), all apt.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 3,
+      "reason": "Roles and data needs are specified and small experiments are run, but governance, ownership of the data commons and a concrete pilot design are left open.",
+      "refs": [
+        "K2",
+        "Q2"
+      ]
+    },
+    "resilience": {
+      "score": 2,
+      "reason": "Names misuse, bias and detector errors but answers them with principles; gaming of LLM reviewers is not considered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conventional ML position paper: headed sections, bulleted role lists, tables; measured tone with occasional 'not X but Y' framing."
+  },
+  "first_public": "2025-06",
+  "first_public_basis": "arXiv v1 (identifier 2506.08134)"
+}

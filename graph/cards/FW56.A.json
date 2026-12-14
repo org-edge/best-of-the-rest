@@ -1,0 +1,141 @@
+{
+  "source_id": "FW56",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "ref": "CL-0451",
+      "use": "Main evidence for 'small labor market effects' (reused check)"
+    },
+    {
+      "id": "C2",
+      "text": "Google's core search and advertising revenue grew almost 10%, so LLMs are not yet disrupting incumbents",
+      "kind": "statistic",
+      "use": "Second leg of the 'slow takeoff' conclusion",
+      "verdict": "fits",
+      "note": "Alphabet Q1 2025 reports continued double-digit Search growth; the figure fits, though it is weak evidence about labour markets",
+      "sources": [
+        {
+          "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q1-2025",
+          "title": "Alphabet Q1 2025 CEO remarks",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Brynjolfsson, Li and Raymond (2023), Generative AI at Work",
+      "url": "https://arxiv.org/abs/2304.11771",
+      "relation": "Firm-level productivity gains of 14%; Cowen's post stresses the absence of aggregate wage effects",
+      "source_ref": "FW02",
+      "date": "2023-04"
+    },
+    {
+      "id": "P2",
+      "title": "Acemoglu (2024), The Simple Macroeconomics of AI, NBER w32487",
+      "url": "https://www.nber.org/papers/w32487",
+      "relation": "Earlier argument for modest macro effects; Cowen adds no new mechanism",
+      "date": "2024-05"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0223",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Google search revenue growth",
+      "kind": "case",
+      "apt": false,
+      "note": "Incumbent revenue says little about worker earnings or hours"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed",
+      "ref": "OB-0437"
+    },
+    {
+      "id": "O2",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed",
+      "ref": "OB-0439"
+    },
+    {
+      "id": "O3",
+      "text": "Firm-level studies show large productivity gains, in tension with the null",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O4",
+      "ref": "OB-0438",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "Slow takeoff, people, slow takeoff.",
+      "where": "closing line"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 1,
+      "reason": "A link post restating the Humlum-Vestergaard result and a familiar slow-takeoff view.",
+      "refs": [
+        "P1",
+        "P2",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 1,
+      "reason": "The only added support is an inapt revenue figure.",
+      "refs": [
+        "A1"
+      ]
+    },
+    "mechanism": {
+      "score": 1,
+      "reason": "No mechanism offered for why effects are small beyond the linked study.",
+      "refs": [
+        "K1",
+        "Q1"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "No objections considered.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ]
+    }
+  },
+  "style": {
+    "description": "Terse link post: block-quoted abstract, a one-line verdict, a punchline."
+  },
+  "first_public": "2025-04-25",
+  "first_public_basis": "blog post date"
+}

@@ -1,0 +1,162 @@
+{
+  "source_id": "SP47",
+  "scorer": "A",
+  "read_depth": "full",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Across 72,644 bioRxiv preprint-publication pairs, primary claims were unchanged in about 40% of abstracts, minorly revised in about 50% and substantially revised in about 10%",
+      "kind": "statistic",
+      "use": "Questions how much journal review adds to preprints",
+      "verdict": "fits",
+      "note": "Preprint reports 39.8% / 50.0% / 10.2%; LLM-classified abstract changes, not full-text, and still a preprint.",
+      "sources": [
+        {
+          "url": "https://sciety.org/articles/activity/10.64898/2026.06.30.735556",
+          "title": "Tracking claim changes from preprint to publication across 72,644 biomedical studies",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Paying reviewers a fair fee shortens review times without lowering review quality",
+      "kind": "causal",
+      "use": "Basis of the main proposal to pay reviewers",
+      "verdict": "fits",
+      "note": "Biology Open pilot (20 manuscripts, paid reviewers) gave ~4-day reviews all rated helpful; small, uncontrolled pilots, so the effect size is uncertain.",
+      "sources": [
+        {
+          "url": "https://ease.org.uk/2025/04/a-step-towards-feasible-payments-for-reviewers/",
+          "title": "EASE: A step towards feasible payments for reviewers",
+          "stance": "supports",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {
+      "id": "P1",
+      "title": "Biology Open Fast & Fair paid peer review pilot (2025)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.03.18.644032.full.pdf",
+      "relation": "Already tested paid review; the post recommends it without new design",
+      "date": "2025-03"
+    },
+    {
+      "id": "P2",
+      "title": "Lariviere et al. (2015) The oligopoly of academic publishers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327",
+      "relation": "Prior structural critique of digital-era publishing the post's history retells",
+      "date": "2015-06"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "K1",
+      "ref": "K-0290",
+      "relation": "extends"
+    },
+    {
+      "id": "K2",
+      "ref": "K-0285",
+      "relation": "describes"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "A1",
+      "name": "Paid-reviewer pilots (Biology Open, Critical Care Medicine)",
+      "kind": "case",
+      "apt": true,
+      "note": "Direct tests of the proposal"
+    },
+    {
+      "id": "A2",
+      "name": "AI/ML conference deadline-driven peer review",
+      "kind": "institution",
+      "apt": true,
+      "note": "Fast fixed-deadline review as an alternative venue model"
+    },
+    {
+      "id": "A3",
+      "ref": "PR-0486",
+      "apt": true,
+      "note": "Mentioned as response to paywalls"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "ref": "OB-0636",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    },
+    {
+      "id": "O2",
+      "ref": "OB-0634",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Proposes funding fees from top-journal charges, i.e. passing cost to authors, without discussing it"
+    },
+    {
+      "id": "O3",
+      "ref": "OB-0635",
+      "resolved": false,
+      "raised_by_paper": false,
+      "how": "Not addressed"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "text": "If you give peanuts, you get monkeys.",
+      "where": "consequences section"
+    }
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "reason": "Paying reviewers and preprint-first publishing are established proposals; the post synthesises them with an author's cost anecdote.",
+      "refs": [
+        "P1",
+        "K1"
+      ]
+    },
+    "anchoring": {
+      "score": 3,
+      "reason": "Cites real paid-review pilots and conference review as working models.",
+      "refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "mechanism": {
+      "score": 2,
+      "reason": "Payment funded by higher top-journal fees is sketched; no amounts, safeguards or test.",
+      "refs": [
+        "K1",
+        "O2"
+      ]
+    },
+    "resilience": {
+      "score": 1,
+      "reason": "None of the standard objections to paid review (gaming, cost pass-through, supply gap) is raised.",
+      "refs": [
+        "O1",
+        "O2",
+        "O3"
+      ]
+    }
+  },
+  "style": {
+    "description": "Conversational, historical sweep, slogans and wordplay ('palace to be'), exclamations; personal cost anecdote."
+  },
+  "first_public": "2026-07-23",
+  "first_public_basis": "Substack post date"
+}
