@@ -1,0 +1,56 @@
+{
+  "source_id": "EI35", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-03-24", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "A comprehensive investigation found 31 credible incidents of voter impersonation out of about one billion ballots cast", "kind": "statistic",
+     "use": "Baseline showing in-person fraud is vanishingly rare",
+     "verdict": "fits", "note": "Levitt (Washington Post Wonkblog, Aug 2014): 31 credible incidents among over 1 billion ballots, 2000-2014; it covers impersonation only, not noncitizen voting",
+     "sources": [{"url": "https://electionlawblog.org/?p=64062", "title": "A comprehensive investigation of voter impersonation finds 31 credible incidents out of one billion ballots cast", "date": "2014-08-06", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Georgia's October 2024 citizenship audit of about 8.2 million registrants found 20 noncitizens registered, nine of whom had voted", "kind": "statistic",
+     "use": "Main recent evidence that noncitizen registration and voting are rare",
+     "verdict": "fits", "note": "Confirmed by contemporaneous reporting of the Secretary of State's audit",
+     "sources": [{"url": "https://krdo.com/news/2024/10/23/georgias-republican-secretary-of-state-finds-just-20-noncitizens-registered-to-vote-out-of-8-2-million/", "title": "Georgia's Republican secretary of state finds just 20 noncitizens registered to vote out of 8.2 million", "date": "2024-10-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Utah's review of over 2 million registrants found one noncitizen registration and no noncitizen votes", "kind": "statistic",
+     "use": "Second state audit supporting rarity",
+     "verdict": "fits", "note": "Review of 2,069,640 active registrations found one apparent noncitizen who never voted (four earlier removals still under review)",
+     "sources": [{"url": "https://www.democracydocket.com/news-alerts/utah-reviewed-its-voter-rolls-for-noncitizens/", "title": "Utah reviewed its voter rolls for noncitizens. It found one. Who never voted", "date": "2026-01-23", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The Center for American Progress estimates the SAVE Act could disenfranchise millions of eligible citizens who lack documentary proof of citizenship", "kind": "statistic",
+     "use": "Cost side of the cost-benefit comparison; author discounts it a hundredfold",
+     "verdict": "fits", "note": "CAP counts about 146 million citizens without passports and up to 69 million married women whose birth certificates do not match their name: people at risk, not proven exclusions; the author's heavy discount handles this",
+     "sources": [{"url": "https://www.americanprogress.org/article/the-save-act-would-disenfranchise-millions-of-citizens/", "title": "The SAVE Act Would Disenfranchise Millions of Citizens (CAP)", "date": "2025-01-31", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Heritage's voter fraud database lists fewer than 2,000 fraudulent votes in modern US history", "kind": "statistic",
+     "use": "Shows even fraud-focused sources record few cases",
+     "verdict": "unverifiable", "note": "Heritage database not opened in this check", "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Truth About Voter Fraud (Levitt, Brennan Center)", "url": "", "date": "2007", "relation": "Already documented that fraud rates are tiny and weighed them against the burden of ID rules; the post updates the argument for the SAVE America Act", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Citizens Without Proof (Brennan Center survey)", "url": "", "date": "2006-11", "relation": "Earlier estimate that millions of citizens lack ready documentary proof of citizenship", "found_by": "institution"},
+    {"id": "P3", "title": "The Myth of Voter Fraud (Minnite)", "url": "", "date": "2010", "relation": "Book-length case that voter fraud is rare and fraud claims drive restrictive rules", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0563", "relation": "critiques"},
+    {"id": "K2", "name": "Error-cost balance in voter eligibility rules", "description": "Judge an eligibility check by comparing the ineligible votes it plausibly prevents (detected cases scaled by a detection rate) with the eligible voters it blocks, and reject it if the second exceeds the first", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Georgia 2024 voter-roll citizenship audit", "kind": "case", "apt": true, "note": "Directly measures noncitizen registration"},
+    {"id": "A2", "name": "Utah 2025-26 voter-roll citizenship review", "kind": "case", "apt": true, "note": "Directly measures noncitizen registration"},
+    {"id": "A3", "name": "Ohio Secretary of State noncitizen referrals 2019-2023", "kind": "case", "apt": true, "note": "521 flagged, one charged per Ohio Capital Journal"},
+    {"id": "A4", "name": "Robbery clearance and reporting rates as a proxy for fraud detection", "kind": "analogy", "apt": false, "note": "Strained: robbery has reporting victims, fraud does not, so detection rates may differ greatly; the author still uses it only as a rough bound"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Even a handful of fraudulent votes is too many", "resolved": true, "raised_by_paper": true, "how": "Shows the Act's exclusions would exceed fraud prevented even at very low detection rates"},
+    {"id": "O2", "text": "CAP's disenfranchisement estimate is exaggerated", "resolved": true, "raised_by_paper": true, "how": "Discounts it a hundredfold and shows the conclusion still holds"},
+    {"id": "O3", "ref": "OB-0862", "resolved": true, "raised_by_paper": true, "how": "Bounds undetected fraud using close-race margins and a detection-rate extrapolation"},
+    {"id": "O4", "text": "Proof-of-citizenship rules aim to raise public confidence in elections, which detected-case counts do not capture", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the poll showing 80% support is noted but not engaged"}
+  ],
+  "quotes": [{"id": "Q1", "text": "31 in a billion feels like a reasonable fraud level to me.", "where": "Evidence section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The fraud-is-rare versus eligible-voters-blocked comparison is long established (Levitt 2007, Brennan 2006, Minnite 2010); the close-race bounding exercise is a modest new twist.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Several apt state audits anchor the fraud side; the robbery analogy is strained.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A critique with a clear cost-benefit test but almost no alternative beyond a one-line suggestion to check rolls against existing databases.", "refs": ["K2"]},
+    "resilience": {"score": 3, "reason": "Anticipates and answers the main pro-Act rejoinders with sensitivity checks, but ignores the confidence rationale and rests on rough extrapolations.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conversational, sardonic blog voice; capitals for emphasis, rhetorical asides, back-of-envelope arithmetic shown."}
+}

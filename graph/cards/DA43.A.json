@@ -1,0 +1,57 @@
+{
+  "source_id": "DA43", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-12-04", "first_public_basis": "Techdirt post date (URL and page)",
+  "claims": [
+    {"id": "C1", "text": "Anyone can buy location data from the broker Near (about 1.6 billion people, 70 million locations, 44 countries); Rolling Stone reporters used it to profile likely homes and workplaces of Mar-a-Lago visitors", "kind": "empirical",
+     "use": "Central example showing the risk is real and easy to exploit", "verdict": "fits",
+     "note": "Rolling Stone excerpts (via beSpacific, Political Wire) confirm Near, the scale figures and the purchased year-long visitor report with likely homes and workplaces; Rolling Stone itself refused fetch",
+     "sources": [{"url": "https://www.bespacific.com/?p=102082", "title": "Tracking people in-and-out of Mar-a-Lago was easy thanks to commercial software (beSpacific excerpt of Rolling Stone)", "date": "2023-12-04", "stance": "supports", "read": true},
+                 {"url": "https://politicalwire.com/2023/11/27/we-spied-on-trumps-southern-white-house/", "title": "Political Wire: We spied on Trump's Southern White House", "date": "2023-11-27", "stance": "supports", "read": true},
+                 {"url": "https://www.rollingstone.com/culture/culture-features/data-brokers-trump-tech-spying-privacy-threat-1234897098/", "title": "We Spied on Trump's 'Southern White House' From Our Couches (Rolling Stone)", "date": "2023-11", "stance": "supports", "read": false}]},
+    {"id": "C2", "text": "'Anonymized' location data is easy to re-identify once a person's movement patterns are known", "kind": "empirical",
+     "use": "Rebuts the industry's main defence that data is anonymized", "verdict": "fits",
+     "note": "de Montjoye et al. (2013): four spatio-temporal points uniquely identify 95% of 1.5 million phone users; the article gives no study but the claim matches the literature",
+     "sources": [{"url": "https://news.mit.edu/2013/how-hard-it-de-anonymize-cellphone-data", "title": "How hard is it to 'de-anonymize' cellphone data? (MIT News on Unique in the Crowd)", "date": "2013-03-27", "stance": "supports", "read": true},
+                 {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247", "title": "Unique in the Crowd: The privacy bounds of human mobility (Scientific Reports)", "date": "2013-03", "stance": "supports", "read": false}]},
+    {"id": "C3", "text": "US government agencies buy commercially available personal data from brokers rather than obtaining warrants, giving government a stake in leaving brokers unregulated", "kind": "causal",
+     "use": "One of two causes the article gives for inaction", "verdict": "fits",
+     "note": "ODNI's declassified report (released June 2023) confirms agencies buy such data, treat it as publicly available and do not seek warrants; that this motivates inaction is inference, but the purchasing practice is documented",
+     "sources": [{"url": "https://www.eff.org/deeplinks/2023/07/even-government-thinks-it-should-stop-buying-corporate-surveillance-data", "title": "Even the government thinks it should stop buying corporate surveillance data (EFF on ODNI report)", "date": "2023-07-14", "stance": "supports", "read": true},
+                 {"url": "https://www.dni.gov/index.php/newsroom/press-releases/press-releases-2023/3701-dni-haines-statement-on-declassified-report-on-commercially-available-information", "title": "DNI Haines statement on declassified report on commercially available information", "date": "2023-06", "stance": "supports", "read": false}]},
+    {"id": "C4", "text": "The data broker industry's profits and lobbying are what block federal privacy reform", "kind": "causal",
+     "use": "The other cause given for inaction", "verdict": "overstated",
+     "note": "The Markup found 25 broker firms spent about $29M on federal lobbying in 2020, but disclosures do not show the direction of lobbying, and other blockers (preemption fights, private right of action disputes) go unmentioned",
+     "sources": [{"url": "https://themarkup.org/privacy/2021/04/01/the-little-known-data-broker-industry-is-spending-big-bucks-lobbying-congress", "title": "The little-known data broker industry is spending big bucks lobbying Congress (The Markup)", "date": "2021-04-01", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Data Brokers: A Call for Transparency and Accountability (FTC)", "url": "https://www.ftc.gov/system/files/documents/reports/data-brokers-call-transparency-accountability-report-federal-trade-commission-may-2014/140527databrokerreport.pdf", "date": "2014-05-27", "relation": "Documented the broker industry's scale and opacity and asked Congress to legislate; the post repeats the call without the FTC's specific remedies", "found_by": "institution"},
+    {"id": "P2", "title": "Data Brokers and Sensitive Data on U.S. Individuals (Sherman, Duke Sanford Cyber Policy Program)", "url": "https://techpolicy.sanford.duke.edu/wp-content/uploads/sites/4/2021/08/Data-Brokers-and-Sensitive-Data-on-US-Individuals-Sherman-2021.pdf", "date": "2021-08", "relation": "Framed broker data as a civil rights and national security risk and set out policy options; the post's national security point restates it", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Unique in the Crowd: The privacy bounds of human mobility (de Montjoye et al.)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247", "date": "2013-03", "relation": "Established the re-identification point the post relies on", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0636", "relation": "describes"},
+    {"id": "K2", "ref": "K-0397", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Rolling Stone purchase of Near location data on Mar-a-Lago visitors (2023)", "kind": "case", "apt": true, "note": "Concrete demonstration that broker data exposes sensitive sites and people"},
+    {"id": "A2", "ref": "PR-0323", "apt": true, "note": "Used as the backdrop: no comprehensive federal privacy law despite repeated scandals"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1619", "resolved": false, "raised_by_paper": false, "how": "Not addressed; Sorrell v. IMS Health limits restrictions on data sales"},
+    {"id": "O2", "ref": "OB-1620", "resolved": false, "raised_by_paper": false, "how": "Not addressed: legitimate fraud, verification and background-check uses"},
+    {"id": "O3", "ref": "OB-1349", "resolved": false, "raised_by_paper": false, "how": "Not addressed: apps and platforms that feed brokers are left out of the frame"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a scandal so massive that ignoring the problem is simply no longer politically tenable", "where": "conclusion"},
+    {"id": "Q2", "text": "the government doesn't really want anything to change", "where": "causes of inaction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the FTC's 2014 call for broker legislation and the 2021 Duke framing of brokers as a national security risk, adding a fresh example but no new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Anchored on one vivid case and the general failure of federal privacy law; no working regulatory precedents (state registries, FTC location orders, GDPR) are offered as models.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "Proposes no remedy; it predicts that only a major scandal will force action.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "No objections are raised or answered, including First Amendment limits and legitimate uses of broker data.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, punchy advocacy blog post; informal profanity in title, long sentences with asides, links to news rather than studies; human-typical."}
+}

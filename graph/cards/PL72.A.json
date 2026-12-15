@@ -1,0 +1,54 @@
+{
+  "source_id": "PL72", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-09-05", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Google's removal of features such as the Flights unit and clickable Maps from EU search results is a result of the DMA rather than Google's own design choice", "kind": "causal",
+     "use": "Central claim: the DMA makes Google a worse product",
+     "verdict": "overstated", "note": "Google's own compliance post presents removals as trade-offs of its chosen compliance design; it does not say the DMA requires removing the Flights unit",
+     "sources": [{"url": "https://blog.google/around-the-globe/google-europe/complying-with-the-digital-markets-act/", "title": "Google: Complying with the Digital Markets Act", "date": "2024-03-05", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Mirai's analysis of 3,450 hotels found Google Hotel Ads clicks in DMA-affected EU markets fell about 30% relative to non-DMA markets", "kind": "statistic",
+     "use": "Evidence that the change shifted traffic away from direct suppliers to aggregators",
+     "verdict": "fits", "note": "PhocusWire reports Mirai's 3,450-hotel sample and a 30% click drop versus non-DMA markets",
+     "sources": [{"url": "https://www.phocuswire.com/mirai-google-hotel-ad-changes-eu-affecting-clicks-bookings", "title": "PhocusWire: Mirai on Google hotel ad changes in the EU", "date": "2024-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "DMA choice screens did not dent market leaders: Chrome and Safari held about 90% of EU mobile browser share before and after, and Firefox's share fell", "kind": "statistic",
+     "use": "Shows the DMA's pro-competitive obligations are ineffective",
+     "verdict": "overstated", "note": "Aggregate shares barely moved early on, but smaller browsers reported large user gains and Mozilla estimated under 20% of iOS users had yet seen the screen",
+     "sources": [{"url": "https://techcrunch.com/2024/04/10/eu-dma-browser-choice-screen-early-impact/?guccounter=1", "title": "TechCrunch: Early impact of the DMA browser choice screen", "date": "2024-04-10", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "The US FTC examined the same Google search self-preferencing conduct and declined to find it anticompetitive", "kind": "precedent",
+     "use": "Shows the EC's Google Shopping theory was contestable",
+     "verdict": "fits", "note": "FTC closed the search-bias inquiry in January 2013, finding the practices not demonstrably anticompetitive",
+     "sources": [{"url": "https://www.ftc.gov/sites/default/files/documents/public_statements/statement-commission-regarding-googles-search-practices/130103brillgooglesearchstmt.pdf", "title": "FTC Statement regarding Google's search practices", "date": "2013-01-03", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-1130", "use": "Apple's DMA terms are no better for developers"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Thompson, The E.U. Goes Too Far (Stratechery)", "url": "https://stratechery.com/2024/the-e-u-goes-too-far/", "date": "2024-06", "relation": "Already argued the EC's DMA enforcement degrades products and may lead firms to withhold features from the EU; cited by the post", "found_by": "snowball"},
+    {"id": "P2", "title": "FTC statement closing the Google search investigation", "url": "https://www.ftc.gov/sites/default/files/documents/public_statements/statement-commission-regarding-googles-search-practices/130103brillgooglesearchstmt.pdf", "date": "2013-01-03", "relation": "Already treated Google's vertical search integration as a product improvement rather than an antitrust harm", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Bork, The Antitrust Paradox", "url": "https://en.wikipedia.org/wiki/The_Antitrust_Paradox", "date": "1978", "relation": "Consumer-welfare standard and 'protect competition, not competitors', the post's evaluative frame", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0520", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0487", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0929", "apt": true, "note": "The post's 'original sin' of EU tech enforcement"},
+    {"id": "A2", "ref": "PR-1092", "apt": true, "note": "US reached the opposite conclusion on the same conduct"},
+    {"id": "A3", "ref": "PR-1295", "apt": true, "note": "Choice screens as an ineffective obligation"},
+    {"id": "A4", "ref": "PR-0822", "apt": true, "note": "Apple's alternative distribution terms"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Choice screens leave challengers such as Ecosia worse off, so the DMA must go further", "resolved": true, "raised_by_paper": true, "how": "Equal opportunity is not equal results; users choose the better product"},
+    {"id": "O2", "text": "Apple's sideloading restrictions are justified by security", "resolved": false, "raised_by_paper": true, "how": "Acknowledges a real trade-off without resolving it"},
+    {"id": "O3", "text": "The DMA does not require removing features; Google chose a compliance design that removed them, and could have given rivals equal treatment instead", "resolved": false, "raised_by_paper": false, "how": "Not engaged; the post attributes removals to the law"},
+    {"id": "O4", "text": "The DMA aims at contestability and fairness for business users, so short-run consumer-welfare losses are the wrong yardstick", "resolved": false, "raised_by_paper": false, "how": "Not engaged beyond asserting the consumer-welfare standard"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the consumer-welfare critique of the DMA (Bork's frame, the FTC's 2013 view) and Stratechery's argument that EU enforcement degrades products.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt precedents: Google Shopping, the FTC's opposite finding, earlier choice screens and Apple's DMA terms.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "No reform mechanism; implied recommendations (narrow Article 6(5), judge by consumer welfare) are not developed.", "refs": ["K1", "C1"]},
+    "resilience": {"score": 2, "reason": "Misses the strongest counters: Google's own compliance choice drove the removals, and the DMA's goals are contestability, not consumer welfare.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Investor newsletter with disclosure of an Alphabet holding; long, sectioned walkthrough of each DMA obligation, screenshot-driven, pointed language ('original sin', 'noxious')."}
+}

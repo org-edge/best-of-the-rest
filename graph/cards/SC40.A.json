@@ -1,0 +1,47 @@
+{
+  "source_id": "SC40", "scorer": "A", "read_depth": "full", "first_public": "2020-01-24", "first_public_basis": "Niskanen Center commentary post date",
+  "claims": [
+    {"id": "C1", "text": "Alberta has stayed rat-free for about 70 years through a 1950s control zone, inspections and poisoning, a model of state capacity", "kind": "empirical",
+     "use": "Lead illustration that capacity (competence, credibility, will) delivers results", "verdict": "fits",
+     "note": "Alberta government confirms program from 1950, a 600 km control zone, and no breeding populations for 70+ years; the cited $377k annual cost was not confirmed",
+     "sources": [{"url": "https://www.alberta.ca/history-of-rat-control-in-alberta", "title": "Government of Alberta: History of rat control in Alberta", "date": "2019", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Canada cut federal spending by about 20% between 1992 and 1997, helped by relatively high trust in government", "kind": "statistic",
+     "use": "Evidence that trusted, capable states can retrench, supporting the case against 'starve the beast'", "verdict": "overstated",
+     "note": "Program spending fell about 10% in absolute terms and from 17.5% to about 13% of GDP; ~20% applies to departmental cuts; the trust link is Cowen's conjecture",
+     "sources": [{"url": "https://www.kansascityfed.org/documents/1439/1996-The%20Canadian%20Experience%20in%20Reducing%20Budget%20Deficits%20and%20Debt.pdf", "title": "Paul Martin, The Canadian Experience in Reducing Budget Deficits and Debt (KC Fed)", "date": "1995-09", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-1309", "use": "Administrative burden (Moynihan and Herd) falls hardest on the poor, so clunky government is not a libertarian win"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Cowen, What libertarianism has become and will become: State Capacity Libertarianism (Marginal Revolution)", "url": "", "date": "2020-01-01", "relation": "Coins the label and the trend; Hammond supplies three causes and rejects the label", "found_by": "terms"},
+    {"id": "P2", "title": "Teles, Kludgeocracy in America (National Affairs)", "url": "", "date": "2013", "relation": "Accumulated policy complexity and veto points as the problem; used directly in motivation 2 and 3", "found_by": "snowball"},
+    {"id": "P3", "title": "Fukuyama, State-Building: Governance and World Order in the 21st Century", "url": "", "date": "2004", "relation": "Separates scope of state from strength of state, the 'better vs more government' axis Hammond uses", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Henderson, State Capacity versus Libertarianism (EconLog)", "url": "https://www.econlib.org/state-capacity-versus-libertarianism/", "date": "2020-01-09", "relation": "Contemporaneous libertarian rejection of Cowen's frame", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "State capacity libertarianism", "description": "A pro-market position that treats a strong, competent, credible state as a complement to free markets (fast infrastructure, digital services, effective agencies) rather than a threat to liberty", "relation": "extends"},
+    {"id": "K2", "ref": "K-0391", "relation": "describes"},
+    {"id": "K3", "ref": "K-0427", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Alberta rat control program (1950-)", "kind": "case", "apt": true, "note": "Sustained public programme delivering a hard outcome"},
+    {"id": "A2", "ref": "PR-0945", "apt": true, "note": "Canada's 1990s spending retrenchment as capacity used to shrink the state"},
+    {"id": "A3", "ref": "PR-0118", "apt": true, "note": "Estonia's digital state as a model that improves service and trims the public workforce"},
+    {"id": "A4", "name": "Australia's post-Port Arthur gun buyback (1996)", "kind": "case", "apt": true, "note": "Rapid, faithfully implemented national policy"},
+    {"id": "A5", "name": "Taiwan land reform versus Thai land reform scandal", "kind": "case", "apt": true, "note": "Contrast of capable vs weak implementation of the same policy"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Devolving power to localities is a better check on capture than building central capacity", "resolved": true, "raised_by_paper": true, "how": "Local interest groups capture too (San Francisco housing vetoes), so the axis is better vs worse government"},
+    {"id": "O2", "ref": "OB-0017", "resolved": false, "raised_by_paper": true, "how": "Names surveillance risk and calls for privacy-by-design, but gives no institutional safeguard"},
+    {"id": "O3", "ref": "OB-0057", "resolved": false, "raised_by_paper": false, "how": "Government failure and public-choice objections to expanding capacity are not answered beyond calls for independent agencies"}
+  ],
+  "quotes": [{"id": "Q1", "text": "better or worse government", "where": "motivation 3"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Synthesises Cowen's label with established strength-vs-scope and kludgeocracy work (P1-P3) into three causal motivations; a new framing, not a new concept.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents across countries illustrate capacity in action.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 2, "reason": "Mostly diagnosis; reform levers (independent agencies, pay, watchdogs, digital services) are listed without a design or test path.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the devolution objection but leaves surveillance and government-failure objections open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Long think-tank essay, dense with names and links, wry asides (the zinc lobby and the penny), mixed sentence length, human-typical."}
+}

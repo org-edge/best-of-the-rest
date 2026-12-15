@@ -1,0 +1,179 @@
+{
+ "source_id": "DA52",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-04-02",
+ "first_public_basis": "EDRi post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Under the one-stop-shop, cross-border complaints go to the lead authority in the company's home state (e.g. Ireland, Luxembourg), causing years-long enforcement delays",
+   "kind": "empirical",
+   "use": "The diagnosis the proposed reform is meant to fix",
+   "verdict": "fits",
+   "note": "BEUC documents 16-month waits to open procedures and 2018 complaints still pending in late 2024; ICCL found 98% of major Irish cases unresolved",
+   "sources": [
+    {
+     "url": "https://www.beuc.eu/sites/default/files/publications/BEUC-X-2024-092_cross-border_GDPR_enforcement.pdf",
+     "title": "BEUC recommendations on GDPR cross-border enforcement regulation",
+     "date": "2024-11-20",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://iccl.ie/?p=9253",
+     "title": "ICCL 2021 GDPR report",
+     "date": "2021-09-13",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Adopting the GDPR Procedural Regulation would close the enforcement gaps by speeding up cross-border investigations and removing barriers to redress",
+   "kind": "causal",
+   "use": "The post's central remedy",
+   "verdict": "overstated",
+   "note": "As of April 2025 the texts in trilogue added deadlines but also early-resolution and admissibility hurdles that consumer groups warned could weaken enforcement",
+   "sources": [
+    {
+     "url": "https://www.beuc.eu/sites/default/files/publications/BEUC-X-2024-092_cross-border_GDPR_enforcement.pdf",
+     "title": "BEUC recommendations on GDPR cross-border enforcement regulation",
+     "date": "2024-11-20",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Personal and biometric data of migrants and activists retained beyond need ends up exposed and weaponised online, while deletion requests and complaints stall",
+   "kind": "empirical",
+   "use": "The composite case ('Lina') that carries the harm argument",
+   "verdict": "unverifiable",
+   "note": "Presented as a fictional composite 'based on real experiences'; no cases or sources given"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "EDRi position paper on the GDPR Procedural Regulation",
+   "url": "https://edri.org/wp-content/uploads/2024/05/EDRi_GDPR-Procedural-position-paper.pdf",
+   "date": "2024-05",
+   "relation": "Same organisation's detailed policy case; the post is a popular restatement",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "BEUC recommendations for the trilogue on GDPR cross-border enforcement",
+   "url": "https://www.beuc.eu/sites/default/files/publications/BEUC-X-2024-092_cross-border_GDPR_enforcement.pdf",
+   "date": "2024-11-20",
+   "relation": "Fuller diagnosis of one-stop-shop delays with concrete deadlines and safeguards",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "ICCL 2021 report on DPA enforcement capacity",
+   "url": "https://iccl.ie/?p=9253",
+   "date": "2021-09-13",
+   "relation": "Earlier evidence of the cross-border bottleneck",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0488",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0163",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0312",
+   "apt": true,
+   "note": "One-stop-shop as the source of delay"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Procedural rules are too technical to matter for digital rights",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues procedure determines whether rights are enforceable at all"
+  },
+  {
+   "id": "O2",
+   "text": "Platforms only amplify user discussions and have no duty to act on harmful content built on retained data",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Reported but not rebutted"
+  },
+  {
+   "id": "O3",
+   "text": "The Procedural Regulation as negotiated may add early-resolution and admissibility hurdles that weaken enforcement",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: the post treats adoption as sufficient without engaging the trilogue texts"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Big Tech have mastered the art of delay and deflection",
+   "where": "Body"
+  },
+  {
+   "id": "Q2",
+   "text": "The time to fix GDPR enforcement is now",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates EDRi's own 2024 position and BEUC's diagnosis of one-stop-shop delay in story form; no new mechanism.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "One apt institutional precedent (one-stop-shop); no cases, case law or other jurisdictions; the main illustration is fictional.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Names a vehicle (the Procedural Regulation) and goals (faster investigations, stronger DPA powers) but no design detail on deadlines or redress.",
+   "refs": [
+    "Q2",
+    "C2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers only the 'too technical' objection; misses the risk that the negotiated text could weaken enforcement.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Narrative advocacy: a composite victim story, short punchy paragraphs and a call to act now."
+ }
+}

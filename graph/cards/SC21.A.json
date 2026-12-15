@@ -1,0 +1,44 @@
+{
+ "source_id": "SC21", "scorer": "A", "read_depth": "full",
+ "first_public": "2025-01-17", "first_public_basis": "Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Getting Paperwork Reduction Act approval for each new information collection takes about nine months on average", "kind": "statistic",
+   "use": "Main example of procedural bloat that blocks iterative testing of services",
+   "verdict": "overstated", "note": "ACUS (Shapiro 2018) says standard clearance can run six to nine months and gives no average; nine months is the upper end, and generic and fast-track clearances take days",
+   "sources": [{"url": "https://www.acus.gov:443/sites/default/files/documents/paperwork-reduction-act-efficiencies-final-report.pdf", "title": "ACUS: Paperwork Reduction Act Efficiencies (Shapiro)", "date": "2018-05-14", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "An EPA employee reportedly kept his job for months after admitting to watching pornography for hours a day at work", "kind": "empirical",
+   "use": "The illustration for the proposal to make firing poor performers easier",
+   "verdict": "fits", "note": "He admitted 2-6 hours a day (May 2014) and four months later had not been fired, sitting on paid administrative leave",
+   "sources": [{"url": "https://m.washingtontimes.com/news/2014/may/7/epa-official-spent-six-hours-day-watching-pornogra/", "title": "Washington Times: EPA official spent six hours a day watching pornography", "date": "2014-05-07", "stance": "supports", "read": true},
+               {"url": "https://www.govexec.com/oversight/2014/09/sorry-feds-lawmaker-says-no-more-porn-watching-work/95144/?oref=ge-next-story", "title": "Government Executive: Sorry Feds, lawmaker says no more porn watching at work", "date": "2014-09-25", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-1113", "use": "The report's case that PRA clearance stops user research and iteration; reused check"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "The How We Need Now: A Capacity Agenda for 2025 (Pahlka and Greenway, Niskanen Center)", "url": "", "date": "2024-12", "relation": "The post is a summary and endorsement of this report; the proposals are the report's, with a short political framing added", "found_by": "terms"},
+  {"id": "P2", "title": "State Capacity: What Is It, How We Lost It, And How to Get It Back", "url": "", "date": "2021", "relation": "Earlier diagnosis of procedural bloat and lost capacity behind the same agenda", "source_ref": "SC07", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0446", "relation": "describes"},
+  {"id": "K2", "ref": "K-0426", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0901", "apt": true, "note": "Cited via the appended AI summary of the report as a model for merit reform"},
+  {"id": "A2", "ref": "PR-0602", "apt": true, "note": "In-house digital capacity cited via the report summary"},
+  {"id": "A3", "ref": "PR-0017", "apt": true, "note": "Shared platforms (GOV.UK Pay and Notify) cited via the report summary"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0958", "resolved": false, "raised_by_paper": true, "how": "Raises doubt that the administration wants effective government rather than cuts, but leaves it open"},
+  {"id": "O2", "text": "Making firing easier and cutting procedural protections can be used for politicised purges of the civil service rather than performance management", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the strongest objection missed given the incoming administration"},
+  {"id": "O3", "ref": "OB-0957", "resolved": false, "raised_by_paper": false, "how": "Not discussed"}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 1, "reason": "A newsletter summary of P1; every proposal is the report's, and the only addition is a brief note on its fit with the incoming administration.", "refs": ["P1", "K1"]},
+  "anchoring": {"score": 3, "reason": "Reasonable precedents appear, but only through an unchecked AI-generated summary of the report rather than the author's own argument.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Lists the report's goals (easier firing, fewer procedures, AI to find outdated rules, one-in-one-out mandates) without how any would be done.", "refs": ["K1", "C1"]},
+  "resilience": {"score": 2, "reason": "Names the risk that the administration wants cuts, not capacity, but resolves nothing and misses the politicisation risk of easier firing.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Chatty newsletter roundup: first-person asides, a main item followed by link notes on unrelated topics, and an appended NotebookLM summary the author says he has not checked."}
+}

@@ -1,0 +1,50 @@
+{
+  "source_id": "SC83", "scorer": "A", "read_depth": "full", "first_public": "2023-08", "first_public_basis": "FAI republication dated 2023-08-28 of the Second Best Substack essay; original month assumed the same",
+  "claims": [
+    {"id": "C1", "text": "Railroads and the telegraph, by cutting monitoring costs, drove the growth and delegation of the 19th-century US federal bureaucracy (Mastrorocco and Teso)", "kind": "causal", "use": "Key historical mechanism: information technology changes monitoring costs and so the size and form of the state, as AI will",
+     "verdict": "fits", "note": "NBER w31591 finds lower transport and communication costs to Washington went with more federal presence, delegation and lower turnover, read as monitoring-cost effects",
+     "sources": [{"url": "https://www.nber.org/papers/w31591", "title": "Mastrorocco and Teso, State Capacity as an Organizational Problem (NBER w31591)", "date": "2023", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The internet destabilised political systems, contributing to upheavals such as the Arab Spring", "kind": "causal", "use": "Recent precedent that information technology outpaces and destabilises governing institutions",
+     "verdict": "overstated", "note": "Studies of the Arab Spring found new media mostly amplified events to outside audiences and causal claims exceeded the evidence, though it played some role",
+     "sources": [{"url": "https://www.usip.org/sites/default/files/PW80.pdf", "title": "Aday, Farrell, Lynch, Sides and Freelon, New Media and Conflict After the Arab Spring (USIP Peaceworks 80)", "date": "2012-07", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "China's 2023 draft generative AI rules prohibit generated content that subverts state power", "kind": "empirical", "use": "Shows an authoritarian state already moving to bend AI to state control, the Leviathan pole",
+     "verdict": "fits", "note": "CAC draft of 11 April 2023, Article 4(1), requires socialist core values and bars subversion of state power",
+     "sources": [{"url": "https://digichina.stanford.edu/work/translation-measures-for-the-management-of-generative-artificial-intelligence-services-draft-for-comment-april-2023", "title": "DigiChina translation: Measures for the Management of Generative AI Services (Draft for Comment)", "date": "2023-04-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Acemoglu and Robinson, The Narrow Corridor", "url": "", "date": "2019", "relation": "Balanced state-society co-evolution; the essay applies the corridor to AI's shock", "found_by": "snowball"},
+    {"id": "P2", "title": "Harari, Why Technology Favors Tyranny (The Atlantic)", "url": "", "date": "2018-10", "relation": "Argued AI shifts the information-processing advantage from distributed (democratic) to centralised (authoritarian) systems, the same technological-equilibrium claim", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Davidson and Rees-Mogg, The Sovereign Individual", "url": "", "date": "1997", "relation": "Information technology changes the 'megapolitics' of violence and erodes the nation state; the essay's 'anarchy unbound' pole", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Bostrom, The Vulnerable World Hypothesis", "url": "", "date": "2019", "relation": "Advanced technology may require ubiquitous surveillance and global governance, the Leviathan pole", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Hammond, Three Motivations for State Capacity Libertarianism", "url": "https://www.niskanencenter.org/three-motivations-for-state-capacity-libertarianism/", "date": "2020", "relation": "Author's earlier case for a strong, competent state as complement to markets", "source_ref": "SC40", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0646", "relation": "extends"},
+    {"id": "K2", "name": "Technological equilibrium of liberal democracy (AI and Leviathan)", "description": "Liberal democracy rests on a contingent balance set by the costs of monitoring, information and coordination; AI shifts those costs and so pushes towards either institutional collapse (anarchy) or an AI-enabled Leviathan, unless the state co-evolves by adopting AI and shedding obsolete functions", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1734", "apt": true, "note": "Information technology lowering monitoring costs reshaped the US state"},
+    {"id": "A2", "ref": "PR-0714", "apt": true, "note": "War and competition consolidating European states up to Westphalia"},
+    {"id": "A3", "name": "Printing revolution, Reformation and religious wars", "kind": "case", "apt": true, "note": "An information technology that outran institutions and destabilised order"},
+    {"id": "A4", "name": "Arab Spring and the internet", "kind": "case", "apt": true, "note": "Recent destabilisation example, though the causal role is contested (C2)"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Anarchist or network-state alternatives could replace the state once AI lowers coordination costs", "resolved": true, "raised_by_paper": true, "how": "Argues without consolidated states such orders fall to conquest, citing state-formation history"},
+    {"id": "O2", "text": "States may respond to AI with totalitarian control", "resolved": false, "raised_by_paper": true, "how": "Warned against, with no safeguard given in this part"},
+    {"id": "O3", "text": "It is unclear whether AI will expand or shrink the bureaucracy", "resolved": false, "raised_by_paper": true, "how": "Left open"},
+    {"id": "O4", "ref": "OB-1062", "resolved": false, "raised_by_paper": false, "how": "Not addressed: an AI-empowered administrative state can be captured by a future executive"},
+    {"id": "O5", "text": "Technology's political effects are shaped by institutions and policy choices, so AI need not upset the equilibrium in either direction (directed technological change)", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the essay leans on technology-driven history"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Democracy is itself a hazy concept, a bit like clinical depression.", "where": "opening section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The technology-shifts-the-political-equilibrium thesis has close forerunners in Harari, The Sovereign Individual and Bostrom; the essay's synthesis through transaction-cost and monitoring-cost economics and the narrow corridor is a fresh framing.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Several apt historical precedents (railroad and telegraph bureaucracy, printing and Westphalia, state formation through war), with one contested recent case.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 2, "reason": "Explains the causal mechanism of disruption well, but the response (embrace AI in government, painful reform, an ordered-liberty contract) is a set of goals deferred to Part III.", "refs": ["K2", "O3"]},
+    "resilience": {"score": 2, "reason": "Rebuts the anarchist alternative, but leaves totalitarian drift, capture of an AI-empowered state and the case against technological determinism open.", "refs": ["O1", "O2", "O4", "O5"]}
+  },
+  "style": {"description": "Long-form essay: wide-ranging historical and theoretical references, aphoristic analogies, section headings; confident tone, human-typical."}
+}

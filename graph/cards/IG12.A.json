@@ -1,0 +1,242 @@
+{
+ "source_id": "IG12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-04-18",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "DMA fines can reach 10% of global turnover (20% for repeat offences), about $38bn for Apple",
+   "kind": "statistic",
+   "use": "Shows the stakes pushing Apple to act as regulator",
+   "verdict": "fits",
+   "note": "Commission Q&A confirms 10%/20% caps; 10% of Apple's ~$383bn FY2023 revenue is ~$38bn",
+   "sources": [
+    {
+     "url": "https://digital-markets-act.ec.europa.eu/citizens-and-whistleblower-portal/eu-citizens-qa_en",
+     "title": "DMA EU citizens Q&A (European Commission)",
+     "date": "2023",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The DMA's third-party app store rule leaves Apple policing those stores, in effect as their regulator",
+   "kind": "causal",
+   "use": "Main example of governments deputising platforms",
+   "verdict": "fits",
+   "note": "Apple's EU terms require marketplace authorisation and notarisation of all apps",
+   "sources": [
+    {
+     "url": "https://www.apple.com/newsroom/2024/01/apple-announces-changes-to-ios-safari-and-the-app-store-in-the-european-union/",
+     "title": "Apple announces changes to iOS, Safari and the App Store in the EU",
+     "date": "2024-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "India's TikTok ban was easy to enforce because the government only had to tell Apple and Google to comply",
+   "kind": "empirical",
+   "use": "Evidence that states govern the internet through platform gatekeepers",
+   "verdict": "overstated",
+   "note": "TechCrunch reports ByteDance itself pulled the app and India ordered ISPs to block it; app stores were one channel among several",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2020/06/30/tiktok-goes-down-in-india-its-biggest-overseas-market",
+     "title": "TikTok goes down in India (TechCrunch)",
+     "date": "2020-06",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Who Controls the Internet? Illusions of a Borderless World (Goldsmith and Wu)",
+   "url": "",
+   "date": "2006",
+   "relation": "States govern the internet chiefly by coercing intermediaries; IG12 restates this with app stores and the DMA",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Old-School/New-School Speech Regulation (Balkin, Harvard Law Review)",
+   "url": "https://harvardlawreview.org/2014/06/old-schoolnew-school-speech-regulation/",
+   "date": "2014-06",
+   "relation": "Collateral censorship and public-private co-optation of infrastructure owners; IG12's deputisation thesis",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "The Future of the Internet and How to Stop It (Zittrain)",
+   "url": "",
+   "date": "2008",
+   "relation": "Curated, tethered app platforms as regulable chokepoints traded against generativity",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "The New Governors (Klonick)",
+   "url": "",
+   "date": "2018",
+   "relation": "Platforms as private governors of speech",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Platform gatekeepers as deputised regulators",
+   "description": "States avoid building their own capacity to govern online conduct and instead require dominant platforms (app stores, social networks) to enforce rules for them",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0421",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0391",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0407",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "EU DMA alternative app store regime (2024)",
+   "kind": "institution",
+   "apt": true,
+   "note": ""
+  },
+  {
+   "id": "A2",
+   "name": "India's 2020 ban on TikTok and 58 other apps",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt in kind, though enforcement ran through ISPs and the firm too"
+  },
+  {
+   "id": "A3",
+   "name": "US state social-media age-verification laws (e.g. Florida 2024)",
+   "kind": "institution",
+   "apt": true,
+   "note": ""
+  },
+  {
+   "id": "A4",
+   "name": "Apple App Store curation model (2008-)",
+   "kind": "institution",
+   "apt": true,
+   "note": ""
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "App Store curation is a justified trade-off against malware and abuse",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts the trade-off; the critique targets state reliance on it"
+  },
+  {
+   "id": "O2",
+   "text": "The First Amendment limits direct US government policing of online conduct",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes it is evolving"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Floats identity DPI without addressing surveillance risk"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O5",
+   "text": "Governments cannot build technical capacity fast enough to match the firms they would replace",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Raised by a reader comment, not the post"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The actual solution is to improve state capacity.",
+   "where": "Conclusion"
+  },
+  {
+   "id": "Q2",
+   "text": "we seem to be sleepwalking into this public-private regulatory dynamic",
+   "where": "Body"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The deputisation thesis is set out in Goldsmith and Wu (P1) and Balkin (P2); the post applies it to the DMA and age verification.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable, current precedents, one of which (India) is overstated.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Calls for state capacity and floats identity DPI without saying what to build or how.",
+   "refs": [
+    "Q1",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Accepts the curation trade-off but leaves surveillance, constitutional and capacity objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conversational first-person newsletter: short sections, asides, some punchy lines."
+ }
+}

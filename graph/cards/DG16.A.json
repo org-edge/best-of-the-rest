@@ -1,0 +1,54 @@
+{
+  "source_id": "DG16", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-09", "first_public_basis": "Version dated September 2020 on the guide (18F / GSA TTS)",
+  "claims": [
+    {"id": "C1", "text": "Only 13% of large government software projects (over $6M) succeed, against 57% of projects under $1M (Standish CHAOS)", "kind": "statistic",
+     "use": "Headline evidence that big monolithic projects fail and small modular ones de-risk",
+     "verdict": "overstated", "note": "Direction (smaller projects succeed more) is widely reported, but Standish data are proprietary and its success definitions were shown to be biased and unreplicable on real project data",
+     "sources": [{"url": "https://www.infoq.com/articles/standish-chaos-2015", "title": "InfoQ: Standish Group 2015 Chaos Report Q&A", "date": "2015-10-04", "stance": "supports", "read": true},
+                 {"url": "https://research.vu.nl/en/publications/the-rise-and-fall-of-the-chaos-report-figures/", "title": "Eveleens and Verhoef, The rise and fall of the Chaos report figures (IEEE Software)", "date": "2010", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "The share of US federal IT spending on operations and maintenance rose from about 68% in 2010 to 77% in 2017, squeezing modernisation", "kind": "statistic",
+     "use": "Shows budgeting rules lock agencies into legacy upkeep, motivating incremental DME funding",
+     "verdict": "fits", "note": "GAO-16-468 reports O&M around 75% of FY2015 IT spend, rising for seven years, with DME down $7.3bn FY2010-FY2017",
+     "sources": [{"url": "https://gao.gov/products/gao-16-468", "title": "GAO-16-468 Federal agencies need to address aging legacy systems", "date": "2016-05-25", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Congress has passed all appropriations on time only four times since 1977, so agencies routinely work under continuing resolutions", "kind": "statistic",
+     "use": "Explains why annual, project-sized budgeting stalls new technology work",
+     "verdict": "fits", "note": "Pew counts four on-time years since FY1977: 1977, 1989, 1995 and 1997",
+     "sources": [{"url": "https://www.pewresearch.org/fact-tank/2018/01/16/congress-has-long-struggled-to-pass-spending-bills-on-time/", "title": "Pew: Congress has long struggled to pass spending bills on time (2025 update of 2018 piece)", "date": "2025-10-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "US Digital Service, Digital Services Playbook and TechFAR Handbook", "url": "https://playbook.cio.gov/", "date": "2014-08", "relation": "Already set out agile, user-centred plays and how to buy agile development under the FAR; DG16 turns them into a stage-by-stage field guide with contract, evaluation and oversight templates", "found_by": "institution"},
+    {"id": "P2", "title": "UK GDS Digital by Default Service Standard and Service Manual", "url": "https://www.gov.uk/service-manual", "date": "2013-04", "relation": "Earlier codification of user research, agile delivery, open source and service ownership for government", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Defense Innovation Board, Software Acquisition and Practices (SWAP) study", "url": "https://innovation.defense.gov/software/", "date": "2019-05", "relation": "Earlier recommendations on modular, continuous software acquisition in DoD; DG16 cites and adapts its checklists", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Agile modular procurement for government software", "description": "De-risking government IT by buying development team time in small modular contracts (time-and-materials with a ceiling, short terms, statement of objectives), with an empowered government product owner, government-owned open code and sprint-by-sprint quality checks instead of milestone oversight", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "DOI Office of Natural Resources Revenue open-source site", "kind": "case", "apt": true, "note": "Agency-built open site with public GitHub workflow"},
+    {"id": "A2", "name": "DOJ National FOIA Portal built in the open", "kind": "case", "apt": true, "note": "Iterative build with public feedback"},
+    {"id": "A3", "name": "Clinger-Cohen Act modular contracting provisions and FAR Part 39", "kind": "institution", "apt": true, "note": "Legal basis for modular contracting already on the books"},
+    {"id": "A4", "name": "UK NAO Governance for Agile Delivery guidance", "kind": "institution", "apt": true, "note": "Auditor guidance for oversight by observing delivery rather than milestone reports"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Time-and-materials contracts invite cost overruns", "resolved": true, "raised_by_paper": true, "how": "Not-to-exceed ceiling, daily product-owner engagement and sprint-by-sprint inspection, with work withdrawn from poor performers"},
+    {"id": "O2", "text": "Firm fixed price better protects the government", "resolved": true, "raised_by_paper": true, "how": "Shows FFP needs requirements known in advance and breeds disputes in iterative work"},
+    {"id": "O3", "text": "Contracting officers will resist unfamiliar agile contract forms", "resolved": true, "raised_by_paper": true, "how": "Shows the approach fits existing FAR rules and asks for early CO involvement and training"},
+    {"id": "O4", "text": "Oversight and audit bodies need milestone and status reporting", "resolved": true, "raised_by_paper": true, "how": "Replaces reports with attending sprint reviews and reading living artefacts, backed by NAO and OMB guidance"},
+    {"id": "O5", "text": "Customised COTS and vendor-controlled hosting lock agencies in", "resolved": true, "raised_by_paper": true, "how": "Open-source defaults, government data rights and government control of deployment"},
+    {"id": "O6", "text": "Agencies cannot move to agile overnight and organisational resistance will undermine teams", "resolved": false, "raised_by_paper": true, "how": "Warns of the risk without a change path"},
+    {"id": "O7", "ref": "OB-1141", "resolved": false, "raised_by_paper": false, "how": "Large-scale agile failures are not discussed"},
+    {"id": "O8", "ref": "OB-1143", "resolved": false, "raised_by_paper": false, "how": "Assumes agencies can staff technical leads and product owners without addressing pay and hiring limits"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Codifies practice already in the Digital Services Playbook, TechFAR, the GDS Service Standard and the DIB SWAP study; the new part is the stage-by-stage packaging.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt federal cases, the existing modular-contracting law and NAO oversight guidance anchor each recommendation.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 5, "reason": "A complete operating mechanism: contract format, evaluation, QASP, product ownership, deployment and oversight, all usable under current rules.", "refs": ["K1", "A3"]},
+    "resilience": {"score": 4, "reason": "Answers the main contracting, audit and lock-in objections; leaves agile-at-scale failures and in-house capacity limits unaddressed.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7", "O8"]}
+  },
+  "style": {"description": "Practical government handbook; direct imperatives, checklists and templates, US spelling, plain and occasionally blunt."}
+}

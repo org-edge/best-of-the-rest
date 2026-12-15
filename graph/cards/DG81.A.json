@@ -1,0 +1,203 @@
+{
+ "source_id": "DG81",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016-06-21",
+ "first_public_basis": "Institute for Government blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Two or three waves of making UK government digital over twenty years produced mostly online information and a few online transactions",
+   "kind": "empirical",
+   "use": "Establishes that the service-led approach has failed to transform government",
+   "verdict": "overstated",
+   "note": "By 2015 major transactions were online at scale (85.5% of 10.2m self-assessment returns); the point that policy was not transformed may hold, but 'a few transactions' understates",
+   "sources": [
+    {
+     "url": "https://gov.uk/government/news/hmrc-sees-biggest-digital-self-assessment-ever",
+     "title": "HMRC sees biggest digital Self Assessment ever",
+     "date": "2015-02-02",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The London Congestion Charge was made workable by number-plate recognition, electronic payment and data matching, turning a booth-and-ticket toll into a feasible policy instrument",
+   "kind": "precedent",
+   "use": "The single worked example of digital technology changing a policy instrument rather than a service channel",
+   "verdict": "fits",
+   "note": "2003 scheme relied on ANPR cameras, multi-channel remote payment and automated matching and penalties, with no booths or transponders",
+   "sources": [
+    {
+     "url": "https://www.cio.com/article/272827/it-organization-how-technology-fixed-london-s-traffic-woes.html",
+     "title": "How technology fixed London's traffic woes (CIO)",
+     "date": "2003-07-15",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "UK digital government strategy ('Digital by Default') centred on redesigning transactional services on private-sector models",
+   "kind": "empirical",
+   "use": "Identifies the approach the authors want replaced",
+   "verdict": "fits",
+   "note": "Government Digital Strategy (2013 update) makes transactional services the primary focus and cites banks as exemplars",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/government-digital-strategy/government-digital-strategy",
+     "title": "Government Digital Strategy (December 2013)",
+     "date": "2013-12-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Tools of Government in the Digital Age (Hood and Margetts)",
+   "url": "",
+   "date": "2007",
+   "relation": "Already analyses how digital technology changes each policy instrument (nodality, authority, treasure, organisation); the post's core reframing, uncited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Digital Era Governance (Dunleavy, Margetts, Bastow, Tinkler)",
+   "url": "https://doi.org/10.1093/acprof:oso/9780199296194.001.0001",
+   "date": "2006",
+   "relation": "Argues digital change should reintegrate and redesign government, not bolt services onto NPM structures",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Digital government evolution: From transformation to contextualization (Janowski)",
+   "url": "https://doi.org/10.1016/j.giq.2015.07.001",
+   "date": "2015-07",
+   "relation": "Places policy-driven, context-specific digital government as the later stage beyond service transformation",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "Building the Virtual State (Jane Fountain)",
+   "url": "",
+   "date": "2001",
+   "relation": "Technology enactment: institutional and policy arrangements shape what IT achieves in government",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Digital by Design (policy-instrument-first digital government)",
+   "description": "Start digital reform from policy design: choose and redesign policy instruments (taxes, benefits, licences, charges) using what digital technology makes feasible, run as policy-implementation programmes, rather than starting from websites and online services",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0484",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0732",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "London Congestion Charge technology (ANPR, remote payment, 2003)",
+   "kind": "case",
+   "apt": true,
+   "note": "Technology made a new policy instrument feasible"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0601",
+   "apt": true,
+   "note": "The service-led model the post critiques"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1022",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Concedes 'many good things have happened' but does not weigh service-redesign gains"
+  },
+  {
+   "id": "O2",
+   "text": "Policy-first, programme-managed reform risks the large up-front design failures that iterative service delivery was adopted to avoid",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Calls for strong programme management without addressing big-IT failure history"
+  },
+  {
+   "id": "O3",
+   "text": "Digital skills, not policy understanding, are what government lacks",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Answered by assertion ('Maybe so') that policy and legislative understanding is also needed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a huge error",
+   "where": "on letting the digital component drive reform"
+  },
+  {
+   "id": "Q2",
+   "text": "Digital by Design",
+   "where": "proposal"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Reframing digital government around policy instruments restates Hood and Margetts (2007) and digital-era governance; the 'Digital by Design' label is the main addition.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "One apt worked example (Congestion Charge) and an accurate target (GDS's service model); no further cases of instrument redesign.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Sketches a sequence (pick instruments, then technology, programme-manage) without saying who does it, how instruments are chosen or how to test it.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "No objection resolved: the record of service redesign and the risk of big up-front programmes are not engaged.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short think-tank comment piece: assertive, few sources, one extended example, mild rhetorical flourishes ('a huge error')."
+ }
+}

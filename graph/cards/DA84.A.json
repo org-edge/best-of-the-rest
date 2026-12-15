@@ -1,0 +1,189 @@
+{
+ "source_id": "DA84",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-03-22",
+ "first_public_basis": "LPE Project blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2191",
+   "use": "Core premise: horizontal data relations are central to how data production creates value and harm"
+  },
+  {
+   "id": "C2",
+   "text": "Genetic data given to services like 23andMe also reveals information about the user's biological relatives, who never consented",
+   "kind": "empirical",
+   "use": "Main illustration that one person cannot consent for others, so individual-rights reform is insufficient",
+   "verdict": "fits",
+   "note": "Erlich et al. (Science, 2018) showed about 60% of US people of European descent can be matched to a third cousin or closer via genealogy databases",
+   "sources": [
+    {
+     "url": "https://www.sciencenews.org/article/genealogy-databases-could-reveal-identity-most-americans",
+     "title": "Science News on Erlich et al., Identity inference of genomic data using long-range familial searches",
+     "date": "2018-10-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Police access to private surveillance data such as Amazon Ring camera footage and Clearview AI face data enacts inegalitarian social relations",
+   "kind": "empirical",
+   "use": "Example of data flows that amplify unequal relations, grounding the egalitarian test",
+   "verdict": "fits",
+   "note": "Ring's Neighbors Portal had over 2,000 police and fire department partners by early 2021, with warrantless footage requests; the normative reading is the author's",
+   "sources": [
+    {
+     "url": "https://www.techspot.com/news/88472-amazon-ring-now-has-partnerships-over-2000-police.html",
+     "title": "TechSpot: Amazon's Ring now has partnerships with over 2,000 police and fire departments",
+     "date": "2021-02-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Viljoen, Democratic Data: A Relational Theory for Data Governance (SSRN draft, later Yale LJ 131)",
+   "url": "https://www.yalelawjournal.org/pdf/131.2_Viljoen_1n12myx5.pdf",
+   "date": "2020-11",
+   "relation": "The author's own paper containing the same vertical/horizontal relations argument and egalitarian account; the post is a short restatement for a general LPE audience",
+   "source_ref": "DA05",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Barocas and Nissenbaum, Big Data's End Run around Anonymity and Consent",
+   "url": "",
+   "date": "2014",
+   "relation": "Earlier argument that inferences from some people's data bind others (the 'tyranny of the minority'), so individual consent fails",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Taylor, Floridi and van der Sloot (eds), Group Privacy: New Challenges of Data Technologies",
+   "url": "",
+   "date": "2017",
+   "relation": "Group-level privacy harms from data analytics, a neighbouring framing of horizontal relations",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Acemoglu et al., Too Much Data (data externalities)",
+   "url": "https://www.nber.org/papers/w26296",
+   "date": "2019-09",
+   "relation": "Economic formalisation of the same externality: one user's data reveals others'",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0370",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0267",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Relational accounts of property and privacy in law and philosophy",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Treating property and privacy as social relations has a long legal-theory pedigree, used to make the relational move familiar"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Datafication is wrongful because firms take value from people without paying them (unjust enrichment), so payment or property rights are the remedy",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues this misses harms that fall on non-users through horizontal relations, which payment to the data subject cannot address"
+  },
+  {
+   "id": "O2",
+   "text": "Datafication's wrong is a violation of individual dignity or inner life, calling for stronger individual rights",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues individual rights cannot reach population-level effects and one cannot consent for others"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0045",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: who represents the affected population and through what legal vehicle"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0135",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Calls for population-scale, ideally democratic governance with no design for how it would work"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "I cannot consent on behalf of another",
+   "where": "horizontal relations section"
+  },
+  {
+   "id": "Q2",
+   "text": "Horizontal data relations are central, not marginal",
+   "where": "horizontal relations section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the author's own Democratic Data paper posted months earlier; the underlying point that data about some binds others has earlier forms in Barocas and Nissenbaum and the group-privacy literature, though the egalitarian framing is a distinct contribution of that paper.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Anchors only in a general legal-theory analogy and illustrative cases of harm; no working institution of democratic data governance is offered as a parallel.",
+   "refs": [
+    "A1",
+    "C3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Proposes a lens and goals (population-scale democratic governance, public data infrastructure) with no mechanism; the author says this is a reframing, not a design.",
+   "refs": [
+    "K1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the rival unjust-enrichment and dignity accounts convincingly, but leaves representation, legal vehicle and practical governance open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic blog post: long sentences, careful hedging, theory-heavy vocabulary (datafication, egalitarian relations), human-typical legal-academic register."
+ }
+}

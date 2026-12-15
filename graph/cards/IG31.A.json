@@ -1,0 +1,207 @@
+{
+ "source_id": "IG31",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2015-10-14",
+ "first_public_basis": "Heritage Foundation report publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The IANA stewardship transition and ICANN accountability reform are directly linked, and NTIA said both must be addressed before any transition",
+   "kind": "empirical",
+   "use": "Grounds the demand that the US withhold the transition until accountability reforms are adopted",
+   "verdict": "fits",
+   "note": "Strickling's July 2015 testimony says the processes are directly linked and both must be addressed before transition (addressed, not necessarily implemented)",
+   "sources": [
+    {
+     "url": "https://docs.house.gov/meetings/IF/IF16/20150708/103711/HHRG-114-IF16-Wstate-StricklingL-20150708.pdf",
+     "title": "Testimony of Lawrence E. Strickling, House Energy and Commerce, 8 July 2015",
+     "date": "2015-07-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The ICANN Board rejected the CCWG's community-consensus sole member model and offered a weaker alternative",
+   "kind": "empirical",
+   "use": "Central charge that the Board is undermining the community's accountability proposal",
+   "verdict": "fits",
+   "note": "On 3 October 2015 the Board said it did not support the Sole Member Model and proposed a binding-arbitration Multistakeholder Enforcement Mechanism instead",
+   "sources": [
+    {
+     "url": "https://mm.icann.org/pipermail/accountability-cross-community/2015-October/006095.html",
+     "title": "[CCWG-ACCT] Board's view on the single member model (Bruce Tonkin)",
+     "date": "2015-10-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Only a membership structure gives the community enforceable powers; a designator model would be insufficient",
+   "kind": "causal",
+   "use": "Justifies insisting on membership and treating the Board's alternative as unacceptable",
+   "verdict": "overstated",
+   "note": "CCWG counsel's October 2015 advice held that a sole designator is a legal person with standing to enforce director removal and bylaw consent; the final 2016 design used a sole designator. Membership adds some powers, but 'only membership' stretches the legal advice",
+   "sources": [
+    {
+     "url": "https://mm.icann.org/pipermail/accountability-cross-community/2015-October/006820.html",
+     "title": "[CCWG-ACCT] Comparing single and multiple designators (Rickert, summarising counsel)",
+     "date": "2015-10-16",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://mm.icann.org/pipermail/accountability-cross-community/2015-October/006095.html",
+     "title": "Board's view on the single member model",
+     "date": "2015-10-03",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-1127",
+   "use": "Context: the transition the paper sought to condition did take place in 2016 (later event, not used for the verdicts)"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Froomkin, Wrong Turn in Cyberspace: Using ICANN to Route Around the APA and the Constitution",
+   "url": "",
+   "date": "2000-10",
+   "relation": "Earlier analysis of ICANN's accountability deficit as a privatised body escaping public-law checks; the paper applies the same worry to the end of the US contract",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Mueller and Kuerbis, Roadmap for globalizing IANA: Four principles and a proposal for reform",
+   "url": "",
+   "date": "2014-03",
+   "relation": "Proposed structural accountability conditions for ending US oversight before NTIA's announcement; the paper restates the conditionality without a new design",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "CCWG-Accountability Second Draft Proposal (sole member model)",
+   "url": "https://www.icann.org/public-comments/ccwg-accountability-2015-08-03-en",
+   "date": "2015-08-03",
+   "relation": "The accountability package the paper defends is the CCWG's own; the paper adds US-side levers (contract extension, congressional review)",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0402",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Conditioning the IANA transition on enforceable community powers",
+   "description": "The US should keep its contractual backstop over ICANN until the multistakeholder community holds legally enforceable powers (remove directors, veto budget and strategy, block bylaw changes), with Congress able to review and reject the transition",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "NTIA March 2014 IANA transition announcement and its four principles",
+   "kind": "institution",
+   "apt": true,
+   "note": "Used correctly as the standard any proposal had to meet"
+  },
+  {
+   "id": "A2",
+   "name": "DOTCOM Act (2015) congressional review of the IANA transition",
+   "kind": "institution",
+   "apt": true,
+   "note": "A concrete legislative lever for review before transfer"
+  },
+  {
+   "id": "A3",
+   "name": "US Senate Resolution 446 (112th Congress) opposing intergovernmental Internet control",
+   "kind": "institution",
+   "apt": true,
+   "note": "Shows bipartisan US opposition to state capture, the risk the paper invokes"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Delaying the transition for accountability reform risks the transition never happening and emboldens intergovernmental alternatives",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues the greater risk is transferring oversight without accountability, and the contract can simply be extended again"
+  },
+  {
+   "id": "O2",
+   "text": "The Board's binding-arbitration enforcement mechanism or a designator model can deliver enforceable community powers without the upheaval of membership",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Asserted insufficient but not shown against counsel's advice on designator enforceability"
+  },
+  {
+   "id": "O3",
+   "text": "A membership or empowered-community model shifts power to SO/AC leaderships and governments (via the GAC) and could itself be captured",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the paper treats the community as the safeguard against capture"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "more easily captured by governments or special interests",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the CCWG's own accountability package and long-standing ICANN accountability concerns (Froomkin, Mueller and Kuerbis); its only addition is the US-side conditionality and congressional review lever.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in the NTIA principles, the DOTCOM Act and Senate resolution, which are apt, but offers no parallels from other private governance bodies on membership versus designator control.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Gives concrete levers (return proposals lacking consensus, extend the contract, congressional review) and names the five community powers, but leaves the enforcement design to the CCWG and does not show why membership is the only workable vehicle.",
+   "refs": [
+    "K2",
+    "C3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the delay objection but not the designator alternative or the capture risk inside the empowered community itself.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy brief: long sentences, heavy procedural detail and footnotes, loaded terms such as 'coup attempt', no rhetorical questions."
+ }
+}

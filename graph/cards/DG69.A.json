@@ -1,0 +1,53 @@
+{
+  "source_id": "DG69", "scorer": "A", "read_depth": "full", "first_public": "2012-02-29", "first_public_basis": "SSRN draft (abstract 2012489), announced on Freedom to Tinker 29 Feb 2012",
+  "claims": [
+    {"id": "C1", "text": "Wallace Parks's 1957 article was the first print use of 'open government', tied to public access to government information", "kind": "empirical", "use": "Establishes the accountability meaning the term later lost",
+     "verdict": "fits", "note": "Standard account credits Parks (1957); secondary sources may partly draw on this paper",
+     "sources": [{"url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Open_government", "title": "Open government (Wikipedia copy)", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The Open Government Directive required each agency to publish at least three high-value datasets on Data.gov", "kind": "empirical", "use": "Example of open data being folded into 'open government'",
+     "verdict": "fits", "note": "OMB M-10-06 (8 Dec 2009) required three high-value datasets on Data.gov within 45 days",
+     "sources": [{"url": "https://obamawhitehouse.archives.gov/open/documents/open-government-directive", "title": "Open Government Directive (OMB M-10-06)", "date": "2009-12-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Most federal agencies effectively ignored the Data.gov open data program, with only a few real participants", "kind": "empirical", "use": "Evidence that data publication was not delivering accountability",
+     "verdict": "fits", "note": "Peled (2011) finds a passive-aggressive attitude among most agencies and only a tiny group of real players",
+     "sources": [{"url": "https://ideas.repec.org/a/bla/jamist/v62y2011i11p2085-2094.html", "title": "When transparency and collaboration collide: the USA Open Data program (Peled)", "date": "2011-11", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1166", "use": "Core claim that open data can stand in for, without delivering, accountability"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Government data and the invisible hand (Robinson, Yu, Zeller, Felten)", "url": "", "date": "2009", "relation": "Authors' earlier case for reusable government data; this piece separates that from accountability", "found_by": "snowball"},
+    {"id": "P2", "title": "Full Disclosure: The Perils and Promise of Transparency (Fung, Graham, Weil)", "url": "", "date": "2007", "relation": "Targeted transparency judged by whether disclosure changes behaviour; overlaps with judging data by purpose", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Varieties of transparency (Heald)", "url": "", "date": "2006", "relation": "Public administration typology of transparency directions and types; the source's two axes are a different, data-specific cut", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Wiki Government (Noveck)", "url": "", "date": "2009", "relation": "Collaborative, technology-led open government that the source says blurs accountability", "found_by": "snowball"},
+    {"id": "P5", "title": "When transparency and collaboration collide (Peled)", "url": "https://ideas.repec.org/a/bla/jamist/v62y2011i11p2085-2094.html", "date": "2011", "relation": "Evidence of agency non-compliance used by the source", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Separating open data from open government (two-axis framework)", "description": "Judge government data on one axis by technical adaptability (adaptable to inert) and on another by purpose (service delivery to public accountability), so that publishing reusable data is not credited as accountability reform", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0535", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Freedom of Information Act (1966) as the original open-government reform", "kind": "institution", "apt": true, "note": "Anchors the accountability meaning"},
+    {"id": "A2", "name": "Data.gov and the Open Government Directive (2009)", "kind": "case", "apt": true, "note": "Main example of the merger"},
+    {"id": "A3", "name": "GTFS transit schedule data published by over 150 agencies", "kind": "case", "apt": true, "note": "Adaptable data serving service delivery, not accountability"},
+    {"id": "A4", "name": "Hungary's open data alongside authoritarian drift", "kind": "case", "apt": true, "note": "Shows open data without accountability"},
+    {"id": "A5", "name": "Open Government Partnership pledges by 55+ countries including Russia", "kind": "case", "apt": true, "note": "Shows the label's elasticity"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The ambiguity is useful because economic and accountability goals often overlap", "resolved": true, "raised_by_paper": true, "how": "Accepts overlap but shows the framework still locates each project"},
+    {"id": "O2", "text": "Internet-based accountability tools may be more effective than offline ones, so merging the terms is harmless", "resolved": true, "raised_by_paper": true, "how": "The accountability axis covers online tools on their merits"},
+    {"id": "O3", "text": "Open data creates privacy re-identification risks", "resolved": false, "raised_by_paper": true, "how": "Noted only"},
+    {"id": "O4", "text": "Aggregated open data creates national-security mosaic risks", "resolved": false, "raised_by_paper": true, "how": "Noted only"},
+    {"id": "O5", "text": "Clearer terminology alone will not stop governments claiming openness credit for technology projects, since incentives are unchanged", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "In retrospect, “open government” was a bad choice.", "where": "Conclusion"},
+    {"id": "Q2", "text": "“open government” is vogue but vague", "where": "Introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "The two-axis separation of data adaptability from service-versus-accountability purpose is a distinct analytical tool not found in Heald's transparency typology or Fung et al.'s targeted transparency.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt cases across the history (FOIA, Data.gov, GTFS, Hungary, OGP) that place real projects on the axes.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "A vocabulary and evaluative frame; no institutional means to make governments or OGP apply it.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Engages the benefits of ambiguity and online accountability; privacy, mosaic risk and the incentive to openwash regardless of terms stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Law review discourse essay, lucid and well paced, some quotable lines; human-typical."}
+}

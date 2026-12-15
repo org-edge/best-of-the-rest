@@ -1,0 +1,56 @@
+{
+  "source_id": "EI16", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-09-06", "first_public_basis": "National Academies Press release of the consensus report (prepublication, September 2018)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1044", "use": "The 2016 foreign targeting of election infrastructure is the report's motivating threat"},
+    {"id": "C2", "ref": "CL-0791", "use": "Basis for rejecting internet return of marked ballots and requiring paper"},
+    {"id": "C3", "ref": "CL-0801", "use": "Statistical guarantee that justifies mandating RLAs before certification"},
+    {"id": "C4", "text": "Risk-limiting audits are cheap and efficient: tens of millions of ballots may need only several hundred checked, and Colorado's 2017 statewide pilot cost the state about $90,000", "kind": "empirical",
+     "use": "Rebuts cost and burden objections to mandatory RLAs",
+     "verdict": "fits", "note": "Contemporary reporting puts Colorado's software set-up at about $100,000 and shows an audit of 32,000 ballots could drop to 142; small cost discrepancy only",
+     "sources": [{"url": "https://www.route-fifty.com/tech-data/2017/07/colorado-elections-risk-limiting-audits/139615", "title": "Route Fifty: Colorado's first-in-the-nation risk-limiting audits take shape", "date": "2017-07-20", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Voting machines bought with HAVA funds are near the end of their 10-15 year life, and replacing them could cost well over $1 billion", "kind": "statistic",
+     "use": "Grounds the call for sustained federal and state funding",
+     "verdict": "fits", "note": "Brennan Center (2015) projected 43 states using 10+ year-old machines in 2016 and replacement costs above $1 billion",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/research-reports/americas-voting-machines-risk", "title": "Brennan Center: America's Voting Machines at Risk", "date": "2015-09-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "National Research Council, Asking the Right Questions About Electronic Voting", "url": "https://nap.nationalacademies.org/catalog/11449/asking-the-right-questions-about-electronic-voting", "date": "2005-12", "relation": "Earlier National Academies framing of e-voting security questions; EI16 moves to firm recommendations (paper by 2020, RLAs within a decade, no internet return)", "found_by": "institution"},
+    {"id": "P2", "title": "Rivest and Wack, On the notion of software independence in voting systems", "url": "https://people.csail.mit.edu/rivest/RivestWack-OnTheNotionOfSoftwareIndependenceInVotingSystems.pdf", "date": "2006-07", "relation": "Source of the software-independence principle the report adopts", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Lindeman and Stark, A Gentle Introduction to Risk-Limiting Audits (IEEE Security & Privacy)", "url": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf", "date": "2012", "relation": "Established the RLA method and case for statutory adoption; the report endorses and sets a timeline", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Brennan Center, The Machinery of Democracy: Protecting Elections in an Electronic World", "url": "https://www.brennancenter.org/our-work/research-reports/machinery-democracy-protecting-elections-electronic-world", "date": "2006-06", "relation": "Earlier threat analysis recommending voter-verified paper and automatic routine audits", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0399", "relation": "extends"},
+    {"id": "K2", "ref": "K-0386", "relation": "describes"},
+    {"id": "K3", "ref": "K-0380", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0650", "kind": "institution", "apt": true, "note": "Working statewide RLA showing feasibility and cost"},
+    {"id": "A2", "ref": "PR-0618", "kind": "case", "apt": true, "note": "Internet voting system compromised in public testing"},
+    {"id": "A3", "ref": "PR-0066", "kind": "case", "apt": true, "note": "Flaw affecting 750,000 ID cards used for internet voting"},
+    {"id": "A4", "name": "Electronic Registration Information Center (ERIC) cross-state voter list matching", "kind": "institution", "apt": true, "note": "Working model for registration-list maintenance"},
+    {"id": "A5", "name": "New South Wales iVote vulnerability (2015)", "kind": "case", "apt": true, "note": "Man-in-the-middle weakness in a live government internet voting system"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Paper ballots and audits cost money that local jurisdictions do not have", "resolved": false, "raised_by_paper": true, "how": "Calls on Congress and states for sustained funding but cannot secure it"},
+    {"id": "O2", "text": "Statistical audits add time and burden before certification", "resolved": true, "raised_by_paper": true, "how": "Shows RLAs need few ballots when margins are clear and escalate only when needed"},
+    {"id": "O3", "text": "Paper ballots are hard for voters with visual or motor impairments", "resolved": true, "raised_by_paper": true, "how": "Ballot-marking devices producing human-readable paper, separated from tabulation"},
+    {"id": "O4", "text": "Voters rarely check ballot-marking-device printouts, so BMD paper may not be trustworthy evidence of intent", "resolved": false, "raised_by_paper": true, "how": "Only listed as a research priority"},
+    {"id": "O5", "text": "Federal standards and mandates intrude on state control of elections", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; recommendations are directed at states and voluntary federal standards"},
+    {"id": "O6", "text": "States oppose designating election systems as critical infrastructure", "resolved": true, "raised_by_paper": true, "how": "Argues the designation brings DHS support without federal control"},
+    {"id": "O7", "text": "Internet voting would raise convenience and turnout", "resolved": true, "raised_by_paper": true, "how": "Cites evidence it is no turnout silver bullet and that risks outweigh benefits"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Better cybersecurity is not a substitute for effective auditing.", "where": "Chapter 5"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Paper ballots, software independence, RLAs and rejecting internet voting were established positions (Rivest and Wack, Lindeman and Stark, Brennan Center); the report's contribution is an authoritative consensus with dates.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt working precedents (Colorado RLAs, ERIC) and documented failures of internet voting (DC, NSW, Estonia).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "Specific recommendations naming actors, deadlines and standards bodies (EAC, NIST, DHS), with pilots and research; enforcement on states and funding amounts are left open.", "refs": ["K1", "Q1", "C4"]},
+    "resilience": {"score": 4, "reason": "Answers audit burden, accessibility, critical-infrastructure and internet-voting objections; cost, federalism and BMD verification stay open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7"]}
+  },
+  "style": {"description": "Formal consensus report; numbered findings and recommendations, cautious committee prose, US spelling, technical boxes."}
+}

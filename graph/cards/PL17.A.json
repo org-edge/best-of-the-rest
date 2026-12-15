@@ -1,0 +1,55 @@
+{
+  "source_id": "PL17", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-07", "first_public_basis": "Subcommittee reports dated July 2019; final report and policy brief September 2019",
+  "claims": [
+    {"id": "C1", "ref": "CL-0969", "use": "Core economic premise: digital markets tip, so competition is for the market and entrants need regulatory help"},
+    {"id": "C2", "text": "Venture investment in startups in the spaces of Google, Facebook and Amazon has lagged comparable sectors, suggesting a 'kill zone'", "kind": "empirical",
+     "use": "Evidence that dominance harms innovation, supporting merger and entry remedies",
+     "verdict": "fits", "note": "Hathaway's PitchBook analysis shows steeper first-financing declines in those subindustries after about 2011-15; both he and the report call it suggestive, not causal",
+     "sources": [{"url": "https://startupsusa.org/?p=16763", "title": "Hathaway, Platform Giants and Venture-Backed Startups", "date": "2018-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "At least 1,800 US local newspapers have closed since 2004", "kind": "statistic",
+     "use": "Evidence for the news subcommittee's case that platforms undermine journalism",
+     "verdict": "fits", "note": "UNC news desert report (2018) gives more than 1,800 closures since 2004; platform causation is a separate question the report partly concedes",
+     "sources": [{"url": "https://phys.org/news/2018-10-newspapers-news.html", "title": "UNC report on newspaper closures (phys.org)", "date": "2018-10", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0913", "use": "Basis for replacing notice-and-choice with default privacy rules"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Furman et al., Unlocking Digital Competition (UK Digital Competition Expert Panel)", "url": "https://www.gov.uk/government/news/tech-giants-do-not-face-enough-competition-reducing-consumer-choice-and-innovation", "date": "2019-03", "relation": "Already proposes a specialist digital markets unit, code of conduct, data mobility and open data access and merger reform; Stigler adapts this to US law and adds bottleneck-power test, media and political-power analysis", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Cremer, de Montjoye and Schweitzer, Competition Policy for the Digital Era (European Commission)", "url": "", "date": "2019-04", "relation": "Parallel EU analysis of tipping, data access and burden shifting for dominant platforms", "found_by": "institution"},
+    {"id": "P3", "title": "Khan, Amazon's Antitrust Paradox (Yale Law Journal)", "url": "", "date": "2017-01", "relation": "Critique of consumer-welfare antitrust for platforms; proposes utility-style regulation", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Wu, The Curse of Bigness", "url": "", "date": "2018-11", "relation": "Case for stronger merger control and structural remedies against tech giants", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Sectoral Digital Authority with bottleneck-power duties", "description": "A US pro-competition regulator for digital platforms that designates firms with bottleneck power (users single-home and rely on one provider) and imposes interoperability, data access, merger presumptions and disclosure duties, alongside a specialist antitrust court", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0423", "relation": "extends"},
+    {"id": "K3", "ref": "K-0470", "relation": "extends"},
+    {"id": "K4", "ref": "K-0377", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0633", "apt": true, "note": "FCC interconnection and CPNI rules as model for a sectoral regulator"},
+    {"id": "A2", "ref": "PR-0709", "apt": true, "note": "Compelled interconnection in telecom"},
+    {"id": "A3", "ref": "PR-0811", "apt": true, "note": "Cleared acquisitions motivating merger-presumption reform"},
+    {"id": "A4", "name": "Bundeskartellamt Facebook data-combination decision (2019)", "kind": "case", "apt": true, "note": "Competition authority treating data exploitation as abuse"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1056", "resolved": false, "raised_by_paper": true, "how": "Warns of capture and revolving doors and says the authority should resist entrenching incumbents, without concrete safeguards"},
+    {"id": "O2", "text": "Digital markets self-correct and over-enforcement costs exceed benefits", "resolved": true, "raised_by_paper": true, "how": "Rebutted with tipping, entry-barrier and kill-zone evidence"},
+    {"id": "O3", "text": "Zero-price services cannot harm consumers under consumer-welfare antitrust", "resolved": true, "raised_by_paper": true, "how": "Quality, privacy and attention harms treated as price-equivalent"},
+    {"id": "O4", "text": "Newspaper decline reflects creative destruction rather than platform power", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; remedies still proposed"},
+    {"id": "O5", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O6", "ref": "OB-1174", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "primarily single-home and rely upon a single service provider", "where": "market structure report, bottleneck power"},
+    {"id": "Q2", "text": "agency capture, revolving door syndrome, or incumbent protection", "where": "Digital Authority section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The specialist regulator, data access and merger reform package follows the Furman review months earlier and Khan and Wu; the bottleneck-power test and joint treatment of media and political power are new additions.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Explicit, apt parallels to FCC and AT&T interconnection regimes, past merger clearances and a working European data-abuse case.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 4, "reason": "Specifies a regulator's mandate, a designation test, merger presumptions and a specialist court with a legislative route; no pilot path and the authority's internal design is thin.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Rebuts self-correction and zero-price objections but leaves capture, creative destruction, interoperability security costs and First Amendment limits on its Section 230 proposal open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "Q2"]}
+  },
+  "style": {"description": "Committee report in four parts plus brief; academic register, many caveats and member disclaimers, little rhetoric."}
+}

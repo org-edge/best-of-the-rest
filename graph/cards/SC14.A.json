@@ -1,0 +1,51 @@
+{
+  "source_id": "SC14", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-02-01", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "ONS data show central government headcount overtook local government in 2011 and the gap has widened since, so local government has shrunk relative to Whitehall", "kind": "statistic",
+     "use": "Central evidence that capacity has drained from local to central government",
+     "verdict": "overstated", "note": "Local government employment did fall steadily from 2010, but ONS notes much of the central rise and local fall reflects reclassification (academy conversions) and NHS growth, not Whitehall capacity",
+     "sources": [{"url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/publicsectoremployment/june2016", "title": "Public sector employment, UK: June 2016 (ONS)", "date": "2016-09", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The Whole of Government Accounts have been disclaimed two years running because local authorities could not provide audit assurance", "kind": "empirical",
+     "use": "Shows weak local capacity now damages central government itself",
+     "verdict": "fits", "note": "NAO disclaimed 2022-23 and 2023-24 WGA because English councils lacked audited accounts (only 4% adequate for 2023-24); the post's attribution to the Audit Commission's abolition is not tested by NAO",
+     "sources": [{"url": "https://www.nao.org.uk/press-releases/spending-watchdog-disclaims-governments-accounts-again/", "title": "Spending watchdog disclaims government's accounts again (NAO)", "date": "2025-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1064", "use": "Context for Whitehall's own performance-management reforms"},
+    {"id": "C4", "text": "With about 1,000 Fast Stream entrants a year, six-month local placements would equal about 500 full-time staff", "kind": "statistic",
+     "use": "Sizes the main proposal",
+     "verdict": "overstated", "note": "Fast Stream recommended 754 applicants for appointment in 2025, so the yield is nearer 375 FTE",
+     "sources": [{"url": "https://www.gov.uk/government/publications/civil-service-fast-stream-recruitment-data-2025/civil-service-fast-stream-recruitment-data-2025-html", "title": "Civil Service Fast Stream: recruitment data 2025", "date": "2025", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "English devolution white paper secondment scheme between central government and strategic authorities (CSW report)", "url": "https://civilserviceworld.com/professions/article/new-secondment-scheme-planned-between-national-and-local-government", "date": "2024-12-16", "relation": "Government already planned civil service secondments into strategic authorities; the post adds a Fast Stream-specific rotation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Devolving English Government (Bennett Institute and Institute for Government)", "url": "https://www.bennettschool.cam.ac.uk/wp-content/uploads/2023/04/Devolving-English-Government.pdf", "date": "2023-04", "relation": "Earlier case for building local and regional capacity alongside devolution", "found_by": "institution"},
+    {"id": "P3", "title": "Government to second civil servants into mayoral authorities (pilot)", "url": "https://localgovernmentlawyer.co.uk/governance/396-governance-news/101510-government-to-second-civil-servants-into-mayoral-authorities", "date": "2026-08-21", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "critiques"},
+    {"id": "K2", "name": "Local capacity as a component of state capacity", "description": "Treating the staffing, skills and audit capacity of local and strategic authorities as part of state capacity, built through central-local rotation, co-location and university embedding", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0794", "apt": true, "note": "Relocation of civil service roles outside London, cited for co-location benefits"},
+    {"id": "A2", "name": "UCL London Local Authority Policy Fellowships", "kind": "institution", "apt": true, "note": "Working model of embedding university expertise in councils"},
+    {"id": "A3", "name": "Kent County Hall co-location idea", "kind": "case", "apt": true, "note": "Illustrative, not a working precedent"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Civil servants will not want to leave Westminster, and juniors would be sent while senior decision-makers stay, leaving the decision-delivery gap intact", "resolved": false, "raised_by_paper": true, "how": "Acknowledged in the post and comments, not answered"},
+    {"id": "O2", "text": "Localists will resist outside experts parachuted into councils", "resolved": false, "raised_by_paper": true, "how": "Acknowledged only"},
+    {"id": "O3", "ref": "OB-0405", "resolved": false, "raised_by_paper": false, "how": "Not discussed: placements would need targeting to councils with the weakest capacity"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Instead, more attention is needed on building local capacity.", "where": "introduction"},
+    {"id": "Q2", "text": "Give civil servants a stake outside of Whitehall", "where": "proposal 1"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Central-local secondments were already in the December 2024 devolution white paper and local capacity for devolution was argued by Bennett/IfG; the Fast Stream rotation is a small variation.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "Some reasonable precedents (Places for Growth, UCL fellowships), others illustrative.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "A list of proposals; only the Fast Stream rotation is sized, and its sizing is overstated; no funding, placement or evaluation design.", "refs": ["Q2", "C4"]},
+    "resilience": {"score": 2, "reason": "Objections named honestly but none answered.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Practitioner Substack: numbered proposals, chart from ONS, first-person asides and candid caveats; light drama."}
+}

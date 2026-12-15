@@ -1,0 +1,46 @@
+{
+  "source_id": "DA28", "scorer": "A", "read_depth": "full", "first_public": "2019", "first_public_basis": "Undated white paper; reports a Dec 2018 workshop and cites sources retrieved to Feb 2019",
+  "claims": [
+    {"id": "C1", "ref": "CL-0902", "use": "Shows consent-based models cannot work, motivating trusts as an alternative"},
+    {"id": "C2", "ref": "CL-0781", "use": "Legal premise that data (rights) can be settled into a trust with trustees owing fiduciary duties to data subjects"},
+    {"id": "C3", "ref": "CL-0782", "use": "Explains why the term 'data trust' was undefined after the 2017 UK AI review and needed the workshop's clarification"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Bottom-up data trusts: disturbing the 'one size fits all' approach to data governance (Delacroix and Lawrence)", "url": "https://doi.org/10.1093/idpl/ipz014", "date": "2018", "relation": "Source of the bottom-up trust model the white paper presents; same authors took part", "found_by": "snowball"},
+    {"id": "P2", "title": "Growing the artificial intelligence industry in the UK (Hall and Pesenti)", "url": "https://www.gov.uk/government/publications/growing-the-artificial-intelligence-industry-in-the-uk", "date": "2017-10", "relation": "Put 'data trusts' on the policy agenda without a legal definition", "found_by": "snowball"},
+    {"id": "P3", "title": "Defining a data trust (Open Data Institute)", "url": "https://theodi.org/article/defining-a-data-trust/", "date": "2018-10", "relation": "ODI's working definition and pilot framing, reused by the paper", "found_by": "institution"},
+    {"id": "P4", "title": "Data trusts could allay our privacy fears (Neil Lawrence, The Guardian)", "url": "https://www.theguardian.com/media-network/2016/jun/03/data-trusts-privacy-fears-feudalism-democracy", "date": "2016-06", "relation": "Early statement of data trusts as collective bargaining for data subjects", "found_by": "vocabulary"},
+    {"id": "P5", "title": "The Information Fiduciary (Balkin)", "url": "https://lawreview.law.ucdavis.edu/issues/49/4/Lecture/49-4_Balkin.pdf", "date": "2016", "relation": "Prior fiduciary approach to data that imposes duties on controllers rather than creating trusts", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0376", "relation": "describes"},
+    {"id": "K2", "ref": "K-0377", "relation": "critiques"},
+    {"id": "K3", "name": "Statutory duty to negotiate with data trusts", "description": "Legislation requiring firms in some sectors to negotiate data access and terms with trusts representing data subjects, with trustees empowered to exercise erasure, portability and revocation for beneficiaries", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0599", "kind": "case", "apt": true, "note": "Corporate-settled civic data trust used as a cautionary tale"},
+    {"id": "A2", "name": "Pension funds and mutual funds as models for choosing among trusts", "kind": "analogy", "apt": true, "note": "Apt for managed delegation with fiduciary duty"},
+    {"id": "A3", "name": "ODI data trust pilots with the UK Office for AI (2018-19)", "kind": "case", "apt": true, "note": "Live pilots, results not yet in"},
+    {"id": "A4", "name": "Water rights as an analogy for data ownership", "kind": "analogy", "apt": true, "note": "Used to show ownership gives at most access or use rights"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A corporate settlor choosing the trust's terms (as Sidewalk Labs did) undermines public trust", "resolved": true, "raised_by_paper": true, "how": "Bottom-up trusts settled by data subjects themselves"},
+    {"id": "O2", "text": "Trust terms are normally fixed, which clashes with changing needs and governments", "resolved": true, "raised_by_paper": true, "how": "Corporate-governance hybrids with settlors acting like shareholders to amend terms"},
+    {"id": "O3", "ref": "OB-0819", "resolved": true, "raised_by_paper": true, "how": "Recommends legislation empowering trustees to exercise erasure, portability and revocation"},
+    {"id": "O4", "text": "Who can be a trustee, with what expertise and liability, is unresolved", "resolved": false, "raised_by_paper": true, "how": "Flags insurance and funding but no design"},
+    {"id": "O5", "text": "Spreading data across many trusts fragments it and weakens its value", "resolved": false, "raised_by_paper": true, "how": "Named, not answered"},
+    {"id": "O6", "text": "Shared-provenance data (e.g. genetic, medical images) makes individual consent and revocation unworkable", "resolved": false, "raised_by_paper": true, "how": "Named, not answered"},
+    {"id": "O7", "ref": "OB-0820", "resolved": false, "raised_by_paper": false, "how": "Missed, though the workshop was hosted in civil-law Quebec"}
+  ],
+  "quotes": [{"id": "Q1", "text": "not a panacea", "where": "conclusion"},
+             {"id": "Q2", "text": "loyalty, prudence and diligence", "where": "trustee duties"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A workshop synthesis of Delacroix and Lawrence's bottom-up trusts, ODI's definition and Lawrence's 2016 proposal; the duty-to-negotiate recommendation is its main addition.", "refs": ["P1", "P2", "P3", "P4", "P5", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Apt analogies (pensions, mutual funds, water rights) and the Sidewalk and ODI cases, but no working data trust to point to.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 3, "reason": "Sets out the legal roles (settlor, trustees with stated duties, charter, beneficiaries) and calls for sector pilots and enabling legislation, but leaves trustee selection, funding and enforcement unspecified.", "refs": ["Q2", "K3"]},
+    "resilience": {"score": 2, "reason": "Answers corporate settlors, fixed terms and GDPR rights with design or legislative proposals, but leaves trustee capacity, fragmentation, shared provenance and civil-law limits open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7", "Q1"]}
+  },
+  "style": {"description": "Workshop-report prose: sectioned, even, summarising participants' views with citations; cautious and non-dramatic."}
+}

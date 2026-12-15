@@ -1,0 +1,63 @@
+{
+  "source_id": "DG20", "scorer": "A", "read_depth": "full",
+  "first_public": "2026", "first_public_basis": "UC Berkeley I School executive fellowship case study PDF; research June 2025 to Feb 2026, no finer publication date found",
+  "claims": [
+    {"id": "C1", "text": "The industry Free File Program reached only about 2% of eligible taxpayers", "kind": "statistic",
+     "use": "Shows the private-partnership alternative failed, motivating a government-built service",
+     "verdict": "fits", "note": "TIGTA (reported Feb 2020) found 2.4% of eligible taxpayers used Free File; the case's 'under 2%' is slightly low but the point holds",
+     "sources": [{"url": "https://law360.com/tax-authority/articles/1241029", "title": "Law360, Just 2% of eligible taxpayers used Free program, TIGTA finds", "date": "2020-02-05", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The 2024 Direct File pilot had 140,803 accepted returns, 90% rated it excellent or above average, 86% said it raised trust in the IRS, at an IRS cost of $24.6m plus about $7.2m for USDS", "kind": "statistic",
+     "use": "Core evidence that the in-house, user-centred launch succeeded",
+     "verdict": "fits", "note": "All figures match IRS Publication 5969 (May 2024)",
+     "sources": [{"url": "https://www.irs.gov/pub/irs-pdf/p5969.pdf", "title": "IRS, Direct File Pilot Filing Season 2024 Report (Pub. 5969)", "date": "2024-05-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In 2025 Direct File accepted 296,531 returns with 94% satisfaction", "kind": "statistic",
+     "use": "Shows growth and sustained quality before shutdown",
+     "verdict": "fits", "note": "Matches the internal IRS report as reported by Government Executive (June 2025), which also gives $41m spent",
+     "sources": [{"url": "https://www.govexec.com/technology/2025/06/direct-file-beloved-its-users-internal-irs-report-says/405930", "title": "GovExec, Direct File is 'beloved by its users,' internal IRS report says", "date": "2025-06-09", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1112", "use": "Technologists prototyped in the policy phase, a key lesson of the case"},
+    {"id": "C5", "text": "HealthCare.gov had only six sign-ups on its first day", "kind": "precedent",
+     "use": "Anchors the political fear of government-built launches that Direct File had to overcome",
+     "verdict": "fits", "note": "PolitiFact rated it Mostly True from war-room notes (preliminary figures)",
+     "sources": [{"url": "https://www.politifact.com/factchecks/2013/nov/03/jan-crawford/cbss-crawford-says-6-people-signed-obamacares-firs", "title": "PolitiFact, CBS's Crawford says 6 people signed up on Obamacare's first day", "date": "2013-11-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "US Digital Services Playbook (USDS)", "url": "", "date": "2014-08",
+     "relation": "Already sets out user research, small multidisciplinary teams, agile iteration, a single accountable owner and data-driven decisions; the case's playbook largely restates these with tax-specific lessons. Not cited as such.", "found_by": "institution"},
+    {"id": "P2", "title": "UK Government Digital Service, Service Manual and Service Standard (service owner role)", "url": "", "date": "2013",
+     "relation": "Origin of the Service Owner role the case recommends; cited as its source.", "found_by": "snowball"},
+    {"id": "P3", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06",
+     "relation": "Argues delivery fails because policy, procurement and leadership culture exclude technologists; the case supplies a detailed instance. Not engaged.", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0463", "relation": "extends"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"},
+    {"id": "K3", "name": "Leadership permission structures for high-stakes government launches", "description": "Senior leaders treat a public-facing launch as a strategic priority, give the team real-time decision rights, technical leadership and political cover, and accept managed risk, rather than treating it as an IT project", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0886", "apt": true, "note": "The case itself"},
+    {"id": "A2", "ref": "PR-0635", "apt": true, "note": "Contrast case shaping political risk appetite"},
+    {"id": "A3", "ref": "PR-0601", "apt": true, "note": "Source of the Service Owner model"},
+    {"id": "A4", "ref": "PR-0602", "apt": true, "note": "USDS and 18F staffed the blended team"},
+    {"id": "A5", "name": "Code for America GetCTC.org (2021)", "kind": "case", "apt": true, "note": "Showed demand for simple free filing among low-income households"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1198", "resolved": false, "raised_by_paper": true, "how": "Acknowledges political fragility; argues lessons survive through open-sourced code and documented methods, which does not secure the service"},
+    {"id": "O2", "text": "Government cannot build good consumer products; leave it to industry", "resolved": true, "raised_by_paper": true, "how": "Answered with delivery evidence: two seasons, high satisfaction and acceptance rates"},
+    {"id": "O3", "text": "Industry lobbying will block or undo a free public filing tool", "resolved": false, "raised_by_paper": true, "how": "Documents the lobbying but offers no strategy against it"},
+    {"id": "O4", "text": "Direct File cost far more per return than it saved taxpayers (about $24.6m for 140,803 returns against $5.6m in fees saved), so it is poor value at pilot scale", "resolved": false, "raised_by_paper": false, "how": "Costs and savings are reported but the cost-per-return critique used to justify the shutdown is not engaged"},
+    {"id": "O5", "text": "The lead author was a senior leader of the program, so the case may favour its own decisions", "resolved": false, "raised_by_paper": false, "how": "Interviews with 15 officials broaden the base, but no external or critical voices are weighed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The tech is the easy part, people are the hard part", "where": "The Lessons of Direct File, New Governance Is Required"},
+    {"id": "Q2", "text": "We can't not launch, too much is at stake.", "where": "Everything on the line"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The playbook (service owner, blended in-house team, prototype early, user research, launch control) restates the USDS Playbook and GDS practice; the new contribution is a detailed first-hand case and the leadership-permission framing.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Rests on a real, well-documented working service and apt contrasts (HealthCare.gov, GDS, USDS, GetCTC).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "A concrete playbook of roles, team structure, phased launch control and decision rights, tested in the case itself.", "refs": ["K1", "K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Shows government can deliver, but leaves durability, lobbying and the cost-per-return critique open, and the insider vantage is not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Teaching case: chronological narrative, interview quotes, discussion questions; sincere insider tone, lists of lessons."}
+}

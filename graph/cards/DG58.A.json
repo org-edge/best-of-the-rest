@@ -1,0 +1,46 @@
+{
+ "source_id": "DG58", "scorer": "A", "read_depth": "full",
+ "first_public": "2015-07", "first_public_basis": "Government Information Quarterly 32(3), July 2015 (pre-publication version read)",
+ "claims": [
+  {"id": "C1", "text": "Classifying 292 GIQ articles (1992-2014) shows digital government research moving through the stages, with Engagement growing fastest and Contextualization growing late but steadily",
+   "kind": "empirical", "use": "The paper's only validation of the four-stage evolution model",
+   "verdict": "unverifiable", "note": "The author's own subjective coding of one journal; data not available to re-check, and the text reports inconsistent year ranges and counts",
+   "sources": []},
+  {"id": "C2", "text": "Existing e-government stage-of-growth models are often not empirically validated and stay at the level of individual organisations",
+   "kind": "empirical", "use": "Motivates a macro, field-level evolution model distinct from organisational maturity models",
+   "verdict": "fits", "note": "Klievink and Janssen (2009) make exactly this critique of stage models",
+   "sources": [{"url": "https://repository.tudelft.nl/record/uuid:b1401518-dab5-4e88-89f8-4d8b29054862", "title": "Klievink and Janssen: Realizing joined-up government - dynamic capabilities and stage models for transformation", "date": "2009", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Layne and Lee: Developing fully functional E-government: A four stage model", "url": "https://doi.org/10.1016/S0740-624X(01)00066-1", "date": "2001", "relation": "Organisation-level four-stage maturity model (catalogue, transaction, vertical and horizontal integration); DG58 builds a field-level model with external engagement and context stages", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Dawes: The Evolution and Continuing Challenges of E-Governance", "url": "https://doi.org/10.1111/j.1540-6210.2008.00981.x", "date": "2008-12", "relation": "Narrative of e-government evolving into e-governance with policy, participation and context; DG58 formalises this into logical stages", "found_by": "snowball"},
+  {"id": "P3", "title": "Heeks: Information systems and developing countries: failure, success and local improvisations (design-reality gaps)", "url": "https://doi.org/10.1080/01972240290075039", "date": "2002", "relation": "Argued e-government success depends on fit to local context; DG58's contextualization stage generalises the point", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Klievink and Janssen: Realizing joined-up government", "url": "https://repository.tudelft.nl/record/uuid:b1401518-dab5-4e88-89f8-4d8b29054862", "date": "2009", "relation": "Five-stage transformation model with dynamic capabilities; DG58 positions itself against such organisation-level models", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Digital Government Evolution Model (digitization, transformation, engagement, contextualization)", "description": "Field-level model built from three yes/no variables (internal transformation, external relationships, context-specificity) giving four cumulative, coexisting stages from technology in government to policy-driven, context-specific electronic governance", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0100", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Governance paradigms as institutionalised digital government innovations (Whole-of-Government, Open Government, Transformational Government)", "kind": "analogy", "apt": true, "note": "Used to illustrate each stage's institutional form"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Real initiatives do not fit sharp stage categories and coding papers into stages is subjective", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation, not addressed"},
+  {"id": "O2", "text": "Stage models wrongly imply a linear path where later stages replace earlier ones", "resolved": true, "raised_by_paper": true, "how": "Stages are cumulative and coexist; the model describes the field, not a path for each organisation"},
+  {"id": "O3", "text": "Trends in one journal's articles may reflect editorial choices and academic fashion rather than how digital government evolves in practice", "resolved": false, "raised_by_paper": false, "how": "Notes the single-journal limit and lack of practice-based evaluation but does not test practice"},
+  {"id": "O4", "text": "The framework does not model barriers to technology-enabled innovation, so it cannot guide policymakers on what blocks progress", "resolved": false, "raised_by_paper": true, "how": "Left to future work"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "capturing de facto evolution of the area (macro level)", "where": "Model section"},
+  {"id": "Q2", "text": "Contextualization Stage aims at Digital Government supporting specific efforts by countries", "where": "Contextualization stage"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "A new synthesis: earlier stage models were organisational and earlier narratives informal; the logical, field-level four-stage construction with a context stage is a fresh framing of known ideas.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Tied to a large body of GIQ literature and to known governance paradigms, but with few concrete working cases.", "refs": ["A1", "C2"]},
+  "mechanism": {"score": 2, "reason": "A descriptive classification with a stage-analysis framework; it explains no causal process by which fields or governments move between stages and offers no tested use.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 2, "reason": "Only the linearity objection is answered; subjectivity of coding, single-journal bias and the gap to practice are listed and left open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Dense academic prose with heavy enumeration, tables and figures; formal and systematic, few rhetorical devices."}
+}

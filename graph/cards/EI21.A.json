@@ -1,0 +1,58 @@
+{
+ "source_id": "EI21", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-10-28", "first_public_basis": "Brookings commentary publication date",
+ "claims": [
+  {"id": "C1", "text": "In 2018 Rep. Lee Zeldin's campaign mailed flyers giving a 6 November absentee postmark deadline when the real deadline was 5 November, blamed a printer, and the same 'mistake' occurred in 2016", "kind": "precedent",
+   "use": "Example of deadline-confusion tricks",
+   "verdict": "fits", "note": "Suffolk Times: mailer said 6 Nov, correct date 5 Nov; campaign and printer blamed a wrong file; Newsday reported a similar wrong-deadline mailer in 2016",
+   "sources": [{"url": "https://suffolktimes.timesreview.com/?p=84519", "title": "Suffolk Times: Zeldin campaign mailers gave wrong deadline for absentee ballots", "date": "2018-10-23", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "In 2010 a Republican operative in Arizona recruited Green Party candidates with no political background, including a tarot reader and a pedicab driver, and a complaint failed to remove them", "kind": "precedent",
+   "use": "Example of spoiler-candidate tricks",
+   "verdict": "fits", "note": "CBS (Sept 2010) names Steve May as recruiter, a tarot reader and a pedicab driver among the candidates, and a Democratic complaint; the candidates stayed on the ballot",
+   "sources": [{"url": "https://www.cbsnews.com/news/republican-recruits-roster-of-drifters-to-run-as-green-party-candidates-in-arizona", "title": "CBS News: Republican recruits roster of drifters to run as Green Party candidates in Arizona", "date": "2010-09-07", "stance": "supports", "read": true},
+               {"url": "https://www.axios.com/local/phoenix/2024/01/18/no-labels-green-party-lawsuit-unwanted-candidates", "title": "Axios Phoenix: Before No Labels, Green Party tried and failed to block unwanted candidates", "date": "2024-01-18", "stance": "supports", "read": false}]},
+  {"id": "C3", "text": "On 23 October 2026 the Justice Department moved to block certification of Alaska's Senate race, citing voter confusion from a second Dan Sullivan on the ballot", "kind": "empirical",
+   "use": "Current example of same-name candidates and their consequences",
+   "verdict": "fits", "note": "DOJ sued on 23 Oct 2026 to bar certification of any result affected by 'voter confusion'; the complaint is framed for any affected result rather than only an incumbent loss, though press read it that way",
+   "sources": [{"url": "https://www.dailysignal.com/2026/10/23/doj-sues-alaska-over-voter-confusion/", "title": "Daily Signal: DOJ sues Alaska to block Senate election certification, citing voter confusion", "date": "2026-10-23", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Claims in 2021 that counterfeit ballots shipped from Asia were in Maricopa County's 2020 count were checked and no evidence was found", "kind": "empirical",
+   "use": "Shows chain-of-custody safeguards withstand fraud claims",
+   "verdict": "fits", "note": "County, ballot printer and paper experts rejected the bamboo-ballot claim; the GOP-commissioned review and later the Arizona AG found no fraud that changed the result",
+   "sources": [{"url": "https://12news.com/article/news/verify/no-evidence-bamboo-fibers-were-in-arizona-2020-presidential-election-ballots/536-e332a1bb-e7a7-403f-ba68-1e083f285712", "title": "12News Verify: No evidence bamboo fibers were in Arizona 2020 ballots", "date": "2021-05", "stance": "supports", "read": true},
+               {"url": "https://www.azag.gov/sites/default/files/2025-06/Election_Review_Summary.pdf", "title": "Arizona AG: Election Review Summary", "date": "2022", "stance": "supports", "read": false}]},
+  {"id": "C5", "ref": "CL-0827", "use": "Paper records allow risk-limiting audits that check machine counts; reused check"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Dirty Tricks in the Digital Age (Kamarck and West)", "url": "", "date": "2019", "relation": "The authors' own book catalogues the same tricks; the commentary updates it with AI fakes and 2025-26 cases", "found_by": "terms"},
+  {"id": "P2", "title": "Securing the Vote: Protecting American Democracy (NASEM)", "url": "", "date": "2018", "relation": "Already set out paper ballots, chain of custody and risk-limiting audits as the core safeguards", "source_ref": "EI16", "found_by": "graph"},
+  {"id": "P3", "title": "Identifying and Minimizing the Risk of Election Subversion (Hasen)", "url": "", "date": "2022", "relation": "Argues the main risk is insiders and officials subverting counts, which the commentary treats as a concession rather than its focus", "source_ref": "EI08", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0442", "relation": "describes"},
+  {"id": "K2", "ref": "K-0475", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0650", "apt": true, "note": "Risk-limiting audits against paper records"},
+  {"id": "A2", "name": "2018 NY-1 wrong-deadline mailer", "kind": "case", "apt": true, "note": "Deadline confusion"},
+  {"id": "A3", "name": "2010 Arizona sham Green Party candidates", "kind": "case", "apt": true, "note": "Spoiler candidates"},
+  {"id": "A4", "name": "2001 New York City primary rescheduled after 9/11", "kind": "case", "apt": true, "note": "Election dates change only by law, even in crisis"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Early leads that later reverse (red mirage, blue shift) show the count was manipulated", "resolved": true, "raised_by_paper": true, "how": "Explains reporting order: rural areas report fast, urban and mail ballots later"},
+  {"id": "O2", "text": "Intimidation aimed at minority voters, including armed or uniformed presence at polls, can suppress votes without touching the count", "resolved": false, "raised_by_paper": true, "how": "Conceded; points to lawsuits but no safeguard"},
+  {"id": "O3", "text": "Election deniers working inside election offices can undermine the process from within", "resolved": false, "raised_by_paper": true, "how": "Conceded; relies on partisan observers to expose it"},
+  {"id": "O4", "ref": "OB-1113", "resolved": false, "raised_by_paper": false, "how": "Not addressed: the safeguards assume certifying officials, courts and federal agencies act in good faith, yet the paper's own Alaska example shows federal action against certification"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Election dates are rarely changed", "where": "Date and time confusion"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Updates the authors' own catalogue of tricks (P1) and restates the standard safeguards already set out by NASEM (P2); the AI-era framing adds little.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 4, "reason": "Many apt, checked historical cases and working safeguards such as risk-limiting audits.", "refs": ["A1", "A2", "A3", "A4", "C1", "C2"]},
+  "mechanism": {"score": 3, "reason": "Explains how existing safeguards (chain of custody, paper and audits, partisan observers) would expose tampering, but proposes nothing for the tricks it lists, such as fake notices or intimidation.", "refs": ["A1", "Q1", "K2"]},
+  "resilience": {"score": 2, "reason": "Resolves the red-mirage objection, but concedes intimidation and insider threats without answers and misses the dependence on good-faith certifiers.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Brookings explainer: anecdote-led sections per trick, plain sentences, a reassuring close; few intensifiers; human-written."}
+}

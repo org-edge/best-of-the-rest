@@ -1,0 +1,42 @@
+{
+  "source_id": "SC34", "scorer": "A", "read_depth": "full", "first_public": "2018-06-05", "first_public_basis": "EconLog post date",
+  "claims": [
+    {"id": "C1", "text": "Johnson and Koyama's survey frames state capacity as the state's fiscal and legal ability to raise revenue and enforce rules, as distinct from state size", "kind": "empirical", "use": "Sets up the definition Caplan then argues reduces to 'good government is good'",
+     "verdict": "fits", "note": "The 2017 survey's own framing is fiscal and legal capacity; Caplan's paraphrase is fair",
+     "sources": [{"url": "https://ideas.repec.org/a/eee/exehis/v64y2017icp1-20.html", "title": "Johnson and Koyama, States and economic growth: Capacity and constraints (Explorations in Economic History 64)", "date": "2017-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The state capacity literature shows that good government correlates with prosperity, not that it causes it", "kind": "causal", "use": "Core empirical charge: the concept adds no causal knowledge",
+     "verdict": "overstated", "note": "Reverse causation is a fair worry for cross-country work, but quasi-experimental studies using historical instruments already claimed causal effects before 2018",
+     "sources": [{"url": "https://www.nber.org/papers/w19813", "title": "Acemoglu, Garcia-Jimeno and Robinson, State Capacity and Economic Development: A Network Approach (NBER w19813)", "date": "2014-01", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "State capacity can only be inferred from outcomes, which makes the theory hard to refute", "kind": "empirical", "use": "Grounds the charge of circularity and unfalsifiability",
+     "verdict": "overstated", "note": "The literature measures capacity with input proxies such as per-capita tax revenue (Besley and Persson 2011) and later multi-indicator indices; these are imperfect but not outcome-defined",
+     "sources": [{"url": "https://www.econlib.org/archives/2018/06/some_stuff_to_k.html/", "title": "Caplan, The Underbelly of State Capacity (EconLog), citing Besley and Persson's tax-revenue measure", "date": "2018-06-07", "stance": "contradicts", "read": true},
+                 {"url": "https://websites.umich.edu/~jkhanson/resources/hanson_sigman21.pdf", "title": "Hanson and Sigman, Leviathan's Latent Dimensions (input-based capacity index; earlier versions in use by 2016)", "date": "2021-10", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Kurtz and Schrank, Growth and Governance / Conceptualizing and Measuring Institutions (critique of governance indicators as circular with growth and perception-biased)", "url": "https://economix.fr/uploads/source/doc/workshops/2007_mlaw2/Kurtz-Schrank.pdf", "date": "2007", "relation": "Earlier critique that governance measures conflate institutions with outcomes; Caplan applies the circularity charge to the state capacity concept itself and adds the 'social capacity' reductio", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Lemieux, The Myth of the Lacking 'State Capacity'", "url": "https://www.econlib.org/the-myth-of-the-lacking-state-capacity", "date": "2024-10-09", "relation": "echoes", "source_ref": "SC33", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "critiques"},
+    {"id": "K2", "name": "State capacity as circular relabelling of good outcomes", "description": "Critique that state capacity is inferred from the outcomes it is meant to explain, so 'capacity causes development' reduces to 'good government is good'; correlated good outcomes may instead reflect wider social capacity (wealth, trust, skills) or reverse causation", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Hypothetical 'social capacity' theory of development", "kind": "analogy", "apt": true, "note": "Fairly shows how a capacity concept inferred from outcomes becomes circular"},
+    {"id": "A2", "name": "Willie Sutton 'that's where the money is' (rich places host big governments)", "kind": "analogy", "apt": true, "note": "Reasonable illustration of reverse causation, with San Francisco and New York as examples"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0856", "resolved": false, "raised_by_paper": true, "how": "Caplan concedes the research has value but does not say what replaces the concept for comparison"},
+    {"id": "O2", "text": "Quasi-experimental studies using historical instruments identify causal effects of state capacity, so the literature is not merely correlational", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "State capacity can be measured with input indicators (tax take, census frequency, bureaucratic quality) independently of development outcomes", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Circularity critiques of governance measures predate it (Kurtz and Schrank 2007), but turning the charge on the state capacity concept, with the 'social capacity' reductio, is a new application.", "refs": ["P1", "K2"]},
+    "anchoring":  {"score": 2, "reason": "Rests on a hypothetical and an anecdote-style analogy; both are apt as illustrations but no working cases or studies anchor the argument.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 1, "reason": "A critique with no proposal beyond a general call to study social capacity; nothing to pilot or test.", "refs": ["K2"]},
+    "resilience": {"score": 2, "reason": "Concedes the research has value but leaves open the strongest replies: causal quasi-experiments and input-based measures, neither discussed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, conversational blog post; opens with a mock theory, uses a numbered list of reasons and ends on a quip; human-typical asides."}
+}

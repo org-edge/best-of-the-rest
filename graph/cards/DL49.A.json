@@ -1,0 +1,47 @@
+{
+  "source_id": "DL49", "scorer": "A", "read_depth": "full", "first_public": "2022-10-19", "first_public_basis": "World Bank Let's Talk Development blog post (cross-posted to DemocracySpot 2022-10-20)",
+  "claims": [
+    {"id": "C1", "text": "On Change.org women create fewer petitions than men but their petitions succeed more often, so successful petitions sit closer to women's issue priorities", "kind": "empirical", "use": "Shows unequal participation need not produce unequal outcomes",
+     "verdict": "fits", "note": "Paper: women 57% of users, 44% of creators, about 1.4 times as likely to win; success measured in 9 countries and gender inferred from names",
+     "sources": [{"url": "https://openknowledge.worldbank.org/bitstreams/3c93f586-926e-5313-9aeb-72d083b8bab1/download", "title": "The Haves and the Have Nots: Civic Technologies and the Pathways to Government Responsiveness (WB PRWP 10195)", "date": "2022-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In Rio Grande do Sul's participatory budget vote, online voters differed demographically from offline voters but this did not change which projects were funded", "kind": "empirical", "use": "Shows institutional design (redistributive allocation) can absorb participation skew",
+     "verdict": "fits", "note": "Online voters were younger, richer in education, male and white, yet vote shares were similar; online votes changed the result in 2 of 28 districts",
+     "sources": [{"url": "https://openknowledge.worldbank.org/bitstreams/3c93f586-926e-5313-9aeb-72d083b8bab1/download", "title": "WB PRWP 10195", "date": "2022-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "None of the four cases shows inequality in who participates translating directly into inequality in who benefits", "kind": "causal", "use": "Main conclusion that civic tech is neither inherently good nor bad for equality",
+     "verdict": "fits", "note": "Paper finds at least one link of the chain breaks in every case, but notes small age effects in FixMyStreet fix rates and that four illustrative cases do not generalise",
+     "sources": [{"url": "https://openknowledge.worldbank.org/bitstreams/3c93f586-926e-5313-9aeb-72d083b8bab1/download", "title": "WB PRWP 10195", "date": "2022-09", "stance": "supports", "read": true},
+                 {"url": "https://openknowledge.worldbank.org/entities/publication/4d13d4dc-fa3b-576c-8eeb-5e346dee712f/full", "title": "WB PRWP 10195 record and abstract", "date": "2022-09", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The Unheavenly Chorus: Unequal Political Voice and the Broken Promise of American Democracy (Schlozman, Verba and Brady)", "url": "", "date": "2012", "relation": "Documents how participation inequality, including online, maps onto unequal political voice; the source tests whether it carries through to outcomes", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Myth of Digital Democracy (Hindman)", "url": "", "date": "2009", "relation": "Argues online participation reproduces elite dominance; the assumption the source challenges", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Who benefits from civic technology? (mySociety, Rumbul)", "url": "https://www.mysociety.org/2015/10/28/who-benefits-from-civic-technology/", "date": "2015-10", "relation": "Earlier survey of who uses civic tech across countries, stopping at the participant stage", "found_by": "terms"},
+    {"id": "P4", "title": "Varieties of Participation in Complex Governance (Fung)", "url": "", "date": "2006-12", "relation": "Argues participatory institution design determines who participates and with what effect", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Participation-chain analysis of civic tech", "description": "Trace inequality through each link from digital divide to participants, demands and policy outcomes, treating platforms as political institutions whose design can break or amplify the link between who participates and who benefits", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0559", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0814", "apt": true, "note": "Online PB vote case"},
+    {"id": "A2", "ref": "PR-0815", "apt": true, "note": "FixMyStreet and Change.org cases"},
+    {"id": "A3", "name": "Iceland crowdsourced constitution (2011)", "kind": "case", "apt": true, "note": "Unequal participation with no policy effect because the draft was not ratified"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Civic tech widens the digital divide, so it empowers the already empowered", "resolved": true, "raised_by_paper": true, "how": "Shows across four cases that participant skew did not carry through to outcomes because of platform and government design"},
+    {"id": "O2", "text": "Four illustrative cases chosen by the authors cannot support a general conclusion about civic tech", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "Outcome equality in cases with tiny budgets, low petition success or unratified results says little about whose issues reach the agenda in consequential decisions", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Civic tech, it seems, is not inherently good nor bad", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Takes the known participation-inequality debate and institutional-design argument a step further by tracing the full chain to outcomes across platforms.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Grounded in four real platforms with outcome data, all apt.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Identifies design features that break the chain (redistributive allocation, signer-driven success) but offers no design guidance beyond treating platforms as institutions.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the digital-divide objection but not case selection or the low stakes of the outcomes measured.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short research-summary blog post, plain and measured, with a hedged punchline conclusion."}
+}

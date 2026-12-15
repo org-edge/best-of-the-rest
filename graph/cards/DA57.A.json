@@ -1,0 +1,53 @@
+{
+ "source_id": "DA57", "scorer": "A", "read_depth": "full",
+ "first_public": "2019-04", "first_public_basis": "Report dated April 2019 (Involve/Communications Chambers for the ODI)",
+ "claims": [
+  {"id": "C1", "text": "inBloom, a US student-data sharing initiative, closed about a year after launch because of public concern over how data would be used",
+   "kind": "precedent", "use": "Main cautionary example that data sharing without legitimate, accountable decision-making fails",
+   "verdict": "fits", "note": "inBloom launched publicly in early 2013 with $100m Gates/Carnegie backing and announced its wind-down in April 2014 after privacy backlash and New York's withdrawal",
+   "sources": [{"url": "https://www.edweek.org/technology/inbloom-to-shut-down-amid-growing-data-privacy-concerns/2014/04", "title": "Education Week: inBloom to shut down amid growing data-privacy concerns", "date": "2014-04-21", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The Royal Free NHS trust's sharing of patient data with DeepMind was found to breach data protection law, showing the legitimacy costs of opaque data-sharing decisions",
+   "kind": "precedent", "use": "Second cautionary example motivating transparency and engagement in data trust decisions",
+   "verdict": "fits", "note": "ICO ruled on 3 July 2017 that the Royal Free breached the DPA 1998 in giving about 1.6 million patients' records to DeepMind; patients not adequately informed",
+   "sources": [{"url": "https://www.hsfkramer.com/notes/data/2017-07/google-deepmind-trial-failed-to-comply-with-data-protection-law", "title": "Herbert Smith Freehills: Google DeepMind trial failed to comply with data protection law", "date": "2017-07", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-1310", "use": "The pilots show data trusts are at an early stage, so decision processes must be designed case by case rather than from a template"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Ostrom: Governing the Commons (design principles for collective resource institutions)", "url": "", "date": "1990", "relation": "General design principles for self-governing shared-resource institutions (collective-choice arrangements, monitoring, graduated sanctions, conflict resolution); DA57 applies comparable lifecycle governance choices specifically to data trusts and adds deliberative engagement", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Fung: Varieties of Participation in Complex Governance", "url": "https://doi.org/10.1111/j.1540-6210.2006.00667.x", "date": "2006-12", "relation": "Design space of who participates, how they communicate and how much authority they have; DA57 maps similar choices onto data trust stages", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Delacroix and Lawrence: Bottom-up data trusts", "url": "https://papers.ssrn.com/abstract=3265315", "date": "2018-10", "relation": "Proposes data trusts as legal trusts with fiduciary trustees; DA57 cites it but focuses on decision processes rather than legal form", "found_by": "graph"},
+  {"id": "P4", "title": "Hall and Pesenti: Growing the AI industry in the UK", "url": "", "date": "2017-10", "relation": "Coined the policy use of 'data trust' as repeatable data-sharing frameworks; DA57 operationalises governance for that idea", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0693", "relation": "extends"},
+  {"id": "K2", "ref": "K-0376", "relation": "describes"},
+  {"id": "K3", "name": "Lifecycle decision-making design for data trusts", "description": "Design a data trust's decision processes stage by stage (scope, co-design, operate, evaluate and retire), trading accountability (inclusivity, responsiveness, transparency) against effectiveness (speed, efficiency, scalability), with deliberation used where decisions are genuinely open", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-1151", "apt": true, "note": "The three ODI pilots are the report's own evidence base"},
+  {"id": "A2", "name": "inBloom student data initiative (2013-14)", "kind": "case", "apt": true, "note": "Data-sharing failure from loss of public legitimacy"},
+  {"id": "A3", "name": "Royal Free / DeepMind patient data sharing (2015-17)", "kind": "case", "apt": true, "note": "Opaque data-sharing decision found unlawful"},
+  {"id": "A4", "name": "UK trust ports", "kind": "institution", "apt": true, "note": "Independent statutory trusts run for stakeholders' benefit, a governance analogue for trustee-led bodies"},
+  {"id": "A5", "ref": "PR-1447", "apt": true, "note": "Example of governed access to sensitive administrative data via an approvals process"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Majority voting among data providers lets powerful parties dominate and block socially valuable uses", "resolved": true, "raised_by_paper": true, "how": "Recommends trustee discretion bounded by accountability mechanisms rather than member votes"},
+  {"id": "O2", "text": "Too many veto points and complex processes paralyse a data trust", "resolved": true, "raised_by_paper": true, "how": "Advises limiting veto rights and keeping processes proportionate to scale and stakes"},
+  {"id": "O3", "ref": "OB-0407", "resolved": true, "raised_by_paper": true, "how": "Engage only where decisions are genuinely open to influence and report back how input was used"},
+  {"id": "O4", "ref": "OB-1412", "resolved": false, "raised_by_paper": false, "how": "Not addressed; assumes data holders opt in voluntarily, which the food-waste pilot's unclear benefits suggest they may not"},
+  {"id": "O5", "ref": "OB-0374", "resolved": false, "raised_by_paper": true, "how": "Acknowledges the accountability-speed trade-off but offers no evidence that deliberative stages can run at operational speed"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "A data trust is not a 'quick fix' to complex governance issues.", "where": "Executive summary"},
+  {"id": "Q2", "text": "Data trusts don't solve governance complexity", "where": "Section 7, governance and technology"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Applies familiar participatory-design and commons-governance choices to the new data trust form; the lifecycle framework is a useful synthesis rather than a new mechanism.", "refs": ["P1", "P2", "K3"]},
+  "anchoring": {"score": 4, "reason": "Grounded in three real pilots plus apt cautionary cases (inBloom, Royal Free) and institutional analogues such as trust ports and the ADRN.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+  "mechanism": {"score": 3, "reason": "Gives a stage-by-stage menu of options and pilot-specific next steps, but no worked decision rules, funding model or test of whether the processes deliver legitimacy.", "refs": ["K3", "Q1"]},
+  "resilience": {"score": 3, "reason": "Answers capture by dominant members, veto paralysis and participation washing, but not the lack of leverage over unwilling data holders or the cost of slow deliberation.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Plain consultancy report prose with tables and options lists; measured, few intensifiers, UK spelling."}
+}

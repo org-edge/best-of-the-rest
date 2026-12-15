@@ -1,0 +1,197 @@
+{
+ "source_id": "IG77",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-12-11",
+ "first_public_basis": "ICANN CPWG mailing list post date (opening message; reply texts not rendered)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "International air travel has been governed since the 1940s by two interdependent bodies, the UN treaty agency ICAO and the industry body IATA, with IATA input to ICAO standards",
+   "kind": "precedent",
+   "use": "the model proposed for Internet governance",
+   "verdict": "fits",
+   "note": "IATA's history: its post-1945 Articles commit it to cooperate with ICAO and airlines gave vital input to ICAO standards completed by 1949.",
+   "sources": [
+    {
+     "url": "https://www.iata.org/en/about/history/history-early-days/",
+     "title": "IATA history: early days",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Sanctioned Russian airline S7 remains an IATA member",
+   "kind": "empirical",
+   "use": "evidence the model holds even between hostile states",
+   "verdict": "fits",
+   "note": "IATA member list (2026 snapshot) includes S7 Airlines and no IATA suspension was found; in April 2022 S7 was suspended only from the oneworld alliance. Weak as-of evidence: membership inferred continuous.",
+   "sources": [
+    {
+     "url": "https://www.iata.org/en/about/members/airline-list/?page=31",
+     "title": "IATA current airline members (page 31)",
+     "date": "2026-10",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://airwaysmag.com/s7-suspended-oneworld",
+     "title": "S7 Airlines is suspended from oneworld alliance",
+     "date": "2022-04-21",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The two-body aviation model avoids both full government capture and full commercial capture",
+   "kind": "causal",
+   "use": "the key reason the model is said to beat ICANN",
+   "verdict": "overstated",
+   "note": "IATA tariff conferences coordinated fares under US antitrust immunity from 1946 until challenged in 1979 and restructured, a long episode of industry cartel-like coordination the post does not mention.",
+   "sources": [
+    {
+     "url": "https://www.iata.org/en/about/history/history-two-tier-IATA/",
+     "title": "IATA history: two-tier IATA",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Report of the Working Group on Internet Governance (WGIG)",
+   "url": "",
+   "date": "2005",
+   "relation": "Set out alternative models mixing intergovernmental and private roles for Internet oversight; the post proposes a specific paired treaty-body/industry-body variant",
+   "source_ref": "IG57",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Nye, The Regime Complex for Managing Global Cyber Activities",
+   "url": "",
+   "date": "2014",
+   "relation": "Describes Internet governance as a loosely coupled complex of state and private regimes rather than a single model",
+   "source_ref": "IG65",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Paired treaty-body and industry-body Internet governance (ICAO/IATA model)",
+   "description": "An intergovernmental agency and an industry association with distinct, interdependent roles jointly set Internet standards and policy, each checking the other's capture",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0402",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "ICAO and IATA joint governance of international civil aviation",
+   "kind": "institution",
+   "apt": true,
+   "note": "structurally comparable technical coordination, though aviation is safety-led and IATA long coordinated fares"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0056",
+   "apt": true,
+   "note": "the model criticised"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The Internet is the first and a successful instance of multistakeholder governance, with ICANN as its exemplar",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Points to aviation's multistakeholder arrangement since the 1940s"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1590",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "A treaty agency for Internet matters could let states legitimise content controls; not discussed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1110",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  },
+  {
+   "id": "O4",
+   "text": "IATA's history of fare coordination under antitrust immunity shows the industry body can itself be a vehicle of commercial capture",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "we have neither full government capture nor full commercial capture",
+   "where": "opening message"
+  },
+  {
+   "id": "Q2",
+   "text": "the misbelief that ICANN is a public-serving example of it",
+   "where": "closing list"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "WGIG already canvassed mixed state-private models; a named, paired treaty-body/industry-body design borrowed from aviation is a new application.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "One apt, real precedent, but the aviation analogy is asserted rather than worked through.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Names the two-body structure but not which bodies, what powers, or how to get there from ICANN.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Rebuts the 'first multistakeholder' claim but ignores state-control, great-power and industry-cartel objections.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Mailing-list polemic: first person, dashes and asides, a closing list of three things that must change."
+ }
+}

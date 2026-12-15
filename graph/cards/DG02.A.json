@@ -1,0 +1,50 @@
+{
+  "source_id": "DG02", "scorer": "A", "read_depth": "full", "first_public": "2019", "first_public_basis": "Government Information Quarterly 36(4), 2019; no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "Italy built its government-as-a-platform as legally mandated shared platforms (pagoPA, SPID, ANPR, CIE) whose adoption was still partial", "kind": "empirical", "use": "The case on which the orchestration argument rests",
+     "verdict": "fits", "note": "Dec 2017 progress report: about 2 million SPID identities, 33 municipalities fully on ANPR with 900 in testing, pagoPA transactions growing but short of target",
+     "sources": [{"url": "https://www.agendadigitale.eu/documenti/piunno-il-nostro-anno-passato-a-cambiare-la-pa-i-traguardi-e-il-futuro/", "title": "Team Digitale, Il nostro anno passato a cambiare la PA (Agenda Digitale)", "date": "2017-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Unorchestrated platform interdependencies can destroy public value, e.g. linking mobility access to the CIE excluding foreigners, or real-time waiting-list data letting private providers raise prices", "kind": "causal", "use": "The only evidence that orchestration is needed; carries the paper's central claim",
+     "verdict": "unverifiable", "note": "Both are hypothetical scenarios built by the authors; no observed case is given and none was found",
+     "sources": []},
+    {"id": "C3", "text": "Platform efficiency gains do not by themselves secure public value", "kind": "causal", "use": "Premise motivating the shift from efficiency to orchestration",
+     "verdict": "fits", "note": "Brown et al. find UK GaaP efforts built sound architecture but failed to create a market dynamic or better services",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf", "title": "Brown, Fishenden, Thompson, Venters, Appraising the impact and role of platform models and GaaP in UK government public service reform", "date": "2017-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Brown, Fishenden, Thompson and Venters, Appraising the impact and role of platform models and Government as a Platform (GaaP) in UK Government public service reform (GIQ)", "url": "https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf", "date": "2017", "relation": "Already argues GaaP is an organisational and economic model, not just architecture, and that efficiency does not guarantee better services; cited", "found_by": "terms"},
+    {"id": "P2", "title": "Dhanaraj and Parkhe, Orchestrating Innovation Networks (Academy of Management Review 31(3))", "url": "https://www.uio.no/studier/emner/matnat/ifi/IN4150/h22/literature/lecture-6/orchestrating-innovation-networks.pdf", "date": "2006-07", "relation": "Defines orchestration as a hub's deliberate actions to create and capture value in a network it does not command; the paper transfers this to the state as hub", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Janssen and Estevez, Lean government and platform-based governance (GIQ)", "url": "", "date": "2013", "relation": "Platform-based governance with orchestration by government; cited, paper says it omits technical architecture design", "found_by": "snowball"},
+    {"id": "P4", "title": "O'Reilly, Government as a Platform", "url": "", "date": "2011", "relation": "Source of the GaaP idea centred on openness and efficiency", "found_by": "graph"},
+    {"id": "P5", "title": "Moore, Creating Public Value", "url": "", "date": "1995", "relation": "Strategic triangle used as the public value frame", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0021", "relation": "extends"},
+    {"id": "K2", "name": "Public-value orchestration of government platforms", "description": "Government actively configures the technical and institutional settings of a platform of platforms, ex ante (data access) and ex post (closing or limiting APIs), so co-production yields public value rather than only efficiency", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0136", "apt": true, "note": "SPID and CIE as components of Italy's platform of platforms"},
+    {"id": "A2", "ref": "PR-0118", "apt": true, "note": "UK GDS model said to inspire the Italian plan"},
+    {"id": "A3", "name": "Milan E015 Expo digital ecosystem", "kind": "institution", "apt": true, "note": "Regional API ecosystem cited as inspiration"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Tying services to a national ID platform excludes foreigners and non-residents", "resolved": false, "raised_by_paper": true, "how": "Named as a risk the orchestrator must manage; no design given"},
+    {"id": "O2", "text": "Opening public data through platforms lets private third parties exploit it, e.g. to raise prices", "resolved": true, "raised_by_paper": true, "how": "Proposes ex post orchestration by limiting or closing APIs"},
+    {"id": "O3", "text": "Platform theory comes from the private sector and may not fit public organisations", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation"},
+    {"id": "O4", "text": "A central orchestrator can itself be captured or unaccountable, and centralised GaaP was already criticised as top-down in the UK", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "efficiency does not guarantee public value", "where": "p. 1"},
+    {"id": "Q2", "text": "the GaaP is a platform of platforms", "where": "pp. 3-4"},
+    {"id": "Q3", "text": "public value is only created if the platform configuration is properly orchestrated.", "where": "p. 12"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Transfers network orchestration (Dhanaraj and Parkhe) to GaaP, after Brown et al. had already separated GaaP's efficiency from its service value; a new application rather than a new concept.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Grounded in Italy's real platforms and the UK and Milan models it drew on, all apt.", "refs": ["A1", "A2", "A3", "C1"]},
+    "mechanism":  {"score": 3, "reason": "Names ex ante and ex post orchestration levers but not who orchestrates, by what rules, or how to test the effect.", "refs": ["K2", "Q3", "C2"]},
+    "resilience": {"score": 2, "reason": "Only the third-party exploitation risk is answered; exclusion, theory fit and orchestrator accountability stay open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Standard information-systems case-study prose; long framework sections, modest claims, few rhetorical devices."}
+}

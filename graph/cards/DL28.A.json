@@ -1,0 +1,46 @@
+{
+ "source_id": "DL28", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-03-25", "first_public_basis": "Substack post date (Mar 25; page metadata 2026)",
+ "claims": [
+  {"id": "C1", "ref": "CL-1177", "use": "PB has spread widely (cited as over 11,500 processes), showing budget participation is possible"},
+  {"id": "C2", "ref": "CL-1100", "use": "conceded limit: PB usually covers only a small share of budgets"},
+  {"id": "C3", "text": "Participatory grant-making has existed for some time but is not widely adopted by funders",
+   "kind": "empirical", "use": "precedent that funders can share budget decisions with communities, yet rarely do",
+   "verdict": "fits", "note": "Ford Foundation review calls it 'still the exception'; history is longer than the post's ~15 years (1970s social change funds).",
+   "sources": [{"url": "https://www.fordfoundation.org/wp-content/uploads/2017/11/participatory_grantmaking-lmv7.pdf", "title": "Gibson, Participatory Grantmaking: Has Its Time Come? (Ford Foundation)", "date": "2017-11", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Communities consulted on development and nonprofit projects are rarely shown the project budget, and participation stops before the budget",
+   "kind": "empirical", "use": "the core diagnosis the budget audit is meant to fix",
+   "verdict": "unverifiable", "note": "Rests on the author's own experience; no systematic data. A U4 study of water projects found budgets were shared but poorly understood, so practice varies.",
+   "sources": [{"url": "https://www.u4.no/publications/social-accountability-and-water-integrity-learning-from-experiences-with-participatory-and-transparent-budgeting-in-ethiopia-and-nepal/shortversion", "title": "Otto, Clement and Van Driel, Social accountability and water integrity (U4)", "date": "2019-09", "stance": "context", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Arnstein, A Ladder of Citizen Participation", "url": "", "date": "1969", "relation": "Consultation without power as tokenism; the post applies this to the budget line. Not cited.", "found_by": "graph"},
+  {"id": "P2", "title": "Gibson, Participatory Grantmaking: Has Its Time Come? (Ford Foundation)", "url": "https://www.fordfoundation.org/wp-content/uploads/2017/11/participatory_grantmaking-lmv7.pdf", "date": "2017-11", "relation": "Ceding funding decisions to communities, with transparency practices; the post narrows it to reading project budgets with communities. Field cited, report not.", "found_by": "vocabulary"},
+  {"id": "P3", "title": "MKSS social audits and public hearings (jan sunwai), Rajasthan", "url": "", "date": "1994", "relation": "Communities read and contest project expenditure records in public; the closest practice to a community budget audit. Not cited.", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Otto et al., participatory and transparent budgeting in water projects (U4)", "url": "https://www.u4.no/publications/social-accountability-and-water-integrity-learning-from-experiences-with-participatory-and-transparent-budgeting-in-ethiopia-and-nepal/shortversion", "date": "2019-09", "relation": "Evidence on what happens when project budgets are shared with communities (comprehension, elite capture). Not cited.", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Budget audit of participatory projects", "description": "Reading a nonprofit or development project budget as a political document: who appears in line items and at what rates, what is missing (translation, childcare, transport, rest), and who has seen it, with community members reviewing drafts before finalisation", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0413", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0668", "apt": true, "note": "Used carefully: the post concedes municipal PB has mandates and accountability nonprofits lack."},
+  {"id": "A2", "name": "Participatory grantmaking funds (e.g. FundAction, Disability Rights Fund)", "kind": "institution", "apt": true, "note": "Funders sharing allocation decisions with communities."}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Donor restrictions and confidentiality rules prevent organisations from sharing budgets with communities", "resolved": false, "raised_by_paper": true, "how": "Called valid in the current system but said to protect institutions; no route around donor terms."},
+  {"id": "O2", "text": "Showing budgets will confuse communities or raise expectations the project cannot meet", "resolved": true, "raised_by_paper": true, "how": "Suggests sharing partial figures and bringing one or two members in to review a draft, which limits both risks."},
+  {"id": "O3", "text": "Overhead ratios will be misread as waste once budgets are shown", "resolved": false, "raised_by_paper": true, "how": "Listed; answered only by inviting communities into overhead discussions."},
+  {"id": "O4", "text": "One or two invited reviewers may be unrepresentative or captured by local elites, so budget review can legitimise rather than shift decisions", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [{"id": "Q1", "text": "where the budget goes to die", "where": "opening"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Applies Arnstein-style critique and participatory grantmaking to project budgets; social audits already had communities read project spending.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Porto Alegre PB and participatory grantmaking are apt and used with their limits acknowledged, but no case of nonprofit budget-sharing is shown.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 3, "reason": "A concrete budget-audit checklist and a draft-review step that could be piloted; who decides and how donor terms are handled are missing.", "refs": ["K1"]},
+  "resilience": {"score": 2, "reason": "Names six institutional objections but answers only the confusion/expectations one; donor restrictions and elite capture stay open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "First-person practitioner essay; short punchy openers, lists of questions, some 'not X but Y' framing, activist vocabulary."}
+}

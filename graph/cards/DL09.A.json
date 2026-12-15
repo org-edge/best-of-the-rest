@@ -1,0 +1,239 @@
+{
+ "source_id": "DL09",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-06",
+ "first_public_basis": "arXiv v1, 20 June 2023",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Polis has been adopted by governments (e.g. Taiwan) and numerous municipalities, so improvements to it have real-world reach",
+   "kind": "precedent",
+   "use": "Establishes that LLM augmentation of Polis matters for actual public engagement",
+   "verdict": "fits",
+   "note": "Case studies show national and local government uses (Taiwan, Austria, Uruguay, Bowling Green); the Singapore and Finland mentions are not on that page but the core claim holds.",
+   "sources": [
+    {
+     "url": "https://compdemocracy.org/case-studies",
+     "title": "Computational Democracy Project case studies",
+     "date": "2025",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "LLMs can predict how participants will vote on unseen comments with good calibration, making vote imputation feasible",
+   "kind": "empirical",
+   "use": "Basis for the proposed use of vote prediction to amplify participants' voices and fill sparse vote matrices",
+   "verdict": "fits",
+   "note": "Consistent with earlier evidence that conditioned LLMs can emulate subgroup response distributions; the paper's own test is a single conversation and qualitative.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2209.06899",
+     "title": "Out of One, Many: Using Language Models to Simulate Human Samples",
+     "date": "2022-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "LLM outputs carry political bias, aligning more with the socially progressive opinion group, so summaries and votes can misrepresent groups",
+   "kind": "empirical",
+   "use": "Central risk motivating the human-in-the-loop safeguards",
+   "verdict": "fits",
+   "note": "Independent work found LM opinions misaligned with many US groups and RLHF models leaning left.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2303.17548v1",
+     "title": "Whose Opinions Do Language Models Reflect?",
+     "date": "2023-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Polis: Scaling deliberation by mapping high dimensional opinion spaces (Small et al.)",
+   "url": "https://www.gwern.net/doc/sociology/2021-small.pdf",
+   "date": "2021",
+   "relation": "Describes the base platform; the new paper adds LLM-based topic modelling, summarisation, consensus drafting and vote imputation",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Fine-tuning language models to find agreement among humans with diverse preferences (Bakker et al., DeepMind)",
+   "url": "",
+   "date": "2022-11",
+   "relation": "Already showed LLM-generated consensus statements rated acceptable across diverse groups; the new paper applies the idea inside a deployed deliberation platform",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Out of One, Many (Argyle et al.)",
+   "url": "https://arxiv.org/abs/2209.06899",
+   "date": "2022-09",
+   "relation": "Silicon sampling of opinion distributions, the basis for vote prediction; the paper adds the normative limit that simulation must not replace participants",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Deliberatorium and computer-supported argument mapping for large-scale deliberation (Klein)",
+   "url": "",
+   "date": "2011",
+   "relation": "Earlier automation of large-scale online deliberation facilitation, without LLMs",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "AI can help humans find common ground in democratic deliberation (Habermas Machine, Tessler et al.)",
+   "url": "",
+   "date": "2024-10",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0430",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "LLM-augmented opinion mapping with human-in-the-loop safeguards",
+   "description": "Using LLMs to topic-model, summarise, draft consensus statements and impute votes in large-scale deliberation platforms, with participant review of outputs, disclosure of machine content, and a bar on replacing participants with simulations",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0163",
+   "apt": true,
+   "note": "vTaiwan's Polis deployments show the platform feeding government decisions"
+  },
+  {
+   "id": "A2",
+   "name": "Bowling Green, Kentucky 2018 Polis conversation",
+   "kind": "case",
+   "apt": true,
+   "note": "Used as the test dataset; a real municipal deployment with about 2,000 participants"
+  },
+  {
+   "id": "A3",
+   "name": "X/Twitter Community Notes bridging-based ranking",
+   "kind": "institution",
+   "apt": true,
+   "note": "Large-scale use of Polis-style cross-group agreement scoring"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "LLM political bias may systematically misrepresent opinion groups in summaries, consensus statements and imputed votes",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Measures the bias and proposes participant review, but offers no correction method"
+  },
+  {
+   "id": "O2",
+   "text": "Cheap vote simulation creates incentives to replace real participants with simulated ones",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Rejects replacement as invalid, a normative stance with no institutional guard against self-interested organisers"
+  },
+  {
+   "id": "O3",
+   "text": "Undisclosed LLM-generated comments could sway voting and distort the opinion map",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes disclosure and limits, while noting disclosure itself affects votes"
+  },
+  {
+   "id": "O4",
+   "text": "Automated moderation may be biased against marginalised communities",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Limits LLM moderation to a human-review queue and leaves the rest to comment routing"
+  },
+  {
+   "id": "O5",
+   "text": "Evidence for the benefits is qualitative, from one model and few conversations, with no participant validation, so the claimed gains are unproven",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O6",
+   "text": "Participants could game LLM summarisers and vote imputation with adversarial or injected text",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "reject as invalid",
+   "where": "vote prediction section, on replacing participants with simulations"
+  },
+  {
+   "id": "Q2",
+   "text": "nearly perfectly statistically calibrated",
+   "where": "Section 3, vote prediction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A careful new application: LLM consensus drafting (P2) and opinion simulation (P3) already existed, and the paper maps them onto a deployed platform (P1, K1) with a safeguard framework.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in working deployments of the same platform and its bridging logic in Community Notes, all apt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Working prototypes with prompts for each task and concrete safeguards, but no evaluation protocol or metrics, and consensus statements untested with participants.",
+   "refs": [
+    "K2",
+    "Q2",
+    "O5"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names the key risks candidly but resolves only moderation bias; bias, substitution incentives and gaming remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Technical-report prose, measured and hedged, numbered sections with lists of risks; no rhetorical drama."
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "source_id": "PL14", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-09", "first_public_basis": "Symposium PDF on law.berkeley.edu (Sept 2024 upload); written before the NetChoice decision; FALR online date 12 Nov 2024",
+  "claims": [
+    {"id": "C1", "text": "Section 230 was the main basis of decision in about 42% of 500-plus platform cases (Internet Association review)", "kind": "statistic",
+     "use": "Shows Section 230 disposes of many cases before substantive law is applied, the source of 'interpretive debt'",
+     "verdict": "fits", "note": "IA reviewed 516 cases; 230 was the primary basis in 42%",
+     "sources": [{"url": "https://blog.ericgoldman.org/archives/2020/08/comments-on-the-internet-associations-empirical-study-of-section-230-cases.htm", "title": "Comments on the Internet Association's Empirical Study of Section 230 Cases (Goldman)", "date": "2020-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Many claims against platforms would fail on other grounds without Section 230, so little substantive common law of moderation has developed", "kind": "causal",
+     "use": "Supports the claim that 230 lets courts avoid building substantive platform law",
+     "verdict": "fits", "note": "Goldman reports a significant number of claims failed without 230, dismissed as meritless or on other grounds",
+     "sources": [{"url": "https://blog.ericgoldman.org/archives/2020/08/comments-on-the-internet-associations-empirical-study-of-section-230-cases.htm", "title": "Comments on the Internet Association's Empirical Study of Section 230 Cases (Goldman)", "date": "2020-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "FOSTA, the one major legislative carve-out from Section 230, did little to achieve its aims and caused collateral harm by pushing platforms to remove sex-work content", "kind": "empirical",
+     "use": "Case study that legislating against 230 without substantive design pays the 'legislative debt' badly",
+     "verdict": "fits", "note": "GAO: only one prosecution under FOSTA section 3 by 2021; market fragmented overseas, making enforcement harder",
+     "sources": [{"url": "https://www.gao.gov/products/gao-21-385", "title": "Sex Trafficking: Online Platforms and Federal Prosecutions (GAO-21-385)", "date": "2021-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Internet Will Not Break: Denying Bad Samaritans Section 230 Immunity (Citron and Wittes)", "url": "https://papers.ssrn.com/abstract=3007720", "date": "2017", "relation": "Argues 230's breadth blocks redress and proposes a reasonableness condition; Reid instead diagnoses the missing substantive law and First Amendment doctrine behind any reform", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Power Without Responsibility: Intermediaries and the First Amendment (Tushnet)", "url": "", "date": "2008", "relation": "Earlier account of how 230 shields intermediaries from both speech duties and liability, leaving their First Amendment status unsettled", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Comments on the IA empirical study (Goldman)", "url": "https://blog.ericgoldman.org/archives/2020/08/comments-on-the-internet-associations-empirical-study-of-section-230-cases.htm", "date": "2020-08", "relation": "Notes other law often reaches the same result, so 230 reform alone changes little; Reid builds this into the need to specify replacement law", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Section 230 interpretive and legislative debt", "description": "By pre-empting cases and absorbing legislative attention, Section 230 has left courts without substantive platform law and First Amendment precedent and legislatures without platform rules, a deferred cost that must be paid before platforms can be regulated", "relation": "proposes"},
+    {"id": "K2", "name": "Three-part test for platform regulation proposals", "description": "A reform must state a substantive obligation, a Section 230 carve-out or reading that lets it apply, and a theory for surviving First Amendment scrutiny", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0344", "apt": true, "note": "The statute whose effects the paper analyses"},
+    {"id": "A2", "name": "DMCA Section 512 notice-and-takedown", "kind": "institution", "apt": true, "note": "Most developed platform regime, showing stable regulation is possible"},
+    {"id": "A3", "name": "FOSTA-SESTA (2018)", "kind": "case", "apt": true, "note": "Carve-out without substantive design and its collateral harms"},
+    {"id": "A4", "name": "USTA v. FCC net neutrality rulings", "kind": "case", "apt": true, "note": "Carriage regulation of ISPs upheld, a contrast for platform carriage rules"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0945", "resolved": true, "raised_by_paper": true, "how": "Sets aside the feature-or-bug debate and argues either side must specify the substantive law that would follow"},
+    {"id": "O2", "text": "Courts cannot sensibly apply pre-Internet tort and contract law to platform moderation even if 230 is narrowed", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a reason the debt is hard to pay, not answered"},
+    {"id": "O3", "text": "The First Amendment itself, not Section 230, will block most carriage and moderation rules, as NetChoice may hold", "resolved": false, "raised_by_paper": true, "how": "The conclusion is made conditional on NetChoice not barring such regulation broadly"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a long-standing gap in the Supreme Court's First Amendment jurisprudence", "where": "introduction"},
+    {"id": "Q2", "text": "Section 230 effectively has obviated the need for either courts or legislatures", "where": "Part II"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Citron and Wittes, Tushnet and Goldman covered 230's breadth and pre-emption; tying it to the missing First Amendment doctrine through the interpretive and legislative 'debt' account is a new diagnosis not found in the prior work searched.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt precedents across regimes: DMCA 512, FOSTA, net neutrality cases and the 230 case law itself.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Offers a usable three-part test for reform proposals, but no worked substantive regime or path to apply it.", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 3, "reason": "Handles the feature-versus-bug debate; leaves the competence of courts and the independent First Amendment barrier open, the latter explicitly conditional.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Law-review prose with a sustained software-engineering metaphor; clear signposting, dense footnoting, little rhetorical heat."}
+}

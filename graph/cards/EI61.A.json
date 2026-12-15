@@ -1,0 +1,47 @@
+{
+  "source_id": "EI61", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-09-08", "first_public_basis": "Affidavit signing date; filed as Exhibit 6 in Pennsylvania Democratic Party v. Boockvar",
+  "claims": [
+    {"id": "C1", "text": "Absentee ballot fraud by voters is rare: News21 found about 491 alleged absentee fraud cases among about 2,068 alleged election-fraud cases nationally from 2000 to 2012", "kind": "statistic",
+     "use": "Core national evidence that mail ballots do not bring meaningful voter fraud",
+     "verdict": "fits", "note": "News21 database reported 2,068 alleged cases since 2000, 491 involving absentee ballots, against hundreds of millions of votes",
+     "sources": [{"url": "https://www.nbcnews.com/news/investigations/new-database-us-voter-fraud-finds-no-evidence-photo-id-flna936793", "title": "New database of US voter fraud finds no evidence that photo ID laws are needed (NBC/News21)", "date": "2012-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-1394", "use": "Social-science estimate that double voting is tiny, supporting rarity of voter fraud"},
+    {"id": "C3", "ref": "CL-1850", "use": "Shows the Heritage database, the main counter-source, mixes official misconduct with voter fraud and lacks a denominator"},
+    {"id": "C4", "ref": "CL-1398", "use": "Concedes the major absentee fraud case was a campaign operative's conspiracy, argued to be rare and detectable"},
+    {"id": "C5", "text": "Pennsylvania has very few recorded voter-fraud cases, and officials have found no evidence of systematic fraud", "kind": "empirical",
+     "use": "State-specific evidence for the court",
+     "verdict": "fits", "note": "In the 2012 voter ID case the Commonwealth stipulated it knew of no in-person voter fraud investigations or prosecutions; the absentee figures rest on Heritage and News21 counts",
+     "sources": [{"url": "https://www.huffpost.com/entry/pennsylvania-voter-id-trial_n_1697980/amp", "title": "Pennsylvania voter ID trial set to begin as state concedes it has no proof of in-person voter fraud (HuffPost)", "date": "2012-07", "stance": "supports", "read": true},
+                 {"url": "https://www.deseret.com/1994/2/19/19093044/vote-fraud-costs-pennsylvanian-state-senate-seat/", "title": "Vote fraud costs Pennsylvanian state Senate seat (Marks v. Stinson)", "date": "1994-02-19", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Minnite, The Myth of Voter Fraud (Cornell University Press)", "url": "https://muse.jhu.edu/book/27555", "date": "2010", "relation": "The author's own book making the same argument nationally; the affidavit updates it and applies it to Pennsylvania mail voting", "found_by": "terms"},
+    {"id": "P2", "title": "News21 Election Fraud database", "url": "https://www.nbcnews.com/news/investigations/new-database-us-voter-fraud-finds-no-evidence-photo-id-flna936793", "date": "2012-08", "relation": "Prior national case count the affidavit relies on", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0504", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1126", "apt": true, "note": "Shows absentee fraud requires an organised operative and is caught"},
+    {"id": "A2", "name": "Marks v. Stinson (1993-94 Pennsylvania state senate absentee fraud)", "kind": "case", "apt": true, "note": "Campaign-run absentee fraud voided by a federal court"},
+    {"id": "A3", "ref": "PR-1423", "apt": true, "note": "Counter-source examined and criticised"},
+    {"id": "A4", "name": "Pennsylvania mail-ballot safeguards (signatures, poll-book flags, bipartisan canvass, penalties)", "kind": "institution", "apt": true, "note": "Detection and deterrence mechanisms"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0862", "resolved": true, "raised_by_paper": true, "how": "Argues safeguards make absentee fraud detectable and that low case counts are not a detection artefact"},
+    {"id": "O2", "ref": "OB-1213", "resolved": true, "raised_by_paper": true, "how": "Separates voter fraud from official and campaign misconduct and treats absentee cases explicitly"},
+    {"id": "O3", "text": "Absentee voting is substantially fraudulent, as claimed by the President and campaign", "resolved": true, "raised_by_paper": true, "how": "Campaign discovery responses alleged no actual fraud in the June 2020 primary"},
+    {"id": "O4", "ref": "OB-0834", "resolved": false, "raised_by_paper": false, "how": "Coercion and loss of supervised secrecy in mail voting, stressed by the 2005 Carter-Baker report, are not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "exceedingly rare", "where": "summary of opinions"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies the author's own 2010 argument and the News21 counts to Pennsylvania mail voting; an update rather than a new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Uses apt cases on both sides (NC-9, Marks v. Stinson) plus Pennsylvania's actual safeguards.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Explains why absentee fraud stays rare (needs conspiracies, safeguards detect it), but as expert testimony proposes no design beyond existing safeguards.", "refs": ["A4", "C4"]},
+    "resilience": {"score": 4, "reason": "Resolves the detection, definition and campaign-claim objections; coercion in mail voting is left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Sworn expert affidavit; numbered paragraphs, careful definitions, dense with figures, restrained tone."}
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "DA72", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-10-29", "first_public_basis": "Oxford Faculty of Law blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0781", "use": "Core thesis: rights relating to data, not data as such, are what a trustee holds, so the property question does not block data trusts"},
+    {"id": "C2", "text": "The ODI-commissioned data trusts legal report concluded that because data is not property it cannot be the subject of a valid trust, so data trusts would need a redefinition of trust property", "kind": "empirical",
+     "use": "The position the post sets out to rebut",
+     "verdict": "unverifiable", "note": "The ODI landing page does not state the report's view, and Lau, Penner and Wong describe the ODI objection differently (public benefit, trustee profit); the report text itself was not reached",
+     "sources": [{"url": "https://theodi.org/article/data-trusts-legal-report/", "title": "ODI: Data trusts legal report", "date": "2019-04-14", "stance": "context", "read": true},
+                 {"url": "https://law.nus.edu.sg/wp-content/uploads/2020/04/019_2019_JeremiahJamesBenjamin.pdf", "title": "Lau, Penner and Wong, The Basics of Private and Public Data Trusts", "date": "2019-09", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "English law allows personal contractual rights, including non-assignable ones, to be held on trust (Don King v Warren; Barbados Trust v Bank of Zambia; Re Lehman)", "kind": "precedent",
+     "use": "Doctrinal anchor showing trusts attach to rights rather than to 'property' in the conversion sense",
+     "verdict": "fits", "note": "Don King held non-assignable personal contracts on trust; Barbados Trust held a declaration of trust is not an assignment caught by a ban on assignment",
+     "sources": [{"url": "https://swarb.co.uk/barbados-trust-company-ltd-v-bank-of-zambia-and-another-ca-27-feb-2007/", "title": "Barbados Trust Co v Bank of Zambia [2007] EWCA Civ 148 (case note, with Don King v Warren)", "date": "2007-02-27", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Lau, Penner and Wong, The Basics of Private and Public Data Trusts (NUS Law WP 2019/019)", "url": "https://law.nus.edu.sg/ewbclb/?p=2925", "date": "2019-09", "relation": "Already argued that any right with economic value, including rights to data, can be held on trust; the post acknowledges it. The post adds the general point that 'property' is context-specific", "found_by": "snowball"},
+    {"id": "P2", "title": "Delacroix and Lawrence, Bottom-up data trusts (IDPL 9(4))", "url": "https://www.repository.cam.ac.uk/items/2362bd5b-e82a-400c-b300-b42d908026da/full", "date": "2019-10-01", "relation": "Trustees exercise data subjects' GDPR rights rather than owning data; rejects data ownership. The post gives the doctrinal basis for the same move", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Don King Productions v Warren (Ch and CA)", "url": "https://swarb.co.uk/barbados-trust-company-ltd-v-bank-of-zambia-and-another-ca-27-feb-2007/", "date": "1998", "relation": "Existing doctrine that personal, non-assignable contractual rights can be trust assets, which the post applies to data", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0376", "relation": "extends"},
+    {"id": "K2", "name": "Right-specific test for data trust subject matter", "description": "Ask what specific right (contractual, statutory, a liberty) the data relationship gives the trustee, and whether that right can be held on trust, instead of asking whether data is property; 'property' is treated as context-specific across legal questions", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0693", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Solicitor's client account held on trust for clients", "kind": "analogy", "apt": true, "note": "Shows a trustee holding a personal right against a bank for beneficiaries"},
+    {"id": "A2", "name": "Bond trustees asserting bondholders' rights collectively", "kind": "institution", "apt": true, "note": "Model for a trustee asserting data subjects' rights collectively, conditional on assignability"},
+    {"id": "A3", "ref": "PR-0599", "apt": true, "note": "Cited only as evidence of demand for data trusts"},
+    {"id": "A4", "name": "OBG v Allan [2007] UKHL 21 (contractual rights not property for strict-liability interference)", "kind": "case", "apt": true, "note": "Shows 'property' answers a different question in tort than in trusts"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0817", "resolved": true, "raised_by_paper": true, "how": "Property is context-specific; trusts attach to rights held by the trustee"},
+    {"id": "O2", "ref": "OB-0819", "resolved": false, "raised_by_paper": true, "how": "Flags that collective assertion of GDPR rights depends on assignability, a 'big if', without answering it"},
+    {"id": "O3", "ref": "OB-0820", "resolved": false, "raised_by_paper": false, "how": "Only mentions recognising offshore purpose trusts via the Hague Convention; domestic civil-law limits not addressed"},
+    {"id": "O4", "ref": "OB-0821", "resolved": false, "raised_by_paper": false, "how": "Not addressed: controllers can rely on non-consent bases, so holding data subjects' rights may give little leverage"}
+  ],
+  "quotes": [{"id": "Q1", "text": "redefinition of trust property", "where": "describing the ODI report's conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The rights-not-data move was already made weeks earlier by Lau, Penner and Wong and by Delacroix and Lawrence; the post adds a clean doctrinal framing (context-specific property, right-specific test).", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 4, "reason": "Well anchored in working trust practice and case law (solicitor accounts, bond trustees, non-assignable contracts on trust) and the OBG v Allan contrast.", "refs": ["A1", "A2", "A4", "C3"]},
+    "mechanism": {"score": 3, "reason": "Gives a clear legal test for what can be held on trust and sketches how trustees could assert rights, but leaves the GDPR assignability step and the operating model open.", "refs": ["K2", "O2"]},
+    "resilience": {"score": 3, "reason": "Answers the not-property objection convincingly, but GDPR assignability, civil-law recognition and controllers' non-consent bases remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short, precise doctrinal blog post with numbered steps and a diagram; plain academic register, no drama, British spelling."}
+}

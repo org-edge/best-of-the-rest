@@ -1,0 +1,52 @@
+{
+  "source_id": "SC54", "scorer": "A", "read_depth": "full",
+  "first_public": "2012-06", "first_public_basis": "CGD Working Paper 299 (June 2012); HKS RWP12-036 August 2012",
+  "claims": [
+    {"id": "C1", "text": "Many developing states are in capability traps: despite years of reform and aid, state capability for implementation is stagnant or declining", "kind": "empirical",
+     "use": "the problem PDIA is designed to escape",
+     "verdict": "fits", "note": "The authors' 2010 CGD paper shows on four governance indicators that 12 of the 20 bottom countries made no or negative progress, with Haiti declining 1998-2008; caveat that the indicators are perception-based.",
+     "sources": [{"url": "https://www.cgdev.org/sites/default/files/1424651_file_Pritchett_Capability_FINAL.pdf", "title": "Pritchett, Woolcock and Andrews, Capability Traps? The Mechanisms of Persistent Implementation Failure (CGD WP 234)", "date": "2010-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Reforms often produce isomorphic mimicry: governments adopt the visible forms of best practice (budget formats, procurement laws) without changing how they function", "kind": "causal",
+     "use": "explains why reform keeps being funded while capability does not improve",
+     "verdict": "fits", "note": "Andrews' 31-country study of African PFM finds legitimacy-driven change concentrated in visible, peripheral dimensions; consistent with the claim though measured on de jure indicators.",
+     "sources": [{"url": "https://www.hks.harvard.edu/publications/isomorphism-and-limits-african-public-financial-management-reform", "title": "Andrews, Isomorphism and the Limits to African Public Financial Management Reform (HKS RWP09-012)", "date": "2009-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Across about 6,000 World Bank projects, project-level factors (supervision, size, evaluation lags, task manager quality) are correlated with outcomes, so how projects are run matters, not only the country", "kind": "statistic",
+     "use": "supports the claim that implementation design, not just context, shapes results",
+     "verdict": "fits", "note": "Denizer, Kaufmann and Kraay find success varies more within than between countries and micro factors matter, though country policy quality also correlates strongly.",
+     "sources": [{"url": "https://econpapers.repec.org/RePEc:wbk:wbrwps:5646", "title": "Denizer, Kaufmann and Kraay, Good Countries or Good Projects? (WB PRWP 5646)", "date": "2011-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Pritchett, Woolcock and Andrews, Capability Traps? The Mechanisms of Persistent Implementation Failure (CGD WP 234)", "url": "https://www.cgdev.org/sites/default/files/1424651_file_Pritchett_Capability_FINAL.pdf", "date": "2010-12", "relation": "Same authors' diagnosis (capability traps, isomorphic mimicry, premature load bearing); PDIA adds the remedy", "found_by": "snowball"},
+    {"id": "P2", "title": "Charles Lindblom, The Science of 'Muddling Through'", "url": "", "date": "1959", "relation": "Incremental, iterative policy-making; PDIA applies it to state-capability building with explicit feedback loops", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hausmann, Rodrik and Velasco, Growth Diagnostics", "url": "", "date": "2005", "relation": "Problem-driven, context-specific diagnosis rather than best-practice lists, for growth policy; PDIA carries it to public-sector capability", "found_by": "vocabulary"},
+    {"id": "P4", "title": "William Easterly, The White Man's Burden (searchers vs planners)", "url": "", "date": "2006", "relation": "Local feedback-driven searching over top-down plans in aid; PDIA turns this into operational principles", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Pascale, Sternin and Sternin, The Power of Positive Deviance", "url": "", "date": "2010", "relation": "Locally found solutions to locally defined problems; PDIA borrows it for its authorising environment principle", "found_by": "snowball"},
+    {"id": "P6", "title": "Andrews, Pritchett and Woolcock, Building State Capability", "url": "", "date": "2017", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Problem-Driven Iterative Adaptation (PDIA)", "description": "Build state capability by solving locally nominated performance problems through iterative experimentation with fast feedback, under an authorising environment that tolerates positive deviance, engaging broad sets of agents", "relation": "proposes"},
+    {"id": "K2", "name": "Capability traps and isomorphic mimicry", "description": "States adopt the forms of functional institutions to gain legitimacy and funding while their implementation capability stagnates or declines", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Positive deviance approach to child nutrition in Vietnam", "kind": "case", "apt": true, "note": "working example of locally found solutions"},
+    {"id": "A2", "name": "Cash on Delivery aid, results-based financing and Program-for-Results lending", "kind": "institution", "apt": true, "note": "related instruments rewarding outcomes rather than inputs"},
+    {"id": "A3", "name": "Procurement law reform in Liberia and Afghanistan", "kind": "case", "apt": true, "note": "laws adopted as signals of reform without change in function"},
+    {"id": "A4", "name": "African public financial management reforms", "kind": "case", "apt": true, "note": "formats changed, spending processes did not"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Abandoning best practice is unprofessional, reinvents the wheel and fails global standards", "resolved": false, "raised_by_paper": true, "how": "acknowledged but explicitly not addressed"},
+    {"id": "O2", "ref": "OB-1194", "resolved": true, "raised_by_paper": false, "how": "addresses donor disbursement incentives by proposing outcome-based instruments (COD, P4R) and an authorising environment for experimentation"},
+    {"id": "O3", "text": "Mainstream donor projects do deliver on logistics and on reducing state intervention, so the critique overreaches", "resolved": true, "raised_by_paper": true, "how": "limits the claim to capability-building work"},
+    {"id": "O4", "text": "Iterative, locally specific problem-solving is hard to scale, evaluate or hold accountable, and PDIA is itself unproven", "resolved": false, "raised_by_paper": true, "how": "admits it is tentative and plans to gather field accounts"}
+  ],
+  "quotes": [{"id": "Q1", "text": "had succeeded at only one of those objectives", "where": "introduction, African education project"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A new operational synthesis: muddling through, growth diagnostics, searchers-not-planners and positive deviance (P2-P5) combined into four principles aimed at the authors' own capability-trap diagnosis (P1).", "refs": ["P1", "P2", "P3", "P4", "P5", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt precedents from development practice for both the failure pattern and the remedy (A1-A4), backed by checked evidence (C2, C3).", "refs": ["A1", "A2", "A3", "A4", "C3"]},
+    "mechanism": {"score": 3, "reason": "Four principles with concrete tools (root-cause analysis, crawling the design space, convening) tie diagnosis to action, but the authors call it untested principles, not a programme, and give no pilot design.", "refs": ["K1", "O4"]},
+    "resilience": {"score": 3, "reason": "Handles scope and donor-incentive objections (O2, O3) but leaves the best-practice and scalability objections open (O1, O4).", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic working paper prose, long paragraphs, coined labels and acronyms, some rhetorical framing of 'best practice'."}
+}

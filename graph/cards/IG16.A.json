@@ -1,0 +1,58 @@
+{
+  "source_id": "IG16", "scorer": "A", "read_depth": "full",
+  "first_public": "2004", "first_public_basis": "Harvard Journal of Law & Technology 17(2), Spring 2004; no earlier working paper found",
+  "claims": [
+    {"id": "C1", "text": "In ICANN's 2000 At-Large election about 158,000 signed up, 76,000 activated and 34,035 voted, with only 130 ballots from Africa", "kind": "statistic",
+     "use": "Shows the global online election was a thin, regionally skewed mandate for a 'semidemocracy'",
+     "verdict": "fits", "note": "Carter Center report gives 76,183 activated, 34,035 voted and 130 African voters, plus serious registration problems",
+     "sources": [{"url": "https://www.cartercenter.org/documents/1056.pdf", "title": "Carter Center report on the ICANN global online at-large elections", "date": "2001", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "ICANN ended elected At-Large board representation with new bylaws effective 15 December 2002", "kind": "empirical",
+     "use": "Marks the end of the experiment and the failure of the representation strategy",
+     "verdict": "fits", "note": "Board adopted the reform bylaws and a Transition Article effective at the end of its 15 Dec 2002 meeting; At-Large directors moved to a Transition Board",
+     "sources": [{"url": "https://www.icann.org/resources/board-material/minutes-annual-meeting-2002-12-15-en", "title": "ICANN Board minutes, annual meeting 15 December 2002", "date": "2002-12-15", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "ICANN's board approved VeriSign's wait-listing service although the Names Council and many public comments opposed it", "kind": "empirical",
+     "use": "Example that public input had little effect, undermining ICANN's openness claim",
+     "verdict": "fits", "note": "Resolution of 23 Aug 2002 authorised WLS negotiations 11-2-2 while noting the DNSO task force report recommending rejection and divided community opinion",
+     "sources": [{"url": "https://archive.icann.org/historical-resolution-tracking-feature/2002-08-23-verisign-wls-proposal.html", "title": "ICANN resolution 2002-08-23 VeriSign WLS proposal", "date": "2002-08-23", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Across about 100,000 public comments (1998-2003), public sentiment did not correlate strongly with ICANN board outcomes, while staff and supporting-organisation recommendations did", "kind": "empirical",
+     "use": "Main empirical basis for the 'failure through openness' argument",
+     "verdict": "unverifiable", "note": "Rests on the author's own Berkman coding study; no independent replication found, and the paper itself cites a methodological rebuttal",
+     "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Jonathan Weinberg, ICANN and the Problem of Legitimacy (Duke Law Journal 50)", "url": "https://scholarship.law.duke.edu/dlj/vol50/iss1/5/", "date": "2000-10", "relation": "Earlier analysis of ICANN's legitimacy deficit; Palfrey adds empirical comment analysis, the election record and the semidemocracy diagnosis", "found_by": "vocabulary"},
+    {"id": "P2", "title": "A. Michael Froomkin, Wrong Turn in Cyberspace: Using ICANN to Route Around the APA and the Constitution (Duke Law Journal 50)", "url": "https://scholarship.law.duke.edu/dlj/vol50/iss1/2/", "date": "2000-10", "relation": "Earlier accountability critique of ICANN's private-corporation form; Palfrey engages and partly disagrees", "found_by": "snowball"},
+    {"id": "P3", "title": "Milton Mueller, Ruling the Root: Internet Governance and the Taming of Cyberspace", "url": "https://mitpress.mit.edu/9780262632980/ruling-the-root/", "date": "2002", "relation": "Institutional history of ICANN and DNS governance as property-rights formation; Palfrey focuses on the failure of participation", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Semidemocracy in private global governance bodies", "description": "A hybrid body that grants partial elected representation without real accountability gets the costs of democracy (capture without recourse, cost, slowness) without its legitimacy, so it should either become genuinely representative or drop the claim and narrow to a technical mandate", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"},
+    {"id": "K3", "ref": "K-0483", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "ICANN 2000 global online At-Large election", "kind": "case", "apt": true, "note": "Primary case studied"},
+    {"id": "A2", "ref": "PR-0665", "kind": "institution", "apt": true, "note": "Rough-consensus model as an alternative legitimacy basis for technical bodies"},
+    {"id": "A3", "name": "Corporate board accountability to shareholders (authority vs consensus models)", "kind": "analogy", "apt": true, "note": "Used to show ICANN lacks any shareholder-style removal power"},
+    {"id": "A4", "name": "ITU and treaty-based international organisations", "kind": "institution", "apt": true, "note": "Considered and rejected as a model because it moves decisions away from users"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "ICANN only coordinates technical functions, so its democratic legitimacy does not matter", "resolved": true, "raised_by_paper": true, "how": "Shows its reach and policy choices make legitimacy matter, and its own leaders disagree on the narrow reading"},
+    {"id": "O2", "text": "The board may have made the right decisions, so ignoring public comment is harmless", "resolved": true, "raised_by_paper": true, "how": "Having claimed openness, ICANN loses legitimacy when input is ignored whatever the outcome"},
+    {"id": "O3", "text": "Broad user participation threatens the stability of core internet functions", "resolved": false, "raised_by_paper": true, "how": "Only partly answered through the lost-opportunity discussion"},
+    {"id": "O4", "text": "The comment-coding study is partial and its method contested", "resolved": false, "raised_by_paper": true, "how": "Admits limits and cites the rebuttal"},
+    {"id": "O5", "text": "A narrowly technical, unelected ICANN would still face capture by contracted parties and governments, with no recourse", "resolved": false, "raised_by_paper": false, "how": "The paper identifies capture without recourse for the semidemocracy but not for its preferred narrow body"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "ICANN needs to reboot", "where": "Conclusion"},
+    {"id": "Q2", "text": "meaningful, not placative", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "ICANN's legitimacy deficit was already analysed by Weinberg and Froomkin in 2000; the semidemocracy diagnosis, backed by comment-outcome data and the election record, is a new framing.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt parallels from the IETF, corporate governance and treaty organisations, alongside a detailed record of the 2000 election.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Recommendations are directional (reboot, clarify principles, match structure to goals) with no concrete institutional design or path to test.", "refs": ["Q1", "Q2", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the narrow-mandate and good-outcomes defences, but leaves stability, method critiques and capture of a narrow ICANN open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long law-review article; measured academic prose, heavy footnoting, US spelling, occasional coined labels ('semidemocracy', 'placative')."}
+}

@@ -1,0 +1,267 @@
+{
+ "source_id": "DA09",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-01",
+ "first_public_basis": "SSRN working paper announced on TeachPrivacy blog, 22 Jan 2023",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Reading the privacy notices people encounter would take roughly 200+ hours a year (McDonald & Cranor 2008)",
+   "kind": "statistic",
+   "use": "Shows notice-and-choice consent cannot be informed in practice",
+   "verdict": "fits",
+   "note": "McDonald & Cranor estimated about 200-250 hours a year; the paper's figure matches the original range.",
+   "sources": [
+    {
+     "url": "https://www.npr.org/sections/alltechconsidered/2012/04/19/150905465/to-read-all-those-web-privacy-policies-just-take-a-month-off-work",
+     "title": "To read all those web privacy policies, just take a month off work (NPR)",
+     "date": "2012-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Only one or two in every 1,000 retail software shoppers open the licence agreement",
+   "kind": "statistic",
+   "use": "Evidence that people do not read terms, so consent is fictional",
+   "verdict": "fits",
+   "note": "Stated in the abstract of Bakos, Marotta-Wurgler and Trossen.",
+   "sources": [
+    {
+     "url": "https://papers.ssrn.com/abstract=1443256",
+     "title": "Does Anyone Read the Fine Print? Consumer Attention to Standard Form Contracts",
+     "date": "2009-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "52% of internet users wrongly believe a privacy policy means the company keeps their data confidential (Pew)",
+   "kind": "statistic",
+   "use": "Shows people misunderstand what they are 'consenting' to",
+   "verdict": "fits",
+   "note": "Pew 2014 reports 52% gave the wrong answer.",
+   "sources": [
+    {
+     "url": "https://www.pewresearch.org/short-reads/2014/12/04/half-of-americans-dont-know-what-a-privacy-policy-is/",
+     "title": "Half of Americans don't know what a privacy policy is (Pew)",
+     "date": "2014-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The GDPR express-consent model also fails to produce meaningful, informed and voluntary consent at scale",
+   "kind": "causal",
+   "use": "Rules out the stronger-consent fix and motivates accepting consent as a fiction",
+   "verdict": "fits",
+   "note": "Post-GDPR studies find most consent pop-ups non-compliant and consent rates driven by interface design.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2001.02479v1",
+     "title": "Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence",
+     "date": "2020-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Privacy Self-Management and the Consent Dilemma (Solove, Harvard Law Review)",
+   "url": "",
+   "date": "2013",
+   "relation": "Same author's earlier diagnosis of the consent dilemma; the new piece adds a positive model (a limited licence plus four duties) rather than diagnosis only",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "The Pathologies of Digital Consent (Richards & Hartzog)",
+   "url": "https://papers.ssrn.com/abstract=3370433",
+   "date": "2019",
+   "relation": "Sets conditions under which digital consent is valid and argues for substantive limits; Solove instead keeps fictional consent and loads duties onto the data user",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Information fiduciaries and the First Amendment (Balkin)",
+   "url": "",
+   "date": "2016",
+   "relation": "Source of the duty-of-loyalty element; Solove folds it into a wider package",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "Consentability: Consent and Its Limits (Nancy Kim)",
+   "url": "https://www.cambridge.org/core/books/consentability/D55C4FA2B8D3378C7A137BDAEDDC46EB",
+   "date": "2019",
+   "relation": "General framework for when consent can legitimise conduct, graded by autonomy and risk; murky consent applies a similar graded logic to data processing",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Privacy as Contextual Integrity (Nissenbaum)",
+   "url": "",
+   "date": "2004",
+   "relation": "Norm-based appropriateness of flows parallels the duty not to thwart reasonable expectations",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Murky consent",
+   "description": "Treat privacy consent as a fictional, weak and revocable licence to use data, valid only if the data user meets duties to obtain consent appropriately to risk, not thwart reasonable expectations, act loyally and avoid unreasonable risk, enforced by regulators and courts",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0377",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0412",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Contract-law limits on consent (adhesion, unconscionability, public-policy voidness, inalienable rights)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Shows law already refuses to treat formal assent as conclusive"
+  },
+  {
+   "id": "A2",
+   "name": "Fiduciary duties of a more powerful party to a weaker one",
+   "kind": "institution",
+   "apt": true,
+   "note": "Grounds the duty of loyalty"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0205",
+   "apt": true,
+   "note": "FDA benefit-risk approval and NHTSA minimum safety standards as protections not left to individual choice"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0724",
+   "apt": true,
+   "note": "Used as a contrast case where consent is individualised and deliberative, unlike privacy"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "If privacy consent is fiction, it should be abandoned rather than kept",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues abandonment is unworkable and paternalistic; a limited licence keeps room for autonomy"
+  },
+  {
+   "id": "O2",
+   "text": "People do not really care about privacy (the privacy paradox), so their consent reflects real preferences",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Distinguishes not thinking about privacy from not caring, citing decision-avoidance evidence"
+  },
+  {
+   "id": "O3",
+   "text": "Duties limiting what people may agree to are paternalistic and too controlling",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Duties are guardrails against serious harm and unreasonable risk, judged relative to benefit"
+  },
+  {
+   "id": "O4",
+   "text": "Open standards such as reasonable expectations and unreasonable risk leave businesses uncertain and depend on rigorous case-by-case enforcement that regulators and courts may not supply, inviting box-ticking compliance",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Accepts uncertainty as intended and calls for rigorous enforcement, but gives no account of enforcement capacity"
+  },
+  {
+   "id": "O5",
+   "text": "In the US no statute or regulator is positioned to impose these duties, so the model lacks an adoption path",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Murky consent should rest on shaky ground.",
+   "where": "Part III"
+  },
+  {
+   "id": "Q2",
+   "text": "Express consent cannot scale.",
+   "where": "Part I"
+  },
+  {
+   "id": "Q3",
+   "text": "Murky consent must always be a good deal for people.",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A named new framing that synthesises known pieces: the consent dilemma (P1), substantive limits on digital consent (P2, P4), information fiduciaries (P3) and contextual expectations (P5) into one licence-plus-duties model.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt parallels in contract-law limits on assent, fiduciary law and safety regulation that does not rest on individual choice, with medical consent used fairly as a contrast.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Four duties are specified with risk-graded content (e.g. opt-in or friction for higher-risk uses), but enforcement is left to courts and regulators case by case with no institutional route or test.",
+   "refs": [
+    "K1",
+    "Q1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the abandonment, privacy-paradox and paternalism objections well, but enforcement dependence and the missing US adoption path stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long law-review prose, heavy footnoting, plain declarative claims with occasional aphorisms; human-typical, little rhetorical drama."
+ }
+}

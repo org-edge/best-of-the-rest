@@ -1,0 +1,55 @@
+{
+  "source_id": "SC06", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-03", "first_public_basis": "Vanderbilt CSDI working paper, March 2026 (upload path and data accessed Jan 2026)",
+  "claims": [
+    {"id": "C1", "text": "Roughly 335,000 federal employees (11-12% of the workforce) left in 2025, and despite targeted hiring the net loss was about 225,000", "kind": "statistic",
+     "use": "Core evidence for the scale of 2025 deconstruction",
+     "verdict": "fits", "note": "OPM reported about 317,000 departures and 68,000 hires in 2025; the paper's counts differ somewhat by source and scope but the magnitude matches",
+     "sources": [{"url": "https://fedmanager.com/news/opm-reports-317000-fed-departures-in-2025-dod-largest-drop-by-number", "title": "FedManager: OPM reports 317,000 fed departures in 2025", "date": "2026-01-06", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Federal civilian employment has stayed roughly flat for decades while spending grew several-fold, because government works through proxies (contracts, grants, tax credits)", "kind": "causal",
+     "use": "Explains the evolution of capacity and its invisibility",
+     "verdict": "fits", "note": "Light: federal workforce near two million for decades while contract and grant workforce swings and grows",
+     "sources": [{"url": "https://www.brookings.edu/articles/the-true-size-of-government-is-nearing-a-record-high/", "title": "Light, The true size of government is nearing a record high (Brookings)", "date": "2020-10-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "About 40% of federal contracts over $150,000 receive a single bid", "kind": "statistic",
+     "use": "Rebuts the efficiency case for replacing staff with contractors",
+     "verdict": "fits", "note": "Kang and Miller: 44% of FY2015 procurement spending went to single-bid contracts; same order",
+     "sources": [{"url": "https://www.cmu.edu/tepper-news/news/stories/2021/october/government-procurement-competition.html", "title": "CMU Tepper: research on competition in government procurement (Kang and Miller)", "date": "2021-10-14", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mettler, The Submerged State", "url": "", "date": "2011", "relation": "Policy delivered through tax and private channels hides government's role; the paper's invisibility argument extends it to capacity", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Light, The True Size of Government", "url": "", "date": "1999", "relation": "Flat federal headcount with a growing shadow workforce", "found_by": "snowball"},
+    {"id": "P3", "title": "Kettl, Government by Proxy", "url": "", "date": "1988", "relation": "Shift from direct delivery to proxies and the management capacity it needs", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Bauer and Knill, Understanding policy dismantling", "url": "", "date": "2012", "relation": "Framework for deliberate dismantling, close to 'deconstruction'", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Milward and Provan, Governing the hollow state", "url": "", "date": "2000", "relation": "Hollowing of capacity through contracting", "found_by": "vocabulary"},
+    {"id": "P6", "title": "Bednar and Lewis, Presidential investment in the administrative state", "url": "", "date": "2024", "relation": "Author's own measurement work the paper builds on", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Invisible state capacity", "description": "Agency capacity (personnel, processes, equipment) is politically invisible because proxy tools hide the federal role and capacity payoffs arrive late, so it is underfunded and easy to dismantle", "relation": "proposes"},
+    {"id": "K2", "name": "Deconstruction of the administrative state", "description": "Deliberate dismantling of agency capacity through staff cuts, removal protections, centralised review and contract termination; faster to destroy than to rebuild", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Hurricane Katrina federal response (2005)", "kind": "case", "apt": true, "note": "Capacity failure"},
+    {"id": "A2", "name": "HealthCare.gov launch failure (2013)", "kind": "case", "apt": true, "note": "IT capacity failure"},
+    {"id": "A3", "name": "OPM retirement claims processed by hand in a limestone mine", "kind": "case", "apt": true, "note": "Process capacity neglect"},
+    {"id": "A4", "name": "Long-running IRS systems modernisation", "kind": "case", "apt": true, "note": "Slow capacity rebuilding"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Cutting staff and using contractors makes government more efficient", "resolved": true, "raised_by_paper": true, "how": "Contracting is often uncompetitive (single-bid) and needs in-house oversight capacity"},
+    {"id": "O2", "text": "Measured agency capacity has stayed broadly stable, so claims of decline are unproven", "resolved": true, "raised_by_paper": true, "how": "Engages own and others' mixed findings; separates personnel losses from aggregate measures"},
+    {"id": "O3", "text": "The visibility and investment proposals face the same political incentives the paper says starve capacity", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Data on 2025 effects are too scarce and early to judge lasting damage", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; calls for better data"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "deconstruction is easier than construction", "where": "deconstruction section"},
+    {"id": "Q2", "text": "Long term investments in capacity do not bring political credit", "where": "invisibility section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Synthesises proxy government, the submerged state and policy dismantling into a capacity account applied to 2025; the components predate it.", "refs": ["P1", "P2", "P3", "P4", "P5", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt real capacity failures and the 2025 personnel record anchor the argument.", "refs": ["A1", "A2", "A3", "A4", "C1"]},
+    "mechanism": {"score": 3, "reason": "Explains how capacity erodes and lists concrete remedies (data publication, direct-hire, School of Public Service, fewer single-bid contracts), without a path to enact them.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers the efficiency and stability objections with evidence; political feasibility of its remedies and early data remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Clear working-paper prose with vivid examples and a few quotable lines; measured, cites contrary findings."}
+}

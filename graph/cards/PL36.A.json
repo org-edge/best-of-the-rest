@@ -1,0 +1,213 @@
+{
+ "source_id": "PL36",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-08-01",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Thousands of porn sites (an estimated 6,000) must now age-verify UK users, so adults must hand ID to many sites",
+   "kind": "statistic",
+   "use": "Scale of the privacy and security exposure",
+   "verdict": "fits",
+   "note": "Ofcom said the biggest providers and thousands of smaller sites committed to age checks from 25 July 2025; the exact 6,000 figure was not found but the order of magnitude fits",
+   "sources": [
+    {
+     "url": "https://www.ofcom.org.uk/online-safety/protecting-children/online-age-checks-must-be-in-force-from-tomorrow",
+     "title": "Online age checks must be in force from tomorrow (Ofcom)",
+     "date": "2025-07-24",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Age checks are easily bypassed with VPNs, which topped UK app stores after the rules took effect",
+   "kind": "empirical",
+   "use": "Second main flaw: the rules don't work",
+   "verdict": "fits",
+   "note": "VPNs became among the most downloaded UK apps; Proton VPN reported an 1,800% signup rise after 25 July",
+   "sources": [
+    {
+     "url": "https://www.techradar.com/vpn/vpn-services/vpn-apps-are-topping-uk-app-stores-right-now-heres-why",
+     "title": "VPN apps are topping UK app stores right now (TechRadar)",
+     "date": "2025-07-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "ID collected for verification can leak, as in the Tea app breach",
+   "kind": "precedent",
+   "use": "Evidence for the security risk of handing over ID",
+   "verdict": "fits",
+   "note": "About 13,000 verification selfies and photo IDs leaked from Tea in July 2025",
+   "sources": [
+    {
+     "url": "https://fortune.com/2025/07/26/tea-app-hack-images-online-leaks-users-selfies/",
+     "title": "Tea app hack leaks users' selfies and IDs (Fortune)",
+     "date": "2025-07-26",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Advertising campaigns reduced drink-driving and shifted attitudes, a model for tackling online harms culturally",
+   "kind": "causal",
+   "use": "Grounds the proposed alternative of awareness campaigns",
+   "verdict": "fits",
+   "note": "A CDC systematic review found well-run campaigns cut alcohol-related crashes about 13%, though mostly where enforcement was already high",
+   "sources": [
+    {
+     "url": "https://www.healthday.com/health-news/public-health/drunk-driving-ad-campaigns-work-519667.html",
+     "title": "Drunk driving ad campaigns work (HealthDay, on Elder et al., AJPM)",
+     "date": "2004-06-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Code and Other Laws of Cyberspace (Lessig)",
+   "url": "https://lessig.org/product/code/",
+   "date": "1999",
+   "relation": "Frames regulation as law, norms, market and architecture; the post argues for norms over architecture",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Safer Children in a Digital World: The Byron Review",
+   "url": "",
+   "date": "2008-03",
+   "relation": "UK review that already recommended awareness campaigns, education and parental controls over purely technical fixes",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "UK Digital Economy Act 2017 Part 3 age verification, abandoned in 2019",
+   "url": "",
+   "date": "2019-10",
+   "relation": "Earlier UK age-verification scheme dropped after privacy and circumvention criticism, the same two flaws the post names",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Online harms as cultural rather than technical problems",
+   "description": "Treat children's exposure to online harm mainly as a matter of attitudes and parenting, addressed by awareness campaigns and existing device and parental controls, rather than by mandated age verification",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Drink-driving awareness campaigns",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Effective, though alongside enforcement the post wants to downplay"
+  },
+  {
+   "id": "A2",
+   "name": "Knife crime: changing attitudes, not checking kitchens",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Strained: knife policy combines enforcement, sales age checks and attitudes"
+  },
+  {
+   "id": "A3",
+   "name": "Tea app ID breach (2025)",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows the ID-leak risk"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Parental controls and filters depend on parents setting them up, and uptake is low",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  },
+  {
+   "id": "O2",
+   "text": "Age assurance can use privacy-preserving methods (age estimation, third-party tokens) that avoid sites holding ID",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  },
+  {
+   "id": "O3",
+   "text": "Even if teenagers use VPNs, age checks can still cut accidental exposure for younger children",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "they view them as technical rather than cultural",
+   "where": "argument"
+  },
+  {
+   "id": "Q2",
+   "text": "a raging dumpster fire",
+   "where": "opening"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the norms-over-architecture point and the Byron Review's awareness-and-controls approach, and the privacy and circumvention critiques that sank the 2017 scheme.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Drink-driving and the Tea breach are apt, but the knife-crime analogy is strained and no online awareness campaign is shown to work.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "'Promote controls and run campaigns' with no target, funder, measure or link to the Act.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Leaves low parental uptake, privacy-preserving age assurance and partial effectiveness unaddressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short, punchy blog rant: colloquial insults, one-line paragraphs, sarcasm and linked news sources."
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "source_id": "DL46",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-11-25",
+ "first_public_basis": "Medium byline date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Brno's participatory budget caps projects at 3 million CZK, so rejected proposals costing up to 20 million CZK exceeded it",
+   "kind": "empirical",
+   "use": "Explains a main reason for rejection",
+   "verdict": "fits",
+   "note": "The cap was 3 million CZK from 2018 (2 million in the 2017 pilot)",
+   "sources": [
+    {
+     "url": "https://test.brnodaily.cz/?p=7241",
+     "title": "Participatory budgeting 2018: call for projects",
+     "date": "2018-02-17",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://ct24.ceskatelevize.cz/regiony/2032154-brno-startuje-nebo-zkousi-participativni-rozpocet-rozdeli-20-milionu",
+     "title": "Brno startuje, nebo zkou\u0161\u00ed participativn\u00ed rozpo\u010det?",
+     "date": "2017-02-08",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "First-year proposals were unrealistic in budget, and later proposers asked for more realistic sums",
+   "kind": "empirical",
+   "use": "Main learning finding from the data",
+   "verdict": "unverifiable",
+   "note": "Rests on the team's scraped dataset and charts not shown in the text; no outside source"
+  },
+  {
+   "id": "C3",
+   "text": "Voters focus on a project's idea more than its budget",
+   "kind": "causal",
+   "use": "Finding about voter behaviour",
+   "verdict": "unverifiable",
+   "note": "Inferred from dashboard views without a stated method; no outside source"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Digital tools enable citizen budgeting (Gilman, Brookings)",
+   "url": "https://www.brookings.edu/articles/digital-tools-enable-citizen-budgeting/",
+   "date": "2016",
+   "relation": "Earlier account of digital tools for PB transparency and engagement",
+   "source_ref": "DL24",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Open-data maps and results pages of participatory budgets (e.g. Paris budget participatif)",
+   "url": "",
+   "date": "2014",
+   "relation": "Cities already publish mapped PB project data; the post builds a similar dashboard for Brno",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Pabulib: A Participatory Budgeting Library",
+   "url": "https://arxiv.org/abs/2012.06539",
+   "date": "2020-12",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0536",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Open PB monitoring dashboard",
+   "description": "A scraped, auto-updated public dashboard mapping participatory budgeting proposals, costs, votes and outcomes by district so residents and officials can see where money goes",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Brno 'D\u00e1me na v\u00e1s' participatory budget (2017-)",
+   "kind": "case",
+   "apt": true,
+   "note": "The programme analysed"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Volunteer-built dashboards on free hosting and scraped data decay without an owner, and geolocation gaps can mislead about district allocation",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Notes ungeolocated projects only"
+  },
+  {
+   "id": "O2",
+   "text": "Descriptive cost and category patterns cannot show why projects fail or how voters decide without a stated method",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "I wish it were as simple as it sounds.",
+   "where": "Methods"
+  },
+  {
+   "id": "Q2",
+   "text": "Over the years proposers have started to ask for more realistic sums.",
+   "where": "Findings"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A local data dashboard of a PB programme, a well-established practice (Gilman 2016; city PB maps).",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Only the Brno programme itself; no comparison with other cities' PB data practice.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A working scrape-to-Tableau pipeline is described, but there is no account of how the dashboard changes decisions or participation.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No objections or limits addressed beyond geolocation gaps.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Bootcamp project write-up: first person, friendly, screenshots and thanks; informal asides."
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "source_id": "SC03", "scorer": "A", "read_depth": "full", "first_public": "2022-10-20", "first_public_basis": "Oxford Handbook of Historical Political Economy online publication; author copy November 2022",
+ "claims": [
+  {"id": "C1", "text": "Annual violent death rates in stateless societies exceeded 500 per 100,000, against about 10 per 100,000 for US homicide in the 1970s-80s (Pinker)", "kind": "statistic", "use": "Shows order without a state is costly, motivating the value of state capacity",
+   "verdict": "fits", "note": "Pinker's non-state figures (via OWID) mostly run in the hundreds per 100,000, though with wide range (20-1,450), mixed bases and secondhand sourcing that the chapter does not flag",
+   "sources": [{"url": "https://ourworldindata.org/ethnographic-and-archaeological-evidence-on-violent-deaths", "title": "Roser, Ethnographic and archaeological evidence on violent deaths (OWID)", "date": "2013-08-02", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Fiscal capacity correlated strongly with economic development in western Europe 1650-1913, with revenue gains following political centralization and limits on rulers", "kind": "empirical", "use": "Central evidence that capacity and constraint together underpin development",
+   "verdict": "fits", "note": "Dincecco (2009) finds centralized and limited regimes had significantly higher revenues 1650-1913; the chapter warns the correlations are not causal",
+   "sources": [{"url": "https://ideas.repec.org/a/cup/jechis/v69y2009i01p48-103_00.html", "title": "Dincecco, Fiscal Centralization, Limited Government, and Public Revenues in Europe, 1650-1913", "date": "2009", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "State information capacity (censuses, statistical agencies, yearbooks) correlates positively with GDP per capita", "kind": "empirical", "use": "Second dimension of capacity shown to track development",
+   "verdict": "fits", "note": "Brambor et al. report richer countries more likely to have high information capacity in the 19th and 20th centuries, without a causal estimate",
+   "sources": [{"url": "https://lucris.lub.lu.se/ws/files/10948437/2016_2_Brambor_Goenaga_Lindvall_Teorell.pdf", "title": "Brambor, Goenaga, Lindvall & Teorell, The Lay of the Land (working paper)", "date": "2016-05", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Johnson & Koyama, States and economic growth: Capacity and constraints (Explorations in Economic History)", "url": "https://doi.org/10.1016/j.eeh.2016.11.002", "date": "2017", "relation": "Prior economic-history review linking state capacity and constraints on rulers to growth; the chapter covers similar ground with newer non-European data", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Besley & Persson, Pillars of Prosperity", "url": "https://press.princeton.edu/books/paperback/9780691152684/pillars-of-prosperity", "date": "2011", "relation": "Formal treatment of fiscal and legal capacity and development", "found_by": "snowball"},
+  {"id": "P3", "title": "Berwick & Christia, State Capacity Redux (Annual Review of Political Science)", "url": "https://doi.org/10.1146/annurev-polisci-072215-012907", "date": "2018", "relation": "Review of state capacity concepts and measurement across extractive, coordination and compliance dimensions", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Dincecco, State Capacity and Economic Development: Present and Past (Cambridge Elements)", "url": "https://doi.org/10.1017/9781108539913", "date": "2017", "relation": "Author's own earlier survey with the same framing", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "State capacity with constraints (capable but limited state)", "description": "State capacity as the latent ability to reach policy goals, measured by fiscal, information and administrative reach, which supports development only when rulers are constrained", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Western European fiscal-military states 1650-1913", "kind": "case", "apt": true, "note": "Main historical evidence base"},
+  {"id": "A2", "name": "Imperial China fiscal history (1 CE-1911)", "kind": "case", "apt": true, "note": "Non-European capacity path"},
+  {"id": "A3", "name": "Externally imposed state-building in Afghanistan and DRC", "kind": "case", "apt": true, "note": "Shows military force alone does not build capacity"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Cross-country correlations between capacity and GDP may reflect reverse causation or common causes", "resolved": false, "raised_by_paper": true, "how": "Cautions against causal reading but offers no identification"},
+  {"id": "O2", "text": "Without a state there is chaos (Hobbes), so capacity is simply order", "resolved": true, "raised_by_paper": true, "how": "Shows stateless order exists via retaliation, norms and ties, but at high cost"},
+  {"id": "O3", "text": "The ability-versus-willingness-to-tax framework presumes fiscal capacity already exists", "resolved": true, "raised_by_paper": true, "how": "Argues it does not fit historical cases where capacity had to be built"},
+  {"id": "O4", "text": "Revenue and census indicators measure extraction and legibility, which can index despotic rather than developmental capacity", "resolved": false, "raised_by_paper": false, "how": "Partly touched via constraints but indicators are not validated against that risk"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "We cannot take well-functioning states for granted.", "where": "Introduction"},
+  {"id": "Q2", "text": "Fiscal strength is integral to state capacity.", "where": "Measurement section"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "A handbook review; the capacity-plus-constraints framing was already set out by Johnson and Koyama and Dincecco's own 2017 survey. The call for non-European paths adds a little.", "refs": ["P1", "P3", "P4", "K1"]},
+  "anchoring": {"score": 4, "reason": "Draws on several apt historical cases across Europe, China and modern failed state-building.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Describes mechanisms from the literature but proposes only a research agenda, not a testable design.", "refs": ["K1", "Q2"]},
+  "resilience": {"score": 3, "reason": "Handles the Hobbesian and willingness-to-tax objections; causal identification and indicator validity remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Survey-style academic prose, heavy citation, short framing sentences; human-typical."}
+}

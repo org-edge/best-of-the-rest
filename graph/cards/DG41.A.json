@@ -1,0 +1,51 @@
+{
+  "source_id": "DG41", "scorer": "A", "read_depth": "full", "first_public": "2019-08-05", "first_public_basis": "Medium post date",
+  "claims": [
+    {"id": "C1", "text": "Estonia's X-Road rests on shared civil-service principles and a law against duplicate government databases, not on a single technical mandate", "kind": "precedent",
+     "use": "Shows that registers-not-copies is an institutional choice backed by law", "verdict": "fits",
+     "note": "Estonia's Public Information Act has barred separate databases collecting the same data since 2007",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Once-only_principle", "title": "Once-only principle (Wikipedia, on Estonia's Public Information Act)", "date": "2007", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Centralised registers with common identifiers make leaks more damaging, as in Singapore's 2019 HIV registry leak", "kind": "causal",
+     "use": "First hard problem the proposals must solve", "verdict": "fits",
+     "note": "MOH confirmed names, IDs, contacts and HIV status of about 14,200 people plus 2,400 contacts were disclosed online in January 2019",
+     "sources": [{"url": "https://www.moh.gov.sg/newsroom/unauthorised-possession-and-disclosure-of-information-from-hiv-registry/", "title": "Singapore MOH: Unauthorised possession and disclosure of information from HIV Registry", "date": "2019-01-28", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0982", "use": "Anonymisation fails under cross-referencing (NYC taxi data), so releasing de-identified copies is no substitute for controlled access"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "O'Reilly, Government as a Platform (Innovations journal)", "url": "", "date": "2010", "relation": "Platform framing for government; Pope focuses on its data-infrastructure layer and failure modes", "found_by": "terms"},
+    {"id": "P2", "title": "UK GDS registers programme (Downey et al., 'Registers: authoritative lists you can trust')", "url": "", "date": "2015", "relation": "Canonical registers with custodians; Pope extends it to institutions and verifiable access controls", "found_by": "institution"},
+    {"id": "P3", "title": "EU Tallinn Declaration on eGovernment (once-only principle)", "url": "", "date": "2017-10", "relation": "Once-only data reuse as policy goal, without Pope's treatment of misuse and custodianship", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Ohm, Broken Promises of Privacy: Responding to the Surprising Failure of Anonymization", "url": "", "date": "2009", "relation": "Prior account of re-identification failure that Pope relies on", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0503", "relation": "extends"},
+    {"id": "K2", "ref": "K-0021", "relation": "extends"},
+    {"id": "K3", "ref": "K-0397", "relation": "describes"},
+    {"id": "K4", "name": "Verifiable access logs and use limits for canonical registers", "description": "Pair authoritative government registers with custodian institutions, tamper-evident access logs (e.g. Trillian, QLDB), and privacy techniques so every use of register data is auditable and limited to its purpose", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0011", "apt": true, "note": "Data exchange without duplication, with tamper-proof logs"},
+    {"id": "A2", "ref": "PR-1255", "apt": true, "note": "France's national address register with open API and identifiers"},
+    {"id": "A3", "ref": "PR-0010", "apt": true, "note": "Cautionary case of identifier-linked data sold via WhatsApp"},
+    {"id": "A4", "ref": "PR-1151", "apt": true, "note": "Data trust pilots as an institutional option"},
+    {"id": "A5", "name": "Singapore HIV registry leak (2019)", "kind": "case", "apt": true, "note": "Shows consequences of a central register breach"},
+    {"id": "A6", "name": "Census offices, land registries and statistics agencies as register custodians", "kind": "institution", "apt": true, "note": "Existing custodian cultures to copy"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Standardising legacy government data would be an endless yak-shaving exercise", "resolved": true, "raised_by_paper": true, "how": "Open standards bodies (OSM, FHIR, IETF) show emergent, implementation-first standards work"},
+    {"id": "O2", "text": "Data and API work has long-term value but no short-term funding in digital service programmes", "resolved": true, "raised_by_paper": true, "how": "Proposes building data infrastructure into digital service standards and funding"},
+    {"id": "O3", "ref": "OB-0024", "resolved": false, "raised_by_paper": true, "how": "Admits central registers raise breach risk; technical controls proposed but untested"},
+    {"id": "O4", "ref": "OB-1207", "resolved": false, "raised_by_paper": true, "how": "Says limiting use after access is unsolved, citing NHS-Home Office sharing"},
+    {"id": "O5", "text": "An error in a canonical register propagates to every service that relies on it", "resolved": false, "raised_by_paper": true, "how": "Named; no correction or redress mechanism proposed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "custodian and watchdog culture", "where": "institutions section"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Registers and once-only reuse were established (P1-P3); the piece adds a candid failure-mode analysis and pairs registers with custodian institutions and verifiable access logs.", "refs": ["P1", "P2", "P3", "K4"]},
+    "anchoring":  {"score": 5, "reason": "Explicit, apt parallels to several working systems and institutions in different countries.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism":  {"score": 3, "reason": "Institutional and technical components are named but not tied into a governance design or pilot path.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 3, "reason": "Engages the hard problems openly and resolves the standards and funding objections; misuse, breach and error propagation remain open, as the author admits.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Practitioner essay in a numbered series; plain, link-heavy, candid about unsolved problems, informal touches ('yak shaving')."}
+}

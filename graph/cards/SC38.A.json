@@ -1,0 +1,256 @@
+{
+ "source_id": "SC38",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-01-28",
+ "first_public_basis": "Democracy Journal web publication (No. 79, Winter 2026)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "About 95% of NEPA-covered actions get categorical exclusions and under 1% require an environmental impact statement (GAO 2014)",
+   "kind": "statistic",
+   "use": "Rebuts the claim that procedure is the main drag on state capacity",
+   "verdict": "fits",
+   "note": "GAO-14-370 reports CEQ estimates of ~95% CEs, <5% EAs, <1% EISs, while noting agencies do not track CEs and EAs",
+   "sources": [
+    {
+     "url": "https://www.gao.gov/products/GAO-14-370",
+     "title": "GAO-14-370 National Environmental Policy Act: Little Information Exists on NEPA Analyses",
+     "date": "2014-04-15",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "When Trump took office in January 2025 there were fewer federal employees relative to population than when Clinton took office in 1993",
+   "kind": "statistic",
+   "use": "Shows the bureaucracy has shrunk, so capacity needs more staff",
+   "verdict": "fits",
+   "note": "Federal employment peaked at 3.4m in 1990 and was about 3m in 2025 while population grew roughly 30%",
+   "sources": [
+    {
+     "url": "https://usafacts.org/articles/how-many-people-work-for-the-federal-government/",
+     "title": "How many people work for the federal government? (USAFacts)",
+     "date": "2025-11-12",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.pewresearch.org/short-reads/2025/01/07/what-the-data-says-about-federal-workers/",
+     "title": "What the data says about federal workers (Pew)",
+     "date": "2025-01-07",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "California high-speed rail failed mainly because of inadequate fiscal support and US inexperience, not regulation",
+   "kind": "causal",
+   "use": "Counter-example to the abundance diagnosis",
+   "verdict": "overstated",
+   "note": "Funding and inexperience are major causes, but reporting also attributes cost and delay to CEQA review (over $765m) and litigation, route politics and consultants",
+   "sources": [
+    {
+     "url": "https://insideclimatenews.org/?p=99698",
+     "title": "Billions Spent, Miles To Go: California's failure to build high-speed rail (Grist/Inside Climate News)",
+     "date": "2025-09-16",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0355",
+   "use": "New Deal precedent that public agencies plus cooperatives built capacity fast"
+  },
+  {
+   "id": "C5",
+   "text": "The FTC's 2024 noncompete rule, drawing heavy public support in comments, was set aside nationwide by a Texas federal court in August 2024",
+   "kind": "empirical",
+   "use": "Shows participation works and courts, not procedure, block capacity",
+   "verdict": "fits",
+   "note": "Ryan LLC v. FTC (N.D. Tex., 20 Aug 2024) held the rule unlawful and set it aside",
+   "sources": [
+    {
+     "url": "https://www.skadden.com/insights/publications/2024/08/ftc-noncompete-rule-is-set-aside",
+     "title": "FTC Noncompete Rule Is Set Aside (Skadden)",
+     "date": "2024-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Building the Government We Need: A Framework for Democratic State Capacity (Rahman, Roosevelt Institute)",
+   "url": "https://rooseveltinstitute.org/publications/democratic-state-capacity/",
+   "date": "2024-06-06",
+   "relation": "Already frames capacity as tied to democracy and equity and rejects 'fewer constraints'; the article adds participation as a capacity source, the NEPA data and New Deal planning history",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Planning Democracy: Agrarian Intellectuals and the Intended New Deal (Jess Gilbert)",
+   "url": "",
+   "date": "2015",
+   "relation": "Source of the participatory New Deal planning history the article draws on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Two-sided erosion of state capacity (graph concept K-0446)",
+   "url": "",
+   "date": "2025",
+   "relation": "The 'state capacity liberal' view the article critiques",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0455",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0446",
+   "relation": "critiques"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0403",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0279",
+   "apt": true,
+   "note": "Public agency drove rapid rural electrification"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0128",
+   "apt": true,
+   "note": "Consumer cooperatives as participatory delivery"
+  },
+  {
+   "id": "A3",
+   "name": "New Deal USDA participatory county land-use planning",
+   "kind": "institution",
+   "apt": true,
+   "note": "Historical case of planning combined with farmer participation"
+  },
+  {
+   "id": "A4",
+   "name": "Robert Moses's top-down planning and its collapse",
+   "kind": "case",
+   "apt": true,
+   "note": "Cautionary case for unaccountable capacity"
+  },
+  {
+   "id": "A5",
+   "name": "Veterans Health Administration as a model of direct public provision",
+   "kind": "institution",
+   "apt": true,
+   "note": "Early electronic records and safety outcomes"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1054",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "NEPA data show few actions get full review; cites underfunding and understaffing as larger drags"
+  },
+  {
+   "id": "O2",
+   "text": "Notice-and-comment and NEPA participation is dominated by well-resourced business interests",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes it and calls for better participation, without a design"
+  },
+  {
+   "id": "O3",
+   "text": "The few projects needing full EIS review are the large infrastructure projects, where litigation delay concentrates, so low aggregate EIS rates understate procedure's cost",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1419",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O5",
+   "ref": "OB-1273",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a sheltered haven for regulated entities to advance a deregulatory agenda",
+   "where": "OIRA section, quoting Bagley and Revesz"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Builds on Rahman's democratic state capacity and Gilbert's New Deal history, but the synthesis of participation as a capacity source against the abundance agenda is a new framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt historical precedents (REA, co-ops, USDA planning, VA, Moses) support the argument.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete levers (civil service pay and size, OIRA reform, keeping notice-and-comment, union and tenant organising) but no design for fixing skewed participation or a pilot path.",
+   "refs": [
+    "O2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the procedure-as-main-drag objection with data, but leaves skewed participation, concentrated litigation costs on big projects and civil service politicisation open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long-form magazine essay; measured, historically grounded, named targets, few rhetorical devices, American spelling."
+ }
+}

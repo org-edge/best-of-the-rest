@@ -6,12 +6,12 @@ Funding, peer review, publishing and the incentives of research.
 
 ## Start here: the canon
 
-The works this field's own writing builds on most, plus widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
+Works on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
 
 - **[The rise and fall of peer review](https://www.experimental-history.com/p/the-rise-and-fall-of-peer-review?open=false)** (Adam Mastroianni, 2022). cited as prior work by 4 pieces — idea 2.5, how 2, evidence 3.
-- **[Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)** (Vincent Lariviere, Stefanie Haustein, Philippe Mongeon, 2015). cited as prior work by 6 pieces.
+- **[Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)** (Stefanie Haustein, Philippe Mongeon, Vincent Larivière, 2015). cited as prior work by 6 pieces.
 - **[Can large language models provide useful feedback on research papers? A large-scale empirical analysis](https://arxiv.org/abs/2310.01783v1)** (Weixin Liang, Yuhui Zhang, Hancheng Cao et al., 2023). cited as prior work by 3 pieces — idea 3.5, how 3.5, evidence 5.
-- **[The strain on scientific publishing](https://arxiv.org/abs/2309.15884)** (Mark Hanson, Pablo Gomez Barreiro, Paolo Crosetto et al., 2023). cited as prior work by 1 pieces — idea 3.5, how 3, evidence 3.
+- **[The strain on scientific publishing](https://arxiv.org/abs/2309.15884)** (Mark Hanson, Paolo Crosetto, Dan Brockington et al., 2023). cited as prior work by 1 pieces — idea 3.5, how 3, evidence 3.
 - **[Digital magic, or the dark arts of the 21st century: how can journals and peer reviewers detect manuscripts and publications from paper mills? (Byrne & Christopher 2020, FEBS Letters)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7648613)** (Jennifer Byrne, Jana Christopher, 2020). cited as prior work by 3 pieces.
 - **[Stern & O'Shea (2019) A proposal for the future of scientific publishing in the life sciences (publish-review-curate)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6372143)** (Bodo Stern, Erin O'Shea, 2019). cited as prior work by 3 pieces.
 - **[Hicks et al. 2015, The Leiden Manifesto for research metrics](https://en.wikipedia.org/wiki/Leiden_Manifesto)** (Diana Hicks, Paul Wouters, Ludo Waltman et al., 2015). cited as prior work by 3 pieces.
@@ -20,7 +20,7 @@ The works this field's own writing builds on most, plus widely read pieces from 
 - **[Real peer review has never been tried](https://worksinprogress.co/issue/real-peer-review)** (Saloni Dattani, 2022). widely read — idea 4, how 3, evidence 4.
 - **F1000Research (2013) publish-then-review model with indexing after approved open reviews** (F1000Research, 2013). cited as prior work by 2 pieces.
 - **[Smith R (2006) Peer review: a flawed process at the heart of science and journals. J R Soc Med](https://pmc.ncbi.nlm.nih.gov/articles/PMC1420798)** (Richard Smith, 2006). cited as prior work by 2 pieces.
-- **[Chetty, Saez & Sandor 2014, What Policies Increase Prosocial Behavior? An Experiment with Referees](https://www.nber.org/papers/w20290)** (Raj Chetty, Emmanuel Saez, Laszlo Sandor, 2014). cited as prior work by 2 pieces.
+- **[Chetty, Saez & Sandor 2014, What Policies Increase Prosocial Behavior? An Experiment with Referees](https://www.nber.org/papers/w20290)** (Raj Chetty, Emmanuel Saez, László Sándor, 2014). cited as prior work by 2 pieces.
 - **[The Cost of Knowledge boycott of Elsevier (2012)](https://en.wikipedia.org/wiki/The_Cost_of_Knowledge)** (Timothy Gowers, 2012). cited as prior work by 2 pieces.
 - **Tennant et al. 2017, A multi-disciplinary perspective on emergent and future innovations in peer review (F1000Research)** (Jonathan Tennant, 2017). cited as prior work by 2 pieces.
 - **Bruce et al. 2016, Impact of interventions to improve the quality of peer review of biomedical journals: systematic review and meta-analysis** (Rachel Bruce, Anthony Chauvin, Ludovic Trinquart et al., 2016). cited as prior work by 2 pieces.
@@ -54,8 +54,8 @@ The people whose work this field's writing cites most, counted by distinct citin
 
 - **Philippe Mongeon**: cited by 7 pieces. Key works: [Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502); [Butler, Matthias, Simard, Mongeon & Haustein 2023, The Oligopoly's Shift to Open Access](https://www.enssib.fr/bibliotheque-numerique/documents/71704-the-oligopoly-s-shift-to-open-access.pdf).
 - **Stefanie Haustein**: cited by 7 pieces. Key works: [Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502); [Butler, Matthias, Simard, Mongeon & Haustein 2023, The Oligopoly's Shift to Open Access](https://www.enssib.fr/bibliotheque-numerique/documents/71704-the-oligopoly-s-shift-to-open-access.pdf).
-- **Nihar Shah**: cited by 6 pieces. Key works: [An Overview of Challenges, Experiments, and Computational Solutions in Peer Review (Extended Version)](https://www.cs.cmu.edu/~nihars/preprints/SurveyPeerReview.pdf); [ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing](https://arxiv.org/pdf/2306.00622); [Goldberg et al. 2023, Peer Reviews of Peer Reviews: A Randomized Controlled Trial and Other Experiments (NeurIPS 2022)](https://blog.ml.cmu.edu/2023/12/01/peer-reviews-of-peer-reviews-a-randomized-controlled-trial-and-other-experiments).
-- **Vincent Lariviere**: cited by 6 pieces. Key works: [Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502).
+- **Nihar Shah**: cited by 6 pieces. Key works: [ML Researchers Support Openness in Peer Review But Are Concerned About Resubmission Bias](https://arxiv.org/pdf/2511.23439); [Goldberg et al. 2023, Peer Reviews of Peer Reviews: A Randomized Controlled Trial and Other Experiments (NeurIPS 2022)](https://blog.ml.cmu.edu/2023/12/01/peer-reviews-of-peer-reviews-a-randomized-controlled-trial-and-other-experiments); [Shah et al. 2018, Design and Analysis of the NIPS 2016 Review Process](https://arxiv.org/pdf/1708.09794).
+- **Vincent Larivière**: cited by 6 pieces. Key works: [Larivière V, Haustein S, Mongeon P (2015) The oligopoly of academic publishers in the digital era. PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502).
 - **Adam Mastroianni**: cited by 4 pieces. Key works: [The rise and fall of peer review](https://www.experimental-history.com/p/the-rise-and-fall-of-peer-review?open=false).
 - **Bjorn Brembs**: cited by 3 pieces. Key works: [Replacing academic journals (Brembs et al. 2023)](https://zenodo.org/records/7974116/files/replacing_journals_05.pdf); [Grossmann & Brembs 2021, Current market rates for scholarly publishing services](https://pmc.ncbi.nlm.nih.gov/articles/PMC8276192).
 - **Jennifer Byrne**: cited by 3 pieces. Key works: [Digital magic, or the dark arts of the 21st century: how can journals and peer reviewers detect manuscripts and publications from paper mills? (Byrne & Christopher 2020, FEBS Letters)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7648613).
@@ -65,7 +65,7 @@ The people whose work this field's writing cites most, counted by distinct citin
 - **Hancheng Cao**: cited by 3 pieces. Key works: [Can large language models provide useful feedback on research papers? A large-scale empirical analysis](https://arxiv.org/abs/2310.01783v1).
 - **Ismael Rafols**: cited by 3 pieces. Key works: [Hicks et al. 2015, The Leiden Manifesto for research metrics](https://en.wikipedia.org/wiki/Leiden_Manifesto).
 
-**Institutions most cited:** Springer Nature (15); PLOS (12); arXiv (10); F1000Research (7); Experimental History (4); Wiley (4); Massachusetts Medical Society (3); University of Chicago Press (3).
+**Institutions most cited:** PLOS (12); Springer Nature (11); arXiv (9); F1000Research (7); Experimental History (Substack) (4); NEJM Group (Massachusetts Medical Society) (3); University of Chicago Press (3); Wiley (FEBS Press) (3).
 
 ## Field map
 

@@ -1,0 +1,179 @@
+{
+ "source_id": "PL51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-01-09",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The EU DSA (Articles 4 and 6) gives platforms liability protection similar to Section 230",
+   "kind": "empirical",
+   "use": "Extends the 'self-regulating governors' premise from the US to the EU",
+   "verdict": "overstated",
+   "note": "DSA hosting immunity is conditional on lack of knowledge and expeditious removal; Section 230 is unconditional",
+   "sources": [
+    {
+     "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/the-digital-services-act-new-liability-rules-102iiyf",
+     "title": "The Digital Services Act: new liability rules (Freshfields)",
+     "date": "2023-07-10",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Klonick finds platforms moderate despite immunity because of free-speech norms, corporate responsibility and economic necessity",
+   "kind": "empirical",
+   "use": "The account of platform motives the post builds on",
+   "verdict": "fits",
+   "note": "Matches the abstract of The New Governors",
+   "sources": [
+    {
+     "url": "https://www.yalejreg.com/?p=1160",
+     "title": "Klonick on the New Governors of Online Speech (Yale JREG)",
+     "date": "2017-03-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Engagement incentives make platforms favour sensational content, so disinformation spreads faster",
+   "kind": "causal",
+   "use": "Main harm that justifies checks on platform power",
+   "verdict": "overstated",
+   "note": "False news does spread faster (Vosoughi et al. 2018), but the study attributes it to human sharing of novel content, not shown to be driven by platform incentives",
+   "sources": [
+    {
+     "url": "https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308",
+     "title": "Study: On Twitter, false news travels faster than true stories (MIT News)",
+     "date": "2018-03-08",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The New Governors: The People, Rules, and Processes Governing Online Speech",
+   "url": "",
+   "date": "2017-03",
+   "relation": "The post summarises this article; its own additions are a monarchy question and a call for separation of powers",
+   "source_ref": "PL05",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Suzor: Lawless: The Secret Rules That Govern Our Digital Lives",
+   "url": "",
+   "date": "2019",
+   "relation": "Develops constitutional limits and rule-of-law checks on platform governance, which the post only gestures at",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0421",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0344",
+   "apt": true,
+   "note": "Section 230 as the basis of self-regulation"
+  },
+  {
+   "id": "A2",
+   "name": "Montesquieu's separation of powers applied to platforms",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Invoked as the remedy but not translated into institutions"
+  },
+  {
+   "id": "A3",
+   "name": "Absolute monarchy as an analogy for platform governors",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Title framing only; the body never develops it and platforms lack coercive power and exit is possible"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Uniform moderation rules ignore cultural context, while protecting all speech exposes vulnerable groups",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Tension named, no answer"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1735",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: platforms lack a state's coercion and users can leave, which weakens the monarchy analogy"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0945",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: external checks could reduce moderation incentives"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Significant participation from all parties concerned is essential.",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A reading-group summary of Klonick (2017) with a rhetorical monarchy question; the remedies restate common calls for checks and stakeholder input.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Section 230 is apt, but the separation-of-powers remedy is left abstract and the title's monarchy analogy is undeveloped and inapt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Goals only: involve stakeholders, respect cultural context, apply checks and balances, with no institution or process.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Names one tension and leaves it open; misses the main objections to treating platforms as sovereigns.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Student reading-group summary: question headings, academic hedging, short and derivative."
+ }
+}

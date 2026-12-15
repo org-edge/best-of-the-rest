@@ -1,0 +1,274 @@
+{
+ "source_id": "PL12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-07",
+ "first_public_basis": "Journal of Democracy 32(3), July 2021",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Even on Twitter about 13% of posts are private, so middleware would miss them",
+   "kind": "statistic",
+   "use": "Evidence for the privacy problem limiting middleware coverage",
+   "verdict": "overstated",
+   "note": "The cited Pew analysis reports 13% of US adult users have private accounts, not 13% of posts",
+   "sources": [
+    {
+     "url": "https://www.pewresearch.org/decoded/2019/07/15/how-public-and-private-twitter-users-in-the-u-s-compare-and-why-it-might-matter-for-your-research/",
+     "title": "How public and private Twitter users in the U.S. compare (Pew)",
+     "date": "2019-07",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Internet Content Rating Association failed partly because the third-party curators it relied on never appeared and had no way to earn money",
+   "kind": "precedent",
+   "use": "Historical warning for middleware's curation-cost and business-model problems",
+   "verdict": "fits",
+   "note": "ICRA's former CEO says planned third-party filtering templates never materialised and uptake and incentives were weak",
+   "sources": [
+    {
+     "url": "https://philarcher.org/icra/",
+     "title": "Experiences from the Internet Content Rating Association (Archer)",
+     "date": "2010-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Power Ventures, which aggregated users' social feeds, was shut down after Facebook sued under hacking law",
+   "kind": "precedent",
+   "use": "Shows incumbents can block third-party access through the CFAA",
+   "verdict": "fits",
+   "note": "Ninth Circuit (2016) held Power violated the CFAA after a cease-and-desist; Power is defunct",
+   "sources": [
+    {
+     "url": "https://fortune.com/2016/07/12/facebook-cfaa",
+     "title": "Facebook wins hacking case against Power Ventures (Fortune)",
+     "date": "2016-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "In 2020 Facebook threatened NYU's Ad Observer research extension on privacy grounds",
+   "kind": "empirical",
+   "use": "Shows the friends-data privacy dilemma blocks even consented third-party tools",
+   "verdict": "fits",
+   "note": "Facebook sent a cease-and-desist demanding shutdown and deletion, citing user privacy",
+   "sources": [
+    {
+     "url": "https://cdt.org/insights/cdt-joined-call-for-facebook-to-rescind-cease-and-desist-demand-for-ad-observer/",
+     "title": "CDT joined call for Facebook to rescind cease-and-desist to Ad Observer",
+     "date": "2020-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0767",
+   "use": "Cambridge Analytica as the privacy risk of friends-data API access"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Report of the Working Group on Platform Scale (Fukuyama et al., Stanford)",
+   "url": "",
+   "date": "2020-11",
+   "relation": "Proposes middleware; PL12 is a sympathetic critique of its feasibility",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "PICS: Internet Access Controls Without Censorship (Resnick and Miller, CACM)",
+   "url": "",
+   "date": "1996",
+   "relation": "Earlier architecture for user-chosen third-party labelling and filtering, the ancestor of middleware",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Protocols, Not Platforms (Masnick, Knight First Amendment Institute)",
+   "url": "",
+   "date": "2019-08",
+   "relation": "Third-party filtering over open protocols",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Adversarial interoperability (Doctorow, EFF)",
+   "url": "",
+   "date": "2019-10",
+   "relation": "Rivals building on incumbents without permission",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Bluesky custom feeds and composable moderation",
+   "url": "",
+   "date": "2023",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Middleware for dominant platforms",
+   "description": "Competing third-party services that rank, label or moderate content on top of dominant platforms' data and user base, chosen by users, to dilute platform control over discourse",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Shared contextual-information database for content moderation",
+   "description": "A common pool of basic moderation knowledge (translations, slang, symbol meanings) that small curation providers can draw on so they need not duplicate platform-scale work",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0423",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0672",
+   "apt": true,
+   "note": "Telecom unbundling: incumbents license hard-to-duplicate resources to entrants"
+  },
+  {
+   "id": "A2",
+   "name": "ICRA and PICS content labelling (1990s-2000s)",
+   "kind": "case",
+   "apt": true,
+   "note": "Failed third-party curation"
+  },
+  {
+   "id": "A3",
+   "name": "Facebook v. Power Ventures (CFAA, 2016)",
+   "kind": "case",
+   "apt": true,
+   "note": ""
+  },
+  {
+   "id": "A4",
+   "name": "Cambridge Analytica friends-data API access (2014-2018)",
+   "kind": "case",
+   "apt": true,
+   "note": ""
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Rivals cannot process platform-scale data remotely at comparable quality",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cautious optimism, citing Twitter work and Wolfram's testimony"
+  },
+  {
+   "id": "O2",
+   "text": "Middleware has no viable business model without changes to ad revenue sharing",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Deferred to others"
+  },
+  {
+   "id": "O3",
+   "text": "Small curation providers cannot match platforms' moderation spending across languages",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes a shared database, then notes it is unbuilt and contestable"
+  },
+  {
+   "id": "O4",
+   "text": "Giving middleware access to friends' content creates Cambridge Analytica-style privacy risks",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Surveys consent, litigation, auditing and technical fixes and finds none convincing"
+  },
+  {
+   "id": "O5",
+   "text": "Shared moderation infrastructure would recreate a speech monoculture",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Raised as a risk of her own proposal"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "real artists ship",
+   "where": "Conclusion"
+  },
+  {
+   "id": "Q2",
+   "text": "This is what makes the concept so promising.",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A structured critique of Fukuyama's middleware (P1), whose roots go back to PICS (P2); the shared-database idea and the friends-data framing add something.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt parallels: telecom unbundling, ICRA's failure, Power Ventures and Cambridge Analytica.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Diagnoses obstacles; only one partial mechanism (shared database) is sketched.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "The essay is a list of unresolved problems, honestly labelled as such.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Crisp, plain first-person essay with concrete examples and a few memorable lines."
+ }
+}

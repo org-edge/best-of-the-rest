@@ -1,0 +1,57 @@
+{
+  "source_id": "IG23", "scorer": "A", "read_depth": "full",
+  "first_public": "2025", "first_public_basis": "CIL#011, Zenodo DOI 10.5281/zenodo.15627726 (2025), from a July 2024 workshop",
+  "claims": [
+    {"id": "C1", "ref": "CL-0286", "use": "Jansen: three hyperscalers hold about two-thirds of cloud, so convenience hides concentrated physical infrastructure"},
+    {"id": "C2", "text": "Internet efficiency gains drive more consumption (Jevons), so efficiency fixes cannot curb the sector's environmental footprint", "kind": "causal",
+     "use": "Jansen's case for scarcity-based governance with absolute energy and water caps",
+     "verdict": "overstated", "note": "Masanet et al. found efficiency largely offset demand growth, giving only modest data-centre energy growth to 2018; rebound is real but not a general law that efficiency raises total use",
+     "sources": [{"url": "https://eta.lbl.gov/publications/recalibrating-global-data-center", "title": "Masanet et al., Recalibrating global data center energy-use estimates (Science)", "date": "2020-02", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Large firms' engineers dominate Internet standards bodies such as the IETF ('corporate saturation')", "kind": "empirical",
+     "use": "Perarnaud's basis for calling for a standards regime not saturated by a few multinationals",
+     "verdict": "unverifiable", "note": "Rests on prior qualitative work (Cath 2021); the affiliation study opened reports flat or declining organisational diversity but no concentration shares, and post-dates the volume",
+     "sources": [{"url": "https://research-portal.st-andrews.ac.uk/en/publications/two-decades-of-ietf-affiliations-evolution-and-impact/", "title": "Two decades of IETF affiliations: evolution and impact", "date": "2025-07-22", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "Central and Eastern European states are under-represented in EU research programmes such as Horizon 2020", "kind": "empirical",
+     "use": "Rone's evidence that CEE is semi-peripheral within EU digital sovereignty",
+     "verdict": "fits", "note": "European Court of Auditors: widening countries got 7.2% of H2020 committed funding, far below their population share",
+     "sources": [{"url": "https://op.europa.eu/webpub/eca/special-reports/h2020-15-2022/en/", "title": "European Court of Auditors Special Report 15/2022: Horizon 2020 widening participation", "date": "2022-05-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Musiani, Cogburn, DeNardis and Levinson (eds), The Turn to Infrastructure in Internet Governance", "url": "https://link.springer.com/book/10.1057/9781137483591", "date": "2016", "relation": "Already moved IG study from institutions to material infrastructure and its politics, the volume's core reorientation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Laura DeNardis, The Global War for Internet Governance", "url": "https://yalebooks.yale.edu/book/9780300181357/the-global-war-for-internet-governance/", "date": "2014", "relation": "Infrastructure-as-politics and private ordering in standards", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Corinne Cath, The technology we choose to create: Human rights advocacy in the IETF", "url": "https://doi.org/10.1016/j.telpol.2021.102144", "date": "2021", "relation": "Documented IETF's exclusionary culture and corporate dominance that Perarnaud builds on", "found_by": "snowball"},
+    {"id": "P4", "title": "Parks and Starosielski (eds), Signal Traffic: Critical Studies of Media Infrastructures", "url": "https://www.press.uillinois.edu/books/?id=p080087", "date": "2015", "relation": "Critical infrastructure studies lineage", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Critical Internet governance (field programme)", "description": "Reorient Internet governance studies from institutions, markets and multistakeholder process to material infrastructures, their colonial, ecological and class politics, and the question 'what Internet do we want'", "relation": "proposes"},
+    {"id": "K2", "name": "Scarcity-based Internet governance", "description": "Govern the Internet from resource limits: state-set, annually tightened energy and water caps for the sector, prioritised uses, and state backing for slow computing and circular hardware", "relation": "proposes"},
+    {"id": "K3", "name": "Corporate saturation of standard-setting", "description": "Structural dominance of a few firms' engineers over Internet standards bodies, distinct from episodic capture, hidden by multistakeholder framing", "relation": "proposes"},
+    {"id": "K4", "ref": "K-0388", "relation": "extends"},
+    {"id": "K5", "ref": "K-0387", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "People's Rural Telecommunications Cooperative and New Deal-era telecom co-ops", "kind": "institution", "apt": true, "note": "Working cooperative infrastructure as a theory of change"},
+    {"id": "A2", "name": "HTTP/2 and QUIC standardisation led by large firms", "kind": "case", "apt": true, "note": "Concrete cases of firm-shaped standards"},
+    {"id": "A3", "name": "Iran's National Information Network", "kind": "case", "apt": true, "note": "Fragmentation by state design"},
+    {"id": "A4", "name": "GSM and cellular operator standards", "kind": "case", "apt": true, "note": "Telecom governance outside Internet institutions reaching underserved users"},
+    {"id": "A5", "name": "Projeto Genese Logo programming in Sao Paulo schools (1989)", "kind": "case", "apt": false, "note": "School programming pedagogy is a thin analogy for user agency in Internet governance"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Human rights, the yardstick proposed for judging fragmentation, is a Western-originated and contested framework", "resolved": false, "raised_by_paper": true, "how": "Acknowledged by Musiani et al. without an alternative test"},
+    {"id": "O2", "text": "State-set caps and state-led infrastructure hand control to governments that may use it for censorship or fragmentation", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-0374", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Absolute resource caps on the Internet sector would fall hardest on late-connecting Global South users", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The Internet has changed. And so should the field", "where": "Editorial"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The infrastructure turn, standards politics and IETF exclusion were set out by Musiani et al., DeNardis and Cath; the volume adds new framings (scarcity governance, corporate saturation, ethno-stack, telecom-aware IG) as positions rather than developed concepts.", "refs": ["P1", "P2", "P3", "P4", "K1", "K2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Some apt cases (cooperative telcos, QUIC/HTTP2, Iran, GSM), but several chapters rest on theory and thin analogies.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Mostly research agendas; the few policy proposals (tightening caps, cooperativisation, public standards support) lack actors, instruments or a path to test.", "refs": ["K2", "K3", "A1"]},
+    "resilience": {"score": 2, "reason": "Names the contestability of human rights, but leaves open state misuse of control, cooperative scale limits and distributional effects of caps.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Edited position-paper volume: short chapters, critical-theory vocabulary, citation-diversity statements, workshop-report framing; varied voices."}
+}

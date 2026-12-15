@@ -1,0 +1,45 @@
+{
+  "source_id": "SC84", "scorer": "A", "read_depth": "full", "first_public": "2024-09-05", "first_public_basis": "Substack post date (guest post on Comment is Freed)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1537", "use": "Core causal premise: empowerment rather than compliance management improves public-service performance"},
+    {"id": "C2", "ref": "CL-2150", "use": "Key comparative example: purpose-based intervention beat financial incentives for Pakistani community health workers"},
+    {"id": "C3", "text": "UK civil service job satisfaction and morale are historically low (2023 People Survey, Whitehall Monitor 2023)", "kind": "statistic", "use": "Establishes the problem the reform must solve",
+     "verdict": "overstated", "note": "Engagement index fell (64% in 2023, down 1 point) and pay satisfaction was low, but IfG noted engagement remained above 2019 levels; not historically low overall",
+     "sources": [{"url": "https://www.gov.uk/government/publications/civil-service-people-survey-2023-results/civil-service-people-survey-2023-results-highlights", "title": "Civil Service People Survey 2023 - Results Highlights", "date": "2024-02-29", "stance": "context", "read": true},
+                 {"url": "https://www.instituteforgovernment.org.uk/comment/declining-civil-service-morale", "title": "IfG: declining civil service morale", "date": "2023-03-31", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "Camden's social work model with family group conferences substantially reduced children removed from home and in care", "kind": "empirical", "use": "Main UK precedent that empowering frontline judgement improves outcomes",
+     "verdict": "overstated", "note": "No figures given; Camden's own release reports only qualitative gains, and a BIT evaluation of a Camden FGC-based programme found no significant effect on escalation to care",
+     "sources": [{"url": "https://news.camden.gov.uk/model-of-social-work-celebrates-third-anniversary/", "title": "Camden: model of social work celebrates third anniversary", "date": "2019-02-27", "stance": "context", "read": true},
+                 {"url": "https://assets.publishing.service.gov.uk/media/5fa2c9708fa8f57897fcf809/Camden.pdf", "title": "BIT evaluation of Camden Right Balance for Families", "date": "2020-03", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Honig, Mission Driven Bureaucrats (Oxford University Press)", "url": "https://global.oup.com/academic/product/mission-driven-bureaucrats-9780197767863", "date": "2024-02", "relation": "The post is a precis of the author's own book, applied to Labour's missions", "found_by": "snowball"},
+    {"id": "P2", "title": "Honig, Navigated by Judgment: Why and When Top-Down Management of Foreign Aid Doesn't Work", "url": "", "date": "2018", "relation": "Earlier statement of the same tradeoff: judgement beats top-down control where outcomes are hard to measure", "found_by": "snowball"},
+    {"id": "P3", "title": "Lipsky, Street-Level Bureaucracy", "url": "", "date": "1980", "relation": "Classic account of frontline discretion and how rules shape it", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Perry and Wise, The Motivational Bases of Public Service", "url": "", "date": "1990", "relation": "Public service motivation literature: mission-motivated staff and the effect of management on them", "found_by": "vocabulary"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0633", "relation": "extends"}],
+  "precedents": [
+    {"id": "A1", "name": "Camden model of social work and family group conferences", "kind": "case", "apt": true, "note": "Relevant UK case of frontline judgement, but outcomes asserted without figures"},
+    {"id": "A2", "ref": "PR-1655", "kind": "case", "apt": true, "note": "Detroit: mission-motivated social workers bound by targets left fastest"},
+    {"id": "A3", "name": "Pakistan community health workers: purpose-based peer intervention vs financial incentives", "kind": "case", "apt": true, "note": "Experimental comparison of motivation levers"},
+    {"id": "A4", "name": "South African Revenue Service post-apartheid turnaround", "kind": "case", "apt": true, "note": "Leadership winning over existing staff to a mission"},
+    {"id": "A5", "ref": "PR-1300", "kind": "institution", "apt": true, "note": "Used as the counter-model: a Delivery Unit yields only narrow measurable targets"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2140", "resolved": false, "raised_by_paper": true, "how": "Concedes some staff will misbehave and argues for less, not no, compliance; no safeguard design or estimate of the trade-off"},
+    {"id": "O2", "text": "After the first visible failure, media and ministerial blame pressure will pull empowered services back to rules and targets", "resolved": false, "raised_by_paper": false, "how": "Raised by a commenter; the post does not address political blame dynamics"},
+    {"id": "O3", "text": "Changing the people rather than the system would fix poor public-service performance", "resolved": true, "raised_by_paper": true, "how": "Argues new staff would meet the same constraints, so the system must change"},
+    {"id": "O4", "ref": "OB-2148", "resolved": false, "raised_by_paper": false, "how": "Not discussed: what replaces targets as the accountability measure"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Tools of empowerment, not compliance, are needed to achieve Labour's missions.", "where": "conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the author's own book and its earlier lineage (Navigated by Judgment, PSM, street-level discretion); new only in applying it to Labour's mission boards.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents across countries (Pakistan, SARS, Detroit, Camden) plus the Delivery Unit as a counter-model, though the UK case is asserted without data.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Five levers (clarify mission, connect to impact, peer networks, citizen accountability, push power down) and a call for evaluated pilots, but no design of who changes which rules or what replaces targets.", "refs": ["Q1", "A5", "O4"]},
+    "resilience": {"score": 2, "reason": "Only the people-versus-system objection is answered; misconduct risk is conceded rather than handled and blame-driven reversion to compliance is not addressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Conversational op-ed with personal NHS anecdotes, pop-culture references and a numbered list of reforms; human-typical asides."}
+}

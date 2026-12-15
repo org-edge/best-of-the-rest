@@ -1,0 +1,53 @@
+{
+  "source_id": "EI10", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-08", "first_public_basis": "arXiv 2408.00055 v1 (read v2), to appear in E-Vote-ID 2024",
+  "claims": [
+    {"id": "C1", "text": "Georgia's Secretary of State presented the 2020 full hand tally as a risk-limiting audit that confirmed the machine count was accurate", "kind": "empirical",
+     "use": "the official claim the paper sets out to rebut",
+     "verdict": "fits", "note": "The SoS release says the audit upheld and reaffirmed the outcome and called it a risk-limiting audit; the 'no votes flipped' phrase is not in this release.",
+     "sources": [{"url": "https://sos.ga.gov/news/historic-first-statewide-audit-paper-ballots-upholds-result-presidential-race", "title": "Georgia SoS: Historic first statewide audit of paper ballots upholds result", "date": "2020-11-19", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Fulton County's hand-count audit tabulation omitted or mis-entered batches, so its reported discrepancy understates the real error", "kind": "empirical",
+     "use": "core evidence that the audit could not confirm the outcome",
+     "verdict": "fits", "note": "A State Election Board investigation found double entries, mistyped and misallocated totals in Fulton's audit; the AJC estimated about 3,000 excess absentee votes.",
+     "sources": [{"url": "https://www.ajc.com/politics/georgia-investigation-finds-errors-in-fulton-audit-of-2020-election/BZ7D5JXOMRBPZIU4PNVYIHQZR4", "title": "AJC: Georgia investigation finds errors in Fulton audit of 2020 election", "date": "2023-07-17", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Fulton's machine recount scanned thousands of ballots more than once and image records are incomplete", "kind": "empirical",
+     "use": "shows the machine counts lack a trustworthy record of what was tallied",
+     "verdict": "fits", "note": "The State Election Board found over 3,000 ballots likely scanned twice in the recount, though not confirmed counted twice; no fraud found, consistent with the paper.",
+     "sources": [{"url": "https://www.ajc.com/politics/georgia-election-board-reprimands-fulton-for-double-scanned-ballots-in-2020/G3H27SUHGFDRHAOZSG4JQJ2F7E/", "title": "AJC: Georgia election board reprimands Fulton for double-scanned ballots in 2020", "date": "2024-05-07", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0826", "use": "why audits of BMD printouts cannot show voters' intent"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Stark and Wagner, Evidence-Based Elections", "url": "", "date": "2012", "relation": "Sets out trustworthy paper record, compliance audit and RLA; this paper applies that framework to show Georgia's audit failed its preconditions", "found_by": "graph"},
+    {"id": "P2", "title": "Appel, DeMillo and Stark, Ballot-Marking Devices Cannot Assure the Will of the Voters", "url": "", "date": "2019", "relation": "General argument against BMD printouts as audit records; this paper adds a forensic case study", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0399", "relation": "extends"},
+    {"id": "K2", "ref": "K-0385", "relation": "extends"},
+    {"id": "K3", "name": "Audit theatre (auditing an untrustworthy record)", "description": "An audit or recount of a record that lacks a trustworthy chain of custody, complete accounting or voter-verified marks gives the appearance of confirmation without evidence that the outcome is right", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Georgia 2020 presidential full hand tally and machine recount", "kind": "case", "apt": true, "note": "The case under study, documented from public records"},
+    {"id": "A2", "ref": "PR-0650", "apt": true, "note": "Contrast of a properly founded RLA programme"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Discrepancies between counts are explained by ordinary hand-count error", "resolved": true, "raised_by_paper": true, "how": "Shows precinct-level gaps (RW01) and missing batches far exceed the hand-count error rates cited"},
+    {"id": "O2", "text": "The hand tally confirmed the winner, so the outcome is settled", "resolved": true, "raised_by_paper": true, "how": "An audit of an untrustworthy record cannot confirm an outcome; it lists the checks never done"},
+    {"id": "O3", "ref": "OB-0877", "resolved": true, "raised_by_paper": true, "how": "Cites evidence that voters rarely check BMD printouts and QR codes are not checked"},
+    {"id": "O4", "ref": "OB-0921", "resolved": true, "raised_by_paper": true, "how": "Hand-marked by default with BMDs on request"},
+    {"id": "O5", "ref": "OB-0876", "resolved": false, "raised_by_paper": false, "how": "Costs of the full inventories, reconciliation and independent manifests it recommends are not addressed"},
+    {"id": "O6", "text": "Highlighting unprovable outcomes can feed fraud narratives and lower trust in correct results", "resolved": false, "raised_by_paper": false, "how": "Says there is no evidence the outcome is wrong, but does not address communication risk"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "no evidence that the reported outcome is wrong", "where": "Abstract"},
+    {"id": "Q2", "text": "neither is there evidence that it is correct", "where": "Abstract"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the author's existing evidence-based-elections framework to a forensic case; the 'audit of an untrustworthy record' point is sharpened, not new.", "refs": ["P1", "P2", "K1", "K3"]},
+    "anchoring": {"score": 4, "reason": "Rests on detailed public records of the Georgia case, corroborated by later State Election Board findings, with a working RLA programme as contrast.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 4, "reason": "Concrete, testable procedures: hand-marked by default, independent ballot manifests, pollbook reconciliation, custody checks before any RLA.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 4, "reason": "Answers the hand-count-error, confirmed-winner, BMD-verification and accessibility objections; cost and trust-communication risks are left open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Forensic technical paper: tables of batch counts, careful hedging ('no evidence either way'), pointed but not sensational."}
+}

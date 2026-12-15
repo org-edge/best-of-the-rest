@@ -1,0 +1,276 @@
+{
+ "source_id": "DA12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-12",
+ "first_public_basis": "AALS 2025 annual meeting draft posting (file dated 2024-12-20)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In Meta v Bundeskartellamt (C-252/21, 2023) the CJEU held that personalisation is not necessary to perform the social-network contract, and that dominance bears on whether consent is freely given",
+   "kind": "precedent",
+   "use": "Core EU authority that ends 'surveillance by adhesion' and forces a consent choice",
+   "verdict": "fits",
+   "note": "Judgment of 4 July 2023: contractual necessity read narrowly; dominant firm must show consent was freely given; equivalent non-personalised alternative contemplated",
+   "sources": [
+    {
+     "url": "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2023/07/european-court-of-justice-in-facebook-ruling-clarifies-interplay-between-eu-competition-law-and-data-protections-enforcement.pdf",
+     "title": "Clifford Chance briefing on CJEU Facebook ruling",
+     "date": "2023-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Biometric consent statutes (Illinois BIPA, Texas CUBI) have produced large settlements (Meta $650m under BIPA, $1.4bn to Texas in 2024) and deterred some facial-recognition launches",
+   "kind": "empirical",
+   "use": "US evidence that consent requirements work as friction on data-hungry products",
+   "verdict": "fits",
+   "note": "Hunton confirms the $1.4bn CUBI settlement (July 2024) and the 2020 $650m BIPA settlement; NPR reports Google disabled its art-selfie face match in Illinois and Texas",
+   "sources": [
+    {
+     "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/meta-settles-texas-biometric-data-lawsuit-for-record-1-4-billion",
+     "title": "Meta settles Texas biometric data lawsuit for record $1.4 billion (Hunton)",
+     "date": "2024-08",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.npr.org/2018/01/18/578956975/googles-art-selfie-app-offers-a-lesson-in-biometric-privacy-laws-in-u-s",
+     "title": "Google's art selfie app offers a lesson in biometric privacy laws (NPR)",
+     "date": "2018-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Under pay-or-okay, about 99.9% of users consent to tracking rather than pay (contentpass)",
+   "kind": "statistic",
+   "use": "Shows that a nominal choice is not a real one, motivating fee caps set by actual uptake",
+   "verdict": "fits",
+   "note": "netzpolitik reports the contentpass CEO's 99.9% figure given to researchers in a 2023 study; noyb later repeats the figure",
+   "sources": [
+    {
+     "url": "https://netzpolitik.org/2024/pay-or-okay-privatsphaere-nur-gegen-gebuehr/",
+     "title": "Pay or Okay: Privatsphaere nur gegen Gebuehr (netzpolitik.org)",
+     "date": "2024-11",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://noyb.eu/node/1599",
+     "title": "'Pay or Okay' study: users prefer a tracking-free third option (noyb)",
+     "date": "2025-12",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "EU rules requiring fresh consent for new data uses delayed Meta's Threads launch in the EU",
+   "kind": "empirical",
+   "use": "Example of consent friction slowing data-dependent product rollouts",
+   "verdict": "fits",
+   "note": "Euronews attributes the delay to DMA uncertainty and the bar on combining Instagram data without consent, which is the DMA's consent rule",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/next/2023/07/06/why-has-threads-metas-answer-to-twitter-not-launched-in-the-eu",
+     "title": "Why has Threads not launched in the EU? (Euronews)",
+     "date": "2023-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0902",
+   "use": "Reading-cost evidence that control-based consent is illusory"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Law of Friction (McGeveran)",
+   "url": "https://fpf.org/wp-content/uploads/2012/07/Law_of_Friction_July_20121.pdf",
+   "date": "2012-07",
+   "relation": "Friction as a privacy design and regulatory variable; DA12 turns consent itself into deliberate friction aimed at the ad business model",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Desirable Inefficiency (Ohm and Frankle, Florida Law Review)",
+   "url": "",
+   "date": "2018",
+   "relation": "Argues for deliberately inefficient system design as a regulatory value; DA12 applies the idea to consent law and enforcement",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "The Pathologies of Digital Consent (Richards and Hartzog)",
+   "url": "",
+   "date": "2019",
+   "relation": "Critique of consent as control; DA12 accepts the critique but repurposes consent as a cost",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Murky Consent (Solove)",
+   "url": "",
+   "date": "2023",
+   "relation": "Consent as legal fiction; DA12 differs by using consent's procedural burdens, not its validity",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Consent as friction",
+   "description": "Use strict, separable, withdrawable consent requirements as deliberate transaction costs on surveillance business models, rather than as a tool of individual control, enforced in the US via unfair-practice law and biometric statutes",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0370",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0105",
+   "apt": true,
+   "note": "GDPR consent rules (Art. 7(4), Recital 43) are the model of friction"
+  },
+  {
+   "id": "A2",
+   "name": "CJEU Meta Platforms v Bundeskartellamt (C-252/21, 2023)",
+   "kind": "case",
+   "apt": true,
+   "note": "Narrow contractual necessity; consent and dominance"
+  },
+  {
+   "id": "A3",
+   "name": "Illinois BIPA and Texas CUBI biometric consent statutes",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working US consent regimes that deterred launches"
+  },
+  {
+   "id": "A4",
+   "name": "CCPA anti-retaliation and price-difference rule (s.1798.125)",
+   "kind": "institution",
+   "apt": true,
+   "note": "US hook for value-related fees for data-sensitive alternatives"
+  },
+  {
+   "id": "A5",
+   "name": "Meta pay-or-consent subscription in the EU (2023-24)",
+   "kind": "case",
+   "apt": true,
+   "note": "Fee fell from EUR 9.99/12.99 to 5.99 after pressure"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0067",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts that consent fails as control and reuses it as friction rather than relying on informed choice"
+  },
+  {
+   "id": "O2",
+   "text": "Near-universal acceptance under pay-or-okay shows consent imposes little real friction on tracking",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes fee caps set by actual uptake, but gives no evidence such caps would change behaviour"
+  },
+  {
+   "id": "O3",
+   "text": "Friction mandates on data use may face First Amendment challenge in the US",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cites scholars on both sides without settling it"
+  },
+  {
+   "id": "O4",
+   "text": "After Loper Bright and the major questions doctrine, the FTC lacks authority to force data-sensitive alternatives",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Relies on case-by-case unfairness and deception enforcement and state statutes rather than a sweeping rule"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0879",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Argues friction acts as a tax on market power but does not engage evidence that GDPR compliance costs concentrated markets"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "thrown so much sand in the gears",
+   "where": "Introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "surveillance by adhesion",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Reframes consent from control to deliberate friction; friction and desirable inefficiency already exist as privacy-law ideas (P1, P2), so this is a new application to consent and ad markets.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Anchored in several working, apt legal regimes and rulings in both the EU and US.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Specific legal routes (UDAP unfairness, deception, CCPA price rule, uptake-based fee caps), but no path to test the claimed shift to contextual advertising.",
+   "refs": [
+    "K1",
+    "A4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the control critique and the agency-authority problem; leaves real-world friction, First Amendment and incumbent-entrenchment objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Dense law-review prose with heavy footnoting, long paragraphs and occasional vivid metaphor (sand in the gears)."
+ }
+}

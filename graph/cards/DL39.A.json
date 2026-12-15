@@ -1,0 +1,222 @@
+{
+ "source_id": "DL39",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-01-05",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1409",
+   "use": "Scale of the DeepMind Habermas Machine evidence"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1410",
+   "use": "AI mediation helps find common ground"
+  },
+  {
+   "id": "C3",
+   "text": "Participants preferred the Habermas Machine's group statements to human mediators' and rated them fairer and clearer",
+   "kind": "empirical",
+   "use": "Strongest case for AI mediation, which the post then questions",
+   "verdict": "fits",
+   "note": "Commentary on the Science study reports AI statements were seen as more neutral and less biased than human mediators'",
+   "sources": [
+    {
+     "url": "https://cacm.acm.org/blogcacm/computation-and-deliberation-the-ghost-in-the-habermas-machine",
+     "title": "Computation and Deliberation: The Ghost in the Habermas Machine (CACM blog)",
+     "date": "2025",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://knightcolumbia.org/content/can-ai-mediation-improve-democratic-deliberation",
+     "title": "Can AI Mediation Improve Democratic Deliberation? (Knight Institute)",
+     "date": "2025-08-01",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Changing an AI mediator's procedures or parameters would change which group statements are chosen (Cohen and Kugelberg)",
+   "kind": "causal",
+   "use": "Basis for the warning that whoever controls the algorithm controls the outcome",
+   "verdict": "fits",
+   "note": "The Science letter argues trust may rest on misunderstanding design choices such as ranking and tuning; the DeepMind authors concede designers can change aggregation",
+   "sources": [
+    {
+     "url": "https://mintresearch.org/ourwork/letter-ai-mediators-may-change-deliberative-outcomes-by-joshua-cohen-amp-henrik-kugelberg-in-science",
+     "title": "AI Mediators May Change Deliberative Outcomes (Cohen and Kugelberg, Science letter)",
+     "date": "2025-05",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://knightcolumbia.org/content/can-ai-mediation-improve-democratic-deliberation",
+     "title": "Can AI Mediation Improve Democratic Deliberation? (Knight Institute)",
+     "date": "2025-08-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "American civic life has shifted from mass membership associations to professionally managed organisations (Skocpol)",
+   "kind": "empirical",
+   "use": "Why losing deliberative skills matters: civic life is already thin",
+   "verdict": "fits",
+   "note": "Diminished Democracy (2003) documents the shift from membership to management",
+   "sources": [
+    {
+     "url": "https://thedaskocpol.scholars.harvard.edu/publications/diminished-democracy-membership-management-american-civic-life",
+     "title": "Diminished Democracy: From Membership to Management in American Civic Life",
+     "date": "2003",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Can AI Mediation Improve Democratic Deliberation? (Tessler et al., Knight Institute)",
+   "url": "https://knightcolumbia.org/content/can-ai-mediation-improve-democratic-deliberation",
+   "date": "2025-08-01",
+   "relation": "Already flags control of the mediator and loss of relational ties; the post adds the organising tradition and deskilling",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Diminished Democracy (Skocpol)",
+   "url": "https://thedaskocpol.scholars.harvard.edu/publications/diminished-democracy-membership-management-american-civic-life",
+   "date": "2003",
+   "relation": "Source of the civic-decline frame the post applies to AI mediation",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Deliberative muscles and AI (DemocracyNext)",
+   "url": "https://www.demnext.org/action/deliberative-muscles-and-ai",
+   "date": "2026",
+   "relation": "contemporaneous: makes the deskilling argument for deliberation tech in parallel",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Can AI bring deliberative democracy to the masses? (Landemore)",
+   "url": "https://www.law.nyu.edu/sites/default/files/Helen%20Landemore%20Can%20AI%20bring%20deliberative%20democracy%20to%20the%20masses.pdf",
+   "date": "2022",
+   "relation": "Earlier case for AI-scaled deliberation that the post's sceptics answer",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0590",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Civic deskilling by AI mediation",
+   "description": "Delegating the slow, social work of finding common ground to AI mediators erodes citizens' and organisers' skills of negotiation and relationship-building, and concentrates agenda power in whoever runs the algorithm",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1138",
+   "apt": true,
+   "note": "The study under discussion"
+  },
+  {
+   "id": "A2",
+   "name": "Union organising campaigns (McAlevey's structure tests, supermajority support)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Slow one-on-one organising as the human alternative that builds power"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "AI mediation measurably reduced division and was preferred by participants, so the deskilling worry is speculative",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Answers normatively (democracy as social relation) without evidence of deskilling"
+  },
+  {
+   "id": "O2",
+   "text": "Most people will not spend 'too many evenings' on slow organising, so human-only deliberation cannot scale",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged via Walzer, not answered"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1605",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Agrees: control of the algorithm and debate terms determines outcomes"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a social relation",
+   "where": "On what democracy is"
+  },
+  {
+   "id": "Q2",
+   "text": "remarkably oligarchic",
+   "where": "Quoting Skocpol on US civic life"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Control and relational concerns already appear in the DeepMind team's own essay; tying AI mediation to the organising tradition and civic deskilling is a new framing.",
+   "refs": [
+    "P1",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Two apt anchors (the Habermas Machine study, union organising) and Skocpol's history.",
+   "refs": [
+    "A1",
+    "A2",
+    "C5"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal beyond an implicit call to rebuild associations.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Engages the positive evidence and the control objection, but leaves the scale objection and the lack of deskilling evidence open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Reflective journalist's essay; anecdote, literary quotes (Wilde, Tocqueville), question-led title, conversational asides."
+ }
+}

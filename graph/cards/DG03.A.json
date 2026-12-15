@@ -1,0 +1,41 @@
+{
+ "source_id": "DG03", "scorer": "A", "read_depth": "full", "first_public": "2022-06", "first_public_basis": "DGO 2022 ACM conference proceedings (June 2022)",
+ "claims": [
+  {"id": "C1", "text": "Austria ranks among the top five in public service delivery in the 2020 eGovernment Benchmark", "kind": "statistic", "use": "Frames Austria as a strong performer whose strategy is worth studying",
+   "verdict": "fits", "note": "Austria placed third (87%) behind Malta and Estonia, tied with Latvia",
+   "sources": [{"url": "https://www.bundeskanzleramt.gv.at/themen/europa-aktuell/2020/egovernment-benchmark-oesterreich-als-best-practice-beispiel-in-europa.html", "title": "Bundeskanzleramt: eGovernment Benchmark, Osterreich als Best-Practice-Beispiel", "date": "2020-09-25", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The European Commission criticised Austria's digital strategy for lacking quantified targets and monitoring", "kind": "empirical", "use": "External support for the paper's finding that monitoring is the weak point",
+   "verdict": "unverifiable", "note": "The DESI 2021 Austria profile describes the Digital Action Plan without such a finding; the earlier Commission source cited was not located",
+   "sources": [{"url": "https://edz.bib.uni-mannheim.de/edz/pdf/swd/2021/swd-2021-0333-2-en.pdf", "title": "European Commission, DESI 2021 SWD Part 2 (Austria profile)", "date": "2021-11-12", "stance": "context", "read": true}]},
+  {"id": "C3", "text": "Among 41 experts, leadership and competence development were the most cited preparatory steps while monitoring, priorities and time horizons were each named by only 2-4", "kind": "empirical", "use": "The paper's main finding and basis for its recommendations",
+   "verdict": "unverifiable", "note": "Internal interview counts; text and table disagree slightly (25 vs 26) and no external data can confirm them",
+   "sources": []}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Mergel, Edelmann & Haug, Defining digital transformation: Results from expert interviews (Government Information Quarterly)", "url": "https://doi.org/10.1016/j.giq.2019.06.002", "date": "2019", "relation": "Same authors and expert-interview programme; this paper reuses it for strategy implementation in Austria", "found_by": "snowball"},
+  {"id": "P2", "title": "Matt, Hess & Benlian, Digital Transformation Strategies (Business & Information Systems Engineering)", "url": "https://doi.org/10.1007/s12599-015-0401-5", "date": "2015", "relation": "Framework the paper applies as its coding frame", "found_by": "snowball"},
+  {"id": "P3", "title": "OECD Recommendation of the Council on Digital Government Strategies", "url": "https://www.oecd.org/gov/digital-government/Recommendation-digital-government-strategies.pdf", "date": "2014-07", "relation": "Already recommends leadership, coordination, business cases and monitoring for national digital strategies", "found_by": "institution"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Digital transformation strategy implementation in public administration", "description": "Holistic, cross-boundary digital strategies linked to organisational and IT strategy, prepared through leadership, competence building and business-model analysis, and monitored with qualitative and quantitative indicators", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Austria E-Government Act and Digital Austria / Digital Roadmap", "kind": "institution", "apt": true, "note": "The case studied"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Expert perceptions from a government-heavy sample may not reflect actual implementation outcomes", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation only"},
+  {"id": "O2", "text": "Interviews predate COVID-19, which reshaped digital government priorities", "resolved": false, "raised_by_paper": true, "how": "Flagged for future work"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "A new organizational direction cannot be achieved through technology alone.", "where": "Findings"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Applies existing transformation frameworks to an existing interview set; findings (leadership, competences, monitoring) echo the OECD 2014 recommendation.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Grounded in one real national case, without comparison to other countries' strategies.", "refs": ["A1"]},
+  "mechanism": {"score": 2, "reason": "Recommendations are general (holistic strategy, leadership, monitor via pilots) with no implementation design.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 2, "reason": "Limitations are named but not addressed; no outcome data tests whether the expert views hold.", "refs": ["O1", "O2"]}
+ },
+ "style": {"description": "Conventional conference-paper structure, descriptive counts and tables, cautious academic tone."}
+}

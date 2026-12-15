@@ -1,0 +1,43 @@
+{
+  "source_id": "SC27", "scorer": "A", "read_depth": "full", "first_public": "2025-03-13", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The 2010-15 coalition cut quangos from about 600 to 295, but their overall spending rose", "kind": "precedent", "use": "Historical warning that structural culls do not shrink the state",
+     "verdict": "fits", "note": "PAC (2021) and TPA figures: about 600 bodies and 90bn in 2010 vs 295 and 265bn later; IfG notes spending fell modestly during 2010-15 itself, so the rise is long-run and partly reclassification",
+     "sources": [{"url": "https://www.cityam.com/?p=1786923", "title": "Report: George Osborne's 'bonfire of the quangos' has 'failed to spark'", "date": "2021-09-24", "stance": "supports", "read": true},
+                 {"url": "https://www.instituteforgovernment.org.uk/comment/government-war-quangos", "title": "IfG: The government's war on quangos", "date": "2022-04-07", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Abolishing NHS England cuts about 9,000 jobs, under 2% of a civil service of about 515,000", "kind": "statistic", "use": "Shows the flagship measure is small relative to the state",
+     "verdict": "fits", "note": "Nuffield Trust reports about 9,000 job cuts; official civil service headcount was 542,840 (510,125 FTE) in March 2024, so the share is under 2% either way, though NHSE staff are not civil servants",
+     "sources": [{"url": "https://www.nuffieldtrust.org.uk/resource/how-will-staffing-numbers-be-affected-by-abolishing-nhs-england", "title": "How will staffing numbers be affected by abolishing NHS England?", "date": "2025-03-20", "stance": "supports", "read": true},
+                 {"url": "https://www.gov.uk/government/statistics/civil-service-statistics-2024/statistical-bulletin-civil-service-statistics-2024", "title": "Civil Service Statistics 2024", "date": "2024-07-31", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The government's war on quangos (Institute for Government)", "url": "https://www.instituteforgovernment.org.uk/comment/government-war-quangos", "date": "2022-04-07", "relation": "Already argues quango culls bring modest savings and mostly move functions into departments", "found_by": "institution"},
+    {"id": "P2", "title": "Shrinking the quango state: five challenges in reforming quangos (Flinders and Skelcher, Public Money and Management)", "url": "https://doi.org/10.1080/09540962.2012.656000", "date": "2012", "relation": "Earlier academic critique of structural quango reform", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Five things from Keir Starmer's speech on reforming the state (Institute for Government)", "url": "https://www.instituteforgovernment.org.uk/comment/five-things-keir-starmers-speech-reforming-state", "date": "2025-03", "relation": "Same-week commentary on the same speech; order unknown", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0465", "relation": "describes"},
+    {"id": "K2", "ref": "K-0548", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1013", "kind": "case", "apt": true, "note": "Used correctly as a warning that cutting bodies is not cutting the state"},
+    {"id": "A2", "ref": "PR-1015", "kind": "case", "apt": true, "note": "The measure under review"},
+    {"id": "A3", "name": "Creation of NHS England by the Health and Social Care Act 2012", "kind": "case", "apt": true, "note": "Shows abolition restores the pre-2012 arrangement"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Bringing NHS England back into the department restores ministerial control and accountability", "resolved": false, "raised_by_paper": true, "how": "Accepted as partly sound, not weighed against his verdict"},
+    {"id": "O2", "ref": "OB-0555", "resolved": false, "raised_by_paper": false, "how": "Missed: calls for a blueprint but offers none"},
+    {"id": "O3", "text": "A speech is a launch; detail was due in later spending and reform documents, so judging it as a blueprint is premature", "resolved": false, "raised_by_paper": false, "how": "Missed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "very far from being a silver bullet", "where": "on NHS England"},
+             {"id": "Q2", "text": "woefully inadequate", "where": "verdict on the speech"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "Day-of commentary restating the IfG and academic point that quango culls save little; no new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Apt historical comparisons (2010 bonfire, 2012 creation of NHS England) with figures.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 1, "reason": "A critique with no alternative design for rewiring the state.", "refs": ["Q2", "O2"]},
+    "resilience": {"score": 1, "reason": "Does not answer the ministerial-control case or the launch-not-blueprint objection, and offers nothing to defend.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Brisk British political commentary: dry asides, parentheses, sceptical verdicts, numbers used for scale; human-typical."}
+}

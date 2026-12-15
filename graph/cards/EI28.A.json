@@ -1,0 +1,58 @@
+{
+ "source_id": "EI28", "scorer": "A", "read_depth": "full",
+ "first_public": "2024-11-23", "first_public_basis": "Substack post date (Update #10, The Tin Foil Times)",
+ "claims": [
+  {"id": "C1", "text": "Anomalous 'bullet ballot' rates and 35-billion-to-1 odds of Trump winning all seven swing states show the swing-state results were manipulated",
+   "kind": "statistic", "use": "the main evidence that the outcome itself was changed, not just that voting was harder",
+   "verdict": "contradicted", "note": "President-minus-Senate vote gaps in swing states (0.9-1.7%) were in the normal range seen nationally; paper ballots and offline tabulators allow checks. The odds figure has no stated method.",
+   "sources": [
+    {"url": "https://cybersect.substack.com/p/debunking-bullet-ballots", "title": "Graham, Debunking 'bullet ballots' (Cybersect)", "date": "2024-11-20", "stance": "contradicts", "read": true},
+    {"url": "https://cybersect.substack.com/p/debunking-spoonamores-letter", "title": "Graham, Debunking Spoonamore's letter (Cybersect)", "date": "2024-11-22", "stance": "contradicts", "read": true}]},
+  {"id": "C2", "text": "About 70 Russia-linked hoax bomb threats targeted Democratic or minority areas on Election Day and suppressed votes",
+   "kind": "causal", "use": "one prong of the alleged multi-pronged attack",
+   "verdict": "overstated", "note": "FBI said many non-credible threats came from Russian email domains; two Fulton County sites in majority-Black areas were briefly disrupted. No evidence of material vote suppression.",
+   "sources": [{"url": "https://www.npr.org/2024/11/05/g-s1-32533/officials-say-russia-behind-polling-place-bomb-threat-hoaxes", "title": "NPR, Officials say Russia is behind polling place bomb threat hoaxes", "date": "2024-11-05", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-1044", "use": "past Russian probing of election infrastructure (2016) used to make hacking plausible"},
+  {"id": "C4", "text": "About 32,000 Nevada ballots were rejected for signature mismatch",
+   "kind": "statistic", "use": "evidence that signature rules disenfranchised voters at scale",
+   "verdict": "overstated", "note": "About 32,000 were flagged; over 23,000 were cured and about 9,000 not counted. The post concedes most were cured but keeps the larger figure.",
+   "sources": [{"url": "https://thenevadaindependent.com/article/nevada-breaks-signature-curing-record-9k-ballots-tossed-because-of-invalid-signatures", "title": "Nevada Independent, Nevada breaks signature curing record; 9K ballots tossed", "date": "2024-11-14", "stance": "contradicts", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Palast, The Best Democracy Money Can Buy", "url": "", "date": "2002", "relation": "Argues elections were stolen by combined purges, caging and ballot spoilage rather than one fraud; the same 'many prongs' thesis. Not cited.", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Anderson, One Person, No Vote", "url": "", "date": "2018", "relation": "Voter suppression as cumulative purges, ID laws and intimidation. Not cited.", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Hasen, Identifying and minimizing the risk of election subversion and stolen elections", "url": "", "date": "2022", "relation": "Distinguishes suppression from subversion of results; the post blurs them. Not cited.", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Brennan Center, Purges: A Growing Threat to the Right to Vote", "url": "", "date": "2018-07", "relation": "Evidence on flawed roll purges; quoted by the post.", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Decentralised multi-pronged election theft", "description": "The claim that many uncoordinated actors (hackers, partisan poll workers, foreign hoaxes, purges, challenges, intimidation) together changed an election result without central coordination", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0504", "relation": "critiques"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Hydra myth (cut one head, two grow back)", "kind": "analogy", "apt": false, "note": "Rhetorical image; no chain linking the prongs to the outcome."},
+  {"id": "A2", "name": "Russian interference in Ukraine's 2016 election", "kind": "case", "apt": false, "note": "Ukraine held no national election in 2016; the case is misdated and unexplained."},
+  {"id": "A3", "name": "Russian targeting of US state election systems (2016)", "kind": "case", "apt": true, "note": "Real probing, but no votes were changed then either."}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The groups named were uncoordinated and their effects small, so they cannot add up to a stolen election", "resolved": false, "raised_by_paper": true, "how": "Answers that overlapping effects imply a shared goal, without estimating any effect size."},
+  {"id": "O2", "text": "Paper ballots, canvasses, audits and the losing candidate's concession confirmed the 2024 results", "resolved": false, "raised_by_paper": false, "how": ""},
+  {"id": "O3", "text": "Musk's $1 million giveaway was ruled lawful in court", "resolved": false, "raised_by_paper": true, "how": "Dismisses the ruling as 'standard fraud' without argument."},
+  {"id": "O4", "text": "Suppression effects of the size reported (e.g. about 9,000 uncounted Nevada ballots) are far smaller than the presidential margins", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "lopping off one head only leads to two more sprouting", "where": "introduction"},
+  {"id": "Q2", "text": "Election Stolen By Multi-Pronged Attack", "where": "title"}
+ ],
+ "flags": [
+  {"flag": "sensationalism", "reason": "Title asserts the election was stolen and uses a Hydra image, with no chain of evidence from any prong to the result.", "refs": ["Q2", "Q1", "C1", "A1"]},
+  {"flag": "selective_evidence", "reason": "Ignores paper-ballot checks, audits and published rebuttals of the bullet-ballot claim available before posting, and uses flagged rather than rejected Nevada ballots.", "refs": ["C1", "C4", "O2"]}
+ ],
+ "scores": {
+  "novelty": {"score": 1, "reason": "Restates the long-standing 'stolen by many small means' thesis (Palast) and suppression literature, without the subversion/suppression distinction.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 1, "reason": "Main parallels are a myth and a misdated foreign case; the one apt precedent did not change votes.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 1, "reason": "No mechanism links the prongs to vote totals, and the only proposals are to share the post and stay vigilant.", "refs": ["K1"]},
+  "resilience": {"score": 1, "reason": "Effect size, audits and the court ruling are left open or dismissed.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Numbered list of allegations with heavy linking, loaded headings, rhetorical asides and a closing call to share."}
+}

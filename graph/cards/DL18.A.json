@@ -1,0 +1,55 @@
+{
+  "source_id": "DL18", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-07", "first_public_basis": "OECD Fiscal Network summary note dated July 2022 (workshop of 12 April 2022)",
+  "claims": [
+    {"id": "C1", "text": "Mandatory fiscal referendums in Swiss cantons cut spending by about 19% for the median canton (1980-1998)", "kind": "empirical",
+     "use": "Main evidence that direct citizen control of budgets changes fiscal outcomes, used to argue for clear predefined rules",
+     "verdict": "fits", "note": "Feld and Matsusaka (2003) is the established source for a large negative effect; later work (Funk and Gathmann) finds a smaller but still sizeable 12% effect",
+     "sources": [{"url": "https://ideas.repec.org/a/eee/pubeco/v87y2003i12p2703-2724.html", "title": "Feld and Matsusaka, Budget referendums and government spending: evidence from Swiss cantons", "date": "2003", "stance": "supports", "read": true},
+                 {"url": "https://voxeu.org/voxeu/columns/direct-democracy-safeguard-limit-public-spending", "title": "Funk and Gathmann, Direct democracy as a safeguard to limit public spending (VoxEU)", "date": "2009", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Evidence from Korean municipalities shows participatory budgeting improves government efficiency through fiscal transparency, bottom-up monitoring and collective action", "kind": "causal",
+     "use": "Main evidence for the claim that PB delivers fiscal benefits, not only democratic ones",
+     "verdict": "fits", "note": "Jung finds significant fiscal-sustainability and administrative-efficiency gains in 221 municipalities with fixed effects; mechanisms argued, not directly tested",
+     "sources": [{"url": "https://vlex.co.uk/vid/participatory-budgeting-and-government-925133281", "title": "Jung, Participatory budgeting and government efficiency: evidence from municipal governments in South Korea (IRAS)", "date": "2021-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Participatory budgets are small: Paris allocates about 5% of its investment budget (about 1% of the total), other cities far less", "kind": "statistic",
+     "use": "Grounds the 'PB is only small and local' myth that the note answers",
+     "verdict": "fits", "note": "Banque des Territoires reports EUR 100m a year, 5% of Paris's investment budget",
+     "sources": [{"url": "https://www.banquedesterritoires.fr/la-mairie-de-paris-debloque-100-millions-deuros-par-pour-son-budget-participatif", "title": "La Mairie de Paris debloque 100 millions d'euros par an pour son budget participatif", "date": "2019-11-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Sintomer, Herzberg and Rocke, Participatory Budgeting in Europe: Potentials and Challenges (IJURR)", "url": "https://ideas.repec.org/a/bla/ijurrs/v32y2008i1p164-178.html", "date": "2008", "relation": "Already maps PB's benefits, limits, scale and representativeness problems in Europe; DL18 adds a multi-level fiscal lens", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Shah (ed.), Participatory Budgeting (World Bank Public Sector Governance and Accountability Series)", "url": "", "date": "2007", "relation": "Earlier synthesis of PB's fiscal and governance effects across countries, cited by DL18", "found_by": "snowball"},
+    {"id": "P3", "title": "Ganuza, Baiocchi and Summers, Conflicts and paradoxes in the rhetoric of participation", "url": "", "date": "2016", "relation": "Critiques PB as used to legitimise incumbents, an objection DL18 repeats", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Participatory budgeting across levels of government", "description": "Applying citizen allocation of public budgets beyond municipalities, to regional and national budgets and to revenue decisions, with design choices on selection, rules and links to legislatures", "relation": "describes"},
+    {"id": "K2", "ref": "K-0209", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "kind": "institution", "apt": true, "note": "Origin of PB"},
+    {"id": "A2", "name": "Paris and New York City participatory budgets", "kind": "institution", "apt": true, "note": "Scale benchmarks for city PB"},
+    {"id": "A3", "name": "Portugal national participatory budget", "kind": "institution", "apt": true, "note": "PB at national level"},
+    {"id": "A4", "name": "Korean mandatory municipal participatory budgeting and Citizens Budget Schools", "kind": "institution", "apt": true, "note": "Mandated PB with training, evidence of efficiency gains"},
+    {"id": "A5", "name": "Swiss cantonal mandatory fiscal referendums", "kind": "institution", "apt": true, "note": "Direct citizen budget control with clear rules; a related but different instrument from PB"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "Random selection with compensation and a balanced role for associations"},
+    {"id": "O2", "text": "Participatory budgeting lets unelected citizens decide budgets and can bypass or undermine legislatures", "resolved": true, "raised_by_paper": true, "how": "Involve legislatures and anchor PB in law so it survives changes of ruling party"},
+    {"id": "O3", "text": "Incumbents use participatory budgeting to legitimise decisions already taken", "resolved": false, "raised_by_paper": true, "how": "Named; no safeguard proposed"},
+    {"id": "O4", "text": "Citizens misperceive their tax burden and place in the income distribution, so revenue decisions by PB may be poor", "resolved": false, "raised_by_paper": true, "how": "Extensive data suggested, untested"},
+    {"id": "O5", "text": "Scaling PB to regional or national budgets loses the local knowledge and face-to-face deliberation that make municipal PB work", "resolved": false, "raised_by_paper": false, "how": "Missed: the note asserts scale is not a barrier without evidence from national PB outcomes"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "PB can make institutions more inclusive, but this depends on how they are designed", "where": "Key messages"},
+    {"id": "Q2", "text": "Participation is not necessarily good only because citizens are involved", "where": "Key messages"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A workshop synthesis whose myths and design lessons largely track Sintomer et al. and Shah; the multi-level, fiscal-federalism framing and revenue-side question are a modest new angle.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents at city, national and comparative levels (Porto Alegre, Paris, NYC, Portugal, Korea, Swiss fiscal referendums).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Gives concrete design levers (random selection with pay, training, predefined rules, legislative involvement) but no worked design for higher-level PB or a pilot path.", "refs": ["Q1", "O1", "O2"]},
+    "resilience": {"score": 3, "reason": "Answers representativeness and legislature objections with design responses but leaves legitimation, tax misperception and scaling open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short bullet-heavy OECD summary note; neutral, hedged, literature-citing, no rhetoric."}
+}

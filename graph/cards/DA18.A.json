@@ -1,0 +1,58 @@
+{
+  "source_id": "DA18", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-06", "first_public_basis": "Stanford-Vienna TTLF EU Law Working Paper No. 118, upload path 2025/06",
+  "claims": [
+    {"id": "C1", "text": "Of about EUR 3 billion in Irish DPC GDPR fines from 2020 to October 2024, only about 0.6% had been paid by December 2024, because appeals delay payment", "kind": "statistic",
+     "use": "Main evidence that GDPR fines fail to deter in practice, carried over to the AI Act",
+     "verdict": "fits", "note": "Irish Times reports EUR 19.9m of EUR 3.26bn collected, appeals and court confirmation cited as cause",
+     "sources": [{"url": "https://www.irishtimes.com/business/2024/12/13/data-regulator-collects-fraction-of-fines-levied", "title": "Data watchdog collects only EUR 19.9m out of EUR 3.26bn in fines", "date": "2024-12-13", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Most EU data protection authorities (77% per the EDPB in 2022) report insufficient budgets, with large staffing gaps between national DPAs", "kind": "statistic",
+     "use": "Supports the claim that decentralised enforcement is under-resourced and uneven",
+     "verdict": "fits", "note": "EDPB 2022 resources overview says an important majority lack financial and a vast majority lack human resources; exact 77% not seen in the summary",
+     "sources": [{"url": "https://edpb.europa.eu/system/files/2022-09/edpb_overviewresourcesmade_availablebymemberstatestosas2022_en.pdf", "title": "EDPB Overview on resources made available by Member States to the SAs 2022", "date": "2022-09", "stance": "supports", "read": true},
+                 {"url": "https://www.edpb.europa.eu/node/4135_en", "title": "Lack of resources puts enforcement of individuals' data protection rights at risk", "date": "2022-09-13", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "In the Meta behavioural-advertising case the Irish DPC first accepted contract as a lawful basis, the EDPB overruled it, and the DPC then fined Meta EUR 390 million", "kind": "precedent",
+     "use": "Key case showing lead-authority leniency and the need for EDPB correction under the one-stop-shop",
+     "verdict": "fits", "note": "Irish Times confirms DPC's initial view, EDPB's contrary binding decision and EUR 210m + EUR 180m fines",
+     "sources": [{"url": "https://www.irishtimes.com/business/2023/01/04/data-protection-commission-increases-meta-fines-after-european-ruling", "title": "Data Protection Commission increases Meta fines to EUR 390m after European ruling", "date": "2023-01-04", "stance": "supports", "read": true},
+                 {"url": "https://www.edpb.europa.eu/documents/408_en", "title": "EDPB Binding Decision 3/2022", "date": "2022-12-05", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "Meta's largest GDPR fine, EUR 1.2 billion in 2023, was under 1% of its 2023 revenue of about USD 135 billion", "kind": "statistic",
+     "use": "Illustrates that even record fines are small relative to Big Tech revenue, so deterrence is weak",
+     "verdict": "fits", "note": "EUR 1.2bn (about USD 1.3bn) DPC fine of May 2023 confirmed; against Meta's reported ~USD 135bn 2023 revenue it is about 1%",
+     "sources": [{"url": "https://www.pbs.org/newshour/politics/european-union-hits-facebook-parent-meta-with-record-1-3-billion-privacy-fine", "title": "European Union hits Facebook parent Meta with record $1.3 billion privacy fine", "date": "2023-05-22", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-0393", "use": "Fine ceilings of the AI Act compared with the GDPR"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Enforcement Design Patterns in EU Law: An Analysis of the AI Act (Soderlund and Larsson, Digital Society)", "url": "https://ouci.dntb.gov.ua/works/4LMZzA6l", "date": "2024", "relation": "Already compares the GDPR's decentralised enforcement with the AI Act's and draws lessons; DA18 adds fine statistics and the Irish DPC case material but the same frame", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Deficient by design? The transnational enforcement of the GDPR (Gentile and Lynskey, ICLQ)", "url": "https://researchonline.lse.ac.uk/id/eprint/116417", "date": "2022", "relation": "Diagnoses the one-stop-shop's structural enforcement failures that DA18 restates for the GDPR half", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Daigle and Khan, The EU General Data Protection Regulation: An Analysis of Enforcement Trends (cited by DA18)", "url": "", "date": "2020", "relation": "Earlier analysis of GDPR fine patterns across DPAs that DA18 draws on", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Decentralised versus centralised EU regulatory enforcement", "description": "Choosing whether EU digital law is enforced by national authorities (with one-stop-shop and board coordination) or by an EU-level body, and the trade-offs in consistency, capacity and deterrence", "relation": "describes"},
+    {"id": "K2", "ref": "K-0147", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0312", "kind": "institution", "apt": true, "note": "GDPR one-stop-shop and EDPB Article 65 dispute resolution, used as the template the AI Act may repeat"},
+    {"id": "A2", "name": "Irish DPC Meta inquiries and fines (2019-2024)", "kind": "case", "apt": true, "note": "Shows slow lead-authority enforcement and fines tied up in appeals"},
+    {"id": "A3", "name": "EU AI Office central enforcement of GPAI rules", "kind": "institution", "apt": true, "note": "Used as the AI Act's structural improvement over GDPR enforcement"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Removing the one-stop-shop would burden companies and national authorities with parallel proceedings", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a trade-off; no design offered"},
+    {"id": "O2", "text": "Higher AI Act fine ceilings may still not deter wealthy firms that can appeal and delay payment", "resolved": false, "raised_by_paper": true, "how": "Named; only transparency and guidance suggested"},
+    {"id": "O3", "ref": "OB-0902", "resolved": false, "raised_by_paper": true, "how": "Main-establishment forum choice (Amazon Luxembourg) noted, not addressed"},
+    {"id": "O4", "text": "The AI Act runs on product-safety market surveillance with ex ante conformity, not complaint-driven data protection, so GDPR enforcement lessons may not transfer", "resolved": false, "raised_by_paper": false, "how": "Missed: the paper treats the two regimes as like-for-like enforcement problems"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "These challenges are likely to echo under the AI Act", "where": "Introduction"},
+    {"id": "Q2", "text": "the AI Act faces its unique challenges", "where": "Introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A comparison of GDPR and AI Act enforcement design that Soderlund and Larsson already made, on GDPR diagnoses already set out by Gentile and Lynskey; it adds updated fine data, not a new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Well anchored in one apt precedent family (GDPR enforcement, the Irish DPC cases, the AI Office), but it does not look beyond EU digital law to other multi-level enforcement regimes.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Predicts problems and lists implications (fine guidance, transparency, funding) but proposes no enforcement design or test.", "refs": ["Q1", "O2"]},
+    "resilience": {"score": 2, "reason": "Names trade-offs on the one-stop-shop and deterrence but resolves none, and misses that the AI Act's product-safety model may change the lesson.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain legal working-paper prose, long descriptive sections, little rhetoric; reads as a student-level comparative survey."}
+}

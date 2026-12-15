@@ -1,0 +1,52 @@
+{
+  "source_id": "DA63", "scorer": "A", "read_depth": "full", "first_public": "2021", "first_public_basis": "University of Chicago Law Review vol. 88 (2021) essay; text dates itself 'the year is 2021'; no earlier preprint found",
+  "claims": [
+    {"id": "C1", "ref": "CL-0912", "use": "Grounds the argument that notice-and-choice self-management cannot carry privacy protection"},
+    {"id": "C2", "ref": "CL-0792", "use": "Singular legal frameworks (Prosser's torts) fail to cover modern privacy problems"},
+    {"id": "C3", "text": "In Carpenter v. United States (2018) the majority decided privacy by weighing several factors rather than applying a single test", "kind": "precedent",
+     "use": "Evidence that courts are moving away from a single definition of privacy",
+     "verdict": "fits", "note": "Majority weighed the revealing nature, depth and breadth, and inescapable collection of CSLI; it also called the ruling narrow, which tempers the 'trend' reading",
+     "sources": [{"url": "https://www.law.cornell.edu/supremecourt/text/16-402", "title": "Carpenter v. United States, 585 U.S. (2018), opinion", "date": "2018-06-22", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Lawmakers and regulators are adopting tools beyond consent, such as facial recognition bans and the FTC's Everalbum order to delete models trained on users' photos", "kind": "precedent",
+     "use": "Shows the problem-first, non-consent approach is already in use",
+     "verdict": "fits", "note": "FTC proposed the Everalbum order in January 2021 requiring deletion of models and algorithms; finalised May 2021",
+     "sources": [{"url": "https://www.ftc.gov/news-events/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse", "title": "FTC finalizes settlement with photo app developer related to misuse of facial recognition technology", "date": "2021-05-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Solove, Conceptualizing Privacy (Cal. L. Rev.) and Understanding Privacy", "url": "", "date": "2002", "relation": "Already argues privacy is a family-resemblance cluster to be approached through problems; Hartzog restates and updates this", "found_by": "graph"},
+    {"id": "P2", "title": "Solove, A Taxonomy of Privacy", "url": "", "date": "2006", "relation": "Problem-first catalogue of privacy harms that Hartzog's method follows", "found_by": "graph"},
+    {"id": "P3", "title": "Solove, Privacy Self-Management and the Consent Dilemma", "url": "", "date": "2013", "relation": "Prior critique of notice-and-choice that Hartzog relies on", "found_by": "snowball"},
+    {"id": "P4", "title": "Richards and Hartzog, Taking Trust Seriously in Privacy Law", "url": "", "date": "2016", "relation": "Earlier statement of duties of loyalty and care as an alternative to consent", "found_by": "graph"},
+    {"id": "P5", "title": "Nissenbaum, Privacy as Contextual Integrity", "url": "", "date": "2004", "relation": "One of the plural conceptions catalogued", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0381", "relation": "extends"},
+    {"id": "K2", "ref": "K-0775", "relation": "describes"},
+    {"id": "K3", "ref": "K-0412", "relation": "describes"},
+    {"id": "K4", "name": "Problem-first privacy pluralism", "description": "Treat privacy as an umbrella over distinct values (obscurity, trust, power, safety, due process) and legislate from specific problems and the values at stake rather than from a single definition, consent or control", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0680", "apt": true, "note": "FIPs as the dominant consent and control template being critiqued"},
+    {"id": "A2", "ref": "PR-0679", "apt": true, "note": "Example of a single legal test of privacy"},
+    {"id": "A3", "ref": "PR-0272", "apt": true, "note": "Everalbum order as regulation beyond consent"},
+    {"id": "A4", "name": "Carpenter v. United States (2018) multi-factor privacy analysis", "kind": "case", "apt": true, "note": "Court reasoning across several factors"},
+    {"id": "A5", "name": "Municipal bans on facial recognition and nonconsensual pornography laws", "kind": "institution", "apt": true, "note": "Problem-specific privacy laws"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Privacy pluralism lacks a limiting principle or rule of recognition, so it cannot tell what is and is not a privacy problem (Calo)", "resolved": true, "raised_by_paper": true, "how": "Argues boundary-drawing can be deferred to problem-specific analysis and the umbrella still aids lawmaking"},
+    {"id": "O2", "ref": "OB-0837", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-0974", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The year is 2021, and privacy is still a concept in disarray.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely restates Solove's pluralist, problem-first approach and the existing critique of privacy self-management, adding a survey of newer conceptions and laws.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt legal precedents both for the failing single-definition approach (FIPs, Katz) and for problem-specific alternatives (Carpenter, Everalbum, facial recognition bans).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "A method (problem, values, remedy) and a list of candidate tools such as loyalty duties, but no account of how lawmakers would choose or bound them.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers Calo's limiting-principle objection, but leaves open how to weigh plural values against each other and the paternalism charge against duties beyond consent.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, conversational law-review essay opening with a classroom anecdote; dense footnotes, light rhetorical flourishes."}
+}

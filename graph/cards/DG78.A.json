@@ -1,0 +1,51 @@
+{
+  "source_id": "DG78", "scorer": "A", "read_depth": "full", "first_public": "2020-11-13", "first_public_basis": "FAS Day One memo first published 13 Nov 2020; text read is the 22 Oct 2024 revision, so 2021-24 examples are excluded from load-bearing checks",
+  "claims": [
+    {"id": "C1", "text": "The federal government spends about 80% of its IT budget operating and maintaining existing, often legacy, systems", "kind": "statistic",
+     "use": "core problem statement justifying new modernisation funding",
+     "verdict": "fits", "note": "GAO-19-471: about 80% of over $90bn FY2019 IT spending goes to O&M.",
+     "sources": [{"url": "https://www.gao.gov/products/GAO-19-471", "title": "GAO-19-471 Agencies Need to Develop Modernization Plans for Critical Legacy Systems", "date": "2019-06-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "GAO identified 10 critical federal legacy systems aged 8 to 51 years", "kind": "statistic",
+     "use": "illustrates scale of legacy risk",
+     "verdict": "fits", "note": "GAO table gives ages from 8-11 (DHS) to 51 (Treasury); the $337m running cost was not on the page checked.",
+     "sources": [{"url": "https://www.gao.gov/products/GAO-19-471", "title": "GAO-19-471", "date": "2019-06-11", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Most cabinet-level CIOs control only a single-digit percentage of their department's IT budget (DOE's about 5%)", "kind": "statistic",
+     "use": "central premise for giving CIOs their own transformation funds",
+     "verdict": "unverifiable", "note": "GAO-18-93 found CIO spending authority undefined and CIOs short of financial resources, but gives no percentages; the DOE figure appears to be insider knowledge.",
+     "sources": [{"url": "https://www.gao.gov/products/gao-18-93", "title": "GAO-18-93 Federal CIOs: OMB needs to improve its guidance on CIO authorities", "date": "2018-08-02", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Modernizing Government Technology (MGT) Act (agency IT working capital funds and the TMF)", "url": "https://cio.gov/2018/05/30/it-modernization", "date": "2017-12", "relation": "Already authorised agency IT working capital funds and a central TMF; the memo adds non-delegable CIO control, a 10% seed, a sweep of expiring funds and waivable payback", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Federal IT Acquisition Reform Act (FITARA)", "url": "", "date": "2014-12", "relation": "Strengthened CIO authority over IT budgets without dedicated money, the gap the memo targets", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Digital service teams in government", "url": "", "date": "2019", "relation": "Analyses central digital units (USDS, 18F) as a third space between CIO offices and agencies", "source_ref": "DG04", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "CIO-controlled rapid transformation funds", "description": "Each cabinet department's CIO holds a non-delegable working capital fund, seeded at 10% of budget and able to sweep expiring funds, with payback the CIO can waive, to pay for modernisation", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0744", "relation": "extends"},
+    {"id": "K3", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1210", "apt": true, "note": "contrast: centrally controlled, small, board-run"},
+    {"id": "A2", "ref": "PR-0602", "apt": true, "note": "proof that small central teams can deliver"},
+    {"id": "A3", "name": "Defense Innovation Board (fixed-term external advisory board)", "kind": "institution", "apt": true, "note": "model for a Transformation Advisory Board"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "CIOs already have authority under FITARA, so new structures are unnecessary", "resolved": true, "raised_by_paper": true, "how": "Authority without funding is an unfunded mandate; CIOs are siloed from operations"},
+    {"id": "O2", "text": "Another Cabinet-level operations role adds bureaucracy rather than performance", "resolved": false, "raised_by_paper": true, "how": "Asserts a high-performing organisation needs a COO, with no evidence"},
+    {"id": "O3", "ref": "OB-1910", "resolved": false, "raised_by_paper": true, "how": "Proposes an advisory board and councils for continuity, untested"},
+    {"id": "O4", "ref": "OB-2194", "resolved": false, "raised_by_paper": false, "how": "Ignores Congress's guarding of appropriations and the thin uptake of MGT working capital funds"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Without funding, CIO authorities amount to unfunded mandates.", "where": "FAQ"},
+    {"id": "Q2", "text": "Most cabinet level CIOs control a single digit percentage", "where": "problem statement"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Builds on the MGT Act's working capital funds and FITARA; the new elements are CIO-controlled seeded funds with sweep authority and a government COO.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Explicit, apt US precedents (TMF, USDS/18F, Defense Innovation Board) for each part of the design.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Concrete on who controls funds, seed size and payback, but no path through Congress, no metrics and no pilot.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the FITARA objection but not bureaucracy, continuity or appropriations resistance.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Policy memo format: problem, numbered recommendations, FAQ; brisk, insider tone with slogans."}
+}

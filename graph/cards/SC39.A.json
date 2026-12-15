@@ -1,0 +1,40 @@
+{
+  "source_id": "SC39", "scorer": "A", "read_depth": "full", "first_public": "2024-11", "first_public_basis": "APPAM presidential address delivered November 2024; this excerpt posted 8 May 2025; JPAM version March 2025",
+  "claims": [
+    {"id": "C1", "text": "Political appointees grew from about 3,000 in 1990 to about 4,000 today while the career workforce they supervise has been roughly stable since the 1960s", "kind": "statistic",
+     "use": "Evidence for the historical equilibrium of gradual politicization",
+     "verdict": "overstated", "note": "The UChicago Center for Effective Government primer puts appointees at about 4,000 since 1980, so growth from 3,000 in 1990 is not supported there; the career-workforce half was not checked",
+     "sources": [{"url": "https://effectivegov.uchicago.edu/primers/political-appointees-to-the-federal-bureaucracy", "title": "Political Appointees to the Federal Bureaucracy (UChicago primer)", "date": "2024-02-20", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "ref": "CL-0898", "use": "Reused check: research that politicization lowers agency performance"},
+    {"id": "C3", "ref": "CL-1224", "use": "Reused check: Schedule F as the instrument for erasing the appointee-career line"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "State Capacity: What Is It, How We Lost It, And How to Get It Back", "url": "", "date": "2021-11", "relation": "Two-sided erosion (anti-statism plus proceduralism); the address keeps proceduralism and recasts the acute threat as personalist politicization", "source_ref": "SC07", "found_by": "graph"},
+    {"id": "P2", "title": "Dysfunction by Design: Trumpism as Administrative Doctrine (Moynihan and Roberts, PAR)", "url": "", "date": "2021", "relation": "Same author's earlier account of Trump-era administrative politicization; the address generalises it into a model and research agenda", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The Politics of Presidential Appointments (David E. Lewis)", "url": "", "date": "2008", "relation": "Shows appointee politicization lowers programme performance; the address builds on this evidence base", "found_by": "vocabulary"},
+    {"id": "P4", "title": "The Administrative Presidency (Richard Nathan)", "url": "", "date": "1983", "relation": "Describes the centralisation-plus-appointees strategy the address calls the old equilibrium", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0446", "relation": "extends"},
+    {"id": "K2", "ref": "K-0391", "relation": "describes"},
+    {"id": "K3", "name": "Personalist politicization of public administration", "description": "A model of executive control that restructures administrative law around loyalty to the leader, governs through threats and conspiratorial rhetoric against institutions, and erases the appointee-career line by weakening protections and purging staff, treated as an acute threat to state capacity", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US administrative presidency equilibrium (1970s-2016): White House policy centralisation plus political appointees", "kind": "case", "apt": true, "note": "Baseline against which the new model is contrasted"},
+    {"id": "A2", "ref": "PR-1159", "apt": true, "note": "Civil service protections assumed to provide stable capacity"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0955", "resolved": false, "raised_by_paper": false, "how": "Not addressed: the case that protections shield poor performers"},
+    {"id": "O2", "text": "Elected presidents are entitled to direct the executive branch, so loyalty requirements are democratic accountability rather than harmful politicization", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection; the unitary-executive case is not engaged"}
+  ],
+  "quotes": [{"id": "Q1", "text": "house on fire", "where": "title and two-threats section"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "A new framing that pairs chronic proceduralism with acute personalist politicization, extending the two-sided erosion account (P1) and the author's own earlier work (P2).", "refs": ["P1", "P2", "P3", "K1", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in the US historical equilibrium and civil service law (A1, A2) and appointee research (C2); no comparative cases from other democracies.", "refs": ["A1", "A2", "C2", "C3"]},
+    "mechanism":  {"score": 2, "reason": "Offers a research agenda (descriptive tracking, causal studies) but no institutional remedy or design to protect capacity.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 1, "reason": "No objections raised or answered, including the democratic-control case for loyalty.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Academic address excerpt with an extended metaphor (termites versus fire); measured, few figures, closes on a call to researchers."}
+}

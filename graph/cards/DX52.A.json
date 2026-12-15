@@ -1,0 +1,246 @@
+{
+ "source_id": "DX52",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-08",
+ "first_public_basis": "SUERF Policy Note 355 (August 2024); later BIS Papers 152 chapter (December 2024)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "UPI processed over 13 billion transactions a month as of March 2024",
+   "kind": "statistic",
+   "use": "Headline evidence of UPI's success",
+   "verdict": "fits",
+   "note": "NPCI data reported 13.44bn transactions in March 2024",
+   "sources": [
+    {
+     "url": "https://inc42.com/buzz/upi-transactions-jump-11-mom-in-march-volume-nears-inr-20-lakh-cr-mark/",
+     "title": "UPI transactions jump 11% MoM in March (Inc42)",
+     "date": "2024-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0003",
+   "use": "Service-layer concentration the paper flags as a competition and stability risk"
+  },
+  {
+   "id": "C3",
+   "text": "NPCI set a 30% cap on any single third-party app's UPI share, with the deadline extended to 31 December 2024",
+   "kind": "empirical",
+   "use": "The paper's evidence that concentration is being managed",
+   "verdict": "superseded",
+   "note": "True at first_public (Dec 2022 extension to end-2024); in December 2024 NPCI extended the deadline again to end-2026",
+   "sources": [
+    {
+     "url": "https://www.businesstoday.in/amp/latest/corporate/story/relief-for-phonepe-google-pay-as-npci-extends-upi-market-cap-deadline-to-dec-31-2024-355098-2022-12-02",
+     "title": "NPCI extends UPI market cap deadline to Dec 31, 2024 (Business Today)",
+     "date": "2022-12",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.businesstoday.in/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31",
+     "title": "NPCI extends 30% UPI market share cap deadline to December 2026 (Business Today)",
+     "date": "2024-12",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "UPI's rapid growth rests on its design: open architecture, interoperability, ease of use, data rules, calibrated regulation and zero end-user fees",
+   "kind": "causal",
+   "use": "The lesson the paper draws for other countries",
+   "verdict": "overstated",
+   "note": "Plausible but shown only descriptively; demonetisation was a documented shock that pushed digital payment adoption past critical mass, and the paper weighs it only in passing",
+   "sources": [
+    {
+     "url": "https://sites.bu.edu/tpri/2019/03/11/shocks-and-technology-adoption-evidence-from-electronic-payment-systems/",
+     "title": "Shocks and technology adoption: evidence from electronic payment systems (BU TPRI summary of Crouzet, Gupta, Mezzanotti)",
+     "date": "2019-03",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The design of digital financial infrastructure: lessons from India (D'Silva, Filkova, Packer, Tiwari, BIS Papers 106)",
+   "url": "https://www.bis.org/publ/bppdf/bispap106.pdf",
+   "date": "2019-12",
+   "relation": "Earlier BIS account of India's DPI including UPI's open, interoperable design; DX52 updates the data",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Platform-based business models and financial inclusion (Croxson et al., BIS Working Paper 986)",
+   "url": "",
+   "date": "2022-01",
+   "relation": "Platform economics of payments and inclusion",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Platform competition in two-sided markets (Rochet and Tirole)",
+   "url": "",
+   "date": "2003",
+   "relation": "Theory of payment network pricing behind zero-fee and interoperability choices",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Cash and the economy: evidence from India's demonetization (Chodorow-Reich et al.)",
+   "url": "",
+   "date": "2018",
+   "relation": "Alternative driver of digital payment adoption",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "India's frictionless payments (IMF Finance & Development)",
+   "url": "https://www.imf.org/en/publications/fandd/issues/2025/09/indias-frictionless-payments-maria-peria",
+   "date": "2025-09",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0005",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0108",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0004",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0005",
+   "apt": true,
+   "note": "The subject case"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0071",
+   "apt": true,
+   "note": "Contrast: walled-garden private ecosystems in China"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0138",
+   "apt": true,
+   "note": "Contrast: dominant private mobile money in Kenya"
+  },
+  {
+   "id": "A4",
+   "name": "UPI-PayNow cross-border linkage (2023)",
+   "kind": "case",
+   "apt": true,
+   "note": "Cross-border extension of the rail"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0005",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes the 30% cap but not that it keeps being deferred"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0059",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Treats zero fees as a success factor without analysing who funds the rail"
+  },
+  {
+   "id": "O3",
+   "text": "Outages and failed transactions undermine reliance on a single national payment rail",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Describes reconciliation, infrastructure upgrades and connectivity responses"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0227",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Cites demonetisation literature but does not separate its effect from design"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "important insights",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Largely an updated description of UPI's design already set out by BIS in 2019 (P1).",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "UPI itself plus apt contrasts with Chinese and Kenyan walled gardens and the PayNow link.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Describes how UPI works in detail but offers no explicit transferable recommendations or test path.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names concentration and outages but leaves fee sustainability and alternative causes of growth unanswered.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Central-bank policy-note style: compact, descriptive, chart-led, neutral."
+ }
+}

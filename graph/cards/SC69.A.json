@@ -1,0 +1,42 @@
+{
+  "source_id": "SC69", "scorer": "A", "read_depth": "full", "first_public": "2016-09", "first_public_basis": "Draft dated September 2016 for Harvard CES seminar",
+  "claims": [
+    {"id": "C1", "text": "Prominent existing definitions tie state capacity to particular outcomes or qualities: Besley and Persson to fiscal and legal capacity supporting markets and growth, Fukuyama to planning and executing policy", "kind": "empirical",
+     "use": "Premise for the charge that existing concepts are narrow, outcome-bound or conflated with quality of government",
+     "verdict": "fits", "note": "Besley-Persson frame capacity as legal (property rights) and fiscal investments shaping economic institutions; Fukuyama defines strength as ability to plan, execute and enforce (the 'cleanly and transparently' wording not confirmed in the summary read)",
+     "sources": [{"url": "https://www.nber.org/papers/w13028", "title": "Besley and Persson, The Origins of State Capacity (NBER WP 13028)", "date": "2007", "stance": "supports", "read": true},
+                 {"url": "https://gsdrc.org/document-library/the-missing-dimension-of-stateness/", "title": "GSDRC summary of Fukuyama, The missing dimension of stateness", "date": "2004", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mann, The autonomous power of the state: its origins, mechanisms and results", "url": "https://doi.org/10.1017/S0003975600003858", "date": "1984", "relation": "Infrastructural power is the nearest concept; SC69 adds an explicit Dahlian causal definition and separates autonomy", "found_by": "snowball"},
+    {"id": "P2", "title": "Soifer, State infrastructural power: approaches to conceptualization and measurement (Studies in Comparative International Development)", "url": "https://doi.org/10.1007/s12116-008-9028-6", "date": "2008", "relation": "Already conceptualised infrastructural power as state capabilities, weight on society and subnational reach; SC69's power framing overlaps", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hanson and Sigman, Leviathan's latent dimensions: measuring state capacity", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1899933", "date": "2011", "relation": "Extractive/coercive/administrative typology and latent measurement that SC69 calls a category mistake", "found_by": "snowball"},
+    {"id": "P4", "title": "Dahl, The concept of power (Behavioral Science)", "url": "https://doi.org/10.1002/bs.3830020303", "date": "1957", "relation": "Source of the power definition SC69 applies to the state", "found_by": "snowball"},
+    {"id": "P5", "title": "Berwick and Christia, State capacity redux (Annual Review of Political Science)", "url": "https://doi.org/10.1146/annurev-polisci-072215-012907", "date": "2018", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "State capacity as power (causal policy-outcome link)", "description": "State capacity defined as the strength of the causal relationship between the policies a government adopts and the outcomes it intends, after Dahl; built from instruments (sticks, carrots, sermons) and resources (revenue, bureaucracy, information), and estimated rather than measured", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0391", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0765", "relation": "critiques"},
+    {"id": "K4", "ref": "K-0774", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Islamic State's taxation and bureaucracy (2014-2016)", "kind": "case", "apt": true, "note": "Illustrates resource-building by a new state-like actor; drawn from press reports"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Outcome-based definitions of state capacity are tautological because capacity is inferred from the outcomes it is meant to explain", "resolved": true, "raised_by_paper": true, "how": "Defines capacity as a general causal relation, separate from any particular outcome"},
+    {"id": "O2", "text": "Legitimacy, not power, explains compliance, so capacity should not be defined as power", "resolved": true, "raised_by_paper": true, "how": "Legitimacy lowers the cost of compliance but power is still needed; legitimacy is a resource"},
+    {"id": "O3", "text": "States pursue different goals (North Korea vs Sweden), so capacity defined relative to intended outcomes cannot be compared across states", "resolved": false, "raised_by_paper": true, "how": "Called an empirical not conceptual problem; no comparison method given"},
+    {"id": "O4", "ref": "OB-1566", "resolved": false, "raised_by_paper": true, "how": "Concedes capacity can only be estimated; points to resource measures but gives no estimation design"}
+  ],
+  "quotes": [{"id": "Q1", "text": "state capacity as such cannot be measured, only estimated", "where": "Measurement section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A clear reconceptualisation applying Dahl's power to the state, but close to Mann's infrastructural power and Soifer's conceptualisation; the instruments/resources split is the main addition.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 2, "reason": "Conceptual paper with few concrete precedents; the Islamic State example is illustrative only.", "refs": ["A1", "C1"]},
+    "mechanism": {"score": 3, "reason": "A coherent framework with a measurement route through resources, but no operational estimation strategy.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers tautology and legitimacy objections; cross-goal comparability and estimability are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Draft conceptual political science paper: definitional, careful, citation-heavy; human-typical academic prose."}
+}

@@ -1,0 +1,220 @@
+{
+ "source_id": "SC52",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2010-12-07",
+ "first_public_basis": "CGD Working Paper 234 (earlier version, 'Capability Traps?'); CID WP 239 version June 2012",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "India's PROBE surveys found 48% teacher absence in 1996 and again in 2008, despite Sarva Shiksha Abhiyan raising enrolment and school facilities",
+   "kind": "empirical",
+   "use": "Lead example that form-level reform (inputs, enrolment) left function (teaching) unchanged",
+   "verdict": "overstated",
+   "note": "The gist holds: PROBE found no teaching activity in about half of schools in 1996 and again in its 2006 revisit. But that measures teaching, not teacher absence, which Kremer et al. put near 25%, and the revisit year is off",
+   "sources": [
+    {
+     "url": "https://isstdigitallibrary.jivesna.com/jspui/bitstream/123456789/426/1/Probe%20-%202.pdf",
+     "title": "PROBE Revisited: A Report on Elementary Education in India",
+     "date": "2009",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/57a08ca6e5274a31e000134c/Kremer_etal_TeacherabsenceinIndia__1_.pdf",
+     "title": "Kremer et al.: Teacher Absence in India",
+     "date": "2005",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "At their historical rates of change, the weakest states would take centuries to reach Singapore's level of capability, and median change in bureaucratic quality is about zero",
+   "kind": "statistic",
+   "use": "Quantifies the capability trap, the paper's central claim",
+   "verdict": "fits",
+   "note": "Kaufmann, Kraay and Mastruzzi (2009) find only about 9% of countries change significantly on any governance indicator over a decade, with gains and declines roughly balanced; the centuries figure is a linear extrapolation of the authors' own",
+   "sources": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/598851468149673121/pdf/WPS4978.pdf",
+     "title": "Kaufmann, Kraay, Mastruzzi: Governance Matters VIII (WPS4978)",
+     "date": "2009-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Mozambique's public finance reforms score about B on de jure PEFA indicators but about C on de facto implementation",
+   "kind": "statistic",
+   "use": "Shows reforms adopted in form but not in function",
+   "verdict": "unverifiable",
+   "note": "The B/C averages are unsourced in the paper; Andrews (2009) analyses PEFA isomorphism across 31 African countries, but the Mozambique split could not be confirmed",
+   "sources": [
+    {
+     "url": "https://www.pefa.org/resources/isomorphism-and-limits-african-public-financial-management-reform",
+     "title": "Andrews: Isomorphism and the Limits to African PFM Reform (PEFA summary)",
+     "date": "2009",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "DiMaggio and Powell: The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality",
+   "url": "",
+   "date": "1983",
+   "relation": "Sociology's account of organisations copying forms for legitimacy; SC52 turns it into a technique of persistent implementation failure in states",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Pritchett and Woolcock: Solutions When the Solution is the Problem",
+   "url": "",
+   "date": "2004",
+   "relation": "Authors' earlier critique of transplanting best-practice bureaucracy; SC52 adds the capability-trap measures and two named techniques",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Andrews: Isomorphism and the Limits to African Public Financial Management Reform",
+   "url": "https://www.pefa.org/resources/isomorphism-and-limits-african-public-financial-management-reform",
+   "date": "2009",
+   "relation": "Earlier empirical test of isomorphic reform with PEFA data; SC52 generalises it",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Andrews, Pritchett, Woolcock: Building State Capability",
+   "url": "",
+   "date": "2017",
+   "relation": "echoes",
+   "source_ref": "SC53"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Isomorphic mimicry",
+   "description": "States and organisations adopt the forms of functional institutions (laws, units, procedures) to gain legitimacy and funding while function does not improve, which can sustain a capability trap",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Premature load bearing",
+   "description": "Loading fragile administrative systems with tasks too complex, too soon and too often, which undercuts learning and can make capability collapse",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "name": "State capability trap",
+   "description": "A state whose implementation capability is low and improving so slowly, or not at all, that at historical rates it would take generations or centuries to become functional",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "India Sarva Shiksha Abhiyan (2001-)",
+   "kind": "case",
+   "apt": true,
+   "note": "Enrolment and facilities rose while teaching activity did not"
+  },
+  {
+   "id": "A2",
+   "name": "Mozambique PFM reforms assessed by PEFA",
+   "kind": "case",
+   "apt": true,
+   "note": "Gap between adopted rules and their use"
+  },
+  {
+   "id": "A3",
+   "name": "Solomon Islands justice sector building under RAMSI",
+   "kind": "case",
+   "apt": true,
+   "note": "New courthouse barely used while case backlog grew"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Best practices do work for some problems, such as vaccination",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Limits the critique to discretionary, transaction-intensive tasks such as policing and teaching"
+  },
+  {
+   "id": "O2",
+   "text": "The Weberian bureaucracy is the proven route to capability, so copying it is sensible",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows high-capability countries reached function through varied organisational forms (e.g. Dutch education)"
+  },
+  {
+   "id": "O3",
+   "text": "Perception-based governance indicators are noisy, so linear extrapolations of 'years to Singapore' are unreliable",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Presents the extrapolation as illustrative but does not test its robustness"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "accelerated modernization through transplanted best practice",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Turns sociological isomorphism into named techniques of state implementation failure and quantifies capability traps, going well beyond the prior isomorphism and best-practice critiques.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt, detailed country cases in education, finance and justice, plus cross-national data.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "The failure mechanisms are well specified, but the remedies (Cash on Delivery aid, a 'middle way', facilitation) are only sketched.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers the main counterarguments on scope and the Weberian route; the robustness of the indicator extrapolation is left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic working paper, long sentences, coined terms, tables and wry asides; formal but lively."
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "source_id": "EI48",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-09-09",
+ "first_public_basis": "CIP blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "An AI-generated robocall imitating President Biden's voice told New Hampshire voters not to vote in the January 2024 primary",
+   "kind": "empirical",
+   "use": "example of the false-evidence move, and of how rare it is",
+   "verdict": "fits",
+   "note": "NH Attorney General said the voice appeared artificially generated",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2024/01/22/1226129926/nh-primary-biden-ai-robocall",
+     "title": "New Hampshire is investigating a robocall that was made to sound like Biden (NPR)",
+     "date": "2024-01-22",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "'SharpieGate' in 2020 misread ink bleed-through on Arizona ballots as evidence that votes were being discarded",
+   "kind": "empirical",
+   "use": "example of misinterpreted evidence",
+   "verdict": "fits",
+   "note": "Arizona AG found no evidence Sharpie use disenfranchised voters",
+   "sources": [
+    {
+     "url": "https://12news.com/article/news/politics/ag-brnovich-no-evidence-sharpie-issue-kept-votes-from-being-counted-in-arizona/75-d1f4d241-60b4-4346-8a8a-bd15d509f44c",
+     "title": "AG Brnovich: no evidence Sharpie issue kept votes from being counted (12News)",
+     "date": "2020-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Maricopa County's 2022 Election Day tabulator problems had a remedy: voters could deposit ballots in a secure box for central counting",
+   "kind": "empirical",
+   "use": "example of the omitted-remedies move",
+   "verdict": "fits",
+   "note": "about 20% of sites affected; ballots in the secure box were taken for central tabulation",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2022/11/08/1135179319/maricopa-county-polling-places-voting-machine-issues",
+     "title": "Maricopa County says it's identified a solution for voting equipment issues (NPR)",
+     "date": "2022-11-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A 2024 ballot error in the Town of Summit, Wisconsin did not change the outcome of the race",
+   "kind": "empirical",
+   "use": "example of the exaggerated-impact move",
+   "verdict": "fits",
+   "note": "188 people voted in Summit against a 968-vote district margin",
+   "sources": [
+    {
+     "url": "https://wpr.org/news/ballot-misprint-left-town-of-summit-residents-unable-to-vote-in-state-assembly-race-state-law-doesnt-offer-solutions",
+     "title": "Ballot misprint left Town of Summit residents unable to vote in Assembly race (WPR)",
+     "date": "2024-08-16",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "ref": "CL-1125",
+   "use": "grounds the falsely-attributed-intent move: fraud is rare, honest error common"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Fake news. It's complicated (Claire Wardle, First Draft): seven types of mis- and disinformation",
+   "url": "",
+   "date": "2017-02",
+   "relation": "typology of how content misleads (fabricated, manipulated, false context, misleading); the post applies a similar typology to election rumours and adds omitted remedies and attributed intent",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "The Psychology of Rumor (Allport and Postman)",
+   "url": "",
+   "date": "1947",
+   "relation": "classic account of rumour distortion (levelling, sharpening, assimilation)",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "The Long Fuse: Misinformation and the 2020 Election (Election Integrity Partnership)",
+   "url": "",
+   "date": "2021-03",
+   "relation": "same research group's earlier narrative categories for 2020 election misinformation",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Five moves of misleading election rumours",
+   "description": "Diagnose an election rumour by how it misleads: false evidence, misinterpreted evidence, omitted remedies, exaggerated impact or falsely attributed intent, rather than only whether its evidence is true",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0529",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "SharpieGate, Arizona (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "misinterpreted evidence"
+  },
+  {
+   "id": "A2",
+   "name": "Maricopa County Election Day tabulator failures (2022)",
+   "kind": "case",
+   "apt": true,
+   "note": "real problem with an existing remedy"
+  },
+  {
+   "id": "A3",
+   "name": "AI Biden robocall, New Hampshire primary (2024)",
+   "kind": "case",
+   "apt": true,
+   "note": "fabricated evidence"
+  },
+  {
+   "id": "A4",
+   "name": "Town of Summit, Wisconsin ballot misprint (2024)",
+   "kind": "case",
+   "apt": true,
+   "note": "real error, no outcome impact"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A framework for how rumours mislead can be used to dismiss genuine election problems",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "three of the five moves start from a real problem and ask about remedies, impact and intent rather than denying it"
+  },
+  {
+   "id": "O2",
+   "text": "The five categories overlap and are not validated against a coded sample of rumours, so their coverage and prevalence are unknown",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "Audiences who distrust researchers and officials will not accept corrections framed by them, so a diagnostic framework may not change belief",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies a how-it-misleads typology, as in Wardle's 2017 seven types, to election rumours, adding omitted remedies and attributed intent as distinct moves.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Each move is tied to a documented, apt election case.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A usable diagnostic for officials and journalists, but no protocol, coding scheme or test of whether it improves responses.",
+   "refs": [
+    "K1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Guards against being used to wave away real problems, but category validity and audience trust are not addressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Clear explainer with numbered moves and worked examples; measured, institutional tone."
+ }
+}

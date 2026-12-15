@@ -1,0 +1,39 @@
+{
+  "source_id": "EI43", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-11-16", "first_public_basis": "Schneier on Security blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0791", "use": "Core reason via Park, Specter, Narula and Rivest: internet and blockchain voting cannot meet secrecy, software independence and verifiability, risking undetectable nation-scale failure"},
+    {"id": "C2", "ref": "CL-0788", "use": "Voatz, the leading blockchain voting app, is 'an insecure mess' per the MIT analysis"},
+    {"id": "C3", "ref": "CL-0790", "use": "Turnout gains from online voting are unproven, so there is no benefit to set against the risk"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "A Security Analysis of the Secure Electronic Registration and Voting Experiment (SERVE) (Jefferson, Rubin, Simons, Wagner)", "url": "https://people.eecs.berkeley.edu/%7Edaw/papers/servereport.pdf", "date": "2004-01", "relation": "Established that internet voting from voters' own devices cannot be secured; blockchain adds nothing to the endpoint problem", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Blockchains and voting (Appel, Freedom to Tinker / Princeton CITP)", "url": "https://blog.citp.princeton.edu/2017/09/12/blockchains-and-voting", "date": "2017-09-12", "relation": "Already argued blockchain solves none of the real problems of election security", "found_by": "terms"},
+    {"id": "P3", "title": "Going from Bad to Worse: From Internet Voting to Blockchain Voting (Park, Specter, Narula, Rivest)", "url": "https://people.csail.mit.edu/rivest/pubs/PSNR20.pdf", "date": "2020-11", "relation": "The post summarises and endorses this paper; contemporaneous", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0086", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0386", "relation": "describes"},
+    {"id": "K3", "ref": "K-0380", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0155", "apt": true, "note": "Used as the negative example: a deployed blockchain voting app shown insecure"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0830", "resolved": true, "raised_by_paper": true, "how": "Cites the finding that turnout studies are inconclusive and any gain trades away assurance"},
+    {"id": "O2", "ref": "OB-0832", "resolved": false, "raised_by_paper": false, "how": "Not addressed in the post (the cited paper discusses it)"},
+    {"id": "O3", "ref": "OB-0833", "resolved": false, "raised_by_paper": false, "how": "Not addressed: accessibility needs that motivate remote electronic voting"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "completely useless", "where": "conclusion, on blockchain for voting"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "A short pointer that restates Blaze's objections and the Park et al. paper; the same case was made by Appel in 2017 and, for internet voting generally, by the SERVE report in 2004.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Anchored on Voatz's failed security audit and a peer analysis, both apt, but only these.", "refs": ["A1", "C1"]},
+    "mechanism": {"score": 1, "reason": "A rejection with no proposal of its own; the paper-ballot alternative is left implicit.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the turnout argument by reference, but leaves end-to-end verifiable schemes and accessibility needs unaddressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Very short link post: quoted bullet points, citations, one blunt closing line; human-typical."}
+}

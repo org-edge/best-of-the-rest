@@ -1,0 +1,50 @@
+{
+  "source_id": "DG05", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-01", "first_public_basis": "UCL IIPP Working Paper WP 2021/01, listed January 2021",
+  "claims": [
+    {"id": "C1", "text": "GDS built the GOV.UK alpha in 12 weeks for £261,000, replacing costly legacy sites", "kind": "statistic",
+     "use": "evidence for the early 'strategy is delivery' capability that the paper treats as GDS's dynamic capability", "verdict": "fits",
+     "note": "GDS blog wrap-up: prototype built in 12 weeks for £261k",
+     "sources": [{"url": "https://gds.blog.gov.uk/2011/07/29/alpha-gov-uk-wrap-up/", "title": "GDS blog, alpha.gov.uk wrap-up", "date": "2011-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The 2015 spending review gave GDS about £450m over the review period, a large rise from its earlier budget", "kind": "statistic",
+     "use": "marks the resourcing peak that preceded the platform phase and later decline", "verdict": "fits",
+     "note": "Civil Service World: £450m over the review period, ~£125m a year against a £58m budget",
+     "sources": [{"url": "https://www.civilserviceworld.com/articles/news/spending-review-2015-george-osborne-unveils-surprise-boost-government-digital-service", "title": "Civil Service World, Spending Review 2015 boost for GDS", "date": "2015-11", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0221", "use": "the paper treats Verify as the weaker platform and voluntary departmental uptake as a cause of the platform agenda losing momentum"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Teece, Pisano and Shuen, Dynamic capabilities and strategic management", "url": "", "date": "1997", "relation": "source theory for firms; the paper applies it to a public digital unit", "found_by": "snowball"},
+    {"id": "P2", "title": "Piening, Dynamic capabilities in public organizations: a literature review and research agenda", "url": "", "date": "2013", "relation": "already applied dynamic capabilities to public organisations and gave the conditions the paper uses; the paper adds a longitudinal case and the absorption/renewal finding", "found_by": "snowball"},
+    {"id": "P3", "title": "Greenway, Terrett, Bracken and Loosemore, Digital Transformation at Scale: Why the Strategy Is Delivery", "url": "https://www.civilserviceworld.com/news/article/book-review-digital-transformation-at-scale-the-gds-manual", "date": "2018-07", "relation": "insider account of the same GDS capabilities (teams, mandate, hard levers, political sponsor); the paper adds a theory of why they faded", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Clarke, Digital government units: what are they, and what do they mean for digital era public management renewal? (International Public Management Journal)", "url": "https://thelivinglib.org/digital-government-units-origins-orthodoxy-and-critical-considerations-for-public-management-theory-and-practice/", "date": "2019", "relation": "comparative critique of central digital units and their orthodoxy; the paper deepens one case with interviews", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Capability absorption and renewal in public digital units", "description": "A central innovation unit's dynamic capabilities diffuse into departmental routines as it succeeds, so the unit loses relevance unless the capabilities and its purpose are deliberately renewed", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0021", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0062", "kind": "case", "apt": true, "note": "the weaker platform, voluntary uptake"},
+    {"id": "A2", "ref": "PR-0017", "kind": "institution", "apt": true, "note": "successful shared platform (2bn notifications)"},
+    {"id": "A3", "name": "Directgov and Business Link replaced by GOV.UK (2011-12)", "kind": "case", "apt": true, "note": "early delivery capability and cost cuts"},
+    {"id": "A4", "name": "Amazon and Google as platform providers", "kind": "analogy", "apt": true, "note": "private platforms crowding GDS's value proposition"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The findings rest only on GDS insiders' views (snowball sample), not on departments or users", "resolved": false, "raised_by_paper": true, "how": "acknowledged as a limitation; external view left for future work"},
+    {"id": "O2", "text": "Dynamic capabilities is a theory of competing firms and may not transfer to public organisations", "resolved": true, "raised_by_paper": true, "how": "grounds the transfer in Weberian and Schumpeterian state-capacity literatures and Piening's synthesis"},
+    {"id": "O3", "text": "GDS savings figures (up to £3.56bn) are self-reported and contested", "resolved": false, "raised_by_paper": true, "how": "flags them as alleged but does not test them"},
+    {"id": "O4", "text": "The decline may be better explained by loss of political sponsorship and leadership churn after 2015 than by capability absorption", "resolved": false, "raised_by_paper": false, "how": "not tested as a rival explanation"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "GDS has become a victim of its own success.", "where": "Findings"},
+    {"id": "Q2", "text": "Dynamic capabilities require constant nurturing within public organisations.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Public-sector dynamic capabilities (P2) and the GDS model (P3, P4) are established; the absorption-and-renewal reading of GDS's trajectory (K1) is a new application.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "A single, well-documented case with apt internal precedents (Verify, Notify, GOV.UK), but no comparison with other digital units.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Explains how capabilities diffuse and decay, but the remedy (renewal, a new value proposition) is stated without design or test.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Defends the theory transfer, but insider bias, contested savings and the political-sponsorship alternative remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Working-paper prose with long literature review, interview quotes and phase headings; some inconsistency in dates; vivid insider lines ('hackers have become the new mandarins')."}
+}

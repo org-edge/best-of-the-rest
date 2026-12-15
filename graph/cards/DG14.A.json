@@ -1,0 +1,54 @@
+{
+  "source_id": "DG14", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-10", "first_public_basis": "Institute for Government report, October 2016 (latest reference retrieval 13 Oct 2016)",
+  "claims": [
+    {"id": "C1", "text": "Online transactions cost about 20 times less than telephone, 30 times less than post and 50 times less than face-to-face (GDS 2012)", "kind": "statistic",
+     "use": "Underpins the savings case for digital transformation (£1.3-2bn by 2020)",
+     "verdict": "overstated", "note": "GDS figures exist but rest on a few agency and local benchmarks; GDS itself flags high sensitivity and gross-of-investment savings, caveats the report does not carry",
+     "sources": [{"url": "https://www.gov.uk/government/publications/digital-efficiency-report/digital-efficiency-report", "title": "Digital Efficiency Report (GDS)", "date": "2012-11", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Over £10bn has been spent since 2000 on government IT projects that did not deliver their intended benefits", "kind": "statistic",
+     "use": "Motivates the argument that IT legacy and old delivery models must change",
+     "verdict": "fits", "note": "The abandoned NHS National Programme for IT alone cost close to £10bn per the PAC",
+     "sources": [{"url": "https://theconversation.com/just-another-few-billion-down-the-drain-in-government-it-18221", "title": "Just another few billion down the drain in government IT", "date": "2013", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Agile approaches failed at scale in the CAP Delivery Programme, with major problems and about 40% cost increases", "kind": "empirical",
+     "use": "Key evidence that agile must be adapted to governance and assurance at scale",
+     "verdict": "fits", "note": "NAO: costs rose from £154m to £215m; GDS gave limited insight on agile at scale; skills and leadership churn also central",
+     "sources": [{"url": "https://www.computerweekly.com/news/4500258367/Rural-payments-problems-led-to-40-increase-in-costs-says-NAO-report", "title": "Rural payments problems led to 40% increase in costs, says NAO report", "date": "2015-11", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0221", "use": "Departments resisting central tools (HMRC not using Verify) illustrates the governance problem"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "System Error: Fixing the flaws in government IT (Institute for Government)", "url": "https://www.instituteforgovernment.org.uk/publications/system-error", "date": "2011-03", "relation": "Same institute's earlier diagnosis of government IT failure and case for agile and platform approaches; this report updates it for the post-GDS phase", "found_by": "institution"},
+    {"id": "P2", "title": "Digital Era Governance (Dunleavy, Margetts, Bastow, Tinkler)", "url": "", "date": "2006", "relation": "Argues IT-driven reintegration and needs-based holism in government; the report's joining of policy and delivery echoes it", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Governance for agile delivery (NAO)", "url": "https://www.nao.org.uk/wp-content/uploads/2012/07/governance_agile_delivery.pdf", "date": "2012-07", "relation": "Earlier analysis of the tension between agile and conventional assurance; the report repeats this as a challenge", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0371", "relation": "describes"},
+    {"id": "K2", "ref": "K-0463", "relation": "extends"},
+    {"id": "K3", "name": "Digital transformation as a whole-of-leadership responsibility", "description": "Government digital transformation must be led by senior generalist leaders, policy and governance functions, not by digital specialist units alone", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0601", "apt": true, "note": "GDS as central standard-setter and its spending controls"},
+    {"id": "A2", "ref": "PR-0784", "apt": true, "note": "The exemplar programme as the first phase of transformation"},
+    {"id": "A3", "name": "HMRC exit from the Aspire outsourcing contract and in-house digital build-up", "kind": "case", "apt": true, "note": "Department-led insourcing case study"},
+    {"id": "A4", "name": "DVLA insourcing of IT", "kind": "case", "apt": true, "note": "Reported 19% fall in operating costs"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Agile methods clash with fixed deadlines and assurance requirements and have failed at scale", "resolved": true, "raised_by_paper": true, "how": "Recommends adapting governance and making governance skills core for senior civil servants"},
+    {"id": "O2", "text": "Central spending controls block departmental innovation and add cost", "resolved": true, "raised_by_paper": true, "how": "Recommends a strategy clarifying GDS and department roles and less GDS emphasis on cross-government applications"},
+    {"id": "O3", "ref": "OB-0811", "resolved": false, "raised_by_paper": true, "how": "Notes the NAO questioned the £391m spend-control figure but still relies on GDS savings estimates"},
+    {"id": "O4", "text": "Government cannot match private-sector digital pay, so a civil service digital profession will keep losing staff to contractors", "resolved": false, "raised_by_paper": true, "how": "Proposes clearer pay and career paths and regional centres, but not how to fund the pay gap"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Digital transformation cannot be led by digital specialists alone.", "where": "summary"},
+    {"id": "Q2", "text": "Government is not a start-up", "where": "summary"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely restates diagnoses already in IfG's System Error, the NAO on agile governance and Digital Era Governance; the main addition is an updated, case-based synthesis for the post-exemplar phase.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Built on apt, detailed UK case studies (HMRC, DVLA, Defra, GDS exemplars).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Concrete recommendations (leader training, digital profession, strategy defining GDS and department roles) but no sequence, owner accountability or test path.", "refs": ["Q1", "K3"]},
+    "resilience": {"score": 3, "reason": "Answers the agile-governance and spend-control objections; leaves savings reliability and the pay gap open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Think-tank report prose: plain, structured by challenge and recommendation, with case-study boxes; little rhetoric."}
+}

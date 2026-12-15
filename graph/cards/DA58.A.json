@@ -1,0 +1,51 @@
+{
+ "source_id": "DA58", "scorer": "A", "read_depth": "full",
+ "first_public": "2022-04", "first_public_basis": "arXiv v1 2204.03090, April 2022 (Alan Turing Institute / GPAI report)",
+ "claims": [
+  {"id": "C1", "text": "The leading first-wave data justice framework (Taylor 2017) rests on three pillars (visibility, engagement with technology, non-discrimination), which the review judges too narrow",
+   "kind": "precedent", "use": "Establishes the gap the six-pillar, relocated framework claims to fill",
+   "verdict": "fits", "note": "Taylor's pillars are (in)visibility, (dis)engagement with technology and antidiscrimination; the judgement that they are too narrow and Western-framed is interpretive, and Taylor herself aimed at a global framing",
+   "sources": [{"url": "https://doaj.org/article/6a613ca2fbc1487ca2f3f0d92535f5a4", "title": "Taylor: What is data justice? The case for connecting digital rights and freedoms globally (Big Data & Society)", "date": "2017-10", "stance": "supports", "read": true}]},
+  {"id": "C2", "ref": "CL-0329", "use": "Main example for the identity pillar: data systems misrecognise marginalised groups"},
+  {"id": "C3", "text": "Training a single BERT model uses energy comparable to a trans-American flight, an example of AI's environmental costs falling on others",
+   "kind": "statistic", "use": "Example in the human rights and environmental justice themes",
+   "verdict": "fits", "note": "Strubell et al. estimate 1,438 lbs CO2e for BERT base on GPUs against 1,984 lbs for one passenger New York-San Francisco",
+   "sources": [{"url": "https://arxiv.org/pdf/1906.02243", "title": "Strubell, Ganesh and McCallum: Energy and Policy Considerations for Deep Learning in NLP", "date": "2019-06", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Taylor: What is data justice? The case for connecting digital rights and freedoms globally", "url": "https://doaj.org/article/6a613ca2fbc1487ca2f3f0d92535f5a4", "date": "2017-10", "relation": "Three-pillar global data justice framework; DA58 widens to six pillars and adds historical and non-Western framings", "found_by": "terms"},
+  {"id": "P2", "title": "Milan and Trere: Big Data from the South(s): Beyond Data Universalism", "url": "https://doi.org/10.1177/1527476419837739", "date": "2019-04", "relation": "Already called for decentring data studies from Western universalism toward the South(s); close to DA58's 'relocation' of where and who", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Couldry and Mejias: Data Colonialism: Rethinking Big Data's Relation to the Contemporary Subject", "url": "", "date": "2018-09", "relation": "Historical, colonial framing of data extraction that DA58 uses for its 'when' relocation", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Heeks and Renken: Data justice for development: What would it mean?", "url": "", "date": "2016", "relation": "Earlier multi-dimensional (procedural, instrumental, distributive, structural) data justice for development; overlaps DA58's equity and power pillars", "found_by": "vocabulary"},
+  {"id": "P5", "title": "Dencik, Hintz and Cable: Towards data justice? The ambiguity of anti-surveillance resistance", "url": "", "date": "2016-11", "relation": "Origin of data justice as linking data to social justice; DA58 broadens beyond surveillance", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Relocated data justice (six pillars)", "description": "Data justice reframed away from Western, information-centric framings by relocating where (Global South and domestic margins), when (long histories of inequity) and who (affected communities), with six reflection pillars: power, equity, access, identity, participation and knowledge", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0562", "relation": "describes"},
+  {"id": "K3", "ref": "K-0561", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "CARE Principles for Indigenous Data Governance (Global Indigenous Data Alliance)", "kind": "institution", "apt": true, "note": "Working community data governance principles"},
+  {"id": "A2", "name": "Restorative justice circles and New Zealand family group conferences", "kind": "analogy", "apt": true, "note": "Models for repairing data harms"},
+  {"id": "A3", "name": "Design Justice Network and Our Data Bodies", "kind": "case", "apt": true, "note": "Community practice examples"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The review may itself reproduce Northern framings it criticises", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; mitigated by policy pilot partners and a small survey, not resolved"},
+  {"id": "O2", "ref": "OB-0407", "resolved": false, "raised_by_paper": true, "how": "Calls for transformational inclusiveness without a mechanism that gives communities real power"},
+  {"id": "O3", "ref": "OB-1263", "resolved": false, "raised_by_paper": false, "how": "Offers reflection questions, not obligations or enforcement routes"},
+  {"id": "O4", "text": "If justice is contextually determined by communities, the framework gives no way to settle conflicts between communities' values or with universal rights", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+  {"id": "O5", "ref": "OB-1508", "resolved": true, "raised_by_paper": true, "how": "Brings in Ubuntu, Confucian, Buddhist and Indigenous values rather than relying on a single Western rights frame"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "the destruction of an immense variety of ways of knowing", "where": "Knowledge pillar, on epistemicide"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "A broad synthesis that extends Taylor's pillars and draws together decolonial and South-centred critiques already made by Milan and Trere and Couldry and Mejias.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+  "anchoring": {"score": 3, "reason": "Points to apt working practices (CARE principles, restorative justice, design-justice groups) but these illustrate themes rather than test the framework.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Delivers reflection pillars and questions for stakeholders; no institutional mechanism or path to test whether using them changes data practice.", "refs": ["K1", "O3"]},
+  "resilience": {"score": 2, "reason": "Answers the Western-rights objection through value pluralism, but leaves self-reproduction of Northern framings, participation washing, enforceability and conflicts between contexts open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Long academic literature review with dense theoretical vocabulary, repeated key-points/gaps/reflection-question blocks; UK spelling."}
+}

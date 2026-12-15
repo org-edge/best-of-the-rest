@@ -1,0 +1,238 @@
+{
+ "first_public": "2023-05",
+ "first_public_basis": "arXiv 2305.13238 v1 (May 2023), FAccT 2023 preprint",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Collective withholding of data (data strikes) can measurably degrade data-dependent technologies, especially when niche or similar groups strike",
+   "kind": "causal",
+   "use": "Basis of the leverage tactics and the advice to recruit niche groups",
+   "verdict": "fits",
+   "note": "Simulations show a 30% strike halves personalisation benefit on a small dataset but barely moves headline hit rate, and larger datasets blunt strikes; targeted groups hurt similar users more",
+   "sources": [
+    {
+     "url": "https://par.nsf.gov/servlets/purl/10109463",
+     "title": "Data Strikes: Evaluating the Effectiveness of a New Form of Collective Action (Vincent, Hecht, Sen, WWW 2019)",
+     "date": "2019-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Volunteer-produced Wikipedia content substantially raises the value of Google search results",
+   "kind": "empirical",
+   "use": "Example of unpaid, unaware data labor creating capital",
+   "verdict": "fits",
+   "note": "SERP click-through 26.1% with Wikipedia links vs 14.0% when silently removed",
+   "sources": [
+    {
+     "url": "https://www.brenthecht.com/publications/icwsm17_googlewikipedia.pdf",
+     "title": "Substantial interdependence of Wikipedia and Google (McMahon, Johnson, Hecht, ICWSM 2017)",
+     "date": "2017",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Shutterstock committed to compensate artists whose works trained AI models, suggesting 'back pay' is feasible",
+   "kind": "precedent",
+   "use": "Evidence compensation for data labor is practical",
+   "verdict": "fits",
+   "note": "Announced 25 Oct 2022 with its OpenAI partnership",
+   "sources": [
+    {
+     "url": "https://investor.shutterstock.com/node/12506",
+     "title": "Shutterstock partners with OpenAI (press release)",
+     "date": "2022-10-25",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Should We Treat Data as Labor? Moving Beyond 'Free' (Arrieta-Ibarra et al., AEA P&P)",
+   "url": "https://www.aeaweb.org/doi/10.1257/pandp.20181003",
+   "date": "2018",
+   "relation": "Proposes data as labor and a data labor movement; the paper adds a taxonomy of when producers hold power",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Data Leverage: A Framework for Empowering the Public in its Relationship with Technology Companies (Vincent et al., FAccT)",
+   "url": "",
+   "date": "2021-03",
+   "relation": "Same group's earlier framework of strikes, poisoning and conscious data contribution",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Radical Markets (Posner and Weyl)",
+   "url": "",
+   "date": "2018",
+   "relation": "Data as labor and data unions",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Free Labor: Producing Culture for the Digital Economy (Terranova)",
+   "url": "",
+   "date": "2000",
+   "relation": "Earlier critical account of unpaid user labor online",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Ghost Work (Gray and Suri)",
+   "url": "",
+   "date": "2019",
+   "relation": "Invisible paid data work behind AI",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0267",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Six dimensions of data labor",
+   "description": "Classifying data-generating activity on six spectra (legibility, end-use awareness, collaboration requirement, openness, replaceability, livelihood overlap) to judge producers' bargaining power and choose tactics and policies",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "name": "Data leverage (data strikes, data poisoning, conscious data contribution)",
+   "description": "Producers gain bargaining power over data-dependent firms by collectively withholding, corrupting or redirecting their data to rival operators",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "2016 Reddit moderator blackout",
+   "kind": "case",
+   "apt": true,
+   "note": "Collective withdrawal of community labor"
+  },
+  {
+   "id": "A2",
+   "name": "Turkopticon worker review tool for Mechanical Turk",
+   "kind": "institution",
+   "apt": true,
+   "note": "Crowdworker collective tool"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0310",
+   "apt": true,
+   "note": "Data cooperative proposals"
+  },
+  {
+   "id": "A4",
+   "name": "Spawning haveibeentrained opt-out registry for AI training",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working opt-out tool for artists"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Making data labor legible may reduce voluntary contributions to public goods such as Wikipedia",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Flagged as a research question"
+  },
+  {
+   "id": "O2",
+   "text": "The monetary value of individual data is speculative, so compensation schemes may be impractical",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shift to non-monetary goals: voice in design, opt-outs, disclosure"
+  },
+  {
+   "id": "O3",
+   "text": "Data strikes face free-rider and coordination problems because withheld data is easily replaced",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Replaceability dimension: target irreplaceable niche groups; organise large groups for replaceable labor"
+  },
+  {
+   "id": "O4",
+   "text": "Once data is public or scraped, licences and opt-outs give producers little enforceable leverage",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged under openness; no remedy beyond policy asks"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Activities that produce digital records useful for capital generation.",
+   "where": "definition"
+  },
+  {
+   "id": "Q2",
+   "text": "Legibility is a necessity for data laborers to exert their power over technology companies.",
+   "where": "legibility dimension"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Data as labor and data leverage predate it; the six-dimension taxonomy linking dimensions to power and tactics is a new framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, working precedents of collective data action and opt-out tools.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A road map of tactics per actor tied to the dimensions, but no worked mechanism or pilot design.",
+   "refs": [
+    "K2",
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Valuation and free-rider objections are answered; public-goods crowd-out and post-scrape leverage are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic HCI synthesis; taxonomy with per-dimension examples, hedged, literature-dense; human-typical."
+ },
+ "source_id": "DA23",
+ "scorer": "A",
+ "read_depth": "full"
+}

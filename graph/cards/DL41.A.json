@@ -1,0 +1,44 @@
+{
+  "source_id": "DL41", "scorer": "A", "read_depth": "full", "first_public": "2014-06-13", "first_public_basis": "Medium post date (republished from the Ash Center site)",
+  "claims": [
+    {"id": "C1", "text": "Porto Alegre began PB in 1989 in response to extreme inequality, and thousands of citizens decide on up to 20% of the city budget", "kind": "empirical",
+     "use": "Founding model whose success underpins the promise", "verdict": "fits",
+     "note": "1989 start and tens of thousands of participants confirmed; budget shares vary by source; the article omits that funding was cut after 2004",
+     "sources": [{"url": "https://www.lincolninst.edu/pt-br/publications/articles/participatory-budgeting-power-politics-porto-alegre/", "title": "Lincoln Institute: Participatory Budgeting and Power Politics in Porto Alegre", "date": "2001-01", "stance": "supports", "read": true},
+                 {"url": "https://www.wri.org/insights/what-if-citizens-set-city-budgets-experiment-captivated-world-participatory-budgeting", "title": "WRI: What if citizens set city budgets?", "date": "2018-06-13", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "PB has spread to over 1,500 cities across Latin America, Africa, Asia, North America and Europe", "kind": "statistic",
+     "use": "Shows the idea travels across contexts, framing the 'context is critical' lesson", "verdict": "fits",
+     "note": "The 2014 worldwide study estimated 1,269 to 2,778 PB processes",
+     "sources": [{"url": "https://www.bpb.de/themen/stadt-land/buergerhaushalt/513403/updated-study-participatory-budgeting-worldwide/", "title": "Sintomer et al., Participatory Budgeting Worldwide (updated study)", "date": "2014-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Shah (ed.), Participatory Budgeting (World Bank Public Sector Governance series)", "url": "", "date": "2007", "relation": "Already reviews PB's promise against clientelism and its design pitfalls; the post condenses similar lessons", "found_by": "institution"},
+    {"id": "P2", "title": "Wampler, Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability", "url": "", "date": "2007", "relation": "Shows outcomes depend on mayoral support and civil society, the 'strong champions' and 'context' lessons", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Baiocchi, Participation, activism and politics: the Porto Alegre experiment (in Fung and Wright, Deepening Democracy)", "url": "", "date": "2003", "relation": "Empowered participatory governance analysis of Porto Alegre's design conditions", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0534", "relation": "describes"},
+    {"id": "K2", "ref": "K-0536", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "apt": true, "note": "Birthplace and model"},
+    {"id": "A2", "ref": "PR-0156", "apt": true, "note": "First US PB, Chicago 2009"},
+    {"id": "A3", "name": "Yaounde, Cameroon participatory budgeting (Africa Research Institute report, 2014)", "kind": "case", "apt": true, "note": "Shows similar concerns in a very different context"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1181", "resolved": false, "raised_by_paper": true, "how": "Warns of token participation; offers design lessons but no safeguard showing how to prevent it"},
+    {"id": "O2", "text": "Powerful community members and local administrators can collude to capture PB allocations", "resolved": false, "raised_by_paper": true, "how": "Named as a pitfall; remedies (early engagement, lower costs) are general"},
+    {"id": "O3", "ref": "OB-1323", "resolved": false, "raised_by_paper": true, "how": "Notes digital tools may exclude some; no remedy beyond context sensitivity"},
+    {"id": "O4", "ref": "OB-1473", "resolved": false, "raised_by_paper": true, "how": "Concedes PB should be modest in scope, accepting rather than answering the objection"}
+  ],
+  "quotes": [{"id": "Q1", "text": "still evolving and somewhat mixed", "where": "lessons"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A practitioner summary of promise and pitfalls already set out in World Bank and academic reviews (P1-P3).", "refs": ["P1", "P2", "P3"]},
+    "anchoring":  {"score": 4, "reason": "Anchored in apt working cases on several continents.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Seven design principles, but no process design, rules or evaluation method.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Names the main objections candidly but resolves none.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Measured policy-blog prose with a numbered lessons list; balanced, low drama, some stock phrases ('not a panacea')."}
+}

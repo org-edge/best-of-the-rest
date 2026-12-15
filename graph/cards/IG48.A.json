@@ -1,0 +1,52 @@
+{
+  "source_id": "IG48", "scorer": "A", "read_depth": "full", "first_public": "2024-11-11", "first_public_basis": "CircleID post date (also on IGP blog)",
+  "claims": [
+    {"id": "C1", "text": "The 1997 Framework for Global Electronic Commerce delegated Internet matters to the private sector and market and never used the word multistakeholder", "kind": "empirical", "use": "Historical root of the thesis that the founding principle was privatisation, not stakeholder participation",
+     "verdict": "fits", "note": "Principle 1 reads 'The private sector should lead'; the summary speaks of industry and bottom-up governance, not stakeholders",
+     "sources": [{"url": "https://clintonwhitehouse4.archives.gov/WH/New/Commerce/summary.html", "title": "White House: A Framework for Global Electronic Commerce (summary)", "date": "1997-07-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The 1998 White Paper created a private non-profit ICANN, kept official government representation off its board and gave governments only an advisory role", "kind": "empirical", "use": "Shows that the institution was designed around non-state authority, with stakeholders as participants",
+     "verdict": "fits", "note": "White Paper calls for a 'new, private, not-for-profit corporation', restricts official government board seats, allows non-voting advisory roles",
+     "sources": [{"url": "https://www.icann.org/resources/unthemed-pages/white-paper-2012-02-25-en", "title": "NTIA Statement of Policy on the Management of Internet Names and Addresses (White Paper)", "date": "1998-06-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1127", "use": "The 2016 end of US supervision completes the move to non-state authority"},
+    {"id": "C4", "text": "State-led documents such as the 2024 US International Cyberspace and Digital Policy Strategy invoke multistakeholder language while centring government alliances", "kind": "empirical", "use": "Evidence that the word is used as rhetoric that fits any arrangement, so it has lost meaning",
+     "verdict": "fits", "note": "The strategy endorses multilateral, multistakeholder and bilateral engagement under a state-led 'digital solidarity' frame",
+     "sources": [{"url": "https://www.csis.org/blogs/strategic-technologies-blog/new-future-digital-solidarity-analyzing-united-states", "title": "CSIS: A New Future for Digital Solidarity? Analyzing the US International Cyberspace & Digital Policy Strategy", "date": "2024-10-23", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Hofmann, Multi-stakeholderism in Internet governance: putting a fiction into practice", "url": "https://www.hiig.de/en/publication/multi-stakeholderism-in-internet-governance-putting-a-fiction-into-practice/", "date": "2016", "relation": "Already argued multistakeholderism is a performative fiction rather than a descriptive model; Mueller adds the claim that its real content is non-state authority and so the word should go", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mueller, Networks and States: The Global Politics of Internet Governance (MIT Press)", "url": "", "date": "2010", "relation": "Author's own earlier case for transnational, non-state 'networked' governance; the post rebrands this as 'Internet community self-governance'", "found_by": "snowball"},
+    {"id": "P3", "title": "Mueller, Ruling the Root (MIT Press)", "url": "", "date": "2002", "relation": "Earlier account of ICANN as privatised institutional innovation in global governance", "found_by": "snowball"},
+    {"id": "P4", "title": "DeNardis, The Global War for Internet Governance", "url": "https://liberalarts.vt.edu/news/bookshelf/alumni-bookshelf/2018/the-global-war-for-internet-governance.html", "date": "2014-01", "relation": "Places governance power in private infrastructure and architecture; overlaps the post's descriptive premise", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Internet community self-governance (non-state authority) in place of 'multistakeholder'", "description": "Describing ICANN, IETF and RIR governance by its defining feature, decision authority held by transnational non-state actors outside state sovereignty, and dropping the 'multistakeholder' label as rhetoric that blurs state and non-state governance", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0648", "relation": "extends"},
+    {"id": "K4", "ref": "K-0387", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "apt": true, "note": "ICANN as a private non-profit with stakeholder seats and advisory governments"},
+    {"id": "A2", "ref": "PR-0665", "apt": true, "note": "IETF and RIRs as non-state bodies outside ITU and national control"},
+    {"id": "A3", "ref": "PR-1173", "apt": true, "note": "End of US supervision of IANA as completion of non-state authority"},
+    {"id": "A4", "name": "ICANN Independent Review Process as accountability for non-state governance", "kind": "institution", "apt": true, "note": "Cited as evidence that participation needs binding accountability, not just input"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Questioning the word multistakeholder amounts to attacking the Internet institutions it defends", "resolved": true, "raised_by_paper": true, "how": "Argues accurate naming of non-state authority defends the institutions better than vague rhetoric"},
+    {"id": "O2", "text": "The multistakeholder label protects actor plurality and decentralisation", "resolved": true, "raised_by_paper": true, "how": "Separates plurality, which he supports, from the label, which states also use for state-led processes"},
+    {"id": "O3", "text": "Governance by non-state actors lacks democratic legitimacy and tends to be dominated by a few corporations", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: points to ICANN review processes but never addresses corporate dominance of 'community' bodies (K-0595)"},
+    {"id": "O4", "text": "States hold legitimate authority over Internet public policy, as the Tunis Agenda recognised, so non-state self-governance cannot be the whole model", "resolved": false, "raised_by_paper": false, "how": "Treated only as a securitisation threat, not answered on legitimacy grounds"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Multistakeholder does not describe a governance model. It never has.", "where": "Opening"},
+    {"id": "Q2", "text": "Participation is meaningless unless the public participants have real decision-making authority.", "where": "ICANN experience section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The critique that multistakeholderism is a fiction rather than a model predates it (Hofmann 2016), and the privatised-governance frame is the author's own from 2002 and 2010; the post's contribution is a sharper call to drop the word.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Well anchored in verified founding documents and in the working institutions (ICANN, IETF, RIRs, the IANA transition) that it describes.", "refs": ["A1", "A2", "A3", "C1", "C2"]},
+    "mechanism": {"score": 2, "reason": "A relabelling and a stance against state-led processes; it names alternative terms but sets out no institutional change or test of what renaming would achieve.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers Klimburg's two main points, but does not deal with the legitimacy and corporate-capture case against non-state authority, nor with states' claim to public-policy authority.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Polemical first-person rebuttal; short punchy sentences, sardonic labels and a closing punchline; human-typical."}
+}

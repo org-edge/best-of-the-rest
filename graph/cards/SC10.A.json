@@ -1,0 +1,46 @@
+{
+  "source_id": "SC10", "scorer": "A", "read_depth": "full",
+  "first_public": "2020", "first_public_basis": "Knight Foundation essay series; page undated, text refers to Covid-19 and the upcoming 2020 election",
+  "claims": [
+    {"id": "C1", "ref": "CL-0947", "use": "flat federal headcount (about 1.8 million) against a budget that has roughly quintupled, the basis for the outsourcing critique"},
+    {"id": "C2", "text": "Each change of administration turns over some 4,000 high-ranking officials, of whom 1,700 require Senate confirmation", "kind": "statistic",
+     "use": "scale of political appointments behind the proposal to phase most of them out",
+     "verdict": "overstated", "note": "The Partnership for Public Service counts about 4,000 political posts but a little over 1,200 needing Senate confirmation, not 1,700.",
+     "sources": [{"url": "https://ourpublicservice.org/press-release/opinion-yet-another-reason-we-need-fewer-political-appointees/", "title": "Partnership for Public Service: Yet another reason we need fewer political appointees", "date": "2021-08-02", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "ref": "CL-0898", "use": "evidence behind the claim that political appointees weaken agency performance"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "National Commission on the Public Service (Volcker Commission), Urgent Business for America", "url": "", "date": "2003", "relation": "Recommended cutting political appointees, reorganising overlapping agencies and reforming pay and hiring; the essay largely restates this agenda", "found_by": "institution"},
+    {"id": "P2", "title": "DiIulio, Bring Back the Bureaucrats", "url": "", "date": "2014", "relation": "Argues for about a million more federal workers in place of contractors; the essay adopts it", "found_by": "snowball"},
+    {"id": "P3", "title": "Fukuyama, Political Order and Political Decay", "url": "", "date": "2014", "relation": "Author's own earlier account of US vetocracy and bureaucratic autonomy that the essay applies", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0446", "relation": "extends"},
+    {"id": "K2", "name": "Bureaucratic autonomy with fixed-term discretion", "description": "Give career officials more discretion and fewer rules, hire on fixed-term at-will contracts outlasting election cycles, and replace most political appointees, so agencies regain capacity", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0426", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0718", "apt": true, "note": "Pendleton Act as a past comprehensive reform ending spoils"},
+    {"id": "A2", "name": "Clinton-era National Performance Review (Reinventing Government)", "kind": "institution", "apt": true, "note": "Earlier US reform drive, cited as precedent"},
+    {"id": "A3", "name": "New Public Management reforms in Commonwealth democracies", "kind": "institution", "apt": true, "note": "Source for flexible pay and management techniques"},
+    {"id": "A4", "name": "Israeli airport security versus TSA rule-based screening", "kind": "analogy", "apt": true, "note": "Illustrates discretion versus rules"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0887", "resolved": true, "raised_by_paper": true, "how": "Concedes some efficiencies but argues contractors cut transparency and loyalty in inherently governmental work"},
+    {"id": "O2", "text": "Hiring a million more federal workers is politically implausible", "resolved": false, "raised_by_paper": true, "how": "Conceded; no path offered"},
+    {"id": "O3", "ref": "OB-0958", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O4", "text": "At-will fixed-term contracts and more discretion could reopen the door to patronage and politicisation the merit system was built to prevent", "resolved": false, "raised_by_paper": false, "how": "Not addressed, despite the essay's own spoils-system history"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the most important change is not in policy but in culture", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Close to the Volcker Commission agenda and DiIulio's proposal, applied with the author's own vetocracy framing.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt historical precedents (Pendleton, Reinventing Government, NPM), used briefly rather than worked through.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A list of reforms with a call for philanthropy to fund a plan; no sequencing, legal route or test.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Engages the contractor-efficiency point only; patronage risk of at-will contracts and political feasibility are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Essay-length policy piece; historical narrative then numbered recommendations; plain, measured tone."}
+}

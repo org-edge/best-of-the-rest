@@ -1,0 +1,54 @@
+{
+  "source_id": "DL50", "scorer": "A", "read_depth": "full",
+  "first_public": "2024", "first_public_basis": "Plurality book chapter; cites January 2024 election and 2024 IMF data, book v1 released 2024; earlier draft dates not found",
+  "claims": [
+    {"id": "C1", "ref": "CL-1280", "use": "vTaiwan's scale and policy uptake (about 200,000 users, 28 issues, 80% leading to action) is the headline evidence that digital deliberation works"},
+    {"id": "C2", "ref": "CL-0906", "use": "Shows Polis consensus outputs fed into real regulation"},
+    {"id": "C3", "text": "Taiwan had only about 12 COVID-19 deaths from the start of the pandemic to April 2021 without lockdowns, helped by civic-tech tools such as the mask map", "kind": "statistic",
+     "use": "Crisis-response evidence for the value of digital civic infrastructure",
+     "verdict": "fits", "note": "CNA reported 1,097 cases and 12 deaths on 24 April 2021; the civic-tech contribution is plausible but not isolated from border controls and other measures",
+     "sources": [
+       {"url": "https://www.globalsecurity.org/security/library/news/2021/04/sec-210424-cna01.htm", "title": "Taiwan reports 7 COVID-19 cases -- 1 death (CNA via GlobalSecurity)", "date": "2021-04-24", "stance": "supports", "read": true}
+     ]},
+    {"id": "C4", "text": "A Cornell study found Taiwan's crowdsourced Cofacts fact-checking responded faster than professional fact-checkers with similar accuracy", "kind": "empirical",
+     "use": "Evidence that civic, crowdsourced tools can counter misinformation",
+     "verdict": "fits", "note": "Zhao and Naaman (Journal of Online Trust and Safety, 2023): Cofacts often faster, as accurate, largely by repurposing professional articles",
+     "sources": [
+       {"url": "https://news.cornell.edu/node/327621", "title": "Crowdsourced fact-checking fights misinformation in Taiwan (Cornell Chronicle)", "date": "2023-11-21", "stance": "supports", "read": true}
+     ]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Nesta, Six pioneers in digital democracy: vTaiwan", "url": "https://www.nesta.org.uk/feature/six-pioneers-digital-democracy/vtaiwan/", "date": "2017", "relation": "Already documents vTaiwan, Polis and the Uber case; DL50 widens to g0v, Join, pandemic tools and national outcome data", "found_by": "terms"},
+    {"id": "P2", "title": "Hsiao et al., vTaiwan: An Empirical Study of Open Consultation Process in Taiwan", "url": "", "date": "2018", "relation": "Empirical account of the vTaiwan process and its limits; DL50 cites outcomes without engaging its critique of non-binding uptake", "found_by": "snowball"},
+    {"id": "P3", "title": "Bertelsmann Stiftung, Digital Democracy: What Europe can learn from Taiwan", "url": "https://bertelsmann-stiftung.de/fileadmin/files/BSt/Bibliothek/Doi_Publikationen/210211_Bericht__Digital_Democracy_-_What_Europe_can_learn_from_Taiwan___1_.pdf", "date": "2021-02-11", "relation": "Same framing of Taiwan's Join and vTaiwan as a transferable model; DL50 adds macro outcome comparisons", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0430", "relation": "describes"},
+    {"id": "K2", "name": "Digital civic infrastructure (Taiwan model)", "description": "A national ecosystem of open data, civic hackathons, opinion-mapping deliberation, petition platforms with mandatory official response, crowdsourced fact-checking and a participation officer network, presented as a generalisable democratic technology", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0163", "kind": "institution", "apt": true, "note": "The core case the chapter documents"},
+    {"id": "A2", "name": "Taiwan Join petition platform with mandatory response threshold", "kind": "institution", "apt": true, "note": "Working e-petition with official response duty"},
+    {"id": "A3", "name": "Cofacts crowdsourced fact-checking (Taiwan)", "kind": "institution", "apt": true, "note": "Working civic tool with independent evaluation"},
+    {"id": "A4", "name": "Taiwan mask-availability map and civic COVID tools (2020)", "kind": "case", "apt": true, "note": "Government-civic hacker collaboration in a crisis"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Taiwan's economic, social and pandemic outcomes have many causes (trade, semiconductors, border policy, SARS experience), so attributing them to digital civic practice is not shown", "resolved": false, "raised_by_paper": true, "how": "Concedes attribution is very difficult but still presents the outcome table as support"},
+    {"id": "O2", "text": "vTaiwan participation declined after COVID-19 and its outputs are non-binding, raising doubts about sustainability and real power", "resolved": false, "raised_by_paper": true, "how": "Acknowledges decline and sustainability problems; no remedy offered"},
+    {"id": "O3", "ref": "OB-0167", "resolved": false, "raised_by_paper": false, "how": "Notes jothon diversity but not who takes part in vTaiwan or Join"},
+    {"id": "O4", "ref": "OB-0473", "resolved": false, "raised_by_paper": false, "how": "Generalisation from a small, high-trust, high-threat democracy is asserted, not argued"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Polis shows the clusters of opinion that exist and highlights statements that bridge them.", "where": "vTaiwan section"},
+    {"id": "Q2", "text": "Taiwan achieved this without any lockdowns", "where": "pandemic section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The Taiwan civic-tech story was documented by Nesta (2017), Hsiao et al. (2018) and Bertelsmann (2021); the chapter adds breadth and a national outcome comparison rather than a new mechanism.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Several working, apt institutions (vTaiwan, Join, Cofacts, pandemic tools) with some independent evaluation; outcome comparisons are suggestive rather than causal.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Mechanisms of each tool (opinion clustering, response thresholds, quadratic voting) are real and tested, but how the ecosystem transfers elsewhere is not set out.", "refs": ["K1", "Q1", "A2"]},
+    "resilience": {"score": 2, "reason": "Names attribution and vTaiwan's decline honestly but resolves neither; representativeness and transfer go unaddressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Collaborative book chapter; enthusiastic case narrative, dense lists of programmes and statistics, slogans quoted, caveats gathered in a limitations passage."}
+}

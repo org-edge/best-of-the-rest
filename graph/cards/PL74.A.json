@@ -1,0 +1,179 @@
+{
+ "source_id": "PL74",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-11-16",
+ "first_public_basis": "Yale Law Journal Forum publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1570",
+   "use": "Zeran-line breadth is the problem the reform targets"
+  },
+  {
+   "id": "C2",
+   "text": "Facebook's ad delivery skewed housing and employment ads by gender and race even with neutral targeting, after its 2019 settlement",
+   "kind": "empirical",
+   "use": "main evidence that platform design, not users, produces discrimination",
+   "verdict": "fits",
+   "note": "Ali et al. (2019) show delivery optimisation alone skews audiences",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/1904.02095v5",
+     "title": "Ali et al., Discrimination through optimization",
+     "date": "2019-04-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In Lemmon v. Snap the Ninth Circuit held Section 230 did not bar a negligent design claim over the Speed Filter",
+   "kind": "precedent",
+   "use": "shows courts are already narrowing immunity for design",
+   "verdict": "fits",
+   "note": "Opinion filed 4 May 2021",
+   "sources": [
+    {
+     "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2021/05/04/20-55295.pdf",
+     "title": "Lemmon v. Snap, 9th Cir. opinion",
+     "date": "2021-05-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Citron and Wittes, The Internet Will Not Break: Denying Bad Samaritans Section 230 Immunity",
+   "url": "https://papers.ssrn.com/abstract=3007720",
+   "date": "2017",
+   "relation": "Proposed the reasonable-steps condition Sylvain adopts; Sylvain adds the civil-rights and design-based informational inequality frame",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Kosseff, The Twenty-Six Words That Created the Internet",
+   "url": "https://muse.jhu.edu/book/68383",
+   "date": "2019-04",
+   "relation": "The speech-protective account the article argues against",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0639",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Civil-rights carve-out from platform immunity for discriminatory design",
+   "description": "Remove Section 230 immunity where a service's own design produces outcomes that violate civil-rights or consumer-protection law, with a duty to act on known harms and pre-dismissal discovery",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Lemmon v. Snap (9th Cir. 2021)",
+   "kind": "case",
+   "apt": true,
+   "note": "Design-based claim outside 230"
+  },
+  {
+   "id": "A2",
+   "name": "HomeAway v. City of Santa Monica (9th Cir. 2019)",
+   "kind": "case",
+   "apt": true,
+   "note": "Regulation of platform transactions not barred by 230"
+  },
+  {
+   "id": "A3",
+   "name": "Civil-rights and consumer-protection duties borne by other industries",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Landlords, lenders and employers already bear these duties"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0945",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues Zeran already rewards leaving content up, so narrowing immunity raises moderation incentives"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1174",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Argues commercial design is not protected editorial choice, but NetChoice-style claims remain open"
+  },
+  {
+   "id": "O3",
+   "text": "Narrowing immunity will entrench incumbents and chill smaller services and vulnerable speakers",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes other industries bear such costs; no evidence on small-platform effects"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the statutory equivalent of an invisibility cloak",
+   "where": "Introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "Courts cannot legislate.",
+   "where": "Part III"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The reasonable-steps condition is Citron and Wittes's; framing reform around design-driven informational inequality and civil rights is a new application.",
+   "refs": [
+    "P1",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt case law and a sound analogy to duties other industries bear.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Specific statutory changes: civil-rights carve-out, duty on known harms, four-day removal, discovery before dismissal.",
+   "refs": [
+    "K2",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the moderation-incentive objection; First Amendment and incumbency objections remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Law-review forum essay; measured with occasional vivid metaphors."
+ }
+}

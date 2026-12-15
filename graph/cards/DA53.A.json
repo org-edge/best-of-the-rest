@@ -1,0 +1,185 @@
+{
+ "source_id": "DA53",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-02-26",
+ "first_public_basis": "FPF blog post date (page later updated)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A December 2024 DOJ final rule set up a regulatory programme restricting bulk transfers of Americans' sensitive data to six countries of concern",
+   "kind": "empirical",
+   "use": "Main evidence that the US is turning data transfers into a national-security tool",
+   "verdict": "fits",
+   "note": "Rule issued 27 December 2024 under EO 14117; countries are China (with Hong Kong and Macau), Cuba, Iran, North Korea, Russia and Venezuela",
+   "sources": [
+    {
+     "url": "https://www.jonesday.com/en/insights/2025/01/doj-issues-final-rule-on-bulk-transfers-of-sensitive-personal-data",
+     "title": "Jones Day: DOJ issues final rule on bulk transfers of sensitive personal data",
+     "date": "2025-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "South Korea's PIPC ordered Alipay to destroy AI models built with personal data transferred to China",
+   "kind": "empirical",
+   "use": "Shows AI development sharpening transfer enforcement",
+   "verdict": "fits",
+   "note": "PIPC announced on 23 January 2025 that Alipay must destroy NSF scoring models built from about 40 million users' data transferred by Kakao Pay, alongside fines",
+   "sources": [
+    {
+     "url": "https://insideretail.asia/2025/01/24/apple-pay-and-kakaopay-fined-over-data-privacy-violations-in-south-korea",
+     "title": "Inside Retail Asia: Apple Pay and KakaoPay fined over data privacy violations in South Korea",
+     "date": "2025-01-24",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://iapp.org/news/a/south-korea-s-pipc-flexes-its-muscles-what-to-know-about-ai-model-deletion-cross-border-transfers-and-more",
+     "title": "IAPP: South Korea's PIPC flexes its muscles",
+     "date": "2025",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In November 2024 China announced a Global Cross-border Data Flow Cooperation Initiative",
+   "kind": "empirical",
+   "use": "Shows a rival, China-led data-flow bloc forming",
+   "verdict": "fits",
+   "note": "Released at the 2024 World Internet Conference Wuzhen Summit after being put forward at APEC",
+   "sources": [
+    {
+     "url": "https://english.www.gov.cn/news/202411/21/content_WS673e9f5dc6d0868f4e8ed483.html",
+     "title": "gov.cn: Global Cross-Border Data Flow Cooperation Initiative released",
+     "date": "2024-11-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Chander and Le: Data Nationalism",
+   "url": "https://papers.ssrn.com/abstract=2577947",
+   "date": "2015-03",
+   "relation": "Earlier analysis of states fragmenting data flows through localisation for security and political reasons; DA53 updates the picture with the AI race and new US and Chinese measures",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Bradford: The Brussels Effect",
+   "url": "",
+   "date": "2012",
+   "relation": "The EU's unilateral rule-setting power that DA53 expects to weaken",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "The GDPR and International Trade: Evidence and implications for EU policy",
+   "url": "",
+   "date": "2025-03",
+   "relation": "echoes",
+   "source_ref": "DA30"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0473",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Geopolitical risk as a factor in data-transfer assessments",
+   "description": "Organisations build geopolitical risk (wars, sanctions, rule-of-law erosion) into transfer impact assessments and plan in advance for halted flows or supply-chain changes",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0819",
+   "apt": true,
+   "note": "EU courts striking down transfer frameworks on political grounds"
+  },
+  {
+   "id": "A2",
+   "name": "US bulk sensitive data rule (EO 14117 and DOJ rule, 2024)",
+   "kind": "case",
+   "apt": true,
+   "note": "Data transfers restricted as national security"
+  },
+  {
+   "id": "A3",
+   "name": "Korea PIPC Alipay model deletion order (2025)",
+   "kind": "case",
+   "apt": true,
+   "note": "Model destruction as a remedy for an unlawful transfer"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Data-flow fragmentation is overstated: most countries now have converging privacy laws and regulators cooperate more",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts convergence but shows transfer rules themselves are diverging and turning inward"
+  },
+  {
+   "id": "O2",
+   "text": "Company-level risk assessment cannot counter state-driven fragmentation; it only shifts the burden to firms",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the proposals are for organisations only"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Updates the long-standing data-nationalism diagnosis with 2024 measures; the proposal is standard risk management.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, current, verified cases from the EU, US, China and Korea.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Generic WEF risk steps with no mechanism for states or firms beyond contingency planning.",
+   "refs": [
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the convergence objection; the limits of firm-level responses stay open.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy blog in formal legal register, survey-style paragraphs by jurisdiction, hedged forecasts; no drama."
+ }
+}

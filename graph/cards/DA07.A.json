@@ -1,0 +1,252 @@
+{
+ "source_id": "DA07",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2011-10",
+ "first_public_basis": "Daedalus 140(4), Fall 2011 issue",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Online privacy policies are long, legalistic, rarely read and poorly understood, so notice cannot carry informed consent",
+   "kind": "empirical",
+   "use": "First leg of the case that notice-and-consent has failed and cannot be fixed by better notices",
+   "verdict": "fits",
+   "note": "McDonald and Cranor estimate about 200-250 hours a year to read the policies people meet; FTC staff (2010) and Turow et al. (2007) report policies are not read or understood",
+   "sources": [
+    {
+     "url": "https://www.npr.org/sections/alltechconsidered/2012/04/19/150905465/to-read-all-those-web-privacy-policies-just-take-a-month-off-work",
+     "title": "NPR: To read all those web privacy policies, just take a month off work (on McDonald and Cranor)",
+     "date": "2012-04",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.ftc.gov/news-events/press-releases/2010/12/ftc-staff-issues-privacy-report-offers-framework-consumers",
+     "title": "FTC staff issues privacy report (preliminary staff report)",
+     "date": "2010-12",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://lawcat.berkeley.edu/record/1121306/files/fulltext.pdf",
+     "title": "Turow et al., The FTC and Consumer Privacy in the Coming Decade",
+     "date": "2007",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Transparency-and-choice is widely seen as a failure, even by industry and pro-business regulators",
+   "kind": "empirical",
+   "use": "Shows the critique is shared rather than idiosyncratic, motivating a substantive alternative",
+   "verdict": "fits",
+   "note": "The FTC's December 2010 staff report itself says policies have become long disclosures consumers don't read and proposes choice in context",
+   "sources": [
+    {
+     "url": "https://www.ftc.gov/news-events/press-releases/2010/12/ftc-staff-issues-privacy-report-offers-framework-consumers",
+     "title": "FTC staff issues privacy report",
+     "date": "2010-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Third-party tracking on popular websites is pervasive and invisible to users (thousands of ad-server entries; many trackers on sites such as Dictionary.com)",
+   "kind": "statistic",
+   "use": "Shows information flows exceed what notices disclose, so the 'context' users think they are in is not the one data flows through",
+   "verdict": "fits",
+   "note": "WSJ What They Know (2010) found 3,180 tracking files on the top 50 sites, 234 from Dictionary.com, mostly from unknown firms; the paper's own counts are lower but acknowledged as variable",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2010/08/19/129298003/tracking-the-companies-that-track-you-online",
+     "title": "NPR: Tracking the companies that track you online (WSJ What They Know)",
+     "date": "2010-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Nissenbaum, Privacy as Contextual Integrity (Washington Law Review 79)",
+   "url": "",
+   "date": "2004",
+   "relation": "Same author's original statement of contextual integrity; DA07 applies it to the online setting and to the notice-and-consent debate",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Nissenbaum, Privacy in Context (Stanford UP)",
+   "url": "",
+   "date": "2010",
+   "relation": "Book-length framework and decision heuristic; DA07 is a shorter policy application with the transparency paradox and online examples",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Turow, Hoofnagle, Mulligan, Good, Grossklags, The FTC and Consumer Privacy in the Coming Decade",
+   "url": "https://lawcat.berkeley.edu/record/1121306/files/fulltext.pdf",
+   "date": "2007",
+   "relation": "Earlier empirical critique of the notice-based FIPPs model and call for substantive rules; DA07 adds a normative theory of what the substantive rules should be",
+   "found_by": "terms"
+  },
+  {
+   "id": "P4",
+   "title": "McDonald and Cranor, The Cost of Reading Privacy Policies",
+   "url": "",
+   "date": "2008",
+   "relation": "Quantifies the unread-notice problem DA07 builds on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Barocas and Nissenbaum, On Notice: The Trouble with Notice and Consent",
+   "url": "",
+   "date": "2009",
+   "relation": "Earlier statement of the notice-and-consent critique by the same author",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P6",
+   "title": "Solove, Privacy Self-Management and the Consent Dilemma (Harvard Law Review)",
+   "url": "",
+   "date": "2013",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Contextual integrity (privacy as appropriate flow)",
+   "description": "Privacy is the appropriateness of personal information flows judged against context-relative norms defined by actors, information types and transmission principles, rather than a public/private split or individual consent",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Transparency paradox of privacy notices",
+   "description": "Notices detailed enough to inform are too long to be read, and notices short enough to be read omit what matters, so better notice cannot rescue consent",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0382",
+   "relation": "critiques"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0024",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0724",
+   "apt": true,
+   "note": "Used carefully: medical consent works because licensing, oversight and codes carry most of the burden, which online consent lacks"
+  },
+  {
+   "id": "A2",
+   "name": "Offline financial and tax-record confidentiality norms carried to online banking and e-filing",
+   "kind": "institution",
+   "apt": true,
+   "note": "Clear case of established context norms that should follow the activity online"
+  },
+  {
+   "id": "A3",
+   "name": "Library and research confidentiality norms applied to search engines",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Reasonable mapping of search to inquiry, though contestable"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Notice-and-consent can be fixed with shorter, clearer or standardised notices",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Transparency paradox: brevity and completeness trade off, so redesign cannot deliver informed consent"
+  },
+  {
+   "id": "O2",
+   "text": "The Internet is a commercial space, so market norms and contract should govern personal data",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues payment or commercial setting does not displace the norms of the social context (banking, health, politics) an activity belongs to"
+  },
+  {
+   "id": "O3",
+   "text": "Contextual integrity is conservative: entrenched norms favour the status quo and may block beneficial new flows",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Heuristic evaluates disruptive flows against ethical, political and context-specific purposes and values, not only existing norms"
+  },
+  {
+   "id": "O4",
+   "text": "Contexts and their norms are indeterminate and contested online, and no institution is named to decide or enforce them, so firms can define contexts to suit themselves",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "radically heterogeneous",
+   "where": "contextual integrity section, describing the Internet"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the author's own 2004/2010 contextual integrity theory to online privacy and sharpens the earlier notice-and-consent critique with the transparency paradox; a strong synthesis rather than a new concept in this paper",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P5",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchors each online context in working offline norm regimes (banking, tax, library confidentiality) and uses the medical-consent analogy carefully",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Gives a usable decision heuristic for deriving norms, but leaves open who sets context norms online, how they become law or codes, and how they are enforced",
+   "refs": [
+    "K1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers the main defences of notice-and-consent and the conservatism charge; the open gap is indeterminacy and who decides contested contexts",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Measured academic essay; long sentences, few rhetorical flourishes, many endnotes, human-typical asides"
+ }
+}

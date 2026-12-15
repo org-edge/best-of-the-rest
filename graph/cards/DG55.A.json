@@ -1,0 +1,48 @@
+{
+  "source_id": "DG55", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-04-02", "first_public_basis": "LessWrong linkpost date of the Forethought essay",
+  "claims": [
+    {"id": "C1", "text": "AI job postings rose from about 0.5% to 2% of private-sector listings (2017-2023) while the public sector stayed near 0.25%, with private AI salaries about 50% higher", "kind": "statistic",
+     "use": "main evidence that the federal government is falling behind on AI talent and adoption",
+     "verdict": "fits", "note": "Lightcast data give exactly these shares and the ~50% salary premium; public-sector postings are a proxy, not a direct adoption measure.",
+     "sources": [{"url": "https://lightcast.io/resources/research/ai-public-sector-private-sector", "title": "Lightcast, AI in the public vs private sector", "date": "2024", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The Department of Defense accounts for most federal AI contracting, roughly 88-96% of new FY2023 AI contracts", "kind": "statistic",
+     "use": "shows civilian agencies lag even within government",
+     "verdict": "fits", "note": "Brookings finds DoD took 95% of the potential value of new federal AI contracts in the period to August 2023, up from 76%.",
+     "sources": [{"url": "https://www.brookings.edu/articles/the-evolution-of-artificial-intelligence-ai-spending-by-the-u-s-government", "title": "Brookings, The evolution of AI spending by the U.S. government", "date": "2024-03-26", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Civilian agencies' disclosed AI use cases more than doubled from 2023 to 2024", "kind": "statistic",
+     "use": "acknowledges growth while arguing it remains far behind the private sector",
+     "verdict": "fits", "note": "The 2024 inventory listed over 1,700 use cases against 757 in 2023; inventories count disclosed uses, not depth of deployment.",
+     "sources": [{"url": "https://www.meritalk.com/articles/feds-double-ai-use-cases-in-2024-to-1700/", "title": "MeriTalk, Feds double AI use cases in 2024 to 1,700", "date": "2024-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "National Security Commission on Artificial Intelligence, Final Report", "url": "", "date": "2021-03", "relation": "Already argued the US government was not AI-ready and called for talent, procurement, digital infrastructure and NIST reforms; the essay adds the catastrophic-risk motive and contingency planning", "found_by": "institution"},
+    {"id": "P2", "title": "Engstrom, Ho, Sharkey and Cuellar, Government by Algorithm: Artificial Intelligence in Federal Administrative Agencies", "url": "", "date": "2020-02", "relation": "Documented limited, uneven federal AI adoption and capacity gaps (graph CL-0816)", "found_by": "graph"},
+    {"id": "P3", "title": "Brookings, The evolution of AI spending by the U.S. government", "url": "https://www.brookings.edu/articles/the-evolution-of-artificial-intelligence-ai-spending-by-the-u-s-government", "date": "2024-03-26", "relation": "Data source on defence-dominated AI contracting", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Steady government AI adoption as preparation for AI risk", "description": "Governments should adopt AI steadily now, with safeguards, so they keep the capacity to govern advanced AI and avoid either irrelevance or hasty crisis-driven adoption, plus contingency plans for state capacity collapse or rushed adoption", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0551", "relation": "extends"},
+    {"id": "K3", "ref": "K-0522", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "FedRAMP authorisation as a barrier to AI tools (GSA and Cursor)", "kind": "case", "apt": true, "note": "illustrates procurement friction"},
+    {"id": "A2", "name": "Agency AI compliance plans under OMB guidance", "kind": "institution", "apt": true, "note": "agencies' own statements of barriers (funding, talent, compute, data)"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The adoption gap may not widen if AI becomes a national priority or AI progress plateaus", "resolved": false, "raised_by_paper": true, "how": "acknowledged as a possibility without changing the recommendations"},
+    {"id": "O2", "text": "Recommendations say 'we should' without naming who can act or how they get authority", "resolved": false, "raised_by_paper": false, "how": "raised by a commenter; the essay does not assign actors"},
+    {"id": "O3", "text": "Outside preparation for rushed adoption would still face slow government approvals in a crisis", "resolved": false, "raised_by_paper": false, "how": "raised by a commenter; not addressed"},
+    {"id": "O4", "text": "Faster government AI adoption raises risks of misuse, security failures and harm to rights", "resolved": true, "raised_by_paper": true, "how": "pairs acceleration with pre-deployment testing, security research and red lines for high-stakes uses"}
+  ],
+  "quotes": [{"id": "Q1", "text": "falling behind the private sector on AI adoption", "where": "summary"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The government AI-readiness gap and its talent and procurement fixes were set out earlier (P1, P2); tying adoption to governing catastrophic AI risk, with contingency plans for state collapse or rushed adoption, is a new framing.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Well-sourced data (C1-C3) but few precedents: one procurement case and agency plans (A1, A2); no past examples of states catching up on a technology.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 3, "reason": "Measures are grouped by purpose (win-win, risk-reducing, acceleration, contingency), but actors, sequencing and costs are missing (O2).", "refs": ["K1", "O2"]},
+    "resilience": {"score": 2, "reason": "Handles the risk-of-adoption objection (O4) but leaves gap persistence, actor and crisis-approval objections open (O1-O3).", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Structured think-tank essay with headed lists, hedged forecasts and data callouts; even, measured tone."}
+}

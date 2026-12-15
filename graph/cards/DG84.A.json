@@ -1,0 +1,238 @@
+{
+ "source_id": "DG84",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-03-27",
+ "first_public_basis": "Vital City publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Despite post-Dobbs restrictions, US abortions in 2023 were higher nationally than in 2020",
+   "kind": "statistic",
+   "use": "Lead example that a mechanistic policy lever produced the opposite of its intended aggregate effect",
+   "verdict": "fits",
+   "note": "Guttmacher estimated about 1,037,000 abortions in 2023, about 11% above 2020, driven by telehealth, travel and funding; the author rightly notes local effects may differ",
+   "sources": [
+    {
+     "url": "https://www.guttmacher.org/2024/03/despite-bans-number-abortions-united-states-increased-2023",
+     "title": "Guttmacher: Despite Bans, Number of Abortions in the United States Increased in 2023",
+     "date": "2024-03-19",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Discrete social-policy interventions rarely produce large, lasting, replicable effects; system adaptation (the 'stabilizer') erodes them (Stevenson)",
+   "kind": "causal",
+   "use": "The general theory of change on which the critique of single-lever 'Death Star' policymaking rests",
+   "verdict": "overstated",
+   "note": "Stevenson's evidence is mainly criminal-justice RCTs (24% significant in a 2006 survey, poor replication); Pahlka generalises it to all policymaking, and some interventions (e.g. hot spots policing in meta-analyses) do show effects",
+   "sources": [
+    {
+     "url": "https://conversableeconomist.com/2024/01/31/do-randomized-control-trials-support-real-world-policy-reforms/",
+     "title": "Conversable Economist: Do randomized control trials support real-world policy reforms?",
+     "date": "2024-01-31",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://link.springer.com/article/10.1007/s11292-024-09636-7",
+     "title": "del Pozo et al., Then a miracle occurs: cause, effect, and the heterogeneity of criminal justice research",
+     "date": "2025",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1171",
+   "use": "Evidence that anti-nepotism hiring rules produced process-bound hiring (HR resume review and self-assessment) that excludes expert judgment"
+  },
+  {
+   "id": "C4",
+   "text": "Because veterans' preference is applied to pools screened only by resume review and self-assessment, hiring managers come to treat veteran-heavy certificates as unqualified, creating bias against veterans",
+   "kind": "causal",
+   "use": "Second example of a rule producing the opposite of its intent",
+   "verdict": "unverifiable",
+   "note": "MSPB's 2014 study confirms managers can decline certificates and use other authorities, but no source found measuring the claimed bias; rests on the author's practitioner experience",
+   "sources": [
+    {
+     "url": "https://www.mspb.gov/studies/studies/Veteran_Hiring_in_the_Civil_Service_Practices_and_Perceptions_1072040.pdf",
+     "title": "MSPB, Veteran Hiring in the Civil Service: Practices and Perceptions",
+     "date": "2014-08",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better",
+   "url": "",
+   "date": "2023-06",
+   "relation": "Author's own book: hiring rules, veterans' preference, accumulated policy cruft and capacity over mandates; the essay adds Stevenson's framing and the gardening metaphor",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Stevenson, Cause, Effect, and the Structure of the Social World (BU Law Review)",
+   "url": "https://www.bu.edu/bulawreview/files/2023/12/STEVENSON.pdf",
+   "date": "2023",
+   "relation": "Source of the 'engineer's view' and stabilizer critique; the essay applies it to government capacity",
+   "found_by": "terms"
+  },
+  {
+   "id": "P3",
+   "title": "Andrews, Pritchett and Woolcock, Building State Capability: Evidence, Analysis, Action (PDIA)",
+   "url": "",
+   "date": "2017",
+   "relation": "Rejects transplanted best-practice solutions in favour of building capability through iterative, problem-driven work; the closest prior statement of 'tend capacity, not single fixes', uncited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Rossi, The Iron Law of Evaluation and Other Metallic Rules",
+   "url": "",
+   "date": "1987",
+   "relation": "Expected net impact of large social programmes is zero; same scepticism of mechanistic intervention",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Pahlka, Culture eats policy (Niskanen Center)",
+   "url": "https://niskanencenter.org/culture-eats-policy",
+   "date": "2023",
+   "relation": "Same author's earlier argument that implementation culture overrides legislative intent",
+   "source_ref": "DG83",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0551",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0527",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0688",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "name": "Gardening theory of change for state capacity",
+   "description": "Legislators' main work should be tending the existing system (pruning accumulated policy cruft, restoring agency health and staff judgment, building trust with the executive) rather than adding new single-lever interventions expected to cascade into large gains",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Post-Dobbs abortion restrictions and national abortion counts",
+   "kind": "case",
+   "apt": true,
+   "note": "Illustrates adaptation defeating a lever at aggregate level; author concedes local effects"
+  },
+  {
+   "id": "A2",
+   "name": "US federal veterans' preference and self-assessment hiring",
+   "kind": "case",
+   "apt": true,
+   "note": "A rule whose implementation reverses its intent; evidence is mostly practitioner experience"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0901",
+   "apt": true,
+   "note": "Anti-nepotism merit rules that hardened into convoluted process"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Legislators need a concrete fix they can enact and sell; diffuse capacity-tending is slow, hard to measure and politically unrewarding",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded; author hopes public demand and social science can shift norms"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1125",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: restoring staff judgment and editing constraints may reopen patronage the rules were built to stop"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0957",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: procedural rules exist for good reasons, so pruning them carries risk"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "lawmakers still just want to know what seed to plant",
+   "where": "gardening section"
+  },
+  {
+   "id": "Q2",
+   "text": "It's not something you can do on your own",
+   "where": "closing"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Close to the author's own Recoding America and to the PDIA and Iron Law traditions of scepticism about single-lever reform; the new piece is pairing Stevenson's stabilizer with digital-government capacity and the gardening metaphor.",
+   "refs": [
+    "P1",
+    "P3",
+    "P4",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Uses real cases (Dobbs aggregate counts, civil-service hiring, veterans' preference, merit-system rules) that fit the point, though few positive precedents of capacity-tending succeeding.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Names directions (cut cruft, build judgment, resist punitive oversight, legislative-executive trust) but no concrete process, owner or test.",
+   "refs": [
+    "K4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Its one raised objection, that legislators need a sellable fix, is conceded; the strongest counter, that discretion invites patronage and that rules guard against corruption, is not met.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Op-ed essay: conversational, Star Wars and gardening metaphors, first-person practitioner anecdotes, moderate drama; human-typical."
+ }
+}

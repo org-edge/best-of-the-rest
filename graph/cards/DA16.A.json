@@ -1,0 +1,54 @@
+{
+  "source_id": "DA16", "scorer": "A", "read_depth": "full",
+  "first_public": "2022", "first_public_basis": "Yale Journal on Regulation 39 (2022), p. 1155; no earlier working-paper date confirmed",
+  "claims": [
+    {"id": "C1", "text": "After the GDPR took effect most US websites treated EU and US consumers differently, and only a small minority (about 7% of US sites coded) adopted GDPR-level policies for US consumers", "kind": "empirical",
+     "use": "Core evidence that cost-based California/Brussels effects are rarer than the literature assumes",
+     "verdict": "fits", "note": "Consistent with Peukert et al., who find non-EU sites cut third-party tracking only slightly and reverted within about four months, while EU-facing sites cut more",
+     "sources": [{"url": "https://cepr.org/voxeu/columns/regulatory-export-and-spillovers-how-gdpr-affects-global-markets-data", "title": "VoxEU: Regulatory export and spillovers: how GDPR affects global markets for data", "date": "2020", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Facebook's 'global' GDPR rollout asked only EU users to opt in to facial recognition and moved non-EU users off its Irish terms", "kind": "precedent",
+     "use": "Shows even firms announcing global compliance fork protections by jurisdiction",
+     "verdict": "fits", "note": "Contemporary reporting confirms the European opt-in prompt and the move of African, Asian, Australian and Latin American users to US terms",
+     "sources": [{"url": "https://fortune.com/2018/04/19/facebook-facial-recognition-gdpr-eu", "title": "Fortune: Facebook facial recognition and GDPR in the EU", "date": "2018-04-19", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Geo-identification makes it cheap for internet firms to apply different rules to users in different jurisdictions", "kind": "causal",
+     "use": "Rebuts the assumption that online firms face high differentiation costs and so must comply globally",
+     "verdict": "fits", "note": "Firms' forking of policies and opt-ins by region (C2) and Peukert et al.'s divergent EU/non-EU behaviour show differentiation is practical",
+     "sources": [{"url": "https://fortune.com/2018/04/19/facebook-facial-recognition-gdpr-eu", "title": "Fortune: Facebook facial recognition and GDPR in the EU", "date": "2018-04-19", "stance": "supports", "read": true},
+                 {"url": "https://cepr.org/voxeu/columns/regulatory-export-and-spillovers-how-gdpr-affects-global-markets-data", "title": "VoxEU: Regulatory export and spillovers", "date": "2020", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Anu Bradford, The Brussels Effect (Northwestern University Law Review 107)", "url": "https://scholarlycommons.law.northwestern.edu/nulr/vol107/iss1/1/", "date": "2012", "relation": "Sets out market size, capacity, stringency, inelasticity and non-divisibility; DA16 separates the cost-based channel from demand-driven adoption and tests it", "found_by": "terms"},
+    {"id": "P2", "title": "David Vogel, Trading Up: Consumer and Environmental Regulation in a Global Economy", "url": "https://www.hup.harvard.edu/books/9780674900837", "date": "1995", "relation": "Origin of the California effect; DA16 narrows it to differentiation costs", "found_by": "terms"},
+    {"id": "P3", "title": "Peukert, Bechtold, Batikas and Kretschmer, Regulatory spillovers and data governance: evidence from the GDPR (CEPR DP14475)", "url": "https://repec.cepr.org/repec/cpr/ceprdp/DP14475.pdf", "date": "2020-02", "relation": "Earlier empirical test of GDPR spillover via third-party web technology; DA16 uses policy text and models when uniformity pays", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0473", "relation": "critiques"},
+    {"id": "K2", "name": "Cost-based California effect", "description": "Global adoption of the strictest jurisdiction's rule that happens only because differentiation costs exceed the extra compliance cost of applying the strict rule everywhere, distinct from demand-driven voluntary adoption or legal diffusion, with distinct welfare effects on low-standard consumers", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "California vehicle emission standards (California effect)", "kind": "case", "apt": true, "note": "Classic case of a large market's rule spreading through product uniformity"},
+    {"id": "A2", "ref": "PR-0240", "kind": "case", "apt": true, "note": "The case tested and found weaker than claimed"},
+    {"id": "A3", "name": "US corporate charter competition (Delaware effect)", "kind": "analogy", "apt": true, "note": "Jurisdictional competition literature used to frame race-to-top and bottom"},
+    {"id": "A4", "name": "Google v CNIL (CJEU 2019) and the French Yahoo! order (2000)", "kind": "case", "apt": true, "note": "Show geo-targeted compliance is legally and technically feasible"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Internet firms face high differentiation costs, so global compliance is inevitable", "resolved": true, "raised_by_paper": true, "how": "Geo-identification and policy forking make differentiation cheap, shown in the data"},
+    {"id": "O2", "text": "Brussels effects are all-or-nothing", "resolved": true, "raised_by_paper": true, "how": "Shows firms extend some protections globally and reserve others for the EU"},
+    {"id": "O3", "text": "Privacy-policy text may not reflect actual data practices or design changes", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation"},
+    {"id": "O4", "text": "Without a control group and with a short window around GDPR entry, effects that build later (via vendors, enforcement or US state laws) are missed", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation"},
+    {"id": "O5", "text": "Spillover can run through shared third-party infrastructure and vendors rather than through each site's own policy choice", "resolved": false, "raised_by_paper": false, "how": "Peukert et al.'s channel is cited but not modelled"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "CBCEs are less common in data privacy law", "where": "Conclusion"},
+    {"id": "Q2", "text": "nations remain the primary locus for politics and policymaking", "where": "Part V"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Bradford's non-divisibility condition already contains the cost channel; separating it from demand-driven adoption, modelling its welfare effects and testing it on privacy policies is a useful new framing rather than a new concept.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt parallels to California emission rules, charter competition and geo-blocking case law, and direct engagement with the GDPR case.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "A clear cost model with stated conditions and testable predictions (firm size, EU share), tested on a panel of 693 sites; policy proposals are thin.", "refs": ["K2", "C1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the high-differentiation-cost and all-or-nothing objections, but text-versus-practice, the short window and vendor channels stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Formal law-and-economics article; long footnoted prose, defined acronyms, regression tables, US spelling, restrained tone."}
+}

@@ -1,0 +1,229 @@
+{
+ "source_id": "IG09",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-05",
+ "first_public_basis": "Substack post date, 1 May 2020",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Financial Times reported that China and Huawei proposed at the ITU a 'New IP' to replace the current Internet protocol with a top-down design including a central 'shut up' command",
+   "kind": "empirical",
+   "use": "The story the post sets out to correct",
+   "verdict": "fits",
+   "note": "Contemporary coverage confirms the FT story and its kill-switch framing.",
+   "sources": [
+    {
+     "url": "https://www.engadget.com/2020-03-30-china-huawei-new-ip-proposal.html",
+     "title": "China, Huawei propose internet protocol with a built-in killswitch (Engadget)",
+     "date": "2020-03",
+     "stance": "supports",
+     "read": false
+    },
+    {
+     "url": "https://www.internetgovernance.org/2020/03/30/about-that-chinese-reinvention-of-the-internet/",
+     "title": "About that Chinese 'reinvention' of the Internet (IGP)",
+     "date": "2020-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The public New IP documents do not support the claim that the design embeds a centralised authoritarian shut-off command",
+   "kind": "empirical",
+   "use": "Central corrective claim of the post",
+   "verdict": "fits",
+   "note": "An independent contemporaneous reading found the shut-up switch undocumented and the documents lacking technical specification; RIPE NCC still flagged a shift of control to the network core.",
+   "sources": [
+    {
+     "url": "https://www.internetgovernance.org/2020/03/30/about-that-chinese-reinvention-of-the-internet/",
+     "title": "About that Chinese 'reinvention' of the Internet (IGP)",
+     "date": "2020-03",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://labs.ripe.net/Members/marco_hogewoning/do-we-need-a-new-ip",
+     "title": "Do We Need a New IP? (RIPE Labs)",
+     "date": "2020-04",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "China's government has a strong interest in a globally interoperable network, so fragmenting the Internet is unlikely to be its goal",
+   "kind": "causal",
+   "use": "Supports the conclusion that New IP should not be read mainly as a Chinese bid to split the Internet",
+   "verdict": "unverifiable",
+   "note": "A claim about intent; the technical community at the time warned the proposal could enable fragmentation regardless of intent (see CL-0830).",
+   "sources": [
+    {
+     "url": "https://labs.ripe.net/Members/marco_hogewoning/do-we-need-a-new-ip",
+     "title": "Do We Need a New IP? (RIPE Labs)",
+     "date": "2020-04",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "About that Chinese 'reinvention' of the Internet (Mueller, Internet Governance Project)",
+   "url": "https://www.internetgovernance.org/2020/03/30/about-that-chinese-reinvention-of-the-internet/",
+   "date": "2020-03",
+   "relation": "Made the same deflationary reading of the FT story a month earlier; the post adds China-specific context (Next Generation Internet, Xi's 2016 speech)",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "The Global War for Internet Governance (DeNardis)",
+   "url": "",
+   "date": "2014",
+   "relation": "Standards and protocols as sites of political contest, the post's general frame",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Inventing the Internet (Abbate)",
+   "url": "",
+   "date": "1999",
+   "relation": "History of protocol wars (OSI/ITU vs TCP/IP) that the post's precedents draw on",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Standardising the splinternet: how China's technical standards could fragment the internet (Hoffmann, Lazanski & Taylor)",
+   "url": "",
+   "date": "2020-08",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0402",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0447",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0741",
+   "apt": true,
+   "note": "The case under discussion"
+  },
+  {
+   "id": "A2",
+   "name": "IPv6 privacy concerns over embedded hardware identifiers, later addressed",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows contested protocol features can be fixed inside standards processes"
+  },
+  {
+   "id": "A3",
+   "name": "ITU's 1990s promotion of ATM-style networking against IP",
+   "kind": "case",
+   "apt": true,
+   "note": "Earlier institutional fight over Internet architecture that IP won"
+  },
+  {
+   "id": "A4",
+   "name": "China's Next Generation Internet programme (2003) and IPv6 showcase at the 2008 Olympics",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows China's prior standards ambitions stayed interoperable"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Technologies embed the political values of their designers, so a Chinese-led architecture will carry authoritarian control",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues values depend on social and power context and that IP itself was never neutral"
+  },
+  {
+   "id": "O2",
+   "text": "Chinese state origin alone is grounds to reject the proposal",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues proposals should be judged on technical merits and documents"
+  },
+  {
+   "id": "O3",
+   "text": "The CCP's political goals for information control are real and shape its standards strategy",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes the goals but says they do not exclude technical motives"
+  },
+  {
+   "id": "O4",
+   "text": "Even without a kill switch, moving network control into the core and governance into the state-based ITU shifts power from users and the multistakeholder community to states",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Will China reinvent the Internet?",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The core corrective reading was published a month earlier (P1), and standards-as-politics is established (P2, P3); the post adds China-specific context.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt historical parallels from earlier protocol fights and China's own standards record.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal beyond judging the documents on their merits.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Rebuts the values-embedding and origin objections, but leaves open the governance shift to the ITU and the network core that critics raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "C3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Analyst newsletter prose, measured and contrarian, with an editorial intro; human-typical, moderate rhetorical questions."
+ }
+}

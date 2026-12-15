@@ -1,0 +1,56 @@
+{
+  "source_id": "PL32", "scorer": "A", "read_depth": "full", "first_public": "2024-01-28", "first_public_basis": "Substack post date (later update note 2024-03-05)",
+  "claims": [
+    {"id": "C1", "text": "Android holds over 70% of worldwide smartphone OS share, so iOS is a minority platform rather than a dominant one", "kind": "statistic", "use": "Core of the argument that the DMA regulates Apple without dominance",
+     "verdict": "fits", "note": "Statcounter Dec 2023: Android 70.48%, iOS 28.8% worldwide; the figure fits, though share of handsets does not settle per-platform power over app distribution",
+     "sources": [{"url": "https://www.techrepublic.com/article/ios-vs-android-market-share/", "title": "iOS vs Android Market Share (Statcounter table)", "date": "2024-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In Epic v. Apple (2021) Apple won nine of the ten counts at trial", "kind": "empirical", "use": "Shows courts did not find Apple's App Store model unlawful, so the DMA is not grounded in proven harm",
+     "verdict": "fits", "note": "District court ruled for Apple on 9 of 10 counts; Epic won only the anti-steering (UCL) count",
+     "sources": [{"url": "https://fortune.com/2021/09/10/apple-epic-games-lawsuit-ruling-app-store/", "title": "Fortune: Apple Epic Games ruling", "date": "2021-09-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Opening iOS to sideloading and alternative app stores cannot be done without weakening its security and privacy guarantees", "kind": "causal", "use": "The 'Option 3' argument: regulators' demand for openness plus security is technically impossible",
+     "verdict": "overstated", "note": "Apple's own threat analysis supports a real risk increase, but Apple's macOS notarization model shows outside distribution with platform-level checks; the trade-off is real but not absolute",
+     "sources": [{"url": "https://www.apple.com/privacy/docs/Building_a_Trusted_Ecosystem_for_Millions_of_Apps_A_Threat_Analysis_of_Sideloading.pdf", "title": "Apple, Building a Trusted Ecosystem for Millions of Apps: A Threat Analysis of Sideloading", "date": "2021-10", "stance": "supports", "read": true},
+                 {"url": "https://9to5mac.com/2021/11/03/comment-apples-rant-against-app-sideloading-on-ios-contradicts-itself-thanks-to-macos/", "title": "9to5Mac: Apple's rant against sideloading contradicts itself thanks to macOS", "date": "2021-11-03", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "Microsoft's failure to ship the EU browser choice screen in a Windows 7 service pack led to a large EU fine", "kind": "precedent", "use": "Shows platform remedies impose ongoing, punitive compliance costs",
+     "verdict": "fits", "note": "EUR 561m fine (2013) for omitting the choice screen from Windows 7 SP1 for about 15m users; the Commission also reported 84m browser downloads via the screen, which the essay does not mention",
+     "sources": [{"url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_13_196/IP_13_196_EN.pdf", "title": "European Commission IP/13/196", "date": "2013-03-06", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "DMA gatekeepers are designated by quantitative size and user thresholds, not by findings of dominance or harm, and nearly all are US firms", "kind": "empirical", "use": "Grounds the charge that the DMA is precautionary and aimed at US companies",
+     "verdict": "fits", "note": "Thresholds (EUR 7.5bn EEA turnover or EUR 75bn market value, 45m monthly users) are purely quantitative; five of the seven notifying firms are US-based (plus ByteDance, Samsung)",
+     "sources": [{"url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_23_3674/STATEMENT_23_3674_EN.pdf", "title": "European Commission statement 23/3674 on gatekeeper notifications", "date": "2023-07-04", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Apple, Building a Trusted Ecosystem for Millions of Apps: A Threat Analysis of Sideloading", "url": "https://www.apple.com/privacy/docs/Building_a_Trusted_Ecosystem_for_Millions_of_Apps_A_Threat_Analysis_of_Sideloading.pdf", "date": "2021-10", "relation": "Same security case against mandated sideloading; the essay adds an insider history of Microsoft's EU remedies and a brand-promise framing", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Adam Thierer, Permissionless Innovation", "url": "https://www.mercatus.org/research/books/permissionless-innovation", "date": "2014", "relation": "General critique of precautionary technology regulation that the essay applies to the DMA", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Frank Easterbrook, The Limits of Antitrust", "url": "https://chicagounbound.uchicago.edu/journal_articles/1153/", "date": "1984", "relation": "Error-cost argument that false-positive intervention in innovative markets is costlier than false negatives; the essay's harm-first standard restates it", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0520", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0567", "relation": "critiques"},
+    {"id": "K3", "name": "Platform integrity as a product promise eroded by openness mandates", "description": "An integrated platform's security, privacy and quality guarantees are a product consumers choose; mandated openness (sideloading, alternative stores, choice screens) erodes them and adds ongoing compliance code", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1073", "apt": true, "note": "Author's first-hand account of browser bundling remedies; apt, though Windows had a far larger share than iOS"},
+    {"id": "A2", "name": "EU Microsoft remedies: Windows N editions and browser choice screen (2004-2014)", "kind": "case", "apt": true, "note": "Apt on compliance cost; essay omits the Commission's evidence that the choice screen drove 84m browser downloads"},
+    {"id": "A3", "name": "Steve Jobs, Thoughts on Flash (2010) and App Store curation", "kind": "case", "apt": true, "note": "Apt illustration of curation as a quality choice"},
+    {"id": "A4", "name": "Assorted EU regulation (GMO rules, diesel promotion, vacuum power limits, common charger, cookie banners) as net-negative regulation", "kind": "analogy", "apt": false, "note": "Loosely chosen list with no evidence offered that each was net negative or comparable to the DMA"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Apple's own macOS allows outside distribution with notarization, so iOS security claims partly shield App Store fees", "resolved": false, "raised_by_paper": false, "how": "Not addressed; essay calls sideloading an outdated model without discussing notarization"},
+    {"id": "O2", "text": "Power over app distribution is exercised per platform over locked-in users, so global handset share understates gatekeeper power", "resolved": false, "raised_by_paper": true, "how": "Answers the duopoly objection by saying natural monopoly theory does not fit phones; does not address lock-in within iOS"},
+    {"id": "O3", "text": "Apple's conduct (anti-steering, 30% commission) is the harm that justifies the DMA", "resolved": false, "raised_by_paper": true, "how": "Says the DMA was not built around complaints and the fee pays for trust; ignores that Epic won the anti-steering count"},
+    {"id": "O4", "text": "A curated walled garden limits consumer choice", "resolved": true, "raised_by_paper": true, "how": "Argues curation is the feature consumers choose, with Android available to those who want openness"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "regulation can come before there is a problem, harm, or litigation", "where": "opening sections"},
+    {"id": "Q2", "text": "a system is only secure if it is secure by default", "where": "security section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The security and anti-precaution arguments restate Apple's 2021 threat analysis and the permissionless-innovation critique; the first-hand Microsoft EU-remedy history is a new application to the DMA.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Rich, mostly apt first-hand precedents (Microsoft remedies, Flash), but a loose list of other EU rules is offered as net-negative without evidence.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Argues regulation should rest on demonstrated harm and that Apple can use DMA security carve-outs, but proposes no alternative design or test.", "refs": ["Q1", "C5"]},
+    "resilience": {"score": 2, "reason": "Answers the walled-garden objection but leaves macOS notarization, per-platform lock-in and the anti-steering finding open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long first-person insider essay, digressive, heavy on war stories and asides; few rhetorical tricks, occasional loaded labels"}
+}

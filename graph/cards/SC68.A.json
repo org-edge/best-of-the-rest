@@ -1,0 +1,40 @@
+{
+  "source_id": "SC68", "scorer": "A", "read_depth": "full", "first_public": "2014-10", "first_public_basis": "NBER Working Paper 20627 issue date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1967", "use": "Core experimental result: revenue rises under performance pay, with higher bribes"},
+    {"id": "C2", "text": "Historical tax farming (Rome, pre-revolutionary France) was deeply unpopular and governments moved to salaried tax officials", "kind": "precedent",
+     "use": "Frames the question of whether residual-claimant pay can be revived without tax farming's abuses",
+     "verdict": "fits", "note": "Ferme generale widely hated and suppressed in 1790; economic history explains shift to bureaucratic collection",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Ferme_g%C3%A9n%C3%A9rale", "title": "Ferme generale (Wikipedia)", "date": "2014", "stance": "supports", "read": true},
+                 {"url": "https://ideas.repec.org/a/bla/ehsrev/v57y2004i4p636-663.html", "title": "White, From privatized to government-administered tax collection (EHR)", "date": "2004", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kahn, Silva and Ziliak, Performance-based wages in tax collection: the Brazilian tax collection reform and its effects (Economic Journal)", "url": "https://ideas.repec.org/a/ecj/econjl/v111y2001i468p188-205.html", "date": "2001", "relation": "Observational before-after study of a 1989 Brazilian incentive reform (fines per inspection up ~75%); SC68 adds randomisation, scheme comparison and measurement of bribes and satisfaction", "found_by": "vocabulary"},
+    {"id": "P2", "title": "White, From privatized to government-administered tax collection: tax farming in eighteenth-century France", "url": "https://ideas.repec.org/a/bla/ehsrev/v57y2004i4p636-663.html", "date": "2004", "relation": "Explains tax farming's demise by monitoring and borrowing costs; SC68 tests a modern partial residual-claimant version", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Besley and McLaren, Taxes and bribery: the role of wage incentives (Economic Journal)", "url": "https://doi.org/10.2307/2234345", "date": "1993", "relation": "Theory of efficiency and reservation wages for tax collectors to deter bribery; SC68 gives field evidence that pay incentives shift bargaining over bribes", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0755", "relation": "extends"},
+    {"id": "K2", "name": "Revenue-share performance pay for tax collectors (partial tax farming)", "description": "Paying salaried tax staff a share of revenue above a benchmark, making them partial residual claimants, to raise collection in low-capacity states while avoiding full tax farming", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0737", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Historical tax farming (Roman publicani, French Ferme generale, US tax ferrets)", "kind": "case", "apt": true, "note": "Used as the cautionary benchmark that the experiment modifies; apt"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1936", "resolved": true, "raised_by_paper": true, "how": "Revenue Plus arm tests multitask pay; revenue-only pay did not lower measured satisfaction or accuracy, and appeals did not rise"},
+    {"id": "O2", "text": "Performance pay raises collectors' bargaining power over taxpayers, so bribes and rents rise even as revenue grows", "resolved": false, "raised_by_paper": true, "how": "Measured and acknowledged; authors only suggest audits and third-party verification"},
+    {"id": "O3", "text": "A two-year experiment cannot show whether revenue gains persist or whether collectors adapt and game the scheme over time", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; argues base expansion may be permanent but untested"},
+    {"id": "O4", "text": "Revenue-linked pay invites coercive over-assessment of taxpayers, the classic abuse of tax farming", "resolved": true, "raised_by_paper": true, "how": "Appeals tiny and no different between treatment and control; most taxpayers' liabilities unchanged"}
+  ],
+  "quotes": [{"id": "Q1", "text": "could be substantially higher", "where": "Section 6.5, long-run cost-effectiveness"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "First large randomised test of revenue-share pay for tax collectors, comparing scheme designs and measuring bribes; the Brazilian reform (P1) was observational and tax farming theory (P2, P3) untested in the field.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Explicitly anchored in the history of tax farming and its abandonment, an apt cautionary precedent, and in prior incentive literature.", "refs": ["A1", "C2"]},
+    "mechanism": {"score": 4, "reason": "Precisely specified schemes (benchmark, 20-40% share, team pay), tested with ROI estimates and a concrete recommendation for short-term use during revaluations.", "refs": ["K2", "Q1", "C1"]},
+    "resilience": {"score": 3, "reason": "Tests multitask and coercion objections directly, but the bribe-bargaining and persistence objections remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Standard empirical economics paper: dense tables, formal hedging, long methodological sections; human-typical academic prose."}
+}

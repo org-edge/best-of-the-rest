@@ -1,0 +1,235 @@
+{
+ "source_id": "PL83",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-11",
+ "first_public_basis": "CPI TechREG Chronicle, November 2022 issue",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Meta and Google together control about half of online advertising",
+   "kind": "statistic",
+   "use": "Establishes gatekeeper power that justifies interoperability remedies",
+   "verdict": "fits",
+   "note": "Insider Intelligence data reported by Axios: combined US digital ad share 54.7% at the 2017 peak, about 48% in 2022",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2022/12/20/google-meta-duopoly-online-advertising",
+     "title": "Axios: Slow fade for Google and Meta's ad dominance",
+     "date": "2022-12-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The EU's roughly $4.12 billion Android fine was about 1.5% of Google's 2021 global revenue, so fines are a cost of doing business and interoperability injunctions are needed instead",
+   "kind": "statistic",
+   "use": "Argues monetary penalties are inadequate, motivating conduct remedies",
+   "verdict": "fits",
+   "note": "General Court set the fine at EUR 4.125bn in Sept 2022; against Alphabet's 2021 revenue of about $258bn that is about 1.6%; the inference that fines do not deter is reasonable but untested",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2022/09/14/google-eu-android-antirust-appeal-ruling/",
+     "title": "TechCrunch: EU court largely upholds Google Android antitrust ruling, trims fine",
+     "date": "2022-09-14",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0969",
+   "use": "Switching costs from network effects keep users on dominant platforms, so interoperability is the lever"
+  },
+  {
+   "id": "C4",
+   "text": "Under Carterfone (1968), AT&T had to permit any device that caused no harm to the network, which opened terminal-equipment competition and shows a harm-based standard can govern refusals to interconnect",
+   "kind": "precedent",
+   "use": "Model for letting platforms refuse interoperators only on shown privacy or security harm",
+   "verdict": "fits",
+   "note": "The FCC decision allowed non-harmful devices to connect, enabling later answering machines, fax and modems",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Carterfone",
+     "title": "Wikipedia: Carterfone",
+     "date": "2022",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Kades and Scott Morton, Interoperability as a competition remedy for digital networks",
+   "url": "https://equitablegrowth.org/working-papers/interoperability-as-a-competition-remedy-for-digital-networks/",
+   "date": "2020",
+   "relation": "Same core proposal (interoperability as antitrust remedy for network-effect platforms), with more developed remedy design",
+   "source_ref": "PL56",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Brown, Interoperability as a tool for competition regulation",
+   "url": "https://cyberbrics.info/interoperability-as-a-tool-for-competition-regulation",
+   "date": "2020-11",
+   "relation": "Ex ante interoperability duties, levels of interoperability and privacy handling",
+   "source_ref": "PL84",
+   "found_by": "terms"
+  },
+  {
+   "id": "P3",
+   "title": "Doctorow, Adversarial Interoperability",
+   "url": "https://www.eff.org/deeplinks/2019/10/adversarial-interoperability",
+   "date": "2019-10",
+   "relation": "Competitive compatibility and removing legal barriers (CFAA, copyright) to it; Stoltz turns this into a remedy prohibition",
+   "source_ref": "PL40",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "Furman et al., Unlocking digital competition",
+   "url": "https://Gov.uk/government/publications/unlocking-digital-competition-report-of-the-digital-competition-expert-panel",
+   "date": "2019-03",
+   "relation": "Proposed open standards and interoperability duties for strategic-market-status platforms",
+   "source_ref": "PL16",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0410",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0645",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Harm-justified refusal standard for platform interoperability (Carterfone for privacy)",
+   "description": "Antitrust interoperability remedies let a platform refuse a specific interoperator only on a shown privacy or security harm, with fast emergency cut-offs that must be narrowly scoped and justified after the fact, backed by a comprehensive privacy-law baseline",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0761",
+   "apt": true,
+   "note": "Harm-based interconnection standard that opened terminal equipment competition"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0675",
+   "apt": true,
+   "note": "Cited as an interoperability remedy; its weak practical results (CL-1938) are not discussed"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0762",
+   "apt": true,
+   "note": "DMA messaging interoperability with outcome-framed deadlines"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0921",
+   "apt": true,
+   "note": "Email and HTTP as open-standard interoperability"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1046",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Privacy law as baseline, refusals allowed only for specific apps with shown risk, emergency cut-offs justified afterwards; notes Facebook used Cambridge Analytica to close its API while keeping its own collection"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Security handled by the harm test, but investment incentives are not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0908",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges outcome-framed obligations need monitoring and revision; names no body or process to do it"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0910",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: US refusal-to-deal doctrine limits court-ordered interoperability"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Protecting privacy, though, doesn't justify a complete refusal to interoperate.",
+   "where": "Section 05"
+  },
+  {
+   "id": "Q2",
+   "text": "the platform should be required to justify their actions after the fact",
+   "where": "Section 05"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Interoperability as an antitrust remedy was set out by Kades and Scott Morton, Brown and Doctorow; the piece adds a remedy menu and a Carterfone-style harm-justified refusal test for privacy, a useful application rather than a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, working precedents: Carterfone, the Microsoft settlement, the DMA and email/HTTP standards; it does not note the Microsoft remedy's weak record.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Specifies remedy types (outcome duties, standards, legal prohibitions on CFAA and IP claims, delegability) and a privacy rule, but no monitoring body, trustee or enforcement path.",
+   "refs": [
+    "K3",
+    "O3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves the privacy objection well, but leaves administrability, investment and the US refusal-to-deal barrier open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner journal article: plain, structured by numbered sections, advocacy tone with concrete examples; human-typical."
+ }
+}

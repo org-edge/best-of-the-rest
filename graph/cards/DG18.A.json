@@ -1,0 +1,53 @@
+{
+  "source_id": "DG18", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-04-10", "first_public_basis": "FAS publication date",
+  "claims": [
+    {"id": "C1", "text": "In Direct File, digital service technologists worked in the policy phase, building early prototypes and user journeys before the program was decided", "kind": "precedent",
+     "use": "Main counterexample showing policy improves when technologists are involved from the start",
+     "verdict": "fits", "note": "Berkeley case study (same author) records USDS producing the first demo and user journey while policy was stalled; team size of about 75 not independently confirmed",
+     "sources": [{"url": "https://www.ischool.berkeley.edu/sites/default/files/vinton_report1.pdf", "title": "Vinton, Direct File case study (UC Berkeley Executive Fellowship)", "date": "2026-02", "stance": "supports", "read": true},
+                 {"url": "https://accountingtoday.com/news/building-a-free-tax-prep-program-at-the-irs-the-story-of-direct-file", "title": "Inside Direct File: How the IRS built its free tax prep program", "date": "2024-07-10", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The Paperwork Reduction Act is often used to block user research in federal digital services", "kind": "empirical",
+     "use": "Evidence for the 'compliance as quality control' sacred cow",
+     "verdict": "fits", "note": "CRS reports GAO (2024) found the PRA seen as a barrier to CX work and OIRA acknowledged confusion over PRA blocked usability testing, prompting its Nov 2024 memo",
+     "sources": [{"url": "https://www.everycrsreport.com/reports/IF12878.html", "title": "CRS, Customer Experience Research, Usability Testing, and the Paperwork Reduction Act", "date": "2025-01-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The federal Authority to Operate process often becomes paperwork that is confused with security and delays delivery", "kind": "empirical",
+     "use": "Second leg of the compliance sacred cow",
+     "verdict": "fits", "note": "FAS compliance-as-code paper describes hundreds-of-pages SSPs and one-time compliance paperwork that does not make systems more secure; 18F reported 6-month ATOs",
+     "sources": [{"url": "https://fas.org/publication/compliance-as-code-and-improving-the-ato-process/", "title": "Compliance as Code and Improving the ATO Process (FAS)", "date": "2021-01-19", "stance": "supports", "read": true},
+                 {"url": "https://18f.gsa.gov/2018/07/19/taking-the-ato-process-from-6-months-to-30-days", "title": "Taking the ATO process from 6 months to 30 days (18F)", "date": "2018-07-19", "stance": "context", "read": false}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better", "url": "", "date": "2023-06", "relation": "Already argues policy is written without implementation in mind, that PRA and ATO compliance stand in for quality, and that agencies need in-house digital competence rather than rescue teams", "found_by": "vocabulary"},
+    {"id": "P2", "title": "FAS, Compliance as Code and Improving the ATO Process", "url": "https://fas.org/publication/compliance-as-code-and-improving-the-ato-process/", "date": "2021-01-19", "relation": "Earlier and more concrete critique of ATO as paperwork with a proposed fix", "found_by": "terms"},
+    {"id": "P3", "title": "CRS, Customer Experience Research, Usability Testing, and the PRA", "url": "https://www.everycrsreport.com/reports/IF12878.html", "date": "2025-01-23", "relation": "Documents the PRA barrier and OMB's fix before DG18", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0495", "relation": "extends"},
+    {"id": "K2", "ref": "K-0371", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "IRS Direct File (2022-2025)", "kind": "case", "apt": true, "note": "Policy-phase prototyping and a large, mostly government product team"},
+    {"id": "A2", "ref": "PR-0602", "kind": "institution", "apt": true, "note": "Small rescue-style teams the piece questions"},
+    {"id": "A3", "name": "OMB November 2024 PRA usability-testing guidance", "kind": "institution", "apt": true, "note": "Shows compliance barriers can be clarified without new law"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Compliance and security rules like the PRA and ATO protect the public, so loosening them invites burden and breaches", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; only 'transparent, non-blocking oversight' offered, with no design"},
+    {"id": "O2", "text": "Small embedded teams were a deliberate choice to win trust and avoid large failed IT projects", "resolved": true, "raised_by_paper": true, "how": "Team size framed as a variable sized to the problem, with Direct File as evidence a larger government team can deliver"},
+    {"id": "O3", "ref": "OB-1143", "resolved": false, "raised_by_paper": false, "how": "Missed: building in-house leadership competence assumes government can hire and keep digital talent"},
+    {"id": "O4", "text": "Delivered services can still be cancelled by a new administration, as Direct File was, so delivery alone does not secure trust or durability", "resolved": false, "raised_by_paper": false, "how": "Missed: the trust section does not address political reversal"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a few sacred cows are long overdue to be put out to pasture", "where": "Introduction"},
+    {"id": "Q2", "text": "The team is not the product, the service is.", "where": "Sacred cow 6"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The main cows (policy without implementation, compliance as proxy, in-house competence) restate Pahlka's Recoding America and earlier FAS ATO work; the retrospective-sourced framing and team-size point add a little.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable US precedents (Direct File, USDS/18F, OMB PRA guidance), all apt, but from one national system and partly the author's own case.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Directional asks (technologists in all policy, centralised tool approval, problem-sized teams) with no mechanism, owner or test.", "refs": ["Q1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Answers the team-size objection but leaves compliance safeguards, talent supply and political reversal open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conversational practitioner essay, listicle structure, aphoristic lines ('The team is not the product'), mild 'not X but Y' drama."}
+}

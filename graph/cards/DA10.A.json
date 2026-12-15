@@ -1,0 +1,52 @@
+{
+  "source_id": "DA10", "scorer": "A", "read_depth": "full",
+  "first_public": "2019", "first_public_basis": "Journal of Information Policy vol. 9 (2019); no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "Reading the privacy policies one encounters would take about 244 hours a year, about 40 minutes a day (McDonald and Cranor)", "kind": "statistic",
+     "use": "core evidence that consent through notice cannot scale, which motivates decoupling notice from consent",
+     "verdict": "fits", "note": "McDonald and Cranor (2008) estimate 244 hours a year, from 1,462 sites at about 10 minutes per policy; widely reported.",
+     "sources": [{"url": "https://www.abajournal.com/news/article/want_to_actually_read_online_privacy_policies_prepare_to_give_up_40_minutes", "title": "ABA Journal: reading privacy policies takes 40 minutes a day (reporting McDonald and Cranor)", "date": "2012-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Mandated GLB Act privacy notices prompted financial firms to examine and audit their own data practices (Swire)", "kind": "causal",
+     "use": "main evidence for the indirect benefit that notice disciplines firms even when consumers ignore it",
+     "verdict": "unverifiable", "note": "Swire's 2002 Minnesota Law Review article is cited; I could not open its text to confirm the self-audit finding, and no independent empirical study was found.",
+     "sources": [{"url": "https://scholarship.law.umn.edu/mlr/2083", "title": "Swire, The Surprising Virtues of the New Financial Privacy Law (2002), record page only", "date": "2002", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Consumers read the mere presence of a privacy policy as a sign that their data is protected (Hoofnagle and King)", "kind": "empirical",
+     "use": "basis of the main objection (notice as normative cover) that the paper answers",
+     "verdict": "fits", "note": "Hoofnagle and King's 2008 California survey found people treat 'privacy policy' as a quality seal.",
+     "sources": [{"url": "https://www.schneier.com/blog/archives/2008/09/privacy_policie.html", "title": "Schneier on Security: Privacy policies, perception vs reality (Hoofnagle and King)", "date": "2008-09", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Calo, Against Notice Skepticism in Privacy (and Elsewhere)", "url": "https://cyberlaw.stanford.edu/sites/default/files/publication/files/ssrn-id1790144.pdf", "date": "2011-03", "relation": "Defends mandated notice against sceptics and proposes visceral notice; Susser adds the explicit decoupling of notice from consent and a list of non-consent functions", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Fung, Graham and Weil, Full Disclosure: The Perils and Promise of Transparency", "url": "", "date": "2007", "relation": "Targeted-transparency theory: disclosure mandates work through users, intermediaries and firm behaviour, not individual consent; Susser applies this to privacy", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Ben-Shahar and Schneider, The Failure of Mandated Disclosure", "url": "", "date": "2011", "relation": "Strongest critique of mandated disclosure across fields; Susser answers it for privacy by redefining notice's purpose", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Notice decoupled from consent", "description": "Privacy disclosures kept as a regulatory instrument for awareness, self-protection, advocates, regulators and firm self-audit, separately from any consent function", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0024", "relation": "describes"},
+    {"id": "K3", "ref": "K-0412", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Nutrition labels and food-safety disclosure regulation", "kind": "analogy", "apt": true, "note": "Standardised disclosure that informs without seeking consent; apt model for notice serving awareness"},
+    {"id": "A2", "name": "Gramm-Leach-Bliley Act privacy notices", "kind": "institution", "apt": true, "note": "Mandated notices whose value is claimed to be internal compliance review"},
+    {"id": "A3", "name": "Informed consent in bioethics", "kind": "analogy", "apt": true, "note": "Used as the origin of the consent paradigm the paper moves away from"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0067", "resolved": true, "raised_by_paper": true, "how": "Accepts the critique of consent and redirects notice to ends that do not need individual comprehension"},
+    {"id": "O2", "text": "Notice gives firms normative cover and users misread it as a quality seal", "resolved": true, "raised_by_paper": true, "how": "Notice must not shift responsibility or confer legitimacy; liability should rest on actual risk"},
+    {"id": "O3", "text": "Substantive data-use rules would protect people better than any disclosure regime", "resolved": true, "raised_by_paper": true, "how": "Agrees, and positions notice as a complement, not a substitute"},
+    {"id": "O4", "text": "Without consent attached, firms have little incentive to make notices accurate or useful, and no evidence shows advocates or regulators actually use them", "resolved": false, "raised_by_paper": false, "how": "Indirect benefits are asserted from one study, with no mechanism for enforcing notice quality"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "We ought to decouple notice from consent", "where": "Introduction"},
+    {"id": "Q2", "text": "Notice is a means, a regulatory instrument", "where": "Notice without consent"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Calo and the targeted-transparency literature already defended disclosure's non-consent value; the clean decoupling and the list of distinct ends is a useful reframing, not a new institution.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable anchors in nutrition labelling and GLB notices, but few worked examples of notice actually delivering the indirect benefits.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Lists ends notice could serve and points to label-style design, but no design of who must disclose what, to whom, or how quality is enforced.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the cover and substantive-rules objections well, but leaves open whether anyone uses decoupled notices and why firms would make them good.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Measured academic philosophy prose; long sections, clear signposting, few rhetorical devices."}
+}

@@ -1,0 +1,49 @@
+{
+  "source_id": "IG06", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-08-18", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The ITU is an organisation of states: 194 member states each with one vote, while companies take part only as non-voting members, and its next Plenipotentiary is in Doha in November 2026", "kind": "empirical",
+     "use": "The structural basis for the claim that control rests with states",
+     "verdict": "fits", "note": "ITU lists 194 member states and over 1,000 sector members; PP-26 Doha 9-27 Nov 2026",
+     "sources": [{"url": "https://www.itu.int/en/mediacentre/backgrounders/Pages/what-you-need-to-know-ahead-of-pp.aspx", "title": "ITU: What you need to know ahead of PP-26", "date": "2025-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The 2012 Dubai treaty conference (WCIT-12) split the world roughly in two over internet governance", "kind": "empirical",
+     "use": "Key precedent for the state-versus-multistakeholder contest",
+     "verdict": "fits", "note": "89 of 144 eligible delegations signed; 55 including the US, EU states and Japan did not",
+     "sources": [{"url": "https://www.ip-watch.org/2012/12/13/wcit-split-after-split-vote-on-internet-governance-resolution/", "title": "IP-Watch: WCIT split after split vote on internet governance resolution", "date": "2012-12-13", "stance": "supports", "read": true},
+                 {"url": "https://www.itu.int/osg/wcit-12/highlights/dec13-14.html", "title": "ITU WCIT-12 highlights: 89 countries signed", "date": "2012-12-14", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Russia and China have long argued that internet governance belongs to states in an intergovernmental body", "kind": "empirical",
+     "use": "Identifies who is contesting the multistakeholder model",
+     "verdict": "fits", "note": "2011 UN letter by China, Russia and others: policy authority is states' sovereign right; multilateral internet management",
+     "sources": [{"url": "https://digitallibrary.un.org/record/710973/files/A_66_359-EN.pdf", "title": "UN A/66/359: International code of conduct for information security", "date": "2011-09-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mueller, Networks and States: The Global Politics of Internet Governance", "url": "", "date": "2010", "relation": "Full account of state versus non-state contest over internet governance", "found_by": "vocabulary"},
+    {"id": "P2", "title": "DeNardis, The Global War for Internet Governance", "url": "", "date": "2014", "relation": "Covers ITU, WCIT, spectrum and multistakeholder contest", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hill, The Growth of Internet Governance and WCIT analyses", "url": "", "date": "2014", "relation": "Analyses the 2012 Dubai split and ITU's role", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Multilateral versus multistakeholder internet governance contest", "description": "The struggle between states seeking intergovernmental (ITU) authority over internet and communications governance and the open, multistakeholder model (ICANN, IETF)", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "Multistakeholder counter-model"},
+    {"id": "A2", "name": "WCIT-12 Dubai treaty conference split", "kind": "case", "apt": true, "note": ""},
+    {"id": "A3", "name": "ITU spectrum and orbital slot allocation", "kind": "institution", "apt": true, "note": "Where state control is 'quiet and durable'"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The state-led camp has been losing at the ITU (e.g. the 2022 election of a US Secretary-General over a Russian candidate), so the contest may be less open than presented", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "text": "Real control of communications lies with cable owners, satellite operators and platforms, not with the ITU's votes", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The ITU is an organization of states.", "where": "body"},
+    {"id": "Q2", "text": "Control here is quiet and durable.", "where": "spectrum section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the well-documented ITU versus multistakeholder contest covered at length in earlier books.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Uses apt real institutions and events (ITU, ICANN, WCIT-12, spectrum allocation).", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "Descriptive essay; no proposal or mechanism.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "Engages no counter-arguments; ignores recent multistakeholder wins at the ITU and non-state control of infrastructure that the title invites.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Short essayistic post, punchy one-line sentences ('That structure is the whole game.'), part of a series."}
+}

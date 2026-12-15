@@ -1,0 +1,206 @@
+{
+ "source_id": "DA74",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-03-10",
+ "first_public_basis": "LessWrong post date (transcript of a recent talk, talk date not given)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Pre-industrial social privacy was low (shared, multi-use rooms, close communities) and growing prosperity and technology mostly increased it",
+   "kind": "empirical",
+   "use": "historical half of the case against privacy pessimism",
+   "verdict": "fits",
+   "note": "Vincent's history shows multi-use rooms and growing spending on private space; it rejects 'no privacy at all', which the talk does not claim",
+   "sources": [
+    {
+     "url": "https://hkrbooks.com/2016/04/01/privacy-a-short-history/",
+     "title": "Review of Vincent, Privacy: A Short History",
+     "date": "2016-04-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Machine learning can infer sensitive traits such as personality, sexuality and politics from Facebook likes",
+   "kind": "empirical",
+   "use": "evidence AI enables new institutional inferences",
+   "verdict": "fits",
+   "note": "Kosinski et al. 2013 report AUC 0.88 for male sexual orientation, 0.85 for party",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3625324",
+     "title": "Kosinski, Stillwell, Graepel, Private traits and attributes are predictable",
+     "date": "2013-03-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Secure multiparty computation has already been used to analyse linked government records without exposing them, e.g. an Estonian study of working students and graduation",
+   "kind": "precedent",
+   "use": "shows privacy-preserving computation can cut institutional data access",
+   "verdict": "fits",
+   "note": "Sharemind linked about 10m tax and 0.5m education records under encryption (PoPETs 2016)",
+   "sources": [
+    {
+     "url": "https://petsymposium.org/popets/2016/popets-2016-0019.php",
+     "title": "Bogdanov et al., Students and Taxes: a Privacy-Preserving Study",
+     "date": "2016",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Royal Society, Protecting privacy in practice: privacy enhancing technologies",
+   "url": "https://royalsociety.org/-/media/policy/projects/privacy-enhancing-technologies/protecting-privacy-in-practice.pdf",
+   "date": "2019-03",
+   "relation": "Already set out MPC, homomorphic encryption and DP as ways to use data without seeing it; the talk adds the historical reframing and the 'no ceiling' claim",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Vincent, Privacy: A Short History",
+   "url": "https://hkrbooks.com/2016/04/01/privacy-a-short-history/",
+   "date": "2016",
+   "relation": "Historical account of rising private space; the talk turns it into an optimism argument",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Trask, Bluemke, Garfinkel et al., Beyond Privacy Trade-offs with Structured Transparency",
+   "url": "",
+   "date": "2020-12",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Privacy optimism (social vs institutional privacy)",
+   "description": "Technology has historically raised social privacy while lowering institutional privacy; privacy-preserving computation could in principle remove most institutional need to see personal data",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0397",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "East German Stasi informant surveillance",
+   "kind": "case",
+   "apt": true,
+   "note": "Illustrates labour cost of pre-AI surveillance"
+  },
+  {
+   "id": "A2",
+   "name": "Estonian Sharemind students-and-taxes MPC study (2015)",
+   "kind": "case",
+   "apt": true,
+   "note": "Working example of computing on hidden data"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0775",
+   "kind": "institution",
+   "apt": true,
+   "note": "Differential privacy in deployment"
+  },
+  {
+   "id": "A4",
+   "name": "Axon body-camera face blurring and TSA scanner abstraction",
+   "kind": "case",
+   "apt": true,
+   "note": "Stripping sensitive data before humans see it"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Privacy-preserving computation is impractical for most uses and institutions have little incentive to adopt it",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded; optimism made conditional"
+  },
+  {
+   "id": "O2",
+   "text": "Abuse of power, not practical necessity, drives state surveillance, and PETs do not restrain a state that wants the data",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; talk focuses on necessity and defers to governance"
+  },
+  {
+   "id": "O3",
+   "text": "Introspective and revealed-preference tests of net privacy gain are unreliable because privacy choices are interdependent",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Raised by a commenter, not answered"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "There is essentially no principled ceiling on institutional privacy.",
+   "where": "AI and the future"
+  },
+  {
+   "id": "Q2",
+   "text": "Poverty is bad for privacy.",
+   "where": "History"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "PET potential was already mapped (Royal Society 2019) and privacy history by Vincent; the social/institutional split and the 'no principled ceiling' synthesis are a new framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents: the Stasi, a deployed MPC study, DP deployments and data-stripping tools.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Identifies technical routes but no path for getting institutions to adopt them; governance is named, not designed.",
+   "refs": [
+    "Q1",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Candidly names the main objections but resolves none; optimism stays conditional.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Talk transcript: plain, hedged, conversational, with definitions up front and endnotes; few rhetorical devices."
+ }
+}

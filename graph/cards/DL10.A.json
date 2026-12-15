@@ -1,0 +1,51 @@
+{
+  "source_id": "DL10", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-03", "first_public_basis": "arXiv 2303.00621 v1 (read the 2025 revision)",
+  "claims": [
+    {"id": "C1", "text": "The Method of Equal Shares satisfies EJR up to one project and runs in polynomial time", "kind": "empirical",
+     "use": "central positive result that makes MES the survey's leading proportional rule",
+     "verdict": "fits", "note": "Peters, Pierczynski and Skowron prove EJR up to one for additive valuations and polynomial-time computation.",
+     "sources": [{"url": "https://arxiv.org/abs/2008.13276v2", "title": "Peters, Pierczynski, Skowron: Proportional Participatory Budgeting with Additive Utilities", "date": "2020-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A PJR allocation always exists but computing one is NP-hard, and checking PJR is coNP-complete even for unit costs", "kind": "empirical",
+     "use": "frames the trade-off between strong proportionality and tractability that motivates relaxed axioms",
+     "verdict": "fits", "note": "Aziz and Huang prove coNP-completeness of testing PJR in the unit-cost (committee) case, which PB generalises.",
+     "sources": [{"url": "https://www.arxiv.org/abs/1612.06476v1", "title": "Aziz and Huang: Computational Complexity of Testing Proportional Justified Representation", "date": "2016-12", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In an experiment with 180 students, MES was perceived as fairer and more trustworthy than the greedy rule cities use", "kind": "empirical",
+     "use": "main empirical support that proportional rules are acceptable to citizens (added in a later revision)",
+     "verdict": "fits", "note": "ETH/UZH study: 87% rated MES fairer; mean fairness 3.61 vs 2.99. Added in a revision after v1.",
+     "sources": [{"url": "https://arxiv.org/html/2310.03501v2", "title": "Designing Digital Voting Systems for Citizens: Achieving Fairness and Legitimacy in Participatory Budgeting", "date": "2023-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Aziz and Shah, Participatory Budgeting: Models and Approaches", "url": "", "date": "2021", "relation": "Earlier PB survey covering work to 2019; this survey updates and unifies it with a single formal model", "found_by": "snowball"},
+    {"id": "P2", "title": "Lackner and Skowron, Multi-Winner Voting with Approval Preferences", "url": "", "date": "2020-07", "relation": "Survey of approval-based committee voting and proportionality axioms that PB generalises to costs", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Goel, Krishnaswamy, Sakshuwong, Aitamurto, Knapsack Voting for Participatory Budgeting", "url": "", "date": "2019", "relation": "Early ballot-design and aggregation work for PB; the survey adds a ballot taxonomy and distortion comparison", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Proportional aggregation rules for indivisible participatory budgeting", "description": "Voting rules (Method of Equal Shares, sequential Phragmen) and axioms (EJR, PJR, core) that guarantee cohesive voter groups a fair share of a fixed budget when projects are all-or-nothing", "relation": "describes"},
+    {"id": "K2", "name": "Method of Equal Shares", "description": "PB rule giving each voter an equal virtual share of the budget and funding projects whose supporters can jointly afford them, with costs split as evenly as possible", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "apt": true, "note": "Origin of PB; context for the model"},
+    {"id": "A2", "name": "Warsaw municipal participatory budget data on Pabulib", "kind": "case", "apt": true, "note": "Real PB instances used to ground ballot formats and empirical comparisons"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Voters can manipulate PB outcomes strategically; strategy-proofness is incompatible with proportionality", "resolved": false, "raised_by_paper": true, "how": "Surveyed as an open difficulty; no resolution"},
+    {"id": "O2", "text": "Approval ballots are ambiguous and not expressive enough to capture voter preferences", "resolved": false, "raised_by_paper": true, "how": "Listed as open; ordinal incomplete ballots favoured by voters lack theory"},
+    {"id": "O3", "text": "Proportional rules such as MES are too complex for citizens to understand or trust", "resolved": true, "raised_by_paper": true, "how": "Cites experimental evidence that citizens rate MES as fairer and more trustworthy, and flags explainable PB as further work"},
+    {"id": "O4", "text": "MES is not exhaustive and can leave budget unspent", "resolved": true, "raised_by_paper": true, "how": "Discusses completion methods that fill the remaining budget"},
+    {"id": "O5", "text": "The voting-stage focus ignores proposal, deliberation and implementation stages, where most PB outcomes are shaped", "resolved": false, "raised_by_paper": true, "how": "Named in the conclusion as a direction beyond the voting stage"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "projects can either be fully funded or not at all.", "where": "Introduction"},
+    {"id": "Q2", "text": "It seems to us that these ballots are unfortunately not expressive enough", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A survey: unifies and updates Aziz and Shah and the committee-voting literature with one formal model and a ballot taxonomy; no new institution.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Grounded in real PB data (Pabulib, Warsaw) and Porto Alegre, but little on cities actually running proportional rules.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 4, "reason": "Rules are fully specified algorithms with complexity results, open data and the pabutools library, so they can be tested directly; the survey proposes no single design.", "refs": ["K2", "C1"]},
+    "resilience": {"score": 3, "reason": "Frankly surveys impossibility and strategic-voting results and the complexity objection, but ballot expressiveness, manipulation and the voting-only focus remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Dense formal survey: definitions, theorems, tables and worked examples; neutral and careful about open questions."}
+}

@@ -1,0 +1,51 @@
+{
+ "source_id": "PL53", "scorer": "A", "read_depth": "full",
+ "first_public": "2019-04-22", "first_public_basis": "LessWrong post date (cross-posted from Don't Worry About the Vase)",
+ "claims": [
+  {"id": "C1", "text": "Social media is directly harming its users' lives, with damage to politics mainly a side effect", "kind": "causal",
+   "use": "the premise that justifies forcing a change in the platform equilibrium",
+   "verdict": "overstated",
+   "note": "The best evidence at the time (a randomised Facebook deactivation, Jan 2019) found real but modest well-being gains and lower later use, not lives 'ruined'.",
+   "sources": [
+    {"url": "https://www.nber.org/papers/w25514", "title": "Allcott, Braghieri, Eichmeyer and Gentzkow: The Welfare Effects of Social Media (NBER w25514)", "date": "2019-01", "stance": "context", "read": true}
+   ]},
+  {"id": "C2", "ref": "CL-0969", "use": "network effects keep users on platforms they know are bad for them, so individual exit is not enough"},
+  {"id": "C3", "ref": "CL-0295", "use": "why heavy regulation such as European privacy rules may entrench incumbents, motivating a light-touch interoperability mandate"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Zingales and Rolnik: A Way to Own Your Social-Media Data (New York Times)", "url": "https://www.nytimes.com/2017/06/30/opinion/social-data-google-facebook-europe.html", "date": "2017-06-30", "relation": "Proposed mandated ownership and portability of the social graph so rivals can interoperate; PL53 goes further to full third-party client access", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Time Well Spent / Center for Humane Technology critique of persuasive design", "url": "https://www.humanetech.com/", "date": "2016", "relation": "Earlier critique of engagement-maximising features such as streaks", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Mike Masnick: Protocols, Not Platforms (Knight First Amendment Institute)", "url": "https://knightcolumbia.org/content/protocols-not-platforms-a-technological-approach-to-free-speech", "date": "2019-08-21", "relation": "echoes"},
+  {"id": "P4", "title": "Bursztyn et al.: When product markets become collective traps (social media)", "url": "https://www.nber.org/papers/w31771", "date": "2023-10", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0566", "relation": "proposes"},
+  {"id": "K2", "name": "Social media as a collective-action trap", "description": "Users stay on platforms that make most of them worse off because each would lose by leaving alone, so the equilibrium must be shifted by coordinated exit or rules rather than individual choice", "relation": "proposes"},
+  {"id": "K3", "ref": "K-0445", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Television decency and public-service rules as past regulation of a harmful medium", "kind": "analogy", "apt": true, "note": "Posed as questions rather than used as evidence"},
+  {"id": "A2", "ref": "PR-0235", "apt": true, "note": "European privacy rules as regulation that entrenches incumbents"},
+  {"id": "A3", "name": "Email, RSS and blogs as open-protocol communication", "kind": "analogy", "apt": true, "note": "Shows multiple clients on open protocols is workable"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Regulating platforms tends to entrench incumbents and favour those with money and political access", "resolved": false, "raised_by_paper": true, "how": "Prefers a light-touch interoperability mandate but admits he is 'not there yet'"},
+  {"id": "O2", "text": "Banning or heavily regulating platforms sets a precedent that grows government power over speech", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a risk of a ban; unresolved"},
+  {"id": "O3", "text": "Banned incumbents would be replaced by clones that become the new coordination points", "resolved": false, "raised_by_paper": true, "how": "Notes the need for rules against clones without specifying them"},
+  {"id": "O4", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": "Full third-party read-write access to everything a user sees raises privacy and abuse risks (cf. Cambridge Analytica); not discussed"},
+  {"id": "O5", "text": "Many users get real value from platforms (keeping in touch, events, low-stakes discussion), so harm is not general", "resolved": false, "raised_by_paper": false, "how": "Raised in comments; post asserts harm without weighing benefits"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "not there yet", "where": "conclusion on banning"},
+  {"id": "Q2", "text": "ruining our lives. Directly.", "where": "opening"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Framing social media as a coordination trap plus a mandated open read-write protocol for any client predates Masnick's 'protocols, not platforms' and goes beyond Zingales and Rolnik's data ownership, though both ideas were in the air.", "refs": ["P1", "P2", "K1", "K2"]},
+  "anchoring": {"score": 3, "reason": "Reasonable analogies (television rules, email and RSS) and the GDPR incumbency case, used loosely rather than as working models of the mandate.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "An interoperability mandate and a streaks ban are named, but no enforcement, scope, standards body or path to test.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 2, "reason": "Honestly lists capture, precedent and clone objections but resolves none, and misses third-party privacy risk and user benefits.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Blog response with strong assertions, fragments and rhetorical questions ('Directly.'); candid about uncertainty at the end."}
+}

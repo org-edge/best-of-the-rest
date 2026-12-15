@@ -1,0 +1,60 @@
+{
+  "source_id": "DA50", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-07-16", "first_public_basis": "Reason.com post date",
+  "claims": [
+    {"id": "C1", "text": "About 59,000 personal data breaches were disclosed in the EU in GDPR's first eight months, yet member states acted on only 91 (DLA Piper)", "kind": "statistic",
+     "use": "Shows enforcement had barely begun, framing the BA and Marriott fines as a turning point",
+     "verdict": "fits", "note": "DLA Piper counted 59,430 notifications and 91 fines to Jan 2019; the piece misreads the Commission's 41,502 (a partial-coverage figure) as attrition, but the main contrast holds",
+     "sources": [
+       {"url": "https://www.csoonline.com/article/3336043/report-over-59-000-gdpr-data-breach-notifications-but-only-91-fines.html", "title": "Report: Over 59,000 GDPR data breach notifications, but only 91 fines (CSO)", "date": "2019-02-06", "stance": "supports", "read": true}
+     ]},
+    {"id": "C2", "text": "The UK ICO is fining British Airways about GBP 183 million and Marriott about GBP 99 million for data breaches", "kind": "empirical",
+     "use": "Central evidence that GDPR fines are becoming steep",
+     "verdict": "superseded", "note": "These were July 2019 notices of intent, accurately reported then; final penalties in Oct 2020 were GBP 20m and GBP 18.4m after mitigation and COVID reductions",
+     "sources": [
+       {"url": "https://morganlewis.com/blogs/sourcingatmorganlewis/2020/11/ico-gdpr-fines-reduced-to-20m-and-18-4m-to-reflect-british-airways-and-marriott-mitigating-factors", "title": "ICO GDPR fines reduced to GBP 20m and 18.4m (Morgan Lewis)", "date": "2020-11", "stance": "context", "read": true}
+     ]},
+    {"id": "C3", "text": "GDPR enforcement before mid-2019 mostly hit small targets, such as a EUR 4,800 Austrian camera fine and a EUR 500 Bulgarian fine, rather than big tech", "kind": "empirical",
+     "use": "Supports the 'Google Data Protection Regulation' thesis that GDPR burdens small firms while missing large ones",
+     "verdict": "overstated", "note": "The largest fine by then was CNIL's EUR 50m against Google (Jan 2019); the piece alludes to an 'anti-Google effort' without its size, so small cases are presented as typical",
+     "sources": [
+       {"url": "https://www.csoonline.com/article/3336043/report-over-59-000-gdpr-data-breach-notifications-but-only-91-fines.html", "title": "Report: Over 59,000 GDPR data breach notifications, but only 91 fines (CSO)", "date": "2019-02-06", "stance": "contradicts", "read": true}
+     ]},
+    {"id": "C4", "text": "Because GDPR fines flow to national treasuries, data protection authorities have a strong incentive to issue steep fines wherever they can", "kind": "causal",
+     "use": "The mechanism behind the predicted 'new normal' of steep fines",
+     "verdict": "overstated", "note": "Fines went to central funds (UK Consolidated Fund) rather than the regulators, except Spain; the regulator's own incentive is indirect and the piece offers no evidence of revenue-driven enforcement",
+     "sources": [
+       {"url": "https://www.itpro.com/general-data-protection-regulation-gdpr/34665/gdpr-where-does-the-fine-money-go", "title": "GDPR fines: Where does the money go? (ITPro)", "date": "2019-10-23", "stance": "contradicts", "read": true}
+     ]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Reason (2018), GDPR as the 'Google Data Protection Regulation'", "url": "", "date": "2018-05", "relation": "Same thesis that GDPR compliance favours large firms; DA50 adds early enforcement data and the fine-revenue incentive", "found_by": "snowball"},
+    {"id": "P2", "title": "Stigler, The Theory of Economic Regulation (Bell Journal)", "url": "", "date": "1971", "relation": "Regulation shaped to favour incumbents; DA50 applies the incumbent-advantage idea to GDPR without engaging the theory", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Becker, Crime and Punishment: An Economic Approach", "url": "", "date": "1968", "relation": "Fines as deterrence set by expected harm and detection; DA50's 'revenue incentive' framing ignores the deterrence rationale", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Revenue-driven regulatory enforcement", "description": "Claim that regulators facing fine revenue that flows to the state will favour steep penalties over remedies, distorting enforcement (cf. policing for profit)", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0488", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0312", "kind": "institution", "apt": true, "note": "GDPR enforcement structure behind the national fines discussed"},
+    {"id": "A2", "name": "ICO notices of intent against British Airways and Marriott (July 2019)", "kind": "case", "apt": true, "note": "Real cases, though later cut by about 90%"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Proposed fines can be cut on appeal or representation, so headline amounts overstate the penalties firms will pay", "resolved": false, "raised_by_paper": true, "how": "Says final penalties will exceed zero; does not weigh how far they may fall (they fell about 90%)"},
+    {"id": "O2", "text": "Fine revenue goes to central government, not to regulators, so regulators gain little directly from steep fines", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the incentive claim rests on it (C4)"},
+    {"id": "O3", "text": "Large fines for security failures exposing hundreds of millions of records may be proportionate deterrence rather than a revenue grab", "resolved": false, "raised_by_paper": false, "how": "Not engaged; treats exposure without proven misuse as weak grounds"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The floodgates have been opened and copycats will follow.", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates Reason's 2018 'Google Data Protection Regulation' thesis and standard incumbent-advantage arguments, adding only a loosely argued revenue-incentive claim.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 2, "reason": "The BA and Marriott notices are real but cut sharply later; no comparative precedents for revenue-driven enforcement are offered.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "Describes and predicts; proposes no reform or alternative enforcement design.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "Appeal risk is waved off and the central incentive objection (fines go to treasuries, not regulators) and deterrence rationale are not engaged.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Magazine opinion news piece; conversational, sardonic asides ('free money'), quoted nicknames, link-heavy, ends with a punchy prediction."}
+}

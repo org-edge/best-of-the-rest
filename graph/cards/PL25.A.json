@@ -1,0 +1,204 @@
+{
+ "source_id": "PL25",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-10-01",
+ "first_public_basis": "Bennett Institute publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Users moved from SMS to WhatsApp and similar apps without interconnection, so multihoming can overcome network effects",
+   "kind": "empirical",
+   "use": "Main evidence for preferring non-degradation and multihoming over mandated interconnection",
+   "verdict": "fits",
+   "note": "UK SMS volumes fell for the first time in 2013 as instant messages overtook them, attributed to apps like WhatsApp",
+   "sources": [
+    {
+     "url": "https://www.itpro.com/apps/21383/uk-sms-text-message-use-fell-for-first-time-in-2013",
+     "title": "ITPro, UK SMS text message use fell for first time in 2013 (Deloitte)",
+     "date": "2014-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0822",
+   "use": "Shows anonymisation is a weak tool for sharing must-have data with rivals"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Unlocking digital competition (Furman Review)",
+   "url": "",
+   "date": "2019-03-13",
+   "relation": "Already proposed a digital markets unit, data mobility and open standards; Unger adds the telecoms history and a lighter-touch, guidance-based stance",
+   "source_ref": "PL16",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Competition policy for the digital era (Cremer, de Montjoye, Schweitzer)",
+   "url": "",
+   "date": "2019-04",
+   "relation": "Covers interoperability, data access and portability duties; Unger frames the same remedies through telecom precedents",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Competition in Telecommunications (Laffont and Tirole)",
+   "url": "",
+   "date": "2000",
+   "relation": "Standard economics of interconnection and access regulation that the paper draws lessons from",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "DMA: Horizontal and Vertical Interoperability Obligations",
+   "url": "",
+   "date": "2022-11",
+   "relation": "echoes",
+   "source_ref": "PL20",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Selective transfer of telecoms regulation lessons to platforms",
+   "description": "Borrow telecom tools selectively (number-portability-style data standards, interface unbundling, non-discrimination) but use ex ante guidance from competition authorities rather than detailed telecom-style ex ante rules, because platform markets change too fast",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0445",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0517",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0761",
+   "apt": true,
+   "note": "Interface unbundling opening the network edge to third-party equipment"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0745",
+   "apt": true,
+   "note": "Model for standardising data that materially affects switching"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0968",
+   "apt": true,
+   "note": "Openreach structural separation as the far end of the gatekeeper toolkit"
+  },
+  {
+   "id": "A4",
+   "name": "UltraViolet digital film locker (2011-2019)",
+   "kind": "case",
+   "apt": true,
+   "note": "Industry portability scheme for DRM content that closed, showing limits of download-style portability"
+  },
+  {
+   "id": "A5",
+   "name": "EU open internet (net neutrality) regulation 2015/2120",
+   "kind": "institution",
+   "apt": true,
+   "note": "Non-discrimination precedent for gatekeepers"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0040",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Narrows the remedy to bans on degrading rivals and shared basic capabilities instead of full interconnection"
+  },
+  {
+   "id": "O2",
+   "text": "Privacy law limits sharing of must-have data with rivals, and consent or anonymisation cannot make it safe",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes a regulatory sandbox but leaves the tension open"
+  },
+  {
+   "id": "O3",
+   "text": "Ex post competition enforcement arrives too late in fast-moving digital markets",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes ex ante guidance from competition authorities"
+  },
+  {
+   "id": "O4",
+   "text": "Detailed telecom-style ex ante rules are too rigid for fast-changing platforms",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Rejects copying them and prefers guidance and targeted tools"
+  },
+  {
+   "id": "O5",
+   "text": "The messaging market that multihoming opened then re-tipped to a dominant app, so multihoming does not prevent re-concentration",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; WhatsApp is treated only as a success of switching"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies telecoms access-regulation economics to platforms in the same year as the Furman and EU expert reports; the selective-transfer framing is a useful synthesis rather than a new remedy.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Rich, apt telecom precedents (Carterfone, number portability, Openreach, net neutrality) plus a failed portability scheme.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Specific tools are named (non-degradation, standardised switching data, ex ante guidance, data sandbox) but who decides and how guidance binds are left open.",
+   "refs": [
+    "K1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles rigidity, delay and interconnection-cost objections; privacy tension and re-tipping after switching remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-report prose, historical narrative, British spelling, cautious hedges; no drama."
+ }
+}

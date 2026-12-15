@@ -1,0 +1,65 @@
+{
+  "source_id": "DG37", "scorer": "A", "read_depth": "full",
+  "first_public": "2024", "first_public_basis": "Substack post; fetched page shows no date, text cites the FNS automation memo of 2024-01-10 and the pending early-2024 interview petition",
+  "claims": [
+    {"id": "C1", "text": "SNAP applicants in Texas (and Florida) wait 8 to 12 weeks or longer, far beyond the 30-day federal standard", "kind": "empirical",
+     "use": "establishes the scale of the capacity failure the post sets out to address", "verdict": "fits",
+     "note": "Texas whistleblowers reported averages of 75-100+ days and up to six months in late 2023; USDA warned 32 states in Feb 2024. Florida figures not checked.",
+     "sources": [{"url": "https://www.aol.com/impossible-situation-thousands-texans-wait-120524018.html", "title": "'An impossible situation': Thousands of Texans wait months for new food stamp benefits", "date": "2023-12", "stance": "supports", "read": true},
+                 {"url": "https://www.route-fifty.com/management/2024/02/millions-wait-food-stamp-approvals-feds-tell-states-speed-it/394397/?oref=rf-author-river", "title": "As millions wait on food stamp approvals, feds tell states to speed it up", "date": "2024-02-23", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "State SNAP eligibility offices are badly understaffed, with high turnover and low caseworker pay driving the delays", "kind": "causal",
+     "use": "the diagnosis that makes pay and productivity tools the preferred remedy", "verdict": "fits",
+     "note": "Reporting documents staff shortfalls (Alaska 142 vs ~200 needed), redeployment in Texas, and advocate reports of low pay and turnover; individual Reddit figures (37% staffing) are anecdotes.",
+     "sources": [{"url": "https://www.route-fifty.com/management/2024/02/millions-wait-food-stamp-approvals-feds-tell-states-speed-it/394397/?oref=rf-author-river", "title": "As millions wait on food stamp approvals, feds tell states to speed it up", "date": "2024-02-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The SNAP certification interview is a regulatory, not statutory, requirement and so can be waived by USDA", "kind": "empirical",
+     "use": "makes interview waivers a live option for cutting caseworker load", "verdict": "fits",
+     "note": "Statute does not mandate interviews; requirement sits in 7 CFR 273.2(e); FNS granted Maryland an interview waiver in Oct 2023.",
+     "sources": [{"url": "https://fortune.com/2024/01/16/food-stamps-snap-interview-obstacle/", "title": "Food stamps SNAP interview obstacle (AP)", "date": "2024-01-16", "stance": "supports", "read": true},
+                 {"url": "https://www.fna.usda.gov/snap/state/interview-toolkit/introduction/regulatory", "title": "SNAP interview toolkit: regulatory requirements", "date": "2025", "stance": "context", "read": true},
+                 {"url": "https://dhs.maryland.gov/documents/FIA/Action Transmittals-AT - Information Memo-IM/AT-IM2024/24-25 AT INTERVIEW WAIVER.pdf", "title": "Maryland AT 24-25 interview waiver", "date": "2023-12-06", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "FNS's January 2024 advanced-automation guidance makes most state SNAP automation subject to major-change notification or prior FNS approval", "kind": "empirical",
+     "use": "basis for the critique that federal oversight slows the automation states need", "verdict": "fits",
+     "note": "Memo of 2024-01-10 classes bots doing staff/system functions as major changes and requires prior FNS approval for AI and other unlisted tools.",
+     "sources": [{"url": "https://digitalgovernmenthub.org/wp-content/uploads/2024/01/Use-of-Advanced-Automation-in-SNAP.pdf", "title": "FNS: Use of Advanced Automation in SNAP", "date": "2024-01-10", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Federal merit-system standards (5 CFR 900.603) include providing equitable and adequate compensation", "kind": "empirical",
+     "use": "suggested lever to push states to raise caseworker pay", "verdict": "fits",
+     "note": "900.603(b) lists equitable and adequate compensation; whether it can compel pay rises is the author's open question.",
+     "sources": [{"url": "https://www.law.cornell.edu/cfr/text/5/900.603", "title": "5 CFR 900.603", "date": "1971", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Herd and Moynihan, Administrative Burden: Policymaking by Other Means", "url": "https://www.russellsage.org/publications/administrative-burden", "date": "2018", "relation": "frames interviews and documentation as burdens shaping take-up; the post adds the caseworker-capacity side and concrete SNAP levers", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Lipsky, Street-Level Bureaucracy", "url": "", "date": "1980", "relation": "classic account of frontline workers rationing under overload; post applies it to SNAP without citing it", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Advocates' petition to USDA to lift the SNAP interview requirement (AP report)", "url": "https://fortune.com/2024/01/16/food-stamps-snap-interview-obstacle/", "date": "2024-01-16", "relation": "same interview-waiver proposal, argued from applicant burden rather than staff capacity", "found_by": "terms"},
+    {"id": "P4", "title": "California SNAP on-demand interview waiver (2013-2015)", "url": "", "date": "2013", "relation": "earlier state attempt to restructure the interview to save worker and client time", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0427", "relation": "describes"},
+    {"id": "K2", "name": "Automated pre-interview gap check with opt-out to merit staff", "description": "Replace the SNAP eligibility interview with an automated or AI review that finds gaps in the case file and asks the applicant for them, with a right to a merit-staff interview and certification still made by merit staff", "relation": "proposes"},
+    {"id": "K3", "name": "Merit-system compensation standard as a lever on caseworker pay", "description": "Using the federal merit-personnel standards that bind state benefit agencies (equitable and adequate compensation) to argue that federal oversight should require adequate pay for eligibility workers", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Pandemic-era SNAP interview and QC flexibilities (2020-2023)", "kind": "case", "apt": true, "note": "direct test of waiving interviews at scale; author notes funding effect is uncertain"},
+    {"id": "A2", "name": "NYC HRA ACCESS HRA online case management", "kind": "case", "apt": true, "note": "working state/local tooling for client self-service; author flags ANGIE as possibly counterproductive"},
+    {"id": "A3", "name": "The Work Number employment data for income verification", "kind": "institution", "apt": true, "note": "existing data source that can replace paystub collection"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Dropping the SNAP interview raises payment errors and pushes verification burden onto applicants", "resolved": true, "raised_by_paper": true, "how": "proposes an automated gap-check interview with opt-out to staff, keeping the interview's verification role"},
+    {"id": "O2", "text": "Technology in benefits programs has a mixed track record and may fail or make things worse", "resolved": false, "raised_by_paper": true, "how": "conceded; argues the status quo's harm is under-weighted but offers no safeguards"},
+    {"id": "O3", "text": "Merit-staffing rules limit what automation can do in SNAP eligibility", "resolved": true, "raised_by_paper": true, "how": "keeps certification with merit staff and automates non-certification tasks"},
+    {"id": "O4", "text": "Individual and mass fair-hearing appeals only reallocate scarce caseworker capacity", "resolved": false, "raised_by_paper": true, "how": "acknowledged; author notes mass appeals need a defined systemic ask"},
+    {"id": "O5", "text": "Federal funding constraints and state budgets make large pay rises infeasible", "resolved": false, "raised_by_paper": false, "how": "post does not address who pays for higher salaries"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the incoherence of the compromise", "where": "FNS guidance section"},
+    {"id": "Q2", "text": "maximize program access for eligible recipients", "where": "AI Executive Order discussion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Most options (interview waivers, automation, better pay) were already on the table in early 2024 (P3, P4); the AI pre-interview with opt-out and the merit-compensation lever are new framings.", "refs": ["P3", "P4", "K2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Uses apt working precedents (pandemic flexibilities, NYC HRA tooling, The Work Number), but none is developed into evidence that the proposed mix works.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "The Nevada hypothetical sketches a concrete flow that fits FNS rules, but pay, funding and federal approval paths are left as questions.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Handles the payment-accuracy and merit-staffing objections; leaves technology failure, appeals and funding open.", "refs": ["O1", "O2", "O3", "O5"]}
+  },
+  "style": {"description": "Practitioner's think-aloud: long, discursive, heavy on quoted Reddit posts and questions, informal asides, little rhetorical drama."}
+}

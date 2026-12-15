@@ -1,0 +1,45 @@
+{
+  "source_id": "SC85", "scorer": "A", "read_depth": "full", "first_public": "2022-06-09", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The federal workforce fell from 1.13% of the US population in 1967 to 0.64% in 2018", "kind": "statistic", "use": "Main evidence that political choice starved administrative capacity",
+     "verdict": "fits", "note": "Partnership for Public Service gives about 0.6% at end FY2018, far below earlier decades; 1967 figure consistent with civilian non-postal headcount",
+     "sources": [{"url": "https://ourpublicservice.org/know-the-facts/blog/a-different-way-of-thinking-about-the-size-of-government", "title": "Partnership for Public Service: A different way of thinking about the size of government", "date": "2019-10-23", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "IRS audit rates on returns over $1 million have fallen roughly fourfold since 2010 as the agency shrank", "kind": "statistic", "use": "Example of capacity decline from disinvestment",
+     "verdict": "fits", "note": "GAO (May 2022) reports audit rates for $5M+ returns fell 86% over 2010-2019 and overall rates fell from 0.9% to 0.25%",
+     "sources": [{"url": "https://www.journalofaccountancy.com/news/2022/may/irs-audit-rates-decreased-most-wealthy-gao-finds.html", "title": "IRS audit rates decreased most for wealthy, GAO finds", "date": "2022-05-18", "stance": "supports", "read": true},
+                 {"url": "https://www.cbpp.org/media/audit-rate-for-millionaires-has-dropped-steeply-since-2010", "title": "CBPP: Audit rate for millionaires has dropped steeply since 2010", "date": "2019-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Agencies become more judicialized (more judge-like and legal staff) as their exposure to courts and litigation rises", "kind": "empirical", "use": "Evidence for preferring judicialization over a lawyer 'procedure fetish' as a cause",
+     "verdict": "fits", "note": "Limbocker, Resh and Selin (JPART, 2021 online) find judicialization rises with court exposure, 1996-2016 personnel and litigation data",
+     "sources": [{"url": "https://academicnewsletter.sufe.edu.cn/info/418480", "title": "Anticipated Adjudication: An Analysis of the Judicialization of the US Administrative State (summary)", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1191", "use": "Free File as the case of private partners capturing a public function"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kagan, Adversarial Legalism: The American Way of Law", "url": "", "date": "2001", "relation": "Earlier account of courts and litigation shaping US administration", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Fukuyama, Political Order and Political Decay (vetocracy, judicialisation)", "url": "", "date": "2014", "relation": "Earlier argument that judicialisation and interest-group capture cause US state decay", "found_by": "vocabulary"},
+    {"id": "P3", "title": "DiIulio, Bring Back the Bureaucrats", "url": "", "date": "2014", "relation": "Federal workforce flat since 1960s while spending grew, work pushed to states and contractors (proxy government)", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Bagley, The Procedure Fetish (Michigan Law Review)", "url": "", "date": "2019", "relation": "The procedural explanation the post contests", "found_by": "snowball"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0446", "relation": "extends"}, {"id": "K2", "ref": "K-0641", "relation": "describes"}, {"id": "K3", "ref": "K-0712", "relation": "describes"}],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1170", "kind": "institution", "apt": true, "note": "Free File as private-partner capture"},
+    {"id": "A2", "ref": "PR-1160", "kind": "case", "apt": true, "note": "Pandemic UI collapse as federalism dysfunction"},
+    {"id": "A3", "ref": "PR-1721", "kind": "case", "apt": true, "note": "IRS enforcement cuts as political disinvestment"},
+    {"id": "A4", "name": "Germany as a lawyer-dominated but capable administration", "kind": "analogy", "apt": true, "note": "Counter-case to the procedure-fetish explanation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0952", "resolved": true, "raised_by_paper": true, "how": "Concedes capacity is uneven across functions (the military is strong) and treats the term as a heuristic"},
+    {"id": "O2", "text": "Lawyers' preference for procedure, not courts, drives administrative sclerosis", "resolved": true, "raised_by_paper": true, "how": "Germany counter-case and judicialization evidence"},
+    {"id": "O3", "ref": "OB-0888", "resolved": false, "raised_by_paper": false, "how": "Decline itself is assumed from headcount and anecdote; no performance measure over time is offered"},
+    {"id": "O4", "ref": "OB-0889", "resolved": false, "raised_by_paper": false, "how": "Remedies are deferred, so the politics that starve capacity are not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "laboratories of dysfunction", "where": "federalism hypothesis"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A synthesis of known explanations (adversarial legalism, vetocracy, proxy government) that adds a judicialization-over-procedure argument and federalism as a cause; framed as provisional hypotheses.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt cases (Free File, state UI systems, IRS cuts, Germany) used briefly as illustrations rather than examined.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 1, "reason": "Diagnostic only; the author explicitly defers remedies.", "refs": ["Q1", "O4"]},
+    "resilience": {"score": 2, "reason": "Handles the unevenness and procedure-fetish objections, but does not establish decline with performance measures or address political feasibility.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic blogger voice, hedged ('provisional', 'speculative'), numbered hypotheses, heavy linking to scholarship."}
+}

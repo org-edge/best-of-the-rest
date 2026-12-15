@@ -1,0 +1,49 @@
+{
+  "source_id": "DX50", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-10-30", "first_public_basis": "World Bank Blogs post date",
+  "claims": [
+    {"id": "C1", "text": "More than 800 million people lack official proof of identity, down from 850 million in 2021 and over 1 billion in 2017, and over half are unregistered children", "kind": "statistic",
+     "use": "headline finding 1: progress toward universal ID",
+     "verdict": "fits", "note": "Matches the ID4D Global Dataset 2025 (data as of 2024); the figure is a modelled estimate.",
+     "sources": [{"url": "https://id4d.worldbank.org/global-dataset", "title": "World Bank ID4D Global Dataset", "date": "2025", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "About 2.8 billion people lack a digital ID usable for online transactions, down from 3.3 billion in 2021", "kind": "statistic",
+     "use": "headline finding 2: the digital ID gap",
+     "verdict": "fits", "note": "ID4D dataset gives at least 2.8 billion, derived by combining the ID estimate with digital ID availability data, not a direct count.",
+     "sources": [{"url": "https://id4d.worldbank.org/global-dataset", "title": "World Bank ID4D Global Dataset", "date": "2025", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Women face greater barriers: significant gender gaps in foundational ID in nine developing economies and in digital ID ownership or use in several others", "kind": "statistic",
+     "use": "headline finding 3: who is left behind",
+     "verdict": "fits", "note": "ID4D reports a 5.1-point gap in low-income economies and country-level digital ID gaps (Jordan, Turkiye, Ukraine); the global adult gap has closed, which the post does not foreground.",
+     "sources": [{"url": "https://id4d.worldbank.org/global-dataset", "title": "World Bank ID4D Global Dataset", "date": "2025", "stance": "supports", "read": true},
+                 {"url": "https://www.biometricupdate.com/202609/2-8b-still-excluded-from-digital-id-as-new-gender-gaps-emerge-world-bank", "title": "Biometric Update: 2.8B still excluded from digital ID as new gender gaps emerge", "date": "2026-09-03", "stance": "context", "read": true}]},
+    {"id": "C4", "ref": "CL-0201", "use": "earlier-round baseline (850 million and 3.3 billion) the post measures progress against"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "World Bank ID4D Global Dataset 2018 (about 1 billion without ID)", "url": "", "date": "2018", "relation": "Earlier round of the same estimate; this post updates the series", "found_by": "institution"},
+    {"id": "P2", "title": "UN SDG target 16.9: legal identity for all, including birth registration, by 2030", "url": "", "date": "2015", "relation": "The policy goal the post reports against", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Universal legal and digital identity coverage", "description": "Goal of giving everyone official proof of identity and a usable digital ID, measured by survey-based coverage and use statistics", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0034", "apt": true, "note": "Cited as a high-use digital ID"},
+    {"id": "A2", "name": "Uruguay ID Uruguay digital identity", "kind": "institution", "apt": true, "note": "Example of a digital ID tied to many online services"},
+    {"id": "A3", "name": "Thailand digital ID linked to accounts for emergency cash transfers", "kind": "case", "apt": true, "note": "Example of a use case that reached informal workers"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0012", "resolved": false, "raised_by_paper": false, "how": "Not discussed; coverage is treated as an unqualified good"},
+    {"id": "O2", "ref": "OB-0013", "resolved": false, "raised_by_paper": false, "how": "Not discussed"},
+    {"id": "O3", "text": "Pilot digital ID ownership and use metrics may not be comparable across survey rounds", "resolved": false, "raised_by_paper": true, "how": "Flagged as a caveat, not resolved"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "making identification universal must go beyond simply issuing IDs", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "An update of the ID4D data series toward SDG 16.9; it reports new numbers, not a new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt country examples (Singpass, Uruguay, Thailand), used as illustrations rather than evidence.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "Recommendations are goals (expand coverage, enable use cases, sustained commitment) with no mechanism.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "Leaves exclusion and surveillance concerns about ID drives unmentioned; only a data-comparability caveat is noted.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short institutional data blog: three numbered findings, bold statistics, upbeat programme framing."}
+}

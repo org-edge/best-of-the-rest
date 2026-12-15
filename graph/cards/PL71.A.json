@@ -1,0 +1,47 @@
+{
+  "source_id": "PL71", "scorer": "A", "read_depth": "full", "first_public": "2025-11-24", "first_public_basis": "Techdirt post URL date",
+  "claims": [
+    {"id": "C1", "text": "Judge Boasberg rejected the FTC's narrow personal social networking market and found TikTok and YouTube are close substitutes competing with Meta", "kind": "empirical", "use": "Core example: the FTC case failed because it had to ignore TikTok",
+     "verdict": "fits", "note": "The opinion says the PSN market is no longer a market and treats TikTok and YouTube as close substitutes",
+     "sources": [{"url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf", "title": "FTC v. Meta Platforms, Memorandum Opinion (D.D.C.)", "date": "2025-11", "stance": "supports", "read": true},
+                 {"url": "https://hklaw.com/en/insights/publications/2025/11/as-the-world-turns-social-media-evolution-leads-to-meta-win", "title": "Holland & Knight, As the World Turns: Social Media Evolution Leads to Meta Win", "date": "2025-11-25", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The court found Meta had improved rather than degraded Facebook and Instagram over time", "kind": "empirical", "use": "Rebuts the FTC's quality-degradation theory of harm",
+     "verdict": "fits", "note": "The opinion finds the FTC did not show degradation and doubts users would prefer the apps of a decade ago",
+     "sources": [{"url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf", "title": "FTC v. Meta Platforms, Memorandum Opinion (D.D.C.)", "date": "2025-11", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Judge Mehta's Google search remedies fell far short of DOJ's requests and cited generative AI as a growing threat to search", "kind": "empirical", "use": "Second example that antitrust delivers weak remedies as markets shift",
+     "verdict": "fits", "note": "No Chrome divestiture; non-exclusive deals and limited data sharing; generative AI cited as a reason for caution",
+     "sources": [{"url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling", "title": "NPR, In a major antitrust ruling, a judge lets Google keep Chrome but levies other penalties", "date": "2025-09-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Techdirt, Stop The Antitrust Gerrymandering", "url": "https://www.techdirt.com/articles/20210727/10152047259/stop-antitrust-gerrymandering.shtml", "date": "2021-07-27", "relation": "Earlier argument that the FTC drew Meta's market to exclude rivals such as TikTok; the post applies it to the outcome", "found_by": "terms"},
+    {"id": "P2", "title": "Khan, Amazon's Antitrust Paradox", "url": "", "date": "2017", "relation": "The structuralist programme the post critiques", "found_by": "vocabulary"},
+    {"id": "P3", "title": "EFF, adversarial interoperability (competitive compatibility) writings", "url": "", "date": "2019", "relation": "Already argued that IP and CFAA reform, not only antitrust, is the lever against platform lock-in", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0418", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0645", "relation": "extends"},
+    {"id": "K3", "ref": "K-0572", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "FTC v. Meta Platforms (D.D.C. 2025) market-definition ruling", "kind": "case", "apt": true, "note": "The ruling the post analyses"},
+    {"id": "A2", "ref": "PR-0271", "apt": true, "note": "Mehta's limited remedies cited as a parallel"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Meta is exactly the kind of dominant firm antitrust should restrain (Wu)", "resolved": true, "raised_by_paper": true, "how": "The law requires proof of current monopoly power in a defined market, and the court found none"},
+    {"id": "O2", "text": "Two US losses do not show antitrust is weak in general: EU enforcement and other cases won remedies, and the Meta loss turned on market definition at trial time", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "Copyright, patent and CFAA reform do not address acquisitions or the network effects that entrench incumbents", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "antitrust is a pathetically weak tool for increasing competition in digital markets.", "where": "Opening"},
+    {"id": "Q2", "text": "it all comes down to vibes", "where": "On Tim Wu's response"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Restates the outlet's own 2021 market-gerrymandering argument and the existing case for IP and CFAA reform, applied to the new ruling.", "refs": ["P1", "P3", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Two apt, current cases (Meta, Google) support the claim, but there is no precedent for the alternative it proposes.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 2, "reason": "The alternative (reform copyright, patents and the CFAA) is a list with no design or path.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers Wu's appeal to intuition, but ignores counter-examples to 'antitrust is weak' and the gap its alternative leaves on mergers.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Combative blog voice: punchy headline, quotations from rulings, sarcasm ('vibes'), long argumentative paragraphs; human-typical."}
+}

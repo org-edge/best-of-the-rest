@@ -1,0 +1,55 @@
+{
+ "source_id": "DA03", "scorer": "A", "read_depth": "full", "first_public": "2009-08", "first_public_basis": "SSRN draft v0.99 dated 14 Aug 2009 (UCLA Law Review 2010)",
+ "claims": [
+  {"id": "C1", "text": "ZIP code, birth date and sex uniquely identify about 87% of Americans (Sweeney), later revised to about 61-63% (Golle)", "kind": "statistic", "use": "Shows ordinary non-PII fields act as identifiers, undermining PII-list law",
+   "verdict": "fits", "note": "Golle (2006) confirms 63% on 2000 census vs Sweeney's 87% on 1990 data; Ohm reports both figures",
+   "sources": [{"url": "https://crypto.stanford.edu/~pgolle/papers/census.html", "title": "Golle, Revisiting the Uniqueness of Simple Demographics in the US Population", "date": "2006", "stance": "supports", "read": true},
+               {"url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf", "title": "Sweeney, Simple Demographics Often Identify People Uniquely", "date": "2000", "stance": "supports", "read": false}]},
+  {"id": "C2", "text": "Netflix Prize ratings records could be reidentified from a few known ratings and dates, linked via IMDb (Narayanan and Shmatikov)", "kind": "empirical", "use": "Core demonstration that release-and-forget anonymization fails for rich data",
+   "verdict": "fits", "note": "arXiv abstract states a subscriber's record can be easily identified with little background knowledge, using IMDb",
+   "sources": [{"url": "https://arxiv.org/abs/cs/0610105", "title": "Narayanan & Shmatikov, Robust De-anonymization of Large Sparse Datasets", "date": "2006-10", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "AOL's 2006 release of about 20 million search queries from 650,000 users let reporters identify user 4417749 as Thelma Arnold; staff were fired", "kind": "empirical", "use": "Shows reidentification by non-experts and real-world consequences",
+   "verdict": "fits", "note": "Release on 4 Aug 2006, NYT identification, CTO resignation and two firings all corroborated",
+   "sources": [{"url": "https://en.wikipedia.org/wiki/AOL_search_log_release", "title": "AOL search log release", "date": "2006-08", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Privacy and utility trade off so that data can be useful or perfectly anonymous but never both; anonymization techniques like k-anonymity give little utility for their privacy cost", "kind": "causal", "use": "Justifies abandoning anonymization as a regulatory safe harbour and restricting flows instead",
+   "verdict": "fits", "note": "Brickell and Shmatikov find generalization gives large privacy loss or little utility over trivial sanitization; they caution it is one dataset, but impossibility results point the same way",
+   "sources": [{"url": "https://www.cs.utexas.edu/%7Eshmat/shmat_kdd08.pdf", "title": "Brickell & Shmatikov, The Cost of Privacy (KDD 2008)", "date": "2008-08", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Sweeney, k-Anonymity: A Model for Protecting Privacy", "url": "https://dataprivacylab.org/dataprivacy/projects/kanonymity/kanonymity.pdf", "date": "2002", "relation": "Technical reidentification and a technical fix; Ohm turns the failure into a legal argument against PII-list regulation", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Dwork, Differential Privacy (ICALP)", "url": "https://www.microsoft.com/en-us/research/publication/differential-privacy/", "date": "2006-07", "relation": "Proves absolute disclosure prevention is impossible with auxiliary information; Ohm draws the policy consequence", "found_by": "vocabulary"},
+  {"id": "P3", "title": "National Research Council, Expanding Access to Research Data: Reconciling Risks and Opportunities", "url": "https://www.nap.edu/11434", "date": "2005", "relation": "Statistical disclosure control field already proposed tiered, restricted access for trusted researchers; Ohm generalizes it into a risk-times-sensitivity legal test across sectors", "found_by": "institution"},
+  {"id": "P4", "title": "Narayanan & Shmatikov, Robust De-anonymization of Large Sparse Datasets", "url": "https://arxiv.org/abs/cs/0610105", "date": "2006-10", "relation": "The computer-science evidence Ohm relies on; Ohm adds the accretion and database-of-ruin framing and the regulatory programme", "found_by": "snowball"},
+  {"id": "P5", "title": "Schwartz & Solove, The PII Problem", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1909366", "date": "2011", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Failure of release-and-forget anonymization", "description": "Removing or generalizing identifiers before publishing data does not protect privacy because remaining fields act as fingerprints linkable to outside data; each reidentification accretes and eases the next", "relation": "proposes"},
+  {"id": "K2", "name": "Risk-times-sensitivity data-release regulation", "description": "Replace PII lists with a test weighing reidentification risk (technique, public vs private release, quantity, motive, trust) times data sensitivity against the benefit of the flow, using trusted-recipient access, retention caps and sector rules", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "HIPAA de-identification safe harbour (18 identifiers)", "kind": "institution", "apt": true, "note": "Directly built on the anonymization assumption Ohm attacks"},
+  {"id": "A2", "name": "EU Data Protection Directive definition of personal data", "kind": "institution", "apt": true, "note": "Anonymized data falls outside scope; IP-address dispute shows the problem"},
+  {"id": "A3", "name": "Article 29 Working Party six-month search log retention opinion", "kind": "institution", "apt": true, "note": "Used as model for search-specific retention limits"},
+  {"id": "A4", "name": "Census data used to locate Japanese Americans in WWII", "kind": "case", "apt": true, "note": "Historical example of aggregated data turned against people"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Reidentification needs rare expert 'superusers', so real-world risk is small", "resolved": true, "raised_by_paper": true, "how": "Shows techniques are simple joins and that motivated adversaries exist (AOL reporters)"},
+  {"id": "O2", "text": "Privacy-enhancing techniques such as differential privacy will make anonymized release safe", "resolved": true, "raised_by_paper": true, "how": "Argues they are slower, costlier, less flexible and cannot protect data already released"},
+  {"id": "O3", "text": "Simply ban reidentification instead of restricting data flows", "resolved": true, "raised_by_paper": true, "how": "Reidentification for gain happens in secret, so a ban is unenforceable"},
+  {"id": "O4", "text": "Restricting data release sacrifices research and open-government benefits", "resolved": false, "raised_by_paper": true, "how": "Offers trusted-researcher access but does not quantify losses or address open-data uses"},
+  {"id": "O5", "text": "Demonstration attacks target poorly de-identified data; properly de-identified data under expert determination has low measured reidentification rates", "resolved": false, "raised_by_paper": false, "how": "Not engaged: the paper treats all de-identification as equally broken"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Data can either be useful or perfectly anonymous but never both.", "where": "Introduction"},
+  {"id": "Q2", "text": "Technology cannot save the day, and regulation must play a role.", "where": "Part III"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 4, "reason": "The reidentification results and restricted-access ideas existed in computer science and statistics, but turning them into an argument that PII-list privacy law is unsound, with accretion and a risk-times-sensitivity test, is new to law.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+  "anchoring": {"score": 4, "reason": "Anchored in the actual regimes it would change (HIPAA, EU Directive, Article 29 retention) and apt historical misuse; few working examples of the proposed test itself.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Factors and sector proposals (health trusted access, search retention) are concrete, but the high/medium/low risk test is left to regulators' judgement with no calibration.", "refs": ["K2", "Q2"]},
+  "resilience": {"score": 3, "reason": "Answers the superuser, technical-fix and ban objections well; does not resolve the research-cost objection or engage evidence that well de-identified data is rarely reidentified.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Long law-review prose with vivid coinages (database of ruin, privacy theater), numbered parts, measured tone; human-typical."}
+}

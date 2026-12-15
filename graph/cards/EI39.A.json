@@ -1,0 +1,199 @@
+{
+ "source_id": "EI39",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-12",
+ "first_public_basis": "Author's note: written December 2020 on Blogspot; reposted to Substack 2024-11-02",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Fraud by officials who add pre-filled ballots and cross off non-voters would be impossible to detect, so lack of evidence says little about whether 2020 fraud occurred",
+   "kind": "causal",
+   "use": "The thesis: the evidential bar cannot be met from public data",
+   "verdict": "overstated",
+   "note": "True of results data alone, but paper ballots, poll-book reconciliation and hand counts give independent checks; Georgia's full hand count of ~5m ballots confirmed the outcome",
+   "sources": [
+    {
+     "url": "https://www.npr.org/sections/live-updates-2020-election-results/2020/11/19/936647882/georgia-releases-hand-recount-results-affirming-bidens-lead",
+     "title": "Georgia Releases Hand Recount Results Affirming Biden's Lead (NPR)",
+     "date": "2020-11-19",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In Fulton County, observers were sent home on election night and counting resumed without them from suitcases of ballots",
+   "kind": "empirical",
+   "use": "Key eyewitness-style evidence that fraud would look like this",
+   "verdict": "contradicted",
+   "note": "By early December 2020 officials explained the 'suitcases' were standard ballot containers processed earlier; later FBI/GBI review found no fraud",
+   "sources": [
+    {
+     "url": "https://www.factcheck.org/2020/12/video-doesnt-show-suitcases-of-illegal-ballots-in-georgia",
+     "title": "Video Doesn't Show 'Suitcases' of Illegal Ballots in Georgia (FactCheck.org)",
+     "date": "2020-12",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Large overnight vote updates in Wisconsin, Michigan and Georgia were unrepresentative statistical outliers big enough to swing the result",
+   "kind": "statistic",
+   "use": "Statistical sign of fraud",
+   "verdict": "contradicted",
+   "note": "Late large batches were centrally counted absentee ballots (e.g. Milwaukee) reported after 3 a.m., expected to favour Biden",
+   "sources": [
+    {
+     "url": "https://elections.wi.gov/node/6131",
+     "title": "Why did Milwaukee County report so many ballots for Democrats in the middle of the night? (WEC)",
+     "date": "2020-11",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A Montgomery County, Pennsylvania vote update flagged by Revolver News remains unexplained",
+   "kind": "empirical",
+   "use": "Most suspicious single anomaly",
+   "verdict": "unverifiable",
+   "note": "No official account of that specific update found either way",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Election forensics (Mebane; Klimek et al.) - graph concept K-0392",
+   "url": "",
+   "date": "2008",
+   "relation": "Established that results data can flag but not prove fraud; the post uses this limit as an argument for suspicion",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Software independence and evidence-based elections (Rivest and Wack 2006; Stark and Wagner 2012)",
+   "url": "",
+   "date": "2012",
+   "relation": "Already argue outcomes need positive evidence from paper records, not absence of anomalies; the post omits that answer",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0392",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0399",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Syria's 2014 presidential election vote share (Assad 88.7%)",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Compares a 150-ballot Norristown mail precinct to a dictatorship's national result; small partisan precincts are not comparable"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Paper-ballot hand counts and audits, such as Georgia's 2020 full hand tally, independently confirmed the reported outcomes",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1621",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Grants innocent explanations exist but asks why they get the benefit of the doubt"
+  },
+  {
+   "id": "O3",
+   "text": "If absence of evidence never counts against fraud, the claim cannot be falsified and no election could be shown clean",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Fraud would look exactly like this.",
+   "where": "On anomalies"
+  },
+  {
+   "id": "Q2",
+   "text": "voter fraud is extremely difficult to prove using only public data",
+   "where": "Thesis"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Ignores the Georgia hand count and official explanations available by December 2020 for the anomalies it cites",
+   "refs": [
+    "C1",
+    "C2",
+    "C3",
+    "O1"
+   ]
+  },
+  {
+   "flag": "sensationalism",
+   "reason": "Loaded comparison of a small Pennsylvania precinct to Assad's Syria with no chain of evidence",
+   "refs": [
+    "A1"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The limits of results-based forensics and the need for paper evidence were established well before; the post turns that limit into a presumption of fraud.",
+   "refs": [
+    "P1",
+    "P2"
+   ]
+  },
+  "anchoring": {
+   "score": 1,
+   "reason": "Its main analogy (Syria) is inapt and no working precedent is offered.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Offers three questions for sceptics but no test or process for finding fraud.",
+   "refs": [
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "The audit and falsifiability objections are not answered; innocent explanations are waved off.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Blog essay with numbered evidence, epigraph-style quotes (Churchill, Kipling, Solzhenitsyn), sardonic asides and a finance analogy."
+ }
+}

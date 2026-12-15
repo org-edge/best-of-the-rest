@@ -1,0 +1,32 @@
+{
+ "source_id": "EI29", "scorer": "A", "read_depth": "full", "first_public": "2024-10-08", "first_public_basis": "Substack post date",
+ "claims": [
+  {"id": "C1", "text": "When election officials post concise, clear how-to-vote messages, constituents are more likely to complete voter registration and mail voting successfully", "kind": "causal",
+   "use": "Educative effect: half of the case for investing in officials' communication", "verdict": "fits",
+   "note": "Merivaki and Suttmann-Lea (Policy Studies 2023) find Florida county Facebook posts associated with more new and online registrations; observational, so 'more likely' is a fair but associational reading",
+   "sources": [{"url": "https://ideas.repec.org/a/taf/cposxx/v44y2023i3p377-407.html", "title": "Can electoral management bodies expand the pool of registered voters?", "date": "2022", "stance": "supports", "read": true}]},
+  {"id": "C2", "ref": "CL-1195", "use": "Trust-building effect: the other half of the case"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Merivaki and Suttmann-Lea, Can electoral management bodies expand the pool of registered voters? (Policy Studies)", "url": "https://ideas.repec.org/a/taf/cposxx/v44y2023i3p377-407.html", "date": "2022", "relation": "The author's own study; the post summarises it and companion papers", "found_by": "snowball"},
+  {"id": "P2", "title": "MIT Election Data and Science Lab: How do local election officials reach new voters?", "url": "https://electionlab.mit.edu/articles/how-do-local-election-officials-reach-new-voters", "date": "2021", "relation": "Earlier write-up of the same outreach findings", "found_by": "terms"},
+  {"id": "P3", "title": "Local election offices often are missing on social media and posts often get ignored (Route Fifty)", "url": "https://www.route-fifty.com/digital-government/2022/08/local-election-offices-often-are-missing-social-media-and-information-they-do-post-often-gets-ignored/376561/?oref=rf-next-story", "date": "2022-08", "relation": "Contrary-leaning evidence on reach of official posts, not engaged", "found_by": "vocabulary"}
+ ],
+ "concepts": [{"id": "K1", "ref": "K-0529", "relation": "describes"}],
+ "precedents": [{"id": "A1", "name": "Election Officials Communications Tracker (Merivaki and Suttmann-Lea, 2020-)", "kind": "case", "apt": true, "note": "The authors' own monitoring of official posts across five platforms"}],
+ "objections": [
+  {"id": "O1", "text": "A public-facing communication role makes election officials targets for harassment", "resolved": false, "raised_by_paper": true, "how": "Mentioned only"},
+  {"id": "O2", "text": "Observational links between official posts and registration or confidence may reflect which offices are better resourced, not the posts themselves", "resolved": false, "raised_by_paper": false, "how": "Methods not described"},
+  {"id": "O3", "text": "Official social media posts reach few voters and are often ignored, so effects at population scale may be small", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [{"id": "Q1", "text": "an investment in building public trust in our elections", "where": "conclusion"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "A short summary of the author's own earlier studies and of the established idea of election officials as trusted messengers.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 2, "reason": "The only anchor is the authors' tracker; no comparison with other jurisdictions or other trust interventions.", "refs": ["A1"]},
+  "mechanism": {"score": 1, "reason": "The only proposal is to fund and support officials' communication; no design, targets or test.", "refs": ["Q1"]},
+  "resilience": {"score": 1, "reason": "Causal and reach objections are not raised; the harassment risk is mentioned without response.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Short, plain academic-outreach prose; findings described qualitatively with links rather than numbers."}
+}

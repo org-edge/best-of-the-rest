@@ -1,0 +1,59 @@
+{
+  "source_id": "DA05", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-11", "first_public_basis": "SSRN 3727562 'Democratic Data: A Relational Theory for Data Governance', blogged 24 Nov 2020",
+  "claims": [
+    {"id": "C1", "text": "About 270,000 users of a Facebook quiz app exposed data on roughly 87 million profiles via their friend networks (Cambridge Analytica)", "kind": "empirical",
+     "use": "flagship illustration that data about one person is used to act on others (horizontal relations)", "verdict": "fits",
+     "note": "Fortune: ~300,000 installers, estimate raised from 50m to 87m profiles harvested via friends' data; 270,000 is Facebook's own figure",
+     "sources": [{"url": "https://fortune.com/2018/04/10/facebook-cambridge-analytica-what-happened/", "title": "Fortune, Facebook and Cambridge Analytica: what happened", "date": "2018-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Google earned $134.81bn of its 2019 revenue from advertising, showing the digital economy's value comes from data used to predict and target populations", "kind": "statistic",
+     "use": "grounds the claim that population-level prediction, not individual exchange, is the economic point of data production", "verdict": "fits",
+     "note": "Google ad revenue $134.8bn of ~$162bn Alphabet total in 2019; the inference to 'relational' value is the author's argument, reasonable",
+     "sources": [{"url": "https://martech.org/youtube-kicked-in-15-billion-as-google-ad-revenues-topped-134-billion-in-2019/", "title": "MarTech, Google ad revenues topped $134 billion in 2019", "date": "2020-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "ICE and CBP bought commercial phone-location data from the broker Venntel and used it to locate and arrest undocumented immigrants, sidestepping warrant requirements", "kind": "empirical",
+     "use": "shows horizontal data harms reaching people who never consented, and the limits of individual consent and Carpenter", "verdict": "fits",
+     "note": "WSJ report (Feb 2020) via Al Jazeera: DHS bought Venntel data from 2017; ICE made arrests from it; CBP claims anonymised use",
+     "sources": [{"url": "https://www.aljazeera.com/news/2020/2/7/us-govt-using-phone-location-data-to-track-migrants-report", "title": "Al Jazeera, US gov't using phone location data to track migrants", "date": "2020-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Fairfield and Engel, Privacy as a Public Good (Duke Law Journal 65)", "url": "https://scholarship.law.duke.edu/dlj/vol65/iss3/1", "date": "2015-12",
+     "relation": "already argues one person's disclosure imposes externalities on others and that privacy needs collective rather than individual solutions; Viljoen adds the vertical/horizontal framework, rejects the externality framing and proposes democratic institutions", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Acemoglu, Makhdoumi, Malekian and Ozdaglar, Too Much Data: Prices and Inefficiencies in Data Markets (NBER w26296)", "url": "https://nber.org/papers/w26296", "date": "2019-09",
+     "relation": "formal economics of the same mechanism: one user's data reveals others', depressing data prices and causing over-collection; proposes mediated sharing rather than democratic governance", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Taylor, Floridi and van der Sloot (eds), Group Privacy: New Challenges of Data Technologies", "url": "https://www.springer.com/9783319466064", "date": "2016-12",
+     "relation": "group profiling creates groups whose interests individual data-protection rights miss; Viljoen generalises this into a theory of legitimate data relations and institutional design", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data as democratic medium (relational data governance)", "description": "Treat data production as creating population-level (horizontal) relations among people, so its purposes and conditions should be set by democratic institutions representing those affected, not by individual consent or payment", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0267", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0024", "relation": "extends"},
+    {"id": "K4", "ref": "K-0176", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US federal statistical and public data institutions (Census, BLS, IRS, SEC disclosure)", "kind": "institution", "apt": true, "note": "long-standing mandatory, purpose-limited collection governed in the public interest"},
+    {"id": "A2", "name": "Human Genome Project and patent-term reversion to the public domain", "kind": "analogy", "apt": true, "note": "model for public-domain data and time-limited proprietary rights"},
+    {"id": "A3", "name": "Barcelona civic data commons / data trust", "kind": "institution", "apt": true, "note": "city-level collective governance of data"},
+    {"id": "A4", "name": "Sidewalk Labs Toronto civic data trust", "kind": "case", "apt": true, "note": "cautionary case of a trust that increased corporate control"},
+    {"id": "A5", "name": "Worker data collectives (WeClock, Abalobi)", "kind": "institution", "apt": true, "note": "small working examples of collective data production"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0067", "resolved": true, "raised_by_paper": true, "how": "the article's core critique: consent fails, and even valid consent cannot protect third parties, so it moves the question to collective standing"},
+    {"id": "O2", "text": "Paying people for their data (data as labour/property) would fix the imbalance", "resolved": true, "raised_by_paper": true, "how": "payment rebalances only the vertical relation and leaves third-party harm untouched, while pressuring the poor to sell"},
+    {"id": "O3", "text": "Collective governance will override legitimate individual interests (e.g. not being singled out or reidentified)", "resolved": true, "raised_by_paper": true, "how": "keeps individual rights (GDPR-style) as a backstop and concedes some interests stay individual"},
+    {"id": "O4", "ref": "OB-0017", "resolved": false, "raised_by_paper": true, "how": "concedes public agencies are imperfect but relies on their track record; the ICE examples show the state itself as a horizontal harm-doer, and no safeguard design is given"},
+    {"id": "O5", "text": "The relevant demos for a data relation is undefined: who counts as affected, at what scale, and how they are represented in cross-border data flows", "resolved": false, "raised_by_paper": false, "how": "not addressed beyond the claim that population-level governance is needed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "to put people into population-based relations with one another", "where": "Introduction"},
+    {"id": "Q2", "text": "Enacting horizontal relations is not like producing pollution.", "where": "Part I"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "The externality and group-privacy ideas precede it (P1, P2, P3), but the vertical/horizontal framework and data-as-democratic-medium as a legal theory of legitimacy is a substantive new synthesis (K1).", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt parallels in statistical agencies, public-domain data and existing data collectives, plus a cautionary case (Toronto); few are full working analogues of democratic data governance.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Lists candidate institutions (trusts, agencies, collectives) but does not say how affected populations get standing, who decides purposes, or how it would be piloted.", "refs": ["K1", "A3", "O5"]},
+    "resilience": {"score": 3, "reason": "Answers the consent, payment and individual-rights objections well, but leaves state misuse and the definition of the demos open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Dense law-review prose with long footnotes; illustrative hypotheticals (Adam and Ben, Watercorp) and lettered notation; measured, not dramatic."}
+}

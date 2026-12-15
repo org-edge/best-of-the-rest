@@ -1,0 +1,57 @@
+{
+  "source_id": "IG17", "scorer": "A", "read_depth": "full",
+  "first_public": "2012-09", "first_public_basis": "TPRC 40 conference paper (September 2012); UCL Discovery copy",
+  "claims": [
+    {"id": "C1", "text": "About 99.5% of bilateral interconnection agreements are informal handshakes with no written contract", "kind": "statistic",
+     "use": "Evidence that interconnection is governed by community norms and trust rather than formal contract or state",
+     "verdict": "fits", "note": "PCH 2011 survey: 141,512 of 142,210 agreements (99.51%) were handshake",
+     "sources": [{"url": "https://www.afpif.org/wp-content/uploads/2017/09/03.-PCH-PeeringSurvey2011.pdf", "title": "PCH Peering Survey 2011", "date": "2011-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The 2008 Pakistan Telecom hijack of YouTube's prefix was contained by operators acting on shared routing-integrity norms", "kind": "empirical",
+     "use": "Illustrates operator communities enforcing order without state action",
+     "verdict": "fits", "note": "RIPE NCC timeline shows operator remedies (YouTube more-specifics, PCCW withdrawal) within about two hours, with no state role; norm-driven coordination is inferred rather than documented there",
+     "sources": [{"url": "https://www.ripe.net/publications/news/youtube-hijacking-a-ripe-ncc-ris-case-study/", "title": "RIPE NCC: YouTube hijacking, a RIS case study", "date": "2008-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Bottom-up operational communities (NOGs, RIRs, IXPs, anti-abuse groups) form a private regime whose authority comes from the operator community and fills gaps left by states", "kind": "causal",
+     "use": "Central thesis",
+     "verdict": "overstated", "note": "Supported by participant observation, but rests mostly on private conversations the author flags as unverified, and the anti-abuse section concedes many such groups failed",
+     "sources": [{"url": "https://www.afpif.org/wp-content/uploads/2017/09/03.-PCH-PeeringSurvey2011.pdf", "title": "PCH Peering Survey 2011", "date": "2011-08", "stance": "supports", "read": true},
+                 {"url": "https://public.websites.umich.edu/~axe/Ax Cyber Commons 2010.pdf", "title": "Axelrod, review symposium on Ostrom and the Internet commons", "date": "2010-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mathew and Cheshire, The New Cartographers: Trust and Social Order within the Internet Infrastructure (TPRC)", "url": "", "date": "2010-09", "relation": "Ethnography of network operator communities and trust-based order; IG17 adds IR/political-economy framing and comparison across NOGs, RIRs, IXPs and anti-abuse groups", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mueller, Mathiason and Klein, The Internet and Global Governance: Principles and Norms for a New Regime", "url": "", "date": "2007", "relation": "Regime-theory reading of Internet governance that IG17 partly accepts and contests", "found_by": "snowball"},
+    {"id": "P3", "title": "Axelrod, review symposium applying Ostrom to Internet security commons", "url": "https://public.websites.umich.edu/~axe/Ax Cyber Commons 2010.pdf", "date": "2010-06", "relation": "Commons and polycentric-governance lens on Internet operations, without studying the operator bodies", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Haas, Epistemic Communities and International Policy Coordination", "url": "", "date": "1992", "relation": "Concept IG17 adapts into an operational epistemic community", "found_by": "snowball"},
+    {"id": "P5", "title": "Governing internet address resources: RIRs and the resilience of a polycentric system (J. Institutional Economics)", "url": "https://www.cambridge.org/core/journals/journal-of-institutional-economics/article/governing-internet-address-resources-regional-internet-registries-and-the-resilience-of-a-polycentric-system/A606AA807BA81AC8942835CC0664BA97", "date": "2020", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Operational epistemic community (bottom-up Internet governance)", "description": "Network operators organised in NOGs, RIRs, IXPs and anti-abuse groups form a loose epistemic community and private regime whose authority comes from operational expertise and membership, complementing rather than competing with states", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0387", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0665", "apt": true, "note": "RIR consensus policy processes are a core case"},
+    {"id": "A2", "name": "Internet exchange points run as member associations (e.g. AMS-IX)", "kind": "institution", "apt": true, "note": "Membership-governed IX fabric with neutrality norms"},
+    {"id": "A3", "name": "Network operator groups (NANOG, RIPE, regional NOGs)", "kind": "institution", "apt": true, "note": "Information-sharing fora reducing asymmetries"},
+    {"id": "A4", "name": "M3AAWG anti-abuse working group", "kind": "institution", "apt": true, "note": "Vetted, opaque anti-abuse community"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Bottom-up operator bodies compete with and undermine state authority", "resolved": true, "raised_by_paper": true, "how": "Argues they fill gaps and act as complementary peers to states"},
+    {"id": "O2", "text": "Operator communities can be captured by large incumbents, turning common-interest rules into de facto capture", "resolved": false, "raised_by_paper": true, "how": "Places RIRs and IXes between capture and common interest on Mattli-Woods map without showing safeguards"},
+    {"id": "O3", "text": "Evidence from participant observation and private conversations cannot be independently checked", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; plans text mining and interviews"},
+    {"id": "O4", "text": "Many anti-abuse organisations fail, so bottom-up governance is unreliable where it matters most", "resolved": false, "raised_by_paper": true, "how": "Noted only"},
+    {"id": "O5", "text": "Cost, language and technical barriers exclude Global South and non-technical stakeholders, so community authority lacks wider legitimacy", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "20% technical, 80% social", "where": "IXP section, participant view"},
+    {"id": "Q2", "text": "warts and all", "where": "introduction, on method"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Operator-community ethnography existed (Mathew and Cheshire 2010) and regime readings of Internet governance (Mueller et al.); the comparative private-regime framing and 'operational epistemic community' are new syntheses.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Grounded in several working institutions (NOGs, RIRs, member-run IXPs, M3AAWG) observed directly, each apt.", "refs": ["A1", "A2", "A3", "A4", "C1"]},
+    "mechanism":  {"score": 2, "reason": "Describes how consensus, vetting and membership create order, but the proposed catalogue of governance patterns is announced rather than built, and no test is set out.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Answers the state-competition objection only; capture, evidence quality, failure of anti-abuse bodies and exclusion remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Early-stage academic working paper: dense theory review, long footnotes, participant quotes, tentative tone."}
+}

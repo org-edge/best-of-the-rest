@@ -1,0 +1,52 @@
+{
+  "source_id": "DA70", "scorer": "A", "read_depth": "full", "first_public": "2021-09", "first_public_basis": "Ada Lovelace Institute report publication (Sept 2021; PDF uploaded Nov 2021)",
+  "claims": [
+    {"id": "C1", "text": "Data scandals such as the NHS care.data programme show that public trust in data use is tenuous and that poorly explained data schemes provoke backlash", "kind": "precedent",
+     "use": "Motivating problem: participation is needed because top-down data schemes lose public trust",
+     "verdict": "fits", "note": "care.data drew over a million opt-outs and was closed in July 2016 after the Caldicott review cited poor public understanding",
+     "sources": [{"url": "https://www.itpro.com/uk/public-sector/26884/nhs-axes-caredata-scheme", "title": "IT Pro, NHS axes care.data scheme", "date": "2016-07-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Involving people in data governance increases the legitimacy of data use and public trust, creating a virtuous cycle", "kind": "causal",
+     "use": "Central benefit claim justifying the framework",
+     "verdict": "overstated", "note": "Asserted without quantitative evidence; experimental work on deliberative minipublics finds design information does not raise perceived legitimacy and trust is mixed",
+     "sources": [{"url": "https://pure.psu.edu/en/publications/do-voters-trust-deliberative-minipublics-examining-the-origins-an/", "title": "Mar and Gastil, Do voters trust deliberative minipublics?", "date": "2021", "stance": "contradicts", "read": true},
+                 {"url": "https://eprints.whiterose.ac.uk/190045", "title": "Kennedy, Steedman and Jones, citizen juries and public trust in datafication", "date": "2022", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-1676", "use": "Salus Coop cited as the working example of the 'empower' rung"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Arnstein, A ladder of citizen participation (Journal of the American Institute of Planners)", "url": "https://doi.org/10.1080/01944366908977225", "date": "1969", "relation": "The report adapts Arnstein's ladder to data governance", "found_by": "terms"},
+    {"id": "P2", "title": "IAP2 Spectrum of Public Participation (inform, consult, involve, collaborate, empower)", "url": "https://www.iap2.org/page/pillars", "date": "2007", "relation": "Identical five levels already standard in public engagement practice; the report applies them to data with case studies", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hardinges et al., Data trusts: lessons from three pilots (Open Data Institute)", "url": "https://theodi.org/insights/reports/odi-data-trusts-report/", "date": "2019-04", "relation": "Earlier institutional models for collective data stewardship the report places on its 'collaborate' rung", "found_by": "vocabulary"},
+    {"id": "P4", "title": "GovLab, Data collaboratives", "url": "https://datacollaboratives.org/", "date": "2015", "relation": "Earlier framework for cross-sector data stewardship", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Participatory data stewardship spectrum (inform to empower)", "description": "Five-level framework for involving data beneficiaries (not only data subjects) in data governance, from transparency through consultation, deliberation and collaboration to decision power, with matched mechanisms at each level across the data lifecycle", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0413", "relation": "extends"},
+    {"id": "K3", "ref": "K-0024", "relation": "extends"},
+    {"id": "K4", "ref": "K-0561", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0140", "kind": "analogy", "apt": true, "note": "Arnstein's ladder as structural template; apt"},
+    {"id": "A2", "ref": "PR-1326", "kind": "institution", "apt": true, "note": "Salus Coop as working 'empower' example"},
+    {"id": "A3", "ref": "PR-1386", "kind": "institution", "apt": true, "note": "UK Biobank volunteer participation as 'collaborate' example"},
+    {"id": "A4", "name": "Danish Board of Technology consensus conferences (1986-2011)", "kind": "institution", "apt": true, "note": "Deliberation feeding Parliament; apt 'involve' example"},
+    {"id": "A5", "name": "Amsterdam and Helsinki public algorithm registers (2020)", "kind": "institution", "apt": true, "note": "Transparency mechanism for 'inform' rung"},
+    {"id": "A6", "ref": "PR-0599", "kind": "case", "apt": true, "note": "Sidewalk Labs as tokenistic consultation warning"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1504", "resolved": false, "raised_by_paper": true, "how": "Acknowledges tokenism risk (Sidewalk Labs) but gives no safeguard beyond moving up the ladder"},
+    {"id": "O2", "ref": "OB-0002", "resolved": false, "raised_by_paper": true, "how": "Notes deliberation is costly and slow; suggests institutionalising it"},
+    {"id": "O3", "ref": "OB-0364", "resolved": false, "raised_by_paper": true, "how": "Notes self-selection and missing data in biobanks; no remedy"},
+    {"id": "O4", "text": "Data donation can become coercive, as when insurers discount premiums for wearable data", "resolved": false, "raised_by_paper": true, "how": "Raised as a limitation only"},
+    {"id": "O5", "text": "There is little evidence that participation in data governance actually improves trust or outcomes, and no evaluation method is offered", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "in a participatory and rights-preserving way", "where": "Definition of data stewardship"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies the long-standing IAP2 spectrum and Arnstein's ladder to data governance, gathering known stewardship models; the case-study mapping is the contribution.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 5, "reason": "Each rung is anchored in apt working precedents (Salus Coop, UK Biobank, Danish Board of Technology, algorithm registers) and a cautionary case.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 3, "reason": "Maps concrete mechanisms to each level and lifecycle stage, but gives no rule for choosing a level and no evaluation metrics.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names tokenism, cost, self-selection and coercion but resolves none, and does not test its own trust claim.", "refs": ["O1", "O2", "O3", "O4", "O5", "C2"]}
+  },
+  "style": {"description": "Think-tank report: structured, diagram-led, case-study boxes, consistent institutional voice; polished, some AI-typical-looking regularity but human institutional writing."}
+}

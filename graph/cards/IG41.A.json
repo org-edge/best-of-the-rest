@@ -1,0 +1,43 @@
+{
+  "source_id": "IG41", "scorer": "A", "read_depth": "full", "first_public": "2015-12-10", "first_public_basis": "Medium post date",
+  "claims": [
+    {"id": "C1", "text": "The US government's IANA role was largely illusory: NTIA performed a clerical, content-neutral function and could only renew or not renew ICANN's contract", "kind": "empirical",
+     "use": "Central rebuttal to the 'giveaway' charge", "verdict": "fits",
+     "note": "NTIA itself described a clerical root-zone role, said it never substituted its judgement, and barred any government-led replacement",
+     "sources": [{"url": "https://www.ntia.gov/other-publication/2014/myths-and-facts-ntia-announcement-intent-transition-key-internet-domain-name-", "title": "NTIA, Myths and Facts on the IANA transition", "date": "2014-04-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0835", "use": "Shows the multilateral (ITU) push the transition is meant to blunt"},
+    {"id": "C3", "text": "The GAC was pushing to be able to redefine its consensus rule and to have its advice carry decision weight with the ICANN Board", "kind": "empirical",
+     "use": "First sticking point that could let governments capture post-transition ICANN", "verdict": "fits",
+     "note": "Stress Test 18 addressed exactly this risk of the GAC moving to majority advice with a Board duty to seek mutually acceptable solutions",
+     "sources": [{"url": "https://community.icann.org/download/attachments/52232556/Stress%20Test%2018%20and%20bylaws%20proposal.pdf?api=v2", "title": "CCWG-Accountability, Stress Test 18 and bylaws proposal", "date": "2015-03-31", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mueller and Kuerbis, Roadmap for globalizing IANA (Internet Governance Project)", "url": "https://www.internetgovernance.org/2014/03/03/a-roadmap-for-globalizing-iana/", "date": "2014-03-03", "relation": "Earlier case for ending the US role while keeping IANA apolitical; Dawson adds the GAC and mission-scope sticking points from the 2015 drafts", "found_by": "institution"},
+    {"id": "P2", "title": "NTIA, Myths and Facts on the IANA transition", "url": "https://www.ntia.gov/other-publication/2014/myths-and-facts-ntia-announcement-intent-transition-key-internet-domain-name-", "date": "2014-04-02", "relation": "Already rebuts the 'giveaway to Russia/China' claim with the same arguments", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0402", "relation": "describes"},
+    {"id": "K2", "ref": "K-0605", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0656", "apt": true, "note": "WCIT-12 as the multilateral threat"},
+    {"id": "A2", "ref": "PR-1173", "apt": true, "note": "NTIA's 2014 conditions frame what an acceptable proposal must meet"},
+    {"id": "A3", "name": "SOPA/PIPA domain-seizure proposals (2011-12)", "kind": "analogy", "apt": true, "note": "Content policing through the DNS, as IP interests sought via ICANN"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Ending the US contract hands control of the Internet to Russia and China", "resolved": true, "raised_by_paper": true, "how": "US role was clerical; GAC is advisory; NTIA bars government-led replacements; holding on feeds the multilateral case"},
+    {"id": "O2", "ref": "OB-1540", "resolved": false, "raised_by_paper": true, "how": "Flags GAC empowerment as a capture risk but only urges negotiation"},
+    {"id": "O3", "text": "Without a firm mission limit, ICANN will be pulled into policing content on behalf of IP holders", "resolved": false, "raised_by_paper": true, "how": "Named as a sticking point; remedy left to negotiation or abandoning the process"},
+    {"id": "O4", "text": "Without the US contractual backstop nothing holds ICANN's board accountable for top-down decisions", "resolved": false, "raised_by_paper": true, "how": "Notes board and staff pet projects bypassing bottom-up process but does not show how the new powers fix it"}
+  ],
+  "quotes": [{"id": "Q1", "text": "the worst form of Internet governance except for all the others", "where": "middle"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Restates the established case for the transition (P1, P2); the added value is an explainer and flagging two live sticking points.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Apt, real precedents (WCIT-12, NTIA conditions, SOPA/PIPA) tie the argument to working institutions.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Calls for public comments and negotiation, with abandonment as fallback; no specific bylaw design.", "refs": ["C3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Resolves the headline objection; capture, mission creep and board accountability are named but left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long explainer-advocacy post by an industry coalition head; glossary-style background, Churchill paraphrase, call to action."}
+}

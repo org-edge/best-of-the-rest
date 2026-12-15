@@ -1,0 +1,49 @@
+{
+  "source_id": "DG71", "scorer": "A", "read_depth": "full", "first_public": "2018-09-10", "first_public_basis": "Medium post date",
+  "claims": [
+    {"id": "C1", "text": "US civic tech as a movement dates from the 2008 Apps for Democracy contest in Washington DC, built on open government data", "kind": "empirical",
+     "use": "Anchors the claim that the field is only about ten years old, early in a 50-year project",
+     "verdict": "fits", "note": "Apps for Democracy (DC, fall 2008, Vivek Kundra) is widely treated as the first open government data hackathon, though some trace civic tech to the 1990s",
+     "sources": [{"url": "https://civictech.guide/projects/apps-for-democracy", "title": "Civic Tech Field Guide, Apps for Democracy", "date": "2018", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The US has about 3,000 counties and about 20,000 cities and towns, over 300 of them above 100,000 people", "kind": "statistic",
+     "use": "Shows the scale and fragmentation of the local government market civic tech must reach",
+     "verdict": "fits", "note": "Census reports about 19,500 incorporated places (2017); county and large-city counts match standard figures",
+     "sources": [{"url": "https://census.gov/newsroom/press-releases/2018/estimates-cities.html", "title": "US Census Bureau, 2017 city and town population estimates", "date": "2018-05-24", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "After a decade of civic tech, the average person's experience of government services has changed little", "kind": "empirical",
+     "use": "Core diagnosis behind the 'tween' framing and the call to go deeper into core systems",
+     "verdict": "fits", "note": "Federal ACSI satisfaction was 69.7 in 2017, an 11-year high but only modestly up from a 2015 low; websites scored 77",
+     "sources": [{"url": "https://www.nextgov.com/digital-government/2018/02/citizen-satisfaction-government-reaches-11-year-high/145649/", "title": "Nextgov, Citizen satisfaction with government reaches 11-year high", "date": "2018-02", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Knight Foundation, The emergence of civic tech: investments in a growing field", "url": "https://knightfoundation.org/features/civictech/", "date": "2013-12", "relation": "Earlier ecosystem map of civic tech actors and funding; DG71 updates the map and adds a long-horizon framing", "found_by": "institution"},
+    {"id": "P2", "title": "Pahlka, Coding a better government (TED talk)", "url": "https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government", "date": "2012-02", "relation": "Earlier statement of civic tech's mission and the role of government employees", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Pahlka, Recoding America", "url": "https://www.recodingamerica.us/", "date": "2023-06", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Civic tech as a long-horizon institutional project", "description": "Treating civic technology as a decades-long effort to change durable government institutions, moving from apps and open data into core systems, procurement and staffing, with an ecosystem of public servants, labs, nonprofits, vendors, volunteers and funders", "relation": "proposes"},
+    {"id": "K2", "name": "Funded cohort to convert government paper forms to web forms", "description": "A multi-year funded cohort of a few hundred diverse technologists converting PDF and paper forms into web services across governments", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0100", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0602", "kind": "institution", "apt": true, "note": "USDS and 18F as innovation labs becoming permanent teams"},
+    {"id": "A2", "ref": "PR-1139", "kind": "institution", "apt": true, "note": "Code for America among the nonprofits"},
+    {"id": "A3", "name": "Boston New Urban Mechanics and San Francisco Office of Civic Innovation", "kind": "institution", "apt": true, "note": "City innovation labs; apt"},
+    {"id": "A4", "name": "Amazon Prime (2005) and Gmail (2004) as products that took years to mature", "kind": "analogy", "apt": true, "note": "Loose analogy for long product horizons"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Civic tech has a weak record on inclusion and diversity of its own workforce and users", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; calls for recruiting under-represented people"},
+    {"id": "O2", "text": "Civic tech uncritically imports Silicon Valley values into government", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a critique to be addressed; no answer"},
+    {"id": "O3", "ref": "OB-1689", "resolved": false, "raised_by_paper": false, "how": "Funding for the proposed cohort and products not specified"},
+    {"id": "O4", "ref": "OB-2003", "resolved": false, "raised_by_paper": true, "how": "Says civic tech must earn access to databases, IT and procurement, without saying how"}
+  ],
+  "quotes": [{"id": "Q1", "text": "is really a 50-year project", "where": "Opening"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Mostly an updated ecosystem map in the tradition of Knight's 2013 report, with a long-horizon framing and a forms-conversion cohort proposal.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Anchored in real labs, nonprofits and federal teams, plus a loose product analogy.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A list of needs; the forms cohort is sized (hundreds of people, 3-5 years) but has no funder, governance or route to core systems.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names inclusion and Silicon Valley critiques and back-end limits but resolves none.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Practitioner's personal essay: conversational, list-structured by actor type, candid asides ('the one I know least'); human-typical."}
+}

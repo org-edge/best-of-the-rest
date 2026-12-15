@@ -1,0 +1,61 @@
+{
+ "source_id": "PL57", "scorer": "A", "read_depth": "full",
+ "first_public": "2018-12", "first_public_basis": "ACCC preliminary report released 10 December 2018",
+ "claims": [
+  {"id": "C1", "text": "Google has substantial market power in general search in Australia, with about 94-95% of online searches",
+   "kind": "statistic", "use": "Grounds the finding of market power that justifies the monitoring and merger proposals",
+   "verdict": "fits", "note": "Statista gives Google about 94% of Australian search page views in 2018 (Bing about 5%); its figure may itself draw on the ACCC, but matches StatCounter-type data of the period",
+   "sources": [{"url": "https://statista.com/statistics/956353/australia-general-search-services-market-share", "title": "Statista: Market share of general search services in Australia 2009-2018", "date": "2018", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Google and Facebook take more than half of Australian online advertising revenue and most of its growth",
+   "kind": "statistic", "use": "Links platform market power to the erosion of news media revenue",
+   "verdict": "fits", "note": "Contemporary estimates (2017) put Google and Facebook at almost 90% of Australian ad revenue growth; later ACCC data gave 73% of digital ad spend for 2018",
+   "sources": [{"url": "https://campaignbrief.com/?p=157598", "title": "Campaign Brief (Mark Ritson): Google-Facebook ad numbers", "date": "2017-08-28", "stance": "supports", "read": true},
+               {"url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Future_of_Public_Interest_Journalism/PublicInterestJournalism/Report/c02", "title": "Senate Select Committee on the Future of Public Interest Journalism, chapter 2", "date": "2018-02", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "About half of traffic to Australian news websites comes via Google or Facebook",
+   "kind": "statistic", "use": "Basis for finding substantial market power in news referral services and for the news ranking regulator",
+   "verdict": "unverifiable", "note": "Rests on data supplied to the ACCC; no independent public pre-2019 figure found",
+   "sources": []},
+  {"id": "C4", "text": "Platforms' capture of advertising, together with the loss of classifieds, has undermined the funding of journalism, with large falls in journalist numbers",
+   "kind": "causal", "use": "Motivates the news-funding and media regulatory proposals",
+   "verdict": "fits", "note": "Senate committee evidence shows about a quarter of journalist positions lost 2012-17 and newspaper ad revenue down 40% in five years; the ACCC itself credits classifieds mainly to specialist marketplaces, not Google or Facebook",
+   "sources": [{"url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Future_of_Public_Interest_Journalism/PublicInterestJournalism/Report/c02", "title": "Senate Select Committee on the Future of Public Interest Journalism, chapter 2", "date": "2018-02", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Senate Select Committee on the Future of Public Interest Journalism report", "url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Future_of_Public_Interest_Journalism/PublicInterestJournalism/Report/c02", "date": "2018-02", "relation": "Earlier Australian inquiry linking platform ad dominance to journalism decline; PL57 adds compulsory evidence and competition remedies", "found_by": "institution"},
+  {"id": "P2", "title": "Khan: Amazon's Antitrust Paradox", "url": "", "date": "2017-01", "relation": "Argued consumer-welfare antitrust misses platform power, including acquisitions of nascent rivals; PL57 turns related concerns into merger-law amendments", "found_by": "vocabulary"},
+  {"id": "P3", "title": "German 9th amendment to the Act against Restraints of Competition (data and transaction-value merger threshold)", "url": "", "date": "2017-06", "relation": "Already made data access a factor in market power and added a deal-value merger threshold; PL57 proposes similar factors for Australia", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Furman Review: Unlocking digital competition", "url": "", "date": "2019-03", "relation": "echoes"},
+  {"id": "P5", "title": "Cairncross Review: A sustainable future for journalism", "url": "", "date": "2019-02", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0520", "relation": "extends"},
+  {"id": "K2", "ref": "K-0470", "relation": "extends"},
+  {"id": "K3", "name": "Regulator monitoring of dominant platforms' ranking of news and advertising", "description": "A regulator with powers to monitor and investigate whether platforms above a revenue threshold (A$100m) favour their own interests in ad tech or discriminate in how news is ranked and referred, short of a prohibition", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0929", "apt": true, "note": "EU finding of self-preferencing in search results supports the ranking-monitoring proposal"},
+  {"id": "A2", "ref": "PR-1360", "apt": true, "note": "EU-required Android choice screen as model for browser and search choice"},
+  {"id": "A3", "ref": "PR-0811", "apt": true, "note": "Facebook/Instagram as an acquisition of a potential competitor motivating merger reform"},
+  {"id": "A4", "name": "ALRC proposed statutory cause of action for serious invasions of privacy (2014)", "kind": "institution", "apt": true, "note": "Existing law-reform proposal adopted as a recommendation"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Australian law does not prohibit substantial market power and the platforms deliver real consumer benefits", "resolved": true, "raised_by_paper": true, "how": "Proposes monitoring, transparency and merger reform rather than treating size as unlawful"},
+  {"id": "O2", "text": "Disclosing ranking algorithms lets businesses game them", "resolved": true, "raised_by_paper": true, "how": "Regulator sees algorithm changes in confidence rather than public disclosure"},
+  {"id": "O3", "ref": "OB-1759", "resolved": false, "raised_by_paper": false, "how": "Recommends choice screens without engaging evidence on whether they shift share"},
+  {"id": "O4", "ref": "OB-1256", "resolved": false, "raised_by_paper": false, "how": "Merger reform proposed without considering effects on start-up exits"},
+  {"id": "O5", "text": "Monitoring without remedial powers may not change platform conduct", "resolved": false, "raised_by_paper": false, "how": "The news and ad-tech regulator's powers and remedies are left undefined at this preliminary stage"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Google and Facebook are critical and, in many cases, unavoidable business partners", "where": "Executive summary"},
+  {"id": "Q2", "text": "Digital platforms have fundamentally changed the way we interact with news", "where": "Executive summary"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Combines existing ideas (data in merger analysis, choice screens, privacy reform) into a national package; the ranking-monitoring regulator for news is a fresh application.", "refs": ["P1", "P2", "P3", "K3"]},
+  "anchoring": {"score": 4, "reason": "Uses apt working precedents: EU Google Shopping and Android remedies, past platform acquisitions and existing law-reform proposals.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Several recommendations are concrete statutory amendments with thresholds, but the central regulator's powers, remedies and the news-funding measures are left for further analysis.", "refs": ["K3", "O5"]},
+  "resilience": {"score": 3, "reason": "Answers the legality-of-size and gaming objections, but not the record of failed choice screens, effects on start-up exits or monitoring without teeth.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Regulator's report: long, structured, cautious findings and numbered recommendations; formal Australian government English."}
+}

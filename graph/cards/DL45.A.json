@@ -1,0 +1,205 @@
+{
+ "source_id": "DL45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-04-05",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1177",
+   "use": "Scale of PB's spread worldwide"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1179",
+   "use": "Decline of PB in Brazil since the mid-2000s, central to the institutionalisation lesson"
+  },
+  {
+   "id": "C3",
+   "text": "Porto Alegre's participatory budget was suspended in 2017",
+   "kind": "empirical",
+   "use": "Shows soft institutionalisation fails with a change of mayor",
+   "verdict": "fits",
+   "note": "New mayor suspended PB for two years in March 2017",
+   "sources": [
+    {
+     "url": "https://africa.wri.org/sites/default/files/wrr-case-study-porto-alegre_1.pdf",
+     "title": "Porto Alegre: Participatory Budgeting and the Challenge of Sustaining Transformative Change (WRI)",
+     "date": "2018-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "In poor Porto Alegre neighbourhoods PB raised basic sanitation access by 23% and health and education budgets by 27%",
+   "kind": "statistic",
+   "use": "Evidence of tangible local benefits",
+   "verdict": "unverifiable",
+   "note": "Unsourced; Cabannes and WRI give other figures (sewer connections 46% to 85% by 2002), none matching 23% or 27%",
+   "sources": [
+    {
+     "url": "https://africa.wri.org/sites/default/files/wrr-case-study-porto-alegre_1.pdf",
+     "title": "WRI Porto Alegre case study",
+     "date": "2018-06",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "PB increased tax revenue in many Brazilian cities by reducing tax delinquency",
+   "kind": "causal",
+   "use": "A fiscal benefit of PB",
+   "verdict": "fits",
+   "note": "Cabannes: most cities self-reported higher revenue and lower delinquency; Porto Alegre property-tax delinquency 20% to 15%",
+   "sources": [
+    {
+     "url": "https://www.iied.org/sites/default/files/pdfs/migrate/G00471.pdf",
+     "title": "Participatory budgeting: a significant contribution to participatory democracy (Cabannes)",
+     "date": "2004-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Participatory budgeting: a significant contribution to participatory democracy (Cabannes, Environment and Urbanization)",
+   "url": "https://www.iied.org/sites/default/files/pdfs/migrate/G00471.pdf",
+   "date": "2004-04",
+   "relation": "Cited; already sets out PB's benefits, inclusion design and institutionalisation choices",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre (Baiocchi)",
+   "url": "",
+   "date": "2005",
+   "relation": "Earlier analysis of Porto Alegre's PB design and effects",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability (Wampler)",
+   "url": "",
+   "date": "2007",
+   "relation": "Earlier account of why PB succeeds or fails across Brazilian cities, including mayoral commitment",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Hard institutionalisation of participatory budgeting",
+   "description": "Codifying PB in law and tying it to annual economic and urban planning so it survives changes of mayor, rather than depending on the incumbent's goodwill",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0496",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0668",
+   "apt": true,
+   "note": "Origin case and its 2017 suspension"
+  },
+  {
+   "id": "A2",
+   "name": "Montevideo participatory budgeting with policy-guiding power (car tax for poorer areas)",
+   "kind": "case",
+   "apt": true,
+   "note": "Coupling budget and policy power"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1181",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Urges leaders not to present PB as a political win, with no safeguard"
+  },
+  {
+   "id": "O2",
+   "text": "PB that depends on the mayor's goodwill collapses with changes of government",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes codified rules and links to annual planning"
+  },
+  {
+   "id": "O3",
+   "text": "Participant fatigue and unmet expectations erode trust in PB",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Advises realistic expectations only"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1473",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Case Study: Participatory Budgeting in Brazil",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A student case study summarising Cabannes, Baiocchi and Wampler-era findings without a new idea.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in apt, well-documented cases (Porto Alegre, Brazil's wider experience, Montevideo).",
+   "refs": [
+    "A1",
+    "A2",
+    "C3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete design levers (inclusive sessions, codification, linkage to planning, policy power), but no account of how to secure them politically.",
+   "refs": [
+    "K1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Raises legitimisation, fatigue and fragility; only the fragility objection gets an answer, and the tiny-share objection is missed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Student report: structured headings, neutral summary voice, even paragraphs, cautious conclusions."
+ }
+}

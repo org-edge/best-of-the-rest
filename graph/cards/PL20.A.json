@@ -1,0 +1,57 @@
+{
+  "source_id": "PL20", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-11", "first_public_basis": "CERRE issue paper publication (November 2022)",
+  "claims": [
+    {"id": "C1", "text": "Most messaging users already multihome (WIK 2022: about 75% of German messenger users)", "kind": "statistic",
+     "use": "Premise of the argument that interoperability may reduce multihoming and so not help entrants",
+     "verdict": "fits", "note": "WIK's later 2023 German survey finds near-universal multihoming among interpersonal communications users (average 2.6 services for private use), consistent with the 2022 figure; the 2022 survey itself was not opened",
+     "sources": [{"url": "https://www.wik.org/fileadmin/user_upload/Unternehmen/Veroeffentlichungen/Kurzstudien/2023/WIK_Research-Brief_IOP.pdf", "title": "WIK Research Brief, Interoperability of messenger services (Germany survey)", "date": "2023-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Interoperability can substitute for multihoming, so its benefit to small rivals cannot be taken for granted", "kind": "causal",
+     "use": "Main new caution about horizontal interoperability under Art. 7",
+     "verdict": "fits", "note": "Doganoglu and Wright (2006) model compatibility and multihoming as substitutes; they conclude compatibility is still usually welfare-improving, which the paper's caution is consistent with but does not cite",
+     "sources": [{"url": "https://consortiuminfo.org/metalibrary/multihoming-and-compatibility", "title": "Doganoglu and Wright, Multihoming and compatibility (IJIO), abstract", "date": "2006-01", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Preserving end-to-end encryption across separately built messaging apps is technically hard", "kind": "empirical",
+     "use": "Justifies an opt-in regime and access licensing for interoperating services",
+     "verdict": "fits", "note": "EFF (May 2022) reports many security experts see secure interoperation as a very high hurdle; later work argues it is tractable, which does not contradict 'hard'",
+     "sources": [{"url": "https://www.eff.org/deeplinks/2022/04/eu-digital-markets-acts-interoperability-rule-addresses-important-need-raises", "title": "EFF, EU DMA interoperability rule addresses important need, raises difficult questions", "date": "2022-05-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Bourreau, Kramer and Buiten, Interoperability in Digital Markets (CERRE report)", "url": "", "date": "2022-03",
+     "relation": "Author's own earlier report covering horizontal and vertical interoperability, multihoming and implementation; this issue paper applies it to the final DMA text. Cited.", "found_by": "snowball"},
+    {"id": "P2", "title": "Scott Morton et al., Equitable Interoperability: the 'Super Tool' of Digital Platform Governance", "url": "", "date": "2021-07",
+     "relation": "Proposes regulator-overseen interoperability with licensed access and non-discriminatory terms; the paper's licensing and equivalence ideas overlap. Cited.", "found_by": "graph"},
+    {"id": "P3", "title": "European Commission Recommendation 2013/466/EU on non-discrimination and costing methodologies (equivalence of input)", "url": "", "date": "2013-09",
+     "relation": "Telecom access tool (equivalence of input/output, reference offers) the paper transposes to gatekeeper OS and messaging access. Cited.", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Doganoglu and Wright, Multihoming and compatibility", "url": "https://consortiuminfo.org/metalibrary/multihoming-and-compatibility", "date": "2006-01",
+     "relation": "Models the substitution between compatibility and multihoming that underlies the paper's caution. Not cited.", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0453", "relation": "extends"},
+    {"id": "K2", "ref": "K-0464", "relation": "describes"},
+    {"id": "K3", "name": "Telecom access-regulation toolkit for DMA interoperability", "description": "Implement DMA interoperability with telecom access tools: equivalence of input with output as fallback, reference offers, cost-sharing access prices, KPIs and audits, plus regulator-licensed access seekers and opt-in for users", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0709", "apt": true, "note": "Telecom interconnection and access pricing as the model for gatekeeper access"},
+    {"id": "A2", "name": "EU telecom equivalence of input regime (Recommendation 2013/466, Openreach-style)", "kind": "institution", "apt": true, "note": "Directly transposed as the non-discrimination standard"},
+    {"id": "A3", "name": "EECC Article 61(2)(c) interoperability powers for interpersonal communications", "kind": "institution", "apt": true, "note": "Existing EU legal basis for messaging interoperability"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0040", "resolved": true, "raised_by_paper": true, "how": "Access seekers share costs to preserve investment incentives; regulator-licensed access on objective criteria for security"},
+    {"id": "O2", "text": "Gatekeepers can sabotage or degrade interoperability through quality, latency or interface changes", "resolved": true, "raised_by_paper": true, "how": "Equivalence of input where proportionate, tiered monitoring, KPIs and audits"},
+    {"id": "O3", "ref": "OB-1047", "resolved": false, "raised_by_paper": true, "how": "Raises that interoperability may reduce multihoming and so entry, but only recommends monitoring"},
+    {"id": "O4", "text": "Letting gatekeepers design the interfaces invites circumvention through request processes, fees and security gates", "resolved": false, "raised_by_paper": false, "how": "Prefers gatekeeper-designed interfaces under regulatory scrutiny without specifying how scrutiny prevents slow-walking"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "This standard argument ignores the possible interplay between interoperability and multihoming.", "where": "Section 2.2.1"},
+    {"id": "Q2", "text": "Such sabotage tactics may be difficult and time-consuming to monitor.", "where": "Section 3.2.3"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on the author's own and Scott Morton et al.'s interoperability work; new in transposing telecom equivalence and reference-offer tools to DMA articles and in the multihoming caution.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt parallels to working telecom access regimes (interconnection, equivalence of input, EECC powers).", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 4, "reason": "Concrete implementation design (opt-in, licensing, EoI with fallback, cost-sharing prices, KPIs and audits) that regulators could apply and monitor.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 3, "reason": "Resolves investment, security and sabotage objections; leaves the multihoming trade-off and gatekeeper-designed interface circumvention open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Economist's issue paper; numbered sections, measured hedging, recommendation boxes."}
+}

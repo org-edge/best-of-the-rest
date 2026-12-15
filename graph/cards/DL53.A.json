@@ -1,0 +1,210 @@
+{
+ "source_id": "DL53",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-08-12",
+ "first_public_basis": "EA Forum post date (Open Philanthropy Cause Exploration Prize entry)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "James Madison's Virginia Plan became a major part of the US Constitution",
+   "kind": "precedent",
+   "use": "Shows a designed governance mechanism can be adopted at scale",
+   "verdict": "fits",
+   "note": "National Archives: Madison drafted it; it broadly outlined what became the Constitution",
+   "sources": [
+    {
+     "url": "https://www.archives.gov/milestone-documents/virginia-plan",
+     "title": "National Archives: Virginia Plan (1787)",
+     "date": "1787",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Successful governance mechanisms can spread quickly, as Compound's governance design did",
+   "kind": "precedent",
+   "use": "Tractability argument that good designs diffuse fast",
+   "verdict": "fits",
+   "note": "The Block (2020) says Governor Alpha launched many DeFi projects; the author notes the design was flawed (coin voting, bribery)",
+   "sources": [
+    {
+     "url": "https://www.theblock.co/research/defi-protocols/defi-governance-games-compound-and-its-governor-alpha-88681",
+     "title": "The Block: DeFi governance games: Compound and its Governor Alpha",
+     "date": "2020-12-23",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0920",
+   "use": "Polis cited as a promising mechanism already reaching real adopters"
+  },
+  {
+   "id": "C4",
+   "text": "Funding governance design has roughly a 0.3-0.6% chance of averting an existential risk, worth about $500B, a 5,000x return on $100M",
+   "kind": "statistic",
+   "use": "The cost-effectiveness case for the cause area",
+   "verdict": "unverifiable",
+   "note": "Inputs are the author's guesses, which he calls very sketchy; no external basis exists either way",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Fung and Wright (eds.): Deepening Democracy: Institutional Innovations in Empowered Participatory Governance",
+   "url": "",
+   "date": "2001-03",
+   "relation": "Earlier programme of designing and testing new participatory institutions; DL53 reframes it as a philanthropic cause",
+   "source_ref": "DL03",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Smith: Democratic Innovations: Designing Institutions for Citizen Participation",
+   "url": "",
+   "date": "2009",
+   "relation": "Established field studying designed democratic institutions (mini-publics, PB, e-democracy)",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Posner and Weyl: Radical Markets",
+   "url": "",
+   "date": "2018",
+   "relation": "Mechanism-design proposals for collective decisions (quadratic voting) promoted by a movement and experiments",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Governance Revolution",
+   "url": "",
+   "date": "2022-06-05",
+   "relation": "Earlier call for institutional experimentation via new jurisdictions and exit",
+   "source_ref": "M10",
+   "found_by": "graph"
+  },
+  {
+   "id": "P5",
+   "title": "Innovation can reboot American democracy",
+   "url": "",
+   "date": "2023-07-17",
+   "relation": "echoes",
+   "source_ref": "M09"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Governance design and formation as a cause area",
+   "description": "Funding the design of governance mechanisms expected to decide better, plus permissionless experiments (ballot initiatives, DAOs, civic nonprofits) and paths to adoption by new or crisis-hit institutions",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0430",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Virginia Plan (1787)",
+   "kind": "case",
+   "apt": true,
+   "note": "A designed scheme adopted into a constitution"
+  },
+  {
+   "id": "A2",
+   "name": "Compound Governor Alpha (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "A governance design copied rapidly across DeFi, though flawed"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0163",
+   "apt": true,
+   "note": "Polis-based deliberation feeding policy"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Governance design work gets stuck in theory and never reaches adoption",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Emphasises permissionless empirical experiments via ballot initiatives, DAOs and nonprofits"
+  },
+  {
+   "id": "O2",
+   "text": "The cost-effectiveness estimate rests on arbitrary probabilities",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes the numbers are very sketchy"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0147",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Mentions capture and misuse of powerful tools but gives no safeguard against designers or adopters building in their own advantage"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "great expected value",
+   "where": "Cost-effectiveness"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Recasts the established democratic-innovations and mechanism-design agenda as a philanthropic cause area with an experiment-first strategy.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt but thin precedents: one historical, one DeFi, one civic-tech.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete grant ideas and experiment routes, but no selection criteria, evaluation design or adoption path tied together.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the stuck-in-theory worry; the cost-effectiveness and self-serving-design objections stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Prize-entry blog post, candid first person ('handwaved', 'written in a day'), lists and TODOs, EA jargon."
+ }
+}

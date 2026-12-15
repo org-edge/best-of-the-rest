@@ -1,0 +1,49 @@
+{
+ "source_id": "DL11", "scorer": "A", "read_depth": "full",
+ "first_public": "2023-06", "first_public_basis": "Accepted manuscript (Southampton ePrints AAM dated 2023; accepted 4 June 2023, online first 2023 with DOI 10.1080/1369118X.2023.2230286); issue publication July 2024",
+ "claims": [
+  {"id": "C1", "ref": "CL-0905", "use": "the case's baseline: Polis split the Uber conversation into two groups while surfacing consensus statements"},
+  {"id": "C2", "ref": "CL-0906", "use": "why the sorting matters: vTaiwan outputs fed ride-hailing regulation"},
+  {"id": "C3", "text": "Polis groups participants from agree/disagree/pass votes alone, with no use of comment text and no reply threads, so reframings in comments cannot register in the clustering", "kind": "empirical",
+   "use": "core mechanism behind the paper's critique of vote-only sorting",
+   "verdict": "fits",
+   "note": "Small et al. describe vote-only PCA plus two-stage k-means (K 2-5 by silhouette) with no NLP and intentionally no threads.",
+   "sources": [{"url": "https://Www.Gwern.net/doc/sociology/2021-small.pdf", "title": "Small et al., Polis: Scaling Deliberation by Mapping High Dimensional Opinion Spaces (Recerca 26(2))", "date": "2021", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Displaying the vTaiwan Uber participants as two distinct opinion groups may have hardened a spectrum of overlapping views into pro- and anti-Uber camps", "kind": "causal",
+   "use": "the paper's central worry about algorithmic sorting of publics",
+   "verdict": "unverifiable",
+   "note": "Rests on the authors' own reanalysis of non-public time-sliced data; they concede they cannot tell whether the split caused or reflected polarisation, and Small et al. note no study has measured display effects.",
+   "sources": [{"url": "https://Www.Gwern.net/doc/sociology/2021-small.pdf", "title": "Small et al., Polis (Recerca)", "date": "2021", "stance": "context", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Tseng, Algorithmic empowerment: a comparative ethnography of two open-source algorithmic platforms - Decide Madrid and vTaiwan (Big Data & Society)", "url": "https://eprints.soton.ac.uk/497972/1/tseng-2022-algorithmic-empowerment-a-comparative-ethnography-of-two-open-source-algorithmic-platforms-decide-madrid-and.pdf", "date": "2022-09", "relation": "Same Uber case and same argument that opinion-group sorting reorders which views are visible; DL11 adds network visualisations of daily time slices", "found_by": "snowball"},
+  {"id": "P2", "title": "Gillespie, The Relevance of Algorithms ('calculated publics')", "url": "", "date": "2014", "relation": "General claim that algorithms construct the publics they claim to represent; DL11 tests it on a deliberation tool", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Venturini and Latour, The Social Fabric: digital traces and quali-quantitative methods", "url": "", "date": "2010", "relation": "Source of the quali-quantitative network method that DL11 applies", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Small et al., Polis: Scaling Deliberation by Mapping High Dimensional Opinion Spaces", "url": "https://Www.Gwern.net/doc/sociology/2021-small.pdf", "date": "2021", "relation": "Designers' account of the clustering and consensus logic that DL11 critiques", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0430", "relation": "critiques"},
+  {"id": "K2", "name": "Sorting publics by shared stakes rather than opinions", "description": "Deliberation platforms cluster or display participants by what is at stake for them (e.g. an 'important to me' signal) instead of by agree/disagree patterns, and expose group formation over time with bipartite network views", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0163", "apt": true, "note": "the case studied"},
+  {"id": "A2", "ref": "PR-0029", "apt": true, "note": "Madrid and Barcelona platforms mentioned for comparison"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0969", "resolved": false, "raised_by_paper": true, "how": "Shows moderators seeded, deleted and reworded comments but cannot separate their effect from the algorithm's."},
+  {"id": "O2", "text": "Opinion groups are needed to find cross-group consensus, so hiding or blurring them removes Polis's bridging function", "resolved": false, "raised_by_paper": true, "how": "Named as a paradox; the proposed fixes (more groups, stake-based sorting) are not tested against it."},
+  {"id": "O3", "text": "A single reanalysed case without counterfactual data cannot show that algorithmic sorting changed opinions", "resolved": false, "raised_by_paper": true, "how": "Conceded as a limitation."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "a consequential choice which shapes the exercise", "where": "on moderators rewording comments"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Applies quali-quantitative network methods to Polis data; the argument that sorting shapes the public largely repeats Tseng (2022) and calculated-publics work.", "refs": ["P1", "P2", "P3"]},
+  "anchoring": {"score": 3, "reason": "Grounded in one real, apt case (vTaiwan Uber) with brief reference to other civic platforms.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 3, "reason": "Concrete design tweaks (more groups, importance vote, stake-based sorting, open time-series data) are sketched but not specified or tested.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 2, "reason": "Limitations and the consensus paradox are named candidly but none is resolved.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Academic STS prose, reflexive and hedged, with long methodological passages and many figures."}
+}

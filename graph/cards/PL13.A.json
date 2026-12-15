@@ -1,0 +1,46 @@
+{
+  "source_id": "PL13", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-01", "first_public_basis": "Earlier version 'Dominating Ancillary Product Markets via Self-Preferencing' (Li) posted for the TSE 2025 digital economics conference, citing events to late 2024; current Decarolis-Li version posted by Georgetown KGI January 2026",
+  "claims": [
+    {"id": "C1", "text": "The French Competition Authority found Google's ad server and ad exchange favoured each other and imposed commitments giving rival SSPs fair access to auction information", "kind": "precedent", "use": "Defines the natural experiment and the one-sided behavioural remedy whose welfare effect the paper estimates",
+     "verdict": "fits", "note": "Decision 21-D-11 (7 June 2021): EUR 220m fine; commitments on access to auction-process information for third-party SSPs, monitored by a trustee",
+     "sources": [{"url": "https://autoritedelaconcurrence.fr/en/press-release/autorite-de-la-concurrence-hands-out-eu220-millions-fine-google-favouring-its-own", "title": "Autorité de la concurrence: EUR 220m fine on Google for favouring its own ad tech services", "date": "2021-06-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "After Google's data-sharing commitment took effect in June 2022, publisher revenue and advertiser counts fell in France relative to a synthetic control", "kind": "empirical", "use": "Main evidence that a seller-side-only remedy lowered welfare, feeding the structural counterfactuals",
+     "verdict": "unverifiable", "note": "Rests on proprietary Similarweb/SEMrush data with no independent replication; Google said some changes would roll out more widely, which the paper does not discuss as a threat to the France-versus-control design",
+     "sources": [{"url": "https://techcrunch.com/2021/06/07/france-fines-google-268m-for-adtech-abuses-and-gets-interoperability-commitments", "title": "TechCrunch: France fines Google for adtech abuses and gets interoperability commitments", "date": "2021-06-07", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Whinston, Tying, Foreclosure, and Exclusion (American Economic Review)", "url": "https://www.jstor.org/stable/2006742", "date": "1990", "relation": "Already showed leveraging a monopoly into an adjacent market can be profitable, contrary to the single-monopoly-profit view; this paper adds two-sided platform structure and welfare on both sides", "found_by": "vocabulary"},
+    {"id": "P2", "title": "de Cornière & Taylor, A model of biased intermediation (RAND Journal of Economics)", "url": "https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12299", "date": "2019", "relation": "Already showed platform bias toward own or affiliated products can raise or lower consumer welfare", "found_by": "snowball"},
+    {"id": "P3", "title": "Padilla, Perkins & Piccolo, Self-Preferencing in Markets with Vertically Integrated Gatekeeper Platforms (Journal of Industrial Economics)", "url": "https://onlinelibrary.wiley.com/doi/10.1111/joie.12287", "date": "2022", "relation": "Already modelled gatekeeper self-preferencing in a complementary downstream market and its welfare effects; not cited in the visible text", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Hagiu, Teh & Wright, Should platforms be allowed to sell on their own marketplaces? (RAND)", "url": "https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12408", "date": "2022", "relation": "Already analysed dual-mode platforms, self-preferencing bans and structural separation", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Two-sided remedy design for gatekeeper self-preferencing", "description": "Remedies against cross-market self-preferencing raise welfare only if they also close the quality or valuation gap on the other market side (e.g. advertisers), since seller-side-only access or divestiture can reduce total surplus", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0423", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "French Competition Authority Google ad tech decision and commitments (2021)", "kind": "case", "apt": true, "note": "Real one-sided behavioural remedy used as the natural experiment"},
+    {"id": "A2", "name": "EC and US DOJ proposals to divest Google's AdX", "kind": "case", "apt": true, "note": "Structural remedy evaluated in counterfactual"},
+    {"id": "A3", "name": "Apple's new fees after the EU anti-steering fine (2024)", "kind": "case", "apt": true, "note": "Shows a gatekeeper re-pricing around a one-sided remedy"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Chicago School: a monopolist gains nothing by leveraging into an adjacent market unless its product is better", "resolved": true, "raised_by_paper": true, "how": "Model shows self-preferencing can pay even with an inferior ancillary service"},
+    {"id": "O2", "text": "Self-preferencing always harms platform users", "resolved": true, "raised_by_paper": true, "how": "Sellers gain whenever it is profitable; buyers gain if they prefer the gatekeeper's service"},
+    {"id": "O3", "text": "Remedies against self-preferencing always improve welfare", "resolved": true, "raised_by_paper": true, "how": "Estimates the FCA remedy and divestiture as welfare-reducing unless the buyer side gap closes"},
+    {"id": "O4", "text": "The model assumes no competition in the primary market and a simplified structure", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation"},
+    {"id": "O5", "text": "The France-versus-synthetic-control estimate may be confounded by wider rollout of Google's changes and 2022 ad-market shocks", "resolved": false, "raised_by_paper": false, "how": "Robustness checks vary method and sample but not the treatment definition"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Effective regulation must account for the bilateral nature of digital platforms", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Leverage profitability (Whinston), welfare-ambiguous bias (de Cornière and Taylor) and gatekeeper self-preferencing models (Padilla et al.) precede it; the two-sided remedy test with a real natural experiment is a new application", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Grounded in real remedies (FCA, AdX divestiture proposals, Apple), but these calibrate the model rather than show working parallels", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 4, "reason": "A formal model ties incentives to welfare, with estimated thresholds remedies must meet, giving regulators a testable criterion", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the Chicago, always-harm and always-help views, but the empirical identification and primary-market assumptions are open", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Standard economics working paper: formal propositions, figures and tables, dry register; a few press quotes for colour"}
+}

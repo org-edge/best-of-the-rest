@@ -1,0 +1,50 @@
+{
+  "source_id": "DA40", "scorer": "A", "read_depth": "full", "first_public": "2023-10-01", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Government datasets treated as public domain embed proprietary CUSIP codes whose redistribution requires a licence", "kind": "empirical",
+     "use": "Main example that 'free' public data carries hidden licence constraints",
+     "verdict": "fits", "note": "CUSIP Global Services terms on the MSRB EMMA site bar downloading CUSIPs, and redistribution is restricted",
+     "sources": [{"url": "https://reason.org/commentary/class-action-lawsuits-against-cusip-could-improve-government-transparency", "title": "Class action lawsuits against CUSIP could improve government transparency (Reason)", "date": "2022-03-18", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Federal data has moved away from Dun & Bradstreet identifiers, but historical records still use them", "kind": "empirical",
+     "use": "Example of licence and identifier legacy in public data",
+     "verdict": "fits", "note": "The federal government replaced DUNS with the SAM-generated UEI on 4 April 2022; older award records predate the switch",
+     "sources": [{"url": "https://www.crowell.com/en/insights/client-alerts/goodbye-duns-system-for-award-management-full-transition-to-new-uei-next-week", "title": "Goodbye DUNS: SAM full transition to new UEI (Crowell)", "date": "2022-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Some public registries, such as Delaware's Division of Corporations, ban automated access without offering bulk downloads", "kind": "empirical",
+     "use": "Example of machine-readability barriers to public records",
+     "verdict": "unverifiable", "note": "The current entity search page prohibits data mining and automated tools, but no copy dated before October 2023 confirming the ban was opened",
+     "sources": [{"url": "https://icis.corp.delaware.gov/ecorp/EntitySearch/NameSearch.aspx", "title": "Delaware Division of Corporations entity search", "date": "2026-12", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "The USPS plans to stop publishing population migration data", "kind": "empirical",
+     "use": "Example of source-driven schema loss",
+     "verdict": "unverifiable", "note": "Not checked against a USPS source; offered without a link in the text read", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Benefits, Adoption Barriers and Myths of Open Data and Open Government (Janssen, Charalabidis, Zuiderwijk)", "url": "", "date": "2012", "relation": "Catalogues barriers to using open data (quality, formats, licences, documentation); the post adds practitioner detail on revisions, schema drift and intermediary costs; not cited", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Bitemporal History (Martin Fowler)", "url": "", "date": "2021", "relation": "Cited source for point-in-time data modelling", "found_by": "terms"},
+    {"id": "P3", "title": "Free as in freedom, not as in beer (Part 1)", "url": "https://magis.substack.com/p/free-as-in-freedom-not-as-in-beer", "date": "2023-02-14", "relation": "Author's own first part; this post continues it", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Hidden cost of free open government data", "description": "Open government data is free to obtain but costly to use: unpublished revisions, schema drift, inherited licences, anti-scraping barriers, mixed formats and scattered documentation, costs that intermediaries absorb and resell", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0640", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Snowflake Time Travel and bitemporal databases", "kind": "analogy", "apt": true, "note": "Technical model for keeping revision history"},
+    {"id": "A2", "name": "FRED and Data Commons as upstream public-data aggregators", "kind": "institution", "apt": true, "note": "Shows aggregators inherit source problems"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The problems stem from publishers' technical weakness and should be fixed upstream (e.g. raw sources in public version control), not by private intermediaries", "resolved": false, "raised_by_paper": false, "how": "Raised by a commenter; the post does not reply"},
+    {"id": "O2", "ref": "OB-1264", "resolved": false, "raised_by_paper": false, "how": "Not addressed: a commercial intermediary profiting from repackaged public data"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Why shouldn't public records be public?", "where": "machine readability"},
+    {"id": "Q2", "text": "We have failed if someone looking for data we publish does not find it.", "where": "documentation"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Restates known open data use barriers (P1) from a vendor's angle; the revision-history and licence-inheritance detail is useful but not a new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 2, "reason": "Technical analogies (A1, A2) are apt but there are no precedents for fixing the problem at the source or in policy.", "refs": ["A1", "A2", "C1", "C2"]},
+    "mechanism":  {"score": 2, "reason": "Describes the firm's internal practices (snapshots, logs, consolidated schemas) but proposes no public mechanism.", "refs": ["K1", "Q1", "Q2"]},
+    "resilience": {"score": 1, "reason": "Raises no objections; the upstream-fix and commercial-capture critiques go unanswered.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Practitioner field notes with numbered sections, footnotes and a hiring plug; candid, low drama, occasional rhetorical question."}
+}

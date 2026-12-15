@@ -1,0 +1,52 @@
+{
+  "source_id": "SC26", "scorer": "A", "read_depth": "full", "first_public": "2026-03-31", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The Pendleton Act covered few federal positions for decades, so it was not the real start of capable US bureaucracy", "kind": "empirical",
+     "use": "Grounds the thesis that hiring of experts, not civil service law, built capacity", "verdict": "fits",
+     "note": "National Archives: initially about 10% of roughly 132,000 federal employees, broadened over later decades",
+     "sources": [{"url": "https://www.archives.gov/milestone-documents/pendleton-act", "title": "National Archives, Pendleton Act (1883)", "date": "2022", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "About two-thirds of top USDA appointees in 1910 held graduate degrees", "kind": "statistic",
+     "use": "Main evidence that early USDA was staffed by real subject experts", "verdict": "unverifiable",
+     "note": "Unsourced in the interview; not found in Hawickhorst's USDA reorganization essay or Carpenter's book summary",
+     "sources": []},
+    {"id": "C3", "text": "The Bureau of Public Roads' work laid the groundwork for the Interstate Highway System", "kind": "precedent",
+     "use": "Example of what expert subject bureaus achieved", "verdict": "fits",
+     "note": "FHWA history: BPR's 1938-39 studies called for toll-free express highways and its successor designated the interstate network in 1947",
+     "sources": [{"url": "https://www.fhwa.dot.gov/highwayhistory/moment/roosevelt.cfm", "title": "FHWA, Highway history: Roosevelt and the Interstate", "date": "2017", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Reorganizing agencies by function (research, grants, regulation) rather than subject in the 1930s-1950s undid much of their capability", "kind": "causal",
+     "use": "The interview's central causal thesis ('original sin')", "verdict": "unverifiable",
+     "note": "Rests on Hawickhorst's own historical reading; no independent performance evidence offered or found either way",
+     "sources": [{"url": "https://thefai.org/posts/the-high-tide-of-reform-usda-reorganization-1900-1960", "title": "Hawickhorst, The High Tide of Reform: USDA Reorganization 1900-1960", "date": "2024-11-21", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The Forging of Bureaucratic Autonomy (Carpenter)", "url": "https://press.princeton.edu/node/54675", "date": "2001", "relation": "Already explains USDA and Post Office capacity by expert mid-level officials building reputations and coalitions; the interview adds the functional-reorganization decline story", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The High Tide of Reform: USDA Reorganization 1900-1960 (Hawickhorst)", "url": "https://thefai.org/posts/the-high-tide-of-reform-usda-reorganization-1900-1960", "date": "2024-11-21", "relation": "The guest's own earlier essay setting out the subject-versus-function thesis; the interview popularises it", "found_by": "terms"},
+    {"id": "P3", "title": "Building a New American State (Skowronek)", "url": "", "date": "1982", "relation": "Classic account that Pendleton-era reform was slow and patchy and that administrative capacity came from later state-building", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Subject-matter versus functional organization of agencies", "description": "Agencies organised around a subject (insects, soils, roads) staffed by its experts outperform those reorganised by function (research, grants, regulation); the 1930s-1950s shift to functional organization eroded US bureaucratic capability", "relation": "describes"},
+    {"id": "K2", "ref": "K-0390", "relation": "extends"},
+    {"id": "K3", "ref": "K-0507", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "USDA scientific bureaus (Entomology, Soils, Forest Service) c.1890-1920", "kind": "institution", "apt": true, "note": "Expert-led subject bureaus credited with research and outreach to farmers"},
+    {"id": "A2", "ref": "PR-0718", "apt": true, "note": "Post Office patronage and later reform as the contrast case"},
+    {"id": "A3", "name": "Army bureau system with long-serving chiefs (Quartermaster under Meigs)", "kind": "institution", "apt": true, "note": "Long tenure and subject focus as a model of capable administration"},
+    {"id": "A4", "name": "Bureau of Public Roads and the Interstate Highway System", "kind": "case", "apt": true, "note": "Expert bureau whose planning fed the Interstate network"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Differences in government performance reflect scale, statutory burden and rising IT expectations, not a loss of expert talent", "resolved": false, "raised_by_paper": false, "how": "Raised in a reader comment, not addressed in the piece"},
+    {"id": "O2", "text": "Subject-based bureaus serving one clientele are prone to capture by that clientele", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "The praised bureaus may be survivors; failed subject bureaus of the same era are not examined, so the comparison is selective", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "original sin", "where": "On 1930s-1950s functional reorganization"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Expert-bureau capacity is Carpenter's thesis, and the functional-reorganization decline story was already set out in the guest's own 2024 essay; the interview popularises both.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Rich, apt historical cases (USDA bureaus, Army bureaus, Public Roads, Post Office), though drawn only from the US.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Proposals are goals (recruit experts, rebuild subject agencies, fix hiring) with no design for how reorganization would be done or tested.", "refs": ["Q1", "C4"]},
+    "resilience": {"score": 1, "reason": "No objection is answered: scale and statutory burden, capture of subject bureaus and survivorship are all left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Conversational podcast-transcript interview with asides, jokes and digressions; loose, human-typical rhythm and exclamatory title."}
+}

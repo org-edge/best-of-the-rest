@@ -1,0 +1,55 @@
+{
+  "source_id": "EI25", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-09",
+  "first_public_basis": "Issue One PDF upload path dated September 2022; report dated September 2022",
+  "claims": [
+    {"id": "C1", "ref": "CL-1238", "use": "Scale of threats to election officials, basis for protection funding"},
+    {"id": "C2", "text": "About one in five local election officials say they are likely to leave before 2024 (Brennan Center 2022 survey)", "kind": "statistic",
+     "use": "Shows a workforce exodus that motivates the call for funding and protection",
+     "verdict": "fits", "note": "Brennan/Benenson survey of 596 local officials, Feb 2022; about one in five likely to leave; most common reasons political attacks and stress",
+     "sources": [{"url": "https://www.npr.org/2022/03/10/1085425464/1-in-5-local-election-officials-say-theyre-likely-to-quit-before-2024", "title": "1 in 5 local election officials say they're likely to quit before 2024", "date": "2022-03-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The DOJ Election Threats Task Force reviewed over 1,000 hostile or harassing contacts against election workers, about 11% of which warranted federal criminal investigation", "kind": "statistic",
+     "use": "Official evidence that threats are widespread and that existing enforcement reaches only a fraction",
+     "verdict": "fits", "note": "DOJ readout of 1 Aug 2022 gives over 1,000 contacts, about 11% meeting the investigation threshold, four cases charged",
+     "sources": [{"url": "https://www.justice.gov/archives/opa/pr/readout-election-threats-task-force-briefing-election-officials-and-workers", "title": "Readout of Election Threats Task Force Briefing with Election Officials and Workers", "date": "2022-08-01", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The most critical election security measures need over $2 billion over five years (Brennan Center estimate), far above what Congress has provided", "kind": "statistic",
+     "use": "Underpins the recommendation of significant, regular federal investment",
+     "verdict": "fits", "note": "Brennan's 2019 estimate is about $2.153 billion over five years for the most critical measures; congressional grants of $425m (2019) and $400m (2020) are well below",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/analysis-opinion/what-does-election-security-cost", "title": "What Does Election Security Cost?", "date": "2019-08-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Ramachandran (Brennan Center/BPC), Election Officials Under Attack", "url": "https://docs.house.gov/meetings/HA/HA00/20210728/113971/HHRG-117-HA00-Wstate-RamachandranG-20210728.pdf", "date": "2021-06-16", "relation": "Same diagnosis and most of the same asks (security and privacy funding, protection from partisan interference); EI25 adds officials' profiles and a funding history", "source_ref": "EI24", "found_by": "graph"},
+    {"id": "P2", "title": "Brennan Center, What Does Election Security Cost?", "url": "https://www.brennancenter.org/our-work/analysis-opinion/what-does-election-security-cost", "date": "2019-08-15", "relation": "Earlier case for sustained federal funding of election infrastructure, which EI25 repeats", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hasen, Election Meltdown", "url": "https://yalebooks.yale.edu/book/9780300248197/election-meltdown/", "date": "2020-02", "relation": "Earlier account of distrust, disinformation and partisan pressure on election administration", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0538", "relation": "extends"},
+    {"id": "K2", "ref": "K-0442", "relation": "describes"},
+    {"id": "K3", "ref": "K-0452", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0827", "apt": true, "note": "HAVA grants as the vehicle for federal election funding; 2019 and 2020 appropriations"},
+    {"id": "A2", "ref": "PR-0740", "apt": true, "note": "Basis for its call to update the Electoral Count Act"},
+    {"id": "A3", "name": "2020 private election grants (Center for Tech and Civic Life, Zuckerberg-Chan funding)", "kind": "case", "apt": true, "note": "Shows the funding gap that private money filled in 2020 and the backlash that followed"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Machine counting is less trustworthy than full hand counts", "resolved": true, "raised_by_paper": true, "how": "Cites election-science evidence that machines count more accurately than hand tallies"},
+    {"id": "O2", "text": "Ballot drop boxes are insecure", "resolved": true, "raised_by_paper": true, "how": "Officials explain custody and argue drop boxes are more secure than mail"},
+    {"id": "O3", "ref": "OB-1282", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Private funding of election offices invites partisan influence, so states banned it", "resolved": false, "raised_by_paper": true, "how": "Notes bipartisan officials called it necessary, but offers no safeguard if private money returns"},
+    {"id": "O5", "text": "Recurring federal election funding is fiscally and politically unlikely in a divided Congress", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a race without a finish line", "where": "Jim Condos on cybersecurity"},
+    {"id": "Q2", "text": "Elections are people driven.", "where": "Barb Byrum profile"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Diagnosis and asks largely repeat the 2021 Brennan/BPC report and Brennan's funding case; its additions are officials' profiles and a funding history.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable precedents (HAVA grants, Electoral Count Act, 2020 private funding) but no comparisons with working models elsewhere.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Recommendations are goals (significant regular investment, more protection) without amounts, vehicles or delivery design.", "refs": ["K1", "C4"]},
+    "resilience": {"score": 3, "reason": "Rebuts hand-count and drop-box objections with evidence, but leaves federalism, private-funding and feasibility objections open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Explainer for a general audience: short sections, statistic call-outs, pull quotes and personal profiles of officials"}
+}

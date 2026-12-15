@@ -1,0 +1,240 @@
+{
+ "source_id": "EI44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-04",
+ "first_public_basis": "Guardian essay, April 2018 (reprinted on Schneier blog 2018-04-20)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The 2007 California and Ohio voting-system reviews found exploitable vulnerabilities in nearly every component, allowing undetectable tally changes and log erasure, some needing only poll-worker access",
+   "kind": "empirical",
+   "use": "Main evidence that voting computers are insecure",
+   "verdict": "fits",
+   "note": "EVEREST team paper documents tally alteration, log erasure and poll-worker attacks across components",
+   "sources": [
+    {
+     "url": "https://www.usenix.org/legacy/event/evt08/tech/full_papers/butler/butler_html/index.html",
+     "title": "Systemic Issues in the Hart InterCivic and Premier Voting Systems (EVT 2008)",
+     "date": "2008-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "At DEF CON 2017 attendees compromised every one of about 25 pieces of election equipment over a weekend",
+   "kind": "empirical",
+   "use": "Shows ease of attack on current equipment",
+   "verdict": "fits",
+   "note": "Report: every piece of equipment was effectively breached",
+   "sources": [
+    {
+     "url": "https://harris.uchicago.edu/files/cpi_-_def_con_25_report_-_final_3.pdf",
+     "title": "DEF CON 25 Voting Machine Hacking Village report",
+     "date": "2017-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In 2016 attackers changed voters' party affiliations in registration records before a primary",
+   "kind": "empirical",
+   "use": "Evidence that voter rolls are a live target, motivating write-once backups",
+   "verdict": "fits",
+   "note": "Riverside County DA: party affiliations changed via the state site; the 'hundreds' count is not confirmed in the page read",
+   "sources": [
+    {
+     "url": "https://www.kpbs.org/news/2017/jul/24/da-hackers-penetrated-voter-registrations-2016-thr/",
+     "title": "DA: Hackers Penetrated Voter Registrations In 2016 Through State's Election Site",
+     "date": "2017-07-24",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0801",
+   "use": "Risk-limiting audits scaled to the margin as the check on machine counts"
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0791",
+   "use": "Ballot secrecy rules out bank-style security, so internet voting is unsafe and paper is needed"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "On the notion of 'software independence' in voting systems (Rivest and Wack)",
+   "url": "https://people.csail.mit.edu/rivest/RivestWack-OnTheNotionOfSoftwareIndependenceInVotingSystems.pdf",
+   "date": "2006-07",
+   "relation": "Already set the paper-record requirement the essay relies on",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "A Gentle Introduction to Risk-Limiting Audits (Lindeman and Stark, IEEE S&P)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf",
+   "date": "2012-03",
+   "relation": "The audit method the essay recommends",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "What's Wrong with Electronic Voting Machines? (Schneier, openDemocracy)",
+   "url": "https://www.schneier.com/essays/archives/2004/11/whats_wrong_with_ele.html",
+   "date": "2004-11",
+   "relation": "Author's own earlier essay with the same paper-ballot argument",
+   "found_by": "terms"
+  },
+  {
+   "id": "P4",
+   "title": "Securing the Vote: Protecting American Democracy (National Academies)",
+   "url": "https://nap.nationalacademies.org/catalog/25120",
+   "date": "2018-09",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0399",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0385",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0386",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "California Top-to-Bottom Review and Ohio EVEREST voting system studies (2007)",
+   "kind": "case",
+   "apt": true,
+   "note": "Independent expert audits of certified systems"
+  },
+  {
+   "id": "A2",
+   "name": "DEF CON Voting Village (2017)",
+   "kind": "case",
+   "apt": true,
+   "note": "Public test of election equipment"
+  },
+  {
+   "id": "A3",
+   "name": "Independent national election commissions abroad",
+   "kind": "institution",
+   "apt": true,
+   "note": "Proposed in place of partisan observers; named generally, not analysed"
+  },
+  {
+   "id": "A4",
+   "name": "DHS designation of elections as critical infrastructure (2017)",
+   "kind": "case",
+   "apt": true,
+   "note": "Cited as a start"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1280",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Touchscreens that print paper ballots serve voters with disabilities"
+  },
+  {
+   "id": "O2",
+   "text": "Voters cannot individually verify their vote without breaking the secret ballot",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Keeps anonymity to prevent coercion and relies on paper plus audits for collective verification"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1278",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes the $380m is not enough but gives no funding plan"
+  },
+  {
+   "id": "O4",
+   "text": "Voters rarely check machine-printed paper records, so printouts from touchscreen machines may not reflect voter intent",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O5",
+   "text": "National election standards conflict with US state and local control of election administration",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Calls on Congress without addressing federalism"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "convince the loser that they lost",
+   "where": "opening"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the paper-record, software-independence and risk-limiting audit programme from earlier work, including the author's own 2004 essay; packaging voter-roll backups with it is the modest addition.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt, well-documented precedents: state source-code reviews, DEF CON, the critical infrastructure designation, independent commissions abroad.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete, testable measures (hand-marked optical-scan paper, RLAs before certification, write-once roll logs, printed rolls at polls) that tie together; funding and federal path are thin.",
+   "refs": [
+    "C4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers accessibility and secrecy objections; funding, federalism and unverified printouts stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Clear op-ed prose, numbered-feeling proposal list, a strong opening aphorism, little hype."
+ }
+}

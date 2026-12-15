@@ -1,0 +1,49 @@
+{
+ "source_id": "DL57", "scorer": "A", "read_depth": "full",
+ "first_public": "2017-09", "first_public_basis": "Working paper posted on the first author's BU site (files/2017/09); journal FirstView 2018, print 2019",
+ "claims": [
+  {"id": "C1", "ref": "CL-1520", "use": "Core finding: commenters at planning and zoning meetings are older, male, long-term residents, homeowners and frequent voters, and 63% of comments oppose new housing"},
+  {"id": "C2", "text": "In the 2010 Massachusetts referendum on repealing Chapter 40B, about 58% of voters opposed repeal, so meeting opposition to housing far exceeds electorate opinion",
+   "kind": "statistic", "use": "Benchmark showing meeting participants are more anti-housing than the electorate (roughly a 40-point gap)",
+   "verdict": "fits", "note": "Question 2 failed 41.8% yes to 58.2% no; the comparison of affordable-housing support with all-project opposition is a proxy, which the authors defend as conservative",
+   "sources": [{"url": "https://ballotpedia.org/Massachusetts_Repeal_of_40B,_the_Affordable_Housing_Law_(2010)", "title": "Ballotpedia: Massachusetts Question 2 (2010)", "date": "2010-11", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Neighbour opposition at discretionary land-use hearings delays, shrinks or kills housing projects, so unequal participation shapes housing supply",
+   "kind": "causal", "use": "Links participation inequality to policy outcomes, the reason the bias matters",
+   "verdict": "fits", "note": "Shown through case studies, interviews and a mayors' survey rather than causal identification; consistent with prior Greater Boston evidence that local regulation cuts supply",
+   "sources": [{"url": "https://www.nber.org/papers/w12601", "title": "Glaeser and Ward: The causes and consequences of land use regulation: Evidence from Greater Boston (NBER WP 12601)", "date": "2006-10", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Fischel: The Homevoter Hypothesis", "url": "", "date": "2001", "relation": "Theorises homeowners as the dominant, value-protecting force in local land-use politics; DL57 supplies direct individual-level evidence of who participates and how", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Schlozman, Verba and Brady: The Unheavenly Chorus", "url": "", "date": "2012", "relation": "Documents unequal political voice by class and age in national participation; DL57 extends to local land-use participation with behavioural data", "found_by": "snowball"},
+  {"id": "P3", "title": "Fung: Varieties of Participation in Complex Governance", "url": "https://doi.org/10.1111/j.1540-6210.2006.00667.x", "date": "2006-12", "relation": "Warns open, self-selected participation draws unrepresentative participants; DL57 measures that bias in a real setting", "found_by": "snowball"},
+  {"id": "P4", "title": "Hankinson: When Do Renters Behave Like Homeowners? High Rent, Price Anxiety, and NIMBYism", "url": "", "date": "2018", "relation": "contemporaneous survey-based study of local opposition to housing; complementary method", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0607", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0627", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Massachusetts Chapter 40B comprehensive permit law and 2010 repeal referendum", "kind": "case", "apt": true, "note": "Used as the electorate benchmark for housing attitudes"},
+  {"id": "A2", "name": "Cambridge and Worcester housing project hearings (2015-17)", "kind": "case", "apt": true, "note": "Cases where neighbour opposition cut density, added parking or led to withdrawal"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Meeting opposition may simply reflect participants' demographics rather than a distinct anti-housing bias", "resolved": true, "raised_by_paper": true, "how": "Age and gender predict attending but not opposing among attendees"},
+  {"id": "O2", "text": "The findings come from one state with unusually strong local control and may not generalise", "resolved": false, "raised_by_paper": true, "how": "Argues patterns likely generalise and reviews other cities' codes, but cannot test it"},
+  {"id": "O3", "ref": "OB-1595", "resolved": false, "raised_by_paper": false, "how": "The referendum benchmark is abstract support for a law; the paper defends it as conservative on another ground but does not address the abstract-versus-nearby gap"},
+  {"id": "O4", "ref": "OB-1594", "resolved": false, "raised_by_paper": false, "how": "Argues hearings matter because permitting is discretionary but gives no estimate of their weight relative to the codes"},
+  {"id": "O5", "ref": "OB-1558", "resolved": false, "raised_by_paper": false, "how": "Renters are underrepresented, but whether more renters would support housing is not shown"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "delay is the biggest enemy of development", "where": "Interview with housing lawyer"},
+  {"id": "Q2", "text": "the voices of abutters carry a lot of weight", "where": "Interview, Milwaukee alderman"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Homeowner dominance and unequal voice were theorised and shown in surveys before; the new contribution is matching meeting minutes to voter files to measure who actually participates and what they say.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+  "anchoring": {"score": 4, "reason": "Anchored in an electorate benchmark, detailed project cases and interviews, all apt to the setting.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 2, "reason": "The remedies (notify renters, restructure hearings) are brief suggestions with no design or test; the authors say the bias is hard to fix.", "refs": ["Q1"]},
+  "resilience": {"score": 3, "reason": "The main alternative explanation (demographics) is tested and answered, but generalisability, the weight of hearings against codes and renters' own preferences stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Standard political science article: careful hedging, tables and regression output, illustrative quotes from minutes; US spelling."}
+}

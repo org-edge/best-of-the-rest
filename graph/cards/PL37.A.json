@@ -1,0 +1,56 @@
+{
+  "source_id": "PL37", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-07-08", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "X acted on extremely racist posts only when they were reported as illegal, not when reported as hate, abuse or harassment", "kind": "empirical",
+     "use": "shows the current OSA regime lets platforms exploit classification wriggle room, motivating platform-owned classification", "verdict": "fits",
+     "note": "British Future tests (May 2026): reports filed as hate/abuse mostly ignored, those filed as illegal acted on.",
+     "sources": [{"url": "https://k24.digital/news/x-accused-of-giving-racists-impunity-after-refusing-to-bar-n-and-p-word-posts", "title": "X accused of giving racists impunity (Guardian, republished)", "date": "2026-06-14", "stance": "supports", "read": true},
+                 {"url": "https://www.politicshome.com/news/article/x-accused-failing-remove-racist-abuse-despite-new-ofcom-commitments", "title": "X accused of failing to remove racist abuse despite new Ofcom commitments", "date": "2026-05-20", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Ofcom took about 13 months to fine a suicide forum linked to over a hundred UK deaths £950,000", "kind": "empirical",
+     "use": "evidence that Ofcom's enforcement is slow and light-touch", "verdict": "fits",
+     "note": "Fine announced 13 May 2026 after an investigation opened April 2025; campaigners link about 130 deaths.",
+     "sources": [{"url": "https://www.thestar.com.my/tech/tech-news/2026/05/14/uk-fines-online-suicide-forum-linked-to-130-deaths", "title": "UK fines online suicide forum linked to 130 deaths", "date": "2026-05-14", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Australia's under-16 ban covers Facebook, Instagram, Reddit, Snapchat, Threads, TikTok, Twitch, X and YouTube but excludes WhatsApp, Roblox and Discord", "kind": "empirical",
+     "use": "illustrates that regulation must first define what counts as social media", "verdict": "fits",
+     "note": "eSafety list as of Dec 2025 matches; exclusions come from ministerial rules for messaging and gaming services.",
+     "sources": [{"url": "https://www.esafety.gov.au/node/2109", "title": "eSafety: Social media 'ban' or delay FAQs", "date": "2026-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "EU e-Commerce Directive Article 14 hosting safe harbour (knowledge-and-takedown)", "url": "", "date": "2000", "relation": "notice-triggered loss of hosting immunity, the core of the proposed publisher-liability tier", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Germany's Network Enforcement Act (NetzDG)", "url": "", "date": "2017", "relation": "fixed-deadline removal of notified illegal content by large platforms with heavy fines", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Protecting Americans from Dangerous Algorithms Act / Justice Against Malicious Algorithms Act", "url": "https://www.congress.gov/117/bills/s3029/BILLS-117s3029is.htm", "date": "2021", "relation": "removes liability shield for algorithmically amplified content, the US form of tiering by algorithm", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Keller, One law, six hurdles: Congress's first attempt to regulate speech amplification (Stanford CIS)", "url": "https://cyberlaw.stanford.edu/blog/2021/02/one-law-six-hurdles-congresss-first-attempt-regulate-speech-amplification-padaa", "date": "2021-02", "relation": "analysis of amplification-based liability and its definitional problems", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Woods and Perrin, Online harm reduction: a statutory duty of care (Carnegie UK Trust)", "url": "", "date": "2019", "relation": "the systems-based approach behind the OSA that the post argues against", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Culpability tiers for platforms by monetisation and curation", "description": "Platforms that pay creators by views carry the heaviest liability, algorithmically curated platforms a middle tier and chronological feeds the lightest, with notice-triggered publisher liability for unremoved illegal content in the upper tiers", "relation": "proposes"},
+    {"id": "K2", "name": "Regulating platform output rather than algorithmic process", "description": "Regulators judge whether illegal content is removed after notice instead of assessing whether recommender systems and risk processes are adequate", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "UK Online Safety Act regime enforced by Ofcom", "kind": "institution", "apt": true, "note": "the system the proposal would restructure"},
+    {"id": "A2", "name": "Australia's under-16 social media minimum age law", "kind": "institution", "apt": true, "note": "shows how a statute draws the boundary of 'social media'"},
+    {"id": "A3", "name": "Defamation law treating publishers as liable for content", "kind": "analogy", "apt": true, "note": "basis for the 'nuclear option'"},
+    {"id": "A4", "name": "Dropped 'legal but harmful' clause of the draft Online Safety Bill", "kind": "case", "apt": true, "note": "used to show why the proposal confines itself to illegal content"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Platforms cannot pre-moderate billions of posts as traditional publishers do", "resolved": true, "raised_by_paper": true, "how": "liability arises only after notice and failure to remove swiftly"},
+    {"id": "O2", "text": "Severe penalties for vague rules push platforms into over-removal of lawful speech", "resolved": false, "raised_by_paper": true, "how": "raised, but publisher liability for hate speech would sharpen the incentive and no safeguard is offered"},
+    {"id": "O3", "text": "Hate and harassment law is too intricate for platforms to apply reliably at scale", "resolved": false, "raised_by_paper": true, "how": "acknowledged (442-page guidance) but shifted onto platforms"},
+    {"id": "O4", "text": "Regulating legal-but-harmful content threatens free speech", "resolved": true, "raised_by_paper": true, "how": "confines liability to content that is already illegal"},
+    {"id": "O5", "text": "Platforms will restructure monetisation or feeds, or withdraw UK features, to escape the higher tiers", "resolved": false, "raised_by_paper": false, "how": "not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "You can't regulate something without first defining what it is.", "where": "definitions section"},
+    {"id": "Q2", "text": "We should regulate social media's output, not micro-manage its algorithmic process.", "where": "proposal"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Notice-triggered liability (P1, P2) and algorithm-based liability tiers (P3, P4) predate it; tiering by creator-payment model with chronological feeds at the bottom is a fresh synthesis.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Grounded in the OSA, Australian law and defamation law, but does not draw on NetzDG or DSA experience of notice-based removal.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "The tiers and the notice trigger tie together; tier definitions, 'swift' timelines and enforcement are left for Part II.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers the pre-moderation and free-speech objections; leaves over-removal, legal complexity and tier gaming open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Conversational UK policy blog; wry asides, rhetorical questions, British spelling, long build-up before proposals."}
+}

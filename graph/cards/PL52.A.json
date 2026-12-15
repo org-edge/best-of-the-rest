@@ -1,0 +1,209 @@
+{
+ "source_id": "PL52",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-07-06",
+ "first_public_basis": "LessWrong post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Facebook makes over $40 a year in ad revenue per US user, so charging users that much instead would be self-defeating",
+   "kind": "statistic",
+   "use": "Shows why network-effect products must be free and third-party funded",
+   "verdict": "fits",
+   "note": "True as a floor but misread: $41.41 was Facebook's Q4 2019 quarterly ARPU for US and Canada, so annual revenue per user was well over $100, which strengthens the point",
+   "sources": [
+    {
+     "url": "https://www.adexchanger.com/platforms/facebooks-arpu-tops-41-in-north-america-but-ad-targeting-headwinds-havent-dissipated/",
+     "title": "AdExchanger: Facebook's ARPU tops $41 in North America",
+     "date": "2020-01-29",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Free network-effect platforms, once dominant, degrade the product for users to serve the third party that pays them",
+   "kind": "causal",
+   "use": "The core problem the post asks how to fix",
+   "verdict": "fits",
+   "note": "Srinivasan (2019) documents Facebook trading privacy promises for tracking once rivals exited; the post's linked examples are anecdotes, not systematic evidence",
+   "sources": [
+    {
+     "url": "https://ineteconomics.org/perspectives/blog/the-antitrust-case-against-facebook-you-need-to-know-about",
+     "title": "INET: The antitrust case against Facebook you need to know about (Srinivasan)",
+     "date": "2019-04-22",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Historically, standardisation and interoperability (email, the Web) have produced better outcomes than breakups such as Bell's",
+   "kind": "causal",
+   "use": "Grounds the post's preferred remedy",
+   "verdict": "unverifiable",
+   "note": "Asserted without evidence; no comparative study of remedies was found as of 2020, and later work credits the Bell breakup with more innovation",
+   "sources": [
+    {
+     "url": "https://cepr.org/publications/dp17635",
+     "title": "CEPR DP17635: The breakup of the Bell System and US telecom innovation",
+     "date": "2022-11",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Stigler Committee on Digital Platforms: Final Report",
+   "url": "https://www.chicagobooth.edu/research/stigler/news-and-media/committee-on-digital-platforms-final-report",
+   "date": "2019-07",
+   "relation": "Already analysed network-effect lock-in and weighed interoperability and data portability against breakups; PL52 asks the same question with less depth",
+   "source_ref": "PL17",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Doctorow: Adversarial Interoperability",
+   "url": "",
+   "date": "2019-10-02",
+   "relation": "Earlier case that interoperability, not breakup, is the key check on platform concentration",
+   "source_ref": "PL40",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Srinivasan: The Antitrust Case Against Facebook",
+   "url": "https://ineteconomics.org/perspectives/blog/the-antitrust-case-against-facebook-you-need-to-know-about",
+   "date": "2019",
+   "relation": "Earlier account of a free platform degrading quality (privacy) after winning the market",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Shapiro and Varian: Information Rules",
+   "url": "",
+   "date": "1998",
+   "relation": "Earlier analysis of network effects, lock-in and standards as competitive strategy",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Doctorow: enshittification (Pluralistic)",
+   "url": "",
+   "date": "2023-01",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0423",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Free-to-win platform degradation",
+   "description": "Network-effect products must be free to reach scale, so they end up paid by a third party (advertisers, merchants) and drift toward serving that payer at users' expense once dominant",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0211",
+   "apt": true,
+   "note": "Utility regulation as one historical remedy"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0633",
+   "apt": true,
+   "note": "Bell breakup as the breakup remedy"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0921",
+   "apt": true,
+   "note": "Open standards as the interoperability remedy"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed in the post; a commenter notes forced interoperability is slow and incumbents extend standards"
+  },
+  {
+   "id": "O2",
+   "text": "Many alleged network-effect monopolies face real competitors (Firefox, Bing, DoorDash), so they are not monopolies",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Raised in comments; the author replied with market shares, but the post does not address it"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0948",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes breakups get most attention but only asserts standardisation works better"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Facebook would be suicidal to charge its users money",
+   "where": "Main argument"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the network-effect lock-in diagnosis and interoperability remedy already set out by Stigler, Srinivasan and Doctorow; the 'free means third-party-funded' framing is a tidy restatement.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Three apt historical remedies named, but only in passing.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Poses a question and a preference for standardisation, with no mechanism for how it would be imposed.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Leaves the obvious objections (interoperability costs, contestability) open in the post itself.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short exploratory blog post, conversational first person, linked anecdotes and an open question to readers."
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "source_id": "SC47", "scorer": "A", "read_depth": "full", "first_public": "2020-11-23", "first_public_basis": "PoliticsHome page metadata (byline shows 24 Nov 2020)",
+  "claims": [
+    {"id": "C1", "text": "The 1968 Fulton report already criticised the civil service's reliance on generalists, exclusion of specialists such as scientists, and lack of modern management", "kind": "precedent", "use": "Shows Cummings's critique is old and that civil-service-only reform has failed before",
+     "verdict": "fits", "note": "Fulton named the 'cult of the amateur or generalist', sidelined specialists and weak management",
+     "sources": [{"url": "https://www.civilservant.org.uk/csr-fulton_report-findings.html", "title": "The Fulton Report: findings (civilservant.org.uk)", "date": "1968", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "UK ministers typically last about two years in post, and only about one in ten junior ministers appointed in 2010 stayed until the end of that Parliament", "kind": "statistic", "use": "Core of the causal argument: short tenures give ministers no incentive to want long-term, evidence-led machinery",
+     "verdict": "fits", "note": "IfG: average ministerial tenure 1997-2015 was 21 months; under 10% of 2010 junior ministers held their post to 2015",
+     "sources": [{"url": "https://instituteforgovernment.org.uk/article/press-release/becoming-junior-minister", "title": "IfG: Short tenure of a junior minister makes preparation vital", "date": "2019-12-08", "stance": "supports", "read": true},
+                 {"url": "https://instituteforgovernment.org.uk/article/comment/churn-churn-churn", "title": "IfG: Churn, churn, churn", "date": "2015-04-28", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The academies programme was rolled out nationally without piloting or proper evaluation, because of the political capital invested", "kind": "empirical", "use": "First-hand example that politics, not the civil service, blocks evidence-led policy",
+     "verdict": "fits", "note": "Education Committee (2015) found evidence did not show academies raise standards and urged ministers to stop exaggerating success; no RCT-style evaluation preceded expansion",
+     "sources": [{"url": "https://www.cypnow.co.uk/cyp/news/1149367/no-evidence-academies-improve-childrens-outcomes-mps", "title": "CYP Now: No evidence academies improve children's outcomes - MPs", "date": "2015-01-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Whitehall depends on large contractors: Serco runs services from ballistic missile early warning to prisons and hospitals", "kind": "empirical", "use": "Evidence that central capacity has been hollowed out, so delivery problems are structural",
+     "verdict": "fits", "note": "Serco operates the Fylingdales ballistic missile early warning radar for the MoD; its prison and health contracts are well documented",
+     "sources": [{"url": "https://www.serco.com/uk/media-and-news/2020/serco-to-continue-to-provide-critical-support-at-raf-fylingdales", "title": "Serco to continue to provide critical support at RAF Fylingdales", "date": "2020-05-06", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "England's centralised, outsourced test and trace performed poorly where a local public health approach might have done better", "kind": "causal", "use": "Current example of the cost of centralisation without central capacity",
+     "verdict": "fits", "note": "BMJ (June 2020): local health teams traced about eight times more contacts than the national Serco/Sitel service; the comparison is confounded by case complexity, and the piece hedges its claim",
+     "sources": [{"url": "https://www.bmj.com/content/369/bmj.m2486.full.pdf", "title": "BMJ: Covid-19: Local health teams trace eight times more contacts than national service", "date": "2020-06-22", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Institute for Government, Making Policy Better (Hallsworth and Rutter)", "url": "https://instituteforgovernment.org.uk/publications/making-policy-better", "date": "2011-04-18", "relation": "Proposed published 'policy fundamentals' per department and a Head of Policy Effectiveness to oversee independent evaluation; Freedman adds binding pilot-before-rollout rules aimed at ministers", "found_by": "institution"},
+    {"id": "P2", "title": "Fulton Committee, The Civil Service (Report)", "url": "https://www.civilservant.org.uk/csr-fulton_report-findings.html", "date": "1968", "relation": "Source of the generalist critique that Cummings repeats; the piece uses it to show civil-service-only reform has been tried", "found_by": "terms"},
+    {"id": "P3", "title": "Freedman, Failed State: Why Nothing Works and How We Fix It", "url": "", "date": "2024", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Political self-binding as precondition of civil service reform", "description": "Better policy needs ministers to constrain themselves first, through rules such as mandatory piloting and independent evaluation of non-emergency policy and pre-sign-off principle checklists, because short tenures and political incentives, not officials, drive incoherent and untested policy", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0676", "relation": "extends"},
+    {"id": "K3", "ref": "K-0548", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0847", "apt": true, "note": "Fulton shows the same diagnosis without lasting change"},
+    {"id": "A2", "name": "Bank of England operational independence over interest rates (1997)", "kind": "institution", "apt": true, "note": "Extreme example of politicians binding themselves for better policy"},
+    {"id": "A3", "name": "Manhattan Project, DARPA, Singapore and China as Cummings's models of technocratic government", "kind": "analogy", "apt": true, "note": "Used critically, and fairly, to show these are long-term, low-transparency technical programmes unlike social reform in a democracy"},
+    {"id": "A4", "name": "Outsourced delivery to Serco and Capita in UK central government", "kind": "case", "apt": true, "note": "Shows hollowed-out central capacity"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The civil service itself, with generalists and rigid hierarchy, is the main obstacle to effective government", "resolved": true, "raised_by_paper": true, "how": "Concedes the valid parts but shows ministerial incentives and policy churn explain more, with DfE examples"},
+    {"id": "O2", "ref": "OB-0990", "resolved": false, "raised_by_paper": true, "how": "Admits pilot and checklist rules would constrain ministers as Cummings resents, but gives no reason ministers would adopt them"},
+    {"id": "O3", "text": "Mandatory piloting and evaluation take longer than electoral cycles and crises allow, so rules would be waived or delay needed reform", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection; only an emergency exemption is mentioned"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the last thing politicians want is a machinery that is geared to long-term", "where": "Why reform stalls"},
+    {"id": "Q2", "text": "hiring a few misfits into Downing Street and setting exams for civil servants", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "IfG had already called for policy fundamentals and independent evaluation; the piece reframes the Cummings debate by making ministers' self-binding, including a pilot-before-rollout rule, the precondition of civil service reform.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt and checked precedents: Fulton, Bank of England independence, first-hand DfE cases, Serco outsourcing and test and trace.", "refs": ["A1", "A2", "A3", "A4", "C2", "C3"]},
+    "mechanism": {"score": 3, "reason": "Names concrete rules (pilot and independent evaluation before national rollout, sign-off checklists, central-local rebalancing), but not who enforces them or how ministers would be bound.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Rebuts the civil-service-is-the-problem view, but leaves open why ministers would accept constraints and how evaluation rules survive electoral and crisis time pressure.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Wry, British opinion prose grounded in insider anecdote; dry asides and a punchline close; human-typical."}
+}

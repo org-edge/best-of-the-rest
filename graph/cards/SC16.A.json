@@ -1,0 +1,65 @@
+{
+  "source_id": "SC16", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-02-18", "first_public_basis": "Substack post date (page modified 2026-02-22)",
+  "claims": [
+    {"id": "C1", "text": "Only 7 of nearly 7,000 UK senior civil servants were on an underperformance plan last year and only 2 were dismissed for poor performance", "kind": "statistic",
+     "use": "Core evidence that the civil service cannot manage performance, motivating a Royal Commission on who staffs government",
+     "verdict": "unverifiable", "note": "No published source found for the SCS-specific figures; departmental FOI data show very low poor-performance dismissal rates generally, consistent in direction",
+     "sources": [{"url": "https://www.spectator.com.au/?p=10915966", "title": "Neil O'Brien on civil service performance management (Spectator Australia)", "date": "2026-03-09", "stance": "context", "read": true},
+                 {"url": "https://www.instituteforgovernment.org.uk/comment/new-civil-service-performance-management-rules", "title": "IfG: new civil service performance management rules", "date": "2025-02-17", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "UK net migration fell by more than two-thirds in the year ending June 2025, yet 67% of those polled thought it had risen", "kind": "statistic",
+     "use": "Shows delivered results do not register with the public, so state capacity must produce visible outcomes",
+     "verdict": "fits", "note": "More in Common poll (Jan 2026) found 67% thought immigration had increased; ONS put YE June 2025 net migration at 204k vs 649k a year earlier",
+     "sources": [{"url": "https://scribe.disroot.org/comment/8806702", "title": "Two-thirds of UK voters wrongly think immigration is rising, poll finds (Guardian, More in Common)", "date": "2026-01-10", "stance": "supports", "read": true},
+                 {"url": "https://www.inkl.com/news/uk-public-still-believes-migration-is-rising-despite-sharp-drop-in-net-arrivals", "title": "UK public still believes migration is rising despite sharp drop", "stance": "supports", "read": true},
+                 {"url": "https://www.ipsos.com/en-uk/immigration-tracker-november-2025-0", "title": "Ipsos immigration tracker November 2025 (56% think immigration rose)", "date": "2025-11-26", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "The UK Government Digital Service saved over GBP 5 billion (in today's money) in its first four years", "kind": "statistic",
+     "use": "Evidence that new institutions outside legacy departments can deliver large gains",
+     "verdict": "fits", "note": "Cabinet Office claimed GBP 3.56bn of digital and technology savings in the three years to March 2015, about GBP 5bn in 2026 prices; the figure is self-reported, not independently audited",
+     "sources": [{"url": "https://www.holyrood.com/news/view,government-digital-service-saves-4bn-through-better-it_12825.htm", "title": "Government Digital Service saves 4bn through better IT", "date": "2016-12-13", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The Vaccine Taskforce succeeded through freedoms to hire, procure, spend and take risk, and was then folded back into the wider system", "kind": "precedent",
+     "use": "Main precedent for peacetime taskforces and for the claim that such teams are absorbed after success",
+     "verdict": "fits", "note": "DHSC review credits external expertise, bespoke contracts, at-risk investment and fast ministerial approval; the VTF closed in Sept 2022 with functions merged into UKHSA and OLS",
+     "sources": [{"url": "https://www.gov.uk/government/publications/a-review-of-the-vaccine-taskforce/a-review-of-the-vaccine-taskforce", "title": "A review of the Vaccine Taskforce (DHSC)", "date": "2023-08-29", "stance": "supports", "read": true},
+                 {"url": "https://www.gov.uk/government/news/vaccine-taskforce-to-merge-with-uk-health-security-agency-and-ols", "title": "Vaccine Taskforce to merge with UKHSA and OLS", "date": "2022-06-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "PASC, Truth to power: how Civil Service reform can succeed (call for a Parliamentary Commission on the Civil Service)", "url": "https://webtest.parliament.uk/external/committees/committee-news-pre-oct-2020/2013/september/Civil-Service-Report-publication", "date": "2013-09-06", "relation": "Already proposed a commission on the future of the civil service framed against Northcote-Trevelyan; SC16 adds the Royal Commission form, sprints, self-dissolution and the twin track with new institutions", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Martin Fowler, StranglerFigApplication", "url": "https://martinfowler.com/bliki/StranglerFigApplication.html", "date": "2004-06", "relation": "Software pattern for replacing a legacy system gradually; SC16 applies it to government departments", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fulton Committee, The Civil Service (Report of the Committee 1966-68)", "url": "https://en.wikipedia.org/wiki/Fulton_Report", "date": "1968", "relation": "Last set-piece inquiry into the civil service; SC16 calls for a successor", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0465", "relation": "extends"},
+    {"id": "K2", "ref": "K-0374", "relation": "extends"},
+    {"id": "K3", "name": "Twin-track state reform (Royal Commission plus strangler-fig institutions)", "description": "Run a statutory, self-dissolving Royal Commission on civil service recruitment and accountability in parallel with new taskforce-style institutions built outside legacy departments, which take over functions until the old bodies can be closed", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Northcote-Trevelyan Report (1854)", "kind": "institution", "apt": true, "note": "Set-piece civil service review; author notes it took two decades to bed in"},
+    {"id": "A2", "name": "Fulton Report on the Civil Service (1968)", "kind": "case", "apt": true, "note": "Last comparable review, used as the gap the Commission would fill"},
+    {"id": "A3", "name": "UK Vaccine Taskforce (2020-22)", "kind": "institution", "apt": true, "note": "Bespoke freedoms, ministerial line, later merged into UKHSA"},
+    {"id": "A4", "ref": "PR-0601", "kind": "institution", "apt": true, "note": "New unit outside departments with large claimed savings"},
+    {"id": "A5", "name": "UK Office of Climate Change (2006) becoming DECC (2008-16)", "kind": "case", "apt": true, "note": "Cross-cutting unit that grew into a department and was later merged away"},
+    {"id": "A6", "name": "Victorian single-purpose boards (Metropolitan Board of Works 1855, School Boards)", "kind": "institution", "apt": true, "note": "Historic pattern of new bodies created for new state tasks"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Another review delays delivery and distracts from action", "resolved": true, "raised_by_paper": true, "how": "Run the Commission alongside incremental change and new teams rather than instead of them"},
+    {"id": "O2", "text": "A review cannot predict the future, so its design will be obsolete", "resolved": true, "raised_by_paper": true, "how": "Aim for an adaptable civil service, not a fixed end-state design"},
+    {"id": "O3", "text": "Civil service transformations have a weak record and cost money", "resolved": false, "raised_by_paper": true, "how": "Asserts the status quo costs more, without numbers"},
+    {"id": "O4", "text": "No senior official is visibly championing reform, so the service will resist it", "resolved": false, "raised_by_paper": true, "how": "Hopes a Trevelyan figure exists; cannot name one"},
+    {"id": "O5", "ref": "OB-0801", "resolved": false, "raised_by_paper": true, "how": "Notes a five-year half-life; suggests decoupling incentives from later careers but no institutional protection"},
+    {"id": "O6", "ref": "OB-0189", "resolved": false, "raised_by_paper": false, "how": "Proliferating new bodies alongside departments risks duplication and blurred accountability during a long overlap"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "smothered at birth", "where": "Part 3"},
+    {"id": "Q2", "text": "increasingly redundant", "where": "Part 3, phasing out legacy bodies"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A commission on the civil service was already proposed by PASC in 2013 and the strangler-fig pattern exists in software; the pairing of a self-dissolving Royal Commission with strangler-fig replacement of departments is a new synthesis.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt precedents from Northcote-Trevelyan and Fulton to the Vaccine Taskforce, GDS, the Office of Climate Change and Victorian boards.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 3, "reason": "Commission form (statutory, cross-party, sprints, self-dissolution) and triggers and staffing for new bodies are sketched, but membership, duration, legal route for closing legacy bodies and protection against absorption are missing.", "refs": ["K3", "Q1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers delay and obsolescence well, but leaves open cost, the missing internal champion, absorption of taskforces once sponsors leave, and fragmentation during the overlap.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Long essay in a conversational, wry first-person voice; footnoted asides, football analogies, British spelling, some punchy one-liners."}
+}

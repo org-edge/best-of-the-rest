@@ -1,0 +1,39 @@
+{
+  "source_id": "SC66", "scorer": "A", "read_depth": "full", "first_public": "2012-06", "first_public_basis": "IZA Discussion Paper 6645 (June 2012); later QJE 2013",
+  "claims": [
+    {"id": "C1", "ref": "CL-1966", "use": "Central finding: randomised higher wages drew abler applicants without lowering public service motivation and raised acceptance"},
+    {"id": "C2", "text": "Distance, drug violence and low development sharply cut acceptance of public posts, and higher wages partly offset these disadvantages in hard-to-staff places", "kind": "causal", "use": "Second main result and basis for using pay to staff remote, difficult postings",
+     "verdict": "fits", "note": "Consistent with earlier quasi-experimental evidence that location-targeted pay differentials reduce turnover in hard-to-staff public posts (North Carolina teacher bonus, about 12% lower turnover)",
+     "sources": [{"url": "https://nber.org/papers/w12285", "title": "Clotfelter et al., Would Higher Salaries Keep Teachers in High-Poverty Schools? (NBER w12285)", "date": "2006-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Krueger, The Determinants of Queues for Federal Jobs (ILR Review)", "url": "", "date": "1988", "relation": "Showed public wage premia lengthen applicant queues; the paper adds random assignment and measures of applicant ability and motivation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Delfgaauw and Dur, Incentives and Workers' Motivation in the Public Sector (Economic Journal)", "url": "", "date": "2008", "relation": "Theory that higher public pay can attract less motivated applicants; the paper tests and rejects this crowd-out in one setting", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Clotfelter, Glennie, Ladd and Vigdor, Would Higher Salaries Keep Teachers in High-Poverty Schools?", "url": "https://nber.org/papers/w12285", "date": "2006-06", "relation": "Earlier evidence that targeted pay helps staff difficult public posts", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Deserranno, Financial Incentives as Signals: Experimental Evidence from the Recruitment of Village Promoters in Uganda", "url": "", "date": "2019", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Public pay as a selection lever for state capacity", "description": "Higher posted public-sector wages, set experimentally, attract more able applicants without crowding out public service motivation and fill hard-to-staff posts, so wage-setting is a tool for building bureaucratic quality", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0759", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Mexico Regional Development Program recruitment (2011)", "kind": "case", "apt": true, "note": "The experimental setting itself"},
+    {"id": "A2", "name": "Hard-to-staff pay differentials for teachers (North Carolina bonus)", "kind": "case", "apt": true, "note": "Earlier location-targeted public pay evidence"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1935", "resolved": true, "raised_by_paper": true, "how": "Measures public service motivation directly and finds no reduction at the higher wage"},
+    {"id": "O2", "text": "Higher stakes may raise test effort rather than reveal higher ability", "resolved": true, "raised_by_paper": true, "how": "Argues effort effects would mainly affect the lower tail and checks distributions"},
+    {"id": "O3", "text": "Results from one programme with a highly educated pool near colleges may not generalise to other civil-service jobs or countries", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation"},
+    {"id": "O4", "text": "Better applicants do not show better bureaucratic performance or service outcomes", "resolved": false, "raised_by_paper": true, "how": "Calls selection a necessary first step; performance not measured"}
+  ],
+  "quotes": [{"id": "Q1", "text": "a necessary first step", "where": "conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "That pay shapes public applicant pools and that it might crowd out motivation were known ideas (Krueger, Delfgaauw and Dur); the contribution is the first randomised test, not a new concept.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in its own field experiment and earlier hard-to-staff pay evidence; few other institutional parallels.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 4, "reason": "A clear, tested causal mechanism (wage offer to applicant quality and acceptance) with a replicable experimental design for other recruitments.", "refs": ["C1", "C2", "K1"]},
+    "resilience": {"score": 3, "reason": "Resolves the crowd-out and test-effort objections; generalisability and the link to performance remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Standard economics working paper: formal model, experimental design, tables, cautious hedged conclusions."}
+}

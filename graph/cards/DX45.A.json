@@ -1,0 +1,48 @@
+{
+  "source_id": "DX45", "scorer": "A", "read_depth": "full",
+  "first_public": "2023", "first_public_basis": "Co-Develop page undated; companion explainer to Eaves and Sandman's 'What is DPI?' cross-posted on the IIPP blog 5 Apr 2023",
+  "claims": [
+    {"id": "C1", "ref": "CL-0013", "use": "the post's premise that no single DPI definition exists and none need be imposed now"},
+    {"id": "C2", "text": "Following Frischmann, infrastructure should be defined by the demand-side functions it serves rather than by its technical components", "kind": "precedent",
+     "use": "the intellectual basis for defining DPI functionally and excluding generic foundational software", "verdict": "fits",
+     "note": "Frischmann's book develops a demand-side, functional economic approach to infrastructure and argues for commons management",
+     "sources": [{"url": "https://papers.ssrn.com/abstract=2000962", "title": "Frischmann, Infrastructure: The Social Value of Shared Resources (Introduction), SSRN", "date": "2012-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Open-source software is not required for DPI but can help countries by reducing vendor lock-in and improving transparency and adaptability", "kind": "causal",
+     "use": "justifies the link between DPI and digital public goods", "verdict": "fits",
+     "note": "hedged claim; Ede (NL) case shows open-source and open standards cut licence costs and weakened supplier lock-in, though not fully; later work (2024) finds single-vendor OSS can still create soft lock-in",
+     "sources": [{"url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/document/dutch-city-ede-spends-92-percent-less-its-peers-software-licenses", "title": "OSOR, Dutch city Ede spends 92 percent less than its peers on software licenses", "date": "2014-01", "stance": "supports", "read": true},
+                 {"url": "https://arxiv.org/html/2409.01118v1", "title": "Soft-lockins in public sector acquisitions of open source software (arXiv)", "date": "2024-09", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Frischmann, Infrastructure: The Social Value of Shared Resources", "url": "https://papers.ssrn.com/abstract=2000962", "date": "2012-02", "relation": "the functional, demand-side definition of infrastructure the post adopts wholesale", "found_by": "snowball"},
+    {"id": "P2", "title": "Eaves and Sandman, What is digital public infrastructure? (IIPP blog, cross-posted on Co-Develop)", "url": "https://medium.com/iipp-blog/what-is-digital-public-infrastructure-6fbfa74f2f8c", "date": "2023-04", "relation": "the definition this post explains; same authors, contemporaneous", "found_by": "terms"},
+    {"id": "P3", "title": "Mohanty and Sahu, What is DPI? The need for a principle-based approach (Carnegie India)", "url": "https://carnegieendowment.org/posts/2023/05/what-is-dpi-the-need-for-a-principle-based-approach", "date": "2023-05", "relation": "surveys Co-Develop, World Bank, IMF and DIAL definitions and makes the same point that definitions diverge; contemporaneous", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0004", "relation": "describes"},
+    {"id": "K2", "ref": "K-0010", "relation": "extends"},
+    {"id": "K3", "ref": "K-0029", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Roads and bridges as evolving infrastructure", "kind": "analogy", "apt": true, "note": "used to show definitions change over time"},
+    {"id": "A2", "name": "Benchmark DPI definitions (GovStack, World Bank, EkStep)", "kind": "case", "apt": true, "note": "compared but not described"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Calling any foundational software DPI would make the term too broad to be useful", "resolved": true, "raised_by_paper": true, "how": "restricts DPI to society-wide, cross-sector capabilities defined by function"},
+    {"id": "O2", "text": "Without a converged definition, funders and countries cannot tell what counts as DPI", "resolved": false, "raised_by_paper": true, "how": "accepts divergence and expects convergence to emerge from policymakers"},
+    {"id": "O3", "ref": "OB-0020", "resolved": false, "raised_by_paper": false, "how": "the post names public accountability and embedded social values but does not say who enforces them"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "society-wide capabilities that transect all sectors", "where": "Sectoral systems paragraph"},
+    {"id": "Q2", "text": "Not all DPI must be built with open source code", "where": "Digital public goods paragraph"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies Frischmann's functional definition (P1) to explain a definition published alongside it (P2); little beyond that.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 2, "reason": "Only a general roads analogy and a list of other definitions; no working DPI precedent is discussed.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "A definitional explainer with no mechanism for building, governing or testing DPI.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Handles the over-breadth objection, but leaves divergence and the enforcement of public accountability open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, collegial organisational blog post; hedged, consensus-seeking tone; no data."}
+}

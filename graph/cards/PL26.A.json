@@ -1,0 +1,55 @@
+{
+  "source_id": "PL26", "scorer": "A", "read_depth": "full", "first_public": "2023-03-01", "first_public_basis": "ITIF report publication date (later in The Antitrust Bulletin, June 2023)",
+  "claims": [
+    {"id": "C1", "text": "Below-cost pricing on one side of a two-sided platform is how platforms solve the chicken-and-egg problem, not evidence of predation", "kind": "causal",
+     "use": "Core rebuttal of Khan's predatory pricing case (e-books, diapers)", "verdict": "fits",
+     "note": "Two-sided IO literature agrees one-sided cost tests misfire; it still allows predation judged on combined two-sided margins, which the paper does not compute",
+     "sources": [{"url": "https://research.tilburguniversity.edu/en/publications/areeda-turner-in-two-sided-markets/", "title": "Behringer and Filistrucchi, Areeda-Turner in Two-Sided Markets", "date": "2014-06", "stance": "supports", "read": true},
+                 {"url": "https://ideas.repec.org/a/bpj/rneart/v3y2004i1n3.html", "title": "Wright, One-sided logic in two-sided markets", "date": "2004", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "E-books compete directly with print books, so an e-book-only market definition is too narrow to show Amazon dominance", "kind": "empirical",
+     "use": "Undercuts Khan's 90% e-book share as evidence of market power", "verdict": "fits",
+     "note": "Li (2021) finds head-to-head competition between e-books and bookstores, strongest in casual genres; specific elasticities not checked",
+     "sources": [{"url": "https://repository.hku.hk/handle/10722/315350", "title": "Li, Are e-books a different channel?", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Amazon's share of online diaper sales fell from about 50% (2016) to 30% (2018) while Walmart and Target gained", "kind": "statistic",
+     "use": "Rebuts the claim that buying Quidsi created a lasting monopoly", "verdict": "unverifiable",
+     "note": "Diaper-specific figures not located; Nielsen shows Amazon's online CPG share falling 43% to 39% (2017-2019), consistent in direction only",
+     "sources": [{"url": "https://talkbusiness.net/2019/07/amazon-concedes-market-share-in-battle-for-online-consumer-goods-sales/", "title": "Amazon concedes market share in battle for online consumer goods sales (Nielsen)", "date": "2019-07", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "Amazon's retail entry rarely overlaps third-party sellers and does not systematically harm them (Crawford et al. 2022)", "kind": "empirical",
+     "use": "Rebuts Khan's data and self-preferencing concern", "verdict": "overstated",
+     "note": "Crawford et al. study one category (Home & Kitchen) on Amazon Germany; the European Commission's 2020 objections allege systematic use of non-public seller data, not engaged",
+     "sources": [{"url": "https://ideas.repec.org/p/cpr/ceprdp/17531.html", "title": "Crawford et al., Amazon Entry on Amazon Marketplace (CEPR DP17531)", "date": "2022", "stance": "supports", "read": true},
+                 {"url": "https://www.eeas.europa.eu/delegations/japan/antitrust-commission-sends-statement-objections-amazon-use-non-public-independent-seller-data-and_en", "title": "Commission sends Statement of Objections to Amazon on use of non-public seller data", "date": "2020-11-10", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Requiem for a Paradox: The Dubious Rise and Inevitable Fall of Hipster Antitrust (Wright, Dorsey, Klick, Rybnicek)", "url": "https://www.law.gmu.edu/pubs/papers/1829", "date": "2018-10", "relation": "Earlier rebuttal of Khan's note defending consumer-welfare analysis; PL26 adds a claim-by-claim empirical update with 2016-2022 data", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Antitrust and Platform Monopoly (Hovenkamp)", "url": "https://www.yalelawjournal.org/pdf/130.Hovenkamp_mawopj7e.pdf", "date": "2021", "relation": "Two-sided market analysis of platform power that rejects structural separation as a default remedy", "source_ref": "PL03", "found_by": "graph"},
+    {"id": "P3", "title": "Areeda-Turner in Two-Sided Markets (Behringer and Filistrucchi)", "url": "https://research.tilburguniversity.edu/en/publications/areeda-turner-in-two-sided-markets/", "date": "2014-06", "relation": "Already showed one-sided predation tests misfire on platforms", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0418", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0389", "relation": "critiques"},
+    {"id": "K3", "name": "Two-sided pricing defence against platform predation claims", "description": "Below-cost pricing on one side of a platform is treated as normal cross-subsidy to build participation, so predation must be judged on both sides combined rather than one-sided cost tests", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0695", "apt": true, "note": "US v. Apple shows existing law already reaches agency-pricing MFNs"},
+    {"id": "A2", "ref": "PR-0694", "apt": true, "note": "Quidsi acquisition re-examined with later market-share data"},
+    {"id": "A3", "name": "Brick-and-mortar retailers' private labels and shopper tracking (Target, Home Depot, RFID)", "kind": "analogy", "apt": false, "note": "Offline retailers use their own customer data; the concern about Amazon is use of rival sellers' non-public data, which this analogy does not cover"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Amazon's logistics scale and volume discounts create entry barriers rivals cannot match", "resolved": true, "raised_by_paper": true, "how": "Shows Walmart, Shopify, FedEx and UPS building rival fulfilment and large shippers getting similar discounts"},
+    {"id": "O2", "text": "Single-category and single-country studies of Amazon entry do not rule out systematic use of non-public seller data, as the European Commission alleged in 2020", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "Later falls in Amazon's share do not show an acquisition was harmless; the counterfactual with an independent Diapers.com is not examined", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Two-sided pricing can also mask predation; the paper does not apply a combined two-sided cost test to Amazon's pricing", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "text": "Structuralist critics judge the competitive process, so rebuttals based on current consumer prices talk past them", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "Khan has not demonstrated that antitrust reform is necessary.", "where": "Conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A point-by-point rebuttal along lines already drawn by the 2018 'Requiem for a Paradox' critique and two-sided predation literature; adds fresher market data but no new concept.", "refs": ["P1", "P3", "K3"]},
+    "anchoring": {"score": 3, "reason": "Apt use of the e-book MFN case and the Quidsi acquisition, but the offline-retailer data analogy misses the rival-seller data concern.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "As a critique it proposes no mechanism beyond keeping existing law; it explains the two-sided pricing logic but does not test Amazon's combined margins.", "refs": ["C1", "O4"]},
+    "resilience": {"score": 2, "reason": "Resolves the logistics entry-barrier objection but leaves the EU seller-data case, the acquisition counterfactual and the structuralist framing unanswered.", "refs": ["O1", "O2", "O3", "O5"]}
+  },
+  "style": {"description": "Dense think-tank prose with tables and long footnoted rebuttals; combative framing ('flawed analysis') but measured sentences; human-typical structure following the target paper's sections."}
+}

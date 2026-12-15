@@ -1,0 +1,52 @@
+{
+  "source_id": "PL82", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-02-26", "first_public_basis": "Cato Policy Analysis No. 1013 publication date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1569", "use": "the moderator's dilemma that Section 230 was written to solve"},
+    {"id": "C2", "text": "Defending a user-speech lawsuit costs $15,000-$40,000 (up to $80,000) to reach a motion to dismiss and six figures through discovery", "kind": "statistic",
+     "use": "the cost logic for why weaker immunity drives over-removal and harms small platforms",
+     "verdict": "fits", "note": "The Engine primer gives these figures for a motion to dismiss and $100,000-$500,000+ through discovery",
+     "sources": [{"url": "https://www.engine.is/news/primer/section230costs", "title": "Engine, Primer: Value of Section 230", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "28% of Section 230-reliant social media startups succeeded versus under 8% of DMCA-reliant digital music startups, showing strong immunity fosters innovation", "kind": "statistic",
+     "use": "the main empirical support for the innovation argument",
+     "verdict": "overstated", "note": "The figures match Masnick (2019), but the report says the comparison is imperfect and many other factors are at work. The sectors differ greatly in size and type.",
+     "sources": [{"url": "https://netchoice.org/wp-content/uploads/2020/04/Dont-Shoot-the-Message-Board-Clean-Copia.pdf", "title": "Masnick, Don't Shoot the Message Board (Copia Institute/NetChoice)", "date": "2019-06", "stance": "context", "read": true}]},
+    {"id": "C4", "ref": "CL-1094", "use": "FOSTA as the cautionary case for carve-outs"},
+    {"id": "C5", "ref": "CL-2088", "use": "repeal or narrowing would entrench incumbents"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kosseff, The Twenty-Six Words That Created the Internet", "url": "", "date": "2019-04", "relation": "the standard history and defence of Section 230; this paper updates it with post-2019 cases and bills", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Goldman, Why Section 230 Is Better Than the First Amendment", "url": "", "date": "2019", "relation": "the procedural-cost argument for immunity (early dismissal) made earlier", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Perault, Section 230 Won't Protect ChatGPT (Lawfare)", "url": "", "date": "2023-02", "relation": "argued earlier that generative AI falls outside 230 and needs its own liability framework", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0639", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0806", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0493", "relation": "critiques"},
+    {"id": "K4", "name": "Light-touch Section 230-style liability framework for generative AI", "description": "Give generative AI providers a stable statutory liability framework modelled on Section 230, rather than leaving model outputs to case-by-case tort liability that courts will likely treat as the provider's own content", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1252", "apt": true, "note": "the pre-230 moderator's dilemma"},
+    {"id": "A2", "ref": "PR-0869", "apt": true, "note": "the carve-out that caused over-removal"},
+    {"id": "A3", "ref": "PR-1614", "apt": true, "note": "where design claims fall outside 230"},
+    {"id": "A4", "ref": "PR-1254", "apt": true, "note": "design choices treated as moderation"},
+    {"id": "A5", "name": "Zeran v. America Online (4th Cir. 1997)", "kind": "case", "apt": true, "note": "established broad immunity and the chilling-effect rationale"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2071", "resolved": false, "raised_by_paper": true, "how": "acknowledged as serious; argues liability would be worse, without offering victims a remedy"},
+    {"id": "O2", "text": "Section 230 is a special handout to tech firms", "resolved": true, "raised_by_paper": true, "how": "traces it to common-law distributor protections and Smith v. California"},
+    {"id": "O3", "text": "Platforms censor viewpoints, so immunity should require neutrality", "resolved": true, "raised_by_paper": true, "how": "the First Amendment protects editorial judgement (Moody v. NetChoice); 230 never required neutrality"},
+    {"id": "O4", "ref": "OB-2070", "resolved": false, "raised_by_paper": true, "how": "discusses the Cox defamation proposal cautiously; does not answer it"},
+    {"id": "O5", "text": "Algorithmic amplification and engagement design that harm minors are product choices, not publishing, and should face product liability", "resolved": false, "raised_by_paper": true, "how": "asserts curation is editorial and should be protected by statute, without engaging the design-harm evidence"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The defence restates Kosseff and Goldman with newer cases. Extending a 230-style framework to AI follows Perault's earlier framing, and the reforms are incremental clarifications.", "refs": ["P1", "P2", "P3", "K4"]},
+    "anchoring": {"score": 4, "reason": "Thorough and apt use of the case law (Cubby/Stratton, Zeran, Roommates, Grindr, Lemmon) and the FOSTA experience.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "It lists concrete statutory clarifications (no neutrality condition, a defined 'development' test, protected curation, a Dendrite unmasking standard), but none is drafted. The AI framework is only gestured at.", "refs": ["K4", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers the 'handout' and neutrality objections, but leaves victims without remedy, the defamation gap and design harms open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long think-tank policy analysis; legal-historical structure, measured advocacy tone, heavy endnotes."}
+}

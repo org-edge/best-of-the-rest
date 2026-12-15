@@ -1,0 +1,52 @@
+{
+  "source_id": "DA24", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-12-12", "first_public_basis": "Business Ethics Quarterly FirstView online publication",
+  "claims": [
+    {"id": "C1", "text": "US labor markets are often concentrated, giving employers bargaining power over workers; data subjects face a parallel asymmetry", "kind": "empirical",
+     "use": "Labor-side premise of the functional analogy on which the whole data-as-labor conclusion rests",
+     "verdict": "fits", "note": "Azar, Marinescu and Steinbaum find concentration across many US labor markets, with higher concentration tied to lower posted wages.",
+     "sources": [{"url": "https://nber.org/papers/24147", "title": "Azar, Marinescu, Steinbaum: Labor Market Concentration (NBER w24147, JHR 2022)", "date": "2017-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Users can gain leverage over platforms by withholding or redirecting data (data strikes), but only through collective action backed by legal rights", "kind": "causal",
+     "use": "Grounds the functional case for data strikes and data unions as the remedy",
+     "verdict": "fits", "note": "Vincent et al. (2020 preprint, FAccT 2021) frame data leverage and note that policymakers can strengthen it.",
+     "sources": [{"url": "https://arxiv.org/abs/2012.09995v1", "title": "Vincent et al.: Data Leverage framework", "date": "2020-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Is Data Labor? (Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier, Weyl), AEA Papers and Proceedings", "url": "https://www.aeaweb.org/articles?id=10.1257/pandp.20181003", "date": "2018-05", "relation": "Proposes data as labor and data unions on fairness and efficiency grounds; Jonker shifts the case to bargaining asymmetry", "found_by": "terms"},
+    {"id": "P2", "title": "Radical Markets, ch. 5 'Data as Labor' (Posner and Weyl)", "url": "", "date": "2018", "relation": "Data-as-labor and data unions proposal the paper re-grounds", "found_by": "terms"},
+    {"id": "P3", "title": "Free Labor: Producing Culture for the Digital Economy (Terranova)", "url": "", "date": "2000", "relation": "Earlier digital-labour tradition treating unpaid user activity as labour; Jonker does not engage it", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Data Leverage (Vincent, Li, Tilly, Chancellor, Hecht)", "url": "https://arxiv.org/abs/2012.09995v1", "date": "2020-12", "relation": "Already frames data strikes and collective withholding as user bargaining power", "found_by": "snowball"},
+    {"id": "P5", "title": "Too Much Data: Prices and Inefficiencies in Data Markets (Acemoglu, Makhdoumi, Malekian, Ozdaglar)", "url": "https://www.nber.org/papers/w26296", "date": "2019-10", "relation": "Data externalities depress the value of individual data and weaken individual bargaining; a contrary consideration the paper does not take up", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0267", "relation": "extends"},
+    {"id": "K2", "name": "Functional (bargaining-asymmetry) conception of data labor", "description": "Data counts as labor for regulatory purposes not because it is effortful work but because data subjects, like workers, sell a near-universal input from a weak bargaining position into open-ended relationships", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0376", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Labor law and collective bargaining as response to worker bargaining asymmetry", "kind": "analogy", "apt": true, "note": "The central analogy, carefully specified by features L1-L3 and D1-D3"},
+    {"id": "A2", "name": "Dutch data union for platform users", "kind": "case", "apt": true, "note": "Cited as an existing data union, with no evidence of results"},
+    {"id": "A3", "name": "Securities and corporate governance law for investors", "kind": "analogy", "apt": true, "note": "Used as a contrast to the data-as-capital framing"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Ordinary data generation is not effortful or important enough to count as work", "resolved": true, "raised_by_paper": true, "how": "Accepts it for the folk conception and moves the case to a functional, political-economy conception"},
+    {"id": "O2", "text": "Some data contribution is already paid (crowdwork, human-feedback labelling), so markets handle it", "resolved": true, "raised_by_paper": true, "how": "Argues paid niches do not change the general bargaining asymmetry"},
+    {"id": "O3", "ref": "OB-0796", "resolved": true, "raised_by_paper": true, "how": "Argues ownership is alienable and does not give control, so it leaves the asymmetry"},
+    {"id": "O4", "text": "Data unions face free-rider and membership problems and need legal enforcement they lack", "resolved": false, "raised_by_paper": true, "how": "Named as a condition, not solved"},
+    {"id": "O5", "text": "Because one person's data can be inferred from others' (data externalities), individual or union withholding has little leverage and the value per user is tiny", "resolved": false, "raised_by_paper": false, "how": "Missed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The folk conception does not generally favor counting data as work", "where": "abstract"},
+    {"id": "Q2", "text": "the labor-like bargaining situation appears to be the more fundamental problem", "where": "section 4"},
+    {"id": "Q3", "text": "data strikes are only possible given a robust right to be forgotten", "where": "section 5"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "New framing within the data-as-labor debate: it separates the folk and functional conceptions and rests the case on bargaining asymmetry rather than payment, building on Arrieta-Ibarra et al., Posner and Weyl, and the data leverage work.", "refs": ["P1", "P2", "P3", "P4", "K2"]},
+    "anchoring": {"score": 3, "reason": "One well-specified, apt analogy (labor law) and a contrast with investor law; only one thin real case of a data union.", "refs": ["A1", "A2", "A3", "C1"]},
+    "mechanism": {"score": 2, "reason": "Philosophical test applied to policy options; favours data unions and strikes with preconditions (right to be forgotten, anti-laundering rules) but no design of how a union would bargain or be enforced.", "refs": ["Q2", "Q3", "C2"]},
+    "resilience": {"score": 3, "reason": "Answers the folk-concept, paid-data-work and ownership objections, but leaves collective-action and data-externality objections open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Analytic philosophy style: numbered features, invented test cases, careful hedging, long sections."}
+}

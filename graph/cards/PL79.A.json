@@ -1,0 +1,187 @@
+{
+ "source_id": "PL79",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-03-25",
+ "first_public_basis": "Matrix.org blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2136",
+   "use": "what the DMA deal requires of gatekeeper messengers and when"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1294",
+   "use": "the DMA requires gatekeepers to keep E2EE for interoperating users, so the APIs themselves need not weaken encryption"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1297",
+   "use": "core technical claim: server-side bridges expose plaintext, client-side bridges avoid it"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-1131",
+   "use": "overall thesis that interoperability need not sacrifice privacy"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "FCC AOL-Time Warner merger order: instant messaging interoperability condition",
+   "url": "",
+   "date": "2001-01",
+   "relation": "earlier mandated IM interoperability; PL79 adds E2EE preservation and client-side bridging",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Regulating Code: Good Governance and Better Regulation in the Information Age (Brown and Marsden)",
+   "url": "",
+   "date": "2013",
+   "relation": "proposed interoperability obligations on dominant social and messaging platforms as competition remedy, without the encryption design",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Competition policy for the digital era (Cremer, de Montjoye, Schweitzer report for the European Commission)",
+   "url": "",
+   "date": "2019-04",
+   "relation": "recommended protocol and data interoperability for dominant platforms, noting messaging; no E2EE mechanism",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Matrix bridging architecture and Beeper on-device bridges",
+   "url": "",
+   "date": "2020",
+   "relation": "existing practice the post generalises into a regulatory compliance path",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Client-side bridging for E2EE-preserving mandated messaging interoperability",
+   "description": "Meet messaging interoperability mandates by running protocol bridges on the user's own device (or by gatekeepers adopting an open decentralised E2EE protocol), so no server ever sees plaintext, with interface warnings for insecure conversations",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0410",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0830",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0762",
+   "apt": true,
+   "note": "the DMA interoperability duty itself"
+  },
+  {
+   "id": "A2",
+   "name": "Gitter migration to Matrix",
+   "kind": "case",
+   "apt": false,
+   "note": "a small product migrated by its own owner (Element); says little about a gatekeeper adopting a rival protocol at billions-of-users scale"
+  },
+  {
+   "id": "A3",
+   "name": "Browser TLS certificate warnings",
+   "kind": "analogy",
+   "apt": true,
+   "note": "model for flagging insecure bridged conversations to users"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-2104",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "shows E2EE APIs plus client-side bridges or protocol migration keep encryption end to end"
+  },
+  {
+   "id": "O2",
+   "text": "Maintaining stable interoperability APIs slows gatekeeper innovation",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "compares the burden to GDPR compliance and argues large firms can absorb it"
+  },
+  {
+   "id": "O3",
+   "text": "Mandated interoperability opens gatekeeper users to malicious third-party clients, spam, phishing and abuse",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "notes illicit clients exist and proposes user and admin filtering, but no worked design"
+  },
+  {
+   "id": "O4",
+   "text": "Cross-service user discovery and identity verification are unsolved, enabling impersonation and metadata leakage",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "flagged as needing a solution (federated identity lookup), not solved"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-2103",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Mandated messaging interoperability predates the post (AOL-TW, Cremer report); the contribution is applying existing Matrix/on-device bridging practice as an E2EE-preserving compliance path for the DMA.",
+   "refs": [
+    "P1",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in the DMA text and a sensible TLS-warning analogy, but the Gitter migration is a weak parallel for gatekeeper-scale protocol adoption.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete technical paths (client-side bridges, protocol migration, UI warnings) with existing code to pilot, but identity lookup and abuse handling are left open.",
+   "refs": [
+    "K1",
+    "C3",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the 'E2EE impossible' and innovation objections; spam/abuse, identity and government influence over standards remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Engineer's advocacy blog: enthusiastic, technical detail, links to tweets, closes with a donation appeal (author's foundation stands to gain)."
+ }
+}

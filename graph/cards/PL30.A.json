@@ -1,0 +1,46 @@
+{
+ "source_id": "PL30", "scorer": "A", "read_depth": "full", "first_public": "2021-02-16", "first_public_basis": "Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Apple has under 20% of the global smartphone market (Gartner, Q3 2020)", "kind": "statistic",
+   "use": "The market-share objection the post sets out to answer", "verdict": "fits",
+   "note": "Gartner: Apple 40.6m units, 11.1% share in Q3 2020",
+   "sources": [{"url": "https://www.gartner.com/en/newsroom/press-releases/2020-11-30-smartphone-market-share-3q20", "title": "Gartner Q3 2020 smartphone market share", "date": "2020-11-30", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Because developers must rebuild software for each platform, a dominant platform becomes entrenched and new ones struggle to compete", "kind": "causal",
+   "use": "Core reason each OS is its own market and breakup would not help", "verdict": "fits",
+   "note": "The Microsoft court found the applications barrier to entry protected a >95% share of Intel-compatible PC operating systems",
+   "sources": [{"url": "https://cyber.harvard.edu/msdoj/conclusions-l.html", "title": "United States v. Microsoft, Conclusions of Law", "date": "2000-04", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Apple rejects apps that compete with its own services, such as cloud game-streaming services that compete with Apple Arcade", "kind": "empirical",
+   "use": "Key example of gatekeeper abuse", "verdict": "fits",
+   "note": "Apple confirmed in August 2020 that Stadia and xCloud were not allowed; its stated reason was per-game review, so the competitive motive is the author's reading",
+   "sources": [{"url": "https://9to5google.com/2020/08/06/apple-confirms-google-stadia-not-allowed-on-iphone-ipad/", "title": "Apple confirms Google Stadia not allowed on iPhone, iPad", "date": "2020-08-07", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "United States v. Microsoft, Findings of Fact and Conclusions of Law (applications barrier to entry)", "url": "https://cyber.harvard.edu/msdoj/conclusions-l.html", "date": "1999-11", "relation": "Same entrenchment mechanism for operating systems", "found_by": "vocabulary"},
+  {"id": "P2", "title": "European Commission, Digital Markets Act proposal", "url": "https://kirkland.com/publications/kirkland-alert/2020/12/eu-proposes-rules-for-big-tech-gatekeepers", "date": "2020-12-15", "relation": "Two months earlier: bans gatekeeper self-preferencing, requires uninstallable apps, switching, third-party app stores and interoperability; the post adds an independent rules body", "found_by": "institution"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0520", "relation": "extends"},
+  {"id": "K2", "name": "Independent app store rules body", "description": "A body separate from the platform owner sets and reviews app store rules, with appeal and override powers over the owner's decisions", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0710", "apt": true, "note": "Supports the view that breakup is the wrong remedy for an OS platform"},
+  {"id": "A2", "ref": "PR-0825", "apt": true, "note": "The gatekeeping model whose security benefits the post weighs"},
+  {"id": "A3", "name": "Platform standards races (VHS vs Betamax, HD DVD vs Blu-ray, console wars)", "kind": "analogy", "apt": true, "note": "Illustrates winner-take-most dynamics"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Concedes locked-down stores protect ordinary users; says alternative stores only partly resolve it"},
+  {"id": "O2", "text": "Breaking up the platform owner is the right antitrust remedy", "resolved": true, "raised_by_paper": true, "how": "Fragmentation raises developer costs; conduct rules target abuse instead"},
+  {"id": "O3", "text": "Apple's small global share means it lacks market power", "resolved": true, "raised_by_paper": true, "how": "Each OS is its own market for developers, and iPhone is about half the US market"},
+  {"id": "O4", "text": "An independent app store rules body could be captured by the platform or large developers and has no clear legal basis or funding", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The entrenchment argument is the Microsoft applications barrier, and most remedies match the DMA proposal published two months before; the independent rules body is the only addition.", "refs": ["P1", "P2", "K2"]},
+  "anchoring": {"score": 4, "reason": "Explicit, apt parallels: the Microsoft case, the App Store model and several platform races.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 3, "reason": "Concrete conduct rules plus an independent body with appeal powers, but no design for its membership, funding or legal footing.", "refs": ["K2", "O4"]},
+  "resilience": {"score": 3, "reason": "Answers the breakup and market-share objections, concedes the security trade-off without resolving it, and misses capture of the new body.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Long, informal guest essay; analogies, asides and headers, measured tone with some first-person hedging."}
+}

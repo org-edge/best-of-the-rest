@@ -1,0 +1,47 @@
+{
+  "source_id": "DG49", "scorer": "A", "read_depth": "full", "first_public": "2024-05", "first_public_basis": "Asterisk Magazine Issue 06 publication",
+  "claims": [
+    {"id": "C1", "text": "California ranked about 48th among states in SNAP participation, with roughly 65% of eligible people enrolled", "kind": "statistic", "use": "Sets the size of the problem GetCalFresh addressed",
+     "verdict": "fits", "note": "USDA estimates put California significantly below two-thirds of states in 2012-14; by 2018 it was at 70%, with only three states lower",
+     "sources": [{"url": "https://fns-prod.azureedge.us/sites/default/files/ops/Reaching2014-Summary.pdf", "title": "Reaching Those in Need: State SNAP Participation Rates in 2014 (summary)", "date": "2017", "stance": "supports", "read": true},
+                 {"url": "https://kffhealthnews.org/medicaid/a-persistent-puzzle-californians-embrace-medicaid-but-food-stamps-not-so-much/", "title": "A persistent puzzle: Californians embrace Medicaid but food stamps not so much", "date": "2018-05-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "California is one of about ten states where SNAP is county-administered, and among the most decentralised", "kind": "empirical", "use": "Explains why GetCalFresh integrated county by county rather than with one state system",
+     "verdict": "fits", "note": "CLASP lists ten state-supervised, county-administered states and says California and Colorado counties have the most autonomy",
+     "sources": [{"url": "https://www.clasp.org/sites/default/files/Ten%20Degrees%20of%20Decentralization%20-%20CAS%20Narrative%20Report%202018.pdf", "title": "Ten Degrees of Decentralization (CLASP)", "date": "2018-04", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1725", "use": "The long original application shows most questions were unnecessary barriers"},
+    {"id": "C4", "ref": "CL-1647", "use": "Millions of eligible Californians unenrolled, and a short phone application as the fix"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Administrative Burden: Policymaking by Other Means (Herd and Moynihan)", "url": "", "date": "2018-12", "relation": "Frames learning, compliance and psychological costs as policy choices; the interview applies it to a delivery practice", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Recoding America (Pahlka)", "url": "", "date": "2023-06", "relation": "Argues for iterative, user-centred delivery over big-bang IT and for measuring outcomes; close overlap with the interview's main argument", "found_by": "snowball"},
+    {"id": "P3", "title": "GOV.UK Service Standard and Code for America delivery practice", "url": "", "date": "2014", "relation": "Established doctrine of starting small, iterating on user needs and tracking completion rates", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0427", "relation": "extends"},
+    {"id": "K2", "name": "Overlay front end into existing government systems", "description": "A simplified service that submits applications through agencies' existing interfaces (county by county) rather than integrating with or replacing back-end systems, iterating barrier by barrier and tracking start-to-finish and procedural-denial rates", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1310", "apt": true, "note": "The interviewee's own six-year service"},
+    {"id": "A2", "name": "Fresno County in-house document upload system", "kind": "case", "apt": true, "note": "County-level building within a decentralised system"},
+    {"id": "A3", "name": "Federal SNAP 'right to file' minimal application", "kind": "institution", "apt": true, "note": "Lets a name, address and signature start the benefit clock"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Technology alone cannot fix benefits delivery; the problems are institutional", "resolved": true, "raised_by_paper": true, "how": "Rejects both extremes and argues technology improves measurement that institutions then act on"},
+    {"id": "O2", "text": "Layering new services on legacy systems adds technical debt and fragility", "resolved": true, "raised_by_paper": true, "how": "Argues incremental layering is more resilient than high-modernist rewrites that often fail"},
+    {"id": "O3", "text": "Overlay services depend on agency tolerance and break or get blocked when the underlying systems change", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Using LLMs to interpret eligibility rules could give caseworkers or applicants wrong answers", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "start where you are", "where": "on integration"},
+    {"id": "Q2", "text": "a machine that tried to eat every barrier", "where": "on GetCalFresh"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Iterating on barriers and measuring completion is established delivery doctrine (GOV.UK, Code for America, Pahlka); the interview adds a first-hand account and the procedural-denial metric.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Rests on a working service run for six years plus apt county and federal-rule precedents.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 4, "reason": "Concrete, tested practices (minimal right-to-file application, text reminders, county submission, funnel metrics) with a clear path to replicate.", "refs": ["A1", "A3", "Q1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers the tech-versus-institutions and tech-debt objections but not dependence on agency tolerance or LLM error.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conversational interview, long answers with personal anecdotes, hedges and asides; human-typical."}
+}

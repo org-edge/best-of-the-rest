@@ -1,0 +1,51 @@
+{
+  "source_id": "DG36", "scorer": "A", "read_depth": "full", "first_public": "2022-07-21", "first_public_basis": "Substack newsletter post date (metadata shows a 2023-02 edit)",
+  "claims": [
+    {"id": "C1", "text": "Only two major K-12 student information system vendors remain (PowerSchool and Infinite Campus), so districts face costly lock-in", "kind": "statistic", "use": "Illustrates vendor concentration in school data systems",
+     "verdict": "overstated", "note": "PowerSchool and Infinite Campus lead, but Skyward, Aeries, Synergy, eSchoolPlus and others hold material shares",
+     "sources": [{"url": "https://listedtech.com/blog/this-is-what-the-k-12-sis-market-looks-like", "title": "This Is What the K-12 SIS Market Looks Like (ListEdTech)", "date": "2019-07-14", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Indiana's outsourcing of welfare eligibility to a large IT vendor took control of eligibility decisions away from the agency, with harmful results", "kind": "precedent", "use": "Key example of vendor control harming equity",
+     "verdict": "fits", "note": "Indiana's $1.34bn IBM/ACS contract raised error rates from 4.38% to 18.2% and was cancelled in 2009 for a state-run hybrid",
+     "sources": [{"url": "https://spectrum.ieee.org/indiana-follows-through-with-threat-cancels-13-billion-outsourcing-contract", "title": "Indiana cancels $1.3 billion outsourcing contract (IEEE Spectrum)", "date": "2009-10-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "A private company, the National Student Clearinghouse, holds and sells back college enrollment data that public agencies and colleges helped build", "kind": "empirical", "use": "Example of public data commodified by a private intermediary",
+     "verdict": "overstated", "note": "The Clearinghouse is a 501(c)(3) nonprofit founded in 1993 by the higher-education community, which supplies data voluntarily; 'private company' and commodification are stretched",
+     "sources": [{"url": "https://studentclearinghouse.org/about/", "title": "About the Clearinghouse (National Student Clearinghouse)", "date": "2022", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "Short, one-time federal and philanthropic grants (e.g. SLDS, Smart Cities) push governments to buy vendor contracts instead of building in-house staff", "kind": "causal", "use": "Root-cause claim behind the call to fund staff and open transitions",
+     "verdict": "unverifiable", "note": "Plausible and echoed in later surveys of SLDS staffing, but no evidence available at the post date shows the grant-to-vendor link", "sources": [{"url": "https://www.ecs.org/?p=43914", "title": "Statewide longitudinal data systems survey (Education Commission of the States)", "date": "2025-11-17", "stance": "context", "read": true}]},
+    {"id": "C5", "ref": "CL-0771", "use": "Background: outsourcing left governments with weak in-house digital skills, the gap the post wants local hiring to fill"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Digital Era Governance: IT Corporations, the State, and E-Government (Dunleavy, Margetts, Bastow, Tinkler)", "url": "https://doi.org/10.1093/acprof:oso/9780199296194.001.0001", "date": "2006", "relation": "Shows how large IT outsourcing and a few system integrators hollowed out state capacity; the post adds a US local-government and racial-equity angle", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Digital government, open architecture, and innovation: why public sector IT will never be the same again (Fishenden and Thompson)", "url": "https://doi.org/10.1093/jopart/mus022", "date": "2013", "relation": "Argues for open standards and open source against oligopolistic government IT suppliers", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Automating Inequality (Eubanks)", "url": "https://us.macmillan.com/books/9781250074317/automatinginequality", "date": "2018-01", "relation": "Cited source for vendor-run eligibility harming poor people", "found_by": "snowball"},
+    {"id": "P4", "title": "Recoding America (Pahlka)", "url": "https://www.recodingamerica.us/", "date": "2023-06", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Big Dull Tech (enterprise vendor dependence as an equity issue)", "description": "A few enterprise software vendors (ERP, student information, eligibility systems) shape what state and local governments can do, keep jobs and data out of communities and can entrench racial inequity; remedy by funding open, interoperable transitions, local hiring and talent pipelines", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0519", "relation": "extends"},
+    {"id": "K3", "ref": "K-0459", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Indiana IBM/ACS welfare eligibility outsourcing (2006-2009)", "kind": "case", "apt": true, "note": "Documented vendor failure in eligibility"},
+    {"id": "A2", "name": "Gwinnett County Public Schools data team", "kind": "case", "apt": true, "note": "Shows local talent alongside outsourced core systems"},
+    {"id": "A3", "name": "National Student Clearinghouse as commodified public data", "kind": "case", "apt": false, "note": "A higher-education-founded nonprofit fed voluntarily, so a weak example of private capture"},
+    {"id": "A4", "name": "Repeated lock-in bridge procurement", "kind": "analogy", "apt": true, "note": "Hypothetical but apt image of recurring vendor lock-in"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Vendor dependence is not a major driver of systemic racism", "resolved": true, "raised_by_paper": true, "how": "Concedes it is not the biggest driver but argues it is actionable now"},
+    {"id": "O2", "text": "Vendors can be part of the solution", "resolved": false, "raised_by_paper": true, "how": "Acknowledged and left open"},
+    {"id": "O3", "ref": "OB-0027", "resolved": false, "raised_by_paper": false, "how": "No plan for maintaining open-source systems after transition"},
+    {"id": "O4", "text": "Local governments cannot match private pay to hire and keep database and software staff", "resolved": false, "raised_by_paper": false, "how": "Training pipelines proposed without addressing pay or retention"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Rare and radical", "where": "on open public-sector systems"},
+             {"id": "Q2", "text": "Absolutely not.", "where": "on whether BDT is the biggest driver of racism"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The vendor-capture and open-architecture critique is well established; the 'Big Dull Tech' label and the racial-equity and local-jobs angle are a modest reframing.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 2, "reason": "The Indiana case is apt, but the Clearinghouse example is weak and the concentration claim overstated; no working open-source or in-house transition is cited.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 2, "reason": "Three proposals (fund transitions, hire locally, train talent) with no funding source, sequencing or procurement design.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers whether the issue matters but leaves vendor partnership, open-source maintenance and public pay limits open.", "refs": ["O1", "O2", "O3", "O4", "Q2"]}
+  },
+  "style": {"description": "Conversational newsletter essay with a coined acronym, personal asides, embedded tweets and a link roundup."}
+}

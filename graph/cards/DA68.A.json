@@ -1,0 +1,48 @@
+{
+  "source_id": "DA68", "scorer": "A", "read_depth": "full", "first_public": "2021-10-29", "first_public_basis": "UN World Data Forum blog post date",
+  "claims": [
+    {"id": "C1", "text": "Big tech firms are moving into public-sector domains such as health and education, crowding out public expertise and creating dependencies", "kind": "empirical", "use": "Central example of how market-led data governance shifts power",
+     "verdict": "fits", "note": "Sharon (2020) documents pandemic-era big tech entry into health, education and urban planning and the dependency it creates",
+     "sources": [{"url": "https://medium.com/@TamarSharon/when-google-and-apple-get-privacy-right-is-there-still-something-wrong-a7be4166c295", "title": "When Google and Apple get privacy right, is there still something wrong? (Sharon)", "date": "2020-04-15", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The 2021 outage of Facebook, Instagram and WhatsApp disrupted livelihoods and access to information", "kind": "empirical", "use": "Illustrates dependency on private data infrastructure",
+     "verdict": "fits", "note": "Reporting on the October 2021 outage describes lost sales, disrupted remittances and loss of information in lower-income countries",
+     "sources": [{"url": "https://www.globalcitizen.org/en/content/facebook-outage-developing-countries/", "title": "Facebook outage in developing countries (Thomson Reuters Foundation via Global Citizen)", "date": "2021-10-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Mobile phone and satellite data are used to track migrants' paths through North Africa", "kind": "empirical", "use": "Shows data about people cannot be separated from their wellbeing",
+     "verdict": "fits", "note": "Frontex satellite and phone-signal surveillance of the Mediterranean, with information passed to Libyan authorities, documented before the post",
+     "sources": [{"url": "https://privacyinternational.org/news-analysis/4601/space-final-frontier-europes-migrant-surveillance", "title": "Space: the final frontier of Europe's migrant surveillance (Privacy International)", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Big data does not work as a public good because its benefits flow mainly to those with the most computational resources", "kind": "causal", "use": "Grounds rejection of the public-good framing",
+     "verdict": "unverifiable", "note": "Asserted without evidence; plausible but no study of benefit distribution offered or found", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "What is data justice? The case for connecting digital rights and freedoms globally (Taylor, Big Data & Society)", "url": "", "date": "2017", "relation": "Co-author's own framework of data justice; the post restates it for global norms", "found_by": "snowball"},
+    {"id": "P2", "title": "Norm structure, diffusion, and evolution: a conceptual approach (Winston, EJIR)", "url": "", "date": "2018", "relation": "Norm-cluster method the post applies unchanged", "found_by": "snowball"},
+    {"id": "P3", "title": "Data colonialism: rethinking big data's relation to the contemporary subject (Couldry and Mejias)", "url": "", "date": "2019", "relation": "Power asymmetry in global data extraction", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Blind-sided by privacy? Digital contact tracing, the Apple/Google API and big tech's newfound role as global health policy makers (Sharon)", "url": "", "date": "2020", "relation": "Big tech sphere transgressions into public sectors", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Pluralistic global data norms built through norm clusters", "description": "Global data governance should be built by negotiating shared norms among many actors, using norm clusters (agree a problem, attach a value, define reinforcing behaviours such as keeping public functions public), instead of a market framing that favours technologically powerful states and firms", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0780", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Polluter-pays principle in environmental law", "kind": "analogy", "apt": true, "note": "Reasonable analogy for assigning responsibility for data externalities"},
+    {"id": "A2", "name": "Peremptory norms (prohibitions of slavery and genocide) as model for data norms", "kind": "analogy", "apt": false, "note": "Non-derogable jus cogens rest on near-universal consensus; contested data norms are not comparable"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Treating data as a public good is a sufficient basis for global data governance", "resolved": true, "raised_by_paper": true, "how": "Argues benefits accrue to the computationally powerful"},
+    {"id": "O2", "text": "Strengthening states' claims to data enables state surveillance, especially by authoritarian governments", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-1110", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "norms are not principles, but mechanisms for preserving the essential functioning", "where": "Norms section"},
+    {"id": "Q2", "text": "States have a strong claim to data that affects people's wellbeing", "where": "Argument"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates data justice and applies Winston's norm-cluster method with little addition beyond the authors' and others' prior work.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 2, "reason": "Two legal analogies, one reasonable (polluter pays) and one strained (peremptory norms); no working precedent of negotiated data norms.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "A three-step norm-cluster recipe with no forum, actors, sequencing or enforcement.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Rebuts the public-good framing but ignores that state data claims aid surveillance and that pluralistic fora are themselves dominated by powerful states.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short policy blog, abstract register, some rhetorical contrasts ('power over' vs 'power to'); human-typical."}
+}

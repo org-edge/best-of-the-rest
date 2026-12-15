@@ -1,0 +1,45 @@
+{
+  "source_id": "DA78", "scorer": "A", "read_depth": "full", "first_public": "2019-11-12", "first_public_basis": "Medium original post date, per AlgorithmWatch republication of 14 Nov 2019",
+  "claims": [
+    {"id": "C1", "ref": "CL-0911", "use": "consent without real opt-out is meaningless, so individual control fails"},
+    {"id": "C2", "text": "Data protection enforcement relies on complaints rather than proactive audits, and regulators are understaffed", "kind": "empirical",
+     "use": "why existing law cannot give people control, motivating data trusts",
+     "verdict": "overstated", "note": "In 2019 the Commission urged more DPA resources and some authorities were badly short, but EDPB reported most DPAs found their workload manageable and resources had grown.",
+     "sources": [{"url": "https://iapp.org/news/a/commission-urges-member-states-to-allocate-resources-to-dpas", "title": "IAPP: Commission urges member states to allocate resources to DPAs", "date": "2019-08-27", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Hardinges (ODI), Defining a 'data trust'", "url": "", "date": "2018", "relation": "Set out the data-trust idea and its legal variants; the post popularises a fiduciary version", "source_ref": "DA71", "found_by": "graph"},
+    {"id": "P2", "title": "Delacroix and Lawrence, Bottom-up data trusts", "url": "", "date": "2019", "relation": "Same proposal of pooled data rights with fiduciary trustees and collective bargaining power", "source_ref": "DA06", "found_by": "graph"},
+    {"id": "P3", "title": "Balkin, Information Fiduciaries and the First Amendment", "url": "", "date": "2016", "relation": "Fiduciary duties for data holders, imposed on firms rather than on an independent trustee", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Hall and Pesenti, Growing the AI industry in the UK", "url": "", "date": "2017-10", "relation": "Introduced 'data trusts' in UK policy as data-sharing frameworks", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0376", "relation": "describes"},
+    {"id": "K2", "ref": "K-0561", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0728", "apt": true, "note": "doctor-patient and corporate fiduciary duties"},
+    {"id": "A2", "name": "Trade unions' collective bargaining as a model for pooled data", "kind": "analogy", "apt": true, "note": "pooled data gives bargaining power"},
+    {"id": "A3", "ref": "PR-0613", "apt": true, "note": "personal data stores critiqued as over-burdening individuals"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0949", "resolved": true, "raised_by_paper": true, "how": "Break-up would lose network effects and may intensify addictive design"},
+    {"id": "O2", "text": "Nationalising platforms or their data would give the public control better than trusts", "resolved": true, "raised_by_paper": true, "how": "Asks which government would hold global data and with what safeguards"},
+    {"id": "O3", "ref": "OB-0819", "resolved": false, "raised_by_paper": true, "how": "Legality left as an open question that depends on jurisdiction"},
+    {"id": "O4", "ref": "OB-1513", "resolved": false, "raised_by_paper": true, "how": "How trustees decide and keep trust left open"},
+    {"id": "O5", "ref": "OB-0821", "resolved": false, "raised_by_paper": false, "how": "Firms can process on non-consent bases, so a trust's leverage may be weak; not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Without a real way to opt out, our consent is meaningless.", "where": "problem section"},
+    {"id": "Q2", "text": "the trustee is not allowed to have a profit motive", "where": "mechanism section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A clear popular statement of the fiduciary data trust already set out by ODI and by Delacroix and Lawrence.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Apt analogies to fiduciary law and unions, but no working data trust is cited.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Trustee, fiduciary duty and access control sketched; governance, funding and legal basis missing, with pilots only planned.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 2, "reason": "Rebuts break-up and nationalisation alternatives, but leaves legality, trustee design and bargaining leverage open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Accessible explainer: second-person opening anecdote, short paragraphs, alternatives knocked down in turn."}
+}

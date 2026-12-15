@@ -1,0 +1,48 @@
+{
+  "source_id": "PL68", "scorer": "A", "read_depth": "full", "first_public": "2023-11-02", "first_public_basis": "LPE Project blog post date",
+  "claims": [
+    {"id": "C1", "text": "In Trinko the Supreme Court said that where a regulatory structure exists, antitrust enforcement adds little benefit", "kind": "precedent", "use": "The doctrine the post rejects in arguing antitrust and sector regulation are complements",
+     "verdict": "fits", "note": "Scalia's opinion says the additional benefit of antitrust will tend to be small where such a structure exists",
+     "sources": [{"url": "https://www.law.cornell.edu/supremecourt/text/540/398", "title": "Verizon v. Trinko, 540 U.S. 398", "date": "2004-01-13", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Gowder proposes democratizing Big Tech platforms while keeping them intact rather than breaking them up", "kind": "empirical", "use": "The position the post critiques",
+     "verdict": "fits", "note": "The Networked Leviathan proposes participatory governance bodies for existing platforms, with antitrust as support, not breakup",
+     "sources": [{"url": "https://www.cambridge.org/core/books/networked-leviathan/introduction/A009E94A4C60175978F3078AE1A31179", "title": "The Networked Leviathan, Introduction (Gowder)", "date": "2023-07-20", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "US platform enforcement has shifted, with the DOJ's Google search trial and the FTC's monopoly complaint against Amazon in 2023", "kind": "empirical", "use": "Shows structural antitrust is now available, undercutting the case to democratize instead",
+     "verdict": "fits", "note": "FTC and 17 states sued Amazon in late September 2023 while the Google trial was in progress",
+     "sources": [{"url": "https://theintercept.com/2023/09/30/the-feds-take-big-tech-to-court/", "title": "The feds take Big Tech to court (The Intercept)", "date": "2023-09-30", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The New Utilities: Private Power, Social Infrastructure, and the Revival of the Public Utility Concept (Rahman)", "url": "", "date": "2018", "relation": "Utility regulation of platforms as infrastructure; the post's main remedy direction", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Learning from difference: the new architecture of experimentalist governance in the EU (Sabel and Zeitlin)", "url": "", "date": "2008", "relation": "Experimentalist governance theory the post invokes without developing", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The Separation of Platforms and Commerce (Khan)", "url": "", "date": "2019", "relation": "Structural and utility-inspired remedies combined with antitrust", "found_by": "graph"},
+    {"id": "P4", "title": "The Curse of Bigness (Wu)", "url": "", "date": "2018", "relation": "Neo-Brandeisian case for structural remedies", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Regulatory experimentalism for digital platforms", "description": "Combine antitrust, utility-style and sectoral regulation, learning from past regulatory failures and treating infrastructure and markets as the site of regulation, rather than adopting one fixed remedy such as breakup or democratisation", "relation": "proposes"},
+    {"id": "K2", "name": "Democratic platform governance (participatory bodies within intact platforms)", "description": "Keep dominant platforms intact but give randomly selected or elected users real authority over rule enforcement, rule-making and product decisions", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0418", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0211", "kind": "analogy", "apt": true, "note": "Early twentieth-century utility regulation as the experimentalist model"},
+    {"id": "A2", "ref": "PR-0836", "kind": "case", "apt": true, "note": "Used to show individualised user relations hinder collective action"},
+    {"id": "A3", "name": "Verizon v. Trinko (2004) on antitrust and sector regulation", "kind": "case", "apt": true, "note": "Doctrine contested"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Antitrust should yield where sector regulation exists (Trinko)", "resolved": true, "raised_by_paper": true, "how": "Argues antitrust, privacy and utility rules are complements"},
+    {"id": "O2", "text": "A single fixed remedy, breakup or democratisation, suits the digital economy", "resolved": true, "raised_by_paper": true, "how": "Argues remedies must track a changing economy and law"},
+    {"id": "O3", "ref": "OB-0933", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Open-ended experimentalism gives no concrete design and lets incumbents delay reform", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "intact", "where": "Characterising Gowder's proposal"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Combining antitrust with utility-style regulation under an experimentalist banner restates Rahman, Khan and experimentalist governance work.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt references to utility regulation history, Trinko and Cambridge Analytica, but none developed into a working model.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Regulatory experimentalism is named, not specified: no institutions, sequencing or learning loop.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the Trinko and single-remedy objections but not the capture record of utility regulation or the vagueness of experimentalism.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short symposium blog response, academic register, argumentative contrasts; human-typical."}
+}

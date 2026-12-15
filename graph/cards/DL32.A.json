@@ -1,0 +1,58 @@
+{
+  "source_id": "DL32", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-11-18", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Citizens systematically overestimate the extremity and hostility of political opponents, and these misperceptions feed distrust and support for anti-democratic or spiteful behaviour", "kind": "empirical",
+     "use": "Establishes the 'malformed publics' problem that AI reflection is meant to correct",
+     "verdict": "fits", "note": "Moore-Berg et al. (2020) find partisans think the other side's prejudice is about twice as strong as it is, and that this predicts spite and social distance",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7334646", "title": "Moore-Berg et al., Exaggerated meta-perceptions predict intergroup hostility between American political partisans (PNAS)", "date": "2020-06-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Polling gives compressed and sometimes badly wrong pictures of the public; 2020 US pre-election polls had the largest error in forty years", "kind": "statistic",
+     "use": "Motivates the need for richer representations of opinion than polls",
+     "verdict": "fits", "note": "AAPOR's task force found 2020 national polls overstated Biden by 3.9 points, the largest error since 1980",
+     "sources": [{"url": "https://phys.org/news/2021-07-pre-election-polls-largest-errors-years.html", "title": "Pre-election polls in 2020 had the largest errors in 40 years (phys.org, on AAPOR task force)", "date": "2021-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In the author's experiments, AI-guided reflection before group discussion made deliberation more respectful, while unassisted reflection did not and slightly deepened entrenchment", "kind": "empirical",
+     "use": "The only direct evidence that the proposed AI reflector works",
+     "verdict": "overstated", "note": "The closest published trial (Li, ..., Revel; 1,173 participants) found AI reflection raised overall deliberative quality (d=0.31 vs control) but respect sub-scores were not significant and LLM-human agreement on respect was weak; the Penigaud study itself was not located",
+     "sources": [{"url": "https://arxiv.org/pdf/2610.37862", "title": "Improving Group Deliberation through AI-Guided Self-Reflection (arXiv)", "date": "2026-10", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Goodin, Democratic Deliberation Within", "url": "", "date": "2000", "relation": "Source of the internal-reflection idea the AI reflector operationalises", "found_by": "snowball"},
+    {"id": "P2", "title": "Landemore, Can AI bring deliberative democracy to the masses?", "url": "", "date": "2022", "relation": "Earlier case for AI to scale deliberation and summarise publics", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Small et al., Opportunities and Risks of LLMs for Scalable Deliberation with Polis", "url": "", "date": "2023-06", "relation": "LLM synthesis of mass opinion input with similar risks (framing, opaque summaries)", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Fish et al., Generative Social Choice", "url": "", "date": "2023-09", "relation": "LLM-generated representative statements with social-choice guarantees, the argumentative-synthesis half", "found_by": "graph"},
+    {"id": "P5", "title": "Tessler et al., AI can help humans find common ground in democratic deliberation (Habermas Machine)", "url": "", "date": "2024-10", "relation": "Tested LLM synthesis of group statements; the piece adds individual reflective elicitation and a 'portrait of the public' framing", "found_by": "graph"},
+    {"id": "P6", "title": "Rosanvallon, Raconter la vie", "url": "", "date": "2014", "relation": "Pre-LLM project to represent ordinary lives against mal-representation; the piece cites it and scales the aim with AI", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Artificial realism", "description": "Using language models to elicit and synthesise detailed, representative portraits of public opinion at societal scale, combining the depth of literary realism with the breadth of polling, as an epistemic mirror rather than a decision-maker", "relation": "proposes"},
+    {"id": "K2", "name": "AI reflector (AI-guided private reflection before deliberation)", "description": "A model holds private open-ended dialogue asking people for reasons, counterfactuals and others' experiences before they deliberate or are synthesised", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0590", "relation": "extends"},
+    {"id": "K4", "ref": "K-0438", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0735", "kind": "institution", "apt": true, "note": "Bridging-based ranking as an existing mirror-of-the-public algorithm"},
+    {"id": "A2", "ref": "PR-0734", "kind": "case", "apt": true, "note": "Mass input synthesis in a city process"},
+    {"id": "A3", "ref": "PR-1138", "kind": "case", "apt": true, "note": "Tested LLM synthesis for common ground"},
+    {"id": "A4", "name": "Talk to the City in the 2024 Tokyo gubernatorial race", "kind": "case", "apt": true, "note": "LLM clustering of citizen input used in a live election campaign"},
+    {"id": "A5", "name": "Rosanvallon's Raconter la vie project", "kind": "case", "apt": true, "note": "Pre-LLM effort at rich representation of ordinary lives"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "AI interviewers and summarisers do not remove mediation: they can frame, flatter or summarise opaquely", "resolved": false, "raised_by_paper": true, "how": "Calls for transparent guarantees but does not specify them"},
+    {"id": "O2", "text": "People may offload their judgement to the model", "resolved": true, "raised_by_paper": true, "how": "Design casts the model as a mirror that asks for reasons rather than supplying answers, backed by the experiment"},
+    {"id": "O3", "text": "Synthesis can flatten legitimate disagreement into false consensus", "resolved": true, "raised_by_paper": true, "how": "Synthesis is required to map irreducible pluralism as well as common ground"},
+    {"id": "O4", "text": "AI-produced portraits of the public lack democratic authority to decide", "resolved": true, "raised_by_paper": true, "how": "Limited to a non-binding starting point; decisions stay with consented institutions"},
+    {"id": "O5", "ref": "OB-0003", "resolved": false, "raised_by_paper": false, "how": "Who builds, tunes and commissions the reflectors (platforms, governments) and how they are kept from steering the portrait is not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "epistemic mirror rather than an automated decision-maker", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A fresh framing ('artificial realism') that joins Goodin's deliberation within with LLM synthesis already tested in Polis, Generative Social Choice and the Habermas Machine; the reflective-elicitation step is the main addition.", "refs": ["P1", "P2", "P3", "P4", "P5", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (Community Notes, Polis in Bowling Green, Talk to the City, Habermas Machine) and a historical analogue.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Two components are specified and one has been piloted, but how a representative sample is drawn, who runs the reflectors and how institutions take up the portrait are left open.", "refs": ["K2", "C3", "O5"]},
+    "resilience": {"score": 3, "reason": "Resolves offloading, flattening and legitimacy objections by design, but leaves framing and sycophancy guarantees unspecified and does not address control or capture of the tools.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Essayistic, literary opening (Balzac, Zola), long sentences, measured hedging, numbered mechanisms; AI-assisted editing disclosed."}
+}

@@ -1,0 +1,52 @@
+{
+ "source_id": "IG21", "scorer": "A", "read_depth": "full",
+ "first_public": "2024-07", "first_public_basis": "International Affairs 100(4), July 2024 issue (online-first date not stated)",
+ "claims": [
+  {"id": "C1", "text": "OMB Circular A-119 (1982) entrenched US reliance on private voluntary consensus standards, keeping standard-setting in private hands", "kind": "empirical",
+   "use": "Core of the account of the US bottom-up, market-led model",
+   "verdict": "fits", "note": "A-119 of 26 Oct 1982 directed agencies to rely on voluntary consensus standards in regulation and procurement, the first government-wide policy of that kind; revised 1998 after the NTTAA",
+   "sources": [{"url": "https://www.astm.org/news/game-changer-mj16", "title": "ASTM Standardization News: Game changer (OMB A-119 history)", "date": "2016-05", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "China's December 2021 standardisation five-year plan targets an 85% rate of alignment with international standards", "kind": "statistic",
+   "use": "Evidence of China's dual track of integrating with existing bodies while building its own system",
+   "verdict": "fits", "note": "The 14th FYP for the national standards system (15 Dec 2021) sets an international standard conversion rate above 85% by 2025",
+   "sources": [{"url": "https://cset.georgetown.edu/publication/14th-five-year-plan-for-promoting-the-high-quality-development-of-the-national-standards-system/", "title": "CSET translation: 14th Five-Year Plan for the national standards system", "date": "2022-01", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "China's efforts to internationalise home-grown standards such as WAPI and TD-SCDMA were largely unsuccessful", "kind": "empirical",
+   "use": "Supports the claim that China shifted from standards-taker toward a more strategic, integrated approach",
+   "verdict": "fits", "note": "USCC (2013): neither gained significant market support outside China; TD-SCDMA delayed China's 3G and mainly served as a royalty bargaining tool",
+   "sources": [{"url": "https://www.uscc.gov/sites/default/files/Research/RiseofChinainTechnologyStandards.pdf", "title": "USCC: The Rise of China in Technology Standards", "date": "2013-01-16", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Engineering Rules: Global Standard Setting since 1880 (Yates and Murphy)", "url": "", "date": "2019", "relation": "Historical account of private international standard setting, including the inch-metric split; IG21 adds the China comparison and the post-2018 state turn. Cited", "found_by": "snowball"},
+  {"id": "P2", "title": "The New Global Rulers: The Privatization of Regulation in the World Economy (Buthe and Mattli)", "url": "", "date": "2011", "relation": "Institutional comparison of fragmented US versus hierarchical European standard-setting; IG21 restates this contrast and adds China. Earlier Mattli and Buthe (2003) is cited", "found_by": "vocabulary"},
+  {"id": "P3", "title": "China, Europe and the new power competition over technical standards (Ruhlig)", "url": "", "date": "2021", "relation": "Compares Chinese, European and US standards strategies in a geopolitical frame; close to IG21's contemporary sections. Cited", "found_by": "snowball"},
+  {"id": "P4", "title": "Will China reinvent the Internet?", "url": "", "date": "2020", "relation": "Earlier assessment of China's standards ambitions as a front in tech rivalry", "source_ref": "IG09", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0447", "relation": "describes"},
+  {"id": "K2", "ref": "K-0388", "relation": "describes"},
+  {"id": "K3", "ref": "K-0162", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0750", "apt": true, "note": "US private-led standards under A-119 and the NTTAA"},
+  {"id": "A2", "name": "EU New Approach (1985) delegating technical standards to CEN, CENELEC and ETSI", "kind": "institution", "apt": true, "note": "Basis of the EU co-regulatory model"},
+  {"id": "A3", "name": "WAPI and TD-SCDMA Chinese standards efforts", "kind": "case", "apt": true, "note": "Failed attempts to internationalise Chinese standards"},
+  {"id": "A4", "name": "Inch versus metric split in the ISO predecessor during WWII", "kind": "case", "apt": true, "note": "Early geopolitics of standards"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Private firms and consortia still drive most standards work, so a state-centred account overstates how geopolitical standard-setting has become", "resolved": false, "raised_by_paper": true, "how": "Acknowledges private-sector influence remains strong but keeps the state-centred framing"},
+  {"id": "O2", "ref": "OB-1033", "resolved": false, "raised_by_paper": false, "how": "Not addressed; no measure of influence, only documents of intent"},
+  {"id": "O3", "ref": "OB-1030", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the strongest objection missed"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "a third way that strikes a balance between competition and cooperation", "where": "EU section"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "A useful three-way historical synthesis, but the US-EU institutional contrast is Buthe and Mattli's (P2), the history largely Yates and Murphy's (P1), and the geopolitical comparison close to Ruhlig (P3).", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 4, "reason": "Grounded in checked, apt institutional history for each actor (A-119, New Approach, WAPI and TD-SCDMA).", "refs": ["A1", "A2", "A3", "A4", "C1", "C3"]},
+  "mechanism": {"score": 1, "reason": "Descriptive history; it proposes no institution or policy, only a call for more interdisciplinary research.", "refs": ["Q1", "K1"]},
+  "resilience": {"score": 2, "reason": "Notes private-sector influence but resolves no objection, and does not engage the view that standards influence follows technical leadership or that fears of Chinese dominance are overstated.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Conventional IR journal article: literature review, then chronological sections per actor, long cautious sentences, few intensifiers; British spelling."}
+}

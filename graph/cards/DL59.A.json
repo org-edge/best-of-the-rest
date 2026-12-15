@@ -1,0 +1,44 @@
+{
+  "source_id": "DL59", "scorer": "A", "read_depth": "full", "first_public": "2010-07", "first_public_basis": "LSE PhD thesis (Information and Accountability: Evidence from Brazil), chapter 1, submitted July 2010; World Development version 2013/2014",
+  "claims": [
+    {"id": "C1", "text": "Municipalities adopting participatory budgeting raise the health and sanitation share of spending by about 2-3 percentage points without spending more overall", "kind": "statistic", "use": "establishes the reallocation channel",
+     "verdict": "fits", "note": "Boulding and Wampler's earlier 220-city study also found a modest shift to health and education spending under PB",
+     "sources": [{"url": "https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html", "title": "Boulding and Wampler, Voice, Votes, and Resources (World Development)", "date": "2010-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Participatory budgeting lowers infant mortality by about 1-2 deaths per 1,000 live births, and health spending cuts mortality more where PB is in place", "kind": "causal", "use": "the welfare payoff that justifies PB",
+     "verdict": "overstated", "note": "Estimates fall to about 1 per 1,000 in matched and adopters-only samples, and the only prior national study found little well-being effect; plausible but range stretched and causal reading resting on observables",
+     "sources": [{"url": "https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html", "title": "Boulding and Wampler, Voice, Votes, and Resources", "date": "2010-01", "stance": "contradicts", "read": true},
+                 {"url": "https://www.oidp.net/docs/repo/doc402.pdf", "title": "Touchton and Wampler, Improving Social Well-Being Through New Democratic Institutions", "date": "2013", "stance": "supports", "read": true}],
+     "current_verdict": "fits"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Boulding and Wampler, Voice, Votes, and Resources: Evaluating the Effect of Participatory Democracy on Well-Being", "url": "https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html", "date": "2010-01", "relation": "same question on Brazil's largest cities; found spending shift but no well-being effect. DL59 uses all municipalities, fixed effects and matching", "found_by": "terms"},
+    {"id": "P2", "title": "Bjorkman and Svensson, Power to the People: community-based monitoring in Uganda (QJE)", "url": "https://doi.org/10.1162/qjec.2009.124.2.735", "date": "2009-05", "relation": "citizen monitoring improving accountability cut child mortality; DL59 applies the information/accountability frame to budget participation", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Besley and Burgess, The Political Economy of Government Responsiveness: Theory and Evidence from India (QJE)", "url": "https://doi.org/10.1162/003355302320935061", "date": "2002-11", "relation": "information flows (media) make governments more responsive to needs; DL59 treats PB as an information channel", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Mansuri and Rao, Community-Based and -Driven Development: A Critical Review (World Bank Research Observer)", "url": "https://doi.org/10.1093/wbro/lkh012", "date": "2004", "relation": "reviews participatory development and finds weak causal evidence and capture risks", "found_by": "institution"},
+    {"id": "P5", "title": "Touchton and Wampler, Improving Social Well-Being Through New Democratic Institutions", "url": "https://www.oidp.net/docs/repo/doc402.pdf", "date": "2013", "relation": "echoes", "source_ref": "DL58"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0711", "relation": "extends"},
+    {"id": "K2", "name": "Participatory budgeting as an information and accountability channel", "description": "Treating citizen budget forums as a way to reveal local needs to officials and let citizens monitor delivery, so spending shifts to basic services and outcomes improve without a larger budget", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "kind": "institution", "apt": true, "note": "Porto Alegre's PB priorities (sanitation, paving) motivate the spending channel"},
+    {"id": "A2", "name": "Community monitoring and decentralisation studies (Uganda health monitoring, Indian media and responsiveness)", "kind": "analogy", "apt": true, "note": "Used to frame PB as an information and accountability mechanism"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1311", "resolved": false, "raised_by_paper": true, "how": "Fixed effects, state trends, income/education matching and adopters-only timing; effects shrink but stay significant; unobserved mayoral commitment remains"},
+    {"id": "O2", "text": "Gains attributed to PB reflect Workers' Party mayors and their federal ties rather than the institution", "resolved": true, "raised_by_paper": true, "how": "Controls for mayor's party; PB effect persists"},
+    {"id": "O3", "text": "Mid-1990s national health reforms, not PB, drove the mortality decline", "resolved": true, "raised_by_paper": true, "how": "Pre-1996 subsample gives similar results"},
+    {"id": "O4", "ref": "OB-1849", "resolved": false, "raised_by_paper": true, "how": "Notes capture risk (Bardhan and Mookherjee) but cannot measure who participates or what rules apply"}
+  ],
+  "quotes": [{"id": "Q1", "text": "no magic bullet", "where": "conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Boulding and Wampler had asked the same question; DL59's contribution is the information/accountability framing and a much larger fixed-effects panel that finds the welfare effect they missed.", "refs": ["P1", "P2", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Anchored in real Brazilian PB cases and in apt parallels from the accountability literature (Uganda monitoring, Indian responsiveness).", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 3, "reason": "A clear two-part channel (information and commitment) with the spending-mortality interaction as a test; programme rules and participation are unmeasured, so which design features matter is left open.", "refs": ["K2", "C1"]},
+    "resilience": {"score": 4, "reason": "Unusually thorough on confounders: party, national reforms and baseline differences are tested; selection on unobservables and capture remain open, as the author concedes.", "refs": ["O1", "O2", "O3", "O4", "Q1"]}
+  },
+  "style": {"description": "Applied-economics paper: formal, careful hedging, specification tables; plain and undramatic."}
+}

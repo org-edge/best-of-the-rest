@@ -1,0 +1,54 @@
+{
+  "source_id": "PL59", "scorer": "A", "read_depth": "full",
+  "first_public": "2017-02", "first_public_basis": "SSRN 2922704 draft posted by Stanford CIS (Feb 2017); read in the 2018 Berkeley Technology Law Journal version, whose statistics were updated",
+  "claims": [
+    {"id": "C1", "text": "Google and Bing reject more than half of right-to-be-forgotten delisting requests as invalid under EU law",
+     "kind": "statistic", "use": "Shows many requests are unfounded, so procedures that favour removal will take down lawful information",
+     "verdict": "fits", "note": "By October 2014 Google had removed 41.8% of requested URLs; the rejection rate stayed above half in later reports (the 2018 version cites 56.2% rejected and about 2.6m URLs requested)",
+     "sources": [{"url": "https://9to5google.com/?p=91040", "title": "9to5Google on Google's first RTBF transparency figures", "date": "2014-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Notice-and-takedown systems attract a high share of legally flawed or abusive removal requests that intermediaries often honour",
+     "kind": "empirical", "use": "Basis for predicting over-removal under GDPR erasure rules by analogy to copyright takedowns",
+     "verdict": "fits", "note": "Urban and Quilter's study of Section 512 notices found a surprisingly high incidence of legally flawed takedowns; evidence is from copyright, not data protection",
+     "sources": [{"url": "https://www.law.berkeley.edu/case-project/chilling-effects-takedown-notices-report/", "title": "Urban and Quilter, Efficient Process or 'Chilling Effects'? Takedown Notices under Section 512", "date": "2005-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The Spanish data protection authority fined Google EUR 150,000 for notifying webmasters when it delisted their pages",
+     "kind": "precedent", "use": "Shows GDPR-style rules can punish the procedural safeguard (notice to the speaker) that intermediary law relies on",
+     "verdict": "fits", "note": "AEPD fined Google EUR 150k in September 2016 for disclosing data subjects' information to webmasters; internal appeal rejected November 2016",
+     "sources": [{"url": "https://inforrm.org/2017/03/21/communicating-responsibilities-the-spanish-dpa-targets-googles-notification-practices-when-delisting-personal-information-david-erdos/", "title": "Erdos, Communicating responsibilities: the Spanish DPA targets Google's notification practices (Inforrm)", "date": "2017-03", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Google Spain treated the search engine as a data controller obliged to delist lawful third-party pages, without reference to eCommerce Directive intermediary protections",
+     "kind": "precedent", "use": "Shows the gap between data protection and intermediary liability that the article proposes to close",
+     "verdict": "fits", "note": "CJEU (13 May 2014) held the operator a controller obliged to remove links even where publication is lawful; the judgment did not address the hosting safe harbours",
+     "sources": [{"url": "https://fra.europa.eu/en/node/17565", "title": "FRA case-law summary, CJEU C-131/12 Google Spain", "date": "2014-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "From Notice-and-Takedown to Notice-and-Delist: Implementing Google Spain (Kuczerawy and Ausloos)", "url": "", "date": "2015-10", "relation": "Already proposed importing notice-and-takedown procedure into RTBF delisting; Keller extends it to GDPR's new provisions, hosts and penalties", "found_by": "terms"},
+    {"id": "P2", "title": "Collateral Censorship and the Limits of Intermediary Immunity (Felix Wu)", "url": "", "date": "2011", "relation": "Theorised why intermediaries over-remove speech when liable for others' content; Keller applies the logic to data protection erasure", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Efficient Process or 'Chilling Effects'? Takedown Notices under Section 512 (Urban and Quilter)", "url": "https://www.law.berkeley.edu/case-project/chilling-effects-takedown-notices-report/", "date": "2005-08", "relation": "Empirical basis for over-removal under notice-and-takedown, borrowed by the article", "found_by": "snowball"},
+    {"id": "P4", "title": "The Right to Be Forgotten: Much Ado About Nothing? (Frosio)", "url": "", "date": "2017", "relation": "contemporaneous: same-year analysis of RTBF and intermediary liability", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Intermediary-liability procedure for data protection erasure requests", "description": "Handle right-to-be-forgotten removal requests to platforms under eCommerce Directive notice-and-takedown rules (knowledge standard, no general monitoring, notice to the speaker, no penalties for good-faith refusals) rather than GDPR controller procedures, and keep hosts outside RTBF duties", "relation": "proposes"},
+    {"id": "K2", "name": "Collateral censorship by intermediaries", "description": "When intermediaries face liability for others' speech under vague standards and heavy penalties, they rationally remove lawful content on request, so the legal regime suppresses speech indirectly", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0868", "apt": true, "note": "Evidence base for over-removal"},
+    {"id": "A2", "name": "eCommerce Directive notice-and-takedown (Articles 14-15)", "kind": "institution", "apt": true, "note": "The framework proposed for RTBF removals"},
+    {"id": "A3", "name": "Google Spain (CJEU C-131/12, 2014)", "kind": "case", "apt": true, "note": "Origin of search-engine delisting duty"},
+    {"id": "A4", "name": "CG v Facebook (Northern Ireland Court of Appeal, 2016) applying eCommerce Directive to a data protection claim", "kind": "case", "apt": true, "note": "Support for reading the Directive as covering data claims"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "RTBF duties are not liability, so intermediary liability rules do not apply", "resolved": true, "raised_by_paper": true, "how": "Shows removal duties enforced by fines function as liability and GDPR Article 2(4) invokes the eCommerce rules"},
+    {"id": "O2", "text": "The eCommerce Directive excludes data protection claims (Article 1(5)(b))", "resolved": true, "raised_by_paper": true, "how": "Cites Northern Irish and Italian courts applying the Directive to data claims and Article 2(4) GDPR"},
+    {"id": "O3", "text": "Notifying publishers of delisting itself harms the requester's privacy", "resolved": true, "raised_by_paper": true, "how": "Argues for tailored notice that protects speakers without exposing more data than needed"},
+    {"id": "O4", "text": "Copyright over-removal evidence may not transfer: large search engines already reject most RTBF requests", "resolved": false, "raised_by_paper": false, "how": "The article's own rejection statistics suggest the largest intermediaries do not over-comply; its risk case rests on smaller hosts and future GDPR incentives"}
+  ],
+  "quotes": [{"id": "Q1", "text": "no one knows whether the RTBF applies to hosts", "where": "Part III"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Kuczerawy and Ausloos had already proposed notice-and-takedown procedure for delisting, and Wu theorised collateral censorship; Keller's addition is a provision-by-provision GDPR map and the host exemption.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Rests on working regimes (DMCA 512, eCommerce Directive), the Google Spain ruling and national cases applying intermediary law to data claims.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Specific interpretive routes (Board guidance, Article 2(4), not applying restriction to public speech, no fines for good-faith refusals) that regulators could adopt directly; no test of effects.", "refs": ["K1", "O1", "O2"]},
+    "resilience": {"score": 4, "reason": "Answers the main doctrinal objections, but does not face its own data showing search engines reject most requests, which weakens the over-removal premise.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long-form law-review prose with heavy footnoting, practitioner asides and a running hypothetical ('Matilda Humperdink')."}
+}

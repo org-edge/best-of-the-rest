@@ -1,0 +1,50 @@
+{
+  "source_id": "SC48", "scorer": "A", "read_depth": "full", "first_public": "2023-11", "first_public_basis": "American Affairs Winter 2023 issue (reposted on IFP 2024-04-02)",
+  "claims": [
+    {"id": "C1", "text": "Since 1981 one party has held the presidency, the House and a filibuster-proof Senate only once, from July 2009 to February 2010", "kind": "empirical", "use": "Shows ordinary legislation rarely clears the vetocracy, so entrepreneurs must use other vehicles",
+     "verdict": "fits", "note": "Democrats held 60 seats only in two spells between July 2009 and February 2010; the prior instance was in the late 1970s",
+     "sources": [{"url": "https://outsidethebeltway.com/?p=121580", "title": "Did The Democrats Ever Really Have 60 Votes In The Senate, And For How Long?", "date": "2010-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Predevelopment litigation hit 28% of projects requiring an environmental impact statement, and 89% of those suits alleged NEPA violations", "kind": "statistic", "use": "Grounds the proposal to limit judicial review of permitting",
+     "verdict": "fits", "note": "Matches Bennon and Wilson (2023) on large energy and transport projects; covers only EIS-level projects and published cases",
+     "sources": [{"url": "https://forestpolicypub.com/2023/12/04/high-litigation-rates-for-energy-projects-bennon-and-wilson-2023", "title": "High litigation rates for energy projects (Bennon and Wilson 2023)", "date": "2023-12-04", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "About 80% of the Inflation Reduction Act's emissions reductions could be lost unless transmission expansion more than doubles its recent pace", "kind": "statistic", "use": "Shows implementation-focused reform cannot meet climate goals without permitting change",
+     "verdict": "fits", "note": "REPEAT found ~80% of IRA reduction potential lost at the recent ~1%/yr grid growth versus ~2.3%/yr needed",
+     "sources": [{"url": "https://www.utilitydive.com/news/transmission-ira-inflation-reduction-act-emissions-report-REPEAT/632629/", "title": "REPEAT transmission report coverage (Utility Dive)", "date": "2022-09-26", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1539", "use": "Prop 64 automated relief shows good policy design enables implementation"},
+    {"id": "C5", "ref": "CL-1540", "use": "Prop 47 relief could not be automated, showing design flaws upstream of delivery"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Political Order and Political Decay (Fukuyama), the 'vetocracy' thesis", "url": "", "date": "2014-09", "relation": "Coins vetocracy and diagnoses US checks and balances as blocking state capacity; the source applies it to a practitioner playbook", "found_by": "terms"},
+    {"id": "P2", "title": "Veto Players: How Political Institutions Work (Tsebelis)", "url": "", "date": "2002", "relation": "General theory that policy change depends on the number and distance of veto players", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Adversarial Legalism: The American Way of Law (Kagan)", "url": "", "date": "2001", "relation": "Explains litigation-driven US policy implementation, the basis of the judicial-review proposals", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Agendas, Alternatives, and Public Policies (Kingdon)", "url": "", "date": "1984", "relation": "Origin of the policy entrepreneur coupling problems, policies and politics", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Veto-point-aware policy entrepreneurship", "description": "Design reforms to pass and survive US veto points: ride must-pass bills and reconciliation, limit litigation exposure, and use federal funding conditions and preemption, alongside better implementation", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0446", "relation": "extends"},
+    {"id": "K3", "ref": "K-0391", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "National Minimum Drinking Age Act (1984) highway-fund condition", "kind": "case", "apt": true, "note": "Federal funding conditions moving state policy"},
+    {"id": "A2", "name": "Natural Gas Act (1938) federal pipeline siting authority", "kind": "institution", "apt": true, "note": "Model for FERC backstop authority over interregional transmission"},
+    {"id": "A3", "name": "Race to the Top (2009) competitive grants", "kind": "case", "apt": true, "note": "Carrots for state reform"},
+    {"id": "A4", "ref": "PR-1237", "apt": true, "note": "Prop 64 automated relief versus Prop 47"},
+    {"id": "A5", "name": "2023 debt-limit deal (Fiscal Responsibility Act) NEPA amendments", "kind": "case", "apt": true, "note": "Permitting reform riding a must-pass bill"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1085", "resolved": true, "raised_by_paper": true, "how": "Concedes checks and balances guard against abuse, and targets bad-faith suits with time limits and standing rules while keeping good-faith challenges"},
+    {"id": "O2", "ref": "OB-1089", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "Litigation is not the binding constraint on transmission and clean energy; interconnection queues, cost allocation, state siting and local opposition dominate delay", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Must-pass vehicles are themselves vetoable and unreliable, as Manchin's failed permitting riders showed", "resolved": false, "raised_by_paper": true, "how": "Notes the failures but offers no reason later attempts will succeed"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Applies Fukuyama's vetocracy, veto-player theory and Kagan's adversarial legalism to permitting; the tactics (riders, review limits, funding conditions) were already in circulation.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents for each tactic: drinking-age conditions, Natural Gas Act siting, Race to the Top, the 2023 debt deal.", "refs": ["A1", "A2", "A3", "A5"]},
+    "mechanism":  {"score": 4, "reason": "Names concrete legislative vehicles and specific judicial-review changes (time limits, standing, venue), though it does not test which is feasible.", "refs": ["K1", "C2", "A2"]},
+    "resilience": {"score": 2, "reason": "Only the checks-and-balances objection is answered; the political opposition to narrowing review and whether litigation is the binding constraint are not addressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Book-review essay, plain expository prose with dense legislative examples and few rhetorical devices."}
+}

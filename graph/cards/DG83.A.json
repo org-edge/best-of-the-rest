@@ -1,0 +1,45 @@
+{
+  "source_id": "DG83", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-06", "first_public_basis": "Niskanen commentary dated 21 June 2023, adapted from the book Recoding America (published 13 June 2023)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0986", "use": "the GPS enterprise-service-bus story, the central example of guidance hardening into a mandate"},
+    {"id": "C2", "ref": "CL-1171", "use": "self-assessment screening and failed hiring actions, evidence that HR process defeats intent"},
+    {"id": "C3", "text": "The Classification Act of 1949 was the last major reform of federal job classification, which no longer fits modern work", "kind": "empirical",
+     "use": "supports the call to modernise personnel rules",
+     "verdict": "fits", "note": "GAO (2016): the GS system dates from 1949. Congress and OPM have added alternative systems rather than reforming it, and GAO doubts it keeps pace with tech work.",
+     "sources": [{"url": "https://www.gao.gov/blog/2016/01/22/general-issues-with-the-general-schedule", "title": "GAO, General Issues with the General Schedule", "date": "2016-01-22", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bagley, The Procedure Fetish (Michigan Law Review)", "url": "", "date": "2019", "relation": "argues procedural constraints, valued for their own sake, disable government; Pahlka cites and builds on it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kaufman, Red Tape: Its Origins, Uses, and Abuses", "url": "", "date": "1977", "relation": "classic account of procedure accreting from good intentions", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Behn, Rethinking Democratic Accountability", "url": "", "date": "2001", "relation": "distinguished accountability for finances and fairness (compliance) from accountability for performance, the core of the 'double bind'", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Sifry, Born Under Punchcards: When Govt Met Web 2.0", "url": "", "date": "2023-05-30", "relation": "already described the cascade of rigidity, drawing on Pahlka's forthcoming book", "source_ref": "DG74", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0527", "relation": "describes"},
+    {"id": "K2", "name": "Accountability double bind of public servants", "description": "Officials answer both to public, outcome-focused oversight (hearings) and to internal compliance review (IGs, GAO, agency audit); the second governs careers, so staff follow procedure even when outcomes suffer", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0933", "apt": true, "note": "Clinger-Cohen and enterprise architecture guidance hardening into an ESB requirement"},
+    {"id": "A2", "ref": "PR-0635", "apt": true, "note": "hearings-driven accountability after HealthCare.gov"},
+    {"id": "A3", "ref": "PR-0932", "apt": true, "note": "a working alternative to self-assessment hiring"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Procedures and compliance oversight guard against corruption, bias and waste, so loosening them invites abuse", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "text": "The veterans' preference law itself, not its application, is what blocks qualified hires", "resolved": true, "raised_by_paper": true, "how": "argues the statute is misapplied by ordering preference before qualification"},
+    {"id": "O3", "text": "Rewarding judgement requires oversight bodies (IGs, GAO) to change how they score deviations, which the piece does not specify", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "culture eats policy", "where": "title and thesis"},
+    {"id": "Q2", "text": "the tiller feels disconnected from the rudder", "where": "opening"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on Bagley, Kaufman and Behn's compliance-versus-performance accountability. It recasts them as an implementation cascade and a career-driven double bind, with fresh digital-government cases.", "refs": ["P1", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Concrete, apt cases: the GPS/ESB mandate chain, HealthCare.gov hearings and SME-QA as a working alternative.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "The recommendations (reward judgement, involve frontline staff in drafting, modernise HR) are mostly goals; only SME-QA is a concrete mechanism.", "refs": ["A3", "K2"]},
+    "resilience": {"score": 2, "reason": "It answers the veterans' preference point but not the case for procedural safeguards, or how oversight bodies would change.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Narrative policy essay built on vivid anecdotes (Weaver, Nitze, Cable); clear, conversational, memorable metaphors."}
+}

@@ -1,0 +1,37 @@
+{
+  "source_id": "PL35", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-10-10", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "On 10 October 2025 the CMA designated Google with Strategic Market Status in general search and search advertising, the first use of the DMCC Act's digital markets powers", "kind": "empirical",
+     "use": "The event the post interprets as a turn to ex ante regulation",
+     "verdict": "fits", "note": "CMA confirmed the designation on 10 Oct 2025 under the regime in force since 1 Jan 2025; no earlier SMS designation existed. The post's 'passed the previous summer' is loose (Royal Assent May 2024)",
+     "sources": [{"url": "https://www.gov.uk/government/news/cma-confirms-google-has-strategic-market-status-in-search-services", "title": "CMA confirms Google has strategic market status in search services", "date": "2025-10-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0889", "use": "Google's ~90% search share, asserted without source, is the basis for treating it as a strategic bottleneck"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Unlocking digital competition: Report of the Digital Competition Expert Panel (Furman Review)", "url": "", "date": "2019-03", "relation": "Proposed the strategic-market-status regime, a digital markets unit and ex ante codes; the post describes its implementation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "CMA Online platforms and digital advertising market study final report", "url": "", "date": "2020-07", "relation": "Made the case for ex ante regulation of Google search specifically", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0517", "relation": "describes"},
+    {"id": "K2", "ref": "K-0520", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0271", "apt": true, "note": "US search monopoly case as the 'recent evidence' of harm, referred to only vaguely"},
+    {"id": "A2", "ref": "PR-0762", "apt": true, "note": "EU ex ante gatekeeper regime as the comparator, referred to only vaguely"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0879", "resolved": false, "raised_by_paper": true, "how": "Google's warning that regulation could hamper product development is noted, not answered"},
+    {"id": "O2", "ref": "OB-1262", "resolved": false, "raised_by_paper": false, "how": "Overlap with competition law and divergence from EU rules not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "in general search and search advertising services", "where": "Opening, quoting the CMA designation"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "News commentary endorsing the SMS regime proposed in the 2019 Furman Review and the CMA's 2020 market study; adds no new idea.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 2, "reason": "Gestures at US and EU evidence without specifics; the ~90% share is asserted without source.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Relies on the CMA's mechanism without explaining conduct requirements, enforcement or how outcomes will be judged.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Notes Google's innovation objection and supply-chain risk without answering either.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Brief news-reaction post; list of 'firsts', enthusiastic tone, few sources."}
+}

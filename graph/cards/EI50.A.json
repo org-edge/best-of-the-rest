@@ -1,0 +1,51 @@
+{
+  "source_id": "EI50", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-08-16", "first_public_basis": "Cato blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1316", "use": "Core evidence that ID laws do not suppress turnout overall or for any group"},
+    {"id": "C2", "text": "Strict voter ID requirements have no effect on fraud, actual or perceived (Cantoni and Pons)", "kind": "empirical",
+     "use": "Undercuts the pro-ID side's fraud and confidence rationale, supporting 'matters little either way'",
+     "verdict": "fits", "note": "Stated in the QJE 2021 abstract; based on 2008-2018 panel",
+     "sources": [
+       {"url": "https://www.nber.org/papers/w25522", "title": "Cantoni and Pons, Strict ID Laws Don't Stop Voters (NBER / QJE 2021)", "date": "2021", "stance": "supports", "read": true}
+     ]},
+    {"id": "C3", "text": "Colorado rejected 29,000 mail ballots (about 1 in 112) in 2020 because signatures did not match, not counting 11,000 voters who cured by texting a photo ID", "kind": "statistic",
+     "use": "Shows the main alternative to ID (signature matching) also excludes voters",
+     "verdict": "overstated", "note": "About 29,000 ballots were rejected in total, roughly 75% for signature discrepancies; the 11,085 TXT2Cure users covered all cure types, not only signatures",
+     "sources": [
+       {"url": "https://coloradosun.com/2020/12/09/colorado-rejected-ballots-2020-election/", "title": "Colorado rejected ballots, 2020 election (Colorado Sun)", "date": "2020-12-09", "stance": "contradicts", "read": true}
+     ]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Cantoni and Pons, Strict ID Laws Don't Stop Voters (NBER working paper)", "url": "https://www.nber.org/papers/w25522", "date": "2019-02", "relation": "The study the post summarises; Olson adds only the signature-matching comparison and a 'matters little' conclusion", "found_by": "terms"},
+    {"id": "P2", "title": "Highton, Voter Identification Laws and Turnout in the United States (Annual Review of Political Science)", "url": "", "date": "2017", "relation": "Review already concluding turnout effects are small or hard to detect", "found_by": "vocabulary"},
+    {"id": "P3", "title": "GAO, Issues Related to State Voter Identification Laws (GAO-14-634)", "url": "", "date": "2014-09", "relation": "Contrary evidence of 2-3 point turnout drops in Kansas and Tennessee, not engaged", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0509", "relation": "describes"},
+    {"id": "K2", "ref": "K-0634", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1057", "kind": "case", "apt": true, "note": "Constitutional backdrop for ID laws"},
+    {"id": "A2", "name": "Colorado mail-ballot signature verification and TXT2Cure (2020)", "kind": "case", "apt": true, "note": "Real comparison case for exclusion under the alternative regime, numbers stretched"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1413", "resolved": true, "raised_by_paper": true, "how": "Answered with the Cantoni-Pons panel finding no turnout effect for any group"},
+    {"id": "O2", "ref": "OB-1211", "resolved": true, "raised_by_paper": true, "how": "Answered with court rejections of fraud claims and the study's null fraud effect"},
+    {"id": "O3", "ref": "OB-1586", "resolved": true, "raised_by_paper": true, "how": "The study finds no effect on perceived fraud, so the confidence rationale fails"},
+    {"id": "O4", "text": "Advocacy groups spend heavily fighting ID laws, which suggests the laws matter in ways aggregate studies miss", "resolved": false, "raised_by_paper": true, "how": "Quotes Baude and leaves it open"},
+    {"id": "O5", "text": "Other studies (e.g. GAO 2014 on Kansas and Tennessee) found ID laws cut turnout by a few points, more among young and Black voters", "resolved": false, "raised_by_paper": false, "how": "Not engaged; relies on a single study"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "strict ID requirements have no effect on fraud, actual or perceived", "where": "quoted study abstract"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A summary of Cantoni and Pons and earlier reviews such as Highton (2017), plus a brief comparison with signature matching.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Crawford and Colorado's signature regime are apt, real anchors, though few and the Colorado numbers are stretched.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "No proposal beyond suggesting effort may be better spent on other reforms.", "refs": ["Q1"]},
+    "resilience": {"score": 3, "reason": "Handles both the suppression and fraud objections with evidence, but leaves Baude's point open and ignores contrary studies.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Think-tank blog; short, even-handed, long quotations from the study, wry asides ('*gasp*'), hedged conclusion."}
+}

@@ -1,0 +1,46 @@
+{
+  "source_id": "DG67", "scorer": "A", "read_depth": "full", "first_public": "2010-10-14", "first_public_basis": "Letter date; published by Cabinet Office November 2010",
+  "claims": [
+    {"id": "C1", "text": "Shifting 30% of government service contacts to digital channels would save over GBP 1.3bn a year gross, and 50% about GBP 2.2bn", "kind": "statistic", "use": "Main financial case for a service-led, digital-first Directgov",
+     "verdict": "unverifiable", "note": "No 2010 source for the estimate was found; GDS's later 2012 Digital Efficiency Report gave a similar gross GBP 1.7-1.8bn but warned transition costs were excluded and the upper bound likely exaggerated",
+     "sources": [{"url": "https://www.gov.uk/government/publications/digital-efficiency-report/digital-efficiency-report", "title": "Cabinet Office, Digital Efficiency Report", "date": "2012-11-06", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "UK government ran several hundred separate top-level websites (about 750 domains) at high cost, so consolidation onto one domain would save substantially", "kind": "empirical", "use": "Justifies central commissioning and a single domain",
+     "verdict": "fits", "note": "Cabinet Office counted 794 to 820 government websites in mid-2010 and COI found GBP 94m plus GBP 32m staff costs on just 46 sites in 2009-10",
+     "sources": [{"url": "https://www.gov.uk/government/news/clamp-down-on-government-websites-to-save-millions", "title": "Cabinet Office: Clamp down on government websites to save millions", "date": "2010-06-24", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Third-party commercial software built on HMRC's online filing interfaces already carried much of HMRC's online traffic, showing a wholesale API model works for government", "kind": "precedent", "use": "Working precedent for making Directgov a wholesaler with open APIs",
+     "verdict": "fits", "note": "In 2008-09 HMRC's own software handled about 32% of online self-assessment filing; third-party products such as Iris and Sage handled the rest",
+     "sources": [{"url": "https://accountancyage.com/2010/03/11/online-filers-turning-to-hmrcs-own-software/", "title": "Accountancy Age: Online filers turning to HMRC's own software", "date": "2010-03-11", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Varney, Service Transformation: A Better Service for Citizens and Businesses", "url": "", "date": "2006-12", "relation": "Already called for consolidating government websites onto Directgov and Business Link and channel shift; Lane Fox adds a wholesaler/API model and central spending authority", "found_by": "institution"},
+    {"id": "P2", "title": "Mayo and Steinberg, The Power of Information Review", "url": "", "date": "2007-06", "relation": "Recommended opening government information for third-party reuse; Lane Fox extends this to transactional services via APIs", "found_by": "vocabulary"},
+    {"id": "P3", "title": "O'Reilly, Government as a Platform", "url": "", "date": "2010", "relation": "Contemporaneous platform framing of government as a provider of APIs for third parties", "found_by": "graph"},
+    {"id": "P4", "title": "Government Digital Strategy and GOV.UK launch", "url": "", "date": "2012-11", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Government web front end as wholesaler with central digital authority", "description": "One government domain and front end for all transactional services, run by a central team with power to set standards, commission content and control online spend, while opening services through APIs so third parties can deliver them", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0021", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1468", "apt": true, "note": "Existing Directgov and HMRC online services as the base to build on"},
+    {"id": "A2", "name": "HMRC third-party filing software ecosystem", "kind": "case", "apt": true, "note": "Working government wholesale-API model"},
+    {"id": "A3", "name": "Retail APIs (Best Buy on Facebook, eBay listings)", "kind": "analogy", "apt": true, "note": "Commercial syndication of services through partners"},
+    {"id": "A4", "name": "BBC shared web infrastructure", "kind": "institution", "apt": true, "note": "Public body running large shared web platform"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1210", "resolved": true, "raised_by_paper": true, "how": "Proposes mandate powers for Directgov, a CEO for Digital with spending authority, and letting departments keep savings"},
+    {"id": "O2", "ref": "OB-0022", "resolved": false, "raised_by_paper": false, "how": "Digital-only services for loans, car tax and JSA risk excluding offline users; not addressed in the letter as read"},
+    {"id": "O3", "ref": "OB-1470", "resolved": false, "raised_by_paper": false, "how": "A central unit that sets standards, commissions content and controls spend concentrates power; not addressed"},
+    {"id": "O4", "text": "Channel-shift savings are gross and ignore transition and redesign costs", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "revolution not evolution", "where": "title"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Consolidation and channel shift were in Varney (2006) and third-party reuse in the Power of Information review (2007); the new part is the wholesaler-API model joined to central spending authority and a single domain.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents: HMRC's third-party ecosystem, Directgov's own services, BBC infrastructure and retail APIs.", "refs": ["A1", "A2", "A3", "A4", "C3"]},
+    "mechanism":  {"score": 4, "reason": "Concrete organisational design (CEO for Digital, central commissioning, single domain, SWAT teams, three named first services) with a clear path to test.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers departmental resistance with mandates and retained savings but leaves exclusion, central power and gross savings unaddressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short ministerial letter, punchy headline, numbered recommendations, business analogies."}
+}

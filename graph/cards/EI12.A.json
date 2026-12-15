@@ -1,0 +1,265 @@
+{
+ "source_id": "EI12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-09",
+ "first_public_basis": "Texas National Security Review 3(4), Fall 2020 (PDF posted September 2020)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In Florida's 13th district in 2006 about 18,000 touchscreen ballots recorded no vote in the House race, which was won by fewer than 400 votes",
+   "kind": "empirical",
+   "use": "Evidence that paperless DREs can produce unresolvable outcome doubts",
+   "verdict": "fits",
+   "note": "Over 18,000 undervotes in Sarasota; Buchanan won by 368 votes",
+   "sources": [
+    {
+     "url": "https://www.motherjones.com/politics/2006/11/18000-votes-and-one-congresswoman-lost/",
+     "title": "18,000 votes (and one congresswoman) lost (Mother Jones)",
+     "date": "2006-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In Georgia's 2018 election about 160,000 ballots cast on touchscreens recorded no vote for lieutenant governor",
+   "kind": "empirical",
+   "use": "Recent paperless-DRE anomaly that could not be audited",
+   "verdict": "fits",
+   "note": "AJC reports 159,024 skipped the race; drop-off confined to touchscreen votes, not paper absentee ballots",
+   "sources": [
+    {
+     "url": "https://www.ajc.com/blog/politics/time-solve-the-mystery-the-100-000-missing-votes/nEYXrcGW8et8esyVL6W4QM/",
+     "title": "Time to solve the mystery of the 100,000 missing votes (AJC)",
+     "date": "2018-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Russian state agents targeted US election infrastructure in 2016",
+   "kind": "empirical",
+   "use": "Establishes an active state-level threat",
+   "verdict": "fits",
+   "note": "Senate Intelligence report (July 2019) found all 50 states likely targeted; no evidence votes were changed",
+   "sources": [
+    {
+     "url": "https://www.pbs.org/newshour/politics/senate-report-all-50-states-were-targeted-by-russian-interference-ahead-of-2016-elections",
+     "title": "Senate report: all 50 states were targeted (PBS NewsHour)",
+     "date": "2019-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0800",
+   "use": "Core premise: only voter-marked paper with audits makes outcomes checkable"
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0827",
+   "use": "Few states mandate risk-limiting audits by statute"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Securing the Vote: Protecting American Democracy (National Academies)",
+   "url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report",
+   "date": "2018-09",
+   "relation": "Same core prescription: human-readable paper ballots, mandatory risk-limiting audits, no internet return of marked ballots; EI12 restates it with a HAVA history",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "On the notion of software independence in voting systems (Rivest and Wack)",
+   "url": "",
+   "date": "2006",
+   "relation": "Defines the software-independence principle EI12 relies on",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "A gentle introduction to risk-limiting audits (Lindeman and Stark, IEEE S&P)",
+   "url": "",
+   "date": "2012",
+   "relation": "The audit method EI12 calls the gold standard",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Testimony to House Committee on Science, Improving Voting Technologies (Mercuri)",
+   "url": "",
+   "date": "2001",
+   "relation": "Early warning that paperless systems prevent verification and audit",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0386",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0385",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0399",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0086",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0650",
+   "apt": true,
+   "note": "Working statewide RLAs"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0690",
+   "apt": true,
+   "note": "Demonstrated DRE vulnerability"
+  },
+  {
+   "id": "A3",
+   "name": "California 2003 paper-trail mandate after Diebold uncertified software",
+   "kind": "case",
+   "apt": true,
+   "note": "State response to DRE failures"
+  },
+  {
+   "id": "A4",
+   "name": "Help America Vote Act 2002",
+   "kind": "institution",
+   "apt": true,
+   "note": "Federal funding that spread paperless DREs"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0619",
+   "apt": true,
+   "note": "Internet voting security failures"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Online banking shows internet voting can be made secure",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Ballot secrecy prevents tracing and correcting altered votes, unlike banking"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0925",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Accepts BMDs only if voters check printouts, without saying how to ensure they do"
+  },
+  {
+   "id": "O3",
+   "text": "Optical scanners also fail, so paper ballots alone do not guarantee accurate counts",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Paper plus mandatory audits catches scanner errors"
+  },
+  {
+   "id": "O4",
+   "text": "Existing audits sample about 1% of precincts and often exclude absentee ballots",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Risk-limiting audits covering all ballots"
+  },
+  {
+   "id": "O5",
+   "text": "A federal mandate faces state control of election administration and political resistance (the 2018 Wyden bill failed)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Names state law changes needed but no path past political resistance"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0845",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "No discussion of ballot custody or compliance audits"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the gold standard",
+   "where": "Solutions"
+  },
+  {
+   "id": "Q2",
+   "text": "is software-independent",
+   "where": "Solutions"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the National Academies prescription (P1) built on software independence and RLAs (P2, P3).",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Apt, documented precedents for both the problem (FL-13, Georgia, Diebold) and the fix (Colorado RLAs, California mandate).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Clear mechanism (voter-marked paper, mandatory RLAs, discrepancy rules) already piloted in states; federal enactment path thin.",
+   "refs": [
+    "K2",
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers technical objections well; political feasibility, BMD verification and ballot custody stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Journalistic, chronological narrative with concrete incidents and quoted experts; low rhetoric."
+ }
+}

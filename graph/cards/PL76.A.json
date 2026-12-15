@@ -1,0 +1,45 @@
+{
+  "source_id": "PL76", "scorer": "A", "read_depth": "full", "first_public": "2024-07-31", "first_public_basis": "DSA Observatory post date (translation of a piece forthcoming Oct 2024 in Comprendre son temps)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0989", "use": "Articles 34-35 leave the content of risk duties to the platforms, which is the opening for corporate framing"},
+    {"id": "C2", "ref": "CL-0990", "use": "core prediction: firms will select risks and mitigations that least disrupt their business"},
+    {"id": "C3", "ref": "CL-0991", "use": "evidence that the Commission will press its own priorities through enforcement"},
+    {"id": "C4", "text": "Article 37 audits by private firms check compliance with Articles 34-35, and big-four audit firms will likely dominate them and shape industry-wide risk definitions", "kind": "causal",
+     "use": "names auditors as a third actor that defines what counts as risk",
+     "verdict": "unverifiable", "note": "At July 2024 no DSA audit reports were public and the audit market's make-up was not documented; a Feb 2023 Big Four blog shows positioning but not dominance or influence on definitions.",
+     "sources": [{"url": "https://www.deloitte.com/uk/en/services/audit-assurance/blogs/2023/the-path-to-audit-for-very-large-online-platforms-and-search-engines.html", "title": "Deloitte: The path to audit for very large online platforms and search engines", "date": "2023-02-17", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Michael Power, The Risk Management of Everything (Demos)", "url": "", "date": "2004", "relation": "General critique that organisational risk management spreads as a defensive, auditable ritual; the source applies it (cited) to DSA platform governance", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Margot Kaminski, The Developing Law of AI Regulation: A Turn to Risk Regulation (Lawfare)", "url": "https://www.lawfaremedia.org/developing-law-ai-regulation-turn-risk-regulation", "date": "2023-04-21", "relation": "Argues the turn to risk regulation is itself a normative choice that sidelines whether a technology should be used; source makes the same move for the DSA and adds who-defines-risk analysis (not cited)", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Brian Wynne, Risk and social learning: reification to engagement", "url": "", "date": "1992", "relation": "Source borrows Wynne's simple-realist vs reflexive typology", "found_by": "snowball"},
+    {"id": "P4", "title": "Griffin, Governing platforms through corporate risk management: the politics of systemic risk in the DSA", "url": "", "date": "2025", "relation": "echoes", "source_ref": "PL09", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0461", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0222", "apt": true, "note": "the regime under analysis"},
+    {"id": "A2", "ref": "PR-0267", "apt": true, "note": "ISO definition offered as a better fit for uncertain, contested DSA risks"},
+    {"id": "A3", "ref": "PR-0221", "apt": true, "note": "Power's 'risk management of nothing' after 2008 shows formal risk systems failing on substance"},
+    {"id": "A4", "name": "Insurance and social insurance as the origin of risk techniques (Ewald)", "kind": "analogy", "apt": true, "note": "shows risk as a calculation technique serving particular interests"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Risk assessment is a neutral technical exercise best left to experts and the firms that know their systems", "resolved": true, "raised_by_paper": true, "how": "Uses Ewald and Wynne to show selection of issues, groups and evidence is political even in finance and environment"},
+    {"id": "O2", "ref": "OB-0290", "resolved": false, "raised_by_paper": true, "how": "Flags auditor dominance but proposes no remedy"},
+    {"id": "O3", "text": "Having the Commission or legislature define platform harms directly would politicise speech regulation and invite state censorship, so delegation to firms is partly a safeguard", "resolved": false, "raised_by_paper": false, "how": "Notes Commission power (Gaza, child safety) but does not weigh the alternative of public definition"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "nothing is a risk in itself", "where": "Ewald, quoted in the history section"},
+    {"id": "Q2", "text": "the risk management of nothing", "where": "Power, quoted in the risk-management section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The general point that risk regulation hides normative choices predates it (Power, Kaminski); the new part is applying Wynne's simple-realism and a who-defines-risk map (firms, auditors, Commission) to the DSA.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Grounded in the risk-governance lineage (insurance, 2008 finance, ISO) and the DSA's own articles; all parallels apt, though not working institutional alternatives.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 1, "reason": "A diagnosis only: it calls for recognising risk as political and for scrutiny, but sets out no procedure or institution.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Rebuts the neutrality objection well, but leaves the auditor problem and the censorship case for delegation unanswered.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Measured academic essay with long paragraphs, historical build-up and heavy citation; little drama."}
+}

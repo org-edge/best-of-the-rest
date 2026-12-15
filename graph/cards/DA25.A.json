@@ -1,0 +1,56 @@
+{
+  "source_id": "DA25", "scorer": "A", "read_depth": "full",
+  "first_public": "2026", "first_public_basis": "Philosophy & Technology 39, art. 27 (2026); CMU news story 5 Feb 2026; no preprint found",
+  "claims": [
+    {"id": "C1", "text": "Facebook pays about 1% of its value to workers versus about 40% for Walmart (Posner and Weyl)", "kind": "statistic",
+     "use": "Motivates the data-as-labor view that platform value comes from uncompensated users",
+     "verdict": "unverifiable", "note": "Attributed to Radical Markets; the original passage was not located in sources opened; NPR's 2018 comparison (Facebook ~25,000 staff, twice Walmart's market cap) is consistent but gives no percentages. The paper itself says the figure alone does not prove users are workers",
+     "sources": [{"url": "https://www.npr.org/2018/04/12/601759872/should-social-media-companies-pay-us-for-our-data", "title": "NPR: Should social media companies pay us for our data?", "date": "2018-04-12", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "In Rojas-Lozano v. Google the court enforced Google's terms and refused to treat reCAPTCHA transcription as compensable labor", "kind": "precedent",
+     "use": "Shows current US law treats user data work as participation, not labor",
+     "verdict": "fits", "note": "N.D. Cal. dismissed all claims in February 2016, enforcing the terms and finding no economic injury",
+     "sources": [{"url": "https://blog.ericgoldman.org/archives/2016/02/google-can-derive-undisclosed-economic-benefits-from-captchas-rojas-lozano-v-google.htm", "title": "Goldman: Google Can Derive Undisclosed Economic Benefits From CAPTCHAs", "date": "2016-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Haslem v. Lockwood (Conn. 1871) gave abandoned roadside manure to the person whose labor gathered it", "kind": "precedent",
+     "use": "Frames firms' Lockean claim to 'abandoned' user data, which the paper then rejects on fairness grounds",
+     "verdict": "fits", "note": "Court held the manure abandoned and Haslem's labor in heaping it gave him a superior possessory claim",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Haslem_v._Lockwood", "title": "Haslem v. Lockwood (Wikipedia)", "date": "2024", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1301", "use": "Collective data withholding is costly for platforms, so users have latent bargaining leverage"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Jonker, Is Data Labor? Two Conceptions of Work and the User-Platform Relationship", "url": "https://www.cambridge.org/core/product/15E922A1132C86474545D35F7F58426D/core-reader", "date": "2024", "relation": "Already argued data counts as labor functionally, by users' weak bargaining position rather than effort; DA25 adds the 'thin labor' label, unconscionability lens and gig-law path", "source_ref": "DA24", "found_by": "graph"},
+    {"id": "P2", "title": "Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor?", "url": "https://www.aeaweb.org/articles?id=10.1257/pandp.20181003", "date": "2018-05", "relation": "Original data-as-labor proposal with data unions; DA25 rejects its property-like pay-per-data reading", "found_by": "snowball"},
+    {"id": "P3", "title": "Li, Vincent, Chancellor and Hecht, The Dimensions of Data Labor", "url": "https://arxiv.org/pdf/2305.13238.pdf", "date": "2023-05", "relation": "Co-author's earlier roadmap of data leverage, strikes and conscious data contribution", "source_ref": "DA23", "found_by": "graph"},
+    {"id": "P4", "title": "Posner and Weyl, Radical Markets (ch. 'Data as Labor')", "url": "https://press.princeton.edu/books/hardcover/9780691177502/radical-markets", "date": "2018-05", "relation": "Popularised data as labor and the Facebook/Walmart contrast", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0267", "relation": "extends"},
+    {"id": "K2", "ref": "K-0544", "relation": "extends"},
+    {"id": "K3", "ref": "K-0558", "relation": "describes"},
+    {"id": "K4", "name": "Data labor judged by fairness of exchange terms (unconscionability), not ownership", "description": "Treat data generation as a thin form of labor and platform terms of service as exchange contracts, so the policy question is whether the give-and-get asymmetry is unconscionable, not who owns the data", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Haslem v. Lockwood (Conn. 1871) abandoned manure", "kind": "case", "apt": true, "note": "Used as an analogy for firms' labor-based claim to abandoned data, then distinguished"},
+    {"id": "A2", "name": "Rojas-Lozano v. Google (N.D. Cal. 2016) reCAPTCHA", "kind": "case", "apt": true, "note": "Direct legal treatment of user data work"},
+    {"id": "A3", "name": "Gig-worker classification regimes (California AB5, Prop 22, EU Platform Work Directive, Canadian dependent contractors)", "kind": "institution", "apt": true, "note": "Legal paths for recognising thin or atypical labor"},
+    {"id": "A4", "name": "Unpaid peer review and article processing charges in scientific publishing", "kind": "analogy", "apt": true, "note": "Another case where contributors supply value under one-sided terms"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Users do not own their data, so they cannot be paid for it as labor", "resolved": true, "raised_by_paper": true, "how": "Employees rarely own work product yet are laborers; ownership is beside the point"},
+    {"id": "O2", "text": "Data generation involves no effort, skill or hardship, so it is not labor", "resolved": true, "raised_by_paper": true, "how": "Labor is institutionally constructed; low-effort paid work exists"},
+    {"id": "O3", "ref": "OB-0552", "resolved": false, "raised_by_paper": true, "how": "Shifts to collective leverage but gives no estimate of what bargaining would yield"},
+    {"id": "O4", "text": "Unconscionability claims rarely succeed, so the doctrine gives little practical leverage", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; used as a normative lens rather than a litigation route"},
+    {"id": "O5", "ref": "OB-1402", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "workers whose efforts help create value", "where": "Section 1"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Jonker (2024) already grounded data labor in bargaining asymmetry rather than effort or ownership; the paper adds a new framing (thin labor, terms judged by unconscionability, manure analogy) and a legal-path analysis.", "refs": ["P1", "P2", "P3", "P4", "K2", "K4"]},
+    "anchoring": {"score": 4, "reason": "Apt legal anchors (Rojas-Lozano, Haslem) and working gig-classification regimes as the route to recognising atypical labor.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Lists remedies (collective bargaining rights, data unions, strikes, dividends, portability) without designing any: who bargains, over what, with what enforcement.", "refs": ["K3", "K4", "O3"]},
+    "resilience": {"score": 3, "reason": "Resolves the ownership and effort objections well, but leaves the small marginal value of data, the weakness of unconscionability in court and crowding out of voluntary contribution open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Philosophy-of-technology article: a vivid extended analogy (horses and manure), case narration, careful signposting, conventional academic hedging."}
+}

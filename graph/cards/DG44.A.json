@@ -1,0 +1,218 @@
+{
+ "source_id": "DG44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-04-02",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "US charitable spending on the safety net is about $42 billion a year, against over half a trillion dollars of government spending on the same issues",
+   "kind": "statistic",
+   "use": "Grounds the claim that government effectiveness dwarfs charity as a lever",
+   "verdict": "fits",
+   "note": "Giving USA puts 2016 human-services giving at $46.8bn, same order; unsourced in the post but the scale contrast holds",
+   "sources": [
+    {
+     "url": "https://ejewishphilanthropy.com/?p=104903",
+     "title": "Giving USA 2017: By the Numbers",
+     "date": "2017-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The US spends about 19% of GDP on social programmes, against 20-21% in Nordic countries, yet gets worse outcomes",
+   "kind": "statistic",
+   "use": "Supports the argument that the US problem is effectiveness, not spending",
+   "verdict": "overstated",
+   "note": "Figures match neither OECD series: Nordic gross public spending is 23-32% of GDP; on net total spending the US is level or higher, so the point holds only on that basis",
+   "sources": [
+    {
+     "url": "https://www.oecd.org/social-issues-migration-health/is-the-european-welfare-state-really-more-expensive_5kg2d2d4pbf0-en",
+     "title": "Is the European Welfare State Really More Expensive? (OECD SEM WP 124)",
+     "date": "2011",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "About 2 million eligible Californians are not enrolled in SNAP, and GetCalFresh cuts the application to about 10 minutes on a phone",
+   "kind": "empirical",
+   "use": "Main worked example that better delivery unlocks public money",
+   "verdict": "fits",
+   "note": "Route Fifty and StateScoop (2017) report 2 million eligible non-applicants and roughly 8-10 minute applications",
+   "sources": [
+    {
+     "url": "https://www.route-fifty.com/management/2017/07/code-for-america-calfresh-snap-benefits/139576/",
+     "title": "Code for America's New California Partnership Targets Food Stamp 'Participation Gap'",
+     "date": "2017-07",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://statescoop.com/with-california-food-stamp-contract-code-for-america-shifts-funding-strategy/",
+     "title": "With California food stamp contract, Code for America shifts funding strategy",
+     "date": "2017-07-24",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "California's online benefits application system cost $800 million to build and costs $80 million a year to maintain",
+   "kind": "statistic",
+   "use": "Contrast between costly legacy systems and cheap human-centred tools",
+   "verdict": "unverifiable",
+   "note": "No source given; none found in one search",
+   "sources": []
+  },
+  {
+   "id": "C5",
+   "text": "A $1 million gift to Code for America in 2017 unlocked $180 million in government assistance",
+   "kind": "statistic",
+   "use": "The leverage ratio behind the call for philanthropy to fund government delivery",
+   "verdict": "unverifiable",
+   "note": "Unsourced in the post; no independent figure found",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions (Moynihan, Herd and Harvey, JPART)",
+   "url": "https://academic.oup.com/jpart/article/25/1/43/885897",
+   "date": "2014",
+   "relation": "Earlier account of how application friction depresses take-up of benefits like SNAP; the post adds a philanthropy-leverage framing",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Government as a Platform (O'Reilly, Innovations)",
+   "url": "https://direct.mit.edu/itgg/article/6/1/13/9649/Government-as-a-Platform",
+   "date": "2010",
+   "relation": "Earlier case that technologists should improve government's own machinery rather than build around it",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Social Enterprise Is Not Social Change (Ganz, Kay and Spicer, SSIR)",
+   "url": "https://ssir.org/articles/entry/social_enterprise_is_not_social_change",
+   "date": "2018",
+   "relation": "Cited; makes the anti-social-enterprise half of the argument in the same year",
+   "source_ref": "",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Recoding America (Pahlka)",
+   "url": "",
+   "date": "2023-06",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0427",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0570",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "GetCalFresh (Code for America, California)",
+   "kind": "case",
+   "apt": true,
+   "note": "Philanthropy-seeded mobile SNAP application later contracted statewide"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1139",
+   "apt": true,
+   "note": "Code for America as a model of outside technologists improving government delivery"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1443",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Concedes government is slow and risk-averse but shows GetCalFresh moving from philanthropic pilot to state contract"
+  },
+  {
+   "id": "O2",
+   "text": "Charity and social enterprise can fill gaps where government fails, so philanthropy need not invest in government",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts them as supplements but shows the spending gap and that social enterprises rarely scale"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1537",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: procurement and funding structures that produced the $800m system go unexamined"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Neglecting the machinery of government is a choice",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The take-up and delivery argument restates administrative-burden and government-as-platform work; the novel part is the philanthropic leverage framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "GetCalFresh and Code for America are apt, directly relevant precedents, but only one worked case.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A concrete model (philanthropy funds human-centred delivery tools, government adopts them, pilots in four states), with the procurement and sustainability path left out.",
+   "refs": [
+    "A1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the 'charity instead' and 'government too slow' objections, but misses the structural procurement objection.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy essay: short paragraphs, capitalised emphasis ('TRILLION'), rhetorical contrasts, personal voice."
+ }
+}

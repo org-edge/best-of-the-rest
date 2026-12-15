@@ -1,0 +1,55 @@
+{
+  "source_id": "PL08", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-07-13", "first_public_basis": "Tobin Center Digital Regulation Project Discussion Paper No. 4, dated 13 July 2021; later Yale J. on Reg. 40 (2023)",
+  "claims": [
+    {"id": "C1", "text": "UK Open Banking shows a regulator-mandated interoperability scheme, with a technical implementation body and a licensed-participant directory, can work", "kind": "precedent", "use": "Main working precedent for the committee-plus-licensing design",
+     "verdict": "fits", "note": "Adoption passed 5 million users and 300+ providers; the CMA's 2022 review later found governance failures and costs far above the £20m estimate",
+     "sources": [{"url": "https://assets.publishing.service.gov.uk/media/62908644d3bf7f036ebf5880/CMA_OB_Lessons_Learned_Review.pdf", "title": "CMA Open Banking Lessons Learned Review", "date": "2022-05-27", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Facebook cut off Vine's access to its friends API after Twitter acquired Vine, showing platforms withdraw access to hobble rivals", "kind": "empirical", "use": "Shows why access must be mandated and non-discriminatory, not left to the platform",
+     "verdict": "fits", "note": "Leaked 2013 emails show Facebook shutting off Vine's friends API with Zuckerberg's approval",
+     "sources": [{"url": "https://www.npr.org/2018/12/05/673748642/facebook-execs-seen-discussing-data-privacy-competitors-in-leaked-documents", "title": "NPR: Facebook execs seen discussing data privacy, competitors in leaked documents", "date": "2018-12-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Strong network effects plus costly multihoming entrench dominant platforms so rivals cannot enter without interoperability", "kind": "causal", "use": "The economic premise that makes interoperability the remedy",
+     "verdict": "fits", "note": "Mainstream in expert reports; critics argue low-multihoming-cost markets rarely tip (TikTok, Snapchat growth), so the premise holds for some platforms, not all",
+     "sources": [{"url": "https://equitablegrowth.org/working-papers/interoperability-as-a-competition-remedy-for-digital-networks/", "title": "Kades & Scott Morton, Interoperability as a competition remedy for digital networks", "date": "2020-09-23", "stance": "supports", "read": true},
+                 {"url": "https://www.competitionpolicyinternational.com/wp-content/uploads/2021/06/1-Interoperability-The-Wrong-Prescription-for-Platform-Competition-By-Jay-Ezrielev-Genaro-Marquez.pdf", "title": "Ezrielev & Marquez, Interoperability: The Wrong Prescription for Platform Competition", "date": "2021-06", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kades & Scott Morton, Interoperability as a competition remedy for digital networks (WCEG)", "url": "https://equitablegrowth.org/working-papers/interoperability-as-a-competition-remedy-for-digital-networks/", "date": "2020-09-23", "relation": "Already proposed mandated social-network interoperability via FTC rulemaking; this paper adds non-discrimination, a technical committee under regulator veto, licensing and application beyond social networks", "found_by": "snowball"},
+    {"id": "P2", "title": "Crémer, de Montjoye & Schweitzer, Competition Policy for the Digital Era (EU)", "url": "https://ec.europa.eu/competition/publications/reports/kd0419345enn.pdf", "date": "2019-04", "relation": "Defined protocol, data and full-protocol interoperability for platforms", "found_by": "snowball"},
+    {"id": "P3", "title": "Stigler Committee on Digital Platforms, Final Report", "url": "https://www.chicagobooth.edu/research/stigler/news-and-media/committee-on-digital-platforms-final-report", "date": "2019-09", "relation": "Recommended a digital authority with interoperability and portability powers", "found_by": "institution"},
+    {"id": "P4", "title": "Doctorow, Adversarial Interoperability (EFF)", "url": "https://www.eff.org/deeplinks/2019/10/adversarial-interoperability", "date": "2019-10", "relation": "Rival route to interoperability without a regulator-designed API", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Equitable interoperability", "description": "Regulator-mandated interoperability for designated platforms on qualitatively equal, non-discriminatory terms, with APIs designed by an entrant-heavy technical committee under regulator veto, licensed access, and escalating penalties up to divestiture", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0410", "relation": "extends"},
+    {"id": "K3", "ref": "K-0445", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "UK Open Banking (CMA remedy, OBIE and directory)", "kind": "institution", "apt": true, "note": "Regulator-mandated APIs with a technical body and licensed participants"},
+    {"id": "A2", "name": "Carterfone and the FCC equipment registration program", "kind": "case", "apt": true, "note": "Opened the AT&T network to certified third-party devices"},
+    {"id": "A3", "ref": "PR-0745", "apt": true, "note": "Wireless number porting reduced switching costs in a network industry"},
+    {"id": "A4", "ref": "PR-0709", "apt": true, "note": "Telecom interconnection as the model of in-market competition"},
+    {"id": "A5", "name": "EU Digital Markets Act interoperability duties (Art. 6)", "kind": "institution", "apt": true, "note": "Legislated interoperability for gatekeepers, incl. messaging and app installation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0040", "resolved": true, "raised_by_paper": true, "how": "Licensing and certification gate who may interoperate; monopolists innovate less and regulator blocks 'innovation' used against rivals"},
+    {"id": "O2", "ref": "OB-0909", "resolved": true, "raised_by_paper": true, "how": "Interface evolves with market input and covers only designated core services"},
+    {"id": "O3", "ref": "OB-0907", "resolved": true, "raised_by_paper": true, "how": "Treats divestiture as a backstop for repeated non-compliance, not a rival"},
+    {"id": "O4", "ref": "OB-0908", "resolved": true, "raised_by_paper": true, "how": "A sector regulator, not courts, supervises, with automatic adoption of committee proposals unless rejected"},
+    {"id": "O5", "text": "Standards bodies are captured by the largest firms", "resolved": true, "raised_by_paper": true, "how": "Transparent committee with entrants, consumer and neutral members and final regulator control"},
+    {"id": "O6", "text": "Broader data flows to third parties risk Cambridge Analytica-style privacy harms", "resolved": false, "raised_by_paper": true, "how": "Sets a not-worse-than-status-quo bar and conservative defaults, but leaves enforcement on licensees thin"},
+    {"id": "O7", "text": "Markets with low multihoming costs do not tip, so mandates are unnecessary and dull competition between networks", "resolved": false, "raised_by_paper": false, "how": "Tipping evidence from new entrants (TikTok, Snapchat) not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "qualitatively equal terms as others", "where": "Definition of equitable"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on the authors' 2020 remedy paper and the EU and Stigler reports; the equitable (non-discrimination) element with a regulator-vetoed technical committee and licensing is a new synthesis.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 5, "reason": "Several apt working precedents across telecoms, banking and number portability, plus the DMA as a live legislative path.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "A seven-step design links designation, committee, APIs, licensing, blocking and penalties; regulator capacity and cost (Open Banking overran) are not worked through.", "refs": ["K1", "C1"]},
+    "resilience": {"score": 4, "reason": "Answers security, innovation, capture, administrability and breakup objections; privacy enforcement and the no-tipping critique remain open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7"]}
+  },
+  "style": {"description": "Policy-economics prose, structured headings and worked platform cases; occasional branding ('supertool'), otherwise plain."}
+}

@@ -1,0 +1,191 @@
+{
+ "source_id": "DA54",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-09-27",
+ "first_public_basis": "Scottish Government Digital blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A recent OECD paper identifies technical, cultural and regulatory barriers preventing public sector organisations from realising the potential of data",
+   "kind": "empirical",
+   "use": "external grounding for the foundations-first diagnosis",
+   "verdict": "overstated",
+   "note": "the linked paper is a 2023 data.europa.eu (European Commission) report, not OECD; it does list technical, institutional/cultural and legal barriers",
+   "sources": [
+    {
+     "url": "https://data.europa.eu/sites/default/files/report/Creating%20public%20sector%20value%20through%20the%20use%20of%20open%20data_EN_230807.pdf.pdf",
+     "title": "Creating public sector value through the use of open data (data.europa.eu)",
+     "date": "2023-08",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Many public organisations lack the data maturity to publish usable open data, and users struggle to find existing datasets",
+   "kind": "empirical",
+   "use": "core premise: foundations must come before open data",
+   "verdict": "fits",
+   "note": "the same report documents silos, poor quality, inconsistent publication and pretender portals",
+   "sources": [
+    {
+     "url": "https://data.europa.eu/sites/default/files/report/Creating%20public%20sector%20value%20through%20the%20use%20of%20open%20data_EN_230807.pdf.pdf",
+     "title": "Creating public sector value through the use of open data (data.europa.eu)",
+     "date": "2023-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Scotland's open data commitment has delivered a beta data discovery tool, two completed data maturity cohorts with a larger third from autumn 2023, and the Scottish AI Register",
+   "kind": "empirical",
+   "use": "evidence that the foundations-first approach is being delivered",
+   "verdict": "fits",
+   "note": "May 2023 progress report confirms these; it gives the community of practice as 'well over 100' rather than over 200",
+   "sources": [
+    {
+     "url": "https://gov.scot/publications/open-government-action-plan-2021-to-2025-commitment-3-data-and-digital-commitment/pages/progress-to-may-2023",
+     "title": "Open Government action plan commitment 3: progress to May 2023",
+     "date": "2023-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Benefits, adoption barriers and myths of open data and open government (Janssen, Charalabidis, Zuiderwijk)",
+   "url": "",
+   "date": "2012",
+   "relation": "set out institutional, technical, legal and use barriers to open data",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Open Data Pathway / open data maturity model (Open Data Institute)",
+   "url": "",
+   "date": "2015",
+   "relation": "organisational data-maturity assessment as the precondition for good open data",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "International Open Data Charter",
+   "url": "",
+   "date": "2015-10",
+   "relation": "principles on quality, usability and capacity for government open data",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Data maturity before open data (foundations first)",
+   "description": "Invest in how public bodies organise, structure and govern data, plus discovery tools and user research, before expecting open data to deliver value",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Scottish AI Register",
+   "kind": "institution",
+   "apt": true,
+   "note": "public register of public-sector AI"
+  },
+  {
+   "id": "A2",
+   "name": "Dtechtive data discovery tool (Scotland)",
+   "kind": "institution",
+   "apt": true,
+   "note": "finds datasets search engines miss"
+  },
+  {
+   "id": "A3",
+   "name": "Scotland's Open Government Partnership action plan 2021-25 data commitment",
+   "kind": "institution",
+   "apt": true,
+   "note": "co-created commitment with six activities"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1641",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1580",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "Progress reported by the delivering team counts outputs (cohorts, members) and is not independent evidence of better data or reuse",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a thriving public sector community of practice for data standards and open data",
+   "where": "progress section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The barrier diagnosis and maturity-first remedy are established in open data research and ODI tools; the post applies them to Scotland.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Grounded in Scotland's own working tools and plan, but no outside precedent is compared.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete programme (maturity cohorts, discovery tool, guidance, platform changes) but no targets or measure of outcomes.",
+   "refs": [
+    "C3",
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "No objections are raised; funding, impact and output-only reporting are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Government progress update; plain, positive, bullet-led, no drama."
+ }
+}

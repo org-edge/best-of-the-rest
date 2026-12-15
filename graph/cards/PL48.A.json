@@ -1,0 +1,58 @@
+{
+  "source_id": "PL48", "scorer": "A", "read_depth": "full", "first_public": "2024-08-09", "first_public_basis": "Tech Policy Press post date",
+  "claims": [
+    {"id": "C1", "text": "Judge Mehta's August 2024 opinion found Google a monopolist in general search that unlawfully maintained its monopoly, chiefly through default distribution deals", "kind": "empirical", "use": "Premise: liability is settled, so the remedy stage is what matters",
+     "verdict": "fits", "note": "Ruling found Google 'a monopolist' maintaining its monopoly, focused on default deals worth over $26bn in 2021",
+     "sources": [{"url": "https://www.npr.org/2024/08/05/nx-s1-5064624/google-justice-department-antitrust-search", "title": "Google loses massive antitrust case over its search dominance (NPR)", "date": "2024-08-05", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0809", "use": "EU Shopping and Android remedies left to Google produced little, motivating a different remedy design"},
+    {"id": "C3", "text": "Google's Android search choice screen in Europe was an outright failure at shifting search share", "kind": "empirical", "use": "Grounds the argument that choice screens must be redesigned and governed by a standards process",
+     "verdict": "fits", "note": "StatCounter data show Google's European mobile share moved only fractions of a point after the March 2020 rollout",
+     "sources": [{"url": "https://searchengineland.com/googles-search-choice-screen-had-virtually-no-effect-on-search-market-share-perhaps-by-design-346167", "title": "Google's search choice screen had virtually no effect on search market share", "date": "2021-02", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Google search payments fund over 90% of the browser market", "kind": "statistic", "use": "Why a default-payment ban must be paired with a browser-funding remedy",
+     "verdict": "overstated", "note": "Default search deals are the main browser funding route (Mozilla up to 95% of budget), but no source gives over 90% of the market and Safari and Edge are funded by their owners",
+     "sources": [{"url": "https://bkardell.com/blog/WhereBrowsersComeFrom.html", "title": "Where Browsers Come From (Kardell)", "date": "2022-07-07", "stance": "context", "read": true}]},
+    {"id": "C5", "text": "Maintaining the major browser engines costs roughly $2bn a year", "kind": "statistic", "use": "Sizes the browser-funding problem a royalty scheme must solve",
+     "verdict": "fits", "note": "Kardell estimates about $2bn a year to keep all major engines competitive",
+     "sources": [{"url": "https://bkardell.com/blog/WhereBrowsersComeFrom.html", "title": "Where Browsers Come From (Kardell)", "date": "2022-07-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Competing with Big Data (Prufer and Schottmueller)", "url": "https://papers.ssrn.com/abstract=2918726", "date": "2017-02", "relation": "Proposes mandatory sharing of user data in data-driven markets such as search to stop tipping; the source instead proposes disgorgement plus market-share-proportional retention limits", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Web Is Missing an Essential Part of Infrastructure: An Open Web Index (Lewandowski)", "url": "https://arxiv.org/pdf/1903.03846.pdf", "date": "2019-03", "relation": "Proposes a publicly funded open web index that many search services can use; the source turns this into a break-up remedy", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Randomization as an Antitrust Remedy (Ducci), cited by the source", "url": "", "date": "2023", "relation": "Remedy-design work on defaults the source draws on; cited but only briefly engaged", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Control-point remedies for platform monopoly", "description": "Design antitrust remedies one by one against each control point a dominant platform holds (defaults, choice, content terms, data, browser funding, index), rather than one big remedy or an interlocking package", "relation": "proposes"},
+    {"id": "K2", "name": "Market-share-proportional data retention limit", "description": "After disgorging data and derived models, a dominant firm may retain user data only for a period that shrinks with its market share (e.g. 18 months x (1 - share))", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0423", "relation": "extends"},
+    {"id": "K4", "ref": "K-0418", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0710", "apt": true, "note": "Microsoft is the liability precedent the opinion applies"},
+    {"id": "A2", "ref": "PR-0929", "apt": true, "note": "Shopping remedy left to Google's design produced little"},
+    {"id": "A3", "name": "EU Google Android decision (2018) and Android search choice screen", "kind": "case", "apt": true, "note": "Shows choice screens without good design do not shift share"},
+    {"id": "A4", "ref": "PR-1295", "apt": true, "note": "Early DMA choice screens cited for modest effects"},
+    {"id": "A5", "name": "Internet standards bodies (open participation, consensus rules) as governance model", "kind": "analogy", "apt": true, "note": "Model for a standing body to govern choice screens and content terms"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A court can bind Google but not Apple, so banning default payments may not change which search engine Apple preinstalls", "resolved": false, "raised_by_paper": true, "how": "Suggests a Safari query royalty or choice screens, but leaves the outcome open"},
+    {"id": "O2", "text": "Choice screens have failed before (Android), so they will not restore competition", "resolved": true, "raised_by_paper": true, "how": "Proposes screens shown wherever defaults are set, with richer information and a standards-style governing body, citing Mozilla's design research"},
+    {"id": "O3", "text": "Learning from users' queries is normal product improvement, not anticompetitive, so data remedies overreach", "resolved": true, "raised_by_paper": true, "how": "Concedes the point and keeps the strongest remedy for cross-product data advantages"},
+    {"id": "O4", "text": "Breaking up Google would lose economies of scale", "resolved": false, "raised_by_paper": true, "how": "Asserts scale economies are past relevance at Google's size without evidence"},
+    {"id": "O5", "text": "Structural break-ups take years of litigation and appeals", "resolved": false, "raised_by_paper": true, "how": "Acknowledged only"},
+    {"id": "O6", "text": "Restricting publisher content to search-with-links uses could be gamed", "resolved": false, "raised_by_paper": true, "how": "Acknowledged only"},
+    {"id": "O7", "text": "Section 2 remedies must be causally tied to the proven violation (default deals); data disgorgement, index separation and break-up go well beyond it and risk reversal on appeal as in Microsoft", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "market realities matter more than what is theoretically possible", "where": "quoting the opinion, p. 207"},
+    {"id": "Q2", "text": "outright failure", "where": "on the Android choice screen"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Most remedies (payment bans, choice screens, open index, data sharing, break-up) exist in prior work; the control-point framing and the share-proportional retention formula are new applications.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Anchored on Microsoft, the EU Shopping and Android remedies, the DMA and standards-body governance, all apt.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 3, "reason": "Each remedy is specified, some with a formula, but the governing body, the royalty scheme and the index utility are sketched without who runs or funds them.", "refs": ["K1", "K2", "Q2"]},
+    "resilience": {"score": 2, "reason": "Two of seven objections answered; the Apple problem, litigation time and the causal-nexus limit on Section 2 remedies are left open.", "refs": ["O1", "O5", "O7"]}
+  },
+  "style": {"description": "Long, argumentative policy essay with candid asides ('frankly'), numbered remedies and few rhetorical flourishes; reads as human-written."}
+}

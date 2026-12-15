@@ -1,0 +1,51 @@
+{
+  "source_id": "IG69", "scorer": "A", "read_depth": "full", "first_public": "2004", "first_public_basis": "Virginia Journal of Law & Technology vol. 9 no. 9, Summer 2004",
+  "claims": [
+    {"id": "C1", "text": "About 83% of messages reaching Microsoft's Hotmail were spam, about 2.5 of 3.0 billion a day", "kind": "statistic",
+     "use": "Establishes that spam is a governance crisis existing institutions fail to contain",
+     "verdict": "fits", "note": "Microsoft reported blocking about 2.4bn spam a day, roughly 80% of mail to MSN servers in 2003",
+     "sources": [{"url": "https://news.microsoft.com/source/2003/05/07/goodbye-spam-msn-employs-innovative-technologies-education-to-reduce-unwanted-e-mail-2/", "title": "Microsoft, Goodbye, Spam: MSN employs innovative technologies", "date": "2003-05-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Traditional legal regimes, such as anti-spam statutes, are poorly suited to curbing spam, spyware and security threats on the Internet", "kind": "causal",
+     "use": "Premise that decentralised peer governance is needed in place of law",
+     "verdict": "fits", "note": "Pew found CAN-SPAM's early impact 'mixed, not very encouraging'; offshore-actor point not separately checked",
+     "sources": [{"url": "https://www.pewresearch.org/internet/2004/03/17/the-can-spam-act-has-not-helped-most-email-users-so-far/", "title": "Pew Internet, The CAN-SPAM Act has not helped most email users so far", "date": "2004-03-17", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Decentralised reputation systems such as eBay's feedback show that trust among strangers can be governed by peer ratings", "kind": "precedent",
+     "use": "Main working model for the claim that trust networks can produce social order",
+     "verdict": "fits", "note": "Resnick and Zeckhauser find eBay feedback predicts seller performance, though ratings are inflated and reciprocal",
+     "sources": [{"url": "https://presnick.people.si.umich.edu/papers/ebayNBER/index.html", "title": "Resnick and Zeckhauser, Trust among strangers in Internet transactions", "date": "2002", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Johnson and Post, Law and Borders: The Rise of Law in Cyberspace (Stanford Law Review)", "url": "https://doi.org/10.2307/1229390", "date": "1996", "relation": "Earlier case for cyberspace self-governance; IG69 replaces the 'separate jurisdiction' frame with decentralised filtering by trust", "found_by": "snowball"},
+    {"id": "P2", "title": "Lessig, Code and Other Laws of Cyberspace", "url": "https://en.wikipedia.org/wiki/Code_and_Other_Laws_of_Cyberspace", "date": "1999", "relation": "Architecture as regulation; IG69 uses user-chosen code (filters) as governance but rejects central control", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Benkler, Coase's Penguin, or Linux and the Nature of the Firm (Yale Law Journal)", "url": "https://doi.org/10.2307/1562247", "date": "2002", "relation": "Peer production theory; IG69 applies it to governance itself", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Resnick, Zeckhauser et al., Reputation systems (Communications of the ACM)", "url": "https://doi.org/10.1145/355112.355122", "date": "2000", "relation": "Reputation mechanisms for online trust; IG69 extends them to network connection decisions", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Peer production of Internet governance (connect only with whom you trust)", "description": "Order on the Internet emerges from many users' and ISPs' decisions to accept traffic only from authenticated, trusted sources, with reputation and peering conditions holding wrongdoers accountable instead of a central authority", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0680", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "eBay feedback reputation system", "kind": "institution", "apt": true, "note": "Apt model of peer reputation, though weaker than the paper implies"},
+    {"id": "A2", "name": "ISP anti-spam filtering and challenge-response (open-relay blocking, Earthlink, China Internet Society disconnections)", "kind": "case", "apt": true, "note": "Real decentralised filtering practices the paper generalises"},
+    {"id": "A3", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "ICANN as the centralised alternative contrasted"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Trust-based blocking cuts off innocent users who share IP ranges or domains with wrongdoers, punishing without due process", "resolved": false, "raised_by_paper": true, "how": "Concedes guilt by association; relies on second chances, recommendations and finer filters"},
+    {"id": "O2", "text": "Users cannot choose filtering policies where ISPs hold local monopolies, so decentralised choice is illusory", "resolved": false, "raised_by_paper": true, "how": "Stated as a precondition (separate transport and filtering, wireless) rather than shown"},
+    {"id": "O3", "text": "Decentralised filtering lets private intermediaries set the rules without public accountability", "resolved": true, "raised_by_paper": true, "how": "Competition among intermediaries plus mandatory disclosure of filtering"},
+    {"id": "O4", "text": "Requiring authenticated senders ends anonymous speech", "resolved": true, "raised_by_paper": true, "how": "Separates authentication from identification; pseudonyms can be authenticated"},
+    {"id": "O5", "text": "Trust networks can be exploited by compromised trusted nodes, and trust lists become privacy liabilities", "resolved": false, "raised_by_paper": true, "how": "Acknowledged in the conclusion only"},
+    {"id": "O6", "text": "Authentication and trust filtering need network-wide adoption, a collective-action problem", "resolved": true, "raised_by_paper": true, "how": "Staged adoption: two or three large ISPs tip the rest"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Someone is already in charge of the Internet: we are.", "where": "Introduction"},
+             {"id": "Q2", "text": "we may have to give up ideals of universal connectivity", "where": "Objections"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Combines cyberspace self-governance (P1), peer production (P3) and reputation systems (P4) into a governance-by-filtering model; a new synthesis rather than a new institution.", "refs": ["P1", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in working practices: eBay reputation, ISP spam filtering and peering conditions, contrasted with ICANN.", "refs": ["A1", "A2", "A3", "C3"]},
+    "mechanism": {"score": 4, "reason": "Specifies authentication, trust filtering, disclosure, competition among filters and a staged adoption path; due-process substitutes remain thin.", "refs": ["K1", "O6", "Q1"]},
+    "resilience": {"score": 3, "reason": "Engages many objections and answers speech, accountability and adoption, but concedes collateral blocking and dependence on ISP competition.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "Q2"]}
+  },
+  "style": {"description": "Law-review essay: long, footnoted, confident and manifesto-like in places; human-typical academic prose."}
+}

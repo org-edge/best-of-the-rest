@@ -1,0 +1,50 @@
+{
+  "source_id": "SC33", "scorer": "A", "read_depth": "full", "first_public": "2024-10-09", "first_public_basis": "EconLog post date",
+  "claims": [
+    {"id": "C1", "text": "Government spending in advanced (OECD) countries rose from about 10% of GDP around 1900 to over 40% today", "kind": "statistic", "use": "Shows state power has grown, the premise for blaming power rather than lack of capacity",
+     "verdict": "fits", "note": "IMF-based historical series show roughly 10% in late-19th-century Europe and 40-50% now",
+     "sources": [{"url": "https://ourworldindata.org/government-spending", "title": "Our World in Data, Government Spending", "date": "2016-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "US federal regulatory restrictions have roughly doubled since 1970", "kind": "statistic", "use": "Second measure of growing state power",
+     "verdict": "fits", "note": "RegData counts about 400 thousand restrictive terms in 1970 and over 1 million now, so 'roughly doubled' if anything understates",
+     "sources": [{"url": "https://www.quantgov.org/federal-regulatory-growth", "title": "QuantGov, Federal regulatory growth", "date": "2021", "stance": "supports", "read": true},
+                 {"url": "https://www.mercatus.org/research/data-visualizations/regulatory-accumulation-1970", "title": "Mercatus, Regulatory Accumulation since 1970", "date": "2017-08-31", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-1088", "use": "Example of dysfunction: the $42.5bn broadband programme had not started construction"},
+    {"id": "C4", "text": "Expanding state power in a democracy breeds churning redistributive conflict that makes government less effective and fuels discontent", "kind": "causal", "use": "The central causal mechanism (from de Jasay) for why governments seem incapable",
+     "verdict": "overstated", "note": "A coherent public-choice mechanism, but cross-country evidence finds larger governments tend to perform better, which the post does not address",
+     "sources": [{"url": "https://ideas.repec.org/p/nbr/nberwo/6727.html", "title": "La Porta, Lopez-de-Silanes, Shleifer and Vishny, The Quality of Government (NBER w6727)", "date": "1998-09", "stance": "contradicts", "read": true},
+                 {"url": "https://www.econlib.org/library/LFBooks/Jasay/jsyStt.html?chapter_num=24", "title": "de Jasay, The State", "date": "1985", "stance": "supports", "read": false}]},
+    {"id": "C5", "text": "'State capacity' as used in economics is a euphemism for state power", "kind": "empirical", "use": "Lets the post equate calls for capacity with calls for more power",
+     "verdict": "overstated", "note": "The core literature separates fiscal and legal capacity from state size and pairs it with constraints, though tax-revenue proxies do blur capability and size",
+     "sources": [{"url": "https://ideas.repec.org/a/eee/exehis/v64y2017icp1-20.html", "title": "Johnson and Koyama, States and economic growth: Capacity and constraints", "date": "2017-02", "stance": "contradicts", "read": true},
+                 {"url": "https://www.econlib.org/archives/2018/06/some_stuff_to_k.html/", "title": "Caplan, The Underbelly of State Capacity (EconLog)", "date": "2018-06-07", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Caplan, 'State Capacity' is Sleight of Hand", "url": "https://www.econlib.org/?p=41901", "date": "2018-06-05", "relation": "Same venue and same scepticism of the state capacity concept; Lemieux adds the state-power reading, the de Jasay mechanism and a link to current populist discontent", "source_ref": "SC34", "found_by": "graph"},
+    {"id": "P2", "title": "de Jasay, The State", "url": "https://www.econlib.org/library/LFBooks/Jasay/jsyStt.html?chapter_num=24", "date": "1985", "relation": "Source of the churning-state mechanism the post applies; the post adds little to it beyond current examples", "found_by": "terms"},
+    {"id": "P3", "title": "Kurtz and Schrank, critique of governance indicators", "url": "https://economix.fr/uploads/source/doc/workshops/2007_mlaw2/Kurtz-Schrank.pdf", "date": "2007", "relation": "Earlier conceptual critique of capacity and governance measures", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0420", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0616", "relation": "extends"},
+    {"id": "K4", "name": "Churning state (de Jasay)", "description": "Each power the state uses to favour one group provokes rival groups' demands, so policies pile up and conflict, redistribution churns and new capacity feeds further demands and discontent", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0867", "kind": "case", "apt": true, "note": "Fair example of slow delivery, though it fits procedural explanations as well as a state-power one"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "High-spending states such as the Nordic countries combine big government with high effectiveness, so state size does not by itself produce dysfunction", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "text": "Delivery failures like BEAD stem from specific procedural mandates and thin agency capacity, which a capacity or proceduralism account explains as well as a state-power one", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-0856", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Restates Caplan's 2018 scepticism of the concept in the same venue and de Jasay's 1985 churning mechanism; the link to current populist discontent is the only new step.", "refs": ["P1", "P2", "K4"]},
+    "anchoring":  {"score": 2, "reason": "One apt but ambiguous case (BEAD) plus aggregate statistics; no working precedent of a limited state doing better.", "refs": ["A1", "C3"]},
+    "mechanism":  {"score": 1, "reason": "No proposal; the implied remedy, limiting state power, is not specified.", "refs": ["K4"]},
+    "resilience": {"score": 1, "reason": "The obvious counter-evidence (big, effective governments) and alternative explanations for delivery failures are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short essay-style blog post; scare-quoted key term, references to press pieces and books, ironic tone; human-typical phrasing."}
+}

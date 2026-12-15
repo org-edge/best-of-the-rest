@@ -1,0 +1,51 @@
+{
+  "source_id": "IG24", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-03-17",
+  "first_public_basis": "draft-tenoever-hrpc-research-00 on IETF datatracker (17 Mar 2016), which replaced earlier glossary and methodology drafts; published as RFC 8280 in Oct 2017",
+  "claims": [
+    {"id": "C1", "text": "The DNS is used as a censorship point through record removal and forged (injected) responses, as in China", "kind": "empirical",
+     "use": "Key case showing a core protocol's design creates control points that restrict expression",
+     "verdict": "fits", "note": "Peer-reviewed measurement shows the Great Firewall injects forged DNS answers on keyword match, with collateral damage to outside resolvers",
+     "sources": [{"url": "https://www.dnssec-deployment.org/2012/07/the-collateral-damage-of-internet-censorship-by-dns-injection/", "title": "The Collateral Damage of Internet Censorship by DNS Injection (SIGCOMM CCR 42:3)", "date": "2012-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Cleartext protocols such as HTTP enabled state interception and traffic filtering, e.g. in Syria", "kind": "causal",
+     "use": "Grounds the guidelines on confidentiality and security as rights protections",
+     "verdict": "fits", "note": "Citizen Lab documented commercial filtering appliances on Syrian networks in 2011; the IETF itself declared pervasive monitoring an attack in 2014",
+     "sources": [{"url": "https://citizenlab.ca/2011/11/behind-blue-coat/", "title": "Behind Blue Coat: Investigations of Commercial Filtering in Syria and Burma", "date": "2011-11-09", "stance": "supports", "read": true},
+                 {"url": "https://www.rfc-editor.org/rfc/rfc7258", "title": "RFC 7258 Pervasive Monitoring Is an Attack", "date": "2014-05", "stance": "context", "read": false}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Lessig, Code and Other Laws of Cyberspace", "url": "", "date": "1999", "relation": "Architecture as regulator of behaviour; IG24 turns this into a protocol-author checklist for the IETF", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Friedman, Value-Sensitive Design (Interactions 3:6)", "url": "", "date": "1996", "relation": "General method for building human values into technical design; IG24 applies it to internet standards with rights as the value set", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Clark, Wroclawski, Sollins, Braden, Tussle in Cyberspace: Defining Tomorrow's Internet", "url": "", "date": "2002", "relation": "Argued design should accommodate value conflicts rather than fix outcomes; IG24 cites the related Clark position and takes the other side", "found_by": "snowball"},
+    {"id": "P4", "title": "DeNardis, Protocol Politics: The Globalization of Internet Governance", "url": "", "date": "2009", "relation": "Showed protocols carry political and economic values; IG24 adds a rights mapping and design guidance", "found_by": "vocabulary"},
+    {"id": "P5", "title": "RFC 6973 Privacy Considerations for Internet Protocols", "url": "https://www.rfc-editor.org/rfc/rfc6973", "date": "2013-07", "relation": "Direct template: a considerations questionnaire for one value; IG24 generalises it to nineteen rights-related properties", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Human rights considerations for protocol design", "description": "A voluntary questionnaire for standards authors mapping protocol properties (connectivity, confidentiality, censorship resistance, decentralisation and others) to human rights, modelled on privacy and security considerations", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0515", "relation": "extends"},
+    {"id": "K3", "ref": "K-0514", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0918", "apt": true, "note": "The questionnaire is modelled on RFC 6973's privacy considerations"},
+    {"id": "A2", "ref": "PR-0691", "apt": true, "note": "Shows the IETF can treat a rights harm (pervasive monitoring) as a design concern"},
+    {"id": "A3", "name": "Security Considerations sections required in RFCs (RFC 3552)", "kind": "institution", "apt": true, "note": "Established practice of mandatory considerations sections in standards documents"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1250", "resolved": false, "raised_by_paper": true, "how": "Acknowledges hard-coding rights is complicated and voluntary, but offers no enforcement route"},
+    {"id": "O2", "ref": "OB-1247", "resolved": true, "raised_by_paper": true, "how": "States that impact cannot be deduced from design alone and that use and implementation must also be studied"},
+    {"id": "O3", "text": "Rights are not absolute and often conflict (anonymity versus accountability, censorship resistance versus lawful restriction), so a protocol cannot hard-code them", "resolved": false, "raised_by_paper": true, "how": "Cites the Clark et al. position and asks authors to weigh against use cases, without a method for weighing"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "does not recommend specific practices", "where": "Section 6.2"},
+    {"id": "Q2", "text": "by no means a perfect solution", "where": "Section 6.2, on the method"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies value-sensitive design and the politics-of-protocols literature to the IETF, generalising RFC 6973's considerations format to a rights mapping; a new application, not a new mechanism.", "refs": ["P1", "P2", "P4", "P5", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in working IETF practices (privacy and security considerations, RFC 7258) plus concrete protocol case studies.", "refs": ["A1", "A2", "A3", "C1"]},
+    "mechanism": {"score": 3, "reason": "A detailed 19-part questionnaire, but voluntary, with no review step, adoption path or test of effect.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Names the main objections and answers the determinism charge, but leaves enforcement and rights conflicts open.", "refs": ["O1", "O2", "O3", "Q2"]}
+  },
+  "style": {"description": "RFC register: numbered sections, definitions, tables, cautious hedged prose, no rhetoric"}
+}

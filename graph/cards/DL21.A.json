@@ -1,0 +1,53 @@
+{
+ "source_id": "DL21", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-04-08", "first_public_basis": "FAS publication date",
+ "claims": [
+  {"id": "C1", "text": "Studies find that NEPA processes with early public engagement are statistically shorter, so more process up front means less delay overall", "kind": "causal",
+   "use": "The paper's answer to the main objection that participation planning adds delay",
+   "verdict": "unverifiable", "note": "The cited study was not traced; the empirical EIS-timeline studies found (Bennon et al. 2024; Utah NEPA project 2022) do not test early engagement and attribute delay to project type, agency capacity and applicant information, while hypothesising that stakeholder opposition lengthens large projects",
+   "sources": [{"url": "https://fsi.stanford.edu/news/correlates-federal-permitting-environmentally-impactful-projects", "title": "Stanford FSI: Correlates of federal permitting (Bennon, De La Hormaza, Geddes)", "date": "2024", "stance": "context", "read": true},
+               {"url": "https://www.law.utah.edu/news-articles/evidence-based-recommendations-for-improving-the-national-environmental-policy-act/", "title": "Utah Law: Evidence-based recommendations for improving NEPA", "date": "2022-04-10", "stance": "context", "read": true}]},
+  {"id": "C2", "ref": "CL-1047", "use": "Core diagnosis that notice-and-comment excludes most of the public and reinforces power disparities; reused check"},
+  {"id": "C3", "text": "President Trump's April 2025 directive urged agencies to skip notice-and-comment where possible when repealing rules", "kind": "empirical",
+   "use": "Shows the current threat to participation that the reform must withstand",
+   "verdict": "fits", "note": "The 9 April 2025 memorandum told agencies to repeal 'facially unlawful' rules without notice and comment, invoking the good-cause exception",
+   "sources": [{"url": "https://news.ballotpedia.org/2025/05/02/trump-directs-agencies-to-skip-public-input-to-speed-certain-deregulations/", "title": "Ballotpedia News: Trump directs agencies to skip public input to speed certain deregulations", "date": "2025-05-02", "stance": "supports", "read": true}]},
+  {"id": "C4", "ref": "CL-1018", "use": "Biden-era precedent for early engagement with marginalised communities that the proposal would codify; reused check"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Beyond Notice-and-Comment: Bridging the Participation Gap for an Equity-Focused Regulatory System (Holm and Goodwin)", "url": "https://administrativelawreview.org/wp-content/uploads/sites/2/2025/05/Accord-10.2_Holm-Goodwin14.pdf", "date": "2025-05", "relation": "Same author's earlier diagnosis and proposals (community-organising staff, doctrine that weighs lived experience); DL21 adds the participation blueprint, plan statements in the record and an agonistic aim", "source_ref": "DL13", "found_by": "graph"},
+  {"id": "P2", "title": "Canada Impact Assessment Act: mandatory Public Participation Plans", "url": "https://www.canada.ca/en/impact-assessment-agency/services/policy-guidance/practitioners-guide-impact-assessment-act/overview-public-participation-plan.html", "date": "2019", "relation": "A statutory per-proceeding participation plan already exists for project assessment; DL21 applies the idea to federal rulemaking and adds power analysis and reporting of non-adopted input. Not cited", "found_by": "vocabulary"},
+  {"id": "P3", "title": "OIRA guidance on broadening public participation in regulatory processes (under EO 14094)", "url": "", "date": "2023-07", "relation": "Called for early, proactive engagement with affected communities; DL21 would make it mandatory and documented", "found_by": "snowball"},
+  {"id": "P4", "title": "A Ladder of Citizen Participation (Arnstein)", "url": "", "date": "1969", "relation": "Power-based grading of participation that underlies the power-conscious framing", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Public Participation Planning for rulemaking", "description": "Each rulemaking gets a people-centred, power-conscious engagement blueprint (stakeholder and capacity mapping, power analysis, pre-proposal engagement, targeted mechanisms, post-rule engagement), with Initial and Final Public Participation Plan Statements in the record reporting what input changed and why, which courts can weigh", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0469", "relation": "extends"},
+  {"id": "K3", "ref": "K-0413", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "EO 14094 and OIRA 2023 public participation guidance", "kind": "institution", "apt": true, "note": "Recent federal attempt at early engagement, later rescinded"},
+  {"id": "A2", "name": "NEPA early public engagement", "kind": "institution", "apt": true, "note": "Used as evidence that front-loaded engagement saves time, though the evidence is untraced (C1)"},
+  {"id": "A3", "name": "Proposed Office of the Public Advocate (EXPERTS Act)", "kind": "analogy", "apt": true, "note": "Proposal, not a working institution"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1057", "resolved": false, "raised_by_paper": true, "how": "Answered with 'more process up front, less later' and litigation savings, but the evidence for this is untraced (C1)"},
+  {"id": "O2", "text": "Participation becomes check-the-box consultation with no effect on the rule", "resolved": true, "raised_by_paper": true, "how": "Plan statements must report what input was not adopted and why, and can inform judicial review"},
+  {"id": "O3", "ref": "OB-1127", "resolved": true, "raised_by_paper": true, "how": "Power mapping and dedicated mechanisms for marginalised communities, sequenced before technocratic input"},
+  {"id": "O4", "text": "Conservative judges may use arbitrary-and-capricious review of plan statements to strike down protective rules", "resolved": false, "raised_by_paper": true, "how": "Proposes deference for rules with a strong democratic pedigree, but concedes the risk"},
+  {"id": "O5", "ref": "OB-1128", "resolved": false, "raised_by_paper": true, "how": "Notes the current administration's hostility to notice-and-comment; offers no path to adoption beyond a future Congress or administration"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "the problem is not procedure per se, but power disparities", "where": "Introduction"},
+  {"id": "Q2", "text": "surface and channel productive disagreement", "where": "Agonism section"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Extends the author's own earlier proposals (P1) and resembles Canada's statutory participation plans (P2) and OIRA's 2023 guidance (P3); the plan statements in the rulemaking record and the agonistic, power-conscious design are a new application to US rulemaking.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Reasonable precedents in EO 14094 practice and NEPA, but no working example of a documented participation plan in rulemaking, and the closest working analogue (P2) is not used.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 4, "reason": "A detailed five-step blueprint, plan statements in the record, and specific roles for OMB, OPM, Congress, ACUS and courts; no pilot or evaluation design.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 3, "reason": "Engages the delay critique and abundance-movement objections head-on, and resolves tokenism and capture by the well-resourced; delay rests on untraced evidence, and judicial misuse and political feasibility stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Long, heavily footnoted policy-law essay; theory survey (pluralism, republicanism, agonism) then recommendations by institution; bolded summary lines, measured advocacy tone."}
+}

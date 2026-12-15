@@ -1,0 +1,49 @@
+{
+  "source_id": "DL60", "scorer": "A", "read_depth": "full",
+  "first_public": "2007", "first_public_basis": "World Bank, Participatory Budgeting (ed. Shah), Public Sector Governance and Accountability Series, 2007",
+  "claims": [
+    {"id": "C1", "text": "By the mid-2000s participatory budgeting had spread to more than 300 municipalities worldwide",
+     "kind": "statistic", "use": "Shows PB is a transferable institution worth a practical guide",
+     "verdict": "fits", "note": "UN-HABITAT's 2004 PB FAQ put adoption at at least 300 cities worldwide",
+     "sources": [{"url": "https://unhabitat.org/sites/default/files/download-manager-files/72%20Frequently%20Asked%20Questions%20about%20Participatory%20Budgeting%20%28English%29.pdf", "title": "UN-HABITAT, 72 Frequently Asked Questions about Participatory Budgeting", "date": "2004-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Participation in Porto Alegre's budget grew from about 1,000 people at the start to tens of thousands a year",
+     "kind": "statistic", "use": "Evidence that PB can mobilise sustained mass participation",
+     "verdict": "fits", "note": "UN-HABITAT reports about 1,000 participants at the start and close to 40,000 by 2004; Wampler's table gives 976 (1990) to 26,807 (2003)",
+     "sources": [{"url": "https://unhabitat.org/sites/default/files/download-manager-files/72%20Frequently%20Asked%20Questions%20about%20Participatory%20Budgeting%20%28English%29.pdf", "title": "UN-HABITAT, 72 Frequently Asked Questions about Participatory Budgeting", "date": "2004-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0854", "use": "The chapter's 'most compelling evidence' of social justice effects: spending shifted to poorer regions (Marquetti)"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Participatory Budgeting in Porto Alegre: Toward a Redistributive Democracy (Santos, Politics and Society)", "url": "", "date": "1998", "relation": "Early detailed account of the Porto Alegre cycle, councils and redistributive criteria; Wampler generalises it into a guide", "found_by": "terms"},
+    {"id": "P2", "title": "Inventing Local Democracy: Grassroots Politics in Brazil (Abers)", "url": "", "date": "2000", "relation": "Showed how PB mobilised the poor and the conditions for success", "found_by": "snowball"},
+    {"id": "P3", "title": "Deepening Democracy: Innovations in Empowered Participatory Governance (Fung and Wright)", "url": "", "date": "2001", "relation": "Placed PB in a general model of empowered participatory governance with design principles", "found_by": "vocabulary"},
+    {"id": "P4", "title": "72 Frequently Asked Questions about Participatory Budgeting (UN-HABITAT, Cabannes)", "url": "https://unhabitat.org/sites/default/files/download-manager-files/72%20Frequently%20Asked%20Questions%20about%20Participatory%20Budgeting%20%28English%29.pdf", "date": "2004-07", "relation": "A prior practitioner guide covering the same design questions", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0711", "relation": "describes"},
+    {"id": "K2", "name": "Quality of Life Index allocation in participatory budgeting", "description": "A formula that weights PB resources toward poorer regions by need indicators, so citizen deliberation operates within a redistributive allocation rule", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "apt": true, "note": "The model case"},
+    {"id": "A2", "name": "Belo Horizonte and Recife participatory budgets", "kind": "case", "apt": true, "note": "Contrasting implementation: Recife completed few projects and spent under 10% of proposed resources"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1849", "resolved": false, "raised_by_paper": true, "how": "Lists dominance by organised groups and community leaders as an unintended consequence"},
+    {"id": "O2", "ref": "OB-1702", "resolved": false, "raised_by_paper": true, "how": "Notes dependence on the mayor's office and asks whether governments will delegate authority"},
+    {"id": "O3", "ref": "OB-1180", "resolved": true, "raised_by_paper": true, "how": "The legislature still votes the budget and can block projects, so PB complements rather than bypasses it"},
+    {"id": "O4", "ref": "OB-1473", "resolved": false, "raised_by_paper": true, "how": "Accepts the public-works, local focus and weak structural reach"},
+    {"id": "O5", "ref": "OB-1866", "resolved": false, "raised_by_paper": false, "how": "Reports spread to non-PT parties but does not separate the institution's effect from that of committed PT administrations"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a moderate capacity to challenge social and political exclusion", "where": "Conclusion"},
+    {"id": "Q2", "text": "by no means a magic bullet", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Santos, Abers, Fung and Wright and the UN-HABITAT FAQ had already described the PB cycle, its redistributive rules and success conditions; this is a clear practitioner synthesis.", "refs": ["P1", "P2", "P3", "P4"]},
+    "anchoring": {"score": 4, "reason": "Rooted in working Brazilian cases, with an apt contrast between strong (Porto Alegre) and weak (Recife) implementation.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 4, "reason": "Sets out the full annual cycle, delegate and council structure, need-weighted allocation and oversight, plus pre-adoption questions for officials; no pilot evaluation design.", "refs": ["K1", "K2"]},
+    "resilience": {"score": 3, "reason": "Names capture, mayoral dependence and narrow scope candidly and answers the legislative-bypass objection, but leaves the rest open and does not separate institutional from partisan effects.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Guidebook prose with tables of steps and risks, balanced claims and plain sentences."}
+}

@@ -1,0 +1,234 @@
+{
+ "source_id": "PL33",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-03-19",
+ "first_public_basis": "Original post on The Illusion of More (Substack cross-post dated 2025-03-20)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Section 230 was drafted in response to Stratton Oakmont v. Prodigy (and Cubby v. CompuServe), which made moderating services liable as publishers",
+   "kind": "empirical",
+   "use": "Shows the law was meant to encourage good-faith moderation, not grant unconditional immunity",
+   "verdict": "fits",
+   "note": "CRS: the amendment sought to overturn Stratton Oakmont; the conference report says so explicitly",
+   "sources": [
+    {
+     "url": "https://www.everycrsreport.com/files/2024-01-04_R46751_9fa55d4913ef4d0ce4a81cb34dedf3333782a277.html",
+     "title": "CRS R46751, Section 230: An Overview",
+     "date": "2024-01-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Courts have applied Section 230 immunity unconditionally, regardless of whether a platform made good-faith efforts to screen harmful content",
+   "kind": "empirical",
+   "use": "The core problem the proposal fixes",
+   "verdict": "fits",
+   "note": "CRS: 230(c)(1) has no good-faith requirement and courts largely followed Zeran's broad reading, with some recent signs of retreat",
+   "sources": [
+    {
+     "url": "https://www.everycrsreport.com/files/2024-01-04_R46751_9fa55d4913ef4d0ce4a81cb34dedf3333782a277.html",
+     "title": "CRS R46751, Section 230: An Overview",
+     "date": "2024-01-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In Herrick v. Grindr the court held Section 230 barred product liability claims although Grindr ignored repeated complaints about impersonating profiles",
+   "kind": "precedent",
+   "use": "Lead example of a platform escaping liability for foreseeable, reported harm",
+   "verdict": "fits",
+   "note": "Second Circuit (2019 summary order) held design, manufacturing and failure-to-warn claims barred as attempts to treat Grindr as publisher; plaintiff had complained dozens of times",
+   "sources": [
+    {
+     "url": "https://blog.ericgoldman.org/archives/2019/03/important-section-230-ruling-from-the-second-circuit-herrick-v-grindr.htm",
+     "title": "Eric Goldman, Important Section 230 Ruling from the Second Circuit: Herrick v. Grindr",
+     "date": "2019-03-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "AI methods using metadata, device fingerprints and network analysis can reliably detect spoofed accounts, so a reasonable-moderation duty is workable at scale",
+   "kind": "causal",
+   "use": "Rebuts the objection that platforms cannot police vast volumes of content",
+   "verdict": "unverifiable",
+   "note": "Rests on one vendor's interview; Meta transparency pages checked showed no usable figures, so no independent evidence was read"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Danielle Citron and Benjamin Wittes, The Internet Will Not Break: Denying Bad Samaritans Section 230 Immunity",
+   "url": "https://papers.ssrn.com/abstract=3007720",
+   "date": "2017-07-27",
+   "relation": "Proposes conditioning immunity on reasonable efforts to address unlawful activity, the post's central reform",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Kassandra Cabrera, premises liability for online platforms",
+   "url": "",
+   "date": "2021",
+   "relation": "Premises-liability duty of care for platforms that the post adopts",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Mary Anne Franks, testimony to House Energy and Commerce",
+   "url": "",
+   "date": "2024",
+   "relation": "Source of the 'information' to 'speech' amendment and reasonable-practices condition",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Conditional platform immunity tied to a duty of care",
+   "description": "Keep Section 230 protection only for platforms that follow reasonable moderation practices, treating foreseeable harms on their services like hazards on premises",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0493",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0344",
+   "apt": true,
+   "note": "The regime under critique"
+  },
+  {
+   "id": "A2",
+   "name": "Stratton Oakmont v. Prodigy and Cubby v. CompuServe (1991-95)",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt origin story for the moderator's dilemma Section 230 solved"
+  },
+  {
+   "id": "A3",
+   "name": "Premises liability in negligence",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Reasonable analogy for foreseeability-based duty, though platforms host speech, which property owners do not"
+  },
+  {
+   "id": "A4",
+   "name": "Herrick v. Grindr (2d Cir. 2019)",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt hard case for unconditional immunity"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Litigation against platforms will not change their behaviour",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Tort exposure deters conduct and discovery exposes practices"
+  },
+  {
+   "id": "O2",
+   "text": "Platforms cannot police vast volumes of user content",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "The standard is reasonable practice, not perfection, and automated detection reaches beyond names"
+  },
+  {
+   "id": "O3",
+   "text": "Platforms are not responsible for users' misuse of their services",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Foreseeability and a duty to inspect apply as with premises"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1550",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Over-removal risk under a vague reasonableness standard (as after FOSTA) is not discussed"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-1174",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "First Amendment limits on liability for hosting speech are not addressed"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0945",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The moderator's dilemma that 230 was written to solve could return; not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Section 230 is not a content neutrality law",
+   "where": "opening note"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates Citron and Wittes's conditional-immunity proposal and Franks's amendments, adding a premises-liability framing drawn from Cabrera.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt legal anchors (Stratton Oakmont, Herrick, premises liability) but no working example of a conditional-immunity regime elsewhere.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Names concrete statutory changes (reasonable-practices condition, 'speech' for 'information', intentional-tort carve-out) without defining the standard or who sets it.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers deterrence, scale and misuse objections, but ignores over-removal, First Amendment limits and the return of the moderator's dilemma.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy blog post built on long quotations from testimony and papers; personal asides; one dating slip (Haugen testimony given as 2017)"
+ }
+}

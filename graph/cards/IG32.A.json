@@ -1,0 +1,52 @@
+{
+  "source_id": "IG32", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-04-06", "first_public_basis": "Date on the GDC consultation submission",
+  "claims": [
+    {"id": "C1", "text": "At WSIS (Geneva 2003, Tunis 2005) governments agreed that the Internet's future depends on collaborative multistakeholder processes", "kind": "precedent",
+     "use": "Main authority for asking the UN to place the GDC in the multistakeholder tradition",
+     "verdict": "overstated", "note": "The Tunis Agenda endorses a multi-stakeholder approach 'as far as possible' but also makes Internet public policy authority the sovereign right of states and gives all governments an equal role; the submission cites only the first half",
+     "sources": [{"url": "https://www.itu.int/net/wsis/outcome/booklet/tunis-agenda_C.html", "title": "Tunis Agenda for the Information Society, Internet governance section (ITU)", "date": "2005-11-18", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The Internet is by design a decentralised network built so communication continues despite loss of networks or gateways", "kind": "empirical",
+     "use": "Grounds the argument that its governance should mirror its decentralised design",
+     "verdict": "fits", "note": "Clark's 1988 account lists survivability despite loss of networks or gateways as the first design goal",
+     "sources": [{"url": "https://www.cs.cornell.edu/courses/cs614/1999sp/notes99/darpa.html", "title": "Notes on Clark, The Design Philosophy of the DARPA Internet Protocols (Cornell CS614)", "date": "1999", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The Internet stayed resilient during the COVID-19 pandemic, keeping societies, markets and communication running", "kind": "empirical",
+     "use": "Evidence that the current model works",
+     "verdict": "fits", "note": "OECD reports networks carried traffic surges of up to 60% while keeping services up; this shows network resilience rather than governance-model performance",
+     "sources": [{"url": "https://oecd.org/en/publications/keeping-the-internet-up-and-running-in-times-of-crisis_4017c4c9-en", "title": "Keeping the Internet up and running in times of crisis (OECD)", "date": "2020-05-03", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "A state-only or centralised decision model in the GDC would fragment the Internet and make it less agile and secure", "kind": "causal",
+     "use": "The core warning that motivates the submission",
+     "verdict": "unverifiable", "note": "A prediction asserted without evidence or mechanism; no source tests it either way as of April 2023",
+     "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Report of the Working Group on Internet Governance (WGIG)", "url": "", "date": "2005-06", "relation": "Defined multistakeholder Internet governance; the submission restates it", "found_by": "institution"},
+    {"id": "P2", "title": "NETmundial Multistakeholder Statement", "url": "", "date": "2014-04", "relation": "Already set out multistakeholder principles and process criteria; the submission adds none", "found_by": "graph"},
+    {"id": "P3", "title": "Mueller, Networks and States: The Global Politics of Internet Governance", "url": "", "date": "2010", "relation": "Analyses the state versus multistakeholder contest in depth", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0402", "relation": "describes"},
+    {"id": "K2", "ref": "K-0388", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0895", "kind": "institution", "apt": true, "note": "Relevant precedent, though read selectively (see C1)"},
+    {"id": "A2", "name": "Clark's design principles for the DARPA Internet", "kind": "analogy", "apt": true, "note": "Technical design used as an analogy for governance; apt as framing, not evidence"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1214", "resolved": false, "raised_by_paper": true, "how": "Rejects state-only decision-making by asserting it fragments the Internet, without argument"},
+    {"id": "O2", "ref": "OB-0849", "resolved": false, "raised_by_paper": false, "how": "Not addressed: the submission does not show who actually participates or holds influence"},
+    {"id": "O3", "ref": "OB-0850", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The Internet is by design a decentralised technology", "where": "Decentralisation section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Restates the WGIG and NETmundial multistakeholder position with no new mechanism or framing.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 2, "reason": "Relies on WSIS read selectively and a technical-design analogy; no working governance precedents are examined.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 1, "reason": "No proposal beyond asking the UN to commit to multistakeholderism and make the process feel bottom-up.", "refs": ["K1"]},
+    "resilience": {"score": 1, "reason": "The sovereignist objection is dismissed by assertion and critiques of multistakeholder practice are ignored.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short advocacy submission; declarative sentences, emphatic one-liners ('It will fragment it.'), some OCR-garbled text."}
+}

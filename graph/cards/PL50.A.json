@@ -1,0 +1,56 @@
+{
+  "source_id": "PL50", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-03-15", "first_public_basis": "HEY World post date",
+  "claims": [
+    {"id": "C1", "text": "Apple has been stumbling through the DMA, reversing its own decisions such as banning Epic's EU developer account", "kind": "empirical",
+     "use": "Illustrates that Apple now faces the same arbitrary rule-making developers faced in app review",
+     "verdict": "fits", "note": "Apple reinstated Epic Sweden's developer account days after terminating it, following a European Commission inquiry",
+     "sources": [
+       {"url": "https://www.cnbc.com/2024/03/08/apple-reverses-course-approves-epic-games-for-app-store-in-europe.html", "title": "Apple reverses course, approves Epic Games for App Store in Europe (CNBC)", "date": "2024-03-08", "stance": "supports", "read": true}
+     ]},
+    {"id": "C2", "text": "Canada used dominant financial intermediaries to crack down on the 2022 trucker protest, freezing participants' finances", "kind": "empirical",
+     "use": "Example of governments deputising private infrastructure to control dissent",
+     "verdict": "fits", "note": "Emergencies Act order of 15 Feb 2022 let banks and other providers freeze accounts linked to the blockades without a court order",
+     "sources": [
+       {"url": "https://www.canada.ca/en/department-finance/news/2022/02/canada-invokes-the-emergencies-act-to-limit-funding-of-illegal-blockades-and-restore-public-order.html", "title": "Canada invokes the Emergencies Act to limit funding of illegal blockades (Department of Finance)", "date": "2022-02-15", "stance": "supports", "read": true}
+     ]},
+    {"id": "C3", "text": "Government pressure pushed Parler offline, an example of states using big platforms to enforce speech restrictions", "kind": "causal",
+     "use": "Second example for the censorship-by-deputisation thesis",
+     "verdict": "overstated", "note": "Apple and Amazon cut Parler off in January 2021 citing violent content after the Capitol attack; contemporaneous reporting shows company decisions, not a government demand",
+     "sources": [
+       {"url": "https://www.npr.org/2021/01/09/955329265/amazon-and-apple-drop-parler", "title": "Amazon and Apple drop Parler (NPR)", "date": "2021-01-09", "stance": "contradicts", "read": true}
+     ]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Gatekeeping, the DMA, and the Future of Competition Regulation", "url": "", "date": "2023-11-08", "relation": "Already reads the DMA as expanding Commission power and control over US firms; PL50 restates the worry in personal terms", "source_ref": "PL44", "found_by": "graph"},
+    {"id": "P2", "title": "Balkin, Old-School/New-School Speech Regulation (Harvard Law Review)", "url": "", "date": "2014", "relation": "Theorises states regulating speech through private intermediaries (collateral censorship); PL50 makes the same point anecdotally", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Bambauer, Against Jawboning (Minnesota Law Review)", "url": "", "date": "2015", "relation": "Analyses informal government pressure on platforms; PL50 does not engage it", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0476", "relation": "describes"},
+    {"id": "K2", "ref": "K-0660", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0710", "kind": "case", "apt": true, "note": "Debated antitrust success story, used fairly as contested"},
+    {"id": "A2", "name": "Canada's 2022 Emergencies Act financial measures against convoy protest", "kind": "case", "apt": true, "note": "Real state use of private intermediaries"},
+    {"id": "A3", "name": "Parler removal by Apple, Google and AWS (January 2021)", "kind": "case", "apt": false, "note": "Used as government deputisation, but the record shows company decisions (C3)"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1251", "resolved": false, "raised_by_paper": true, "how": "Leans toward gradual market change but admits it is 'wishful thinking'"},
+    {"id": "O2", "ref": "OB-1523", "resolved": false, "raised_by_paper": true, "how": "Accepts Apple's conduct is harmful yet does not say what should replace regulation"},
+    {"id": "O3", "text": "Competition rules like the DMA differ from speech regulation like the DSA, so speech-control examples do not show the DMA expands state control", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the two are merged in the argument"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the sovereign leviathans of the world, be it the EU or the US", "where": "framing"},
+    {"id": "Q2", "text": "Yes, that's very much wishful thinking.", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The DMA-as-state-power reading (PL44) and collateral censorship and jawboning (Balkin, Bambauer) predate it; the post adds a developer's ambivalence, not a new idea.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring": {"score": 2, "reason": "Microsoft and Canada are apt, but Parler is misused as a government case, and the precedents do not bear on the DMA itself.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "No proposal; hopes Apple reflects and markets shift.", "refs": ["Q2"]},
+    "resilience": {"score": 1, "reason": "Self-confessedly torn: the key objections are aired but none is resolved, and the DMA/DSA conflation goes unaddressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Personal blog; conversational, sardonic, Kierkegaard quote, rhetorical concessions, culture-war examples, candid ambivalence."}
+}

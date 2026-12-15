@@ -1,0 +1,60 @@
+{
+  "source_id": "DL14", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-08", "first_public_basis": "Harvard CR-CL Law Review vol. 61 PDF upload (path dated 2026/08); no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "The current administration rescinded Executive Order 14094, which had called for early, proactive public engagement in rulemaking", "kind": "empirical",
+     "use": "Evidence for the claim that federal policymaking now bypasses participation",
+     "verdict": "fits", "note": "EO 14094 revoked in January 2025; it had led OIRA to build systems for broader public input",
+     "sources": [{"url": "https://www.epi.org/policywatch/rescind-eo-14094-modernizing-regulatory-review/", "title": "Rescind EO 14094, Modernizing Regulatory Review (EPI Policy Watch)", "date": "2025-01-22", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Notice-and-comment participation is skewed toward sophisticated, well-resourced players and gives others little ability to shape rule design", "kind": "empirical",
+     "use": "Grounds the 'captured participation' pathology and the case for redesign",
+     "verdict": "fits", "note": "Studies of EPA toxics and Dodd-Frank rulemakings find regulated firms dominate detailed comments and meetings",
+     "sources": [{"url": "https://www.theregreview.org/2012/01/24/judicially-enforced-notice-and-comment-rulemaking-systematically-biases-results-in-favor-of-regulate/", "title": "Judicially Enforced Notice-and-Comment Rulemaking Systematically Biases Results in Favor of Regulated Firms", "date": "2012-01-24", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The 1960s Community Action agencies, built on 'maximum feasible participation', were defunded and dismantled partly because they gave grassroots groups real power", "kind": "causal",
+     "use": "Historical precedent for empowered participation and for the political backlash it provokes",
+     "verdict": "fits", "note": "Programmes declined after 1967 amid protests and lawsuits; Congress shifted funds to less controversial programmes",
+     "sources": [{"url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/community-action-program", "title": "Community Action Program (Encyclopedia.com)", "date": "2003", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "A randomly selected Montrose, Colorado citizens' assembly (Unify America) deliberated with experts and produced actionable child-care proposals", "kind": "precedent",
+     "use": "Working example of curated-sample participation that produces policy",
+     "verdict": "fits", "note": "Unify Montrose concluded Dec 2023; delegates voted on concrete actions and formed a nonprofit to implement them",
+     "sources": [{"url": "https://www.montrosebusinesstimes.com/2023/12/07/unify-montrose-concludes-deliberation-lays-solutions-communitys-childcare-shortage", "title": "Unify Montrose concludes deliberation, lays out solutions to community's childcare shortage", "date": "2023-12-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "A Ladder of Citizen Participation (Arnstein)", "url": "https://www.tandfonline.com/doi/abs/10.1080/01944366908977225", "date": "1969", "relation": "Grades participation by the power citizens hold; the paper's power-versus-input axis restates this", "found_by": "graph"},
+    {"id": "P2", "title": "Varieties of Participation in Complex Governance (Fung)", "url": "https://www.hks.harvard.edu/publications/varieties-participation-complex-governance", "date": "2006", "relation": "Democracy cube: who participates, how they communicate, how much authority; closely parallels the paper's design principles", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Deepening Democracy: Empowered Participatory Governance (Fung and Wright)", "url": "https://sscc.wisc.edu/soc/faculty/pages/wright/deliberative.html", "date": "2003", "relation": "Empowered, deliberative, power-sharing participation in administration; paper applies it to federal agencies and anti-autocracy", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Civic Power: Rebuilding American Democracy in an Era of Crisis (Rahman and Gilman)", "url": "", "date": "2019", "relation": "Author's own earlier statement of power-shifting participation design; this piece updates it for the post-2025 context", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0413", "relation": "extends"},
+    {"id": "K2", "ref": "K-0209", "relation": "describes"},
+    {"id": "K3", "ref": "K-0469", "relation": "extends"},
+    {"id": "K4", "name": "Regional and sectoral co-governance bodies", "description": "Inclusive regional planning or sectoral wage-board-style bodies with real decisional power that pre-empt local veto points and ex post litigation, giving affected groups power upstream", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0684", "apt": true, "note": "Community Action agencies as empowered participation and its political vulnerability"},
+    {"id": "A2", "ref": "PR-0668", "apt": true, "note": "Participatory budgeting as model for local spending decisions"},
+    {"id": "A3", "name": "Community Reinvestment Act complaints in bank merger review", "kind": "institution", "apt": true, "note": "Community complaints trigger scrutiny with real consequences: downstream monitoring"},
+    {"id": "A4", "name": "CFPB consumer complaint database", "kind": "institution", "apt": true, "note": "Complaints feeding agency oversight"},
+    {"id": "A5", "name": "State wage boards", "kind": "institution", "apt": true, "note": "Sectoral co-governance model for industrial policy bodies"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1057", "resolved": true, "raised_by_paper": true, "how": "Argues delay comes from late, veto-style participation; moves participation upstream and has regional bodies pre-empt local vetoes"},
+    {"id": "O2", "text": "The public is irrational and easily manipulated, so participation degrades decisions", "resolved": false, "raised_by_paper": true, "how": "Answered by design (deliberation with experts, curated samples) but without evidence on outcome quality"},
+    {"id": "O3", "text": "Participation is captured by the well-resourced and connected", "resolved": true, "raised_by_paper": true, "how": "Proposes targeted inclusion of affected groups, random selection and power-sharing in place of open comment"},
+    {"id": "O4", "text": "Empowered participation provokes backlash and defunding by incumbent officials, as with Community Action, and the current federal executive will not adopt it", "resolved": false, "raised_by_paper": false, "how": "Paper relies on Congress and a future White House office but does not address how designs survive hostile administrations"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "participation is normatively and practically critical to rebuilding and relegitimizing democratic institutions", "where": "introduction"},
+    {"id": "Q2", "text": "replace, for example, archaic advisory committee processes with civic assemblies", "where": "Part II"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Design dimensions (power, who, timing) largely restate Arnstein and Fung and the author's own Civic Power; new is the synthesis against autocratic bypass and the regional co-governance pre-empting local vetoes.", "refs": ["P1", "P2", "P3", "P4", "K4"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents across fields: CRA, CFPB complaints, wage boards, participatory budgeting and Community Action.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Offers design principles and a menu of institutions but concedes no blueprint; how co-governance bodies are chartered, staffed and given authority is not worked out.", "refs": ["Q2", "K4"]},
+    "resilience": {"score": 3, "reason": "Answers the delay and capture objections by design; irrationality is answered only in principle and political backlash, the paper's own historical lesson, is left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Law-review symposium prose, signposted with numbered pathologies and principles; measured, citation-dense, little rhetorical drama."}
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "EI07", "scorer": "A", "read_depth": "full",
+  "first_public": "2014-10", "first_public_basis": "PS: Political Science & Politics, October 2014 issue",
+  "claims": [
+    {"id": "C1", "text": "Expert judgements in the PEI survey show high internal and external reliability and legitimacy, so expert perceptions are a valid measure of electoral integrity", "kind": "empirical",
+     "use": "The dataset's value rests on the validity of expert perceptions",
+     "verdict": "fits", "note": "Rests on the authors' own 2013 tests; a later independent-team test on PEI data found validity good for factual and election-day items but weaker for evaluative, pre-election items and in polarised or low-integrity contests",
+     "sources": [
+       {"url": "https://research.utwente.nl/en/publications/can-experts-judge-elections-testing-the-validity-of-expert-judgme/", "title": "Martinez i Coma and van Ham, Can experts judge elections?", "date": "2015-02", "stance": "context", "read": true}
+     ]},
+    {"id": "C2", "text": "International observer missions can reach opposite verdicts on the same election (Azerbaijan 2013: OSCE vs PACE)", "kind": "precedent",
+     "use": "Motivates a systematic expert measure as a complement to observer reports",
+     "verdict": "fits", "note": "ODIHR found the election undermined by limits on freedoms while PACE and EP delegation heads called it free and fair",
+     "sources": [
+       {"url": "https://www.esiweb.org/publications/disgraced-azerbaijan-and-end-election-monitoring-we-know-it", "title": "ESI, Disgraced: Azerbaijan and the end of election monitoring as we know it", "date": "2013-10", "stance": "supports", "read": true}
+     ]},
+    {"id": "C3", "text": "Existing cross-national election-quality datasets (Kelley, Birch, NELDA) cover earlier periods and are pass/fail or event-based, leaving a gap for a current, cycle-wide measure", "kind": "empirical",
+     "use": "Establishes the dataset's niche",
+     "verdict": "fits", "note": "Kelley's QED covers 1978-2004 elections; the PEI's 2012-14, 11-stage coverage is indeed distinct",
+     "sources": [
+       {"url": "https://www.icpsr.umich.edu/web/ICPSR/studies/31461/summary", "title": "ICPSR 31461: Kelley, Data on International Election Monitoring and Quality of Elections", "date": "2011-12", "stance": "supports", "read": true}
+     ]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kelley, Quality of Elections Data (ICPSR 31461)", "url": "https://www.icpsr.umich.edu/web/ICPSR/studies/31461/summary", "date": "2011-12", "relation": "Coded election quality from observer and State Department reports; PEI instead surveys experts per election across 11 cycle stages", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Birch, Electoral Malpractice (index of electoral malpractice 1995-2006)", "url": "", "date": "2011", "relation": "Earlier cross-national malpractice measure", "found_by": "snowball"},
+    {"id": "P3", "title": "Hyde and Marinov, Which elections can be lost? (NELDA)", "url": "", "date": "2012", "relation": "Event-based election dataset", "found_by": "snowball"},
+    {"id": "P4", "title": "Coppedge, Gerring et al., Conceptualizing and measuring democracy: a new approach (V-Dem)", "url": "", "date": "2011", "relation": "Multi-expert coding of democracy including election indicators; PEI applies the method election-by-election", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Norris, Frank and Martinez i Coma, Assessing the quality of elections (Journal of Democracy)", "url": "", "date": "2013", "relation": "Same authors' pilot and validity tests; EI07 reports the expanded dataset", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Perceptions of Electoral Integrity expert survey (electoral-cycle index)", "description": "Rolling survey of about 40 domestic and international experts per national election, rating 49 indicators across 11 stages of the electoral cycle into a 100-point index", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0392", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Expert-judgement governance indices (Freedom House, TI CPI, EIU Democracy Index, V-Dem)", "kind": "institution", "apt": true, "note": "Working expert-based indices the PEI positions itself beside"},
+    {"id": "A2", "name": "International election observation missions (OSCE/ODIHR, OAS, AU)", "kind": "institution", "apt": true, "note": "The qualitative assessments PEI complements"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Expert perceptions are subjective and may reflect respondents' ideology, location or sex rather than the election", "resolved": true, "raised_by_paper": true, "how": "Multi-expert averaging, reliability tests against independent indicators and release of individual-level data to test for respondent effects"},
+    {"id": "O2", "text": "A 28% response rate and as few as 2 experts per election make small differences unreliable", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; users advised to focus on large differences only"},
+    {"id": "O3", "text": "Cross-sectional data cannot establish causal links between development and integrity", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limit pending time series"},
+    {"id": "O4", "text": "Experts may rate a specific election by the regime's general reputation (halo effect), so the index partly re-measures democracy level", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "international standards and global norms", "where": "concept section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Election-quality datasets and multi-expert coding existed (Kelley, Birch, NELDA, V-Dem); new is applying expert surveys per election across the whole electoral cycle", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Positioned against several working expert indices and observer missions, with explicit comparison", "refs": ["A1", "A2", "C2"]},
+    "mechanism": {"score": 4, "reason": "A fully specified, already-running instrument with sampling rules, timing and validity checks; precision per election is weak", "refs": ["K1", "O2"]},
+    "resilience": {"score": 2, "reason": "Answers subjectivity with reliability tests, but small panels, causality and the halo problem stay open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short data-release article; plain, descriptive, figures and rankings; no rhetorical drama"}
+}

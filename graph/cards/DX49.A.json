@@ -1,0 +1,56 @@
+{
+  "source_id": "DX49", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-04", "first_public_basis": "UNDP blog post date, 26 April 2025",
+  "claims": [
+    {"id": "C1", "text": "AI is already used behind the scenes in DPI, e.g. AI-enabled biometric verification in Aadhaar", "kind": "empirical",
+     "use": "Shows AI and DPI already interlock, supporting the call to design them together",
+     "verdict": "fits", "note": "UIDAI rolled out an in-house AI/ML fingerprint liveness check in February 2023.",
+     "sources": [{"url": "https://business-standard.com/article/economy-policy/uidai-rolls-out-ai-based-security-mechanism-for-fingerprint-authentication-123022701286_1.html", "title": "UIDAI rolls out AI-based security mechanism for fingerprint authentication (Business Standard)", "date": "2023-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "India and Bangladesh use AI translation (Anuvaad) to translate court judgments", "kind": "precedent",
+     "use": "Example of shareable AI built on public digital infrastructure crossing borders",
+     "verdict": "fits", "note": "Bangladesh's Supreme Court launched Amar Vasha, based on India's Anuvaad, in 2021.",
+     "sources": [{"url": "https://www.thedailystar.net/node/2047193", "title": "India-Bangladesh collaboration: Software to translate SC judgments unveiled (Daily Star)", "date": "2021-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "India delivers AI advisories to farmers in local languages through Bhashini", "kind": "precedent",
+     "use": "Example of AI layered on DPI reaching a large population",
+     "verdict": "fits", "note": "The PM-KISAN AI chatbot was built with Bhashini for multilingual support (2023).",
+     "sources": [{"url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1959461", "title": "PIB release on PM-KISAN AI chatbot", "date": "2023-09", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Shared DPI lowers the cost of delivering AI services to large populations", "kind": "causal",
+     "use": "Core economic reason given for integrating AI with DPI",
+     "verdict": "overstated", "note": "Unsourced; the AI-DPI paper the post cites treats national-scale inference cost as a major challenge rather than a saving.",
+     "sources": [{"url": "https://arxiv.org/pdf/2412.05761", "title": "Interactions Between Artificial Intelligence and Digital Public Infrastructure (Nagar & Eaves)", "date": "2024-12", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Interactions Between Artificial Intelligence and Digital Public Infrastructure: Concepts, Benefits, and Challenges (Nagar & Eaves)", "url": "https://arxiv.org/pdf/2412.05761", "date": "2024-12", "relation": "Already sets out DPI as a data and distribution base for AI and AI as an enhancer of DPI, with challenges; the post summarises this and adds UNDP country examples", "found_by": "snowball"},
+    {"id": "P2", "title": "Public AI (publicly governed AI infrastructure) as framed in the graph", "url": "", "date": "2024", "relation": "Treats AI itself as public infrastructure; the post instead layers AI onto existing DPI rails", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0004", "relation": "extends"},
+    {"id": "K2", "ref": "K-0396", "relation": "describes"},
+    {"id": "K3", "name": "AI on DPI (AI-DPI integration)", "description": "Designing digital public infrastructure from the outset to carry AI services, with DPI supplying data, identity and distribution and AI improving DPI services such as language access and fraud detection", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0141", "apt": true, "note": "Language AI on public rails"},
+    {"id": "A2", "ref": "PR-0010", "apt": true, "note": "AI in biometric authentication"},
+    {"id": "A3", "name": "Anuvaad / Amar Vasha court-judgment translation (India, Bangladesh)", "kind": "institution", "apt": true, "note": "Open AI tool shared across borders"},
+    {"id": "A4", "name": "Finland secure cross-organisation data exchange", "kind": "institution", "apt": true, "note": "Named as a data foundation for AI"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "AI and DPI are pursued as parallel efforts, so alignment will not happen by default", "resolved": false, "raised_by_paper": true, "how": "Calls for deliberate design and leadership, without saying who does what"},
+    {"id": "O2", "ref": "OB-0022", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-0017", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "National-scale AI inference through DPI is costly and may strain government budgets", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "ref": "OB-0014", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "this alignment cannot be left to chance", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely restates the AI-DPI interaction framing of P1, adding UNDP country examples.", "refs": ["P1", "K3"]},
+    "anchoring": {"score": 4, "reason": "Several apt working examples of AI on public rails (Bhashini, Aadhaar liveness checks, Anuvaad, Finnish data exchange).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 1, "reason": "A list of goals (design DPI for AI, adopt safeguards, involve stakeholders) with no mechanism, sequence or owner.", "refs": ["Q1", "K3"]},
+    "resilience": {"score": 1, "reason": "Exclusion, surveillance, inference cost and thin causal evidence go unaddressed; the one objection raised is not resolved.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Institutional blog prose, upbeat and generic, stock phrases ('whole-of-society', 'transform lives'); reads as templated organisational writing."}
+}

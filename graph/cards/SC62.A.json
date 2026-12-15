@@ -1,0 +1,61 @@
+{
+  "source_id": "SC62", "scorer": "A", "read_depth": "full", "first_public": "2013-01", "first_public_basis": "CGD Working Paper 314, dated January 2013 (revised from Stanford Governance Project talks; published in Governance 2013)",
+  "claims": [
+    {"id": "C1", "text": "Existing governance indices (WGI, Transparency International CPI, rule-of-law indices) aggregate heterogeneous inputs and do not map onto a clear concept of state quality", "kind": "empirical",
+     "use": "Motivates the case for reconceptualising governance before measuring it",
+     "verdict": "fits", "note": "Pre-2013 critiques (Kurtz and Schrank 2007) already argued WGI government effectiveness is conceptually plausible but poorly operationalised; Kaufmann et al. dispute this, which Fukuyama does not engage",
+     "sources": [{"url": "https://economix.fr/uploads/source/doc/workshops/2007_mlaw2/Kurtz-Schrank.pdf", "title": "Kurtz and Schrank, Conceptualizing and Measuring Institutions (conference draft)", "date": "2007", "stance": "supports", "read": true},
+                 {"url": "https://papers.ssrn.com/abstract=965077", "title": "Kaufmann, Kraay and Mastruzzi, The Worldwide Governance Indicators Project: Answering the Critics", "date": "2007", "stance": "contradicts", "read": false}]},
+    {"id": "C2", "text": "Klitgaard's corruption formula (discretion minus accountability) implies low-capacity states should grant officials less discretion", "kind": "causal",
+     "use": "Grounds the claim that the optimal level of autonomy rises with capacity",
+     "verdict": "fits", "note": "Klitgaard's 1988 formula is C = M + D - A; Fukuyama drops the monopoly term but the discretion-accountability logic he uses is Klitgaard's; it is a heuristic, not an empirical law",
+     "sources": [{"url": "https://globalanticorruptionblog.com/2014/05/27/klitgaards-misleading-corruption-formula", "title": "Stephenson, Klitgaard's Misleading Corruption Formula (reports 1988 formula)", "date": "2014-05", "stance": "context", "read": true},
+                 {"url": "https://dx.doi.org/10.1525/9780520911185", "title": "Klitgaard, Controlling Corruption", "date": "1988", "stance": "supports", "read": false}]},
+    {"id": "C3", "text": "Bureaucratic capacity varies greatly across agencies, functions and levels within a single state (e.g. Brazil's islands of excellence)", "kind": "empirical",
+     "use": "Justifies disaggregating measures by agency and function",
+     "verdict": "unverifiable", "note": "The Bersch, Praca and Taylor working paper Fukuyama relies on could not be opened; the evidence I read on Brazilian agency variation dates from 2017 or later and cannot support the claim as of 2013",
+     "sources": [{"url": "https://www.cambridge.org/core/books/states-in-the-developing-world/bureaucratic-capacity-and-political-autonomy-within-national-states-mapping-the-archipelago-of-excellence-in-brazil/50DA4875624F568E79F1D33D9A95BBAF", "title": "Bersch, Praca and Taylor, Mapping the Archipelago of Excellence in Brazil (book chapter)", "date": "2017-02", "stance": "context", "read": true},
+                 {"url": "https://www.wilsoncenter.org/sites/default/files/media/documents/event/state_capacity_politicization_and_why_it_matters_in_brazil_-_matthew_taylor.pdf", "title": "Taylor, State capacity, politicization and why it matters in Brazil", "date": "2018", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "Bureaucratic quality is an inverted-U function of autonomy, with the optimal autonomy level rising with capacity", "kind": "causal",
+     "use": "The core of the proposed two-dimensional framework",
+     "verdict": "unverifiable", "note": "Offered as a conceptual hypothesis with hypothetical country placements; no test or data offered, and no direct test existed in 2013",
+     "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Huber and Shipan, Deliberate Discretion? The Institutional Foundations of Bureaucratic Autonomy", "url": "https://www.cambridge.org/core/books/abs/deliberate-discretion/design-of-laws-across-separation-of-powers-systems/53E23B9CA79BB541C80A94C13A7EB38A", "date": "2002", "relation": "Already models how much discretion politicians grant bureaucrats as a function of bureaucratic capacity and political conditions; Fukuyama recasts this as a normative quality measure", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Evans and Rauch, Bureaucracy and Growth: Weberianness scale", "url": "", "date": "1999", "relation": "Measures bureaucratic structure via expert survey; Fukuyama critiques its coverage and adds autonomy", "found_by": "graph"},
+    {"id": "P3", "title": "Rothstein and Teorell, What Is Quality of Government? A Theory of Impartial Government Institutions", "url": "", "date": "2008", "relation": "Defines governance quality as impartiality in exercising power; Fukuyama argues impartiality is insufficient without capacity and autonomy", "found_by": "snowball"},
+    {"id": "P4", "title": "Carpenter, The Forging of Bureaucratic Autonomy", "url": "", "date": "2001", "relation": "Historical account of agency autonomy built on reputation and capacity; Fukuyama borrows it as a dimension", "found_by": "snowball"},
+    {"id": "P5", "title": "Rasul and Rogger, Management of Bureaucrats and Public Service Delivery (Nigeria)", "url": "", "date": "2018", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "critiques"},
+    {"id": "K2", "name": "Capacity-autonomy framework of governance quality", "description": "Measure the quality of government on two axes, bureaucratic capacity (resources, professionalisation) and autonomy from political principals, with quality an inverted-U in autonomy whose optimum rises with capacity", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0759", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1526", "apt": true, "note": "Weber's ideal-type bureaucracy as the procedural benchmark, partly retained"},
+    {"id": "A2", "ref": "PR-0901", "apt": true, "note": "Progressive Era agencies gaining autonomy (via Carpenter) as an example of autonomy built on capacity"},
+    {"id": "A3", "name": "Pre-1945 German and Japanese militaries as excessively autonomous bureaucracies", "kind": "case", "apt": true, "note": "Illustrates the right-hand side of the inverted U"},
+    {"id": "A4", "name": "Brazil's federal 'islands of excellence' among agencies", "kind": "case", "apt": true, "note": "Within-state variation in capacity"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0952", "resolved": true, "raised_by_paper": true, "how": "Agrees and proposes disaggregation by agency, function, region and level"},
+    {"id": "O2", "text": "Governance cannot be separated from normative ends: an impartial, capable state can serve bad ends", "resolved": false, "raised_by_paper": true, "how": "Brackets the ends by definition rather than answering the objection"},
+    {"id": "O3", "text": "Autonomy has no satisfactory objective measure; expert surveys are subjective and proxies such as appointee share are crude", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; no measure proposed"},
+    {"id": "O4", "text": "The optimal-autonomy curve is not operationalised, so placing countries above or below it rests on judgement and the framework cannot be falsified", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Since we cannot measure what we cannot adequately conceptualize", "where": "Introduction"},
+    {"id": "Q2", "text": "very little agreement on what constitutes high-quality government", "where": "Introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The two-dimensional capacity-autonomy framing is a new synthesis, but its parts exist in prior work: discretion as a function of capacity (Huber and Shipan), Weberian measures (Evans and Rauch), autonomy (Carpenter).", "refs": ["P1", "P2", "P4", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt historical and contemporary precedents for each end of the autonomy curve and for within-state variation.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A conceptual map with suggested data sources and a core-function proxy list, but no measure of autonomy, no way to locate the optimum and no pilot beyond 'start with the US'.", "refs": ["C4", "O3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Resolves the aggregation objection by disaggregating, but leaves the normative-ends and measurability objections open and misses falsifiability.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain academic working-paper prose, long paragraphs, stylised figures; few rhetorical devices."}
+}

@@ -1,0 +1,52 @@
+{
+  "source_id": "EI59", "scorer": "A", "read_depth": "full",
+  "first_public": "2011", "first_public_basis": "IDCR Briefing Paper BP 05/11, University of Essex",
+  "claims": [
+    {"id": "C1", "text": "Single-member district electoral systems are more prone to electoral corruption than proportional representation",
+     "kind": "causal", "use": "Grounds the remedy of considering proportional systems",
+     "verdict": "fits", "note": "Birch (2007) found the share of seats elected in SMDs positively associated with misconduct in 24 postcommunist states, 1995-2004; evidence is regional and correlational",
+     "sources": [{"url": "https://eprints.gla.ac.uk/80856", "title": "Birch, Electoral Systems and Electoral Misconduct, Comparative Political Studies", "date": "2007-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-1785", "use": "Grounds the main remedy: genuine independence of the electoral commission"},
+    {"id": "C3", "text": "International election observation is associated with better election quality and less fraud",
+     "kind": "causal", "use": "Supports observation and assistance as remedies",
+     "verdict": "fits", "note": "Hyde's natural experiment in Armenia 2003 found observers reduced election-day fraud at visited polling stations, though not fraud overall",
+     "sources": [{"url": "https://isps.yale.edu/research/publications/isps07-009", "title": "Hyde, The Observer Effect in International Politics: Evidence from a Natural Experiment", "date": "2007-01", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Low perceived electoral fairness depresses voter turnout",
+     "kind": "empirical", "use": "Shows a consequence of electoral corruption beyond who wins",
+     "verdict": "fits", "note": "CSES Module 1 data on 31 elections (1996-2002) show perceived integrity positively associated with propensity to vote",
+     "sources": [{"url": "https://www.eui.eu/Documents/MWP/ProgramActivities/20152016/master-classes/Birch-2010-CPS.pdf", "title": "Birch, Perceptions of Electoral Fairness and Voter Turnout, Comparative Political Studies", "date": "2010", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Elections Without Democracy: The Menu of Manipulation (Schedler)", "url": "https://www.journalofdemocracy.org/articles/elections-without-democracy-the-menu-of-manipulation/", "date": "2002-04", "relation": "Already set out a typology of manipulation across the electoral chain (rules, voters, counting); Birch restates a similar three-object typology", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Electoral Fraud: Causes, Types, and Consequences (Lehoucq, Annual Review of Political Science)", "url": "", "date": "2003", "relation": "Surveyed causes, types and consequences of electoral fraud, including institutional and socio-economic drivers; the briefing covers the same ground for practitioners", "found_by": "terms"},
+    {"id": "P3", "title": "Electoral Malpractice (Birch, Oxford University Press)", "url": "", "date": "2011", "relation": "contemporaneous: the author's own book, with the same typology and evidence", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Three-object typology of electoral malpractice", "description": "Electoral corruption classified by what is manipulated: the rules (electoral law, franchise, candidacy), the voters (preference formation and expression, including vote-buying and intimidation) and the voting (administration, counting and adjudication)", "relation": "describes"},
+    {"id": "K2", "ref": "K-0392", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1102", "apt": true, "note": "Observation missions as a remedy"},
+    {"id": "A2", "name": "Argentina's Saenz Pena law (1912) secret and compulsory male suffrage", "kind": "case", "apt": true, "note": "Example of abrupt suffrage reform curbing electoral corruption"},
+    {"id": "A3", "name": "Colour revolutions after fraudulent elections (Serbia 2000, Georgia 2003, Ukraine 2004)", "kind": "case", "apt": true, "note": "Legitimacy crises triggered by detected fraud"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Intentional electoral corruption is often impossible to tell apart from maladministration caused by incompetence or low capacity", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; definition rests on intent, which the paper concedes is hard to observe"},
+    {"id": "O2", "text": "Multiparty elections can entrench electoral authoritarian regimes rather than lead to democracy", "resolved": false, "raised_by_paper": true, "how": "Presented as an open debate"},
+    {"id": "O3", "ref": "OB-0884", "resolved": false, "raised_by_paper": false, "how": "Recommends EMB independence without addressing that incumbents choose EMB design"},
+    {"id": "O4", "text": "International observers can endorse flawed elections or displace fraud to unobserved places and earlier stages", "resolved": false, "raised_by_paper": false, "how": "Notes observation is hard to make conditional, but not displacement or endorsement bias"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the abuse of electoral institutions for personal or political gain", "where": "Definition"},
+    {"id": "Q2", "text": "free and fair elections do not a democracy make", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A practitioner digest of an established literature: Schedler's menu of manipulation and Lehoucq's review already covered the typology, causes and consequences.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Many apt historical and contemporary cases (Argentina 1912, colour revolutions, observation missions), though used briefly.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Lists remedies (independent EMBs, PR, monitoring, observation) without saying how they would be won against incumbents who benefit from corruption.", "refs": ["C1", "C2", "O3"]},
+    "resilience": {"score": 2, "reason": "Names the intent-versus-error and electoral-authoritarianism debates but resolves none, and misses endogeneity of EMB design and observer displacement.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain survey prose for practitioners, even paragraphs, cautious hedging, occasional aphorism ('do not a democracy make')."}
+}

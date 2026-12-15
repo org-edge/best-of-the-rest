@@ -1,0 +1,47 @@
+{
+  "source_id": "IG47", "scorer": "A", "read_depth": "full", "first_public": "2018-10-29", "first_public_basis": "APNIC Blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1196", "use": "History: WSIS produced the IGF as a non-decisional forum, the frame for asking whether it still matters"},
+    {"id": "C2", "ref": "CL-1127", "use": "The 2016 IANA transition is the event said to remove the IGF's rationale, which the piece rejects as too narrow"},
+    {"id": "C3", "text": "Only about half the world is online, leaving roughly three billion people outside the mainstream Internet", "kind": "statistic", "use": "Grounds the digital divide as a live governance theme, so governance is still relevant",
+     "verdict": "fits", "note": "ITU estimated 51.2% (3.9bn) online at end-2018, released weeks after the post; consistent with about half and ~3.7bn offline",
+     "sources": [{"url": "https://www.itu.int/en/mediacentre/pages/2018-PR40.aspx", "title": "ITU: New ITU statistics show more than half the world is now using the Internet", "date": "2018-12-07", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "IPv4 exhaustion was long foreseen, yet the move to IPv6 has stalled and the RIRs cannot force adoption", "kind": "empirical", "use": "Example of a governance gap in the technical community, showing governance still has unfinished work",
+     "verdict": "fits", "note": "ISOC 2018 report: about 74% of networks still did not advertise IPv6 and IPv4 addresses were being bought at high prices",
+     "sources": [{"url": "https://www.internetsociety.org/resources/doc/2018/state-of-ipv6-deployment-2018/", "title": "ISOC: State of IPv6 Deployment 2018", "date": "2018-06-06", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-0875", "use": "Credit to the IETF for pushing encryption after Snowden, balancing the critique of technical bodies"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "DeNardis, The Global War for Internet Governance (Yale UP)", "url": "https://liberalarts.vt.edu/news/bookshelf/alumni-bookshelf/2018/the-global-war-for-internet-governance.html", "date": "2014-01", "relation": "Already argued that governance sits in architectures and private infrastructure operators, not one body; the post restates this in a practitioner's tour without a new frame", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Hofmann, Multi-stakeholderism in Internet governance: putting a fiction into practice (Journal of Cyber Policy)", "url": "https://www.hiig.de/en/publication/multi-stakeholderism-in-internet-governance-putting-a-fiction-into-practice/", "date": "2016", "relation": "Earlier assessment of the IGF and ICANN as performative institutions; the post's view of the IGF as a non-decisional learning forum is narrower", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0402", "relation": "describes"},
+    {"id": "K2", "ref": "K-0515", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0665", "apt": true, "note": "IETF and RIRs used as cases of technical self-governance with real limits (spam, DDoS, IPv6)"},
+    {"id": "A2", "ref": "PR-0056", "apt": true, "note": "ICANN's new gTLD expansion used as an example of governance failing to restrain growth"},
+    {"id": "A3", "ref": "PR-0691", "apt": true, "note": "IETF's post-Snowden encryption push as a governance success"},
+    {"id": "A4", "name": "Industrial revolution as a model of technology-driven social upheaval", "kind": "analogy", "apt": true, "note": "Used loosely to frame state assertiveness; illustrative, not evidential"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "With the US out of IANA after 2016, the IGF has lost its reason to exist", "resolved": true, "raised_by_paper": true, "how": "Argues the IGF's value was broader learning about how the Internet's layers and markets interact"},
+    {"id": "O2", "text": "Technical bodies such as the IETF are to blame for the Internet's security and abuse problems", "resolved": true, "raised_by_paper": true, "how": "Calls blanket blame unfair, credits encryption work, while conceding IPv6 design and spam failures"},
+    {"id": "O3", "text": "National regulation such as the GDPR shows Internet governance has failed", "resolved": false, "raised_by_paper": true, "how": "Posed as an open question, not answered"},
+    {"id": "O4", "ref": "OB-1018", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: thirty years of non-decisional forums have not curbed concentration or abuse, so 'continual care' is no remedy"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Internet governance will be irrelevant only when we let it become so.", "where": "Conclusion"},
+    {"id": "Q2", "text": "It is a series of intertwined markets.", "where": "Internet Governance Forums"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A well-informed survey of themes (divide, abuse, CDN-driven centralisation, IPv6) that restates the infrastructure-and-private-actors view already set out by DeNardis; the CDN-as-broadcast observation is a fresh aside but not developed.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "Grounded in apt cases from the IETF, ICANN and RIRs, but these illustrate problems rather than anchor any proposal.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "No mechanism: the conclusion asks only for continual care and attention, with no institution or process named.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Rebuts the IANA-transition and blame-the-IETF objections, but leaves the regulation-as-failure question open and does not face the case that non-decisional forums cannot act.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long, layered practitioner prose with sardonic asides, rhetorical questions and exclamation; human-typical, opinionated, numbered thematic sections."}
+}

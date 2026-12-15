@@ -1,0 +1,48 @@
+{
+  "source_id": "DG27", "scorer": "A", "read_depth": "full", "first_public": "2024-06-03", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Funding government software as a continuously staffed product costs less over time and serves users better than build-then-maintain project funding", "kind": "causal", "use": "The core claim; the post's cost curves illustrate it",
+     "verdict": "overstated", "note": "Expert consensus (DIB SWAP 2019) backs treating software as never done and funding it as one line, but neither SWAP nor the post gives cost comparisons; the post's graphs are admitted to be fictional",
+     "sources": [{"url": "https://media.defense.gov/2019/May/01/2002126690/-1/-1/0/SWAP%252520EXECUTIVE%252520SUMMARY.PDF", "title": "DIB Software Acquisition and Practices Study, executive summary", "date": "2019-05-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Byrne's Law: most government tech projects could cost 10% of what they do and still deliver 85% of the functionality", "kind": "statistic", "use": "Quantifies the waste of the project model",
+     "verdict": "unverifiable", "note": "A practitioner heuristic from Recoding America with no published data behind the percentages", "sources": []},
+    {"id": "C3", "text": "California's unemployment insurance replacement procurement had run for eleven years without an RFP going out", "kind": "precedent", "use": "Example of the project model's endless modernisation cycle",
+     "verdict": "unverifiable", "note": "State budget papers trace the current approval process to 2016-17, pause in 2020 and core vendor procurement still planned in late 2022 (about six to seven years); I could not confirm the eleven-year count from an earlier start",
+     "sources": [{"url": "https://esd.dof.ca.gov/Documents/bcp/2324/FY2324_ORG7100_BCP6596.pdf", "title": "EDD Budget Change Proposal FY2023-24 (Benefit Systems Modernization / EDDNext)", "date": "2022-11-30", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "New Jersey's UI team improved its system iteratively, every few days, and was praised by the US Department of Labor", "kind": "precedent", "use": "Positive example of the product model in a state",
+     "verdict": "fits", "note": "DOL partnered with and publicly backed NJ's agile, user-tested UI application rebuild (May 2024); release cadence not independently confirmed",
+     "sources": [{"url": "https://www.route-fifty.com/digital-government/2024/05/inside-department-labors-collaboration-new-jersey-overhaul-unemployment-programs/396834/?oref=rf-next-story", "title": "Inside the Department of Labor's collaboration with New Jersey to overhaul unemployment programs", "date": "2024-05-23", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Software Is Never Done: Refactoring the Acquisition Code for Competitive Advantage (Defense Innovation Board SWAP study)", "url": "https://media.defense.gov/2019/May/01/2002126690/-1/-1/0/SWAP%252520EXECUTIVE%252520SUMMARY.PDF", "date": "2019-05", "relation": "Already recommends a single software appropriation with no development/sustainment split; the post restates it for civilian government", "found_by": "snowball"},
+    {"id": "P2", "title": "A Seat at the Table: IT Leadership in the Age of Agility (Mark Schwartz)", "url": "https://itrevolution.com/product/a-seat-at-the-table/", "date": "2017", "relation": "Argues for funding outcomes and continuous teams over fixed-scope projects, from his time as USCIS CIO", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Recoding America (Jennifer Pahlka)", "url": "https://www.recodingamerica.us/", "date": "2023-06", "relation": "The author's own book covering the same diagnosis; the post condenses it", "found_by": "terms"},
+    {"id": "P4", "title": "Project to Product (Mik Kersten)", "url": "https://itrevolution.com/product/project-to-product/", "date": "2018", "relation": "Private-sector source of the project-to-product framing", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0519", "relation": "extends"},
+    {"id": "K2", "ref": "K-0511", "relation": "describes"},
+    {"id": "K3", "name": "Product funding for government software", "description": "Fund a standing internal team to keep improving a digital service indefinitely, with one appropriation line, instead of capital projects followed by low-funded operations and maintenance", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Google Search as never-finished software", "kind": "analogy", "apt": true, "note": "Shows continuous improvement as the norm in software, though its revenue model differs from government budgets"},
+    {"id": "A2", "name": "New Jersey unemployment insurance iterative rebuild (2021-24)", "kind": "case", "apt": true, "note": "Working state example of a product team"},
+    {"id": "A3", "ref": "PR-1022", "kind": "case", "apt": true, "note": "California EDD as the project model's failure case"},
+    {"id": "A4", "name": "Defense Innovation Board SWAP software appropriation recommendation", "kind": "institution", "apt": true, "note": "Federal advisory precedent for the funding change"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "States are functionally organised with tangled legacy systems and blame-avoiding cultures, so they cannot simply switch to product funding", "resolved": false, "raised_by_paper": false, "how": "Raised by a commenter; the post does not answer it"},
+    {"id": "O2", "text": "Legislators will not grant open-ended recurring funds without milestones, because it weakens their oversight and lets spending run on indefinitely", "resolved": false, "raised_by_paper": false, "how": "Missed: the strongest objection; a later post on what product funding does not mean addresses it"},
+    {"id": "O3", "ref": "OB-0123", "resolved": false, "raised_by_paper": false, "how": "Missed: the model needs in-house product capacity many agencies lack"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Recurring Obligations for Technology", "where": "reader suggestion for renaming O&M"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A clear restatement for civilian government of DIB SWAP's single software appropriation and the project-to-product framing of Schwartz and Kersten, plus the author's own book.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Apt cases (NJ UI, California EDD, SWAP, Google) but each is mentioned briefly without outcome data.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 2, "reason": "Calls on Congress, OMB and agencies to enable ongoing funding and change procurement, and to rename O&M, but gives no budget structure, oversight design or pilot.", "refs": ["Q1", "K3"]},
+    "resilience": {"score": 2, "reason": "Does not engage the oversight and capacity objections or the organisational barrier raised in comments; none are resolved in the post.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Conversational first-person Substack prose with illustrative (fictional) charts, named 'laws' and wry asides; light drama."}
+}

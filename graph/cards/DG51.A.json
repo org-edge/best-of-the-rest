@@ -1,0 +1,227 @@
+{
+ "source_id": "DG51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-02-15",
+ "first_public_basis": "Bennett Institute blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1591",
+   "use": "Motivates treating GaaP as outcomes rather than a fixed definition"
+  },
+  {
+   "id": "C2",
+   "text": "GOV.UK Notify has sent over a billion messages, helped by a freemium pricing model and fast self-service onboarding",
+   "kind": "empirical",
+   "use": "Main example that low-barrier pricing drives platform take-up",
+   "verdict": "fits",
+   "note": "Notify was sending over 400m messages a year by Dec 2019 with free allowances and near self-service onboarding; 1.6bn in the 12 months to Feb 2021",
+   "sources": [
+    {
+     "url": "https://gds.blog.gov.uk/2019/12/20/gov-uk-notify-is-sending-messages-for-more-than-1500-services-across-the-public-sector/",
+     "title": "GOV.UK Notify is sending messages for more than 1,500 services",
+     "date": "2019-12-20",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://gds.blog.gov.uk/2021/02/22/government-as-a-platform-gaap-milestones",
+     "title": "Government as a Platform (GaaP) milestones",
+     "date": "2021-02-22",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The UK ranks top on the government-as-a-platform dimension of the OECD Digital Government Index",
+   "kind": "statistic",
+   "use": "Positions the UK as the reference case for GaaP funding questions",
+   "verdict": "fits",
+   "note": "OECD DGI 2019 (published Oct 2020) ranks the UK first on that dimension, ahead of Korea and Portugal",
+   "sources": [
+    {
+     "url": "https://cyberpolicy.nask.pl/wp-content/uploads/2020/12/OECD_Digital-Government-Index-2019.pdf",
+     "title": "OECD Digital Government Index 2019 results",
+     "date": "2020-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Shared platforms have high fixed costs and falling unit costs, so cost-recovery pricing deters early take-up and central or cross-departmental funding is needed",
+   "kind": "causal",
+   "use": "The core funding argument",
+   "verdict": "unverifiable",
+   "note": "Plausible scale-economics reasoning, but no study or before/after pricing evidence for government platforms found as of Feb 2021"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Playbook: Government as a Platform",
+   "url": "",
+   "date": "2019-11",
+   "relation": "Pope's own playbook covers building and mandating platforms but treats funding only in passing; DG51 makes funding the central question",
+   "source_ref": "DG15",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Appraising the impact and role of platform models and GaaP in UK Government (Platform Assessment Framework)",
+   "url": "",
+   "date": "2017-03",
+   "relation": "Assesses platform models and value but not who pays or how funds are released",
+   "source_ref": "DG07",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "NAO: Digital transformation in government",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2017/03/Digital-transformation-in-government-Summary.pdf",
+   "date": "2017-03",
+   "relation": "Audit of GaaP delivery and departmental take-up; raises funding and adoption problems without a financing model",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Public Digital: Funding digital government initiatives",
+   "url": "https://public.digital/pd-insights/blog/2021/02/funding-digital-government-initiatives",
+   "date": "2021-02-09",
+   "relation": "Contemporaneous practitioner piece on funding digital work beyond stage-gate business cases",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Exploring the Different Financing Models for Digital Public Infrastructure (ADBI)",
+   "url": "",
+   "date": "2023-06",
+   "relation": "echoes",
+   "source_ref": "DX38",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0021",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Public-finance design for shared government platforms",
+   "description": "Treat government-as-a-platform as a financing and accountability problem: central investment pots (top-sliced or from reserves), outcome-spanning budgets, freemium rather than cost-recovery pricing, funding open APIs for wider public benefit, and platforms movable between bodies",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0066",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0017",
+   "apt": true,
+   "note": "Freemium pricing and quick onboarding as a take-up model"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Example of a national platform"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Example of a national platform"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Central departments that host platforms are short-lived, so platforms lose owners and funding",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes platforms movable between bodies, not tied to their creator"
+  },
+  {
+   "id": "O2",
+   "text": "Cost-recovery pricing, needed to fund a platform, deters the early take-up it depends on",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Names a central pot or top-slicing as options without choosing or costing them"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1210",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: funding alone does not secure adoption without mandates or incentives, as Verify showed"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0843",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: a central funder or owner may itself be captured or top-down"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Pricing on the basis of cost-recovery will risk impeding take-up",
+   "where": "Scaling up"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Earlier GaaP work (Pope's playbook, the PAF, NAO 2017) treats funding in passing; framing GaaP as a public-finance problem with specific funding options is a new synthesis rather than a new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt platform precedents (Notify, X-Road, Aadhaar), but no precedent for the funding mechanisms themselves.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Sketches options (central pot, top-slicing, freemium, joint finance-digital blueprint, movable platforms) without tying them into one design or a pilot path.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Names the main tensions and answers the ownership one, but leaves pricing, adoption and central-capture objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain policy-blog register: numbered issues, measured tone, ends by inviting views."
+ }
+}

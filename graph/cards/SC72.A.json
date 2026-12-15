@@ -1,0 +1,47 @@
+{
+  "source_id": "SC72", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-06-11", "first_public_basis": "EconLog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1483", "use": "The concept being defended: fiscal and legal capacity, distinct from state size"},
+    {"id": "C2", "text": "Quasi-experimental historical studies (e.g. Dell and coauthors on Vietnam) identify causal effects of historical state capacity on development", "kind": "empirical",
+     "use": "Answers the charge that the literature is only correlational",
+     "verdict": "fits", "note": "Dell, Lane and Querubin use a regression discontinuity at the Dai Viet-Khmer boundary and find higher living standards in areas under the historical strong state",
+     "sources": [{"url": "https://nber.org/papers/w23208", "title": "Dell, Lane and Querubin, The Historical State, Local Collective Action, and Economic Development in Vietnam (NBER WP 23208)", "date": "2017-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The Koyama-Moriguchi-Sng account of why Japan but not China built a strong state after 1850 rests on a geopolitical framework and historical evidence, not on inferring capacity from outcomes", "kind": "empirical",
+     "use": "Rebuts Caplan's tautology charge against a specific paper",
+     "verdict": "fits", "note": "The paper offers an explicit framework (Western threat pushes small states to centralise and strains large ones) applied to both cases",
+     "sources": [{"url": "https://hias.hit-u.ac.jp/?p=1736", "title": "Koyama, Moriguchi and Sng, Geopolitics and Asia's Little Divergence (HIAS DP E-51)", "date": "2017-07-13", "stance": "supports", "read": true},
+                 {"url": "https://www.econlib.org/archives/2018/06/some_stuff_to_k.html/", "title": "Caplan, The Underbelly of State Capacity (EconLog)", "date": "2018-06-07", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Johnson and Koyama, States and economic growth: Capacity and constraints (Explorations in Economic History 64)", "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:64:y:2017:i:c:p:1-20", "date": "2017", "relation": "The survey being defended; the reply restates its definitions and call for historical work", "found_by": "terms"},
+    {"id": "P2", "title": "Besley and Persson, The Origins of State Capacity (AER)", "url": "https://www.aeaweb.org/articles?id=10.1257/aer.99.4.1218", "date": "2009", "relation": "Founding formalisation of fiscal and legal capacity as investments", "found_by": "graph"},
+    {"id": "P3", "title": "Mann, The autonomous power of the state (infrastructural power)", "url": "https://doi.org/10.1017/S0003975600003858", "date": "1984", "relation": "Alternative concept the reply considers and declines", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "describes"},
+    {"id": "K2", "ref": "K-0765", "relation": "describes"},
+    {"id": "K3", "name": "State capacity as an enabling, not proximate, cause of growth", "description": "State capacity does not itself produce growth, which comes from markets and innovation, but helps explain why some economies avoided war-driven destruction and could sustain growth spurts", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Britain versus Renaissance Italy and Song China (war-driven destruction of growth)", "kind": "case", "apt": true, "note": "Illustrates capacity as protecting growth"},
+    {"id": "A2", "name": "Meiji Japan versus Qing China state building after 1850", "kind": "case", "apt": true, "note": "Comparative case for the geopolitical theory"},
+    {"id": "A3", "name": "Dai Viet-Khmer boundary in Vietnam (historical strong state)", "kind": "case", "apt": true, "note": "Quasi-experimental evidence"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0939", "resolved": true, "raised_by_paper": true, "how": "Confounding affects all growth research; a body of quasi-experimental studies points the same way"},
+    {"id": "O2", "text": "Inferring that a state lacked capacity from its failure to act (Japan could, China didn't) is tautological", "resolved": true, "raised_by_paper": true, "how": "The cited paper uses an independent geopolitical mechanism and qualitative evidence"},
+    {"id": "O3", "ref": "OB-0952", "resolved": false, "raised_by_paper": true, "how": "Declines to replace the aggregate term, preferring to refine it, without showing how"},
+    {"id": "O4", "text": "Per-capita tax revenue is a poor proxy for state capacity because a low-tax state can be highly capable and prosperity raises taxes", "resolved": false, "raised_by_paper": true, "how": "Asserts tax estimates are usable without answering the reverse-causation point"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A reply restating the Johnson-Koyama survey and Besley-Persson framing; the 'enabling, not proximate cause' point is a modest clarification.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Reasonable historical comparisons and one quasi-experimental case, sketched rather than developed.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "States a causal channel (capacity protects markets from war and supports institutions) but does not specify how it would be tested beyond citing studies.", "refs": ["K3", "C2"]},
+    "resilience": {"score": 3, "reason": "Answers the correlation and tautology charges, leaves the aggregation and tax-proxy objections open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short guest reply in an academic blog voice; polite, point-by-point, hedged, ends with a challenge to critics."}
+}

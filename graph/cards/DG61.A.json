@@ -1,0 +1,48 @@
+{
+  "source_id": "DG61", "scorer": "A", "read_depth": "full",
+  "first_public": "2017-05", "first_public_basis": "IBM Center for The Business of Government report release (announced May 2017)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0770", "use": "Origin story: the HealthCare.gov failure triggered the US digital service teams"},
+    {"id": "C2", "ref": "CL-1145", "use": "About three-quarters of federal IT spending goes to maintaining legacy systems, the funding problem DSTs face"},
+    {"id": "C3", "text": "94% of high-risk federal IT projects are over budget and behind schedule, and 40% are never finished",
+     "kind": "statistic", "use": "Headline evidence that conventional government IT delivery fails and needs DSTs",
+     "verdict": "overstated", "note": "The Standish Group figure covers large federal projects (over $10m labour cost) in 2003-2012: 6% successful, 52% challenged (late, over budget or short of expectations), 41% abandoned or restarted. Not all 94% were over budget and late, and 'high-risk' is not the category measured",
+     "sources": [{"url": "https://www.brookings.edu/articles/healthcare-gov-and-the-history-of-failed-it-projects-a-new-solution-to-an-old-problem/", "title": "Brookings, HealthCare.gov and the history of failed IT projects", "date": "2014-04", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "ref": "CL-0772", "use": "DSTs depend on recruiting private-sector tech talent and leaders"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "New Public Management Is Dead: Long Live Digital-Era Governance (Dunleavy, Margetts, Bastow, Tinkler)", "url": "", "date": "2006", "relation": "Theorised reintegration and in-house digital capability after NPM outsourcing; Mergel documents a specific organisational vehicle for it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "i-teams: The teams and funds making innovation happen in governments around the world (Nesta and Bloomberg Philanthropies)", "url": "", "date": "2014-06", "relation": "Surveyed dedicated government innovation units and their enablers; Mergel narrows to IT delivery teams and adds acquisition, hiring and funding barriers", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The second wave of digital-era governance (Margetts and Dunleavy)", "url": "", "date": "2013-01", "relation": "Discussed GDS-style centralised digital capability; Mergel adds a US-focused typology and practical recommendations", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Digital government units: what are they, and what do they mean for digital era public management renewal? (Clarke)", "url": "https://informahealthcare.com/doi/abs/10.1080/10967494.2019.1686447", "date": "2019-11", "relation": "echoes", "source_ref": "DG60", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0371", "relation": "extends"},
+    {"id": "K2", "ref": "K-0511", "relation": "describes"},
+    {"id": "K3", "name": "Typology of digital service teams (central, enterprise, agency-level)", "description": "Classifies government digital service teams as national central teams (USDS, GDS), cross-government enterprise service teams that sell to agencies (18F), and teams embedded in single agencies (VA Digital Service)", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0602", "apt": true, "note": "Main case studied"},
+    {"id": "A2", "ref": "PR-0601", "apt": true, "note": "Model for central teams"},
+    {"id": "A3", "ref": "PR-0603", "apt": true, "note": "Other national teams used to show diffusion"},
+    {"id": "A4", "ref": "PR-0635", "apt": true, "note": "Trigger for the US teams"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Contractors argue that government digital service teams compete with private vendors", "resolved": true, "raised_by_paper": true, "how": "Teams aim to make agencies better buyers through agile contracts and modular procurement, not to replace vendors"},
+    {"id": "O2", "ref": "OB-1852", "resolved": true, "raised_by_paper": true, "how": "Points to underused hiring routes (direct hire, term appointments, Presidential Innovation Fellows) and prosocial motivation of recruits"},
+    {"id": "O3", "ref": "OB-1462", "resolved": true, "raised_by_paper": true, "how": "Agile blanket purchase agreements and open-by-default code show agile buying is possible within current law"},
+    {"id": "O4", "ref": "OB-0799", "resolved": false, "raised_by_paper": true, "how": "Accepts critics' point that teams pick low-hanging fruit and reach a small share of IT spend; offers scaling as a recommendation, not evidence"},
+    {"id": "O5", "ref": "OB-0802", "resolved": false, "raised_by_paper": true, "how": "Acknowledges teams are exempted from rules others must follow and calls for system-wide rule change"},
+    {"id": "O6", "ref": "OB-1910", "resolved": false, "raised_by_paper": false, "how": "Notes ad hoc funding but does not address dependence on political sponsors through a change of administration"}
+  ],
+  "quotes": [{"id": "Q1", "text": "can't act like Silicon Valley companies", "where": "Recommendation 10"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Digital-era governance and the i-teams survey had covered dedicated reform units, but this is an early systematic look at IT delivery teams as a class, with a typology and a challenge set.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 4, "reason": "Rests on working teams (USDS, 18F, GDS, national peers) and the HealthCare.gov rescue, all apt.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Concrete levers (hiring authorities, agile purchase agreements, phased cost models, legacy replacement funding) but no path to test whether they work or scale.", "refs": ["O2", "O3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers vendor, talent and procurement objections, but leaves open the self-reported evidence, scale, two-tier rules and political-sponsor fragility.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Practitioner report style: numbered recommendations, boxed cases, short declarative sentences and interview quotes."}
+}

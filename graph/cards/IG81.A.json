@@ -1,0 +1,43 @@
+{
+  "source_id": "IG81", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-08-20", "first_public_basis": "APNIC Blog post date",
+  "claims": [
+    {"id": "C1", "text": "Of about 4,800 standards-track RFCs, 79% are Proposed Standards and only about 85 Internet Standards (122 RFCs, about 2.5%) exist", "kind": "statistic",
+     "use": "shows that the running-code gate to full standard status has largely fallen out of use",
+     "verdict": "fits", "note": "The STD index lists 93 active STDs, of which about 9 have RFCs dated after Aug 2021. That implies roughly 84-86 in Aug 2021, reconstructed from issue dates that already existed then.",
+     "sources": [{"url": "https://www.rfc-editor.org/std/std-index.txt", "title": "RFC Editor STD index", "date": "2026-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "RFC 6410 (2011) cut the standards track to two maturity levels and dropped the formal interoperability report that RFC 2026 required for advancement", "kind": "empirical",
+     "use": "the procedural change behind the decline of running code as a formal requirement",
+     "verdict": "fits", "note": "RFC 6410 s3.2 says the process no longer requires a formal interoperability report; RFC 2026 required a report on two independent implementations",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc6410.html", "title": "RFC 6410: Reducing the Standards Track to Two Maturity Levels", "date": "2011-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "RFC 6410: Reducing the Standards Track to Two Maturity Levels", "url": "https://www.rfc-editor.org/rfc/rfc6410.html", "date": "2011-10", "relation": "already debated and settled the maturity-level question Huston revisits; he adds the 2021 statistics", "found_by": "terms"},
+    {"id": "P2", "title": "RFC 7942: Improving Awareness of Running Code: The Implementation Status Section", "url": "https://www.rfc-editor.org/rfc/rfc7942", "date": "2016-07", "relation": "an earlier IETF mechanism for keeping running code visible during review, close to Huston's peer-review filter", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Russell, 'Rough Consensus and Running Code' and the Internet-OSI Standards War (IEEE Annals)", "url": "", "date": "2006", "relation": "historical account of the OSI vs TCP/IP contest and the running-code ethos that Huston retells", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0553", "relation": "describes"},
+    {"id": "K2", "name": "Running code as a peer-review gate for standards", "description": "Treat independent, interoperable implementations as a review filter before a specification is published as a standard, instead of as a later promotion criterion, and drop the separate Proposed/Internet Standard levels", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "OSI versus TCP/IP standards contest (1980s-early 1990s)", "kind": "case", "apt": true, "note": "paper-first OSI lost to implementation-first TCP/IP"},
+    {"id": "A2", "name": "1992 IAB CLNP decision and the community backlash (Clark's 'rough consensus and running code')", "kind": "case", "apt": true, "note": "origin of the running-code ethos"},
+    {"id": "A3", "name": "ATM 48-octet cell payload as a committee compromise", "kind": "analogy", "apt": true, "note": "an example of design by negotiation rather than by implementation"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Requiring implementations before publication slows standards and favours vendors able to implement first", "resolved": false, "raised_by_paper": true, "how": "raised through the SIDROPS debate; left open"},
+    {"id": "O2", "text": "The market, not the standards body, is the better judge of whether a specification is implementable and useful", "resolved": false, "raised_by_paper": true, "how": "conceded rather than answered"},
+    {"id": "O3", "text": "Dropping the Proposed/Internet Standard distinction removes the main maturity signal that implementers and procurers rely on", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "We believe in rough consensus and running code.", "where": "history section, quoting Dave Clark (1992)"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The maturity-level debate was settled in RFC 6410, and RFC 7942 already offered a way to surface running code during review. The new parts are the 2021 statistics and the proposal to merge the levels into one 'Standard'.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 4, "reason": "Well anchored in IETF history: the OSI contest, the 1992 IAB episode and the ATM compromise are apt and explained.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "The proposal is a sketch: keep running code as a review filter and collapse the levels. It gives no process for who verifies implementations or when.", "refs": ["K2", "O1"]},
+    "resilience": {"score": 2, "reason": "Huston raises the market-judgement and burden objections himself but leaves them open, and he doesn't address the loss of a maturity signal.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Long, discursive, first-person technical history with data tables, dry asides and Australian spelling; few rhetorical devices."}
+}

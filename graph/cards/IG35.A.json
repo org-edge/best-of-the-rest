@@ -1,0 +1,40 @@
+{
+  "source_id": "IG35", "scorer": "A", "read_depth": "full",
+  "first_public": "2017", "first_public_basis": "Medium repost (16 Aug 2021) says originally published at oxfordcharacter.org; text refers to Ted Cruz's 2016 IANA-transition attack as 'last year', so first written c. 2017; original page not found",
+  "claims": [
+    {"id": "C1", "ref": "CL-1278", "use": "Quoted IETF guideline that 51% does not qualify as rough consensus; core of the case that consensus is not majority voting"},
+    {"id": "C2", "text": "The IETF uses humming rather than show-of-hands voting, so objections can be raised and addressed without the paralysis of unanimity", "kind": "empirical",
+     "use": "The practice the post holds up as a model of consensus-building leadership",
+     "verdict": "fits", "note": "RFC 7282 (2014) describes humming as starting discussion and makes unaddressed objections, not head counts, determinative; it also credits 'rough consensus and running code' to Dave Clark (1992)",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc7282.html", "title": "RFC 7282: On Consensus and Humming in the IETF", "date": "2014-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1127", "use": "Context: the US government role was transferred to ICANN's multistakeholder community, provoking Ted Cruz's criticism"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "A Cloudy Crystal Ball: Visions of the Future (Clark, IETF plenary; 'rough consensus and running code')", "url": "", "date": "1992-07", "relation": "Origin of the credo the post builds on", "found_by": "terms"},
+    {"id": "P2", "title": "RFC 7282: On Consensus and Humming in the IETF (Resnick)", "url": "https://www.rfc-editor.org/rfc/rfc7282.html", "date": "2014-06", "relation": "Already sets out rough consensus as addressing objections rather than counting, the lesson the post draws for leaders", "found_by": "snowball"},
+    {"id": "P3", "title": "RFC 2418: IETF Working Group Guidelines and Procedures", "url": "", "date": "1998-09", "relation": "Source of the 51% rule the post quotes", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0553", "relation": "describes"},
+    {"id": "K2", "name": "Rough consensus as a model for political leadership", "description": "Political and organisational leaders adopt the IETF's practice of making space for and answering dissent rather than winning majority votes, to counter political disillusionment", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0665", "apt": true, "note": "IETF rough consensus and humming as the working model"},
+    {"id": "A2", "ref": "PR-0056", "apt": true, "note": "ICANN multistakeholder governance as context"},
+    {"id": "A3", "name": "ICANN as a phone-book publisher that rivals could replicate", "kind": "analogy", "apt": true, "note": "Captures the exit-based discipline on root authority, though network effects make rival roots rare"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Consensus practices from a small, technical, self-selected engineering community do not transfer to adversarial mass politics with real distributive conflict", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O2", "ref": "OB-0849", "resolved": false, "raised_by_paper": false, "how": "Post does not engage critics of multistakeholder governance"}
+  ],
+  "quotes": [{"id": "Q1", "text": "anyone is free to publish a rival phone book.", "where": "ICANN section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Rough consensus as answering objections rather than counting votes is set out in Clark 1992 and RFC 7282; carrying it to leadership character is a light new application.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Apt precedents (IETF practice, ICANN) but only the source model itself, with no example of the practice working in politics.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "A reflective suggestion that leaders ask whether they make space for dissent; no mechanism.", "refs": ["K2"]},
+    "resilience": {"score": 1, "reason": "No objections raised; the obvious transfer problem from engineering to mass politics is left open.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Short reflective blog; hook opening, accessible analogy, closing moral."}
+}

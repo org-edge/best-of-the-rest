@@ -1,0 +1,57 @@
+{
+  "source_id": "DX59", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-06", "first_public_basis": "Project Syndicate commentary, republished by Social Europe 30 June 2025",
+  "claims": [
+    {"id": "C1", "text": "More than 80% of Europe's digital infrastructure and technologies are imported", "kind": "statistic",
+     "use": "the dependence that makes digital capacity a security and sovereignty issue",
+     "verdict": "fits", "note": "European Parliament: EU depends on third countries for over 80% of digital products, services, infrastructure and IP",
+     "sources": [{"url": "https://www.europarl.europa.eu/news/en/press-room/20250602IPR28702/meps-proposals-to-boost-european-technological-sovereignty", "title": "MEPs' proposals to boost European technological sovereignty (EP press release)", "date": "2025-06-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "About 70% of foundational AI models are developed in the US", "kind": "statistic",
+     "use": "shows the AI gap",
+     "verdict": "fits", "note": "Draghi report: 70% of foundational models developed since 2017 originated in the US",
+     "sources": [{"url": "https://www.pymnts.com/technology/2024/draghi-report-says-eu-faces-existential-competitive-challenge-for-tech-investment/", "title": "Draghi Report says EU faces 'existential' competitive challenge (PYMNTS)", "date": "2024-09-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "EU companies spent EUR 270 billion less on R&D than US counterparts in 2021", "kind": "statistic",
+     "use": "evidence that Europe fell behind technologically",
+     "verdict": "unverifiable", "note": "attributed to the Draghi report; the two secondary pages opened did not carry the figure and the report itself was not opened",
+     "sources": []},
+    {"id": "C4", "text": "Well-designed regulation stimulates innovation, so deregulation is the wrong response to Europe's lag", "kind": "causal",
+     "use": "the core rebuttal to Draghi's simplification agenda",
+     "verdict": "overstated", "note": "Meta-analytic evidence (environmental regulation) finds regulation often spurs innovation but has about zero net effect on competitiveness; no digital-sector evidence offered",
+     "sources": [{"url": "https://discovery.ucl.ac.uk/id/eprint/10058162/1/CohenTubb.pdf", "title": "Cohen and Tubb, The impact of environmental regulation on firm and country competitiveness: a meta-analysis of the Porter hypothesis", "date": "2017-08", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mazzucato, The Entrepreneurial State", "url": "", "date": "2013", "relation": "the state-as-early-investor thesis the piece restates", "found_by": "terms"},
+    {"id": "P2", "title": "Mazzucato, Mission-oriented research and innovation in the European Union (European Commission report)", "url": "", "date": "2018-02", "relation": "the mission-driven investment model the piece applies to digital", "found_by": "terms"},
+    {"id": "P3", "title": "Bria, Timmers and Gernone, EuroStack: a European alternative for digital sovereignty (Bertelsmann Stiftung)", "url": "https://bertelsmann-stiftung.de/en/our-projects/reframetech-algorithmen-fuers-gemeinwohl/project-news/eurostack-a-european-alternative-for-digital-sovereignty", "date": "2025-02", "relation": "already proposed a EUR 300bn sovereign European digital stack with buy-European preferences; cited", "found_by": "graph"},
+    {"id": "P4", "title": "French 'cloud de confiance' doctrine licensing US hyperscaler technology to French-controlled joint ventures (Bleu, S3NS)", "url": "", "date": "2021-05", "relation": "a working version of the joint-venture handover idea, not cited", "found_by": "vocabulary"},
+    {"id": "P5", "title": "China's joint-venture requirements for foreign firms as a market-access condition", "url": "", "date": "1979", "relation": "long-standing industrial-policy precedent for JV-for-access, not cited", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0019", "relation": "extends"},
+    {"id": "K2", "name": "Mandatory joint ventures as a market-access condition for foreign tech platforms", "description": "Foreign digital giants keep access to a market only if they form local joint ventures that progressively take over day-to-day control of services, data and storage", "relation": "proposes"},
+    {"id": "K3", "name": "Mission-oriented entrepreneurial state for digital sovereignty", "description": "The state acts as early-stage, outcome-oriented investor in strategic digital capabilities, using missions rather than generic investment or deregulation", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0785", "apt": false, "note": "China built domestic giants behind blocking and state control of foreign entrants, which an open, WTO-bound EU market cannot replicate; the analogy is strained"},
+    {"id": "A2", "ref": "PR-0120", "apt": true, "note": "EuroStack is a proposal, not yet a working precedent"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Simplifying regulation, not adding it, is what Europe needs to innovate (Draghi)", "resolved": false, "raised_by_paper": true, "how": "asserts that well-designed regulation drives innovation without evidence for digital markets (C4)"},
+    {"id": "O2", "text": "Forcing US tech firms into EU joint ventures would invite US trade retaliation and may breach trade commitments", "resolved": false, "raised_by_paper": false, "how": "not discussed, despite the security framing"},
+    {"id": "O3", "ref": "OB-0023", "resolved": false, "raised_by_paper": false, "how": "JVs running licensed US technology may leave dependence intact; not addressed"},
+    {"id": "O4", "ref": "OB-0057", "resolved": false, "raised_by_paper": false, "how": "government failure in picking strategic investments is not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Europe does not need investment for investment's sake", "where": "middle"},
+    {"id": "Q2", "text": "the state should become an early-stage investor in strategic areas.", "where": "middle"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Mostly restates the author's entrepreneurial-state and mission work and EuroStack; the forced-JV handover is the new element, but the French trusted-cloud JVs and Chinese JV-for-access rules predate it.", "refs": ["P1", "P2", "P3", "P4", "P5", "K2"]},
+    "anchoring": {"score": 2, "reason": "Anchors mainly on China's tech build-up (strained) and on EuroStack, a proposal; no working EU precedent for the JV mechanism is cited.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "A 1-2 year JV deadline and a 'firewall' are named, but governance, valuation, enforcement and funding are absent.", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 1, "reason": "Trade retaliation, persistent technical dependence and government failure, the obvious objections to a forced-JV policy, are not raised, and Draghi's position is rebutted by assertion.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Op-ed register: confident declaratives, 'not X but Y' contrasts, historical hooks (de Gaulle, 'whatever it takes')."}
+}

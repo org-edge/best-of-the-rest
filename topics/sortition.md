@@ -6,17 +6,17 @@ Selecting decision-makers by lot, and assemblies of randomly selected citizens.
 
 ## Start here: the canon
 
-The works this field's own writing builds on most, plus widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
+Works on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
 
 - **[Innovative Citizen Participation and New Democratic Institutions](https://oecd-ilibrary.org/governance/innovative-citizen-participation-and-new-democratic-institutions_6bd5ad28-en)** (OECD, 2020). cited as prior work by 4 pieces — idea 4, how 4, evidence 5.
-- **[Bouricius, Democracy Through Multi-Body Sortition (2013)](https://www.publicdeliberation.net/jpd/vol9/iss1/art11/)** (Terry Bouricius, 2013). cited as prior work by 5 pieces.
 - **[Guerrero, Against Elections: The Lottocratic Alternative (2014)](https://onlinelibrary.wiley.com/doi/10.1111/papa.12029)** (Alexander Guerrero, 2014). cited as prior work by 4 pieces.
+- **[Bouricius, Democracy Through Multi-Body Sortition (2013)](https://delibdemjournal.org/article/id/428/)** (Terry Bouricius, 2013). cited as prior work by 4 pieces.
 - **[Guerrero, Lottocracy: Democracy Without Elections (2024)](https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections)** (Alexander Guerrero, 2024). cited as prior work by 3 pieces.
-- **[Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy)** (Helene Landemore, 2020). cited as prior work by 3 pieces.
 - **[Legislature by Lot: envisioning sortition within a bicameral system](https://ideas.repec.org/a/sae/polsoc/v46y2018i3p303-330.html)** (John Gastil, Erik Olin Wright, 2018). cited as prior work by 2 pieces — idea 4, how 4.5, evidence 3.
 - **[Democracy was never designed to work](https://jeremylent.substack.com/p/democracy-was-never-designed-to-work)** (Jeremy Lent, 2026). widely read — idea 3, how 2, evidence 3.
 - **Van Reybrouck, Against Elections (2016)** (David Van Reybrouck, 2013). cited as prior work by 2 pieces.
 - **Lafont, Democracy without Shortcuts (2020)** (Cristina Lafont, 2019). cited as prior work by 2 pieces.
+- **Landemore, Open Democracy (2020)** (Hélène Landemore, 2020). cited as prior work by 2 pieces.
 - **[Fair algorithms for selecting citizens' assemblies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/)** (Bailey Flanigan, Paul Gölz, Anupam Gupta et al., 2021). cited as prior work by 1 pieces — idea 4, how 4, evidence 5.
 
 ## Hidden gems, by what each needs next
@@ -33,9 +33,9 @@ Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, c
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
 
 - **Alexander Guerrero**: cited by 7 pieces. Key works: [Guerrero, Against Elections: The Lottocratic Alternative (2014)](https://onlinelibrary.wiley.com/doi/10.1111/papa.12029); [Guerrero, Lottocracy: Democracy Without Elections (2024)](https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections).
-- **Terry Bouricius**: cited by 6 pieces. Key works: [Bouricius, Democracy Through Multi-Body Sortition (2013)](https://www.publicdeliberation.net/jpd/vol9/iss1/art11/); Bouricius, peeling strategy for incremental transfer of policy areas to sortition bodies.
-- **Helene Landemore**: cited by 3 pieces. Key works: [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy).
-- **Graham Smith**: cited by 2 pieces. Key works: Smith, Democratic Innovations: Designing Institutions for Citizen Participation (2009); [Sortition, rotation and mandate: conditions for political equality](https://core.ac.uk/download/161104045.pdf); [Font, Smith, Galais & Alarcon, Cherry-picking participation (2018)](https://ddd.uab.cat/pub/artpub/2018/047e828849e1/Font_et_al_2018_cherry_accepted_version.pdf).
+- **Terry Bouricius**: cited by 6 pieces. Key works: [Bouricius, Democracy Through Multi-Body Sortition (2013)](https://delibdemjournal.org/article/id/428/); [Bouricius, Democracy Through Multi-Body Sortition (2013)](https://www.publicdeliberation.net/jpd/vol9/iss1/art11/); Bouricius, peeling strategy for incremental transfer of policy areas to sortition bodies.
+- **Hélène Landemore**: cited by 3 pieces. Key works: Landemore, Open Democracy (2020); [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy).
+- **Graham Smith**: cited by 2 pieces. Key works: [Sortition, rotation and mandate: conditions for political equality](https://core.ac.uk/download/161104045.pdf); [Font, Smith, Galais & Alarcon, Cherry-picking participation (2018)](https://ddd.uab.cat/pub/artpub/2018/047e828849e1/Font_et_al_2018_cherry_accepted_version.pdf); Smith, Democratic Innovations: Designing Institutions for Citizen Participation (2009).
 - **Cristina Lafont**: cited by 2 pieces. Key works: Lafont, Democracy without Shortcuts (2020).
 - **David Van Reybrouck**: cited by 2 pieces. Key works: Van Reybrouck, Against Elections (2016).
 - **Erik Olin Wright**: cited by 2 pieces. Key works: [Legislature by Lot: envisioning sortition within a bicameral system](https://ideas.repec.org/a/sae/polsoc/v46y2018i3p303-330.html).
@@ -45,7 +45,7 @@ The people whose work this field's writing cites most, counted by distinct citin
 - **Ariel Procaccia**: cited by 1 pieces. Key works: [Fair algorithms for selecting citizens' assemblies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/).
 - **Arka Dhar**: cited by 1 pieces. Key works: [Democratic Inputs to AI (OpenAI call, May 2023)](https://openai.com/index/democratic-inputs-to-ai/).
 
-**Institutions most cited:** Journal of Public Deliberation (6); Cambridge University Press (5); OECD (5); Oxford University Press (5); Wiley (Philosophy & Public Affairs) (4); Princeton University Press (3); The Bodley Head (2); Verso (2).
+**Institutions most cited:** Journal of Public Deliberation (6); Oxford University Press (6); OECD (5); Cambridge University Press (4); Wiley (4); Princeton University Press (3); SAGE Publications (2); The Bodley Head (2).
 
 ## Field map
 

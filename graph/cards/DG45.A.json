@@ -1,0 +1,229 @@
+{
+ "source_id": "DG45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-07-05",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The DPG Alliance registry includes chatbots, organisational websites and dataset visualisations that are unlikely to be reusable infrastructure",
+   "kind": "empirical",
+   "use": "Evidence that the DPG label lacks scope and needs more opinionated curation",
+   "verdict": "unverifiable",
+   "note": "The 2021 DPGA report gives a count (75) but no breakdown; registry contents as of July 2021 not found",
+   "sources": [
+    {
+     "url": "https://digitalpublicgoods.net/2021-DPGA-Annual-Report.pdf",
+     "title": "2021 DPGA Annual Report",
+     "date": "2021",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Governments are moving from siloed builds to shared horizontal components such as payments, notifications and identity",
+   "kind": "empirical",
+   "use": "Shows the government-as-a-platform model DPGs should follow is already working",
+   "verdict": "fits",
+   "note": "GDS reported its common platforms used by over 200 services by March 2018",
+   "sources": [
+    {
+     "url": "https://governmentasaplatform.blog.gov.uk/2018/03/12/3-years-on",
+     "title": "Government as a Platform: 3 years on",
+     "date": "2018-03-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1574",
+   "use": "Open data parallel: publishing was prioritised over reuse and sustainability, a warning for DPGs"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Government as a Platform (O'Reilly, Innovations)",
+   "url": "",
+   "date": "2011",
+   "relation": "Original GaaP framing; Pope applies it to DPG curation and cites it",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Appraising the impact and role of platform models and GaaP in UK Government public service reform (Platform Assessment Framework)",
+   "url": "https://researchonline.lse.ac.uk/id/eprint/73864/",
+   "date": "2017",
+   "relation": "Earlier criteria for judging shared government platforms; Pope's six criteria for DPG infrastructure overlap; not cited",
+   "source_ref": "DG07",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Playbook: Government as a Platform (Pope, Ash Center)",
+   "url": "",
+   "date": "2019-11",
+   "relation": "Author's own earlier, fuller treatment of shared components and their governance; the post transfers it to DPGs",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Unix philosophy (McIlroy, Bell System Technical Journal)",
+   "url": "",
+   "date": "1978",
+   "relation": "Small composable parts principle borrowed as a design test",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0029",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0021",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0435",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "name": "Opinionated curation of digital public goods as infrastructure",
+   "description": "Funders restrict the DPG label for infrastructure to simple, clearly scoped, sustained, documented, evidence-backed components with representative governance, so DPGs compose into a civic stack rather than new silos",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0118",
+   "apt": true,
+   "note": "O'Reilly GaaP model as the template for DPGs"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0060",
+   "apt": true,
+   "note": "MOSIP as a horizontal that enables other services"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0068",
+   "apt": true,
+   "note": "Mojaloop as payments horizontal"
+  },
+  {
+   "id": "A4",
+   "name": "Cloud platform-as-a-service building blocks (AWS, Azure)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "General single-purpose services reused across many use cases"
+  },
+  {
+   "id": "A5",
+   "name": "Early open data movement (publish first, sustain later)",
+   "kind": "case",
+   "apt": true,
+   "note": "Warning that openness without sustainability and interoperability drifts into performance"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The DPG label is too broad: many registered goods are not reusable or composable infrastructure",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Six criteria and a call for funders to be opinionated narrow the infrastructure label"
+  },
+  {
+   "id": "O2",
+   "text": "Digital public goods are a rebrand of e-government, civic tech or GovTech",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named but not answered beyond the infrastructure framing"
+  },
+  {
+   "id": "O3",
+   "text": "Funder-led curation of what counts as DPG infrastructure concentrates agenda-setting in a few donors rather than the governments that must adopt and maintain it",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Open questions ask who in funders should decide, but adopter voice and local maintenance capacity are not addressed"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0059",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Sustained funding is listed as a criterion with no funding model"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Write programs that do one thing and do it well.",
+   "where": "Small parts loosely joined"
+  },
+  {
+   "id": "Q2",
+   "text": "performative openness",
+   "where": "Open data parallel"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Transfers the established GaaP and small-parts design ideas (O'Reilly 2011, the 2017 Platform Assessment Framework, the author's own 2019 playbook) to DPG curation; the funder-side criteria are a new application rather than a new mechanism.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt parallels from software design, cloud PaaS, MOSIP, Mojaloop, UK common platforms and the open data movement.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Six criteria and a call for opinionated funders, but who applies them, how goods are reviewed or delisted and how interoperability is enforced are left as open questions.",
+   "refs": [
+    "K4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the scope objection with criteria, but leaves the rebrand charge, funder concentration and sustained funding unresolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Measured essay with headed sections, a numbered criteria list and closing open questions; British spelling, few rhetorical flourishes."
+ }
+}

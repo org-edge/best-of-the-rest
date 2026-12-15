@@ -1,0 +1,49 @@
+{
+  "source_id": "DA60", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-11", "first_public_basis": "Big Data & Society 3(2), July-December 2016 issue, online November 2016 (DOAJ record)",
+  "claims": [
+    {"id": "C1", "text": "Resistance to state surveillance after Snowden has centred on techno-legal responses: encryption tools, privacy advocacy and litigation",
+     "kind": "empirical", "use": "The diagnosis the paper sets out to challenge: resistance is confined to expert, techno-legal channels",
+     "verdict": "fits", "note": "Digital rights groups led legal challenges, e.g. Liberty, Privacy International, Amnesty and the ACLU won the February 2015 IPT ruling on US-UK intelligence sharing",
+     "sources": [{"url": "https://www.amnesty.org/en/articles/news/2015/02/uk-historic-surveillance-ruling-finds-intelligence-sharing-illegal/", "title": "Amnesty International, UK: historic surveillance ruling finds intelligence-sharing illegal", "date": "2015-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Most political activists outside digital-rights groups did not change their communication practices after the Snowden revelations",
+     "kind": "empirical", "use": "Central finding (from 11 UK activist interviews) motivating the call to link surveillance to social justice",
+     "verdict": "fits", "note": "Consistent with Pew's post-Snowden survey: only a quarter of aware Americans changed any behaviour and few adopted encryption tools; the paper's own sample is small and UK-only",
+     "sources": [{"url": "https://www.pewresearch.org/internet/2015/03/16/americans-privacy-strategies-post-snowden/", "title": "Pew Research Center, Americans' Privacy Strategies Post-Snowden", "date": "2015-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "GCHQ monitored visitors to WikiLeaks, showing surveillance reaches activists and their supporters",
+     "kind": "empirical", "use": "Evidence that activists are surveillance targets, so the issue is theirs too",
+     "verdict": "fits", "note": "Snowden documents describe GCHQ's ANTICRISIS GIRL system collecting IP addresses of WikiLeaks visitors in 2012",
+     "sources": [{"url": "https://theintercept.com/2014/02/18/snowden-docs-reveal-covert-surveillance-and-pressure-tactics-aimed-at-wikileaks-and-its-supporters/", "title": "The Intercept, Snowden docs reveal covert surveillance and pressure tactics aimed at WikiLeaks and its supporters", "date": "2014-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Surveillance as Social Sorting (Lyon, ed.)", "url": "", "date": "2003", "relation": "Already framed surveillance as classification that distributes life chances, i.e. a social justice issue; the paper turns this into an agenda for activists", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Panoptic Sort (Gandy)", "url": "", "date": "1993", "relation": "Linked data-driven sorting to discrimination and inequality", "found_by": "vocabulary"},
+    {"id": "P3", "title": "From open data to information justice (Johnson, Ethics and Information Technology)", "url": "", "date": "2014", "relation": "Coined a justice framing for data systems; the paper applies a similar framing to surveillance resistance", "found_by": "terms"},
+    {"id": "P4", "title": "Data justice for development: what would it mean? (Heeks and Renken)", "url": "", "date": "2016", "relation": "contemporaneous: parallel use of 'data justice' in development studies", "found_by": "terms"},
+    {"id": "P5", "title": "What is data justice? The case for connecting digital rights and freedoms globally (Taylor)", "url": "", "date": "2017", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data justice (surveillance as a social justice issue)", "description": "Treat data-driven surveillance not as a privacy and techno-legal matter for specialists but as part of social, economic and ecological justice, uniting technology and social justice activists against the political agendas behind data-driven governance", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0691", "apt": true, "note": "Example of the technical response the paper sees as dominant"},
+    {"id": "A2", "name": "Don't Spy On Us coalition and Investigatory Powers Tribunal litigation (UK, 2014-2015)", "kind": "case", "apt": true, "note": "Techno-legal resistance led by digital rights groups"},
+    {"id": "A3", "name": "UK undercover police infiltration of activist groups", "kind": "case", "apt": true, "note": "Why activists already saw surveillance as familiar"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Activist groups have limited resources and rationally leave surveillance to specialist organisations", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; the paper argues for integration but does not show how resource limits would be overcome"},
+    {"id": "O2", "text": "Data justice overlaps existing frameworks and groups using the same name", "resolved": false, "raised_by_paper": true, "how": "Noted; the distinct content of the concept is left for later work"},
+    {"id": "O3", "ref": "OB-1263", "resolved": false, "raised_by_paper": false, "how": "Offers data justice as a framing with no route to obligations or policy change"},
+    {"id": "O4", "text": "Eleven interviews with UK activists cannot show how activists generally respond to surveillance", "resolved": false, "raised_by_paper": false, "how": "Generalises from a small, single-country sample"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Social sorting and panoptic sort work had already tied surveillance to inequality, and information justice preceded it; the paper's contribution is to apply this to activist resistance and name it data justice.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt UK cases (IPT litigation, Don't Spy On Us, police infiltration), but drawn from one country and one period.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "Calls for a joined-up movement and a new framing without describing how it would be built, funded or tested.", "refs": ["K1", "O1"]},
+    "resilience": {"score": 2, "reason": "Names resource limits and conceptual overlap but resolves neither, and does not address the small sample or how a framing produces change.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Qualitative social-science prose built around interview quotes, question-mark title, measured argument."}
+}

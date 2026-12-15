@@ -1,0 +1,168 @@
+{
+ "source_id": "PL38",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-04-03",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Ofcom can fine platforms up to £18 million or 10% of qualifying worldwide revenue under the Online Safety Act",
+   "kind": "statistic",
+   "use": "Shows the Act's enforcement is process fines, not structural",
+   "verdict": "fits",
+   "note": "Matches the government explainer",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/online-safety-act-explainer/online-safety-act-explainer.",
+     "title": "Online Safety Act: explainer (GOV.UK)",
+     "date": "2025-04-24",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0990",
+   "use": "Platforms own and frame their risk assessments, so the Act outsources governance"
+  },
+  {
+   "id": "C3",
+   "text": "The Online Safety Act leaves platform algorithms as proprietary black boxes; the state only supervises paperwork and process",
+   "kind": "causal",
+   "use": "Core of the 'regulatory surrender' charge",
+   "verdict": "overstated",
+   "note": "Risk assessments must cover algorithmic exposure, categorised services must publish transparency reports on algorithms, and Ofcom has information powers with senior-manager liability",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/online-safety-act-explainer/online-safety-act-explainer.",
+     "title": "Online Safety Act: explainer (GOV.UK)",
+     "date": "2025-04-24",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Britain's digital public square is controlled by a handful of private American and Chinese companies",
+   "kind": "empirical",
+   "use": "Premise that ownership, not process, is the real issue",
+   "verdict": "fits",
+   "note": "Ofcom found Alphabet and Meta services account for more than half of UK adults' online time; TikTok and Snapchat lead among children",
+   "sources": [
+    {
+     "url": "https://www.advanced-television.com/2025/12/10/ofcom-half-of-uk-online-time-spent-on-alphabet-meta-services/",
+     "title": "Ofcom: Half of UK online time spent on Alphabet, Meta services",
+     "date": "2025-12-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Governing platforms through corporate risk management: the politics of systemic risk in the Digital Services Act (European Law Open)",
+   "url": "https://www.cambridge.org/core/journals/european-law-open/article/governing-platforms-through-corporate-risk-management-the-politics-of-systemic-risk-in-the-digital-services-act/287159FD68134232851133FEFF451D42",
+   "date": "2024",
+   "relation": "Makes the same critique in depth for the DSA: risk-management duties delegate framing to platforms and depoliticise harm",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Structuralist antitrust for dominant platforms (graph concept K-0418; Khan, Amazon's Antitrust Paradox)",
+   "url": "",
+   "date": "2017-01",
+   "relation": "Prior argument that platform harm stems from ownership and structure, not conduct rules",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0461",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0027",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Ofcom's information powers, transparency reporting and senior-manager liability reach beyond paperwork into how algorithms work",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "text": "Changing the ownership of foreign platforms is beyond a single state's practical and legal reach, so process regulation may be the feasible option",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1072",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a regulatory surrender",
+   "where": "Opening"
+  },
+  {
+   "id": "Q2",
+   "text": "left precisely where it was found",
+   "where": "Close"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The 'risk assessment as outsourced governance' critique is already made for the DSA and in the graph's depoliticisation concept; the post applies it to the OSA.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 1,
+   "reason": "No precedents or comparative cases are offered.",
+   "refs": [
+    "C4"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No alternative is proposed; the implied ownership remedy has no design.",
+   "refs": [
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No objections engaged, including Ofcom's actual powers and the feasibility of ownership change.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short polemical dispatch; strong framing phrases, repetition for effect, closing rhetorical question, four references weakly tied to the text."
+ }
+}

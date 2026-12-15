@@ -1,0 +1,56 @@
+{
+  "source_id": "SC04", "scorer": "A", "read_depth": "full", "first_public": "2024-03", "first_public_basis": "BSE Working Paper 1432, 6 March 2024",
+  "claims": [
+    {"id": "C1", "text": "Low-income countries collect about 10-20% of GDP in taxes versus about 40% in high-income countries", "kind": "statistic",
+     "use": "Frames the fiscal capacity gap the whole review is organised around",
+     "verdict": "fits", "note": "Quoted correctly from Besley and Persson (JEP 2014)",
+     "sources": [{"url": "https://econpapers.repec.org/RePEc:aea:jecper:v:28:y:2014:i:4:p:99-120", "title": "Besley & Persson, Why Do Developing Countries Tax So Little? (JEP)", "date": "2014-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In the DRC, randomly cutting property tax rates by about a third raised collections, because low-capacity states set rates above the revenue-maximising level", "kind": "causal",
+     "use": "Key evidence that weak enforcement caps feasible tax rates (carrots vs sticks section)",
+     "verdict": "fits", "note": "NBER WP 31685: status quo rate above revenue-maximising; one-third cut raises revenue via compliance; the review's 'up to 77%' figure not confirmed on the abstract page",
+     "sources": [{"url": "https://www.nber.org/papers/w31685", "title": "Bergeron, Tourek & Weigel, The State Capacity Ceiling on Tax Rates (NBER WP 31685)", "date": "2023-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Outsourcing property tax collection to local chiefs in Kananga raised compliance and revenue (about 44%) at the cost of more bribes", "kind": "empirical",
+     "use": "Main evidence for the review's discussion of outsourcing tax collection to local elites",
+     "verdict": "fits", "note": "AER 2022: +3.2 pp compliance, 44% more revenue, more bribes, 53% more cost-effective",
+     "sources": [{"url": "https://www.aeaweb.org/research/state-capacity-tax-compliance-congo", "title": "AEA Research Highlight: How local chiefs boost tax compliance in Congo", "date": "2022-04", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Digital nomads can break the incentive-compatible relationship between the state and its citizens, eroding fiscal capacity", "kind": "causal",
+     "use": "The review's one original proposal and research agenda",
+     "verdict": "unverifiable", "note": "No data on nomad numbers or revenue effects are given; tax-treaty literature discusses the issue but no evidence of fiscal erosion either way",
+     "sources": [{"url": "https://www.ibfd.org/sites/default/files/2022-06/International%20-%20%E2%80%9CWork%20on%20the%20Move%E2%80%9D%20Rethinking%20Taxation%20of%20Labour%20Income%20under%20Tax%20Treaties%20-%20IBFD.pdf", "title": "Beretta, 'Work on the Move': Rethinking Taxation of Labour Income under Tax Treaties (IBFD)", "date": "2022-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Besley & Persson, Pillars of Prosperity: The Political Economics of Development Clusters", "url": "", "date": "2011", "relation": "Fiscal/legal capacity complementarity framework the review is built on", "found_by": "snowball"},
+    {"id": "P2", "title": "Savoia & Sen, Measurement, evolution, determinants and consequences of state capacity: a review (J. Economic Surveys)", "url": "", "date": "2015", "relation": "Earlier survey covering the same definitions, measures and development link", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Dincecco, State Capacity and Economic Development: Present and Past", "url": "", "date": "2017", "relation": "Earlier synthesis of historical state capacity and development, incl. war-making", "found_by": "snowball"},
+    {"id": "P4", "title": "Berwick & Christia, State capacity redux (Annual Review of Political Science)", "url": "", "date": "2018", "relation": "Political-science review integrating extractive, coordination and compliance capacity", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Beretta, 'Work on the Move': Rethinking Taxation of Labour Income under Tax Treaties", "url": "https://www.ibfd.org/sites/default/files/2022-06/International%20-%20%E2%80%9CWork%20on%20the%20Move%E2%80%9D%20Rethinking%20Taxation%20of%20Labour%20Income%20under%20Tax%20Treaties%20-%20IBFD.pdf", "date": "2022-06", "relation": "Already analyses how mobile remote work and digital nomadism strain the taxing link between worker and state", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "describes"},
+    {"id": "K2", "name": "Fiscal capacity trap", "description": "Weak states may be unable to finance the investment in tax administration that would raise revenue, so low capacity persists", "relation": "describes"},
+    {"id": "K3", "name": "Digital nomads as a challenge to the fiscal contract", "description": "Location-independent workers who consume public goods where they live but are taxed elsewhere, weakening the exchange of taxes for services that underpins state capacity", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Kananga (DRC) property tax field experiments", "kind": "case", "apt": true, "note": "Randomised evidence on rates and collector identity"},
+    {"id": "A2", "name": "Rwanda mandatory e-invoicing", "kind": "case", "apt": true, "note": "Technology raising VAT and corporate tax payments"},
+    {"id": "A3", "name": "Tilly's European war-making and state-making", "kind": "analogy", "apt": true, "note": "Historical origin of fiscal capacity"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Aggregate state capacity measures conflate distinct agencies and hide large within-state variation in bureaucratic performance", "resolved": false, "raised_by_paper": false, "how": "Review uses country-level indices without addressing agency-level critiques"},
+    {"id": "O2", "text": "Digital nomads are too few and too high-income to threaten the fiscal base of most states, especially low-capacity ones", "resolved": false, "raised_by_paper": false, "how": "No scale evidence offered for the nomad section"},
+    {"id": "O3", "text": "Whether weak states can escape a fiscal capacity trap is unresolved", "resolved": false, "raised_by_paper": true, "how": "Posed as an open question"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "potentially break the incentive-compatible relationship between the state and the citizens", "where": "Section 7"},
+    {"id": "Q2", "text": "Modern technologies may help.", "where": "Section 3"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A literature review restating the Besley-Persson framework and earlier state-capacity surveys; the digital-nomad section is a speculative reframing of an issue tax-treaty scholars already raised.", "refs": ["P1", "P2", "P3", "P4", "P5", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in apt field experiments and historical cases for the reviewed findings, but the original nomad idea has no precedent or case.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 1, "reason": "No proposal beyond a research agenda; the nomad section asks what institution could fit them without sketching one.", "refs": ["Q1", "K3"]},
+    "resilience": {"score": 1, "reason": "Raises the fiscal-capacity-trap question without answering it and does not face scale or measurement objections to its own framing.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Standard economics survey prose with sectioned literature summaries and a speculative closing section; ampersand in title, no AI-typical habits."}
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "EI13", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-11-02", "first_public_basis": "Yale Law Journal Forum online publication date",
+  "claims": [
+    {"id": "C1", "text": "A federal judge found the illegality of the Eastman plan for Vice President Pence to block the 2020 count was obvious", "kind": "precedent", "use": "Anchors the narrow definition of subversion as acts resting on clearly erroneous legal claims",
+     "verdict": "fits", "note": "Judge Carter, Eastman v. Thompson (C.D. Cal., 28 March 2022), called the plan's illegality 'obvious'",
+     "sources": [{"url": "https://www.abajournal.com/news/article/judge-says-trump-and-law-prof-likely-dishonestly-conspired-to-block-election-vote-count", "title": "ABA Journal: Judge says Trump and law prof likely 'dishonestly conspired' to block election vote count", "date": "2022-03-28", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The Electoral Count Act of 1887 contains ambiguous objection and presiding-officer language that subverters can exploit", "kind": "causal", "use": "Main example for constraint-based prophylactic reform",
+     "verdict": "superseded", "note": "True at first_public; the Electoral Count Reform Act of December 2022 made the VP role ministerial and raised the objection threshold to one fifth of each chamber",
+     "sources": [{"url": "https://www.npr.org/2022/12/22/1139951463/electoral-count-act-reform-passes", "title": "NPR: Congress passes election reform designed to ward off another Jan. 6", "date": "2022-12-22", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "After 2020, state legislatures moved to shift election authority to partisan actors and to criminalise election administration", "kind": "empirical", "use": "Shows subversion risk is institutional and ongoing, not confined to 2020",
+     "verdict": "fits", "note": "States United/Protect Democracy tracked at least 262 such bills in 41 states in 2021, 32 enacted in 17 states",
+     "sources": [{"url": "https://statesunited.org/resources/democracy-crisis-in-the-making-how-state-legislatures-are-politicizing-criminalizing-and-interfering-with-elections/", "title": "States United: Democracy Crisis in the Making", "date": "2021-06-10", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Courts handled the post-2020 election suits well, mostly by dismissing them", "kind": "empirical", "use": "Basis for defending courts as the centre of the corrective approach",
+     "verdict": "fits", "note": "Trump lost all but one of about 62 suits, mostly on procedural and jurisdictional grounds, which the author acknowledges",
+     "sources": [{"url": "https://www.brookings.edu/blog/fixgov/2021/11/30/trumps-judicial-campaign-to-upend-the-2020-election-a-failure-but-not-a-wipe-out/amp/", "title": "Brookings: Trump's judicial campaign to upend the 2020 election: A failure, but not a wipe-out", "date": "2021-11-30", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Writs of mandamus can compel officials who refuse to certify election results", "kind": "precedent", "use": "Concrete corrective tool the essay highlights ('mandamus works')",
+     "verdict": "fits", "note": "In June 2022 the New Mexico Supreme Court issued mandamus ordering Otero County to certify its primary, two days after refusal",
+     "sources": [{"url": "https://www.axios.com/2022/06/15/new-mexico-secretary-state-commission-primary-vote", "title": "Axios: New Mexico Supreme Court orders GOP-led commission to certify primary vote", "date": "2022-06-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Hasen, Identifying and Minimizing the Risk of Election Subversion and Stolen Elections in the Contemporary United States (Harvard Law Review Forum)", "url": "https://harvardlawreview.org/forum/vol-135/identifying-and-minimizing-the-risk-of-election-subversion-and-stolen-elections-in-the-contemporary-united-states/", "date": "2022-02", "relation": "Already defined subversion risk and proposed ECA reform, paper ballots and protections for officials; this essay sorts such reforms into constraint, incentive and corrective approaches and adds a narrow definition", "source_ref": "", "found_by": "snowball"},
+    {"id": "P2", "title": "Scheppele, Autocratic Legalism (University of Chicago Law Review)", "url": "https://chicagounbound.uchicago.edu/uclrev/vol85/iss2/2/", "date": "2018", "relation": "Already described using law to undermine democratic rule of law; the essay distinguishes it from subversion proper", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Tushnet, Constitutional Hardball (John Marshall Law Review)", "url": "https://scholarship.law.georgetown.edu/facpub/566/", "date": "2004", "relation": "Earlier frame for actors exploiting legal ambiguity beyond norms; the essay draws a line at clearly erroneous claims", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Bulman-Pozen & Seifter, Countering the New Election Subversion", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4054008", "date": "2022", "relation": "contemporaneous: broader definition of new election subversion and a state-court democracy principle as corrective", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0442", "relation": "extends"},
+    {"id": "K2", "name": "Constraint, incentive and corrective approaches to election subversion", "description": "Taxonomy of responses: prophylactic legal rules, changing actors' costs and rewards, and using courts and existing institutions to undo subversion after the fact", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0739", "apt": true, "note": "Core case motivating the narrow definition"},
+    {"id": "A2", "ref": "PR-0740", "apt": true, "note": "Shows how statutory ambiguity can be exploited in a disputed count"},
+    {"id": "A3", "name": "Mandamus to compel certification of election results", "kind": "institution", "apt": true, "note": "Long-standing remedy courts have used to force ministerial duties"},
+    {"id": "A4", "name": "Bush v. Gore (2000)", "kind": "case", "apt": true, "note": "Earlier high-stakes judicial role in a contested count"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Constraint-based reforms assume the actors bent on subversion will obey the new rules", "resolved": false, "raised_by_paper": true, "how": "Named as the approach's limit"},
+    {"id": "O2", "ref": "OB-0083", "resolved": false, "raised_by_paper": true, "how": "Concedes courts may be captured or not uniformly committed to democracy"},
+    {"id": "O3", "text": "Incentive-based reforms rest on contested empirical assumptions and may backfire", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as unavoidable uncertainty"},
+    {"id": "O4", "text": "Corrective tools such as litigation can themselves be used by bad-faith actors", "resolved": true, "raised_by_paper": true, "how": "Points to laches, estoppel, sanctions and burdens of proof, and to courts' record of dismissing post-2020 suits"},
+    {"id": "O5", "text": "An independent state legislature ruling could strip state courts of the corrective role the essay relies on", "resolved": false, "raised_by_paper": false, "how": "Moore v. Harper noted as pending, not addressed as a threat to the corrective approach"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "harness the rule of law to ensure the rule of law", "where": "Introduction"},
+    {"id": "Q2", "text": "having pivoted, it is now time to sprint", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Hasen and Bulman-Pozen and Seifter had already defined subversion and proposed most reforms; the narrow definition and the three-way taxonomy are a new framing for the field", "refs": ["P1", "P2", "P3", "P4", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Apt precedents across 1876, 2000 and 2020 and a working remedy (mandamus) back each approach", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 2, "reason": "Mostly a research agenda: it maps others' reforms and urges broader scholarship; only the corrective role of courts is sketched with tools", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 2, "reason": "Names the main limits of each approach honestly but resolves only the bad-faith litigation point; court capture and ISL risks stay open", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short law-journal essay, clear signposting, heavy footnotes; one extended running metaphor (pivot, sprint), otherwise restrained"}
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "EI37", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-01-28", "first_public_basis": "Substack post date (page metadata shows later edit 2026-02-16)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1068", "use": "secretaries of state are the chief election officers in most states, so their conflicts matter"},
+    {"id": "C2", "text": "Few if any states legally restrict elected chief election officials from endorsing, fundraising or otherwise acting as partisans while running elections", "kind": "empirical",
+     "use": "the gap the proposed conflict-of-interest standards would fill", "verdict": "fits",
+     "note": "Ropes & Gray analysis for ERN (2020) found no state electing its secretary of state with a conflict law covering its own elections or candidate advocacy; Nevada and Rhode Island partial.",
+     "sources": [{"url": "https://www.electionreformers.org/articles/conflicts-of-interest-not-banned-in-most-states", "title": "Conflicts Of Interest Not Banned In Most States", "date": "2020-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Federal cuts to CISA election-security support have reduced resources available to chief election officials", "kind": "empirical",
+     "use": "part of the mounting-pressure diagnosis", "verdict": "fits",
+     "note": "CISA ended EI-ISAC funding and paused election security work in March 2025.",
+     "sources": [{"url": "https://www.votebeat.org/2025/03/11/cisa-ends-support-election-security-nass-nased/?mc_cid=71b487ebe2", "title": "CISA ends support for election security work", "date": "2025-03-11", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The Department of Justice is pressing contentious demands on states for voter registration data", "kind": "empirical",
+     "use": "part of the mounting-pressure diagnosis", "verdict": "fits",
+     "note": "DOJ sued Oregon and Maine (Sept 2025) and later other states for full voter lists including partial SSNs.",
+     "sources": [{"url": "https://www.npr.org/nx-s1-5544354", "title": "The Justice Department sues Maine and Oregon, ratcheting up demands for voter data", "date": "2025-09", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Ropes & Gray for Election Reformers Network: secretary of state conflict-of-interest analysis (Guardrails for the Guardians)", "url": "https://www.electionreformers.org/articles/conflicts-of-interest-not-banned-in-most-states", "date": "2020-01", "relation": "same diagnosis and the same ethics-guardrail and recusal proposals; the post is a short restatement by ERN-linked authors", "found_by": "snowball"},
+    {"id": "P2", "title": "Carter Center / ABA: New models for keeping partisans out of election administration", "url": "https://www.americanbar.org/groups/public_interest/election_law/american-democracy/our-work/new-models-keeping-partisans-out-election-administration/", "date": "2022-01", "relation": "nonpartisan election and appointed-board models for chief election officials", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hasen, Beyond the Margin of Litigation: Reforming U.S. Election Administration to Avoid Electoral Meltdown", "url": "", "date": "2005", "relation": "early argument for nonpartisan election administrators", "found_by": "vocabulary"},
+    {"id": "P4", "title": "ERN: Options for Secretary of State Reform", "url": "https://electionreformers.org/articles/options-for-secretary-of-state-reform", "date": "2026-09", "relation": "echoes", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0486", "relation": "extends"},
+    {"id": "K2", "name": "Conflict-of-interest and recusal planning for chief election officials who are candidates", "description": "Elected chief election officials running for office follow published guidance on which decisions create conflicts, with proactive, transparent recusal or delegation plans, backed by statutory limits on endorsements, fundraising and party roles", "relation": "describes"}
+  ],
+  "precedents": [],
+  "objections": [
+    {"id": "O1", "text": "Reforms to insulate chief election officials are too radical", "resolved": false, "raised_by_paper": true, "how": "asserted that none is radical, without argument or examples"},
+    {"id": "O2", "ref": "OB-0083", "resolved": false, "raised_by_paper": false, "how": "appointment or boards shift partisanship to the appointing authority; not addressed"},
+    {"id": "O3", "text": "Bans on endorsements and fundraising by elected officials may face free-speech challenges and voters may prefer to elect accountable officials", "resolved": false, "raised_by_paper": false, "how": "not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "These are not personal failings, they are structural problems.", "where": "opening"},
+    {"id": "Q2", "text": "none of these ideas is radical", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the ERN/Ropes & Gray guardrail and recusal agenda (P1) and well-known nonpartisan or appointed models (P2, P3), applied to the 2026 midterms.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 2, "reason": "Names no working state precedent for nonpartisan or appointed chief election officers or for recusal rules in practice; relies on links to the authors' organisation.", "refs": ["C1", "K1"]},
+    "mechanism": {"score": 2, "reason": "Lists three reform tiers without design detail (who writes guidance, enforcement, appointment method).", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 2, "reason": "No objection is answered; capture via appointment and free-speech or voter-preference objections are not raised.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short advocacy op-ed; plain, even paragraphs, a few punchy declaratives, no data."}
+}

@@ -1,0 +1,50 @@
+{
+  "source_id": "DA55", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-03", "first_public_basis": "Report publication (Ada Lovelace Institute and AI Council, March 2021)",
+  "claims": [
+    {"id": "C1", "text": "There is a public 'data trust deficit': in a 2020 survey of 2,095 people, 63% were unaware the NHS gives third parties data access, 82% expect it to publish partnership details and 75% want public involvement", "kind": "statistic",
+     "use": "motivates trustworthy stewardship mechanisms beyond consent",
+     "verdict": "fits", "note": "Understanding Patient Data / Ada survey (January 2020, n=2,095) gives 63%, 82% and 74% (report rounds to 75%).",
+     "sources": [{"url": "https://www.understandingpatientdata.org.uk/node/243", "title": "Understanding Patient Data, Foundations of fairness: public attitudes to NHS data partnerships", "date": "2020-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0781", "use": "legal basis for data trusts working without transferring the data itself"},
+    {"id": "C3", "ref": "CL-1676", "use": "data cooperatives exist in practice (Salus Coop and others), though sustainability is unproven"},
+    {"id": "C4", "ref": "CL-1310", "use": "data trusts remain untested, hence the call for pilots"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Delacroix and Lawrence, Bottom-up data Trusts: disturbing the 'one size fits all' approach to data governance (International Data Privacy Law)", "url": "", "date": "2019", "relation": "Proposed legal data trusts with fiduciary trustees pooling data rights; the report's trust chapter builds on it (Delacroix sits on the group)", "found_by": "graph"},
+    {"id": "P2", "title": "Jack Balkin, Information Fiduciaries and the First Amendment", "url": "", "date": "2016", "relation": "Fiduciary duties for data holders; the report extends fiduciary thinking to intermediaries chosen by data subjects", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Open Data Institute, Data trusts: lessons from three pilots", "url": "", "date": "2019-04", "relation": "Earlier legal and practical analysis of data trust models and pilots; the report widens to cooperatives and corporate forms", "found_by": "institution"},
+    {"id": "P4", "title": "Hall and Pesenti, Growing the artificial intelligence industry in the UK", "url": "", "date": "2017-10", "relation": "Introduced 'data trusts' as sharing frameworks; the report is its follow-up working group", "found_by": "snowball"},
+    {"id": "P5", "title": "Mozilla Insights, Data stewardship / alternative data governance exploration", "url": "", "date": "2020", "relation": "Typology of alternative data governance models including cooperatives and trusts; close in scope, less legal depth", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0376", "relation": "extends"},
+    {"id": "K2", "ref": "K-0561", "relation": "extends"},
+    {"id": "K3", "name": "Purpose-matched legal mechanisms for data stewardship", "description": "Choose among data trusts, data cooperatives and corporate or contractual structures with an independent steward according to the stewardship purpose and the parties' power, rather than one model for all", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "UK Biobank controlled researcher access", "kind": "institution", "apt": true, "note": "working corporate/contractual stewardship with cost-recovery access"},
+    {"id": "A2", "ref": "PR-1055", "kind": "institution", "apt": true, "note": "driver-owned data cooperative selling insights to cities"},
+    {"id": "A3", "ref": "PR-0599", "kind": "case", "apt": true, "note": "cautionary case: calling something a trust is not enough"},
+    {"id": "A4", "name": "Scottish Safe Havens", "kind": "institution", "apt": true, "note": "secure-environment access without data release"},
+    {"id": "A5", "name": "German Sparkassen fiduciary cooperative banks", "kind": "analogy", "apt": true, "note": "member-oriented fiduciary institutions as a model"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0819", "resolved": false, "raised_by_paper": true, "how": "argues trusts can work without transfer and the DGA's effect is overestimated, but recommends clarifying limits of data rights rather than settling it"},
+    {"id": "O2", "ref": "OB-1513", "resolved": false, "raised_by_paper": true, "how": "trustee skills, pay, liability and oversight left open"},
+    {"id": "O3", "ref": "OB-0374", "resolved": false, "raised_by_paper": true, "how": "notes democratic control may not scale; suggests unions as trusted anchors without evidence"},
+    {"id": "O4", "ref": "OB-0552", "resolved": false, "raised_by_paper": true, "how": "funding and monetary incentives flagged as open questions"},
+    {"id": "O5", "text": "Labelling a structure a 'trust' can be trust-washing without real fiduciary duties", "resolved": true, "raised_by_paper": true, "how": "requires legal fiduciary duties and court oversight, citing Sidewalk Labs as a warning"},
+    {"id": "O6", "text": "Contractual sharing is hard to audit and lacks a collective voice or accountability", "resolved": true, "raised_by_paper": true, "how": "adds an independent data steward and corporate forms with stakeholder boards"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Data is never released, and personal data cannot be sold.", "where": "Chapter 3, Scottish Safe Havens"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A structured legal comparison that extends bottom-up data trusts and stewardship typologies (P1, P3, P5) to cooperatives and corporate forms under UK law; synthesis rather than a new institution.", "refs": ["P1", "P3", "P5", "K3"]},
+    "anchoring": {"score": 4, "reason": "Many apt working precedents across health, mobility and finance (A1, A2, A4, A5) plus a cautionary case (A3); the data trust itself still lacks a working example (C4).", "refs": ["A1", "A2", "A3", "A4", "A5", "C4"]},
+    "mechanism": {"score": 4, "reason": "Spells out legal forms, fiduciary duties, governance, documentation and a mock case study, with a clear call to pilot; gaps remain on trustee economics.", "refs": ["K3", "O2"]},
+    "resilience": {"score": 3, "reason": "Raises most objections candidly and resolves the trust-washing and audit ones (O5, O6), but legal transferability, trustee liability, scale and funding stay open (O1-O4).", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Formal legal-policy report; long, careful paragraphs, many boxed examples and footnotes, UK spelling."}
+}

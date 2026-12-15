@@ -1,0 +1,50 @@
+{
+  "source_id": "EI18", "scorer": "A", "read_depth": "full",
+  "first_public": "2021", "first_public_basis": "International IDEA primer, copyright 2021 (references accessed mid-2021); no finer date found",
+  "claims": [
+    {"id": "C1", "text": "About 63.7% of countries use the Independent EMB model, about 20% Governmental and about 13.5% Mixed", "kind": "statistic",
+     "use": "Establishes the independent model as the global norm the primer builds on",
+     "verdict": "fits", "note": "IDEA Electoral Management Design Database: 137 of 215 Independent (63.7%), 46 Governmental, 28 Mixed",
+     "sources": [{"url": "https://www.idea.int/data-tools/question-view/130365", "title": "International IDEA Electoral Management Design Database: EMB model", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0832", "use": "Core thesis: structural (de jure) independence does not guarantee functional (de facto) independence"},
+    {"id": "C3", "text": "Between 2006 and 2021 there were 17 changes of EMB model, all but one towards the Independent model", "kind": "statistic",
+     "use": "Shows a global trend toward independence that the primer treats as the direction of good practice",
+     "verdict": "unverifiable", "note": "IDEA's change log not found; Langford, Schiel and Wilson (different coding) show independent EMBs rising among democracies 2006-2019 but falling among non-democracies after 2014",
+     "sources": [{"url": "https://www.cambridge.org/core/product/9CBAB4AA03F174A5D2EE8E21AA8458DA/core-reader", "title": "Langford, Schiel and Wilson, The Rise of Electoral Management Bodies: Diffusion and Effects", "date": "2021-12", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Catt, Ellis, Maley, Wall and Wolf, Electoral Management Design (International IDEA Handbook, revised edition)", "url": "https://www.idea.int/sites/default/files/publications/electoral-management-design-2014.pdf", "date": "2014", "relation": "Same publisher's handbook already sets out the three models, independence safeguards (appointment, tenure, funding) and the independence-accountability tension; the primer condenses it", "found_by": "institution"},
+    {"id": "P2", "title": "van Aaken, Independent electoral management bodies and international election observer missions: any impact on the observed level of democracy?", "url": "", "date": "2009", "relation": "Earlier de jure versus de facto independence distinction for EMBs, cited by the primer", "found_by": "snowball"},
+    {"id": "P3", "title": "Langford, Schiel and Wilson, The Rise of Electoral Management Bodies: Diffusion and Effects (Asian Journal of Comparative Law)", "url": "https://www.cambridge.org/core/product/9CBAB4AA03F174A5D2EE8E21AA8458DA/core-reader", "date": "2021-12", "relation": "contemporaneous: finds formal independence or constitutionalisation alone has no effect, actual autonomy and capacity matter", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Structural versus functional EMB independence", "description": "Distinguishing an electoral body's legal separation from government (de jure) from its actual freedom from political direction in operation (de facto), and the safeguards that link the two", "relation": "describes"},
+    {"id": "K2", "ref": "K-0401", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Election Commission of India (constitutional independent EMB)", "kind": "institution", "apt": true, "note": "Constitutionally entrenched EMB with secure tenure"},
+    {"id": "A2", "name": "Elections Canada and New Zealand Electoral Commission", "kind": "institution", "apt": true, "note": "Independent EMBs with legislature-linked appointment and accountability"},
+    {"id": "A3", "name": "Hungary and Fiji EMB restructuring", "kind": "case", "apt": true, "note": "Formally independent bodies reshaped by governing parties"},
+    {"id": "A4", "name": "Kenya IEBC", "kind": "case", "apt": true, "note": "Independent EMB whose functioning was contested despite constitutional status"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Independent EMBs escape accountability, yet outside oversight can become a channel for political pressure", "resolved": true, "raised_by_paper": true, "how": "Legislative committees with balanced party membership and public reporting give accountability without executive control"},
+    {"id": "O2", "ref": "OB-0083", "resolved": true, "raised_by_paper": true, "how": "Multiparty or two-thirds appointment procedures and fixed, non-renewable terms"},
+    {"id": "O3", "text": "Party-nominated commissions politicise the EMB and even-numbered commissions deadlock", "resolved": false, "raised_by_paper": true, "how": "Named as a trade-off; no rule chosen"},
+    {"id": "O4", "text": "Judicial EMB commissions raise incentives to corrupt the judiciary where courts are not impartial", "resolved": false, "raised_by_paper": true, "how": "Named only"},
+    {"id": "O5", "ref": "OB-0884", "resolved": false, "raised_by_paper": true, "how": "Political will called the primary obstacle, with no answer to incumbents designing or dismantling safeguards"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Political will is a crucial determinant for an EMB's ability to function independently.", "where": "p. 37"},
+    {"id": "Q2", "text": "Securing political will in any context is often the primary obstacle", "where": "p. 37"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A condensed restatement of IDEA's own Electoral Management Design handbook plus the de jure/de facto distinction from van Aaken; useful synthesis, no new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working and failed precedents across regions (India, Canada, New Zealand, Kenya, Hungary, Fiji) and international standards.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Concrete safeguards (entrenchment, tenure, appointment rules, legislature-voted budgets, separate staffing) but no way to assess or test functional independence.", "refs": ["O1", "O2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Resolves accountability and appointment objections with design answers; leaves commission composition and incumbent-driven endogeneity open, conceding political will is the main obstacle.", "refs": ["O1", "O2", "O3", "O4", "O5", "Q2"]}
+  },
+  "style": {"description": "Plain, structured policy primer; boxes of country examples, hedged and balanced, no rhetoric."}
+}

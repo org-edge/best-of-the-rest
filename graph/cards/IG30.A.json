@@ -1,0 +1,51 @@
+{
+ "source_id": "IG30", "scorer": "A", "read_depth": "full", "first_public": "2021-08", "first_public_basis": "RIPE Labs announcement of the report, 25 Aug 2021; report itself undated",
+ "claims": [
+  {"id": "C1", "ref": "CL-1152", "use": "The existing human rights considerations work the report builds on"},
+  {"id": "C2", "ref": "CL-1154", "use": "Core diagnosis: engineers treat rights as outside a narrow technical remit"},
+  {"id": "C3", "text": "Calls to assess the policy and social impact of Internet standards inside standards bodies date back to 2002-2003 and have not been taken up", "kind": "empirical",
+   "use": "Shows voluntary self-reform has failed, motivating HRIAs and outside pressure", "verdict": "fits",
+   "note": "Davidson, Morris and Courtney (CDT, TPRC 2002) list policy impact assessments in standards bodies as an approach to explore",
+   "sources": [{"url": "https://cdt.org/wp-content/uploads/publications/piais.pdf", "title": "Strangers in a Strange Land: Public Interest Advocacy and Internet Standards", "date": "2002-09-29", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "As of 2020 China led the world with nearly 33% of 5G-related patents", "kind": "statistic",
+   "use": "Evidence that state-backed actors gain standards power, raising the stakes of governance", "verdict": "fits",
+   "note": "IPlytics data (Nov 2019) give Chinese firms at least about 31% of declared 5G families",
+   "sources": [{"url": "https://www.iam-media.com/article/who-leading-the-5g-patent-race-0", "title": "Who is leading the 5G patent race?", "date": "2019-11", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Davidson, Morris and Courtney, Strangers in a Strange Land: Public Interest Advocacy and Internet Standards", "url": "https://cdt.org/wp-content/uploads/publications/piais.pdf", "date": "2002-09-29", "relation": "Proposed policy impact assessments in standards bodies", "found_by": "vocabulary"},
+  {"id": "P2", "title": "RFC 8280, Research into Human Rights Protocol Considerations", "url": "https://www.rfc-editor.org/rfc/rfc8280.html", "date": "2016-03-17", "relation": "Author's earlier protocol-level human rights considerations; the report widens this to governance bodies and funders", "source_ref": "IG24", "found_by": "graph"},
+  {"id": "P3", "title": "ARTICLE 19 and DIHR, Human Rights Due Diligence and Internet Infrastructure: Pilot Project Outcome Report", "url": "https://www.article19.org/wp-content/uploads/2021/06/A19-and-DIHR-pilot-project-outcome-report_FINAL.pdf", "date": "2021-06-08", "relation": "UNGP-style human rights impact assessment already piloted with registries; the report applies it to standards and governance bodies", "found_by": "institution"},
+  {"id": "P4", "title": "ICANN organization's first human rights impact assessment", "url": "https://www.icann.org/en/announcements/details/icann-organization-publishes-first-human-rights-impact-assessment-15-5-2019-en", "date": "2019-05-15", "relation": "An HRIA of an Internet governance body's own operations already done", "found_by": "institution"},
+  {"id": "P5", "title": "RFC 9620, Guidelines for Human Rights Protocol and Architecture Considerations", "url": "https://www.rfc-editor.org/rfc/rfc9620.html", "date": "2024-09", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0545", "relation": "extends"},
+  {"id": "K2", "ref": "K-0514", "relation": "critiques"},
+  {"id": "K3", "name": "UNGP-based human rights impact assessment across Internet governance", "description": "Lifecycle human rights impact assessments, modelled on the UN Guiding Principles and involving engineers, applied by standards and governance bodies, with participation reforms and long-cycle funding", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0897", "apt": true, "note": "Model for the proposed HRIAs, chosen to avoid ethics-washing"},
+  {"id": "A2", "ref": "PR-0741", "apt": true, "note": "Shows state standards proposals can be resisted for legitimate reasons"},
+  {"id": "A3", "ref": "PR-0691", "apt": true, "note": "Shows the IETF can act on rights-related threats"},
+  {"id": "A4", "name": "Google QUIC de facto standardisation", "kind": "case", "apt": true, "note": "Corporate deployment preceding standardisation"},
+  {"id": "A5", "name": "GDPR's effect on ICANN WHOIS", "kind": "case", "apt": true, "note": "External law reshaping governance-body policy"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Human rights are too political and outside a technical standards body's remit", "resolved": true, "raised_by_paper": true, "how": "Argues protocols already embed values and the remit claim dodges impacts"},
+  {"id": "O2", "text": "Adding governance goals and new participants could weaken interconnection, the shared goal that makes consensus work", "resolved": false, "raised_by_paper": true, "how": "Conceded; argues for building diversity and accountability together"},
+  {"id": "O3", "ref": "OB-0258", "resolved": false, "raised_by_paper": true, "how": "The report diagnoses weak enforcement yet proposes voluntary HRIAs"},
+  {"id": "O4", "text": "Government intervention in standards could harm the Internet", "resolved": true, "raised_by_paper": true, "how": "Distinguishes engagement and procurement levers from hasty rules or ITU-style state voting"},
+  {"id": "O5", "text": "Assessments in consensus bodies may become box-ticking, as thin Security Considerations sections have", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Policy impact assessment in standards bodies (2002), protocol rights considerations (RFC 8280) and UNGP HRIAs for infrastructure (2019-21) all predate it; the report applies them across governance bodies, governments and donors.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+  "anchoring": {"score": 4, "reason": "Many apt cases: UNGPs, New IP, the Snowden response, QUIC, WHOIS and GDPR.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+  "mechanism": {"score": 2, "reason": "HRIAs, participation pilots and 5-10 year funding are named, but who runs assessments, at which stage, and what happens when they find harm is not set out.", "refs": ["K3", "O3"]},
+  "resilience": {"score": 3, "reason": "Engages most objections and answers two, but leaves enforcement and box-ticking open for a voluntary tool.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Polished foundation report; structured sections, tables, illustrations, measured advocacy voice."}
+}

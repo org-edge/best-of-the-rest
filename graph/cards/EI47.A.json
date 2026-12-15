@@ -1,0 +1,61 @@
+{
+  "source_id": "EI47", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-03-08", "first_public_basis": "Medium post date (The Peachy Progressive)",
+  "claims": [
+    {"id": "C1", "text": "13 states still use paperless DRE machines and 43 states use machines no longer manufactured (Verified Voting, 2019)", "kind": "statistic",
+     "use": "Shows that outdated, unauditable equipment is widespread",
+     "verdict": "fits", "note": "Brennan Center (March 2019): 12 states use paperless machines in some areas, down from 13 in 2018; 45 states use equipment no longer manufactured; the gist holds",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/analysis-opinion/new-analysis-shows-voting-machines-remain-vulnerable-ahead-2020-election", "title": "New analysis shows voting machines remain vulnerable ahead of 2020 election", "date": "2019-03-05", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Voting-machine vendor ES&S paid for election officials' trips, including to Las Vegas", "kind": "empirical",
+     "use": "Evidence that vendor ethics, not merit, shape machine purchases",
+     "verdict": "fits", "note": "NPR (May 2019), following McClatchy, reports ES&S paid advisory-board officials' travel including a Las Vegas trip",
+     "sources": [{"url": "https://www.kunc.org/npr-news/2019-05-02/trips-to-vegas-and-chocolate-covered-pretzels-election-vendors-come-under-scrutiny", "title": "Trips to Vegas and chocolate-covered pretzels: election vendors come under scrutiny (NPR)", "date": "2019-05-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Georgia bought those ES&S machines for the 2018 election", "kind": "empirical",
+     "use": "Links vendor ethics to Georgia's failures",
+     "verdict": "contradicted", "note": "Georgia used Diebold AccuVote machines in 2018; in 2019 ES&S was still only a bidder to replace them, and Georgia then chose Dominion",
+     "sources": [{"url": "https://www.kunc.org/npr-news/2019-05-02/trips-to-vegas-and-chocolate-covered-pretzels-election-vendors-come-under-scrutiny", "title": "Trips to Vegas and chocolate-covered pretzels (NPR)", "date": "2019-05-02", "stance": "contradicts", "read": true},
+                 {"url": "https://securityboulevard.com/2019/03/the-election-fix-upgrading-georgias-electronic-voting-machines/", "title": "The Election Fix: Upgrading Georgia's Electronic Voting Machines", "date": "2019-03", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "Georgia's voting machines ran software never updated with security patches (a 2005 patch never applied)", "kind": "empirical",
+     "use": "Shows the security danger of the electronic machines",
+     "verdict": "fits", "note": "Contemporary reporting confirms Georgia's AccuVote machines ran a custom Windows build not kept up to date with patches; the specific 2005 patch detail was not confirmed",
+     "sources": [{"url": "https://securityboulevard.com/2019/03/the-election-fix-upgrading-georgias-electronic-voting-machines/", "title": "The Election Fix: Upgrading Georgia's Electronic Voting Machines", "date": "2019-03", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "A March 2004 test found Sequoia machines 'unacceptable' for disabled voters", "kind": "empirical",
+     "use": "Rebuts the claim that touchscreens serve disabled voters well",
+     "verdict": "unverifiable", "note": "A June 2005 review of the Sequoia AVC Edge audio interface found it 'significantly inferior' for blind voters, but no March 2004 test or 'unacceptable' verdict was found",
+     "sources": [{"url": "https://www.votersunite.org/info/KellyPierceReviewofSequoia-2005.htm", "title": "Evaluation of Audio Interface (Sequoia AVC Edge), Kelly Pierce", "date": "2005-06-30", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Machinery of Democracy: Protecting Elections in an Electronic World (Brennan Center)", "url": "https://www.brennancenter.org/our-work/research-reports/machinery-democracy", "date": "2006", "relation": "Already weighed DREs against paper on security, accessibility and cost; the source restates the paper-ballot conclusion", "found_by": "institution"},
+    {"id": "P2", "title": "Rivest and Wack, On the notion of software independence in voting systems", "url": "", "date": "2006", "relation": "The principle behind preferring auditable paper", "found_by": "graph"},
+    {"id": "P3", "title": "Voting machines at risk: where we stand today (Brennan Center)", "url": "https://www.brennancenter.org/our-work/research-reports/voting-machines-risk-where-we-stand-today", "date": "2019-03", "relation": "Same diagnosis of ageing, paperless machines a year earlier", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0386", "relation": "describes"},
+    {"id": "K2", "ref": "K-0399", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Florida 2000 punch-card 'hanging chads' dispute", "kind": "case", "apt": true, "note": "Standard example of ballot-technology failure"},
+    {"id": "A2", "name": "Georgia's 2019 pilot of new touchscreen and scanner system (failures blamed on human error)", "kind": "case", "apt": true, "note": "45 incidents in 27,482 votes; four touchscreens and one scanner pulled; officials cited human error"},
+    {"id": "A3", "name": "ES&S paid travel for election officials on its advisory board (2019 reports)", "kind": "case", "apt": true, "note": "Real conflict-of-interest case, though wrongly tied to Georgia's purchase"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Electronic machines count votes faster than paper", "resolved": true, "raised_by_paper": true, "how": "Cites studies that optical scanning of paper ballots is comparably fast"},
+    {"id": "O2", "ref": "OB-1280", "resolved": true, "raised_by_paper": true, "how": "Proposes giving voters a choice of system so disabled voters can use assistive devices"},
+    {"id": "O3", "text": "Election-day machine failures are human error rather than flaws of the technology", "resolved": false, "raised_by_paper": true, "how": "Calls it plausible but no excuse; proposes simpler procedures without showing that paper reduces error"},
+    {"id": "O4", "ref": "OB-1278", "resolved": false, "raised_by_paper": true, "how": "Dismisses cost by saying the lowest bidder should not decide"},
+    {"id": "O5", "ref": "OB-1281", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "airfare on trips to places like Las Vegas", "where": "vendor ethics section, quoting Halpern"},
+    {"id": "Q2", "text": "anything but user-friendly", "where": "accessibility section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "Restates the established case for hand-marked paper ballots with optical scanning found in earlier Brennan Center work.", "refs": ["P1", "P3"]},
+    "anchoring":  {"score": 3, "reason": "Uses real, apt cases (Florida 2000, Georgia's 2019 pilot, vendor gifts), though one is misattributed.", "refs": ["A1", "A2", "A3", "C3"]},
+    "mechanism":  {"score": 2, "reason": "Paper plus scanners, voter choice and vendor selection on integrity are named, but procurement, audits and transition are not worked out.", "refs": ["O2", "O4"]},
+    "resilience": {"score": 2, "reason": "Answers speed and accessibility; leaves cost, human error and the ballot-marking-device verification problem open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Student essay with author-date citations, formal tone, closing appeal to Occam's and Hanlon's razors; human-typical."}
+}

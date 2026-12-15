@@ -1,0 +1,50 @@
+{
+  "source_id": "IG70", "scorer": "A", "read_depth": "full", "first_public": "2020-09", "first_public_basis": "Stanford Law School posted draft (upload path 2020/09); lecture delivered January 2020",
+  "claims": [
+    {"id": "C1", "text": "Russia requires smartphones and computers sold there to come pre-installed with Russian apps", "kind": "empirical", "use": "Example of a state walling off its internet market",
+     "verdict": "fits", "note": "Law signed December 2019, in force the following July",
+     "sources": [{"url": "https://www.cnbc.com/2019/12/02/putin-signs-law-making-russian-apps-mandatory-on-smartphones-and-computers.html", "title": "CNBC, Putin signs law making Russian apps mandatory on smartphones and computers", "date": "2019-12-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The US moved in 2020 to ban TikTok and WeChat", "kind": "empirical", "use": "Shows the US, not only authoritarian states, is splintering the internet",
+     "verdict": "fits", "note": "Executive orders of 6 August 2020 banned transactions with ByteDance and WeChat",
+     "sources": [{"url": "https://techcrunch.com/2020/08/06/trump-signs-executive-orders-banning-transactions-with-tiktok-and-wechat", "title": "TechCrunch, Trump signs orders banning US business with TikTok owner ByteDance and Tencent's WeChat", "date": "2020-08-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1550", "use": "Private splintering: platforms use the CFAA and copyright to block interoperability"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Goldsmith and Wu, Who Controls the Internet? Illusions of a Borderless World", "url": "", "date": "2006", "relation": "Showed states reasserting borders online and treated it as inevitable; Lemley accepts the facts but argues for resistance and adds private walled gardens", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Drake, Cerf and Kleinwachter, Internet Fragmentation: An Overview (WEF)", "url": "https://weforum.org/publications/internet-fragmentation-an-overview", "date": "2016-01", "relation": "Already covered technical, governmental and commercial fragmentation together; Lemley's state-plus-corporate framing largely restates it", "found_by": "graph"},
+    {"id": "P3", "title": "Mueller, Will the Internet Fragment?", "url": "", "date": "2017", "relation": "Argued fragmentation is the wrong frame and the issue is sovereignty; not engaged", "found_by": "vocabulary"},
+    {"id": "P4", "title": "van Eeten, Mueller and van Eijk, The Internet and the State", "url": "", "date": "2014-11", "relation": "Surveyed states reasserting digital territories and private intermediaries governing", "source_ref": "IG71", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0388", "relation": "extends"},
+    {"id": "K2", "ref": "K-0750", "relation": "describes"},
+    {"id": "K3", "ref": "K-0645", "relation": "extends"},
+    {"id": "K4", "ref": "K-0625", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0785", "apt": true, "note": "China's exclusion of foreign platforms unless they censor"},
+    {"id": "A2", "ref": "PR-1299", "apt": true, "note": "DNS blocking defeated by public protest"},
+    {"id": "A3", "ref": "PR-0346", "apt": true, "note": "Clipper chip back door as precedent for resisting anti-encryption pressure"},
+    {"id": "A4", "name": "AOL, Prodigy and CompuServe walled gardens (1990s)", "kind": "analogy", "apt": true, "note": "Earlier private walled gardens overtaken by the open web"},
+    {"id": "A5", "name": "Interwar retreat from globalisation", "kind": "analogy", "apt": false, "note": "Suggestive; no causal chain from internet fragmentation to the interwar collapse is shown"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Countries should be free to regulate the internet differently (Goldsmith, Ohm)", "resolved": false, "raised_by_paper": true, "how": "Answers only that splintering loses something valuable"},
+    {"id": "O2", "text": "TikTok's data collection is a national-security threat that justifies a ban", "resolved": true, "raised_by_paper": true, "how": "Evidence is thin and US apps collect similar data"},
+    {"id": "O3", "ref": "OB-1080", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-1981", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The balkanization of the internet is a bad thing", "where": "Introduction"},
+    {"id": "Q2", "text": "censorship interprets the internet as damage and routes around it.", "where": "Part I"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "State and commercial fragmentation were already mapped together (Drake et al. 2016; Goldsmith and Wu); the lecture restates them with updated cases.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Many apt cases (China, SOPA/PIPA, crypto wars, AOL), but the interwar analogy is inapt, which caps anchoring.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 2, "reason": "Remedies (encryption, VPNs, interoperability, merger review) are listed without a path that would change state behaviour.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the TikTok-security objection but not state autonomy, the incentive gap in its remedies, or the sovereignty reframing.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Lecture register: lively first person, aphorisms and historical asides, heavily footnoted; human-typical."}
+}

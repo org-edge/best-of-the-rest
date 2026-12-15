@@ -1,0 +1,60 @@
+{
+  "source_id": "IG05", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-05-07", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Browsers blocked Kazakhstan's state interception certificate in August 2019, defeating its attempt to intercept citizens' TLS traffic", "kind": "empirical",
+     "use": "flagship evidence that unaccountable browser governance protects users against bad-actor states", "verdict": "fits",
+     "note": "EFF: Chrome, Firefox and Safari blocked the certificate on 21 Aug 2019; the government had paused and said it might redeploy; a 2015 plan was abandoned after backlash",
+     "sources": [{"url": "https://www.eff.org/deeplinks/2019/08/browsers-take-stand-against-kazakhstans-invasive-internet-surveillance", "title": "EFF, Browsers take a stand against Kazakhstan's invasive internet surveillance", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Browsers successfully resisted the EU's eIDAS Article 45 attempt to force trust in government-approved certificates (QWACs)", "kind": "empirical",
+     "use": "rebuttal to the democratic-accountability and EU regulatory objections", "verdict": "overstated",
+     "note": "the final text still obliges browsers to recognise QWACs; security measures are allowed only on substantiated concerns, with notification and supervisory review; critics in 2024 still read it as forcing acceptance, so the outcome is contested rather than a browser win",
+     "sources": [{"url": "https://inza.blog/2023/11/16/final-text-of-article-45-in-eidas2-regulation", "title": "Final text of Article 45 in eIDAS2 Regulation", "date": "2023-11", "stance": "contradicts", "read": true},
+                 {"url": "https://www.rstreet.org/research/cybersecurity-score-european-union-electronic-identification-authentication-and-trust-services-eidas-2-0/", "title": "R Street, Cybersecurity score: eIDAS 2.0", "date": "2024-07", "stance": "contradicts", "read": true},
+                 {"url": "https://scotthelme.co.uk/what-the-qwac/", "title": "Scott Helme, What the QWAC?", "date": "2023-11", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Apple unilaterally imposed a 47-day maximum certificate validity, landing in 2029", "kind": "empirical",
+     "use": "evidence of fragility: a single sovereign can reshape the regime", "verdict": "overstated",
+     "note": "Apple proposed ballot SC-081, but Chrome, Mozilla and Sectigo endorsed it and the CA/Browser Forum passed it with near-unanimous CA support (April 2025); schedule to 47 days by March 2029 is correct",
+     "sources": [{"url": "https://www.sectigo.com/root-causes/root-causes-486-47-day-maximum-term-ballot-passes-cabf", "title": "Sectigo Root Causes 486: 47-day maximum term ballot passes CABF", "date": "2025-04", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "Browser root programs have repeatedly distrusted failing CAs (e.g. WoSign/StartCom, Symantec), enforcing rules no state body enforces", "kind": "empirical",
+     "use": "the record on which the claim of better-than-state outcomes rests", "verdict": "fits",
+     "note": "Srivastava, Grindal and Mueller describe browsers' authority to remove CAs, with WoSign/StartCom and Symantec as examples, while noting outage constraints",
+     "sources": [{"url": "https://www.giga-net.org/wp-content/uploads/2023/10/WebPKI-and-governance-of-Trust.pdf", "title": "Srivastava, Grindal and Mueller, WebPKI and the governance of trust (GigaNet)", "date": "2023-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Srivastava, Grindal and Mueller, WebPKI and the governance of trust (GigaNet symposium paper)", "url": "https://www.giga-net.org/wp-content/uploads/2023/10/WebPKI-and-governance-of-Trust.pdf", "date": "2023-10", "relation": "already analyses Web PKI as private governance of a global collective good, with browsers as gatekeepers and state pressure (eIDAS, Kazakhstan) as a threat; the essay adds the constitutional 'sovereign' framing, the capture-inversion argument and an explicit normative defence", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Klonick, The New Governors (Harvard Law Review)", "url": "https://harvardlawreview.org/2018/04/the-new-governors-the-people-rules-and-processes-governing-online-speech/", "date": "2017-03", "relation": "platforms as private governors of speech; the essay extends the governor framing to infrastructure no democracy ever governed", "source_ref": "PL05", "found_by": "graph"},
+    {"id": "P3", "title": "Purushothaman, Thompson and Abdou, Certificate Root Stores: An Area of Unity or Disparity?", "url": "https://arxiv.org/abs/2110.11488", "date": "2021-10", "relation": "documents how four vendors' root stores decide trust and how they diverge", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Private infrastructure sovereigns (Web PKI root programs)", "description": "A few browser and OS vendors exercise binding, unappealable, global rule-making and adjudication over web trust without any democratic mandate; argued to be legitimate by performance while technical entry barriers and public failure modes hold", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0143", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Kazakhstan state interception certificate (2019) and browser distrust", "kind": "case", "apt": true, "note": "browsers overriding a state"},
+    {"id": "A2", "name": "eIDAS 2.0 Article 45 QWAC dispute", "kind": "case", "apt": true, "note": "relevant case, though its outcome is overstated (C2)"},
+    {"id": "A3", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "parallel sovereign"},
+    {"id": "A4", "name": "IETF rough consensus, W3C, RIRs and the Linux kernel maintainers", "kind": "institution", "apt": true, "note": "other technical bodies with similar unmandated authority"},
+    {"id": "A5", "name": "CA distrust events (DigiNotar, Symantec, Entrust and others)", "kind": "case", "apt": true, "note": "the enforcement record"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Authority over global infrastructure should be democratically accountable", "resolved": true, "raised_by_paper": true, "how": "argues from outcomes that state alternatives (Kazakhstan, eIDAS, national CAs) were surveillance-motivated and worse"},
+    {"id": "O2", "text": "Technical bodies are captured by a professional-managerial class serving itself", "resolved": true, "raised_by_paper": true, "how": "no rent, non-captive users, public failures, competence barriers and security norms invert the usual capture logic"},
+    {"id": "O3", "text": "Browser consolidation (Chrome dominance, Mozilla's dependence on Google funding) could turn the regime into one firm's rule", "resolved": false, "raised_by_paper": true, "how": "named as fragility; mitigation is only reducing each sovereign's surface area"},
+    {"id": "O4", "text": "State pressure (EU, India) may still prevail", "resolved": false, "raised_by_paper": true, "how": "named, not resolved"},
+    {"id": "O5", "text": "Browser vendors have commercial interests (advertising, platform control) and site operators bear costs of their rules without representation, so 'no rent to extract' is doubtful", "resolved": false, "raised_by_paper": false, "how": "not addressed; the subscriber-representation gap is noted in prior work"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The CA/Browser Forum is a mailing list.", "where": "Genealogy section"},
+    {"id": "Q2", "text": "The regime is good while it lasts.", "where": "Coda"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Web PKI as private governance of a collective good is already analysed (P1), and the governor framing exists for platforms (P2); the sovereign-without-mandate framing and capture-inversion argument are a new synthesis.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt parallels (ICANN, IETF, kernel) and concrete enforcement cases; the eIDAS case is apt though its outcome is overstated.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Explains why the regime works (technical barriers, public failures, competition) and offers concrete technical hedges, but no institutional safeguard against browser consolidation.", "refs": ["K1", "O3"]},
+    "resilience": {"score": 3, "reason": "Engages the accountability and capture critiques directly, but consolidation, state pressure and vendors' own interests remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Essayistic, confident Substack voice; numbered structure, terse punchline sentences ('Plan accordingly.'), insider technical detail."}
+}

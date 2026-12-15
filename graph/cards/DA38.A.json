@@ -1,0 +1,52 @@
+{
+  "source_id": "DA38", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-05-01", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "In April 2023 Reddit and Stack Overflow announced they would charge AI developers for large-scale access to their user-generated data", "kind": "empirical",
+     "use": "the main evidence for a trend towards paying for data", "verdict": "fits",
+     "note": "Reddit barred unpermitted AI training and planned paid API access; Stack Overflow said AI training breached its terms and planned a paywall.",
+     "sources": [{"url": "https://www.deeplearning.ai/the-batch/reddit-and-stack-overflow-ask-ai-devs-to-pay-for-data", "title": "Reddit and Stack Overflow ask AI devs to pay for data", "date": "2023-04-26", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A draft EU AI Act provision would require generative AI operators to disclose copyrighted material used in training", "kind": "empirical",
+     "use": "second strand of the trend: disclosure opening the way to credit or payment claims", "verdict": "fits",
+     "note": "Parliament compromise of 27 April 2023 dropped a ban in favour of disclosure of copyrighted training material.",
+     "sources": [{"url": "https://www.kitco.com/news/off-the-wire/2023-04-27/eu-proposes-new-copyright-rules-generative-ai", "title": "EU proposes new copyright rules for generative AI (Reuters)", "date": "2023-04-27", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Because platforms that sell data need users to keep contributing, paid licensing gives contributors indirect bargaining power", "kind": "causal",
+     "use": "the mechanism by which platform deals become 'data dignity' for individuals", "verdict": "unverifiable",
+     "note": "A conjecture at the time with no evidence either way; the post itself notes broad platform licences weaken it.",
+     "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Lanier and Weyl, A Blueprint for a Better Digital Society (HBR)", "url": "", "date": "2018-09", "relation": "coins data dignity and mediators of individual data (collective bargaining for data)", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor?", "url": "", "date": "2018", "relation": "data-as-labour and data unions", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Vincent, Li, Zhang and Hecht, Data Leverage: A Framework for Empowering the Public in its Relationship with Technology Companies", "url": "", "date": "2021", "relation": "the author's own framework (strikes, poisoning, conscious contribution) that the post applies", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0558", "relation": "extends"},
+    {"id": "K2", "ref": "K-0267", "relation": "describes"},
+    {"id": "K3", "name": "Platform data licensing as a channel for contributor leverage", "description": "When platforms charge AI firms for user-generated data, their dependence on continued contributions gives contributors indirect bargaining power that collective organising could turn into payment or control", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Reddit and Stack Overflow AI data licensing plans (2023)", "kind": "case", "apt": true, "note": "the developments analysed"},
+    {"id": "A2", "name": "Screen Actors Guild collective bargaining", "kind": "analogy", "apt": true, "note": "model for creator data coalitions"},
+    {"id": "A3", "name": "EU AI Act training-data copyright disclosure draft (2023)", "kind": "institution", "apt": true, "note": "disclosure as basis for claims"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Broad platform licences (Reddit's user agreement) let platforms sell user content without users' say, weakening user leverage", "resolved": false, "raised_by_paper": true, "how": "acknowledged"},
+    {"id": "O2", "text": "Past data is already scraped and embedded in model weights, so leverage only touches future data", "resolved": false, "raised_by_paper": true, "how": "conceded"},
+    {"id": "O3", "text": "CEOs' talk of valuing contributors is self-interested", "resolved": true, "raised_by_paper": true, "how": "argues the business need to keep contributors is real regardless of motive"},
+    {"id": "O4", "text": "Payments may flow to platform owners and large media firms rather than individual creators", "resolved": false, "raised_by_paper": true, "how": "says collective organising would be needed, without a route"},
+    {"id": "O5", "ref": "OB-1404", "resolved": false, "raised_by_paper": false, "how": "not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "AI is built on our collective knowledge", "where": "quoting Stack Overflow"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies existing data-dignity and data-leverage frameworks (P1, P2, P3) to April 2023 news; the indirect-leverage channel is a modest addition.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 3, "reason": "Live, apt cases (platform licensing, EU disclosure) and the SAG analogy, but no working data coalition is shown.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Names routes (licensing, coalitions, disclosure) but not how contributors would capture value from platform deals.", "refs": ["K3", "C3"]},
+    "resilience": {"score": 2, "reason": "Candidly lists weaknesses but answers only the motive objection; licence terms, distribution and free-riding stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Researcher's newsletter: measured, hedged, link-dense, mild optimism, no rhetorical flourishes."}
+}

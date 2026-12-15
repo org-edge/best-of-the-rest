@@ -1,0 +1,50 @@
+{
+  "source_id": "SC18", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-10-03", "first_public_basis": "Statecraft Substack post date (panel recorded about three weeks earlier at the Bottlenecks Conference)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0986", "use": "Pahlka's main illustration of the 'cascade of rigidity' from guidance to contract requirement"},
+    {"id": "C2", "text": "WIC's single-manufacturer state infant formula contracts contributed to the 2022 formula shortage and were designed to create constituencies that resist repeal", "kind": "causal",
+     "use": "Hammond's example of how program design entrenches interests and undermines capacity",
+     "verdict": "overstated", "note": "Sole-source contracts do concentrate supply (Abbott held 36 states plus DC), but the shortage is attributed to the Abbott plant halt and supply chains, and no evidence of a design intent to build constituencies was found",
+     "sources": [{"url": "https://www.gao.gov/blog/baby-formulas-biggest-buyer-takes-closer-look-supplies-and-shortages", "title": "GAO WatchBlog: Baby formula's biggest buyer takes a closer look at supplies and shortages", "date": "2025-01-15", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Chretien-era Canada cut about a third of the federal civil service", "kind": "statistic",
+     "use": "Precedent that deep public service cuts are politically survivable and can coexist with capacity",
+     "verdict": "overstated", "note": "IEDM reports the federal workforce fell by over 42,000, about 17.4%, from 1994 to 1999: a large cut, but about half the share claimed",
+     "sources": [{"url": "https://www.iedm.org/reining-in-canadas-federal-bureaucracy-by-emulating-chretiens-approach/", "title": "Reining in Canada's federal bureaucracy by emulating Chretien's approach (IEDM)", "date": "2024", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "Source of the cascade of rigidity, the GPS example, burden on public servants and product-owner arguments the panel repeats", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Fukuyama, Political Order and Political Decay (vetocracy and US state capacity)", "url": "", "date": "2014", "relation": "Earlier account of accumulated procedural constraints and interest-group capture eroding US state capacity, Hammond's structural framing", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hammond, AI and Leviathan essay series (Second Best)", "url": "", "date": "2023", "relation": "Hammond's earlier case that AI will force greenfield rebuilding of state institutions", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Cascade of rigidity", "description": "Legislative intent is hardened at each step of implementation (regulation, guidance, procurement, contract) as cautious officials treat options as mandates, producing inflexible delivery", "relation": "describes"},
+    {"id": "K2", "ref": "K-0391", "relation": "describes"},
+    {"id": "K3", "ref": "K-0426", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0748", "kind": "institution", "apt": true, "note": "Fast mission-driven delivery"},
+    {"id": "A2", "ref": "PR-0747", "kind": "case", "apt": true, "note": "Manhattan Project mobilisation via a short Bush memo"},
+    {"id": "A3", "name": "Canada 1990s Program Review", "kind": "case", "apt": true, "note": "Large civil service cut used as a model, magnitude overstated"},
+    {"id": "A4", "name": "Ontario Land Tribunal override of local land-use decisions", "kind": "institution", "apt": true, "note": "Mechanism for overcoming local veto points"},
+    {"id": "A5", "ref": "PR-0886", "kind": "case", "apt": true, "note": "Example of a strong in-house government product"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1125", "resolved": false, "raised_by_paper": true, "how": "Hammond says Schedule F aims at fresh talent, Pahlka says it gives no real accountability; left in disagreement"},
+    {"id": "O2", "text": "Expanding executive power to cut through process erodes constitutional checks and public trust", "resolved": false, "raised_by_paper": true, "how": "Hammond argues constraints accumulated from distrust; no safeguard proposed"},
+    {"id": "O3", "text": "AI will make current implementation and civil service debates obsolete", "resolved": true, "raised_by_paper": true, "how": "Both argue AI changes only part of the problem, since rules, procurement and product roles must still change"},
+    {"id": "O4", "ref": "OB-0404", "resolved": false, "raised_by_paper": false, "how": "Missed: greenfield and deep-cut strategies risk dismantling capacity faster than it can be rebuilt"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the cascade of rigidity", "where": "Pahlka on implementation"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Pahlka restates Recoding America and Hammond restates his AI-and-Leviathan and vetocracy themes; the left-right 'broken or not broken' coalition framing is the only new angle.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Many apt precedents (Warp Speed, Manhattan, Canada Program Review, Ontario tribunal, Direct File), but several are anecdotes and two are overstated in the telling.", "refs": ["A1", "A2", "A3", "A4", "A5", "C3"]},
+    "mechanism": {"score": 2, "reason": "A conversation listing ideas (one-in-twenty-out, LLM rule search, product owners, greenfield builds) with no mechanism tying them together or path to test.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Patronage and executive-power objections are aired but left unresolved, and the risk that cuts destroy capacity is not raised.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Edited live-panel transcript: conversational, anecdote-driven, quips and asides, two clearly distinct voices."}
+}

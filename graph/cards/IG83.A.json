@@ -1,0 +1,43 @@
+{
+  "source_id": "IG83", "scorer": "A", "read_depth": "full", "first_public": "2013-12-01", "first_public_basis": "Hacker News comment timestamp (top comment by tptacek)",
+  "claims": [
+    {"id": "C1", "text": "The IETF arose partly in reaction to the process-bound, commercially divided CCITT/ITU-T, and IP beat the OSI stack's CLNP, so the ITU-T lost", "kind": "empirical", "use": "Historical baseline: the IETF's value lay in being unlike the ITU-T",
+     "verdict": "fits", "note": "Russell's history: CCITT rejected datagrams for X.25, OSI's open formal process bogged down, and the 1992 IETF revolt rejected CLNP; IETF origins are more ARPA-driven than reactive, but the contrast holds",
+     "sources": [{"url": "https://spectrum.ieee.org/computing/networks/osi-the-internet-that-wasnt", "title": "Russell, OSI: The Internet That Wasn't (IEEE Spectrum)", "date": "2013-07-29", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The IETF has come to resemble the ITU-T: telecom-style participants specify new functionality on paper before implementation, sometimes standardising against working code", "kind": "causal", "use": "The thesis; if wrong, the conclusion that the IETF has outlived its purpose falls",
+     "verdict": "overstated", "note": "Simcoe (2012) links a 1993-2003 IETF slowdown to distributional conflict as commercial stakes rose, supporting drift, but the thread gives no cases and code-first work (e.g. SPDY into HTTP/2) continued",
+     "sources": [{"url": "https://ideas.repec.org/a/aea/aecrev/v102y2012i1p305-36.html", "title": "Simcoe, Standard Setting Committees: Consensus Governance for Shared Technology Platforms (AER)", "date": "2012", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Russell, 'Rough Consensus and Running Code' and the Internet-OSI Standards War (IEEE Annals of the History of Computing)", "url": "", "date": "2006", "relation": "History of the IETF-versus-OSI contest and the IETF ethos the comment relies on", "found_by": "vocabulary"},
+    {"id": "P2", "title": "RFC 3774, IETF Problem Statement", "url": "", "date": "2004-05", "relation": "The IETF's own diagnosis that it had grown slow, process-heavy and lost focus; the comment restates this as resemblance to the ITU-T", "found_by": "institution"},
+    {"id": "P3", "title": "Simcoe, Standard Setting Committees: Consensus Governance for Shared Technology Platforms", "url": "https://ideas.repec.org/a/aea/aecrev/v102y2012i1p305-36.html", "date": "2012", "relation": "Empirical evidence of IETF slowdown with commercialisation", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0701", "relation": "describes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1511", "apt": true, "note": "ITU-T/CCITT as the process-bound comparator"},
+    {"id": "A2", "name": "Internet-OSI protocol war (TCP/IP vs OSI, IETF rejection of CLNP 1992)", "kind": "case", "apt": true, "note": "Historical basis for the claim that working code beat paper standards"},
+    {"id": "A3", "ref": "PR-1315", "apt": true, "note": "Raised by a reply: W3C drifted to paper specs (XHTML) and WHATWG restored implementation-led HTML5"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Ex-ITU telecom engineers moved mainly to bodies such as 3GPP, not the IETF, so the claimed migration is doubtful", "resolved": false, "raised_by_paper": true, "how": "Raised by a reply; not answered"},
+    {"id": "O2", "text": "IETF culture persists (e.g. continuing joke RFCs), so it has not become like the ITU-T", "resolved": false, "raised_by_paper": true, "how": "Raised by replies; not answered"},
+    {"id": "O3", "text": "Implementation-led standardisation still happens at the IETF (e.g. deployed SPDY feeding HTTP/2), so the drift is partial", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "rough consensus and working code", "where": "top comment"},
+    {"id": "Q2", "text": "served its purpose", "where": "top comment, conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The IETF's own 2004 problem statement and Simcoe's work already described its slowdown and process growth; the comment's reframing as convergence with the ITU-T is a pithy restatement.", "refs": ["P2", "P3", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Apt historical comparators (CCITT, the OSI war, and W3C/WHATWG from a reply), though asserted rather than shown for the current IETF.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 1, "reason": "A diagnosis with no proposal; replies float a git or blockchain RFC process without design.", "refs": ["Q2"]},
+    "resilience": {"score": 1, "reason": "Replies' counterpoints (migration went to 3GPP, culture persists) go unanswered, and code-first counterexamples are ignored.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Single forum comment: terse, confident, one punchline conclusion; replies informal and fragmentary; human-typical."}
+}

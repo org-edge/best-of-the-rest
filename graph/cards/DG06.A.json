@@ -1,0 +1,59 @@
+{
+  "source_id": "DG06", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-08", "first_public_basis": "OSF preprint 27 Aug 2023; Public Policy and Administration online 25 Sep 2023 (print 40(2) 2025)",
+  "claims": [
+    {"id": "C1", "text": "A survey of US federal agencies found 45% had experimented with AI or machine learning and 53% of use cases were built in-house (Engstrom et al. 2020)", "kind": "statistic",
+     "use": "Evidence that DSAI is entering core administration and that in-house capacity matters",
+     "verdict": "fits", "note": "Figures match the ACUS 'Government by Algorithm' report",
+     "sources": [{"url": "https://www.route-fifty.com/digital-government/2020/03/where-to-find-ai-in-federal-agencies/303326/", "title": "Route Fifty: Where to find AI in federal agencies", "date": "2020-03-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Public-sector machine learning adoption has so far been gradual and mostly unsophisticated, so much 'algorithmic governance' talk is hype", "kind": "empirical",
+     "use": "Tempers the thesis and frames DEG3 as a long-run wave",
+     "verdict": "fits", "note": "Only a minority of 157 federal AI use cases rated highly sophisticated; public use lags private sector",
+     "sources": [{"url": "https://law.stanford.edu/press/most-government-ai-tools-deemed-less-sophisticated-2/", "title": "Stanford Law: Most government AI tools deemed less sophisticated", "date": "2020-02-24", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The UK National Audit Office (2023) found outdated IT systems and ageing data to be a key source of government inefficiency", "kind": "empirical",
+     "use": "Grounds the case for re-internalised IT capacity and data-intensive regimes",
+     "verdict": "fits", "note": "NAO: layering change on old data and systems entrenched costs and inefficiency",
+     "sources": [{"url": "https://www.nao.org.uk/press-releases/digital-transformation-in-government-addressing-the-barriers/", "title": "NAO press release: Digital transformation in government", "date": "2023-03-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Dunleavy, Margetts, Bastow and Tinkler, New public management is dead: long live digital-era governance", "url": "", "date": "2006", "relation": "Authors' own DEG1; the paper is its second update", "found_by": "terms"},
+    {"id": "P2", "title": "Margetts and Dunleavy, The second wave of digital-era governance", "url": "", "date": "2013", "relation": "Authors' own DEG2", "found_by": "terms"},
+    {"id": "P3", "title": "O'Reilly, Government as a platform", "url": "", "date": "2011", "relation": "Central shared platforms with distributed delivery, close to the intelligent-centre idea", "found_by": "graph"},
+    {"id": "P4", "title": "Veale and Brass, Administration by algorithm? Public management meets public sector machine learning", "url": "", "date": "2019", "relation": "Maps ML onto public management reform; overlaps theme 1", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Engin and Treleaven, Algorithmic government: automating public services and supporting civil servants", "url": "", "date": "2019", "relation": "Taxonomy of AI/automation across government functions", "found_by": "vocabulary"},
+    {"id": "P6", "title": "Margetts and Dorobantu, Rethink government with AI (Nature)", "url": "", "date": "2019", "relation": "Author's own earlier agenda for data-science-led government", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Third wave of digital era governance (DEG3)", "description": "Data science, AI and robotics reshape bureaucracy through data-intensive 'decompressed' information regimes, a robotic state, intelligent centres with devolved delivery and administrative holism", "relation": "proposes"},
+    {"id": "K2", "name": "Intelligent centre, devolved delivery", "description": "Concentrate data science and do-it-once digital provision at a central hub while pushing labour-intensive in-person services to local tiers", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0021", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Logistics platforms (Amazon, Ocado) as central-intelligence, distributed-delivery models", "kind": "analogy", "apt": true, "note": "Fits the data-hub logic; public accountability differs"},
+    {"id": "A2", "ref": "PR-0011", "kind": "institution", "apt": true, "note": "Estonia eID and data exchange as data-intensive state"},
+    {"id": "A3", "name": "Australia Robodebt automated debt recovery (2016-19)", "kind": "case", "apt": true, "note": "Negative case of unaccountable automation"},
+    {"id": "A4", "name": "UK 2020 A-level grading algorithm", "kind": "case", "apt": true, "note": "Negative case of legitimacy failure"},
+    {"id": "A5", "name": "Bank of England ML prediction of bank distress", "kind": "case", "apt": true, "note": "Working central analytic capacity"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Algorithmic governance is largely hype; public-sector AI adoption is slow and basic", "resolved": true, "raised_by_paper": true, "how": "Accepts slow uptake and frames DEG3 as a two-decade trajectory"},
+    {"id": "O2", "ref": "OB-0013", "resolved": false, "raised_by_paper": true, "how": "Calls for rights-based, legally justified pooling but gives no safeguard design"},
+    {"id": "O3", "text": "Fixed constitutional allocations in federal systems and departmentalism block central intelligence hubs", "resolved": false, "raised_by_paper": true, "how": "Named as a constraint"},
+    {"id": "O4", "text": "Platform giants holding health and education data commodify it and undercut public holism", "resolved": false, "raised_by_paper": true, "how": "Named only"},
+    {"id": "O5", "text": "Small local bodies cannot attract scarce DSAI talent", "resolved": true, "raised_by_paper": true, "how": "Pool expertise within each tier and have the centre supply free software and guidance"},
+    {"id": "O6", "text": "Centralised data-driven steering repeats the knowledge problem of central planning (Hayek)", "resolved": false, "raised_by_paper": true, "how": "Says centre should facilitate, not dictate, without showing how"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a third wave of DEG changes (DEG 3) is now firmly in progress", "where": "introduction"},
+    {"id": "Q2", "text": "Virtual state, where are you?", "where": "administrative holism section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A new synthesis and naming of a wave, but its parts (platform government, administration by algorithm, AI-led government agendas) were already published, including by the authors.", "refs": ["P1", "P2", "P3", "P4", "P5", "P6", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working and failed cases across the UK, Australia, the US and Estonia, plus a logistics analogy for the hub model.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "The intelligent-centre, devolved-delivery model is sketched with proposals, but no institutional design, sequencing or pilot path is given.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Names most objections and answers hype and local capacity, but legitimacy of data pooling, federal constraints, platform commodification and central-planning limits stay open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Long-form academic synthesis with coined labels, numbered themes and occasional rhetorical headings."}
+}

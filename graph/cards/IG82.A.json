@@ -1,0 +1,51 @@
+{
+  "source_id": "IG82", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-03-06", "first_public_basis": "APNIC Blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0875", "use": "the IETF's post-Snowden encryption push, used as the main instance of standards acting on policy"},
+    {"id": "C2", "text": "The IETF decided not to build wiretapping requirements into its standards (RFC 2804)", "kind": "empirical",
+     "use": "shows the IETF refusing to act as an instrument of state policy",
+     "verdict": "fits", "note": "RFC 2804 (May 2000) records the decision. Its Informational status and the IETF's position that it is the wrong forum match Huston's reading.",
+     "sources": [{"url": "https://datatracker.ietf.org/doc/html/rfc2804", "title": "RFC 2804: IETF Policy on Wiretapping", "date": "2000-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Most Internet traffic is now encrypted", "kind": "statistic",
+     "use": "the outcome of the IETF's encryption turn",
+     "verdict": "fits", "note": "Cisco's APRICOT 2024 talk, which Huston cites, reports over 90% of a major US carrier's traffic volume encrypted around 2020",
+     "sources": [{"url": "https://2024.apricot.net/assets/files/APIC378/the-internet-and-cdn_1709097576.pdf", "title": "Van de Velde (Cisco), The Internet and CDNs, APRICOT 2024", "date": "2024-02", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "BCP 38 source address validation has gone unimplemented by many networks for decades, so standards alone do not change operator behaviour", "kind": "empirical",
+     "use": "the key evidence that voluntary standards lack force without outside pressure",
+     "verdict": "fits", "note": "APNIC/RIPE 2023: spoofing has been a known vulnerability for 25+ years; most networks at a large European IXP did not filter outgoing traffic",
+     "sources": [{"url": "https://blog.apnic.net/2023/05/03/why-is-source-address-validation-still-a-problem/", "title": "Why is Source Address Validation still a problem?", "date": "2023-05-03", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-1420", "use": "the claim that vendors and a few large firms, not users or governments, shape IETF standards"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "DeNardis, Protocol Politics: The Globalization of Internet Governance", "url": "", "date": "2009", "relation": "argues the opposite: that protocol design is a form of policy-making. Huston rejects this without engaging it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mueller, Networks and States: The Global Politics of Internet Governance", "url": "", "date": "2010", "relation": "earlier account of standards and markets, not states, driving Internet governance", "found_by": "vocabulary"},
+    {"id": "P3", "title": "RFC 2804: IETF Policy on Wiretapping", "url": "https://datatracker.ietf.org/doc/html/rfc2804", "date": "2000-05", "relation": "the IETF's own statement that it is the wrong forum for legal and policy goals", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0595", "relation": "describes"},
+    {"id": "K2", "ref": "K-0680", "relation": "describes"},
+    {"id": "K3", "name": "Voluntary standards as market followers rather than policy levers", "description": "Standards bodies cannot steer the Internet because adoption is voluntary and market-driven; states seeking digital sovereignty should act on market actors through binding obligations, not by entering standards bodies", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0691", "apt": true, "note": "standards change followed by deployment because markets adopted it"},
+    {"id": "A2", "name": "BCP 38 source address validation left unimplemented for decades", "kind": "case", "apt": true, "note": "a standard without an enforcement path"},
+    {"id": "A3", "ref": "PR-0709", "apt": true, "note": "telephony history: deregulation and antitrust, not standards, shaped the market"},
+    {"id": "A4", "name": "ICANN wrongly seen as a general Internet regulator", "kind": "analogy", "apt": true, "note": "used to show a narrow coordinating body mistaken for a governor"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Government and civil-society participation in the IETF could steer standards toward public-interest goals", "resolved": true, "raised_by_paper": true, "how": "answers with BCP 38 and the voluntary nature of standards: participation without adoption changes nothing"},
+    {"id": "O2", "text": "Standards choices such as encryption by default (QUIC, encrypted DNS) do shift power away from states and operators, so standards bodies have real policy effect", "resolved": false, "raised_by_paper": false, "how": "his own encryption example cuts against the thesis and is not reconciled"},
+    {"id": "O3", "text": "If binding coordination is needed but no body can supply it, the piece offers no route to it", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "completely unbelievable", "where": "conclusion, on the idea that no one is in charge"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The argument that standards are voluntary and markets decide appears in Mueller (2010) and in the IETF's own RFC 2804. Applying it to the EU's sovereignty push is a new application but not a new idea.", "refs": ["P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Apt precedents: post-Snowden encryption, BCP 38, the AT&T and ITU-T history, and the ICANN misperception.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 1, "reason": "The piece is diagnostic. It says binding coordination is needed but proposes no body, instrument or route.", "refs": ["K3", "O3"]},
+    "resilience": {"score": 2, "reason": "It answers the participation objection with evidence, but its own encryption example undercuts the claim that standards have little power, and it doesn't reconcile the two.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Long opinion essay; conversational first person, historical digressions, sardonic closing; Australian spelling."}
+}

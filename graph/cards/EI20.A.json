@@ -1,0 +1,56 @@
+{
+  "source_id": "EI20", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-09", "first_public_basis": "Ash Center Policy Briefs Series date (September 2021)",
+  "claims": [
+    {"id": "C1", "text": "A majority (about 60% by some estimates) of local election officials are individually elected, many on partisan tickets", "kind": "statistic",
+     "use": "Grounds the argument that local officials have independent political standing and discretion",
+     "verdict": "fits", "note": "Alvarez, Hall and Llewellyn (2006) report Kimball and Kropf's finding that a majority of local election officials are partisan elected administrators; Ferrer et al. (2023) count 1,582 counties electing partisan officials",
+     "sources": [{"url": "https://vote.caltech.edu/documents/95/vtp_wp47.pdf", "title": "Alvarez, Hall and Llewellyn, Who Should Run Our Elections? (VTP WP 47)", "date": "2006-02", "stance": "supports", "read": true},
+                 {"url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/956E3FE5025E561198043C2E9B5E09C0/S0003055423000631a.pdf/how-partisan-is-local-election-administration.pdf", "title": "Ferrer, Geyn and Thompson, How Partisan Is Local Election Administration? (APSR)", "date": "2023-07", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "In 2018 nearly one million provisional ballots were counted and about 600,000 rejected, with counting decisions varying by locality", "kind": "statistic",
+     "use": "Shows the stakes of local discretion over whose ballots count",
+     "verdict": "fits", "note": "Pew (from EAVS): about 1.8m provisional ballots cast in 2018, just over half counted in full, about 790,000 not counted; the brief's rejection figure is if anything conservative",
+     "sources": [{"url": "https://www.pewresearch.org/short-reads/2020/11/10/most-mail-and-provisional-ballots-got-counted-in-past-u-s-elections-but-many-did-not/markdown", "title": "Pew Research, Most mail and provisional ballots got counted in past US elections but many did not", "date": "2020-11-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Local officials used their discretion to expand voting options very unevenly in 2020, e.g. Harris County's drive-through and 24-hour voting and tripled early sites, and county-by-county drop box provision in Pennsylvania", "kind": "empirical",
+     "use": "Main illustration that local autonomy shapes access",
+     "verdict": "fits", "note": "Harris County did offer drive-through and 24-hour voting and tripled early sites from 2016; Pennsylvania drop-off options varied by county",
+     "sources": [{"url": "https://www.texasmonthly.com/news-politics/voting-harris-county-chris-hollins/", "title": "Texas Monthly, Harris County clerk Chris Hollins on voting", "date": "2020-09", "stance": "supports", "read": true},
+                 {"url": "https://nbcphiladelphia.com/news/local/can-you-drop-off-a-pa-mail-in-ballot-it-depends-where-you-live/2408168", "title": "NBC Philadelphia, Can you drop off a PA mail-in ballot? It depends where you live", "date": "2020-05-26", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Ewald, The Way We Vote: The Local Dimension of American Suffrage", "url": "", "date": "2009",
+     "relation": "Already argues that local administration and discretion shape who votes and whose votes count across US history; the brief updates this with 2020 cases and a typology of eight arenas. Not cited.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kimball and Kropf, The Street-Level Bureaucrats of Elections: Selection Methods for Local Election Officials", "url": "https://econpapers.repec.org/RePEc:bla:revpol:v:23:y:2006:i:6:p:1257-1268", "date": "2006",
+     "relation": "Frames local officials as discretionary street-level bureaucrats and maps their selection; the brief builds on this framing.", "found_by": "snowball"},
+    {"id": "P3", "title": "Wang, The Politics of Voter Suppression", "url": "", "date": "2012",
+     "relation": "Co-author's earlier work on how administrative rules shape access; cited.", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0452", "relation": "extends"},
+    {"id": "K2", "name": "State election law as a floor, not a ceiling, for local access", "description": "State rules should set minimum voter-access standards that local election officials may exceed but not undercut, so uniformity does not become a race to the bottom", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Harris County, Texas 2020 drive-through and 24-hour voting", "kind": "case", "apt": true, "note": "Local expansion of access within state law"},
+    {"id": "A2", "name": "Pennsylvania 2020 county-by-county drop box provision", "kind": "case", "apt": true, "note": "Shows unequal access from local discretion"},
+    {"id": "A3", "name": "Florida governor's suspension of Palm Beach elections supervisor (2019)", "kind": "case", "apt": true, "note": "State power to remove local officials"},
+    {"id": "A4", "name": "Los Angeles County vote centers and Vote Center Locator", "kind": "institution", "apt": true, "note": "Local innovation in voting options"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Election rules should be uniform statewide or nationally, so local variation is itself unfair", "resolved": true, "raised_by_paper": true, "how": "State policy as a floor that locals may exceed; uniformity should not mean a race to the bottom"},
+    {"id": "O2", "ref": "OB-1152", "resolved": false, "raised_by_paper": true, "how": "Presents arguments for partisan and nonpartisan administrators and says evidence is suggestive, without a conclusion"},
+    {"id": "O3", "text": "Local discretion cuts both ways: the same autonomy lets partisan officials restrict access and lets states pre-empt local expansions", "resolved": false, "raised_by_paper": true, "how": "Notes officials can expand or restrict, and state oversight, but offers no safeguard beyond more research and community engagement"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "state policy should normally be considered a floor not a ceiling", "where": "Promoting Voter Participation"},
+    {"id": "Q2", "text": "uniformity should not mean a race to the bottom.", "where": "Promoting Voter Participation"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The local-discretion thesis and the street-level bureaucrat framing are established; the brief adds a useful eight-arena typology and 2020 cases.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Many apt, verifiable cases of local discretion, but they illustrate the problem rather than show that the floor-not-ceiling principle works.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Beyond the floor-not-ceiling principle the recommendations are more research and informing communities; no enforcement or design for the principle.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the uniformity objection, but leaves the partisan-administrator question and the two-sided nature of discretion open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Policy brief; descriptive, example-heavy, even-handed, numbered arenas, many endnotes."}
+}

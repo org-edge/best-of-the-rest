@@ -1,0 +1,57 @@
+{
+  "source_id": "DA17", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-05", "first_public_basis": "IDPL advance-access citation date 20 May 2026 (issue 16(2) June 2026)",
+  "claims": [
+    {"id": "C1", "text": "172 countries had data privacy laws by 2024/25, most influenced by EU/GDPR standards", "kind": "statistic",
+     "use": "Shows the scale of the network the GDPR sits at the centre of",
+     "verdict": "fits", "note": "Greenleaf's 2025 count is 172 countries; influence share rests on Greenleaf's own earlier analysis",
+     "sources": [{"url": "https://www.privacylaws.com/reports-gateway/articles/int194/int194dp2025/", "title": "Global data privacy laws 2025: 172 countries, 12 new in 2023/24", "date": "2025-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "About fifteen countries hold EU adequacy decisions, from Switzerland (2000) to the US Data Privacy Framework (2023)", "kind": "empirical",
+     "use": "Adequacy network is the main direct network-effect mechanism",
+     "verdict": "fits", "note": "Commission list shows 16 countries/territories plus the European Patent Organisation; count depends on Brazil's 2026 decision and territories",
+     "sources": [{"url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en", "title": "European Commission: Adequacy decisions", "date": "2026", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "GDPR's global dominance is best explained by path dependence and network effects (adequacy network, compliance expertise) locking in an early EU standard, beyond the Brussels effect", "kind": "causal",
+     "use": "The paper's central thesis",
+     "verdict": "overstated", "note": "Diffusion and convergence are documented, but the paper does not isolate network effects from market-size leverage or the bilateral negotiation Schwartz describes; evidence is largely illustrative",
+     "sources": [{"url": "https://www.nyulawreview.org/wp-content/uploads/2019/10/NYULAWREVIEW-94-4-Schwartz.pdf", "title": "Schwartz, Global Data Privacy: The EU Way (NYU L Rev 94)", "date": "2019-10", "stance": "context", "read": true},
+                 {"url": "https://www.privacylaws.com/reports-gateway/articles/int194/int194dp2025/", "title": "Greenleaf, Global data privacy laws 2025", "date": "2025-04", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Schwartz, Global Data Privacy: The EU Way", "url": "https://www.nyulawreview.org/wp-content/uploads/2019/10/NYULAWREVIEW-94-4-Schwartz.pdf", "date": "2019-10", "relation": "Already argues the Brussels effect does not fully explain EU privacy diffusion and points to adequacy, SCCs, BCRs and the appeal of the omnibus model; DA17 adds an explicit path-dependence/network-effects frame and phase model", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Bradford, The Brussels Effect (book)", "url": "", "date": "2020", "relation": "Market-size-based unilateral diffusion account that DA17 supplements rather than replaces", "found_by": "terms"},
+    {"id": "P3", "title": "Birnhack, The EU Data Protection Directive: An Engine of a Global Regime", "url": "", "date": "2008", "relation": "Already frames the Directive's transfer rules as engine of a global regime, i.e. DA17's formation phase", "found_by": "snowball"},
+    {"id": "P4", "title": "Klausner, Corporations, Corporate Law, and Networks of Contracts (Virginia L Rev)", "url": "", "date": "1995", "relation": "Network externalities applied to legal standards (Delaware); DA17 transposes the same logic to privacy law without citing it as the template", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0473", "relation": "critiques"},
+    {"id": "K2", "name": "Path-dependent lock-in of regulatory standards", "description": "A legal regime becomes globally dominant because early adoption, transfer rules and a growing pool of compliance expertise create network effects that make switching costly, independent of its merit", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0474", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0818", "apt": true, "note": "Adequacy decisions as the direct network node"},
+    {"id": "A2", "ref": "PR-0817", "apt": true, "note": "Convention 108 as preformation-phase standard"},
+    {"id": "A3", "name": "Delaware dominance in US corporate law", "kind": "analogy", "apt": true, "note": "Classic legal network-effects case; fits indirect (expertise) effects"},
+    {"id": "A4", "name": "QWERTY keyboard lock-in", "kind": "analogy", "apt": true, "note": "Standard path-dependence illustration; paper notes Liebowitz-Margolis dispute over its inefficiency"},
+    {"id": "A5", "ref": "PR-0819", "apt": true, "note": "Shows the lock-in is legally fragile for the US node"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Competing frameworks such as the Global CBPR Forum could displace the GDPR network", "resolved": true, "raised_by_paper": true, "how": "Argues switching requires a clear advantage the CBPR lacks, given installed base"},
+    {"id": "O2", "text": "Lock-in does not show the GDPR is the efficient or best regime", "resolved": true, "raised_by_paper": true, "how": "Scopes the paper as positive, not normative"},
+    {"id": "O3", "text": "CJEU rulings (Schrems) can break key adequacy links such as the US", "resolved": false, "raised_by_paper": true, "how": "Notes the DPF may not survive; no account of how the network survives a hub-node failure"},
+    {"id": "O4", "text": "Convergence may be one-sided adjustment under EU leverage (Japan) rather than network attraction", "resolved": false, "raised_by_paper": true, "how": "Cites Suda but does not distinguish leverage from network effects"},
+    {"id": "O5", "text": "Market-size leverage and bilateral negotiation explain the same diffusion, so network effects are not separately identified", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "decisive in determining the final outcome", "where": "path dependence framework"},
+    {"id": "Q2", "text": "export EU data privacy standards", "where": "lock-in phase, on Parliament's 2017 aim"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Recasts a diffusion story already told by Birnhack and Schwartz in path-dependence/network-effects terms with a three-phase model; a new framing rather than a new mechanism.", "refs": ["P1", "P3", "P4", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Anchors on the real transfer instruments (adequacy, Convention 108, Schrems) and apt network analogies (Delaware, QWERTY).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 3, "reason": "Names four legal channels and direct and indirect network effects, but gives no measurement or test that would separate lock-in from leverage; policy proposal (simplify to widen the network) is only sketched.", "refs": ["C3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the CBPR-alternative and efficiency objections, but leaves Schrems fragility, one-sided adjustment and the identification problem open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Conventional law-journal prose, long paragraphs, heavy signposting; no drama."}
+}

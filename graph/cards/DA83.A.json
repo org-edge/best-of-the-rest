@@ -1,0 +1,51 @@
+{
+  "source_id": "DA83", "scorer": "A", "read_depth": "full", "first_public": "2023-04", "first_public_basis": "California Law Review vol. 111, April 2023 issue (student Note)",
+  "claims": [
+    {"id": "C1", "text": "The value of data and its harms come mainly from horizontal, population-level inferences: one person's data predicts things about others who share features with them", "kind": "causal", "use": "Grounds the case that individual rights and payment miss the main harms, so collective governance is needed",
+     "verdict": "fits", "note": "Economic modelling of data externalities (Acemoglu et al. 2019) shows one user's data reveals others' information and depresses its price; consistent with the claim, though 'mainly' is a framing choice",
+     "sources": [{"url": "https://www.nber.org/papers/w26296", "title": "Acemoglu, Makhdoumi, Malekian, Ozdaglar, Too Much Data: Prices and Inefficiencies in Data Markets (NBER w26296)", "date": "2019-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Life360 earned nearly 20% of its 2020 revenue selling its roughly 33 million users' location data", "kind": "statistic", "use": "Shows consumer data is monetised without meaningful user control",
+     "verdict": "fits", "note": "The Markup reports $16m from location data sales, nearly 20% of 2020 revenue, 33m users",
+     "sources": [{"url": "https://themarkup.org/privacy/2021/12/06/the-popular-family-safety-app-life360-is-selling-precise-location-data-on-its-tens-of-millions-of-user", "title": "The Markup: Life360 is selling precise location data on its tens of millions of users", "date": "2021-12-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0769", "use": "Main example of horizontal harm to a group (immigrants) through commercial data sales"},
+    {"id": "C4", "text": "Union workers earn about 28% more than comparable nonunion workers, with gains of 13.1% for Black and 20.1% for Latinx workers (EPI 2020)", "kind": "statistic", "use": "Anchors the claim that unions deliver material gains, so data unions could too",
+     "verdict": "overstated", "note": "EPI's 2020 release gives a controlled union wage premium of 11.2% (13.7% Black, 20.1% Hispanic); no 28% figure there, so the headline premium is inflated though the direction holds",
+     "sources": [{"url": "https://www.epi.org/press/union-workers-are-paid-11-2-more-and-have-greater-access-to-health-insurance-and-paid-sick-days-than-their-nonunion-counterparts-policymakers-must-strengthen-workers-ability-to-form-unions/", "title": "EPI press release: Union workers are paid 11.2% more", "date": "2020-08-25", "stance": "contradicts", "read": true}]},
+    {"id": "C5", "ref": "CL-0912", "use": "Current notice-and-consent regulation is ineffective, so a new institution is needed"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Lanier and Weyl, A Blueprint for a Better Digital Society (HBR) - mediators of individual data as collective bargaining bodies", "url": "https://hbr.org/2018/09/a-blueprint-for-a-better-digital-society", "date": "2018-09", "relation": "Already proposed union-like intermediaries that bargain with platforms over members' data; DA83 differs by rejecting payment and organising unions democratically by geography", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor?", "url": "https://www.aeaweb.org/doi/10.1257/pandp.20181003", "date": "2018-05", "relation": "Data-as-labour with data unions; DA83 explicitly distinguishes its dignitarian, non-payment version", "found_by": "terms"},
+    {"id": "P3", "title": "Viljoen, Democratic Data: A Relational Theory for Data Governance", "url": "https://www.yalelawjournal.org/pdf/131.2_Viljoen_1n12myx5.pdf", "date": "2020-11", "relation": "Source of the horizontal-relations argument and call for democratic data governance; DA83 adds a concrete institutional form", "source_ref": "DA05", "found_by": "snowball"},
+    {"id": "P4", "title": "Delacroix and Lawrence, Bottom-up data trusts", "url": "https://core.ac.uk/download/286714119.pdf", "date": "2019", "relation": "Collective intermediaries pooling data rights to negotiate with controllers via trust law; DA83 does not engage this nearest institutional alternative", "source_ref": "DA06", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Acemoglu et al., Too Much Data (data externalities and mediated data sharing)", "url": "https://www.nber.org/papers/w26296", "date": "2019-09", "relation": "Economics of data externalities that underpin the horizontal-harm argument, also proposing mediated sharing", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0370", "relation": "extends"},
+    {"id": "K2", "ref": "K-0267", "relation": "critiques"},
+    {"id": "K3", "name": "Geographic data unions (informational democracy)", "description": "Democratically elected bodies, nested from local to national by geography, that hold members' data and negotiate access and permitted uses with platforms and buyers, funded by access fees rather than individual payments", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1003", "apt": true, "note": "Industrial democracy and collective bargaining against an asymmetric counterparty; apt in spirit, though labour law compels employers to bargain and nothing yet compels platforms"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1471", "resolved": true, "raised_by_paper": true, "how": "Rejects individual payment; unions fund themselves from access fees and set use rules"},
+    {"id": "O2", "text": "Opt-in or policy-based data unions cannot stop harms flowing from non-members' data (the next-door-neighbour problem)", "resolved": true, "raised_by_paper": true, "how": "Prefers geographic unions so that everyone in an area shares one set of data rules"},
+    {"id": "O3", "ref": "OB-0045", "resolved": false, "raised_by_paper": true, "how": "Leaves open whether a statute is needed or unions can be built as apps, and why platforms would have to bargain"},
+    {"id": "O4", "text": "Union members lack the data literacy to vote meaningfully on data-use policy", "resolved": false, "raised_by_paper": true, "how": "Named as a question for future work"},
+    {"id": "O5", "ref": "OB-1354", "resolved": false, "raised_by_paper": false, "how": "Not addressed: because others' data substitutes for members', a union's withholding has little leverage unless coverage is near-universal"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "For the Data Unions Make Us Strong", "where": "Part II.B heading"},
+    {"id": "Q2", "text": "The Need for Informational Democracy", "where": "title and Part II"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Data unions bargaining with platforms were proposed by Lanier and Weyl in 2018 and the horizontal argument is Viljoen's; the Note's addition is a non-payment, geographically nested, democratically elected form, a new synthesis rather than a new institution.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring":  {"score": 2, "reason": "Rests on one analogy, early labour unions and industrial democracy; it cites no working data cooperative, trust or union, and does not engage the legal duty to bargain that makes labour unions work.", "refs": ["A1"]},
+    "mechanism":  {"score": 2, "reason": "Sketches deposit, negotiation, nesting and fee funding, but omits how data collected directly by platforms would be routed through unions, what compels platforms to deal, and how elections and enforcement work; the author leaves these open.", "refs": ["K3", "O3"]},
+    "resilience": {"score": 2, "reason": "Answers commodification and the neighbour problem, but leaves the legal vehicle, member competence and the low-leverage problem of data externalities open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Student law-review Note: long, footnote-heavy, epigraphs and a labour-song pun heading; measured, human-typical academic prose."}
+}

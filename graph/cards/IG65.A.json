@@ -1,0 +1,47 @@
+{
+  "source_id": "IG65", "scorer": "A", "read_depth": "full",
+  "first_public": "2014-05", "first_public_basis": "Global Commission on Internet Governance Paper Series No. 1 (CIGI/Chatham House), May 2014",
+  "claims": [
+    {"id": "C1", "ref": "CL-0835", "use": "WCIT-12 (89 to 55) as evidence of contested multilateralism within the regime complex"},
+    {"id": "C2", "text": "The 2013 UN Group of Governmental Experts agreed that international law, including the laws of war, applies in cyberspace", "kind": "empirical",
+     "use": "Key evidence that norms for cyber conflict are slowly forming within the complex",
+     "verdict": "overstated", "note": "The 2013 GGE agreed international law and the UN Charter apply; applicability of humanitarian law (laws of war) was not agreed because China objected",
+     "sources": [{"url": "https://www.armscontrol.org/act/2013-09/un-takes-big-step-forward-cybersecurity", "title": "The UN Takes a Big Step Forward on Cybersecurity (Arms Control Today)", "date": "2013-09", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "ref": "CL-1561", "use": "Basis for calling fears of root-zone censorship and balkanization exaggerated"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Regime Complex for Climate Change (Keohane and Victor)", "url": "https://papers.ssrn.com/abstract=1643813", "date": "2010-07", "relation": "Defines the regime complex as a loosely coupled set of regimes; Nye applies it to cyberspace with new comparison dimensions", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Regime Complex for Plant Genetic Resources (Raustiala and Victor)", "url": "", "date": "2004", "relation": "Original regime complex concept", "found_by": "snowball"},
+    {"id": "P3", "title": "Networks and States: The Global Politics of Internet Governance (Mueller)", "url": "", "date": "2010", "relation": "Already mapped internet governance as a contest among states, ICANN and transnational networks beyond a UN-vs-multistakeholder binary", "found_by": "institution"},
+    {"id": "P4", "title": "The Global War for Internet Governance (DeNardis)", "url": "", "date": "2014-01", "relation": "Maps the distributed set of institutions and private actors that govern the internet", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Regime complex for cyber activities", "description": "Cyber governance as a loosely coupled set of overlapping regimes (DNS and standards, crime, war, espionage, privacy, content, human rights) compared on depth, breadth, fabric (state vs non-state control) and compliance, rather than a single regime or a UN-versus-multistakeholder contest", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0388", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Climate change regime complex", "kind": "analogy", "apt": true, "note": "Source of the analytic frame"},
+    {"id": "A2", "ref": "PR-0229", "apt": true, "note": "Nonproliferation norms took decades and kept weapon states to nine, a model for slow cyber norm growth"},
+    {"id": "A3", "ref": "PR-0656", "apt": true, "note": "Shows the multilateral split"},
+    {"id": "A4", "ref": "PR-0056", "apt": true, "note": "DNS and standards regime with high depth and breadth"},
+    {"id": "A5", "name": "Budapest Convention on Cybercrime and Wassenaar spyware export controls", "kind": "institution", "apt": true, "note": "Partial regimes with limited breadth"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Declining US hegemony will fragment cyber governance (realist view)", "resolved": true, "raised_by_paper": true, "how": "Argues the decline is overstated on weak indicators and that interdependence sustains the complex"},
+    {"id": "O2", "text": "Authoritarian control of the root zone would let states censor and balkanize the Internet", "resolved": true, "raised_by_paper": true, "how": "Censorship works elsewhere in the network, and states' interest in interoperability restrains them"},
+    {"id": "O3", "text": "Stuxnet and the Snowden revelations have destroyed the trust needed for cyber norms", "resolved": false, "raised_by_paper": true, "how": "Notes the view is contested and proposes supply-chain and design measures, without showing they rebuild trust"},
+    {"id": "O4", "text": "The internet escapes government control, so state-led regimes are beside the point", "resolved": true, "raised_by_paper": true, "how": "Shows governments shaped the internet from the start"},
+    {"id": "O5", "text": "The regime ratings rest on the author's own unsystematic judgement, so the framework describes rather than predicts", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "loosely coupled set of regimes", "where": "Introduction"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies Keohane and Victor's regime-complex frame to cyberspace with new comparison dimensions; Mueller and DeNardis had already mapped the field beyond the UN-vs-multistakeholder binary.", "refs": ["P1", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working regimes and analogies: climate, nonproliferation, ICANN, Budapest and Wassenaar, WCIT.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Mainly an analytic map; proposals (a narrow DNS treaty, double-criminality cooperation, like-minded clubs, confidence-building) are listed without design or path.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the hegemony, balkanization and cyber-libertarian objections; the trust objection and the subjectivity of its ratings stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Policy paper in an academic register: measured, hedged, typologies and a comparison table, frequent historical analogy."}
+}

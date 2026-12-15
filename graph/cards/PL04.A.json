@@ -1,0 +1,60 @@
+{
+  "source_id": "PL04", "scorer": "A", "read_depth": "full", "first_public": "2023-01", "first_public_basis": "Columbia Law Review Forum, 23-27 Jan 2023 (Penn repository 23 Jan 2023); no earlier SSRN version found",
+  "claims": [
+    {"id": "C1", "text": "AT&T's compelled interconnection and equal access did more for telecom competition than the costly breakup into regional companies", "kind": "precedent",
+     "use": "Central historical support for preferring interoperability remedies to breakups",
+     "verdict": "fits", "note": "Crandall's assessment: a narrower interconnection decree would have worked at lower cost; the view is contested but defensible",
+     "sources": [{"url": "https://www.justice.gov/archives/atr/att-divestiture-was-it-necessary-was-it-success", "title": "Crandall, The AT&T Divestiture: Was It Necessary? Was It a Success? (DOJ hearings)", "date": "2007-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Market power attaches to products: Google holds about 92% of search while Bing has about 3%", "kind": "statistic",
+     "use": "Grounds the rule that interoperability should target the dominant product, not the whole firm or all firms",
+     "verdict": "fits", "note": "StatCounter June 2022: Google 91.9%, Bing 3.2% worldwide",
+     "sources": [{"url": "https://kinsta.com/search-engine-market-share/", "title": "Kinsta, Search engine market share (StatCounter data, June 2022)", "date": "2022-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "After Trinko, refusal-to-deal liability is so narrow that broad compelled interoperability for platforms must be legislated", "kind": "causal",
+     "use": "Determines the legal path (statute vs court decree) for the remedy",
+     "verdict": "fits", "note": "Trinko calls Aspen Skiing 'at or near the outer boundary' of Section 2 and stresses no general duty to aid rivals",
+     "sources": [{"url": "https://www.law.cornell.edu/supct/html/02-682.ZS.html", "title": "Verizon v. Law Offices of Curtis V. Trinko, 540 U.S. 398 (syllabus)", "date": "2004-01", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Instagram had about 30 million users and a handful of employees when Facebook bought it, then grew to about a billion users", "kind": "statistic",
+     "use": "Illustrates nascent-rival acquisitions, motivating licensing/interoperability in place of mergers",
+     "verdict": "fits", "note": "About 30 million users and 13 employees in 2012",
+     "sources": [{"url": "https://fortune.com/2016/04/19/facebook-instagram-acquisitionheres-proof-that-instagram-was-one-of-the-smartest-acquisitions-ever/", "title": "Fortune: Instagram one of the smartest acquisitions ever", "date": "2016-04", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Kades & Scott Morton, Interoperability as a competition remedy for digital networks (Washington Center for Equitable Growth)", "url": "", "date": "2020-09", "relation": "Already proposed interoperability as the remedy for digital network monopolies; Hovenkamp adds product targeting and static/dynamic distinction", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Crémer, de Montjoye & Schweitzer, Competition Policy for the Digital Era (European Commission report)", "url": "", "date": "2019-04", "relation": "Recommended data portability and interoperability duties for dominant platforms", "found_by": "institution"},
+    {"id": "P3", "title": "Hovenkamp, Antitrust and Platform Monopoly (Yale Law Journal)", "url": "", "date": "2021", "relation": "Author's earlier case for interoperability and managerial remedies over breakups; this piece develops it", "found_by": "snowball"},
+    {"id": "P4", "title": "Stoltz, Interoperability as a Remedy in Antitrust Cases (CPI TechREG Chronicle)", "url": "https://kittens.eff.org/files/2022/11/29/5-interoperability-as-a-remedy-in-antitrust-cases-mitch-stoltz.pdf", "date": "2022-11", "relation": "Argues for interoperability remedies against gatekeepers citing Carterfone and Microsoft; less attention to when they fail", "found_by": "terms"},
+    {"id": "P5", "title": "Crandall, The AT&T divestiture: was it necessary? was it a success?", "url": "https://www.justice.gov/archives/atr/att-divestiture-was-it-necessary-was-it-success", "date": "2007-03", "relation": "Prior argument that interconnection rules, not divestiture, did the work", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Product-targeted compelled interoperability as an antitrust remedy", "description": "Courts or statutes compel dynamic interoperability or static data portability only for the dominant product of a firm, in place of breakup, preferring negotiated terms with judicial or arbitral backstops", "relation": "extends"},
+    {"id": "K2", "name": "Managerial interoperability", "description": "Restructuring a platform's internal decision making so independent sellers set their own prices and compete inside it (e.g. Amazon as a Chicago Board of Trade-style exchange policed by Sherman Act section 1)", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "AT&T 1982 decree interconnection and 1996 Telecommunications Act", "kind": "institution", "apt": true, "note": "Compelled interconnection as remedy"},
+    {"id": "A2", "name": "United States v. Terminal Railroad Association (1912)", "kind": "case", "apt": true, "note": "Nondiscriminatory access ordered instead of breakup"},
+    {"id": "A3", "name": "Associated Press v. United States (1945)", "kind": "case", "apt": true, "note": "Nondiscriminatory membership access"},
+    {"id": "A4", "name": "Microsoft final judgment (2002) API and protocol disclosure", "kind": "case", "apt": true, "note": "Compelled interoperability with rival servers and browsers"},
+    {"id": "A5", "name": "Chicago Board of Trade as a competitive exchange", "kind": "analogy", "apt": true, "note": "Model for making Amazon's marketplace internally competitive"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Breaking up dominant platforms is a cleaner, more effective remedy than compelled interoperability", "resolved": true, "raised_by_paper": true, "how": "Breakups lose scale and network economies, are unstable and re-monopolise in winner-take-all markets"},
+    {"id": "O2", "text": "Interoperability decrees are hard for courts to administer and need ongoing supervision", "resolved": true, "raised_by_paper": true, "how": "Prefers private negotiation with judicial or arbitral backstops and agency guidelines"},
+    {"id": "O3", "text": "Broad interoperability duties homogenise products and invite free riding", "resolved": true, "raised_by_paper": true, "how": "Limit to dominant products; prefer static portability for Facebook"},
+    {"id": "O4", "text": "Current refusal-to-deal doctrine (Trinko) blocks court-ordered interoperability absent a prior dealing", "resolved": false, "raised_by_paper": true, "how": "Concedes legislation is needed but offers no statutory design"},
+    {"id": "O5", "text": "Two-way data portability may entrench the largest platform as users flock to it", "resolved": false, "raised_by_paper": true, "how": "Noted as a risk only"},
+    {"id": "O6", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": "Security, privacy and fraud costs of real-time interoperability are not analysed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Market power attaches to products, not to firms.", "where": "Part IV"},
+    {"id": "Q2", "text": "Interoperability is not always a good remedy.", "where": "Part V"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Interoperability as a digital-platform remedy was already proposed (Kades and Scott Morton, the EU expert report, the author's 2021 article); product-level targeting, the static/dynamic split and managerial interoperability refine it.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring":  {"score": 5, "reason": "Explicit, apt parallels to several working remedies across a century: Terminal Railroad, AP, AT&T, Microsoft, Intel, plus an exchange analogy for Amazon.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 4, "reason": "Specifies when to use which remedy (dominant product, network effects, nonrivalrous assets), the legal route and the enforcement form; the Amazon exchange design and statutory text are only sketched.", "refs": ["Q1", "K1", "K2", "O4"]},
+    "resilience": {"score": 3, "reason": "Answers breakup, administrability and free-riding objections, but the Trinko barrier and portability entrenchment stay open and security/privacy costs are not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Dense legal-academic prose with long footnoted case discussion, measured and qualified; no AI-typical habits."}
+}

@@ -1,0 +1,45 @@
+{
+  "source_id": "DA66", "scorer": "A", "read_depth": "full", "first_public": "2006", "first_public_basis": "Book chapter in Winn (ed.), Consumer Protection in the Age of the Information Economy (Ashgate 2006); refiled with FTC Dec 2009",
+  "claims": [
+    {"id": "C1", "ref": "CL-0900", "use": "Core thesis: FIPPs were reduced to procedural notice and choice that give no substantive protection"},
+    {"id": "C2", "ref": "CL-0912", "use": "Privacy notices are rarely read (Yahoo, Excite@Home figures), so notice cannot carry choice"},
+    {"id": "C3", "text": "Gramm-Leach-Bliley privacy notices sent to consumers produced opt-out rates of about 5% or less, showing mandated choice goes unused", "kind": "statistic", "use": "Main field evidence that notice-and-choice fails in practice",
+     "verdict": "fits", "note": "Industry figures reported in 2001 put GLB opt-outs at about 5%; low uptake may also reflect poorly written notices, which Cate treats as part of the same failure",
+     "sources": [{"url": "https://www.americanbanker.com/news/dc-speaks-opt-outs-much-effort-few-takers", "title": "American Banker: Opt-Outs: Much Effort, Few Takers", "date": "2001-04-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Opt-in consent requirements are costly and draw low affirmative response, as U S West's CPNI consent trial showed", "kind": "empirical", "use": "Shows consent-based rules impose heavy costs for little protection",
+     "verdict": "fits", "note": "The Tenth Circuit (1999) records U S West's trial (28% granted, 39% hung up or declined contact) and struck the opt-in rule for ignoring opt-out; Cate's per-call and per-customer cost figures were not seen directly",
+     "sources": [{"url": "https://www2.epic.org/privacy/cpni/U.S._West_1999.pdf", "title": "U.S. West, Inc. v. FCC, 182 F.3d 1224 (10th Cir. 1999)", "date": "1999-08-18", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Schwartz, Privacy and Democracy in Cyberspace (Vanderbilt Law Review)", "url": "", "date": "1999", "relation": "Earlier critique that notice-and-consent becomes an 'autonomy trap'; Schwartz answers with participation norms, Cate with harm-based use limits", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Cate, Privacy in the Information Age (Brookings)", "url": "", "date": "1997", "relation": "Author's earlier argument for limiting privacy law to harmful uses; the chapter sharpens it into a FIPPs critique and a principle set", "found_by": "snowball"},
+    {"id": "P3", "title": "Solove, Privacy Self-Management and the Consent Dilemma", "url": "", "date": "2013", "relation": "echoes"},
+    {"id": "P4", "title": "PCAST, Big Data and Privacy: A Technological Perspective (use-based regulation)", "url": "", "date": "2014-05", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Harm-based, use-focused privacy principles", "description": "Replace notice-and-choice FIPPs with principles that regulate harmful uses of personal data (prevention of tangible harm, benefit maximisation, proportionate security and accuracy, liability for foreseeable negligent harm) rather than collection and individual consent", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0706", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0680", "apt": true, "note": "Shows the original broad FIPPs before they narrowed"},
+    {"id": "A2", "ref": "PR-0720", "apt": true, "note": "FCRA offered as a partial model of use-based regulation; GLB as notice failure"},
+    {"id": "A3", "name": "U S West CPNI opt-in rule and its 1999 court challenge", "kind": "case", "apt": true, "note": "Consent requirements' cost and low response"},
+    {"id": "A4", "name": "Credit reporting and public records operating without individual consent", "kind": "case", "apt": true, "note": "Socially valuable data flows that consent would break"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Abandoning individual consent strips people of autonomy over their own data", "resolved": true, "raised_by_paper": true, "how": "Argues consent is usually illusory or impractical and keeps it where data is not needed for the service"},
+    {"id": "O2", "text": "A tangible-harm threshold leaves dignitary, aggregate and discriminatory harms of profiling unprotected", "resolved": false, "raised_by_paper": false, "how": "Not addressed; principle 1 limits protection to tangible harms"},
+    {"id": "O3", "ref": "OB-0977", "resolved": false, "raised_by_paper": false, "how": "Low uptake may reflect poor notice design; Cate does not test better notices"},
+    {"id": "O4", "text": "Liability only for foreseeable negligent harm, with no strict liability, leaves victims of opaque data practices without remedy", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Consent critiques (Schwartz) and Cate's own harm-based view predate it; the chapter is an early, clear synthesis that later work (Solove, PCAST) echoes.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Apt history (HEW, OECD) and working regimes and cases (FCRA, GLB, CPNI, credit reporting).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 3, "reason": "Eight principles are concrete in direction, but there is no method for defining harm, no enforcement design and no pilot path.", "refs": ["K1"]},
+    "resilience": {"score": 2, "reason": "Answers the autonomy objection; leaves the scope of harm, notice redesign and remedy gaps open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Formal legal-academic chapter, historical survey then numbered principles, dense footnoted statistics."}
+}

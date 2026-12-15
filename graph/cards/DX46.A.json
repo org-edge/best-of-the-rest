@@ -1,0 +1,45 @@
+{
+  "source_id": "DX46", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-07-09", "first_public_basis": "UNDP blog post date",
+  "claims": [
+    {"id": "C1", "text": "A majority of Kenyans live in rural areas, far from service points, which raises the cost of digital ID enrolment", "kind": "statistic",
+     "use": "Grounds the call to fund outreach and mobile enrolment for at-risk communities",
+     "verdict": "fits", "note": "About 71% of Kenyans were rural in 2022 (World Bank series)",
+     "sources": [{"url": "https://www.macrotrends.net/countries/KEN/kenya/rural-population", "title": "Macrotrends: Kenya rural population (World Bank data)", "date": "2022", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Lacking an ID can block access to banking, voting and passports, and identity systems can exclude stateless people", "kind": "causal",
+     "use": "Basis for measuring exclusion and warning that DPI must not create new exclusion",
+     "verdict": "fits", "note": "Kenyan Nubians without ID cards reported being unable to bank, work, vote or get passports",
+     "sources": [{"url": "https://www.justiceinitiative.org/voices/kenyan-nubians-without-papers-who-are-you", "title": "Open Society Justice Initiative: Kenyan Nubians, without papers who are you?", "date": "2007-12-18", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "World Bank et al., Principles on Identification for Sustainable Development", "url": "", "date": "2017", "relation": "Earlier inclusion, design and governance principles for ID systems covering the same safeguards", "found_by": "institution"},
+    {"id": "P2", "title": "Kenya High Court, Nubian Rights Forum v Attorney General (Huduma Namba)", "url": "", "date": "2020-01", "relation": "Exclusion and data-protection safeguards for digital ID already set out in law", "found_by": "graph"},
+    {"id": "P3", "title": "Hosein and Nyst, Aiding Surveillance (Privacy International)", "url": "", "date": "2013", "relation": "Earlier civil-society warnings on donor-funded ID system risks and the safeguards they need", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0036", "relation": "describes"},
+    {"id": "K2", "name": "Universal DPI Safeguards Framework (UN OSET/UNDP)", "description": "Multistakeholder, iteratively developed framework of safeguards (inclusion, redress, transparency, privacy, participation) for digital public infrastructure", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0061", "kind": "case", "apt": true, "note": "Kenya digital ID enrolment and exclusion context the consultations drew on, though not named"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0255", "resolved": false, "raised_by_paper": true, "how": "Says principles are not enough and calls for tools and processes, without enforcement"},
+    {"id": "O2", "text": "Digitising existing practices without assessing risks backfires", "resolved": true, "raised_by_paper": true, "how": "Proposes risk assessment, analog fallbacks and time to build trust"},
+    {"id": "O3", "ref": "OB-0017", "resolved": false, "raised_by_paper": false, "how": "Government incentives to surveil or exclude are not discussed"},
+    {"id": "O4", "text": "Funding inclusion measures (outreach, analog channels, ongoing consultation) strains the budgets of the governments adopting DPI", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "principles are not enough.", "where": "insight 5"},
+    {"id": "Q2", "text": "DPI must not cause new forms of exclusion", "where": "insight 2"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Consultation findings restate safeguards set out earlier in the ID Principles, case law and civil-society work on ID exclusion.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 2, "reason": "Rests on consultation testimony and one Kenyan context, with no named working precedents for the safeguards proposed.", "refs": ["A1", "C1"]},
+    "mechanism": {"score": 2, "reason": "Mostly goals and a list of safeguards (mobile enrolment, tokenisation, access notifications); no institutional mechanism, owner or enforcement.", "refs": ["Q1", "K2"]},
+    "resilience": {"score": 2, "reason": "Only the risk-of-hasty-digitisation objection is answered; enforcement, state misuse and cost are open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short institutional blog, numbered 'insights', earnest consultative tone, list-heavy."}
+}

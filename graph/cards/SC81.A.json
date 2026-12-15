@@ -1,0 +1,53 @@
+{
+  "source_id": "SC81", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-12", "first_public_basis": "Niskanen Center report, December 2024",
+  "claims": [
+    {"id": "C1", "ref": "CL-1171", "use": "federal hiring rests on self-assessment and often fails, the basis for the hiring agenda"},
+    {"id": "C2", "ref": "CL-0976", "use": "more in-house staff lowers infrastructure costs (Liscow), the case for investing in internal competence"},
+    {"id": "C3", "text": "Environmental impact statements take more than four years on average to complete", "kind": "statistic",
+     "use": "evidence of procedural bloat",
+     "verdict": "fits", "note": "CEQ (2020): average 4.5 years, median 3.5 years from notice of intent to record of decision (2010-2018)",
+     "sources": [{"url": "https://nepa.gov/sites/default/files/documents/CEQ_EIS_Timeline_Report_2020-6-12.pdf", "title": "CEQ Environmental Impact Statement Timelines (2010-2018)", "date": "2020-06-12", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1325", "use": "Universal Credit's failed traditional build and turnaround, the case for the product model"},
+    {"id": "C5", "ref": "CL-1437", "use": "the civil service has not been comprehensively reformed since 1978"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Code for America, New America and Beeck Center, Delivery-Driven Policy", "url": "", "date": "2019-11", "relation": "already proposed closing the loop between policy and delivery through short feedback cycles", "source_ref": "DG17", "found_by": "graph"},
+    {"id": "P2", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "the authors' own earlier diagnosis (cascade of rigidity, procedure over outcomes), which this report turns into an agenda", "found_by": "terms"},
+    {"id": "P3", "title": "Greenway, Terrett, Bracken and Loosemore, Digital Transformation at Scale", "url": "", "date": "2018", "relation": "earlier statement of product-model funding and in-house digital capability", "found_by": "terms"},
+    {"id": "P4", "title": "Lindsey, State Capacity: What Is It, How We Lost It, And How to Get It Back", "url": "", "date": "2021-11", "relation": "earlier Niskanen diagnosis of proceduralism eroding capacity", "source_ref": "SC07", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0527", "relation": "extends"},
+    {"id": "K2", "ref": "K-0495", "relation": "extends"},
+    {"id": "K3", "ref": "K-0446", "relation": "describes"},
+    {"id": "K4", "name": "Four-fault diagnosis of government capacity", "description": "Capacity failure framed as a stuck brake (the pacing problem), loose steering (cascade of rigidity, open loop from implementation to law), too many destinations (tradeoff denial) and abdicated navigation (outsourced competence), each matched to a reform track for the White House, Congress and civil society", "relation": "proposes"},
+    {"id": "K5", "ref": "K-0743", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0601", "apt": true, "note": "UK central digital capability and test-and-learn"},
+    {"id": "A2", "ref": "PR-1067", "apt": true, "note": "Universal Credit turnaround under a product model"},
+    {"id": "A3", "ref": "PR-0795", "apt": true, "note": "speed when procedure is set aside"},
+    {"id": "A4", "ref": "PR-0748", "apt": true, "note": "mission-focused delivery under pressure"},
+    {"id": "A5", "name": "NSW Digital Restart Fund (2019-)", "kind": "institution", "apt": true, "note": "product-style digital funding that grew from $100m to $2.1bn"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Procedural rules protect against bias and corruption, so cutting them invites abuse", "resolved": true, "raised_by_paper": true, "how": "a three-question test (what harm, does it address it, is it worth the cost): reform rather than abolish"},
+    {"id": "O2", "ref": "OB-1125", "resolved": false, "raised_by_paper": true, "how": "answered only by saying the current system already punishes reasonable deviation"},
+    {"id": "O3", "text": "Trust between Congress and agencies is too low for feedback-based oversight to work", "resolved": false, "raised_by_paper": true, "how": "concedes it may sound naive; proposes 'bilateral disarmament' without a mechanism"},
+    {"id": "O4", "ref": "OB-0958", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Government has a pacing problem.", "where": "Part 3 diagnosis"},
+    {"id": "Q2", "text": "simply no longer fit for the jobs we need them to do", "where": "introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Synthesises Delivery-Driven Policy, Recoding America and the product-model literature. The four-fault diagnosis and actor-by-actor agenda are a new framing, not a new mechanism.", "refs": ["P1", "P2", "K4"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents: GDS, the Universal Credit reset, the NSW Digital Restart Fund, I-95 and Warp Speed.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Some concrete levers (sunset self-assessments within two years, PRA and APA reform, product funding, TMF). The 'close the loop' track is mostly aspiration with no pilot path.", "refs": ["K4", "A5", "O3"]},
+    "resilience": {"score": 2, "reason": "Answers the procedural-safeguards objection. Leaves patronage risk and inter-branch trust open, and misses the risk that a hostile administration would turn the flexibility to other ends.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long agenda-setting report; metaphor-driven structure (brake, steering, destinations, navigation), anecdotes, bulleted recommendations by actor."}
+}

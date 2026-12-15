@@ -1,0 +1,54 @@
+{
+ "source_id": "DG77", "scorer": "A", "read_depth": "full",
+ "first_public": "2025-04-17", "first_public_basis": "Date of written testimony to the Vermont House committee",
+ "claims": [
+  {"id": "C1", "ref": "CL-1144", "use": "large custom projects (over $6M) rarely succeed, so no contract should exceed $10M"},
+  {"id": "C2", "text": "Rhode Island's Deloitte-built UHIP grew from a $100M contract to $364M, launched late in September 2016 by big-bang cutover, and cut off SNAP and Medicaid benefits after staff layoffs",
+   "kind": "precedent", "use": "main case study of how large-project funding and oversight fail",
+   "verdict": "fits", "note": "Contemporary reporting confirms the $364M figure, the September 2016 launch, weeks-long benefit delays and layoffs of processing staff; the $100M original figure was not checked.",
+   "sources": [{"url": "https://thepublicsradio.org/post/raimondo-faults-vendor-deloitte-delivering-defective-uhip-system", "title": "The Public's Radio, Raimondo faults vendor Deloitte for delivering defective UHIP system", "date": "2017-02-15", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Per Flyvbjerg's analysis of OMB data, government IT projects on average exceeded their cost estimates by over three times",
+   "kind": "statistic", "use": "evidence that large IT budgets are systematically unreliable",
+   "verdict": "misused", "note": "Budzier and Flyvbjerg's study of 1,355 public-sector IT projects found the typical project had no cost overrun, with a fat tail of 18% exceeding 25%; the average is not over 3x.",
+   "sources": [{"url": "https://arxiv.org/abs/1304.4525", "title": "Budzier and Flyvbjerg, Double whammy: how ICT projects are fooled by randomness and screwed by political intent", "date": "2013-04", "stance": "contradicts", "read": true}]},
+  {"id": "C4", "text": "A DoD study of $35B in custom software found 46% met contract requirements but did not meet end-user needs",
+   "kind": "statistic", "use": "evidence that requirements-driven contracts miss user needs",
+   "verdict": "unverifiable", "note": "A figure repeated from a 1990s DoD briefing; the original study could not be located.", "sources": []}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Agile modular procurement for government software (graph concept K-0511; 18F modular contracting guidance)", "url": "", "date": "2019", "relation": "Same prescription of small, short, multi-vendor contracts with a product owner; the testimony packages it for a state legislature", "found_by": "graph"},
+  {"id": "P2", "title": "New digital government orthodoxy (graph concept K-0743)", "url": "", "date": "2011", "relation": "Agile, user-centred, modular, in-house doctrine the five pillars restate", "found_by": "graph"},
+  {"id": "P3", "title": "Lifecycle funding and ownership of public digital services (graph concept K-0519)", "url": "", "date": "2023", "relation": "Operating rather than capital funding of software with a single owner", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0511", "relation": "describes"},
+  {"id": "K2", "ref": "K-0519", "relation": "describes"},
+  {"id": "K3", "ref": "K-0743", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Rhode Island UHIP / RIBridges failure (2016-2017)", "kind": "case", "apt": true, "note": "Big-bang vendor build that failed users"},
+  {"id": "A2", "name": "State digital service teams in Pennsylvania, Colorado and New Jersey", "kind": "institution", "apt": true, "note": "Models for expanding Vermont's ADS"},
+  {"id": "A3", "name": "Private-sector agile practice (most professional developers use agile)", "kind": "analogy", "apt": true, "note": "Shows the practice is standard outside government"},
+  {"id": "A4", "name": "Containerisation of shipping", "kind": "analogy", "apt": true, "note": "Standardised modular units cut costs; illustrative only"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The vendor is accountable for delivery, so the state need not hold itself accountable", "resolved": true, "raised_by_paper": true, "how": "Shows UHIP's vendor was paid more after failure, so accountability must sit in government"},
+  {"id": "O2", "text": "A compliant process is enough to protect the state", "resolved": true, "raised_by_paper": true, "how": "UHIP followed the rules and still failed; oversight must look at working software (demos)"},
+  {"id": "O3", "text": "Some systems are inherently big and need big contracts", "resolved": true, "raised_by_paper": true, "how": "Modular, loosely coupled components with several vendors reduce risk and lock-in"},
+  {"id": "O4", "ref": "OB-1464", "resolved": true, "raised_by_paper": true, "how": "Expand ADS with coders, designers, researchers and a contracting officer"},
+  {"id": "O5", "ref": "OB-1950", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Demos, not memos", "where": "executive actions"},
+  {"id": "Q2", "text": "did not have the capacity to recognize Deloitte's shortcomings", "where": "UHIP case, quoting 2017 assessment"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Restates established modular-procurement and digital-service doctrine, much of it the author's own earlier work, for a new audience.", "refs": ["P1", "P2", "P3"]},
+  "anchoring": {"score": 4, "reason": "A well-documented state case (UHIP) and working state digital teams anchor the recommendations.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 4, "reason": "Concrete, testable executive and legislative levers (a $10M cap, 3-year terms, fortnightly demos, a product owner, opex budgeting, an expanded ADS) that a state can adopt now.", "refs": ["K1", "K2", "Q1"]},
+  "resilience": {"score": 4, "reason": "Answers vendor accountability, compliance, scale and capacity objections; leaves open whether agile holds at scale without skilled staff.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Plain, direct testimony with a narrative case study, bulleted recommendations and a few memorable slogans."}
+}

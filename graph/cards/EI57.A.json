@@ -1,0 +1,54 @@
+{
+ "source_id": "EI57", "scorer": "A", "read_depth": "full",
+ "first_public": "2019-09", "first_public_basis": "Report released 26 September 2019 (cover dated August 2019)",
+ "claims": [
+  {"id": "C1", "text": "Voting equipment examined at the Village is still used in US elections, including paperless machines that will be used in 2020",
+   "kind": "empirical", "use": "Makes the vulnerability findings relevant to real elections rather than obsolete hardware",
+   "verdict": "fits", "note": "Brennan Center estimate reported in August 2019: about 16 million voters in at least eight states on paperless machines in 2020; per-model state counts (e.g. AutoMARK in 28 states) not checked individually",
+   "sources": [{"url": "https://www.technologyreview.com/2019/08/13/238715/16-million-americans-will-vote-on-hackable-paperless-voting-machines/", "title": "MIT Technology Review: 16 million Americans will vote on hackable paperless voting machines", "date": "2019-08-13", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "DRE touchscreen machines without a voter-verifiable paper record cannot support reliable or auditable elections and should be phased out",
+   "kind": "causal", "use": "Basis for the main recommendation to retire DREs",
+   "verdict": "fits", "note": "The National Academies (Sept 2018) recommended removing machines that cannot support independent audits and moving to human-readable paper ballots by 2020",
+   "sources": [{"url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report", "title": "National Academies: Securing the Vote (news release)", "date": "2018-09-06", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-0801", "use": "Underpins the claim that paper ballots with risk-limiting audits can secure elections despite vulnerable machines"},
+  {"id": "C4", "text": "Hybrid and ballot-marking devices increase the risk of undetectable attacks because the printed record may not match the voter's choice",
+   "kind": "causal", "use": "Basis for warning against hybrid machines and favouring hand-marked ballots",
+   "verdict": "fits", "note": "Appel, DeMillo and Stark argued in April 2019 that BMD output is not meaningfully auditable because voters rarely check printouts",
+   "sources": [{"url": "https://blog.citp.princeton.edu/2019/04/22/bmds-are-not-meaningfully-auditable", "title": "Freedom to Tinker: BMDs are not meaningfully auditable", "date": "2019-04-22", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "California Secretary of State Top-to-Bottom Review of voting systems", "url": "", "date": "2007-08", "relation": "Earlier hands-on security review finding exploitable flaws in certified machines and recommending paper and audits; EI57 repeats the exercise on equipment in use in 2019", "found_by": "vocabulary"},
+  {"id": "P2", "title": "National Academies: Securing the Vote", "url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report", "date": "2018-09", "relation": "Same recommendations (paper ballots, RLAs, retire unauditable machines); EI57 adds fresh device-level evidence", "found_by": "terms"},
+  {"id": "P3", "title": "Lindeman and Stark: A Gentle Introduction to Risk-Limiting Audits", "url": "", "date": "2012", "relation": "Source of the audit mechanism EI57 relies on", "found_by": "graph"},
+  {"id": "P4", "title": "DEF CON 26 Voting Village report", "url": "https://harris.uchicago.edu/files/cpi_-_def_con_26_voting_village_report_-_final_4.pdf", "date": "2018-09", "relation": "Prior year's report with the same method and recommendations", "found_by": "terms"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0399", "relation": "describes"},
+  {"id": "K2", "ref": "K-0385", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-1312", "apt": true, "note": "Earlier Voting Village hands-on testing"},
+  {"id": "A2", "ref": "PR-0650", "apt": true, "note": "Colorado shows RLAs are workable at state scale"},
+  {"id": "A3", "name": "National Academies Securing the Vote report (2018)", "kind": "institution", "apt": true, "note": "Expert consensus on paper ballots and audits"},
+  {"id": "A4", "name": "Maryland ballot-image audit", "kind": "case", "apt": true, "note": "Example of independent post-election verification"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Unlimited physical access in a hacking village is unrealistic, so findings overstate real-world risk", "resolved": true, "raised_by_paper": true, "how": "Attacks used cheap common tools feasible in polling places, and maintenance logs show routine physical access to devices"},
+  {"id": "O2", "ref": "OB-1278", "resolved": false, "raised_by_paper": true, "how": "Calls for federal funding but gives no costing or funding design"},
+  {"id": "O3", "ref": "OB-0875", "resolved": false, "raised_by_paper": false, "how": "Warns against BMDs without addressing accessibility needs"},
+  {"id": "O4", "text": "Devices tested may run older versions or configurations than those certified and deployed, so specific flaws may already be fixed", "resolved": false, "raised_by_paper": false, "how": "Notes units differed but does not establish which versions are in the field"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "cannot be used to conduct reliable or auditable elections", "where": "Recommendations, on DREs"},
+  {"id": "Q2", "text": "should be avoided because they increase the risk of undetectable attacks", "where": "Recommendations, on hybrid machines"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "New device findings, but the idea (paper ballots, RLAs, retire DREs, caution on BMDs) restates the National Academies, earlier state reviews and the previous Village report.", "refs": ["P1", "P2", "P4"]},
+  "anchoring": {"score": 4, "reason": "Recommendations rest on apt working precedents: Colorado RLAs, the National Academies consensus and earlier hands-on testing.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Points to a tested mechanism (paper plus RLAs) but the report itself lists recommendations without implementation, funding or sequencing detail.", "refs": ["C3", "K1"]},
+  "resilience": {"score": 2, "reason": "Answers the physical-access objection, but cost, accessibility and whether tested versions match deployed ones stay open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Technical findings report with device-by-device sections and appended speaker remarks; direct, occasionally alarmed, US spelling."}
+}

@@ -1,0 +1,54 @@
+{
+ "source_id": "SC28", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-02-18", "first_public_basis": "Persuasion Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Americans distrust government more than citizens of most other advanced democracies (Lipset)",
+   "kind": "empirical", "use": "root cause: distrust drives the accretion of constraints and veto points",
+   "verdict": "fits", "note": "US federal trust (27%) ranks 31st of 39 on the OECD question; published after the post but consistent with long-run comparisons.",
+   "sources": [{"url": "https://ourpublicservice.org/know-the-facts/blog/how-trust-in-us-government-compares-with-democracies-from-around-the-world", "title": "Partnership for Public Service, How trust in U.S. government compares with democracies around the world", "date": "2026-07-23", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The Administrative Procedure Act requires a published proposed rule with a 90-day comment period, and agencies can be sued over inadequate responses to comments",
+   "kind": "empirical", "use": "example of procedure that slows government action",
+   "verdict": "overstated", "note": "The APA sets no fixed comment period; agencies typically allow 30-60 days. The litigation point holds.",
+   "sources": [{"url": "https://uploads.federalregister.gov/uploads/2013/09/The-Rulemaking-Process.pdf", "title": "Office of the Federal Register, A Guide to the Rulemaking Process", "date": "2011", "stance": "contradicts", "read": true}]},
+  {"id": "C3", "text": "The US relies on private lawsuits ('private attorneys general') to enforce many laws far more than other democracies",
+   "kind": "empirical", "use": "a source of slow, costly litigation and veto points",
+   "verdict": "fits", "note": "Farhang: private suits are about 97% of lawsuits enforcing federal law, a design Congress chose; Kagan calls US adversarial legalism distinctive.",
+   "sources": [{"url": "https://press.princeton.edu/books/paperback/9780691143828/the-litigation-state", "title": "Farhang, The Litigation State (Princeton UP)", "date": "2010-08", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Bagley shows progressives also treat procedural correctness as a source of legitimacy, which encumbers the state",
+   "kind": "empirical", "use": "makes the diagnosis two-sided, not just a right-wing story",
+   "verdict": "fits", "note": "Bagley's 2019 article says some liberals want more procedure and questions letting procedural rules hobble agencies.",
+   "sources": [{"url": "https://core.ac.uk/download/270046048.pdf", "title": "Bagley, The Procedure Fetish (Michigan Law Review)", "date": "2019", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Fukuyama, Political Order and Political Decay", "url": "", "date": "2014-09", "relation": "Author's own book introducing 'vetocracy' and the US over-constraint diagnosis; the post restates it.", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Bagley, The Procedure Fetish", "url": "https://core.ac.uk/download/270046048.pdf", "date": "2019-01", "relation": "Procedure as a drag on agencies and its liberal defenders. Cited.", "found_by": "snowball"},
+  {"id": "P3", "title": "Kagan, Adversarial Legalism: The American Way of Law", "url": "", "date": "2001", "relation": "US reliance on litigation and private enforcement. Not cited.", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Teles, Kludgeocracy in America", "url": "", "date": "2013", "relation": "Accumulated complexity and veto points in US policy. Not cited.", "found_by": "vocabulary"},
+  {"id": "P5", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "Procedural accretion and risk aversion as causes of delivery failure. Not cited.", "found_by": "vocabulary"},
+  {"id": "P6", "title": "Klein and Thompson, Abundance", "url": "", "date": "2025-03", "relation": "Left-procedural obstruction of building; close overlap. Not cited.", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0446", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0747", "apt": true, "note": "Apollo as proof the US once had this capacity."},
+  {"id": "A2", "name": "Federal Acquisition Regulation and bid protests", "kind": "institution", "apt": true, "note": "Procurement rules as veto points."},
+  {"id": "A3", "name": "APA notice-and-comment rulemaking", "kind": "institution", "apt": true, "note": "Procedure enabling litigation over rules."}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The real problem is an unaccountable 'deep state' of unelected bureaucrats, not over-constraint", "resolved": true, "raised_by_paper": true, "how": "Argues the evidence points to too many constraints and too little delegated authority, conceding isolated cases."},
+  {"id": "O2", "ref": "OB-0957", "resolved": false, "raised_by_paper": true, "how": "Promises 'new accountability mechanisms' without saying what they are."},
+  {"id": "O3", "ref": "OB-1028", "resolved": false, "raised_by_paper": true, "how": "Leans on Bagley's critique but does not show which procedural rights can go without harming affected communities."},
+  {"id": "O4", "text": "Delegating more authority now could be used arbitrarily or for partisan ends, as the DOGE firings he criticises show", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [{"id": "Q1", "text": "slower and far more costly", "where": "procurement passage"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Restates the author's own vetocracy thesis and Bagley's procedure critique, which Kagan, Teles, Pahlka and Abundance already develop.", "refs": ["P1", "P2", "P3", "P6", "K1"]},
+  "anchoring": {"score": 3, "reason": "Apt institutional examples of the problem (FAR, notice-and-comment) and one positive precedent (Apollo); no worked case of successful de-proceduralisation.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Cull veto points, delegate authority and add accountability are goals; which veto points and what accountability are left unstated.", "refs": ["O2"]},
+  "resilience": {"score": 2, "reason": "Answers the deep-state diagnosis but leaves anti-corruption, community-protection and abuse-of-delegation objections open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Clear op-ed prose by a senior scholar; historical narrative, coined term, no drama, few numbers."}
+}

@@ -1,0 +1,190 @@
+{
+ "source_id": "IG38",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-05-02",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "W3C became an independent public-interest non-profit in 2023, after operating as a consortium hosted by academic institutions",
+   "kind": "empirical",
+   "use": "Context for why the AB's role needs redefining",
+   "verdict": "fits",
+   "note": "W3C announced its relaunch as a public-interest non-profit on 31 January 2023",
+   "sources": [
+    {
+     "url": "https://www.w3.org/press-releases/2023/w3c-le-launched",
+     "title": "W3C re-launched as a public-interest non-profit organization",
+     "date": "2023-01-31",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The TAG under the author's co-chairmanship codified the Ethical Web Principles and positioned itself as a design authority",
+   "kind": "precedent",
+   "use": "Track record showing soft-power leadership works",
+   "verdict": "fits",
+   "note": "The TAG developed the Ethical Web Principles, published as a W3C Statement on 12 December 2024",
+   "sources": [
+    {
+     "url": "https://www.w3.org/blog/2024/w3c-statement-on-ethical-web-principles-guides-the-community-to-build-a-better-web",
+     "title": "W3C Statement on Ethical Web Principles",
+     "date": "2024-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The Advisory Board has struggled to define its role and there is infighting among the AB, the W3C Team and the Board",
+   "kind": "empirical",
+   "use": "The problem the candidacy promises to fix",
+   "verdict": "unverifiable",
+   "note": "Asserted without specifics; no public record found either way",
+   "sources": []
+  },
+  {
+   "id": "C4",
+   "text": "At the April 2024 Advisory Committee meeting in Hiroshima the UN human rights office urged W3C to put people's rights at the centre of its processes",
+   "kind": "empirical",
+   "use": "Shows outside pressure for a human rights methodology",
+   "verdict": "fits",
+   "note": "A contemporaneous attendee report of the Hiroshima AC meeting includes an OHCHR presentation",
+   "sources": [
+    {
+     "url": "https://tantek.com/2024/105",
+     "title": "Tantek Celik notes on W3C AC meeting, Hiroshima",
+     "date": "2024-04-14",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "RFC 8280: Research into Human Rights Protocol Considerations (IETF HRPC)",
+   "url": "https://www.rfc-editor.org/rfc/rfc8280",
+   "date": "2017-10",
+   "relation": "Already builds human rights review into protocol design at a sister standards body; the post proposes the same for W3C without method",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "OHCHR report on human rights and technical standard-setting processes (A/HRC/53/42)",
+   "url": "",
+   "date": "2023-06",
+   "relation": "Recommends standards bodies adopt human rights due diligence; the post echoes the call",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Further Aligning W3C's Program of Technical Work with Human Rights (AB Group Note, eds. Appelquist and de Vries)",
+   "url": "https://www.w3.org/TR/furthering-human-rights/",
+   "date": "2026-08-04",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0545",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0586",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "W3C TAG reforms (design reviews, GitHub workflow, breakouts, TAG Associates)",
+   "kind": "case",
+   "apt": true,
+   "note": "The author's own experience that a body can lead by output without formal power"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1483",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0285",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "A soft-power Advisory Board with no formal authority cannot settle conflicts with the Board of Directors and the Team that it says need to stop",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "shouldn't seek additional formal power, but rather should be leading through its output",
+   "where": "Rebooting the AB"
+  },
+  {
+   "id": "Q2",
+   "text": "That needs to stop.",
+   "where": "On AB infighting"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Human rights review in standards bodies predates the post (IETF HRPC, OHCHR 2023); it applies that call to the W3C AB with no new design.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "One apt precedent, the author's own TAG reforms; no comparison with other standards bodies' human rights work.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "Goals (build in human rights, reboot the AB, end infighting) with no process, owner or test.",
+   "refs": [
+    "Q1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Engages no objections, including the remit and enforcement objections the field already records.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short first-person campaign statement; anecdotal opening, warm tone, bullet-free narrative, few sources."
+ }
+}

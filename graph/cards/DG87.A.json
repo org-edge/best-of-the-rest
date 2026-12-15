@@ -1,0 +1,41 @@
+{
+  "source_id": "DG87", "scorer": "A", "read_depth": "full", "first_public": "2013-10-18", "first_public_basis": "Blog post date",
+  "claims": [
+    {"id": "C1", "text": "HealthCare.gov's launch failed, with enrollment data sent to insurers riddled with errors so applications had to be checked by phone", "kind": "empirical", "use": "The failure the post explains",
+     "verdict": "fits", "note": "Insurers reported missing and corrupted nightly 834 enrollment files in the first week",
+     "sources": [{"url": "https://www.insurancejournal.com/news/national/2013/10/08/307474.htm", "title": "Insurers Worried About Data From Federal Health Exchange", "date": "2013-10-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "HealthCare.gov was built by CGI, a large IT consultancy, and government tech procurement is dominated by a few big contractors with little incentive to change", "kind": "causal", "use": "Core causal explanation: consultancy procurement produces bad custom software",
+     "verdict": "fits", "note": "CGI Federal was the prime contractor; contemporaneous accounts described burdensome contracting that favours lobbying-savvy incumbents",
+     "sources": [{"url": "https://www.npr.org/sections/alltechconsidered/2013/10/08/230424841/health-exchange-tech-problems-point-to-a-thornier-issue", "title": "NPR: Health exchange tech problems point to a thornier issue", "date": "2013-10-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "HealthCare.gov was not an especially hard project: its integration with insurers used simple daily files, and Massachusetts's exchange had comparable logic", "kind": "empirical", "use": "Shifts blame from inherent difficulty to contractor and management quality",
+     "verdict": "overstated", "note": "Insurer integration was batch files, but the project also needed near real-time eligibility verification through the federal data hub, which GAO flagged as unfinished and risky before launch",
+     "sources": [{"url": "https://www.gao.gov/products/GAO-13-601", "title": "GAO-13-601 Patient Protection and Affordable Care Act: CMS has made progress but much remains", "date": "2013-06-19", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Brooks, The Mythical Man-Month", "url": "", "date": "1975", "relation": "Earlier account that adding cheap staff to software projects hurts and a few strong programmers dominate output", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Institute for Government, System Error: Fixing the flaws in government IT", "url": "", "date": "2011-03", "relation": "Earlier diagnosis of large-contractor oligopoly and big custom projects in government IT", "found_by": "institution"},
+    {"id": "P3", "title": "Johnson, Startup America by stopping the IT cartel (Fortune)", "url": "https://fortune.com/2011/07/21/startup-america-by-stopping-the-it-cartel/", "date": "2011-07-21", "relation": "Earlier argument that a few incumbent contractors dominate federal IT procurement", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Standish Group CHAOS Report", "url": "", "date": "1994", "relation": "Earlier evidence that large custom software projects usually fail", "found_by": "vocabulary"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0712", "relation": "describes"}, {"id": "K2", "ref": "K-0847", "relation": "describes"}],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0635", "kind": "case", "apt": true, "note": "The case analysed"},
+    {"id": "A2", "name": "Corporate custom software built by IT consultancies", "kind": "analogy", "apt": true, "note": "Author's industry experience of the same failure pattern in insurance IT"},
+    {"id": "A3", "name": "Massachusetts Health Connector (Romney-era exchange)", "kind": "case", "apt": false, "note": "Used to suggest the federal build was simple, but it lacked the federal eligibility-verification integration"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "HealthCare.gov failed because the project was inherently very hard", "resolved": false, "raised_by_paper": true, "how": "Answered in a footnote by pointing to simple insurer integration, but ignores the federal data hub"},
+    {"id": "O2", "ref": "OB-0163", "resolved": false, "raised_by_paper": false, "how": "Late, politically driven requirement decisions by CMS are not considered as a cause"},
+    {"id": "O3", "ref": "OB-2214", "resolved": false, "raised_by_paper": false, "how": "Whether buying finished products generalises to novel government requirements is not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Neither side has any real incentive for things to change.", "where": "procurement paragraph"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates known diagnoses: contractor oligopoly in government IT, failure of large custom projects and the productivity gap between strong and weak programmers.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Draws aptly on the author's own industry experience of consultancy-built software, but the Massachusetts comparison is inapt.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "A plausible causal account of failure (lowest bidder on promises, hourly billing with cheap staff, sunk costs, captured procurement); the remedy (buy products, put tech-literate people in charge) is only implied.", "refs": ["Q1", "C2"]},
+    "resilience": {"score": 1, "reason": "The one objection raised is answered with an overstated claim; political and requirements causes are not considered.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Informal first-person blog with industry anecdote, blunt language ('crappy work') and a technical footnote."}
+}

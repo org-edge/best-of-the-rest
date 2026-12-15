@@ -1,0 +1,176 @@
+{
+ "source_id": "SC44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-03-19",
+ "first_public_basis": "IfG comment post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Reform UK reportedly plans to replace top civil servants (permanent secretaries and directors general) with political appointees, outsiders or officials seen as more suitable",
+   "kind": "empirical",
+   "use": "The plan being criticised",
+   "verdict": "fits",
+   "note": "Guardian 14 March 2026 confirms the permanent secretary plan; directors general not mentioned in the copy read",
+   "sources": [
+    {
+     "url": "https://www.inkl.com/news/reform-uk-government-would-replace-top-civil-servants-with-policy-believers",
+     "title": "Reform UK government would replace top civil servants with policy 'believers' (Guardian via inkl)",
+     "date": "2026-03-14",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Germany's two most senior federal civil service ranks are political appointments, a system that evolved over two centuries",
+   "kind": "precedent",
+   "use": "Concedes a working counterexample while arguing it cannot be copied overnight",
+   "verdict": "fits",
+   "note": "State secretaries and directors-general are political civil servants, retirable at will; origin in Prussia 1849",
+   "sources": [
+    {
+     "url": "https://civilserviceworld.com/in-depth/article/party-time-exploring-germanys-system-of-political-civil-servants",
+     "title": "Party time: exploring Germany's system of political civil servants (Jann)",
+     "date": "2021-08-18",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The Conservatives offer a headcount target of returning the civil service to 2016 levels",
+   "kind": "empirical",
+   "use": "Contrast with other parties' reform offers",
+   "verdict": "fits",
+   "note": "Stride pledge, October 2025",
+   "sources": [
+    {
+     "url": "https://www.civilserviceworld.com/news/article/cheap-unions-slam-tories-latest-pledge-to-bring-headcount-down-to-2016-levels",
+     "title": "'Cheap': Unions slam Tories' latest pledge to slash civil service headcount",
+     "date": "2025-10-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0898",
+   "use": "Underpins the claim that removing experienced career leaders and politicising the top weakens capacity"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Organizing Leviathan: Politicians, Bureaucrats, and the Making of Good Government (Dahlstrom and Lapuente)",
+   "url": "https://www.cambridge.org/core/books/organizing-leviathan/0A385FC7DA4A66FAB449A648D6FB8808",
+   "date": "2017",
+   "relation": "Already shows separating political and bureaucratic careers sustains frank advice and good government; the post applies this to Reform UK",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "The Politics of Presidential Appointments: Political Control and Bureaucratic Performance (Lewis)",
+   "url": "",
+   "date": "2008",
+   "relation": "Evidence that politicised management lowers programme performance",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Wholesale politicisation of top civil service tiers",
+   "description": "Replacing the top career ranks of the civil service with politically aligned appointees on a change of government, as distinct from targeted removal of poor performers",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0391",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "German political civil servants (politische Beamte)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Shows a political top layer can work but rests on long evolution and conventions"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0955",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Agrees governments should remove poor performers and reshape the top, but targeted, not wholesale"
+  },
+  {
+   "id": "O2",
+   "text": "Senior civil servants obstruct an elected government's agenda, so replacing them is needed to deliver",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Officials who cannot serve the government should resign; promotion by belief kills frank advice"
+  },
+  {
+   "id": "O3",
+   "text": "Incremental civil service reform has repeatedly stalled, so only a shock replacement can break institutional inertia",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Notes reform has stalled but gives no route that avoids stalling again"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "would be a big mistake",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies established findings on politicisation and separate careers (Dahlstrom and Lapuente, Lewis) to a new political plan; no new idea.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "One apt precedent (Germany), used fairly, but no cases of purges (e.g. US) and their results.",
+   "refs": [
+    "A1",
+    "C4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Alternative reform is named (bold, joint, led by named ministers) without levers, sequence or test.",
+   "refs": [
+    "Q1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the poor-performer and obstruction objections; the stalled-reform objection, its strongest, is left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short think-tank comment: measured, balanced 'yes, but' structure, links to own reports, no drama."
+ }
+}

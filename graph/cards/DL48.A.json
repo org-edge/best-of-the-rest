@@ -1,0 +1,54 @@
+{
+  "source_id": "DL48", "scorer": "A", "read_depth": "full", "first_public": "2021-07-05", "first_public_basis": "Medium byline date (metadata shows 21 Jul 2021)",
+  "claims": [
+    {"id": "C1", "text": "Kenya's 2010 Constitution makes participation, transparency and accountability national values, and the Public Finance Management Act 2012 requires published budget information, public participation in budgeting and regular reporting", "kind": "empirical", "use": "Legal basis for treating TPA as mandatory in devolved counties",
+     "verdict": "fits", "note": "World Bank review confirms the Constitution and new legal framework place strong emphasis on public participation; Article 10 lists these values",
+     "sources": [{"url": "https://openknowledge.worldbank.org/entities/publication/f5d3d6b2-279f-5482-a31f-6715355eec44/full", "title": "World Bank: Basic Requirements for Public Participation in Kenya's Legal Framework", "date": "2015-02-27", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In West Pokot, moving budget meetings closer to communities raised women's share of participants from about 11% to about 35%", "kind": "statistic", "use": "Main evidence that representation, not fixed thresholds, should guide participation design",
+     "verdict": "fits", "note": "World Bank (2016) reports women averaged no more than 11% before PB and about 35% after meetings moved closer to homesteads",
+     "sources": [{"url": "https://blogs.worldbank.org/en/governance/citizen-engagement-kenya-law-practice", "title": "World Bank blog: Citizen Engagement in Kenya: From law to practice", "date": "2016-10-20", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Makueni's elected community project committees monitor county projects, hold bills of quantities and take part in sign-off", "kind": "empirical", "use": "Model of participation extended into oversight and accountability",
+     "verdict": "fits", "note": "Makueni's 2020 policy makes elected PMCs monitors and custodians of plans, designs and BoQs; an explicit completion-certificate role is not stated there",
+     "sources": [{"url": "https://makueni.go.ke/sandbox/site/files/2021/02/PUBLIC-PARTICIPATION-POLICY.pdf", "title": "Makueni County Public Participation Policy", "date": "2020-07", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "In 2016-2017 the Kenyan state tried to silence and deregister human rights organisations, showing civic space is shrinking", "kind": "empirical", "use": "Grounds the call for sustained support to civil society",
+     "verdict": "fits", "note": "In August 2017 the NGO Board moved to deregister KHRC and sought closure of AfriCOG",
+     "sources": [{"url": "https://www.amnesty.org/en/latest/press-release/2017/08/kenya-attempts-to-shut-down-human-rights-groups-unlawful-and-irresponsible/", "title": "Amnesty: Kenya: Attempts to shut down human rights groups unlawful and irresponsible", "date": "2017-08-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fox, Social Accountability: What Does the Evidence Really Say? (World Development)", "url": "", "date": "2015", "relation": "Already argued that sustained, strategic citizen voice combined with state responsiveness, not one-off tactical events, drives accountability; the piece applies this to Kenyan counties", "found_by": "vocabulary"},
+    {"id": "P2", "title": "World Bank, Basic Requirements for Public Participation in Kenya's Legal Framework", "url": "https://openknowledge.worldbank.org/entities/publication/f5d3d6b2-279f-5482-a31f-6715355eec44/full", "date": "2015-02-27", "relation": "Earlier mapping of Kenya's legal participation duties", "found_by": "institution"},
+    {"id": "P3", "title": "World Bank blog, Citizen Engagement in Kenya: From law to practice", "url": "https://blogs.worldbank.org/en/governance/citizen-engagement-kenya-law-practice", "date": "2016-10-20", "relation": "Earlier account of county PB practice including West Pokot", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Interdependence of transparency, participation and accountability (TPA triad)", "description": "Treating transparency, participation and accountability as mutually dependent, so that weakness in one undermines the others", "relation": "describes"},
+    {"id": "K2", "ref": "K-0413", "relation": "describes"},
+    {"id": "K3", "ref": "K-0662", "relation": "extends"},
+    {"id": "K4", "ref": "K-0534", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Makueni County project management committees", "kind": "institution", "apt": true, "note": "Elected community oversight of county projects"},
+    {"id": "A2", "name": "West Pokot participatory budgeting moved to local meetings", "kind": "case", "apt": true, "note": "Raised women's participation"},
+    {"id": "A3", "name": "Elgeyo Marakwet year-end accountability forums", "kind": "institution", "apt": true, "note": "Counties reporting results back to residents"},
+    {"id": "A4", "ref": "PR-0140", "apt": true, "note": "Ladder used to separate information sharing from real participation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0407", "resolved": true, "raised_by_paper": true, "how": "Calls one-day events information sharing at best, and points to PMCs and local forums as deeper participation"},
+    {"id": "O2", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "Argues for representation by geography, gender and age rather than headcount, with the West Pokot result"},
+    {"id": "O3", "text": "Good county practice depends on individual governors and grudging compliance, so it may not survive leadership change", "resolved": false, "raised_by_paper": true, "how": "Proposes codifying models in law but gives no route"},
+    {"id": "O4", "text": "Declining donor funding and state pressure on civil society threaten the groups that sustain participation", "resolved": false, "raised_by_paper": true, "how": "Calls for continued support without saying from whom"},
+    {"id": "O5", "text": "Ward forums and community committees can be captured by local elites and patronage, and evidence that participation improves outcomes is thin", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "they are dependent on each other", "where": "Introduction"},
+    {"id": "Q2", "text": "a low and inadequate engagement level", "where": "Examples of effective participatory models"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies the established TPA and social accountability framing (Fox 2015) and earlier World Bank accounts of county practice; no new institution or mechanism.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt, working Kenyan county precedents (Makueni, West Pokot, Elgeyo Marakwet), with checked figures.", "refs": ["A1", "A2", "A3", "C2", "C3"]},
+    "mechanism": {"score": 2, "reason": "Recommends documenting models, codifying them in law and centres of excellence, without saying who does this or how it would be funded.", "refs": ["K3"]},
+    "resilience": {"score": 2, "reason": "Answers the tokenism and representativeness objections, but leaves dependence on leaders, civil-society funding and elite capture open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Accessible practitioner think piece with homely analogies (cappuccino, three-legged stool) and first-person notes; human-typical."}
+}

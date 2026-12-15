@@ -1,0 +1,168 @@
+{
+ "source_id": "DA81",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-03-13",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "People's sense of privacy violation ('creepiness') tracks breaches of contextual information-flow norms rather than whether information is secret or public",
+   "kind": "empirical",
+   "use": "Grounds the move from privacy-as-secrecy to privacy-as-expectations in the proposed definition",
+   "verdict": "fits",
+   "note": "Martin and Nissenbaum's vignette survey (n=569) finds recipient and use drive whether privacy expectations are met",
+   "sources": [
+    {
+     "url": "https://papers.ssrn.com/abstract=2709584",
+     "title": "Measuring Privacy: An Empirical Test Using Context to Expose Confounding Variables",
+     "date": "2016-01-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0912",
+   "use": "Individuals cannot assess every data flow, so responsibility should shift to organisations"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Privacy in Context (Nissenbaum)",
+   "url": "",
+   "date": "2010",
+   "relation": "Contextual integrity; the post's main frame, cited",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Information Fiduciaries and the First Amendment (Balkin)",
+   "url": "",
+   "date": "2016",
+   "relation": "Organisations holding personal data should act in users' best interests; the post's responsibility point, uncited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Privacy Self-Management and the Consent Dilemma (Solove)",
+   "url": "",
+   "date": "2013",
+   "relation": "Individuals cannot manage cumulative data flows; harms are collective; uncited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Taking Trust Seriously in Privacy Law (Richards and Hartzog)",
+   "url": "https://doi.org/10.2139/ssrn.2655719",
+   "date": "2015",
+   "relation": "Trust-based duties as the basis of privacy obligations",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0432",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0706",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0377",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "name": "Privacy as respecting expectations, agency and interests in information handling",
+   "description": "A working product-design definition of privacy: handling information about people in ways that respect their expectations, agency and interests, with organisations bearing responsibility for appropriate flows",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Overheard restaurant conversation",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Shows privacy expectations persist in semi-public settings"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-2192",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts privacy is hard to define and offers a working definition for product use"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0980",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Relies on norms and expectations without saying who determines them"
+  },
+  {
+   "id": "O3",
+   "text": "An expectations-based standard erodes as surveillance becomes normal, since expectations adjust to practice",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Privacy is respecting people's expectations, agency, and interests",
+   "where": "Definition"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The definition repackages contextual integrity, privacy self-management critiques and information-fiduciary duties for a product audience.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "One everyday analogy; no real cases or institutions.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "A definition and a call for organisational responsibility, with no mechanism for how it would be applied or enforced.",
+   "refs": [
+    "K4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Addresses definitional difficulty only; who sets the norms and drifting expectations are unanswered.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short newsletter launch post: friendly, practitioner voice, rhetorical questions, single worked analogy."
+ }
+}

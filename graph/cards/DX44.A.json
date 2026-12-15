@@ -1,0 +1,53 @@
+{
+  "source_id": "DX44", "scorer": "A", "read_depth": "full", "first_public": "2024-11", "first_public_basis": "UCL IIPP Working Paper WP 2024-19, published 20 Nov 2024 (IIPP publications page)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0011", "use": "Pix as proof that a public-purpose, directed DPI (zero cost to citizens) can reshape a market; the paper's flagship case"},
+    {"id": "C2", "ref": "CL-0018", "use": "Central bank directionality (mandated participation) is the mission-oriented lever the paper generalises"},
+    {"id": "C3", "text": "Only about 3% of Brazil's Rural Environmental Registry (CAR) registrations have been fully verified nationwide", "kind": "statistic",
+     "use": "Shows CAR is not yet working infrastructure and motivates redesigning it as a common-good DPI",
+     "verdict": "fits", "note": "CPI's Nov 2024 snapshot: about 3.3% of ~7.65 million registrations have completed analysis",
+     "sources": [{"url": "https://climatepolicyinitiative.org/wp-content/uploads/2024/12/Executive-Summary-Where-Does-Brazil-Stand-with-the-Implementation-of-the-Forest-Code-2024.pdf", "title": "CPI/PUC-Rio, Where Does Brazil Stand with the Implementation of the Forest Code 2024 (exec summary)", "date": "2024-12", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Agricultural expansion drives over 97% of native vegetation loss in Brazil in recent years", "kind": "statistic",
+     "use": "Justifies making cattle traceability on CAR the first mission-aligned use case",
+     "verdict": "fits", "note": "MapBiomas deforestation report attributes over 97% of deforestation to agriculture, stable across years",
+     "sources": [{"url": "https://brasil.mapbiomas.org/en/?p=2329", "title": "MapBiomas Annual Deforestation Report release", "date": "2022-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mazzucato, Eaves & Vasconcellos, Digital public infrastructure and public value: What is 'public' about DPI? (IIPP WP 2024-05)", "url": "https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi", "date": "2024-03", "relation": "Same authors' common-good framework for governing DPI; DX44 applies it to Brazil and CAR", "found_by": "graph"},
+    {"id": "P2", "title": "Mazzucato, Governing the economics of the common good: from correcting market failures to shaping collective goals", "url": "", "date": "2023", "relation": "Source of the five common-good pillars used as the governance lens", "found_by": "snowball"},
+    {"id": "P3", "title": "Dunleavy, Margetts et al., digital-era governance (reintegration of state digital capacity)", "url": "https://researchonline.lse.ac.uk/id/eprint/14849", "date": "2006", "relation": "Earlier argument that the state must rebuild in-house digital capacity rather than outsource; DX44's 'strengthen the state' theme", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Climate Policy Initiative, annual 'Where does Brazil stand with the Forest Code' CAR/PRA monitoring", "url": "https://climatepolicyinitiative.org/wp-content/uploads/2024/12/Executive-Summary-Where-Does-Brazil-Stand-with-the-Implementation-of-the-Forest-Code-2024.pdf", "date": "2024-12", "relation": "contemporaneous institutional diagnosis of CAR validation bottlenecks, framed as environmental policy not DPI", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0009", "relation": "extends"},
+    {"id": "K2", "ref": "K-0004", "relation": "describes"},
+    {"id": "K3", "name": "Sectoral environmental registry as mission-oriented DPI", "description": "Redesigning a sectoral land/environmental registry (Brazil's CAR) as shared, interoperable public infrastructure that serves a green-transition mission, starting with cattle traceability", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0007", "apt": true, "note": "Directed, zero-cost public payment rail co-designed with a stakeholder forum"},
+    {"id": "A2", "ref": "PR-0113", "apt": true, "note": "Data-sharing hub showing interoperability savings"},
+    {"id": "A3", "ref": "PR-0139", "apt": true, "note": "The case itself: weakly verified registry as candidate DPI"},
+    {"id": "A4", "name": "Amazon Fund suspension (2019)", "kind": "case", "apt": true, "note": "Shows donor/political funding fragility for CAR capacity"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Donor and politically dependent funding for a registry DPI is unstable (e.g. Amazon Fund suspension)", "resolved": false, "raised_by_paper": true, "how": "Calls for sustainable federal funding without a concrete source or mechanism"},
+    {"id": "O2", "ref": "OB-0013", "resolved": true, "raised_by_paper": true, "how": "Minimal, case-specific data-sharing components and DPIAs from the start; notes CAR's risk is too little sharing"},
+    {"id": "O3", "text": "Private consultancies capture traceability services, raising costs for small producers", "resolved": false, "raised_by_paper": true, "how": "Named; federal orchestration suggested but not specified"},
+    {"id": "O4", "text": "Trained public staff leave for private firms and roles lack legal recognition, so registry capacity erodes", "resolved": false, "raised_by_paper": true, "how": "Named only"},
+    {"id": "O5", "text": "Agribusiness interests that benefit from weak land registration will resist traceability and verification", "resolved": false, "raised_by_paper": false, "how": "Not discussed despite the 97% agriculture-driven deforestation figure"},
+    {"id": "O6", "ref": "OB-0101", "resolved": false, "raised_by_paper": false, "how": "Pix is chosen as a success; no failed directed DPI is examined"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Rather than aiming for a neutral technology, they set a clear direction.", "where": "Section 2.4 (Pix)"},
+    {"id": "Q2", "text": "transaction costs needed to be zero or near zero for citizens", "where": "Section 2.4"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Applies the authors' own March 2024 common-good DPI framework to Brazil; treating the CAR environmental registry as a mission-oriented sectoral DPI is a new application, not a new mechanism.", "refs": ["P1", "P2", "K1", "K3"]},
+    "anchoring":  {"score": 4, "reason": "Rests on several real Brazilian systems (Pix, Conecta, CAR, Amazon Fund) used aptly, with the CAR weakness documented.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 3, "reason": "Sketches federal orchestration, a cattle-traceability first use case, minimal data sharing and DPIAs, but not who pays, how 7.6 million registrations get verified, or what makes states and producers comply.", "refs": ["K3", "C3", "O1"]},
+    "resilience": {"score": 2, "reason": "Only privacy is answered; funding, consultancy capture and staff loss are named but left open, and agribusiness resistance and success-case selection are not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Policy working-paper register with tables of attributes and pillars, numbered recommendations; some institutional boilerplate; no strong AI-typical habits."}
+}

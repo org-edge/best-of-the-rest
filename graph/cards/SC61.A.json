@@ -1,0 +1,45 @@
+{
+  "source_id": "SC61", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-01-01", "first_public_basis": "Marginal Revolution post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1483", "use": "Grounds the core distinction between a strong (capable) state and a large or tyrannical one"},
+    {"id": "C2", "text": "East Asia's rapid growth and public-health gains relied on high state capacity", "kind": "causal",
+     "use": "Main empirical case that a capable state complements markets",
+     "verdict": "fits", "note": "World Bank (1993) credits policy fundamentals delivered by a 'dedicated technocratic core'; the role of selective intervention stays contested, but capacity itself is widely credited",
+     "sources": [{"url": "https://documents1.worldbank.org/curated/en/495771624970707489/pdf/Announcement-that-East-Asias-Dramatic-Economic-Growth-Could-be-Repeated-in-Other-Countries-on-September-26-1993.pdf", "title": "World Bank announcement of The East Asian Miracle", "date": "1993-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Weak US state capacity shows in slow, costly infrastructure building", "kind": "empirical",
+     "use": "Shows the US problem is partly too little capacity, not only too much regulation",
+     "verdict": "fits", "note": "Brooks and Liscow find real Interstate spending per mile rose over threefold from the 1960s to the 1980s, linked to more 'citizen voice' in procedure",
+     "sources": [{"url": "https://www.brookings.edu/articles/how-high-are-infrastructure-costs", "title": "How high are infrastructure costs? (Brooks and Liscow)", "date": "2019-08", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Freedom and the strong state: on German ordoliberalism (Bonefeld), on Rustow's 'free economy, strong state' (1932)", "url": "https://informahealthcare.com/doi/abs/10.1080/13563467.2012.656082", "date": "2012", "relation": "Ordoliberals argued from 1932 that a strong state must secure the market order; Cowen restates this for US libertarians and adds infrastructure, science and alliances", "found_by": "vocabulary"},
+    {"id": "P2", "title": "State-Building: Governance and World Order in the 21st Century (Fukuyama)", "url": "", "date": "2004", "relation": "Separates the scope of state functions from the strength of state capacity and argues for limited scope with high strength, the same core move", "found_by": "vocabulary"},
+    {"id": "P3", "title": "World Development Report 1997: The State in a Changing World", "url": "", "date": "1997", "relation": "Argues for matching the state's role to its capability and raising capability; development-policy version of the idea", "found_by": "institution"},
+    {"id": "P4", "title": "States and economic growth: capacity and constraints (Johnson and Koyama)", "url": "", "date": "2017", "relation": "Academic capacity-versus-constraints framework the post cites; the post turns it into a political programme", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0646", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0391", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "East Asian high-capacity developmental states (Japan, Korea, Taiwan, Singapore)", "kind": "case", "apt": true, "note": "Standard example of capable states alongside market growth"},
+    {"id": "A2", "name": "Denmark as a high-capacity, free society", "kind": "case", "apt": true, "note": "Shows capacity without tyranny, though Denmark also has a large state, which the post concedes"},
+    {"id": "A3", "name": "US-led postwar alliance system underpinning Asian security", "kind": "case", "apt": true, "note": "Used for the foreign-policy plank"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1062", "resolved": false, "raised_by_paper": true, "how": "Acknowledges rapid capacity growth can be dangerous (Japan, Germany) but offers no safeguard beyond the Denmark example"},
+    {"id": "O2", "text": "State capacity libertarianism is just mainstream centrism or liberaltarianism under a new name", "resolved": true, "raised_by_paper": true, "how": "Lists concrete differences: weighs discretionary spending against transfers, favours building, science and nuclear, demands higher-quality government"},
+    {"id": "O3", "text": "New state capacity may be captured by incumbents or interest groups and used to entrench rather than sustain markets", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "hollowed out", "where": "opening, on the libertarian movement"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A memorable label for a position already set out by ordoliberals (strong state for markets) and by Fukuyama's scope-versus-strength distinction; the US-specific agenda is the only addition.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable precedents (East Asia, Denmark, postwar alliances), named in passing rather than analysed.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "A list of propositions and policy leanings; no account of how capacity is to be built or kept limited.", "refs": ["K1"]},
+    "resilience": {"score": 2, "reason": "Answers the 'nothing new' charge with concrete contrasts, but leaves the tyranny and capture risks of a stronger state open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short blog post: numbered propositions, brisk asides, partisan jabs and a breezy closing; human-typical rhythm."}
+}

@@ -1,0 +1,55 @@
+{
+ "source_id": "DG30", "scorer": "A", "read_depth": "full", "first_public": "2026-07-09", "first_public_basis": "Substack guest post date (Can We Still Govern?)",
+ "claims": [
+  {"id": "C1", "text": "Under the second Trump administration USDS became DOGE and 18F was dismantled", "kind": "empirical",
+   "use": "Context: the federal digital service field was broken up, so lessons and a rebuild are needed", "verdict": "fits",
+   "note": "Executive order of 20 January 2025 renamed USDS the US DOGE Service; GSA eliminated 18F on 1 March 2025 (about 90 staff)",
+   "sources": [{"url": "https://www.whitehouse.gov/presidential-actions/2025/01/establishing-and-implementing-the-presidents-department-of-government-efficiency/", "title": "Executive order establishing DOGE", "date": "2025-01-20", "stance": "supports", "read": true},
+               {"url": "https://www.nextgov.com/people/2025/03/gsa-eliminates-18f/403400/?oref=ng-next-story", "title": "Nextgov: GSA eliminates 18F", "date": "2025-03", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Retrospectives with over 100 digital government practitioners found no shared mental model of what good digital service teams, initiatives and results look like", "kind": "empirical",
+   "use": "Central diagnosis from which all three lessons follow", "verdict": "fits",
+   "note": "FAS/Beeck Center findings page (June 2026) states this headline finding; it is the author's own qualitative synthesis, not independently replicated",
+   "sources": [{"url": "https://fas.org/initiative/digital-retros-findings/", "title": "FAS: Digital Service Retros findings", "date": "2026-06-25", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-0987", "use": "Federal digital teams competed and overlapped without a shared strategy"},
+  {"id": "C4", "ref": "CL-1192", "use": "Direct File as proof of concept for an end-to-end service team"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Tarling, The Service Organization", "url": "", "date": "2023", "relation": "Source of the service-as-unit-of-organisation model Vinton adopts", "found_by": "snowball"},
+  {"id": "P2", "title": "Greenway, Terrett, Bracken and Loosemore, Digital Transformation at Scale", "url": "", "date": "2018", "relation": "GDS model of a strong centre with spend control and shared platforms, the basis of the Department of Digital", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Sitaraman and Alstott, The Public Option", "url": "", "date": "2019", "relation": "General case for public options competing with private provision, applied here to state software infrastructure", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Mergel, digital service teams in government", "url": "", "date": "2019", "relation": "Academic account of the team-centred model whose limits Vinton diagnoses", "found_by": "graph"},
+  {"id": "P5", "title": "What Can the Brits Teach Us About State Capacity? (Pahlka and Greenway)", "url": "https://www.statecraft.pub/p/what-can-the-brits-teach-us-about", "date": "2024-12-20", "relation": "Earlier statement of product funding, hiring reform and GDS lessons", "source_ref": "DG29", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0371", "relation": "critiques"},
+  {"id": "K2", "ref": "K-0199", "relation": "extends"},
+  {"id": "K3", "name": "Public-option middle layer for state government services", "description": "Shared, opt-in public infrastructure (income verification, payments, registries, procurement) that states can use instead of each buying the same vendor product", "relation": "proposes"},
+  {"id": "K4", "name": "End-to-end service as the unit of digital government organisation", "description": "Organise teams, funding and a single accountable owner around whole public services rather than adding central digital teams", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0601", "apt": true, "note": "Model for the Department of Digital and service standards"},
+  {"id": "A2", "ref": "PR-0886", "apt": true, "note": "Single accountable owner with joined-up product and support"},
+  {"id": "A3", "ref": "PR-0035", "apt": true, "note": "Shared platform example"},
+  {"id": "A4", "name": "Germany's Federal Ministry for Digital Transformation and Government Modernisation (2025)", "kind": "institution", "apt": true, "note": "Ministry-level digital centre"},
+  {"id": "A5", "name": "Colorado Office of Information Technology reorganisation", "kind": "case", "apt": true, "note": "State-level model; results asserted rather than shown"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "States are reluctant to share data and platforms, limiting any shared middle layer", "resolved": false, "raised_by_paper": true, "how": "Noted; opt-in design is the only answer"},
+  {"id": "O2", "text": "Outcome-based, service-organised delivery needs reimagined governance and political will that may not exist", "resolved": false, "raised_by_paper": true, "how": "Acknowledged"},
+  {"id": "O3", "ref": "OB-1206", "resolved": false, "raised_by_paper": false, "how": "Raised by readers citing DOGE misuse; not addressed in the post"},
+  {"id": "O4", "ref": "OB-0802", "resolved": true, "raised_by_paper": false, "how": "Service model puts end-to-end teams inside the owning agency rather than as a parallel elite unit"},
+  {"id": "O5", "text": "A single central digital department that sets standards, controls budgets and builds platforms has conflicts of interest", "resolved": false, "raised_by_paper": false, "how": ""},
+  {"id": "O6", "ref": "OB-1291", "resolved": false, "raised_by_paper": false, "how": "Direct File's cost per return not discussed"}
+ ],
+ "quotes": [{"id": "Q1", "text": "We have hacked ourselves into government, but have not fixed the machine.", "where": "lesson 2"},
+            {"id": "Q2", "text": "A strategy doesn't require consensus", "where": "lesson 1"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Builds on GDS, Tarling's service model and public-option thinking, but the US Department of Digital plus an opt-in public middle layer for 50 states is a fresh synthesis.", "refs": ["P1", "P2", "P3", "K3"]},
+  "anchoring": {"score": 4, "reason": "Several apt working precedents: GDS, Germany's digital ministry, Direct File, Login.gov and Colorado OIT.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+  "mechanism": {"score": 3, "reason": "Concrete pieces (hiring parity with lawyers, a scale team, government-wide benchmarks, named shared platforms) but no sequencing, funding or governance for the department or middle layer.", "refs": ["K3", "Q1", "C2"]},
+  "resilience": {"score": 2, "reason": "Names state reluctance and political will but resolves neither; centralisation risks and conflicts in a combined standards and build department are not addressed.", "refs": ["O1", "O2", "O3", "O5"]}
+ },
+ "style": {"description": "Practitioner guest post; candid first person ('there are no patterns'), numbered lessons, punchy one-liners."}
+}

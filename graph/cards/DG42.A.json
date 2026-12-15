@@ -1,0 +1,48 @@
+{
+ "source_id": "DG42", "scorer": "A", "read_depth": "full",
+ "first_public": "2018-10-20", "first_public_basis": "Medium post date (Platform Land / Digital Era Government)",
+ "claims": [
+  {"id": "C1", "text": "GOV.UK Notify already sends physical letters through the same API as email and SMS, handling printing and postage",
+   "kind": "precedent", "use": "the working example that government platforms can wrap physical-world capabilities",
+   "verdict": "fits", "note": "GDS announced in August 2017 that Notify letters are printed and posted from templates via upload or API.",
+   "sources": [
+    {"url": "https://governmentasaplatform.blog.gov.uk/2017/08/10/gov-uk-notify-now-sends-letters-and-supports-text-message-replies", "title": "GDS, GOV.UK Notify now sends letters and supports text message replies", "date": "2017-08-10", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "High-street retailers such as Timpson have shown in-person document and identity checking can be offered as a service",
+   "kind": "precedent", "use": "evidence that in-person checks could be a shared capability built into any service",
+   "verdict": "fits", "note": "Timpson opened the ArkHive identity shop in 2015 as an OIX member offering ID verification; it operated, though no outcome data were published.",
+   "sources": [
+    {"url": "https://medium.com/p/483cf6212690", "title": "Carroll, From shoe repair to digital identity: putting online on the High Street", "date": "2016-03-04", "stance": "supports", "read": true},
+    {"url": "https://openidentityexchange.org/user_assets/305.pdf", "title": "OIX library index (Walk-in Assisted Digital on the High Street Discovery)", "date": "", "stance": "context", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "O'Reilly, Government as a Platform (Open Government)", "url": "", "date": "2010", "relation": "Source concept; the post extends it from digital to physical capabilities", "found_by": "terms"},
+  {"id": "P2", "title": "Service Canada integrated in-person service centres", "url": "", "date": "2005", "relation": "Shared front-line offices serving many departments, the post's fifth idea already in operation; not cited", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Service NSW one-stop shops", "url": "", "date": "2013", "relation": "Single counters for hundreds of state transactions; not cited", "found_by": "vocabulary"},
+  {"id": "P4", "title": "UK Post Office counters as government front office (passport Check and Send, DVLA services)", "url": "", "date": "2003", "relation": "Long-standing (Post Office Card Account and counter services by 2003) shared physical channel for government transactions and document checks; not cited", "found_by": "institution"},
+  {"id": "P5", "title": "GDS, Walk in the talk: piloting assisted digital support at convenient times and places", "url": "https://assisteddigital.blog.gov.uk/2016/03/21/walk-in-the-talk-piloting-assisted-digital-support-at-convenient-times-and-places/", "date": "2016-03", "relation": "UK pilots of shared face-to-face help across services", "found_by": "institution"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0021", "relation": "extends"},
+  {"id": "K2", "name": "Physical-world government platform components", "description": "Treating letters, call centres, service-availability data, in-person document checks and local offices as shared, API-wrapped capabilities that any government service can call, extending government-as-a-platform beyond software", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0017", "kind": "institution", "apt": true, "note": "letters sent through a shared API"},
+  {"id": "A2", "name": "Timpson ArkHive identity shop (2015)", "kind": "case", "apt": true, "note": "retail in-person identity checks"},
+  {"id": "A3", "name": "Single government web domains (GOV.UK, Govt.nz, gob.mx)", "kind": "analogy", "apt": true, "note": "model for a common front end so users need not know government's structure"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Shared physical offices and call centres need cross-department funding, charging and accountability that departments resist", "resolved": false, "raised_by_paper": false, "how": "not discussed"},
+  {"id": "O2", "text": "Outsourcing identity and document checks to retailers raises fraud, training and liability problems", "resolved": false, "raised_by_paper": false, "how": "not discussed"},
+  {"id": "O3", "ref": "OB-0099", "resolved": false, "raised_by_paper": false, "how": "no owner for the end-to-end service is named"}
+ ],
+ "quotes": [{"id": "Q1", "text": "Could the same become true of people's face-to-face experiences of government?", "where": "conclusion"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "A fresh extension of government-as-a-platform (P1) to physical capabilities; the shared-office idea already existed (P2-P4), but the API-wrapped call centre and availability API are new applications.", "refs": ["P1", "P2", "P3", "P4", "K2"]},
+  "anchoring": {"score": 3, "reason": "Apt working examples (A1, A2) and a sound analogy (A3), but it misses the closest precedents, integrated service centres (P2, P3).", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Each idea is a one-paragraph sketch of an API or shared service; no ownership, funding, standards or pilot path.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 1, "reason": "No objections raised; funding, liability and accountability holes (O1-O3) are left open.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Short, exploratory practitioner post: numbered examples, hedged speculation ('presumably'), ends on an open question; no drama."}
+}

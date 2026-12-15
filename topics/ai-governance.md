@@ -6,10 +6,10 @@ Rules, institutions and practices for developing and deploying AI.
 
 ## Start here: the canon
 
-The works this field's own writing builds on most, plus widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
+Works on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
 
-- **[Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf)** (Brandon Jackson, B. Cavello, Flynn Devine et al., 2024). cited as prior work by 7 pieces.
 - **[Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718)** (Markus Anderljung, Joslyn Barnhart, Anton Korinek et al., 2023). cited as prior work by 3 pieces — idea 4.5, how 3.5, evidence 5.
+- **[Public AI Network, Public AI White Paper (2024)](https://zenodo.org/records/13914560/files/Public%20AI%20White%20Paper-15.pdf)** (Public AI Network, 2024). cited as prior work by 5 pieces.
 - **[Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797)** (Girish Sastry, Lennart Heim, Haydn Belfield et al., 2024). cited as prior work by 3 pieces — idea 4.5, how 3.5, evidence 5.
 - **[Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324)** (Toby Shevlane, Sebastian Farquhar, Ben Garfinkel et al., 2023). cited as prior work by 1 pieces — idea 4, how 3.5, evidence 5.
 - **[Regulating ChatGPT and other Large Generative AI Models](https://arxiv.org/abs/2302.02337)** (Philipp Hacker, Andreas Engel, Marco Mauer, 2023). cited as prior work by 1 pieces — idea 3.5, how 3.5, evidence 4.
@@ -21,13 +21,13 @@ The works this field's own writing builds on most, plus widely read pieces from 
 - **[The De-democratization of AI: Deep Learning and the Compute Divide in AI Research (Ahmed and Wahed, 2020)](https://arxiv.org/abs/2010.15581)** (Nur Ahmed, Muntasir Wahed, 2020). cited as prior work by 2 pieces.
 - **[European Commission, General-Purpose AI Code of Practice and FAQ (July 2025)](https://digital-strategy.ec.europa.eu/en/faqs/signing-general-purpose-ai-code-practice)** (European Commission, 2025). cited as prior work by 2 pieces.
 - **[Marda, Sun, Surman, Creating a public counterpoint for AI (Mozilla, Sept 2024)](https://blog.mozilla.org/en/mozilla/ai/public-ai-counterpoint/)** (Nik Marda, Jasmine Sun, Mark Surman, 2024). cited as prior work by 2 pieces.
+- **[Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf)** (Brandon Jackson, B. Cavello, Flynn Devine et al., 2024). cited as prior work by 2 pieces.
 - **[Vanderbilt Policy Accelerator, The Global Rise of Public AI (2025)](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2025/05/05220054/The-Global-Rise-of-Public-AI.pdf)** (Ganesh Sitaraman, Karun Parek, 2025). cited as prior work by 2 pieces.
 - **[Weil, Tort law should be the centerpiece of AI governance (Lawfare, 2024)](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance)** (Gabriel Weil, 2024). cited as prior work by 2 pieces.
 - **[Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006)** (Gabriel Weil, 2024). cited as prior work by 2 pieces.
 - **[A Layered Model for AI Governance (Gasser and Almeida, 2017)](https://dash.harvard.edu/handle/1/34390353)** (Urs Gasser, Virgilio Almeida, 2017). cited as prior work by 2 pieces.
 - **[The Compute Divide in Machine Learning (Besiroglu et al., 2024)](https://arxiv.org/abs/2401.02452v2)** (Tamay Besiroglu, 2024). cited as prior work by 2 pieces.
 - **[Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699)** (Lewis Ho, Joslyn Barnhart, Robert Trager et al., 2023). cited as prior work by 2 pieces.
-- **[AI as Normal Technology (Narayanan and Kapoor, 2025)](https://knightcolumbia.org/research/ai-as-normal-technology)** (Arvind Narayanan, Sayash Kapoor, 2025). cited as prior work by 2 pieces.
 
 ## Hidden gems, by what each needs next
 
@@ -55,18 +55,18 @@ Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, c
 
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
 
-- **Markus Anderljung**: cited by 9 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Bernardi, Mukobi, Greaves, Heim, Anderljung, Societal Adaptation to Advanced AI (2024)](https://arxiv.org/abs/2405.10295).
-- **Joshua Tan**: cited by 8 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf); [If open source is to win, it must go public](https://arxiv.org/html/2507.09296v1).
+- **Markus Anderljung**: cited by 9 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Tort Law and Frontier AI Governance](https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance).
 - **Gillian Hadfield**: cited by 7 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699).
 - **Miles Brundage**: cited by 7 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699).
 - **Robert Trager**: cited by 7 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699).
 - **Shahar Avin**: cited by 7 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324).
-- **Alex Krasodomski**: cited by 7 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf).
-- **B. Cavello**: cited by 7 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf).
-- **Brandon Jackson**: cited by 7 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf).
-- **Eleanor Tursman**: cited by 7 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf).
-- **Flynn Devine**: cited by 7 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf).
-- **Nick Garcia**: cited by 7 pieces. Key works: [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf).
+- **Yoshua Bengio**: cited by 6 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699); [International Scientific Report on the Safety of Advanced AI: Interim Report (May 2024)](https://arxiv.org/abs/2412.05282).
+- **Lewis Ho**: cited by 6 pieces. Key works: [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324).
+- **Cullen O'Keefe**: cited by 6 pieces. Key works: [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718).
+- **Divya Siddarth**: cited by 5 pieces. Key works: [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [A Practical Framework for Applying Ostrom's Principles to Data Commons Governance (Mozilla Foundation, 2021)](https://www.mozillafoundation.org/en/blog/a-practical-framework-for-applying-ostroms-principles-to-data-commons-governance/); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324).
+- **Gabriel Weil**: cited by 5 pieces. Key works: [Weil, Tort law should be the centerpiece of AI governance (Lawfare, 2024)](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance); [Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006); [Your AI Breaks It? You Buy It.](https://www.noemamag.com/your-ai-breaks-it-you-buy-it/).
+- **Jess Whittlestone**: cited by 5 pieces. Key works: [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Why and how governments should monitor AI development (Whittlestone and Clark, 2021)](https://arxiv.org/abs/2108.12427); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324).
+- **Jade Leung**: cited by 5 pieces. Key works: [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Democratic Inputs to AI (OpenAI call, May 2023)](https://openai.com/index/democratic-inputs-to-ai/); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324).
 
 **Institutions most cited:** arXiv (18); Public AI Network (7); European Commission (4); Centre for the Governance of AI (3); Lawfare (3); OpenAI (3); ACM (2); IEEE (IEEE Internet Computing) (2).
 

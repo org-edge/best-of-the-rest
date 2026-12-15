@@ -1,0 +1,229 @@
+{
+ "source_id": "DG26",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-09-24",
+ "first_public_basis": "The Digitalist Papers publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Federal teams are routinely made to implement all of roughly 300 FISMA/NIST security controls before shipping software",
+   "kind": "empirical",
+   "use": "Main example of the cascade of rigidity turning a menu into a mandate",
+   "verdict": "fits",
+   "note": "NIST 800-53 moderate baseline has 287 controls and enhancements; routine full implementation is consistent with ATO practice",
+   "sources": [
+    {
+     "url": "https://secureframe.com/hub/nist-800-53/low-moderate-high",
+     "title": "Secureframe, NIST 800-53 baselines: low vs moderate vs high",
+     "date": "2024",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1114",
+   "use": "Supports the claim that compliance paperwork is confused with security and delays delivery"
+  },
+  {
+   "id": "C3",
+   "text": "Notice-and-comment rulemaking takes about four years on average (GAO)",
+   "kind": "statistic",
+   "use": "Shows rule-based AI governance cannot keep pace",
+   "verdict": "fits",
+   "note": "GAO-09-205: about 4 years on average across 16 case-study rules, range 1 to 14 years",
+   "sources": [
+    {
+     "url": "https://www.gao.gov/assets/a288546.html",
+     "title": "GAO-09-205, Federal Rulemaking",
+     "date": "2009-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-1192",
+   "use": "Shows well-built digital services raise trust in government"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Recoding America (Pahlka)",
+   "url": "",
+   "date": "2023-06",
+   "relation": "Introduced the cascade of rigidity; the essay applies it to AI safeguards",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Bureaucratic Structure and Personality (Merton)",
+   "url": "",
+   "date": "1940",
+   "relation": "Goal displacement: rules become ends in themselves as officials apply them rigidly",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "The Death of Common Sense (Howard)",
+   "url": "",
+   "date": "1994",
+   "relation": "Argues detailed rules crowd out official judgement and produce perverse outcomes",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "How to Build State Capacity",
+   "url": "",
+   "date": "2024-10-03",
+   "relation": "echoes",
+   "source_ref": "SC18",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0527",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Enablement over constraint in government AI governance",
+   "description": "Treat agencies' under-use of AI as a risk and govern their AI use through capacity, flexibility, outcome focus and feedback up the hierarchy, rather than layered safeguards that harden as they cascade down",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0391",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0886",
+   "apt": true,
+   "note": "In-house build that raised trust"
+  },
+  {
+   "id": "A2",
+   "name": "USPS handwriting recognition (since the 1960s)",
+   "kind": "case",
+   "apt": true,
+   "note": "Long-running government AI the new rules could hobble"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0718",
+   "apt": true,
+   "note": "Origin of hiring rules that later hardened"
+  },
+  {
+   "id": "A4",
+   "name": "California EDD unemployment insurance collapse (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Capacity failure from outsourced, poorly understood systems"
+  },
+  {
+   "id": "A5",
+   "name": "FAFSA 2024 rollout failures",
+   "kind": "case",
+   "apt": true,
+   "note": "Delivery failure that cost students aid"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Strict AI safeguards are needed to protect rights; loosening them invites harm",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says the aim is balance not deregulation, without saying how harms would be caught"
+  },
+  {
+   "id": "O2",
+   "text": "Hiring more technologists would fix government's capacity problem",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues agencies must also know what to use AI for and be free to act"
+  },
+  {
+   "id": "O3",
+   "text": "Poor government software reflects politics, not process",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows process rigidity drives failures that then erode trust"
+  },
+  {
+   "id": "O4",
+   "text": "Algorithmic harms in benefits administration (e.g. Robodebt, the Dutch childcare scandal) show the danger of loosely constrained government AI",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Routinely, they are forced to implement every one of the three hundred controls",
+   "where": "Security example"
+  },
+  {
+   "id": "Q2",
+   "text": "People, not rules, build state capacity.",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the author's own cascade concept (itself close to Merton's goal displacement) to AI safeguards; the under-use-as-risk framing is a new application.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working cases: Direct File, USPS recognition, EDD, FAFSA and Pendleton-era hiring.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete levers (working capital funds, fewer pre-approvals, product and data roles, upward feedback) but no design for how safeguards would still bite.",
+   "refs": [
+    "K2",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the hiring-alone and politics objections; the rights-harm objection is only gestured at and documented algorithmic harms go unmentioned.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Vivid narrative with anecdotes and memorable lines ('death sentence'), some punchlines; human-typical."
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "source_id": "DX56", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-10-29", "first_public_basis": "BIS speech date (remarks at the International Finance Forum, Guangzhou)",
+  "claims": [
+    {"id": "C1", "text": "In Pix's first year over 67% of Brazilian adults sent or received a Pix transaction", "kind": "statistic",
+     "use": "Headline evidence that a central-bank fast payment system drives rapid inclusion",
+     "verdict": "fits", "note": "BIS Bulletin 52 reports Pix signed up 67% of Brazilian adults in just over a year; the speech's 'sent or received' wording is slightly stronger than 'signed up' but corroborated by later adoption data",
+     "sources": [{"url": "https://www.bis.org/publ/bisbull52.htm", "title": "BIS Bulletin 52: lessons from Brazil's Pix", "date": "2022-03-23", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "About 50 million Brazilians made their first digital payment through Pix", "kind": "statistic",
+     "use": "Direct inclusion effect of Pix",
+     "verdict": "fits", "note": "Banco Central do Brasil found 49 million people began making electronic transfers via Pix between Nov 2020 and Dec 2021",
+     "sources": [{"url": "https://www.folhavitoria.com.br/economia/inclusao-financeira-com-pix-alcanca-49-milhoes-de-pessoas-ate-2021-mostra-bc/", "title": "Inclusao financeira com Pix alcanca 49 milhoes de pessoas ate 2021, mostra BC", "date": "2022-10-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0158", "use": "Low merchant cost as a channel for inclusion of small firms"},
+    {"id": "C4", "text": "The share of adults in emerging and developing economies using digital payments rose from 35% in 2014 to 57% in 2021", "kind": "statistic",
+     "use": "Shows the global trend the speech builds on",
+     "verdict": "fits", "note": "Global Findex 2021 gives exactly these figures for developing economies",
+     "sources": [{"url": "https://www.worldbank.org/en/news/press-release/2022/06/29/covid-19-drives-global-surge-in-use-of-digital-payments", "title": "World Bank: COVID-19 drives global surge in use of digital payments (Findex 2021)", "date": "2022-06-29", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Across about 90 economies over 2014-19, a 1 pp rise in digital payment use is associated with 0.10 pp higher GDP per capita growth, 0.04 pp higher TFP growth and a 0.06 pp fall in the informal employment share", "kind": "causal",
+     "use": "Main evidence that digital payments are a 'boon' for growth and formalisation, not only inclusion",
+     "verdict": "superseded", "note": "Cited as unpublished work in progress; the published version (101 economies) kept the GDP and informality associations but found the TFP link not robust to controls for digitalisation and governance, and flagged reverse causality",
+     "sources": [{"url": "https://www.bis.org/publ/work1196.htm", "title": "BIS WP 1196: Digital payments, informality and economic growth", "date": "2024-07-08", "stance": "context", "read": true},
+                 {"url": "https://suerf.org/publications/suerf-policy-notes-and-briefs/can-digital-payments-boost-growth-and-reduce-informality", "title": "SUERF Policy Brief 990: Can digital payments boost growth and reduce informality?", "date": "2024-09-26", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "BIS Annual Economic Report 2020, ch. III: Central banks and payments in the digital era", "url": "https://www.bis.org/publ/arpdf/ar2020e3.htm", "date": "2020-06", "relation": "Already set out the case for central-bank-run fast payment systems as a route to inclusion; the speech restates it with Pix figures", "found_by": "institution"},
+    {"id": "P2", "title": "Suri and Jack, The long-run poverty and gender impacts of mobile money (Science)", "url": "https://www.science.org/doi/10.1126/science.aah5309", "date": "2016-12", "relation": "Earlier causal evidence that digital payments raise welfare and move people out of subsistence work", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Klapper, El-Zoghbi and Hess, Achieving the Sustainable Development Goals: the role of financial inclusion (CGAP)", "url": "https://www.cgap.org/research/publication/achieving-sustainable-development-goals", "date": "2016-04", "relation": "Earlier synthesis linking digital payments and financial inclusion to growth and development goals", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0040", "relation": "describes"},
+    {"id": "K2", "ref": "K-0004", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0007", "kind": "institution", "apt": true, "note": "Central-bank-built fast payment system with rapid adoption and low merchant fees"},
+    {"id": "A2", "name": "US fintech small-business lending in high-unemployment areas", "kind": "case", "apt": true, "note": "Used as evidence that digital finance can widen credit access"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Effects may differ between urban and rural populations", "resolved": false, "raised_by_paper": true, "how": "Noted as not examined"},
+    {"id": "O2", "ref": "OB-0939", "resolved": false, "raised_by_paper": false, "how": "Cross-country associations between payments use and growth may reflect reverse causation or general digitalisation; the speech presents them as benefits"},
+    {"id": "O3", "ref": "OB-0022", "resolved": false, "raised_by_paper": false, "how": "Digital-only rails can exclude people without phones, connectivity or skills"},
+    {"id": "O4", "ref": "OB-0017", "resolved": false, "raised_by_paper": false, "how": "State-run payment rails raise surveillance and misuse concerns, not addressed"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the BIS 2020 case for central-bank fast payments and the established inclusion literature; the only new element is a preview of an unpublished growth regression.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Pix is an apt, well-documented precedent and US fintech lending is a reasonable supporting case, but other countries' systems are mentioned only in passing.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "No explicit proposal; the implied route (central banks build and run fast payment rails) relies on the Pix model without spelling out design, participation rules or funding.", "refs": ["K1", "C3"]},
+    "resilience": {"score": 1, "reason": "Only the urban-rural gap is acknowledged, and left open; causality, digital exclusion and surveillance concerns are not addressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short, formal central-bank speech; plain sentences, figures with citations, no rhetorical flourishes."}
+}

@@ -1,0 +1,53 @@
+{
+  "source_id": "PL78", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-09-18", "first_public_basis": "Brookings TechTank publication date",
+  "claims": [
+    {"id": "C1", "text": "DOJ's 2023 Google ad tech suit targeted conduct from 2008; liability came in April 2025 and the court then declined divestiture in favour of behavioural remedies", "kind": "empirical",
+     "use": "lead example of enforcement arriving 18 years late with weak remedies",
+     "verdict": "fits", "note": "Brinkema rejected a breakup on 2 Sept 2026 after the April 2025 liability ruling; 2023 filing confirmed",
+     "sources": [{"url": "https://techcrunch.com/2026/09/02/google-spared-from-ad-business-breakup-but-judge-orders-changes-to-how-it-operates/", "title": "Google spared from ad business breakup but judge orders changes (TechCrunch)", "date": "2026-09-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-2129", "use": "search case: years to liability, then remedies short of a breakup"},
+    {"id": "C3", "text": "Five years after the FTC sued Meta in 2020, the court ruled for Meta because the market had changed, without deciding whether the 2012 and 2014 acquisitions were unlawful", "kind": "empirical",
+     "use": "shows delay can moot enforcement entirely",
+     "verdict": "fits", "note": "Boasberg (18 Nov 2025) asked only whether Meta holds monopoly power now, including TikTok and YouTube in the market",
+     "sources": [{"url": "https://www.skadden.com/insights/publications/2025/11/ftc-loses-retroactive-merger-challenge", "title": "FTC loses retroactive merger challenge (Skadden)", "date": "2025-11", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The FTC's 2023 monopolisation suit against Amazon will not reach trial until 2027", "kind": "empirical",
+     "use": "third example of a 15-year gap between conduct and outcome",
+     "verdict": "fits", "note": "Trial moved to February 2027 on the FTC's proposal; later fixed for March 2027",
+     "sources": [{"url": "https://www.mlex.com/mlex/amp/articles/2349550", "title": "US FTC-Amazon antitrust trial rescheduled to February 2027 (MLex)", "stance": "supports", "read": true},
+                 {"url": "https://pymnts.com/cpi-posts/amazon-loses-bid-to-delay-ftc-antitrust-trial-as-california-case-looms", "title": "Amazon loses bid to delay FTC antitrust trial (PYMNTS)", "date": "2026-10-11", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Unlocking digital competition (Furman Review, UK)", "url": "", "date": "2019-03", "relation": "already argued case-by-case competition enforcement is too slow for tipped digital markets and proposed an ex ante digital markets unit", "found_by": "vocabulary"},
+    {"id": "P2", "title": "New Digital Realities; New Oversight Solutions (Wheeler, Verveer, Kimmelman, Shorenstein Center)", "url": "", "date": "2020-08", "relation": "Wheeler's own earlier proposal for a digital platform agency with ex ante powers; PL78 restates it with newer case timelines", "found_by": "snowball"},
+    {"id": "P3", "title": "Stigler Committee on Digital Platforms final report", "url": "", "date": "2019-09", "relation": "same diagnosis of slow ex post antitrust and call for a specialist regulator", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0520", "relation": "extends"},
+    {"id": "K2", "ref": "K-0516", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0271", "apt": true, "note": "US v Google search as an example of slow liability and modest remedies"},
+    {"id": "A2", "name": "US v Google ad tech (E.D. Va.) remedies decision 2026", "kind": "case", "apt": true, "note": "behavioural remedies 18 years after the conduct"},
+    {"id": "A3", "name": "FTC v Meta (Instagram/WhatsApp) 2020-2025", "kind": "case", "apt": true, "note": "retrospective merger challenge lost on present market conditions"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Modest behavioural remedies may be enough to restore competition and deter abuse", "resolved": false, "raised_by_paper": true, "how": "acknowledged as a legitimate debate, not answered"},
+    {"id": "O2", "ref": "OB-0879", "resolved": false, "raised_by_paper": false, "how": "not addressed"},
+    {"id": "O3", "ref": "OB-0274", "resolved": false, "raised_by_paper": false, "how": "capture of an ex ante AI oversight authority not discussed"},
+    {"id": "O4", "text": "The Meta outcome may show dynamic competition (TikTok, YouTube) did discipline incumbents, so non-intervention was correct rather than late", "resolved": false, "raised_by_paper": false, "how": "not engaged; the court's finding is presented only as a product of delay"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "antitrust risk becomes a mere cost of doing business", "where": "thesis"},
+    {"id": "Q2", "text": "an oversight authority with the ex ante power", "where": "AI proposal"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "The diagnosis (ex post antitrust too slow for tipped digital markets) and the remedy (an ex ante digital authority) restate the Furman Review, the Stigler report and Wheeler's own 2020 agency proposal.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Three apt, current US cases anchor the diagnosis, but no working ex ante regime (DMA, UK DMCC) is used to anchor the proposed fix.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "The remedy is one line: tools to intervene earlier and an AI oversight authority with ex ante power, with no design, triggers or powers.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 1, "reason": "Acknowledges the behavioural-remedies debate without answering it; ignores innovation, capture and dynamic-competition objections.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short op-ed; case-timeline narrative, rhetorical framing ('too little, too late'), punchy summary lines, donor disclosure footnote."}
+}

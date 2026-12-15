@@ -1,0 +1,43 @@
+{
+  "source_id": "EI34", "scorer": "A", "read_depth": "full", "first_public": "2026-02-20", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Roughly 80% of Americans support requiring photo ID to vote", "kind": "statistic", "use": "Establishes the popularity the post then distinguishes from support for strict laws",
+     "verdict": "fits", "note": "Gallup October 2024: 84% favour photo ID, 83% proof of citizenship at first registration",
+     "sources": [{"url": "https://news.gallup.com/poll/652523/americans-endorse-early-voting-voter-verification.aspx", "title": "Gallup, Americans endorse both early voting and voter verification", "date": "2024-10-24", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In-person voter impersonation fraud, the kind photo ID addresses, is vanishingly rare", "kind": "empirical", "use": "Shows strict ID addresses a near-nonexistent problem",
+     "verdict": "fits", "note": "Multiple studies find tens of cases in hundreds of millions to a billion ballots",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/research-reports/debunking-voter-fraud-myth", "title": "Brennan Center, Debunking the Voter Fraud Myth", "date": "2017-01-31", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Tens of millions of citizens lack ready access to a passport or birth certificate to prove citizenship", "kind": "statistic", "use": "Sizes the population burdened by documentary proof of citizenship",
+     "verdict": "fits", "note": "2024 SSRS survey: 9.1% of voting-age citizens, about 21.3 million, lack ready access",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/analysis-opinion/213-million-american-citizens-voting-age-dont-have-ready-access", "title": "Brennan Center, 21.3 million voting-age citizens don't have ready access to proof of citizenship", "date": "2024-06-11", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The SAVE America Act requires documentary proof of citizenship, a narrow photo ID list excluding student and many tribal IDs, extra hurdles for women with changed names, and voter-roll data sent to DHS", "kind": "empirical", "use": "The description of the bill that the post's case rests on",
+     "verdict": "overstated", "note": "Proof of citizenship, photo ID and DHS list matching are accurate, but tribal IDs are accepted and name changes can be handled by affidavit",
+     "sources": [{"url": "https://www.npr.org/2026/02/19/nx-s1-5719252/trump-voting-save-america-act-explainer", "title": "NPR, A Republican plan to overhaul voting is back. Here's what's new in the bill", "date": "2026-02-19", "stance": "context", "read": true}]},
+    {"id": "C5", "ref": "CL-1126", "use": "The post's core claim that strict ID would burden eligible voters without stopping actual fraud"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Brennan Center, Debunking the Voter Fraud Myth", "url": "https://www.brennancenter.org/our-work/research-reports/debunking-voter-fraud-myth", "date": "2017-01-31", "relation": "Same argument that ID rules target near-nonexistent impersonation fraud", "found_by": "institution"},
+    {"id": "P2", "title": "Brennan Center, VoteRiders and UMD CDCE survey on access to proof of citizenship", "url": "https://www.brennancenter.org/our-work/analysis-opinion/213-million-american-citizens-voting-age-dont-have-ready-access", "date": "2024-06-11", "relation": "Same argument that documentary proof of citizenship burdens millions of eligible citizens; the post applies it to the 2026 bill", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Abstract versus strict voter ID support gap", "description": "Distinguishing broad public support for basic voter identification from support for strict documentary regimes that exclude eligible voters, so poll popularity does not license a specific law", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0943", "kind": "institution", "apt": true, "note": "Bipartisan cross-state list matching offered as a better roll-maintenance model"},
+    {"id": "A2", "name": "Universal vote-by-mail in Colorado, Washington and Oregon", "kind": "institution", "apt": true, "note": "Working states cited for mail voting without widespread fraud"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Studies find strict voter ID laws have no significant effect on turnout, so feared burdens may not translate into lost votes", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "text": "Proof-of-citizenship rules target noncitizen registration, not impersonation, so the rarity of impersonation fraud does not answer them", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "Restates established Brennan Center arguments on fraud rarity and documentary burdens, applied to the new bill.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Apt working precedents (ERIC, universal mail states), but used briefly.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 2, "reason": "Points to ERIC and 'safeguards' as alternatives without saying how they would meet the bill's aims.", "refs": ["A1"]},
+    "resilience": {"score": 1, "reason": "Turnout evidence and the noncitizen-registration rationale, the main counterarguments, go unanswered.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Opinion newsletter post; bulleted provisions, rhetorical framing ('dilemma'), few citations; lists of affected groups."}
+}

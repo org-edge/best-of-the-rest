@@ -1,0 +1,215 @@
+{
+ "source_id": "DG38",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-01-28",
+ "first_public_basis": "Substack post date (cross-post of a Propel blog write-up)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "SNAP notices are often confusing because of legal language, required boilerplate and buried action items, leading recipients to miss actions or call the agency",
+   "kind": "causal",
+   "use": "the problem the AI notice helper addresses",
+   "verdict": "fits",
+   "note": "FNS's own notice guidance says legalistic wording alienates low-literacy clients, buried actions get missed and unclear notices generate calls; the post's examples are anecdotal Reddit posts.",
+   "sources": [
+    {
+     "url": "https://fns-prod.azureedge.us/sites/default/files/snap/FNS-Notice-Improvement-Guidance.pdf",
+     "title": "FNS Notice Improvement Guidance",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "About half of Propel users say they call the SNAP agency when they have a question, the most common action",
+   "kind": "statistic",
+   "use": "argues a notice helper could cut agency call volume",
+   "verdict": "unverifiable",
+   "note": "From Propel's own user survey; the underlying write-up could not be opened and no method or sample size is given.",
+   "sources": []
+  },
+  {
+   "id": "C3",
+   "text": "Hallucination risk is low by design because the model's outputs rest on text already in the notice",
+   "kind": "causal",
+   "use": "main answer to the safety objection",
+   "verdict": "overstated",
+   "note": "Grounding lowers but does not remove errors: FaithBench (Oct 2024) found frequent unwanted hallucinations in summaries by GPT-4o and Claude 3.5 Sonnet on hard cases.",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2410.13210v1",
+     "title": "FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs",
+     "date": "2024-10-17",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P2",
+   "title": "Plain Writing Act of 2010",
+   "url": "",
+   "date": "2010",
+   "relation": "statutory plain-language duty for federal communications",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Herd and Moynihan, Administrative Burden",
+   "url": "",
+   "date": "2018",
+   "relation": "learning and compliance costs of benefit communications",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Code for America and Anthropic partnership on AI tools for SNAP caseworkers",
+   "url": "https://codeforamerica.org/news/anthropic-partnership/",
+   "date": "2026",
+   "relation": "echoes",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0427",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "AI notice triage for benefit recipients",
+   "description": "A recipient-side LLM tool that reads a benefits notice and returns its importance and the action needed, in plain language, with PII redaction, as a complement to notice redesign",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Propel app serving SNAP recipients",
+   "kind": "institution",
+   "apt": true,
+   "note": "deployment channel and source of user behaviour data"
+  },
+  {
+   "id": "A2",
+   "name": "Microsoft Presidio open-source PII redaction",
+   "kind": "institution",
+   "apt": true,
+   "note": "working tool for the privacy safeguard"
+  },
+  {
+   "id": "A3",
+   "name": "Legal aid attorneys explaining notices to clients",
+   "kind": "analogy",
+   "apt": true,
+   "note": "role the model is prompted to emulate"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Filtering out boilerplate may drop information that matters to the recipient",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "flagged for testing"
+  },
+  {
+   "id": "O2",
+   "text": "Including too much reproduces the notice's cognitive overload",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "flagged for testing"
+  },
+  {
+   "id": "O3",
+   "text": "Sending notices to external model APIs exposes recipients' personal data",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "local redaction with Presidio before sending"
+  },
+  {
+   "id": "O4",
+   "text": "Notices are sometimes wrong, so the tool may faithfully pass on errors",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "the error harms recipients with or without the tool; the tool adds no new risk"
+  },
+  {
+   "id": "O5",
+   "text": "The model may hallucinate content or actions not in the notice",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "argued away by grounding, which overstates the protection"
+  },
+  {
+   "id": "O6",
+   "text": "Recipients may over-trust the AI's importance rating and skip actions or calls they needed",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "People are already walking this route — we're paving it for them.",
+   "where": "rationale"
+  },
+  {
+   "id": "Q2",
+   "text": "Hallucination risk is lower by definition due to this.",
+   "where": "risks"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Notice clarity is a long-standing concern addressed by plain-language duties and burden research (P2, P3); putting an LLM triage tool in recipients' hands is a new application rather than a new concept.",
+   "refs": [
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in a live recipient app, real notices and working redaction tooling; no evidence yet from comparable deployed tools.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A working prototype with specified prompt, outputs and redaction, and a staged test plan (experts, then recipients).",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves privacy and wrong-notice objections; omission, overload, hallucination and over-trust remain open, and the hallucination answer is overstated.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner write-up with screenshots; plain, candid about risks, light 'path-paving' framing."
+ }
+}

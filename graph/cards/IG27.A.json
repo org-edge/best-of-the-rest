@@ -1,0 +1,49 @@
+{
+  "source_id": "IG27", "scorer": "A", "read_depth": "full", "first_public": "2023-02-27", "first_public_basis": "Carnegie publication date",
+  "claims": [
+    {"id": "C1", "text": "China does not dominate standards bodies by numbers: it held 69 ISO secretariats in 2021, sixth behind Germany, the US, the UK, France and Japan", "kind": "statistic", "use": "Rebuts the 'China is taking over SDOs' leg of the narrative",
+     "verdict": "fits", "note": "SESEC data: 68 secretariats (about 9%), sixth, in Nov 2021, below 79 in 2019; but SESEC also ranks China first in ISO committee participation (732), above the article's 668/third figure",
+     "sources": [{"url": "https://sesec.eu/?p=6084", "title": "SESEC: Participation in ISO", "date": "2021-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "China Standards 2035 was a research project that was never fully adopted; the 2021 outline that followed set an unrealistic 85% international-alignment target", "kind": "empirical", "use": "Shows the feared master plan was weaker and more contested than Washington assumed",
+     "verdict": "fits", "note": "Wei (2022) confirms a SAC-led 2018-20 research project, partly carried into the Oct 2021 Outline after ministry resistance; Outline lists a >85% conversion ratio",
+     "sources": [{"url": "https://ifi.u-tokyo.ac.jp/en/wp-content/uploads/2022/03/SSUessay_5_Wei20220209_EN.pdf", "title": "Wei, China's standardization outline (IFI Securities Studies Unit essay 5)", "date": "2022-02-09", "stance": "supports", "read": true},
+                 {"url": "https://thediplomat.com/2022/01/whats-behind-chinas-new-national-standardization-outline-document", "title": "What's behind China's new National Standardization Outline document?", "date": "2022-01", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Of 15 private-sector submissions to NIST's 2021 RFI, only one described an instance of undue Chinese influence in standards bodies", "kind": "empirical", "use": "Main evidence that manipulation is the exception, not the rule",
+     "verdict": "unverifiable", "note": "Authors' own coding of the RFI responses; I did not recount the submissions, and the authors call the inference tentative", "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Technical standardisation, China and the future international order (Tim Ruhlig, Heinrich Boll Stiftung)", "url": "https://eu.boell.org/en/2020/03/03/technical-standardisation-china-and-future-international-order", "date": "2020-03", "relation": "Earlier European analysis arguing China's standards influence is rising but often overstated, with ISO/ITU data", "found_by": "vocabulary"},
+    {"id": "P2", "title": "China and the New Geopolitics of Technical Standardization (John Seaman, IFRI)", "url": "https://www.ifri.org/en/publications/notes-de-lifri/china-and-new-geopolitics-technical-standardization", "date": "2020-01", "relation": "Earlier nuanced account of China's standards strategy and SDO mechanics", "found_by": "institution"},
+    {"id": "P3", "title": "China Standards 2035 (de La Bruyere and Picarsic, Horizon Advisory)", "url": "https://www.horizonadvisory.org/china-standards-2035", "date": "2020-04", "relation": "Representative of the alarmist narrative the article critiques", "found_by": "snowball"},
+    {"id": "P4", "title": "Three takeaways from China's new standards strategy (Carnegie)", "url": "https://carnegieendowment.org/research/2021/10/three-takeaways-from-chinas-new-standards-strategy?lang=en", "date": "2021-10", "relation": "Same institution's earlier read of the 2021 Outline", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0447", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0575", "relation": "describes"},
+    {"id": "K3", "name": "Evidence-led defence of SDO resilience", "description": "Treat industry-led, consensus-based standards bodies as fairly robust to state manipulation, measure manipulation systematically, and respond by funding own participation rather than restricting rivals' access", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0281", "kind": "analogy", "apt": true, "note": "TCP/IP and shipping containers illustrate standards as near-public goods"},
+    {"id": "A2", "name": "Quad and US-EU Trade and Technology Council standards monitoring initiatives (2022)", "kind": "institution", "apt": true, "note": "Existing multilateral platforms proposed for flagging manipulation"},
+    {"id": "A3", "name": "CHIPS and Science Act pilot for SME standards participation", "kind": "institution", "apt": true, "note": "Authorised but unfunded vehicle for boosting US participation"},
+    {"id": "A4", "name": "Reported 2021 instruction to Chinese delegates to back a Huawei telecom proposal", "kind": "case", "apt": true, "note": "Acknowledged counter-example of attempted manipulation"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Even rule-abiding Chinese participation strengthens the party-state through royalties, switching costs and embedded values", "resolved": false, "raised_by_paper": true, "how": "Called 'a matter of debate' and left open"},
+    {"id": "O2", "text": "The NIST RFI sample is tiny and firms may hide abuses to avoid backlash", "resolved": true, "raised_by_paper": true, "how": "Treats the finding as tentative and makes a systematic ANSI/industry survey its first recommendation"},
+    {"id": "O3", "text": "State subsidies and talent give Chinese firms a head start in early drafts that shape final standards", "resolved": true, "raised_by_paper": true, "how": "Answered by subsidising US SME and civil society participation, R&D tax breaks and visas"},
+    {"id": "O4", "ref": "OB-1457", "resolved": true, "raised_by_paper": true, "how": "Reviews Belt and Road standards MoUs and finds them largely ceremonial"},
+    {"id": "O5", "text": "Numbers still matter where contributions and patents drive outcomes (3GPP 5G), and China leads ISO committee participation, so a secretariat-based rebuttal understates its weight", "resolved": false, "raised_by_paper": false, "how": "Missed: no 3GPP contribution or SEP data"}
+  ],
+  "quotes": [{"id": "Q1", "text": "a matter of debate", "where": "on party-state power"},
+             {"id": "Q2", "text": "largely ceremonial", "where": "on Belt and Road standards agreements"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Ruhlig and Seaman had already argued China's influence is overstated; this adds a structured myth-by-myth critique, RFI evidence and a US policy stance against disrupting SDOs.", "refs": ["P1", "P2", "P3", "K1", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Reasonable precedents (Quad/TTC, CHIPS pilot, TCP/IP, the Huawei voting case) but none evaluated in depth.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 3, "reason": "Four concrete recommendations with named vehicles (ANSI survey, Quad/TTC, CHIPS pilot, visas) but no funding scale, owner or success test.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers the sample, resource and Belt and Road objections, but leaves the party-state-power argument open and misses the 3GPP contribution evidence.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Clear think-tank prose organised as myths and realities; measured, hedged, few rhetorical flourishes."}
+}

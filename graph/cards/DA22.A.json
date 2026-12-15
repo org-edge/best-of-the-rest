@@ -1,0 +1,54 @@
+{
+ "source_id": "DA22", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-06-15", "first_public_basis": "California Law Review Online publication date",
+ "claims": [
+  {"id": "C1", "text": "About 41% of Americans have experienced online harassment, about half of them over politics (Pew 2021)", "kind": "statistic",
+   "use": "Shows the scale of the harm that data exposure feeds",
+   "verdict": "fits", "note": "Pew (Jan 2021, fielded Sept 2020): 41% of adults personally harassed online; 20% of all adults cite political views",
+   "sources": [{"url": "https://pewresearch.org/internet/2021/01/13/the-state-of-online-harassment/", "title": "Pew Research Center: The State of Online Harassment", "date": "2021-01-13", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The CFPB's December 2024 proposed data broker rule was withdrawn in May 2025", "kind": "empirical",
+   "use": "Evidence that federal regulation of brokers is retreating, motivating structural reform",
+   "verdict": "fits", "note": "Proposed Dec 2024; withdrawal notice in the Federal Register 15 May 2025",
+   "sources": [{"url": "https://infobytes.orrick.com/2025-05-16/cfpb-withdraws-its-proposed-rule-on-data-brokers/", "title": "Orrick InfoBytes: CFPB withdraws its proposed rule on data brokers", "date": "2025-05-16", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "FTC consent orders in 2024-25 against X-Mode, InMarket, Gravy Analytics and Mobilewalla targeted sales of sensitive location data", "kind": "empirical",
+   "use": "Shows enforcement is case-by-case and after the fact, which the essay argues is not enough",
+   "verdict": "fits", "note": "Gravy/Venntel and Mobilewalla orders finalised 14 Jan 2025 after earlier X-Mode and InMarket actions in 2024; X-Mode and InMarket orders not opened separately",
+   "sources": [{"url": "https://hunton.com/privacy-and-information-security-law/ftc-finalizes-orders-against-data-brokers-over-sensitive-location-data", "title": "Hunton: FTC finalizes orders against data brokers over sensitive location data", "date": "2025-02-04", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "California's DROP platform is a state version of the one-stop opt-out shop for data brokers", "kind": "precedent",
+   "use": "Working precedent showing the one-stop shop is feasible but limited",
+   "verdict": "fits", "note": "DROP launched 1 Jan 2026: one deletion request to 600+ registered brokers, with processing from August 2026",
+   "sources": [{"url": "https://privacy.ca.gov/drop/", "title": "CalPrivacy: Delete Request and Opt-out Platform (DROP)", "date": "2026-01", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Brokering Safety (Sharma, Kadri and Adler, 114 Calif. L. Rev. 481)", "url": "", "date": "2025", "relation": "The article the essay responds to; DA22 accepts its one-stop shop and argues for upstream structural rules as well", "found_by": "terms"},
+  {"id": "P2", "title": "A Relational Theory of Data Governance (Viljoen)", "url": "https://www.yalelawjournal.org/pdf/131.2_Viljoen_1n12myx5.pdf", "date": "2021", "relation": "Already argued that individual-control remedies miss population-level data harms and called for structural, democratic governance", "source_ref": "DA05", "found_by": "graph"},
+  {"id": "P3", "title": "Introduction: Privacy Self-Management and the Consent Dilemma (Solove)", "url": "https://harvardlawreview.org/print/vol-126/introduction-privacy-self-management-and-the-consent", "date": "2013", "relation": "Classic critique of placing the privacy burden on individuals, the core of DA22's objection to the opt-out model", "source_ref": "DA04", "found_by": "graph"},
+  {"id": "P4", "title": "American Data Privacy and Protection Act data minimisation duty", "url": "", "date": "2022", "relation": "A federal bill already built around data minimisation and purpose limits, which DA22 cites and recommends", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0370", "relation": "extends"},
+  {"id": "K2", "name": "Upstream structural limits on personal data collection", "description": "Purpose limitation and data minimisation duties on primary collectors (social media, finance, insurers), plus limits on surveillance pricing and dark patterns, to cut the supply that brokers trade rather than relying on victims to opt out", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "California DROP one-stop deletion platform (2026)", "kind": "institution", "apt": true, "note": "State one-stop shop"},
+  {"id": "A2", "name": "FTC sensitive-location-data orders (X-Mode, InMarket, Gravy, Mobilewalla)", "kind": "case", "apt": true, "note": "After-the-fact enforcement"},
+  {"id": "A3", "name": "Vermont data broker registry (2018)", "kind": "institution", "apt": true, "note": "Broker registration"},
+  {"id": "A4", "ref": "PR-0766", "apt": true, "note": "CCPA rights weakened by the publicly available information exception"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1091", "resolved": true, "raised_by_paper": true, "how": "Argues content-neutral structural data rules are less exposed than content-based rules, citing recent Supreme Court cases"},
+  {"id": "O2", "text": "Singling out data brokers treats them unequally when platforms and other collectors monetise the same data", "resolved": true, "raised_by_paper": true, "how": "Extends the remedy upstream to all primary collectors"},
+  {"id": "O3", "text": "The current Congress is unlikely to pass comprehensive data minimisation, as ADPPA and APRA failed", "resolved": false, "raised_by_paper": true, "how": "Points to narrow federal laws and state momentum, without a path to passage"},
+  {"id": "O4", "ref": "OB-0975", "resolved": false, "raised_by_paper": false, "how": "Not addressed: purpose limits and minimisation are open-ended standards whose effect depends on enforcement capacity; the strongest objection missed"}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The critique of individual opt-out and the call for structural limits restate established privacy scholarship (P2, P3) and existing minimisation proposals (P4); the contribution is applying it to the one-stop shop debate.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+  "anchoring": {"score": 4, "reason": "Rich, accurate legal and enforcement precedents (DROP, FTC orders, state registries, CCPA) tied to the argument.", "refs": ["A1", "A2", "A3", "A4", "C4"]},
+  "mechanism": {"score": 2, "reason": "Names purpose limitation, minimisation and upstream targets but gives no design: what purposes, which collectors, who enforces and how.", "refs": ["K2", "O4"]},
+  "resilience": {"score": 3, "reason": "Answers the First Amendment and unequal-treatment objections; feasibility stays open and the enforcement dependence of open standards is missed.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Law review online response essay: collegial opening, dense footnotes (72), long sentences, a hedged 'one step in the right direction' framing."}
+}

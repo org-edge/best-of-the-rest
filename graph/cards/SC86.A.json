@@ -1,0 +1,42 @@
+{
+  "source_id": "SC86", "scorer": "A", "read_depth": "full", "first_public": "2026-05-27", "first_public_basis": "VoxDev page date (VoxDevTalk write-up)",
+  "claims": [
+    {"id": "C1", "text": "Across 131 performance-oriented civil service reforms in six African countries over three decades, none fully achieved its goals; most changed rules on paper but not daily practice", "kind": "empirical", "use": "The central finding that motivates the alternative approach",
+     "verdict": "fits", "note": "The 131 count is from the author's own dataset; his earlier Ghana and Zambia study independently documents the same paper-not-practice pattern",
+     "sources": [{"url": "https://www.theigc.org/sites/default/files/2020/02/Williams-and-Yecalo-Tecle-2019-working-paper.pdf", "title": "Williams and Yecalo-Tecle, Civil Service Reform and Performance Management in Ghana and Zambia Since 1990 (IGC)", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "No performance-linked incentive scheme (0 of 34) delivered sustained differentiated rewards: appraisal scores were uniform and sanctions rarely applied", "kind": "empirical", "use": "Key evidence that formal incentive reforms fail",
+     "verdict": "fits", "note": "Earlier study found no example of linking individual performance to meaningful rewards or sanctions; appraisals almost uniformly positive",
+     "sources": [{"url": "https://www.theigc.org/sites/default/files/2020/02/Williams-and-Yecalo-Tecle-2019-working-paper.pdf", "title": "Williams and Yecalo-Tecle 2019 (IGC working paper)", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Projectised reform (fixed end dates, donor budgets, branded acronyms) favours formal changes and erodes credibility because staff expect it to fade", "kind": "causal", "use": "Explains why reforms fail and grounds the 'reform as process' prescription",
+     "verdict": "fits", "note": "Qualitative support: Ghana and Zambia reforms were donor-project driven, called 'supply driven' by government, with effects fading; causal link rests on interviews",
+     "sources": [{"url": "https://www.theigc.org/sites/default/files/2020/02/Williams-and-Yecalo-Tecle-2019-working-paper.pdf", "title": "Williams and Yecalo-Tecle 2019 (IGC working paper)", "date": "2019-08", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Andrews, Pritchett and Woolcock, Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)", "url": "", "date": "2013", "relation": "Already prescribes small iterative steps, local problem-solving and distributed agents over big formal reform", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Andrews, The Limits of Institutional Reform in Development", "url": "", "date": "2013", "relation": "Reforms change form not function (isomorphic mimicry), the same paper-not-practice finding", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Polidano, Why Civil Service Reforms Fail (Public Management Review)", "url": "", "date": "2001", "relation": "Earlier diagnosis of comprehensive, donor-driven civil service reform failure", "found_by": "terms"},
+    {"id": "P4", "title": "Williams and Yecalo-Tecle, Civil Service Reform and Performance Management in Ghana and Zambia Since 1990", "url": "https://www.theigc.org/sites/default/files/2020/02/Williams-and-Yecalo-Tecle-2019-working-paper.pdf", "date": "2019-08", "relation": "The author's own earlier evidence base for the same argument", "found_by": "snowball"},
+    {"id": "P5", "title": "Honig, Mission Driven Bureaucrats", "url": "", "date": "2024-02", "relation": "Parallel argument that compliance and incentive tools cannot govern judgement-heavy work", "found_by": "graph"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0688", "relation": "extends"}, {"id": "K2", "ref": "K-0725", "relation": "describes"}, {"id": "K3", "name": "Reform as process (de-projectised civil service reform)", "description": "Run civil service reform as continuing, incremental, decentrally led change within existing rules, rather than a time-bound, branded, donor-style project that changes formal rules and fades", "relation": "proposes"}],
+  "precedents": [
+    {"id": "A1", "name": "Ghana Office of the Head of Civil Service partnership on management quality (2014-)", "kind": "case", "apt": true, "note": "Cited as showing recent management and performance gains under the incremental approach; no figures given"},
+    {"id": "A2", "name": "Fitness training as sustained small effort", "kind": "analogy", "apt": true, "note": "Illustrates incremental credibility-building"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Civil service reform is hopeless", "resolved": true, "raised_by_paper": true, "how": "Argues failure lies in the approach and points to Ghana gains under incremental reform"},
+    {"id": "O2", "ref": "OB-1700", "resolved": false, "raised_by_paper": false, "how": "The case for shock or wholesale replacement when incrementalism stalls is not addressed"},
+    {"id": "O3", "ref": "OB-1780", "resolved": false, "raised_by_paper": false, "how": "How decentralised, small-step reform is evaluated and held accountable is not discussed"},
+    {"id": "O4", "text": "Experiments show performance pay can raise public-sector output (e.g. Punjab tax collectors, Andhra Pradesh teachers), so incentive schemes need not fail", "resolved": false, "raised_by_paper": false, "how": "Not engaged; the dataset covers system-wide schemes, not targeted pay experiments"}
+  ],
+  "quotes": [{"id": "Q1", "text": "not much", "where": "opening anecdote on the evidence base"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The prescriptions closely track PDIA and Andrews's form-versus-function critique, but the systematic six-country reform dataset and the specific critique of projectisation are a new evidence-backed application to civil service reform.", "refs": ["P1", "P2", "P3", "P4", "K1", "K3"]},
+    "anchoring": {"score": 3, "reason": "Anchored in a large set of real reform cases and an ongoing Ghana partnership, but positive precedents are asserted rather than shown.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 3, "reason": "Three rules of thumb (work within existing rules, small steps, decentralised leadership) give a usable approach, but no design for sequencing, measurement or who authorises local teams.", "refs": ["K3", "O3"]},
+    "resilience": {"score": 2, "reason": "Answers the hopelessness objection only; shock-reform, accountability-of-incrementalism and performance-pay evidence go unaddressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Podcast-to-text write-up: conversational, anecdotal opening, numbered rules of thumb, a fitness analogy."}
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "DL33", "scorer": "A", "read_depth": "full", "first_public": "2021-06-16", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1118", "use": "Einstein, Glick and Palmer's Massachusetts meeting data: participants are older, whiter homeowners, unrepresentative of the community"},
+    {"id": "C2", "text": "Local governments give whiter and wealthier residents substantially more representation of their policy preferences than nonwhite and poorer residents", "kind": "empirical", "use": "Shows local control is not more democratic than state control",
+     "verdict": "fits", "note": "Schaffner, Rhodes and La Raja (2020) find racial and class representation gaps in local policy, racial gaps about twice the income gaps",
+     "sources": [{"url": "https://now.tufts.edu/2020/10/16/local-governments-favor-white-and-wealthy", "title": "Tufts Now: Local governments favor white and wealthy (Hometown Inequality)", "date": "2020-10-16", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Turnout is much lower in local elections than in state and national ones, so local electorates are less representative", "kind": "empirical", "use": "Undercuts the claim that closeness makes local government more democratic",
+     "verdict": "fits", "note": "Mayoral turnout under 15% in 10 of the 30 largest US cities, median voter age 57, mostly in odd-year elections",
+     "sources": [{"url": "https://phys.org/news/2016-10-turnout-mayoral-elections-abysmally.pdf", "title": "Phys.org: Turnout in mayoral elections abysmally low (Portland State, Who Votes for Mayor)", "date": "2016-10-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Local zoning and fiscal incentives contribute to residential racial segregation", "kind": "causal", "use": "Shows the harms of local land-use control fall on excluded outsiders, justifying state intervention",
+     "verdict": "fits", "note": "Trounstine's panel of 4,568 cities finds restrictive land-use regulation contributes to racial segregation across city lines",
+     "sources": [{"url": "https://faculty.ucmerced.edu/jtrounstine/The%20Geography%20of%20Inequality_APSR_RR2.pdf", "title": "Trounstine, The Geography of Inequality: How Land Use Regulation Produces Segregation (APSR)", "date": "2020", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Einstein, Glick and Palmer, Neighborhood Defenders", "url": "https://www.cambridge.org/core/books/neighborhood-defenders/", "date": "2019-12", "relation": "Already argues participatory local land-use processes are unrepresentative and favour state-level reform; the post adds a federalism and democratic-theory framing", "found_by": "snowball"},
+    {"id": "P2", "title": "William Fischel, The Homevoter Hypothesis", "url": "https://www.hup.harvard.edu/books/9780674015951", "date": "2001", "relation": "Homeowners dominate local land-use politics to protect asset values; same diagnosis in economic terms", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Richard Briffault, Our Localism (Columbia Law Review)", "url": "https://www.jstor.org/stable/1122837", "date": "1990", "relation": "Local governments as creatures of the state and localism's exclusionary effects; the post's 'delegated state power' point", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "State override of local land-use control as democratic correction", "description": "Because local land-use power is delegated state power exercised by unrepresentative homeowner electorates, state preemption of local zoning (by-right ADUs, duplexes, transit density) can make land-use politics more democratic, not less", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "California SB 50 (2019-20) transit-density bill defeated by local opposition", "kind": "case", "apt": true, "note": "Apt illustration of local-control rhetoric against state housing policy"},
+    {"id": "A2", "name": "Clyburn/Booker plan to condition HUD and DOT grants on housing supply reform", "kind": "case", "apt": true, "note": "Apt as a live federal lever, though not yet tested"},
+    {"id": "A3", "name": "Higher-level intervention against local spillovers (e.g. upstream pollution)", "kind": "analogy", "apt": true, "note": "Apt externality analogy for exclusionary zoning"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Loosening local land-use control is a neoliberal assault on democratic urban governance", "resolved": true, "raised_by_paper": true, "how": "Upzoning is not unzoning; it changes which government sets rules and broadens who is represented"},
+    {"id": "O2", "text": "State or federal override abolishes suburban self-government and violates federalism", "resolved": true, "raised_by_paper": true, "how": "Local land-use power is delegated state power, and federalism exists partly to correct local abuse"},
+    {"id": "O3", "text": "Only locals have the knowledge to make land-use decisions", "resolved": true, "raised_by_paper": true, "how": "Concedes local knowledge and keeps most authority local, narrowing only discretion to block housing"},
+    {"id": "O4", "text": "State legislatures are also captured (by developers or homeowner blocs) and state preemption is often used against localities' democratic choices", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O5", "text": "Renters and residents of affected neighbourhoods may oppose upzoning over displacement, so homeowner capture is not the whole opposition", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Local land-use power just is delegated state power.", "where": "argument section"},
+    {"id": "Q2", "text": "Upzoning is not unzoning.", "where": "reply to critics"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Combines the homevoter and neighborhood-defender diagnoses with Briffault's point that local power is delegated; a clear framing rather than a new idea.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt anchors (SB 50, grant conditioning, spillover analogy), but no working examples of state preemption that have succeeded.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Names concrete instruments (by-right ADUs, legal duplexes, transit density, conditional federal grants) but sketches no design for how much discretion to remove.", "refs": ["A2", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the neoliberalism, federalism and local-knowledge objections well; misses state-level capture and renter opposition.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Argumentative essay, quotes opponents at length, crisp one-line formulations; measured tone, no sensationalism"}
+}

@@ -1,0 +1,52 @@
+{
+  "source_id": "DA19", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-01-20", "first_public_basis": "Internet Policy Review 15(1) publication date; no earlier preprint found (received Dec 2024)",
+  "claims": [
+    {"id": "C1", "text": "Open government data does not reliably deliver the transparency ('vision') and participation ('voice') it promises", "kind": "empirical",
+     "use": "the premise that motivates reframing open data around justice",
+     "verdict": "fits", "note": "Systematic review finds limited empirical work and mixed results on OGD's democratic impact",
+     "sources": [{"url": "https://research.vu.nl/en/publications/researching-the-democratic-impact-of-open-government-data-a-syste/", "title": "Researching the democratic impact of open government data: a systematic literature review (Information Polity 22(4))", "date": "2017", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Barcelona's procurement contract with Vodafone required ICT-generated data to be released as open data", "kind": "precedent",
+     "use": "main working example of procurement as an open-data-justice governance tool",
+     "verdict": "overstated", "note": "IIPP case study: Vodafone agreed to anonymise and share some data with the city; open publication was only an aim 'where possible'",
+     "sources": [{"url": "https://ucl.ac.uk/bartlett/public-purpose/sites/bartlett_public_purpose/files/new_data_deal_barcelona_fernando_barns_kattel_and_bria_18_feb.pdf", "title": "A new data deal: the case of Barcelona (UCL IIPP WP 2022/02)", "date": "2022-02", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "In early 2025 the US administration removed or altered federal health datasets and pages, including those on gender and sexual identity", "kind": "empirical",
+     "use": "shows open data is selective and politically shaped",
+     "verdict": "fits", "note": "CDC YRBS, HIV pages, SVI and Census SOGI pages went down around 31 Jan 2025 after the OPM 'gender ideology' memo",
+     "sources": [{"url": "https://www.statnews.com/2025/01/31/cdc-removes-data-on-sexual-orientation-gender-identity-from-website/", "title": "CDC removes data on sexual orientation, gender identity from website (STAT)", "date": "2025-01-31", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Gurstein, Open data: Empowering the empowered or effective data use for everyone? (First Monday)", "url": "https://firstmonday.org/ojs/index.php/fm/article/view/3316", "date": "2011-02", "relation": "already argued open data benefits the already-advantaged and needs equity-oriented 'effective use'; DA19 adds the public-administration social-equity lens and the 5W+H heuristic", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Johnson, From open data to information justice (Ethics and Information Technology)", "url": "https://link.springer.com/article/10.1007/s10676-014-9346-x", "date": "2014", "relation": "proposed information justice for open data; DA19 cites it and combines it with Taylor's data justice and Frederickson's social equity", "found_by": "snowball"},
+    {"id": "P3", "title": "Taylor, What is data justice? (Big Data & Society)", "url": "https://journals.sagepub.com/doi/10.1177/2053951717736335", "date": "2017-11", "relation": "source of the data-justice pillars DA19 applies to open government data", "found_by": "snowball"},
+    {"id": "P4", "title": "Meijer, Curtin and Hillebrandt, Open government: connecting vision and voice", "url": "https://journals.sagepub.com/doi/10.1177/0020852311429533", "date": "2012", "relation": "the vision/voice framing DA19 contests", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Open data justice", "description": "Public administrations treat open government data as an equity question (who is seen, what is collected, when, where, why and how) and actively shape datasets, procurement clauses and quality standards rather than merely publishing", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0598", "apt": true, "note": "Barcelona data clauses are a real instrument, though the open-publication element is overstated (C2)"},
+    {"id": "A2", "name": "New York City publishing algorithms and datasets on its open data portal", "kind": "institution", "apt": true, "note": "working example of administrations widening what is made visible"},
+    {"id": "A3", "name": "Dublin crowdsourcing of missing infrastructure repair data", "kind": "case", "apt": true, "note": "citizen co-production of missing data"},
+    {"id": "A4", "ref": "PR-0531", "apt": true, "note": "used as the technical quality standard that CARE-style principles should supplement"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Data justice is a normative framework and cannot itself impose obligations on public bodies", "resolved": true, "raised_by_paper": true, "how": "repositions the framework as an explanatory heuristic and points to procurement, law and oversight bodies for obligations"},
+    {"id": "O2", "text": "Private actors can cannibalise open government data for commercial gain, deepening rather than reducing inequity", "resolved": false, "raised_by_paper": true, "how": "acknowledged; no remedy beyond noting technical fixes are limited"},
+    {"id": "O3", "text": "Making administrations active shapers of open data also hands them discretion to shape or withhold datasets for political ends", "resolved": false, "raised_by_paper": false, "how": "the paper's own US 2025 example shows the risk, but no safeguard against it is proposed"},
+    {"id": "O4", "text": "The framework rests on mostly European literature and has not been tested empirically", "resolved": false, "raised_by_paper": true, "how": "listed as a limitation"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "open data initiatives create selective visibility into public administrations", "where": "Introduction"},
+    {"id": "Q2", "text": "Data justice, as a normative framework, cannot directly impose obligations on public bodies.", "where": "From theory to practice"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A synthesis: Gurstein and Johnson had already tied open data to equity and justice; the new part is grafting public-administration social equity onto data justice and packaging it as a 5W+H heuristic.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable working examples (Barcelona, NYC, Dublin, FAIR/CARE), used illustratively; the Barcelona example is overstated.", "refs": ["A1", "A2", "A3", "A4", "C2"]},
+    "mechanism": {"score": 2, "reason": "A heuristic with a list of possible tools (procurement clauses, co-creation, alternative quality standards); nothing ties them into a process an administration could pilot or test.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Only the 'no obligations' objection is answered; private cannibalisation, the untested framework, and the risk that administrative discretion over datasets cuts both ways are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic conceptual prose; long sentences, signposted sections, puzzle metaphor for the framework; no drama."}
+}

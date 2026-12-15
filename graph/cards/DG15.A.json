@@ -1,0 +1,250 @@
+{
+ "source_id": "DG15",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-11",
+ "first_public_basis": "Ash Center publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "GOV.UK Notify was built as a reusable platform and its open-source code was reused by other governments such as Australia's DTA",
+   "kind": "precedent",
+   "use": "Main evidence that shared components can be reused across organisations and borders",
+   "verdict": "fits",
+   "note": "Canada, Australia, the US and Brazil reused Notify; Australia stood up its instance in about eight weeks (later retired)",
+   "sources": [
+    {
+     "url": "https://public.digital/2023/03/21/the-international-reach-of-uks-notify-service",
+     "title": "The international reach of UK's Notify service",
+     "date": "2023-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "GDS chose which platforms to build from about 150 interviews with service teams, found via service assessments and 4,000+ PDF forms on GOV.UK",
+   "kind": "empirical",
+   "use": "Supports the recommended method for identifying platforms from duplicated needs",
+   "verdict": "fits",
+   "note": "Confirmed by the GaaP programme lead; the forms were used to find teams rather than analysed as data",
+   "sources": [
+    {
+     "url": "https://medium.com/digitalhks/interview-with-will-myddelton-government-as-a-platform-3aff4ebcb3e8",
+     "title": "Interview with Will Myddelton - UK Government as a Platform programme",
+     "date": "2018-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The US Forest Service online Christmas tree permit, built on shared government platforms, sold nearly 5,000 permits across four pilot forests",
+   "kind": "statistic",
+   "use": "Shows small services can be assembled quickly on shared platforms",
+   "verdict": "fits",
+   "note": "18F reports nearly 5,000 permits in four pilot forests with payments via Pay.gov",
+   "sources": [
+    {
+     "url": "https://18f.gsa.gov/2019/02/12/open-forest-launch-post",
+     "title": "18F: Open Forest launch",
+     "date": "2019-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Government as a Platform (O'Reilly, Innovations 6(1); first in Open Government, 2010)",
+   "url": "https://doi.org/10.1162/INOV_a_00056",
+   "date": "2010",
+   "relation": "Originated the government-as-platform idea; Pope turns it into operational guidance on registers, components, funding and adoption",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Digitizing Government (Brown, Fishenden and Thompson)",
+   "url": "https://doi.org/10.1057/9781137443649",
+   "date": "2014",
+   "relation": "Argues for shared, modular, open-standard government architecture replacing departmental silos; same core diagnosis",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Government as a platform for the rest of us (GDS blog)",
+   "url": "https://gds.blog.gov.uk/2015/10/07/government-as-a-platform-for-the-rest-of-us/",
+   "date": "2015-10",
+   "relation": "GDS's own articulation of shared components and registers; the playbook codifies and generalises it",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Government as a platform: what can Estonia show the world? (Margetts and Naumann)",
+   "url": "",
+   "date": "2017",
+   "relation": "Analyses X-Road and Estonia's platform model; the playbook adds cross-country practice recommendations",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0021",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Canonical government registers with named custodians",
+   "description": "Authoritative datasets (addresses, companies) published once with clear custodianship, exposed by API and bulk download, replacing copy-based data sharing",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0017",
+   "apt": true,
+   "note": "Central worked example of a reusable component"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Shared data infrastructure for life-event services"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Used with its privacy debate acknowledged"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0062",
+   "apt": true,
+   "note": "Cited for its federated design; the playbook does not engage its delivery shortfall"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0035",
+   "apt": true,
+   "note": "US shared login service"
+  },
+  {
+   "id": "A6",
+   "name": "Commercial platforms (Android, AWS, Twilio)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Self-service, documentation and status pages as platform practice"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Centralised identity and platforms create single points of failure and costly breaches",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Identity ecosystems not a single system, escalate trust only as needed, collect less data, APIs that answer specific questions"
+  },
+  {
+   "id": "O2",
+   "text": "Joining government datasets enables misuse with unintended consequences (e.g. NHS-Home Office data sharing)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Data custodians, user visibility, ethics review, tamper-evident access logs and transparency at the point of use"
+  },
+  {
+   "id": "O3",
+   "text": "Mandating platforms before they work forces poor tools on agencies",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Mandate only proven platforms, support early adopters, make adoption self-service"
+  },
+  {
+   "id": "O4",
+   "text": "Digital-by-default platforms exclude people without online access or with marginalised identities",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Real-world fallbacks and human in the loop"
+  },
+  {
+   "id": "O5",
+   "text": "Without mandates or incentives, departments keep their own systems and shared platforms miss adoption and benefit targets, as GOV.UK Verify did",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Show-back and free use are offered but Verify's shortfall is not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Platforms solve problems once, meeting the common needs of users",
+   "where": "Identifying platforms"
+  },
+  {
+   "id": "Q2",
+   "text": "Platforms generally do one thing well",
+   "where": "Identifying platforms"
+  },
+  {
+   "id": "Q3",
+   "text": "there's no substitute for showing a working demo",
+   "where": "Explaining Government as a Platform"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The idea predates it (O'Reilly, Brown et al., GDS); the playbook's contribution is a practical synthesis of registers, funding, adoption and trust rules across countries.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt working precedents in the UK, Estonia, India, Argentina and the US, though some (Verify) are cited without their record.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Operational guidance ties identification, self-service, funding, adoption and governance together, with an incremental start and demo-first path.",
+   "refs": [
+    "Q1",
+    "Q3",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers privacy, single-point-of-failure, exclusion and premature-mandate objections; does not confront the adoption failure seen in Verify.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner playbook: imperative headings, short sections, many examples, plain register"
+ }
+}

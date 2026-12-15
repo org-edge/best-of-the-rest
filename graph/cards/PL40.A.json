@@ -1,0 +1,41 @@
+{
+  "source_id": "PL40", "scorer": "A", "read_depth": "full", "first_public": "2019-10-02", "first_public_basis": "EFF Deeplinks post date",
+  "claims": [
+    {"id": "C1", "text": "Adversarial interoperability (plugging into incumbents' products without permission) historically let new entrants challenge dominant firms, e.g. PC clones, third-party ink", "kind": "empirical",
+     "use": "Historical premise that restoring it would revive competition", "verdict": "fits",
+     "note": "Compaq and others legally reverse-engineered IBM's BIOS; clones eroded IBM's lead by the mid-1980s",
+     "sources": [{"url": "https://www.computerhistory.org/revolution/personal-computers/17/302", "title": "Computer History Museum: IBM PC clones", "date": "2006", "stance": "supports", "read": true},
+                 {"url": "https://www.yalelawjournal.org/pdf/200_ay258cck.pdf", "title": "Samuelson & Scotchmer, The Law and Economics of Reverse Engineering", "date": "2002-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Incumbent tech firms have secured laws, regulations and court decisions (software patents, DRM anti-circumvention, CFAA, terms of service) that now block adversarial interoperability", "kind": "causal",
+     "use": "Explains the decline and justifies legal reform as the remedy", "verdict": "overstated",
+     "note": "Legal tools are documented (Lexmark, Power Ventures, Datel), but DMCA 1201 was won mainly by content industries in 1998 and Sega v Accolade still protects interop reverse engineering",
+     "sources": [{"url": "https://www.eff.org/deeplinks/2018/12/want-more-competition-tech-get-rid-outdated-computer-copyright-and-contract-rules", "title": "EFF: outdated computer copyright and contract rules", "date": "2018-12-20", "stance": "supports", "read": true},
+                 {"url": "https://www.yalelawjournal.org/pdf/200_ay258cck.pdf", "title": "Samuelson & Scotchmer 2002", "date": "2002-04", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Samuelson & Scotchmer, The Law and Economics of Reverse Engineering (Yale LJ)", "url": "https://www.yalelawjournal.org/pdf/200_ay258cck.pdf", "date": "2002-04", "relation": "Already argues reverse engineering for interoperability is pro-competitive and that the DMCA over-restricts it; PL40 adds a label and a Big Tech framing", "found_by": "vocabulary"},
+    {"id": "P2", "title": "EFF (McSherry), Want more competition in tech? Get rid of outdated computer copyright and contract rules", "url": "https://www.eff.org/deeplinks/2018/12/want-more-competition-tech-get-rid-outdated-computer-copyright-and-contract-rules", "date": "2018-12-20", "relation": "Same diagnosis (CFAA, DMCA 1201, EULAs block competitors) without the 'adversarial interoperability' label", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Adversarial interoperability (competitive compatibility)", "description": "Building products that plug into incumbents' products or services without their permission (reverse engineering, scraping, compatible parts), and restoring legal room for it as a check on platform concentration", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0423", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "IBM PC BIOS clones (Compaq, Phoenix, Columbia; early 1980s)", "kind": "case", "apt": true, "note": "Clean-room reverse engineering that opened the PC market; cited via the reading list"},
+    {"id": "A2", "name": "Lexmark v. Static Control (toner cartridge chips, DMCA)", "kind": "case", "apt": true, "note": "Shows DMCA used against a compatible-parts maker"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": "Security, privacy and investment costs of unpermitted access are not addressed in the post"},
+    {"id": "O2", "text": "Protecting users' privacy and security requires platforms to block unauthorised third-party access", "resolved": false, "raised_by_paper": false, "how": "Only touched in a linked post; the body does not answer it"}
+  ],
+  "quotes": [{"id": "Q1", "text": "restoring adversarial interoperability must be a piece of the solution", "where": "final paragraph"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The pro-competitive case for interoperable reverse engineering and the critique of DMCA/CFAA predate it (P1, P2); the post's contribution is a memorable label and frame that later shaped policy debate.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Rests on apt working precedents (PC clones, compatible cartridges), though mostly by link rather than argument.", "refs": ["A1", "A2", "C1"]},
+    "mechanism":  {"score": 2, "reason": "No specific legal change is set out beyond 'restore' it; which statutes or doctrines to amend is left to linked posts.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "Security, privacy and investment objections are not engaged in the piece.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Short framing post: four paragraphs plus a reading list; confident, slogan-like ('pulled it up behind them'), human-typical asides."}
+}

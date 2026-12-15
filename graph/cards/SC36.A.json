@@ -1,0 +1,215 @@
+{
+ "source_id": "SC36",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-12-16",
+ "first_public_basis": "Inside Story publication metadata (17 December 2024 Australian time)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Global Survey of Public Servants finds Thai local district officials highly motivated, a success Honig attributes partly to their autonomy from a central bureaucracy with limited reach",
+   "kind": "empirical",
+   "use": "Main worked example that autonomy plus mission yields performance",
+   "verdict": "unverifiable",
+   "note": "Honig's own summary lists a Thai district-level study of discretion but the motivation finding and its attribution could not be found in sources available at the review date",
+   "sources": []
+  },
+  {
+   "id": "C2",
+   "text": "Giving public servants more autonomy and mission focus, rather than tighter compliance management, improves performance on many tasks",
+   "kind": "causal",
+   "use": "The book's core thesis, presented as the alternative to DOGE",
+   "verdict": "fits",
+   "note": "Supported by studies Honig cites: Nigeria (Rasul and Rogger 2018), Ghana (2020), Pakistan procurement RCT (Bandiera et al. 2021), mainly for tasks ill-suited to monitoring",
+   "sources": [
+    {
+     "url": "https://bsc.hks.harvard.edu/wp-content/uploads/2024/11/Honig-MDBs-for-HKS-Oct-28.pdf",
+     "title": "Mission Driven Bureaucrats talk slides (Honig, Harvard Building State Capability)",
+     "date": "2024-10-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The planned Department of Government Efficiency aims to shrink government (staff, spending, rules) rather than improve it from within",
+   "kind": "empirical",
+   "use": "Sets up the 'colliding visions' contrast",
+   "verdict": "fits",
+   "note": "Musk and Ramaswamy's November 2024 op-ed promised mass head-count reductions, spending cuts and pausing regulations",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/economy/2024/11/21/musk-outlines-plans-for-mass-cuts-as-trump-efficiency-tsar",
+     "title": "Musk, Ramaswamy outline plans for 'drastic' cuts (Al Jazeera)",
+     "date": "2024-11-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Navigation by Judgment: Why and When Top-Down Management of Foreign Aid Doesn't Work (Honig)",
+   "url": "https://global.oup.com/academic/product/navigation-by-judgment-9780190672454",
+   "date": "2018",
+   "relation": "Honig's earlier case for agent autonomy over top-down control; the reviewed book extends it to public servants generally",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Reinventing Government (Osborne and Gaebler)",
+   "url": "",
+   "date": "1992",
+   "relation": "Mission-driven, empowered, results-oriented government against rule-bound bureaucracy",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Bureaucracy and Representative Government (Niskanen)",
+   "url": "",
+   "date": "1971",
+   "relation": "Budget-maximising bureaucrat model behind the view of government as a drag to be cut",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "The Motivational Bases of Public Service (Perry and Wise)",
+   "url": "https://doi.org/10.2307/976618",
+   "date": "1990",
+   "relation": "Founding statement of public service motivation, the premise of mission-driven bureaucrats",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Mission-driven bureaucracy (empowerment over compliance)",
+   "description": "Improve public services by recruiting and empowering mission-motivated officials, aligning mission with personal responsibility, using metrics that expand rather than police performance, and authorising innovation, instead of top-down compliance management",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0477",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0404",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Thai local district officials' autonomy",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt illustration, though the review itself notes it was unplanned"
+  },
+  {
+   "id": "A2",
+   "name": "Department of Government Efficiency plans (2024)",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt as the opposing vision"
+  },
+  {
+   "id": "A3",
+   "name": "Public servants profiled in Uganda, India, Brazil, South Africa, South Sudan and Pakistan",
+   "kind": "case",
+   "apt": true,
+   "note": "Varied cases from the book, described only briefly"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Lessons from unplanned local autonomy in Thailand may not transfer to other settings",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named by the reviewer, not answered"
+  },
+  {
+   "id": "O2",
+   "text": "Empowerment reforms are not always the best option",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Honig's concession, noted without saying when"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1419",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Presented as DOGE's premise; the review contrasts rather than rebuts it"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1125",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Risk of discretion enabling patronage or politicisation not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "All government spending is taxation.",
+   "where": "quoting Musk"
+  },
+  {
+   "id": "Q2",
+   "text": "build it and they will come",
+   "where": "on the book's ethos"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A review setting Honig's mission-driven model, itself building on his 2018 book, public service motivation and reinvention ideas, against a Niskanen-style view; the contrast is the reviewer's framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt cases (Thailand, multi-country profiles, DOGE), but described briefly and the Thai case is conceded to be unplanned.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Conveys Honig's levers (recruitment, mission alignment, expanding metrics, political authorisation, exiting misfits) but not how to pilot them in a hostile system.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names transferability, limits of empowerment and the budget-maximiser view, but resolves none and misses the patronage risk.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "Q1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Measured book-review essay from a senior Australian academic: long sentences, balanced judgement, topical hook."
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "source_id": "DG68", "scorer": "A", "read_depth": "full", "first_public": "2006-07", "first_public_basis": "Demos report; acknowledgements dated July 2006",
+  "claims": [
+    {"id": "C1", "ref": "CL-2027", "use": "Core thesis: services shaped around users' journeys at the interface serve people better than services shaped by internal structure and targets"},
+    {"id": "C2", "text": "81% of people reported a bad service experience in the previous year (National Consumer Council research)", "kind": "statistic", "use": "Diagnosis that market-style reforms have not fixed service quality",
+     "verdict": "unverifiable", "note": "No NCC source with this figure found; NCC material located (2007) gives different, service-specific figures",
+     "sources": [{"url": "https://www.publicfinance.co.uk/node/7479", "title": "Whose service is it anyway? (Ed Mayo, NCC)", "date": "2007-06-21", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Failure demand (the cost of not getting things right first time) can take 30 to 70 per cent of an organisation's time", "kind": "statistic", "use": "Efficiency case for experience-led design over targets",
+     "verdict": "unverifiable", "note": "Range traces to Seddon's consultancy case work; no independent measurement before 2006 found; later studies report figures in range but note it is hard to record",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Failure_demand", "title": "Failure demand (Wikipedia)", "date": "2026", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "At Luton and Dunstable hospital, patients and staff co-redesigned the head and neck cancer service using touchpoints and patient films", "kind": "precedent", "use": "Main public-sector exemplar that co-design works and does not raise unrealistic expectations",
+     "verdict": "fits", "note": "Bate and Robert (published same year) confirm an experience-based design pilot with head and neck cancer patients at Luton and Dunstable; outcome details not independently reported there",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565809", "title": "Bate and Robert, Experience-based design (Qual Saf Health Care 15(5))", "date": "2006-10", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Firms with high training investment returned 16.3% a year against an index average of 10.7% (Bassi Investments)", "kind": "statistic", "use": "Supports investing in frontline staff training and recognition",
+     "verdict": "overstated", "note": "Bassi/ASTD work did find training-heavy firms had higher shareholder returns, but figures differ and the result is correlational (profitable firms may train more)",
+     "sources": [{"url": "https://www.computerworld.com/article/1383744/study-says-employee-training-increases-a-company-s-roi.html", "title": "Study says employee training increases a company's ROI (ASTD, Bassi)", "date": "2000-12-13", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Designing services that deliver (Shostack, HBR) - service blueprinting", "date": "1984", "relation": "Service blueprinting and journey mapping in operations management; the source applies it to public services and reform politics", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Freedom from Command and Control (Seddon)", "url": "", "date": "2003", "relation": "Systems thinking against targets, failure demand; the source borrows failure demand and adds design methods", "found_by": "vocabulary"},
+    {"id": "P3", "title": "RED Paper 01 Health: Co-creating services (Cottam and Leadbeater, Design Council)", "url": "", "date": "2004", "relation": "Already proposed design-led co-created public services; the source generalises with more cases and a political agenda", "found_by": "institution"},
+    {"id": "P4", "title": "Transformation Design, RED Paper 02 (Burns, Cottam, Vanstone, Winhall)", "url": "", "date": "2006-02", "relation": "Design methods to transform public services; very close in aim, months earlier", "found_by": "institution"},
+    {"id": "P5", "title": "Experience-based design (Bate and Robert)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565809", "date": "2006-10", "relation": "contemporaneous: experience-based co-design in the NHS", "found_by": "snowball"},
+    {"id": "P6", "title": "The Support Economy (Zuboff and Maxmin)", "url": "", "date": "2002", "relation": "Support and relationship as the new source of value; cited by the source", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Experience-led public service design (reform at the interface)", "description": "Reform public services by mapping users' journeys and touchpoints, co-designing with users and frontline staff, and measuring experience and failure demand alongside operational targets, instead of relying on markets, contestability and KPIs", "relation": "extends"},
+    {"id": "K2", "ref": "K-0733", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Luton and Dunstable head and neck cancer experience-based design pilot (2005-06)", "kind": "case", "apt": true, "note": "Public-sector co-design case directly on point"},
+    {"id": "A2", "name": "Kent County Council investment of 2% of pay in staff training and recognition", "kind": "case", "apt": true, "note": "Public-sector case, though rating gains are not tied causally to the investment"},
+    {"id": "A3", "name": "Pret a Manger and other private firms' hiring for customer focus", "kind": "analogy", "apt": true, "note": "Staff-practice analogy transfers reasonably"},
+    {"id": "A4", "name": "BUPA paying ineligible claims to protect customer relationships (2005)", "kind": "case", "apt": false, "note": "Discretionary private payouts do not transfer to statutory public entitlements bound by law and equity"},
+    {"id": "A5", "name": "Kensington and Chelsea TMO joint working cutting local crime", "kind": "case", "apt": true, "note": "Apt local example, effect sizes not independently checked"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Experience and satisfaction measures are subjective and cannot replace performance targets", "resolved": true, "raised_by_paper": true, "how": "Proposes experience metrics alongside, not instead of, operational KPIs"},
+    {"id": "O2", "text": "Empowering service users comes at the expense of professional autonomy (users versus producers)", "resolved": true, "raised_by_paper": true, "how": "Argues it is not zero-sum, with co-design cases engaging staff"},
+    {"id": "O3", "text": "Involving users in redesign raises unrealistic expectations", "resolved": true, "raised_by_paper": true, "how": "Luton and Dunstable experience showed staff fears were not borne out"},
+    {"id": "O4", "text": "Public services should simply copy market mechanisms of choice and competition", "resolved": true, "raised_by_paper": true, "how": "Argues common service challenge, not market mimicry, and that market reforms left the interface unchanged"},
+    {"id": "O5", "text": "Bespoke, experience-led design raises costs and can favour articulate users when public budgets are rationed", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O6", "text": "Private-sector exemplars rely on discretion and customer exit that statutory public services lack", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Services need to be understood as a journey or a cycle.", "where": "Chapter 2"},
+    {"id": "Q2", "text": "Data and insight will never replace people.", "where": "Chapter 2, segmentation"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A synthesis that brings service blueprinting, failure demand and Design Council co-creation work into a public-service reform agenda; RED's papers had already proposed design-led public services.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Many working cases, public and private, including an on-point NHS co-design pilot; the BUPA ineligible-claims example does not transfer to statutory services.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Concrete tools (journey mapping, experience metrics, failure demand) and an agenda naming Treasury, Cabinet Office, councils and providers, but no costing, pilot design or evaluation path.", "refs": ["K1", "Q1", "C1"]},
+    "resilience": {"score": 3, "reason": "Answers the main professional and measurement objections but misses cost, equity and the limits of private-sector discretion in statutory services.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Think-tank prose, many case vignettes and interview quotes, UK spelling, steady rhythm with occasional one-line punchlines; human-typical."}
+}

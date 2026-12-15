@@ -1,0 +1,48 @@
+{
+  "source_id": "DA64", "scorer": "A", "read_depth": "full", "first_public": "2014", "first_public_basis": "Columbia Law & Economics Working Paper No. 535 (2014); published IRLE 42 (2015); acknowledgments state it condenses the 2012 Brussels Effect article",
+  "claims": [
+    {"id": "C1", "text": "Because of REACH, multinationals such as Dow, Revlon, Unilever and L'Oreal moved to REACH-compliant production for global markets", "kind": "empirical",
+     "use": "Key example of de facto global adoption driven by non-divisible production",
+     "verdict": "unverifiable", "note": "Sources read show REACH binds only EU imports and that firms such as BASF planned worldwide substance reviews; I found no confirmation of the named firms' global production switch",
+     "sources": [{"url": "https://www.bsr.org/reports/BSR_Reach.pdf", "title": "BSR, REACH briefing", "date": "2007-10-09", "stance": "context", "read": true},
+                 {"url": "https://www.scientificamerican.com/article/european-chemical-clampdown-reaches-across-atlantic", "title": "Scientific American, European Chemical Clampdown Reaches Across Atlantic", "date": "2007", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The EU blocked the GE/Honeywell merger in 2001 after US antitrust authorities had cleared it", "kind": "precedent",
+     "use": "Shows the EU can unilaterally decide the fate of foreign firms' global transactions",
+     "verdict": "fits", "note": "DOJ cleared with divestitures; Commission prohibited on 3 July 2001",
+     "sources": [{"url": "https://www.justice.gov/archives/atr/speech/ge-honeywell-us-decision", "title": "DOJ, The GE-Honeywell decision (speech)", "date": "2001-11-29", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Bradford, The Brussels Effect (Northwestern University Law Review 107)", "url": "", "date": "2012", "relation": "Longer earlier version of the same argument, including the conditions and the examples", "found_by": "snowball"},
+    {"id": "P2", "title": "Vogel, Trading Up: Consumer and Environmental Regulation in a Global Economy (California effect)", "url": "", "date": "1995", "relation": "Large, strict markets pull trading partners' standards upward", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Drezner, All Politics Is Global: Explaining International Regulatory Regimes", "url": "", "date": "2007", "relation": "Market size of great powers determines which regulatory standards prevail", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Bradford, The Brussels Effect: How the European Union Rules the World (book)", "url": "", "date": "2020", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0473", "relation": "extends"},
+    {"id": "K2", "ref": "K-0508", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "EU REACH chemicals regulation (2007)", "kind": "institution", "apt": true, "note": "Strict, non-divisible consumer-market rule"},
+    {"id": "A2", "name": "EU prohibition of GE/Honeywell (2001)", "kind": "case", "apt": true, "note": "Unilateral merger control over a US deal"},
+    {"id": "A3", "name": "Inclusion of aviation in the EU Emissions Trading System", "kind": "case", "apt": true, "note": "Rule applied to whole flights touching EU airports"},
+    {"id": "A4", "name": "EU GMO authorisation regime and US farm segregation costs", "kind": "case", "apt": true, "note": "Non-divisibility at the production stage"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The EU's reach is regulatory imperialism aimed at imposing its values abroad", "resolved": true, "raised_by_paper": true, "how": "Argues the effect is an inadvertent by-product of internal market regulation"},
+    {"id": "O2", "text": "Affected governments can neutralise EU standards through WTO challenges or retaliation", "resolved": true, "raised_by_paper": true, "how": "WTO bans only discrimination, compliance is weak and sanctions are too costly"},
+    {"id": "O3", "ref": "OB-1111", "resolved": false, "raised_by_paper": true, "how": "Welfare and democratic-accountability questions explicitly left open"},
+    {"id": "O4", "text": "Technology that makes products and data flows divisible (geofencing, separate product lines) will erode the effect", "resolved": false, "raised_by_paper": true, "how": "Named as a future threat without analysis"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the outcome of the regulatory race is predetermined: the more stringent regulator prevails.", "where": "Section 2"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A condensed restatement of the author's own 2012 Brussels Effect article, which itself builds on Vogel's California effect and Drezner's market-size account.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 5, "reason": "Several apt cases across chemicals, antitrust, aviation and food, plus divisible counter-cases.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Five explicit, testable conditions (market size, capacity, stringency, inelastic targets, non-divisibility) and a de facto to de jure pathway tie the account together.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the imperialism and WTO-retaliation objections, but leaves the sovereignty and accountability objection and the divisibility threat open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Clear, structured law-and-economics prose with enumerated conditions and many illustrative examples."}
+}

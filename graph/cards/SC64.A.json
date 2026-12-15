@@ -1,0 +1,53 @@
+{
+  "source_id": "SC64", "scorer": "A", "read_depth": "full",
+  "first_public": "2019", "first_public_basis": "Michigan Law Review 118(3), 2019 (online 12 Dec 2019); the Niskanen essay read here (7 Dec 2021) is an adaptation",
+  "claims": [
+    {"id": "C1", "ref": "CL-1017", "use": "Industry dominates notice-and-comment (e.g. 81% vs 4% on EPA air toxics), so procedure feeds capture rather than curbing it"},
+    {"id": "C2", "text": "Bodies largely exempt from ordinary administrative procedure, such as the Federal Reserve and the military, keep high public confidence, so procedure is not what makes agencies legitimate", "kind": "empirical",
+     "use": "Main counterexample to the legitimacy rationale for procedure",
+     "verdict": "overstated", "note": "Pew (2019) found majorities of both parties favourable to the Fed, but the cases differ in salience, mission and independence, so the comparison does not isolate procedure",
+     "sources": [{"url": "https://www.pewresearch.org/politics/2019/10/01/public-expresses-favorable-views-of-a-number-of-federal-agencies/", "title": "Public expresses favorable views of a number of federal agencies (Pew)", "date": "2019-10-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Transparency and review procedures such as FOIA and judicial review mostly benefit well-resourced commercial and corporate users", "kind": "empirical",
+     "use": "Extends the capture argument beyond rulemaking comments",
+     "verdict": "fits", "note": "Kwoka (2016) found commercial requesters dominate FOIA requests at several federal agencies",
+     "sources": [{"url": "https://scholarship.law.duke.edu/dlj/vol65/iss7/2", "title": "FOIA, Inc. (Kwoka, Duke Law Journal)", "date": "2016-03-31", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Industry submitted over 81% of comments on EPA air toxics rules, against about 4% from public interest groups", "kind": "statistic",
+     "use": "The headline figure for the capture argument",
+     "verdict": "fits", "note": "Wagner, Barnes and Peters (2011), 90 hazardous air pollutant rules, 1994-2009; also found 84 vs 0.7 informal pre-proposal contacts per rule",
+     "sources": [{"url": "https://law.utexas.edu/faculty//uploads/publication_files/rulemaking-in-the-shade.pdf", "title": "Rulemaking in the Shade (Wagner, Barnes, Peters, Admin. L. Rev.)", "date": "2011", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Adversarial Legalism: The American Way of Law (Kagan)", "url": "", "date": "2001", "relation": "Already showed US litigation-heavy procedure raising costs and delay; Bagley turns it on the legitimacy and anti-capture rationales", "found_by": "snowball"},
+    {"id": "P2", "title": "Some Thoughts on 'Deossifying' the Rulemaking Process (McGarity)", "url": "", "date": "1992", "relation": "Rulemaking ossification under accumulated procedure", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Rulemaking in the Shade (Wagner, Barnes, Peters)", "url": "https://law.utexas.edu/faculty//uploads/publication_files/rulemaking-in-the-shade.pdf", "date": "2011", "relation": "Empirical case that notice-and-comment favours industry, which Bagley generalises", "found_by": "snowball"},
+    {"id": "P4", "title": "Political Order and Political Decay (Fukuyama), 'vetocracy'", "url": "", "date": "2014", "relation": "Argues US checks and procedures let interests block collective action", "found_by": "vocabulary"},
+    {"id": "P5", "title": "The Reformation of American Administrative Law (Stewart)", "url": "", "date": "1975", "relation": "Describes the interest-representation model whose capture rationale Bagley attacks", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Procedural minimalism in administrative law", "description": "Treat administrative procedure as a cost to be justified by its effects rather than as a source of legitimacy or a cure for capture: scrutinise new procedures, cut old ones, keep reason-giving, civil service protection and targeted review, and invest in agency capacity instead", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0027", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1111", "apt": true, "note": "Notice-and-comment shown to be dominated by industry"},
+    {"id": "A2", "ref": "PR-0965", "apt": true, "note": "1970s procedural layer and its litigation culture"},
+    {"id": "A3", "name": "Federal Reserve and the military as procedure-light but trusted institutions", "kind": "analogy", "apt": true, "note": "Real cases, though confounded by salience and mission"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1028", "resolved": true, "raised_by_paper": true, "how": "Argues legitimacy rests on performance and fairness, with trust data on procedure-light bodies"},
+    {"id": "O2", "text": "Agencies are constitutionally suspect, so procedure is needed to compensate", "resolved": true, "raised_by_paper": true, "how": "Agencies rest on democratic delegation, and procedure cannot cure a constitutional defect anyway"},
+    {"id": "O3", "ref": "OB-0957", "resolved": true, "raised_by_paper": true, "how": "Shows procedure often feeds capture, and places the main source of capture in Congress"},
+    {"id": "O4", "text": "Loosening procedure invites authoritarian or arbitrary government", "resolved": false, "raised_by_paper": true, "how": "Replies that a disdained, incapable state is the bigger risk; an argument, not a safeguard"},
+    {"id": "O5", "text": "Procedural minimalism also lets a hostile administration dismantle protections or programmes quickly, so the slack cuts both ways", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "America has a procedure problem.", "where": "Opening"},
+             {"id": "Q2", "text": "It's a sucker's game, and we should stop playing it.", "where": "Constitutional objection section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on Kagan, the ossification literature, Wagner et al. and Fukuyama, but turns them into a direct case against procedure's two main rationales and a minimalist programme.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt institutional cases (notice-and-comment, the 1970s procedural layer, procedure-light trusted bodies) with empirical studies behind them.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Names what to keep, what to cut and what to fund, but gives no test for which procedures fail and no pilot path.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the legitimacy, constitutional and capture objections with evidence; the tyranny and two-way-ratchet risks stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Polemical policy essay: short punchy openers, coined phrases, clear sections, frequent direct address to progressives."}
+}

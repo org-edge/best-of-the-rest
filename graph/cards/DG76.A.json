@@ -1,0 +1,233 @@
+{
+ "source_id": "DG76",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-04-30",
+ "first_public_basis": "Niskanen Center commentary post date (modified 2026-01-21)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Air Force cancelled ECSS in 2012 after spending about $1.03 billion since 2005; finishing would need $1.1 billion more for a quarter of the scope",
+   "kind": "statistic",
+   "use": "flagship example of large-project failure",
+   "verdict": "fits",
+   "note": "Matches Computerworld's report of the cancellation.",
+   "sources": [
+    {
+     "url": "https://www.computerworld.com/article/2493041/air-force-scraps-massive-erp-project-after-racking-up--1b-in-costs.html",
+     "title": "Computerworld, Air Force scraps massive ERP project after racking up $1B in costs",
+     "date": "2012-11-14",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "After the FBI's $170M Virtual Case File failed, Sentinel overran its $425M estimate until a 2010 pivot to agile, government-led work delivered it in 2012",
+   "kind": "causal",
+   "use": "evidence that agile, government-controlled delivery rescues failing projects",
+   "verdict": "fits",
+   "note": "InformationWeek confirms VCF $170M, Sentinel $425M estimate, $451M budget, 2010 takeover from Lockheed and agile sprints, rollout July 2012; IG disputed cost accounting.",
+   "sources": [
+    {
+     "url": "https://www.informationweek.com/government/fbi-s-sentinel-project-5-lessons-learned",
+     "title": "InformationWeek, FBI's Sentinel project: 5 lessons learned",
+     "date": "2012-08-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "SSA's Verizon telephony project cost over $400M for about 5,000 agents when a cloud contact-centre service would have cost millions, 'nine-figure costs for seven-figure solutions'",
+   "kind": "statistic",
+   "use": "the headline example of overspending that motivates the title",
+   "verdict": "overstated",
+   "note": "SSA OIG reports over $160M paid to Verizon and the platform abandoned in 2024; the $400M total and the cloud cost comparison are not sourced, and the contract was signed in 2020, not 2017.",
+   "sources": [
+    {
+     "url": "https://oig.ssa.gov/news-releases/2025-04-23-ssa-abandoned-160-million-next-generation-telephony-project/",
+     "title": "SSA OIG, SSA abandoned $160 million Next Generation Telephony Project",
+     "date": "2025-04-23",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Deloitte and other vendors built Medicaid eligibility systems for at least 25 states costing over $6 billion, with widespread errors and wrongful disenrollments",
+   "kind": "statistic",
+   "use": "shows the failure pattern is systemic across states",
+   "verdict": "fits",
+   "note": "KFF Health News found 25 states with Deloitte contracts worth at least $5B and documented errors; adding other vendors makes $6B plausible.",
+   "sources": [
+    {
+     "url": "https://kffhealthnews.org/news/article/medicaid-deloitte-run-eligibility-systems-plagued-by-errors/",
+     "title": "KFF Health News, Medicaid for millions hinges on Deloitte systems plagued by errors",
+     "date": "2024-06-24",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "ref": "CL-1325",
+   "use": "Universal Credit as a failed project rescued by a small in-house team"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better",
+   "url": "",
+   "date": "2023-06",
+   "relation": "Same diagnosis (compliance-driven procurement, weak in-house capacity, project funding) and remedies; Lewis adds a cost-focused catalogue of failures",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "New digital government orthodoxy (graph concept K-0743)",
+   "url": "",
+   "date": "2011",
+   "relation": "Agile, user-centred, modular, in-house delivery doctrine of GDS and USDS that the piece restates",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0743",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0519",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0511",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1067",
+   "kind": "case",
+   "apt": true,
+   "note": "Failing build rescued by a small team"
+  },
+  {
+   "id": "A2",
+   "name": "FBI Sentinel agile rescue (2010-2012)",
+   "kind": "case",
+   "apt": true,
+   "note": "Government takeover and agile delivery after overruns"
+  },
+  {
+   "id": "A3",
+   "name": "VA.gov modernisation",
+   "kind": "case",
+   "apt": true,
+   "note": "User-centred rebuild with high satisfaction"
+  },
+  {
+   "id": "A4",
+   "name": "SSA move to a cloud contact-centre platform (2024)",
+   "kind": "case",
+   "apt": true,
+   "note": "Fast, cheap replacement of a failing custom build"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1462",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says agencies can prioritise value within current constraints, but gives no path through procurement law"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1464",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Pairs modular buying with building in-house technical capacity"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1141",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Large agile rescues are cited but scale failures of agile are not discussed"
+  },
+  {
+   "id": "O4",
+   "text": "Appropriations rules such as the Impoundment Control Act and project-based budgets reward spending, so agencies have no incentive to bank savings",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes rewarding savings but not how Congress would change rules"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "nine-figure costs for seven-figure solutions",
+   "where": "SSA example"
+  },
+  {
+   "id": "Q2",
+   "text": "We know what causes failure, we know what works",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the established digital-government doctrine (product funding, in-house capacity, agile, modular buying) set out by Pahlka and the GDS/USDS orthodoxy; adds a cost framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt, documented failures and rescues (Sentinel, Universal Credit, VA.gov, SSA's cloud switch) anchor each recommendation.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A coherent set of practices tied to the diagnosed causes, but no route to the funding and appropriations changes it depends on.",
+   "refs": [
+    "K2",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Names procurement and appropriations barriers and answers the capacity objection, but leaves agile-at-scale and legal barriers open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long policy commentary; case-catalogue structure, punchy headline lines, plain register."
+ }
+}

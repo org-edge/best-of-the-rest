@@ -1,0 +1,222 @@
+{
+ "source_id": "EI46",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016",
+ "first_public_basis": "Originally published on Spiceworks in 2016 (per the Medium repost of 2020-02-20); month not found",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In a 2008 Cleveland election a Diebold GEMS server froze, ten races went to recount and 20% of machines lacked paper copies of some votes",
+   "kind": "empirical",
+   "use": "Lead example that machine failure and error, not hacking, are the real risk",
+   "verdict": "overstated",
+   "note": "Contemporary reports describe the November 2007 Cuyahoga election: counting software crashed twice and over 20% of touchscreen paper printouts were unreadable; date and details are stretched",
+   "sources": [
+    {
+     "url": "https://www.votersunite.org/article.asp?id=7355",
+     "title": "20 percent of election printouts were unreadable (Cuyahoga, Nov 2007)",
+     "date": "2007-11-28",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Virginia's insecure WINVote machines were used for over a decade and were decommissioned in 2015",
+   "kind": "empirical",
+   "use": "Example of insecure equipment staying in use",
+   "verdict": "fits",
+   "note": "Virginia decertified WINVote on 14 April 2015 after a state IT review found WEP key 'abcde', 'admin' password and no patches since 2004",
+   "sources": [
+    {
+     "url": "https://blog.citp.princeton.edu/2015/04/15/decertifying-the-worst-voting-machine-in-the-us",
+     "title": "Decertifying the worst voting machine in the US",
+     "date": "2015-04-15",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "There is almost no evidence that any voting system has been successfully hacked in a real election (attributed to Ed Felten)",
+   "kind": "empirical",
+   "use": "Grounds the claim that hacking fears are overstated relative to error",
+   "verdict": "unverifiable",
+   "note": "No source shows a documented outcome-changing hack, but none confirms the Felten attribution, and WINVote's reviewers note that a hack would leave no record",
+   "sources": [
+    {
+     "url": "https://blog.citp.princeton.edu/2015/04/15/decertifying-the-worst-voting-machine-in-the-us",
+     "title": "Decertifying the worst voting machine in the US",
+     "date": "2015-04-15",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.computerworld.com/article/1365388/ed-felten-on-e-voting-what-can-go-wrong.html",
+     "title": "Ed Felten on e-voting: what can go wrong",
+     "date": "2008-11-03",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Only four states use DRE machines without voter-verified paper trails",
+   "kind": "statistic",
+   "use": "Used to argue an Election Day outage or attack would have limited effect",
+   "verdict": "overstated",
+   "note": "In 2016 five states used paperless DREs statewide and ten more used them in some places, so the exposure was understated",
+   "sources": [
+    {
+     "url": "https://www.pcworld.com/article/415785/a-hackable-election-5-things-you-need-to-know-about-e-voting-machines.html",
+     "title": "A hackable election: 5 things you need to know about e-voting machines",
+     "date": "2016-07-22",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "ref": "CL-0800",
+   "use": "Paper trails are needed for post-election audits; paperless DREs cannot be audited"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Machinery of Democracy: Protecting Elections in an Electronic World (Brennan Center)",
+   "url": "https://www.brennancenter.org/our-work/research-reports/machinery-democracy",
+   "date": "2006",
+   "relation": "Already set out DRE failure modes, paper records and audits in depth; the source popularises this for a general audience",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Rivest and Wack, On the notion of software independence in voting systems",
+   "url": "",
+   "date": "2006",
+   "relation": "Gives the principle behind the source's call for paper trails",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0386",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0399",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Cuyahoga County (Cleveland) election-night count crashes and unreadable VVPAT printouts (2006-2008)",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt example of machine failure, though misdated in the source"
+  },
+  {
+   "id": "A2",
+   "name": "Virginia WINVote decertification (2015)",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt example of insecure DREs left in service"
+  },
+  {
+   "id": "A3",
+   "name": "Australian secret ballot (adopted in the US from the 1880s)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Historical baseline for how much worse public voting was"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1121",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Gives optical-scan error rates as low and notes paper allows audits"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1278",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes lack of money and political will but offers no funding route"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0833",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1719",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The source assumes this view rather than weighing the evidence against it"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "probably a better way",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A popular history restating the case for paper trails and audits made in earlier work; the error-over-hacking framing is the only twist.",
+   "refs": [
+    "P1",
+    "P2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable real cases (Cuyahoga, WINVote, the secret ballot), though the lead case is misdated.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Recommends hybrid electronic-plus-paper systems and upgrades but does not say how, who pays or how audits would run.",
+   "refs": [
+    "Q1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers scanner error but leaves cost, accessibility and the security case against its 'hacking is overstated' view open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conversational tech-blog history with headings and anecdotes; light humour, few drama devices; human-typical."
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "source_id": "SC67", "scorer": "A", "read_depth": "full", "first_public": "2012-03", "first_public_basis": "NBER Working Paper w17912",
+  "claims": [
+    {"id": "C1", "text": "Indian police officers are transferred frequently under political pressure, and fixed minimum tenure was already a mandated reform", "kind": "empirical", "use": "Motivates the transfer-freeze intervention and explains why it was only partly honoured",
+     "verdict": "fits", "note": "Supreme Court's 2006 Prakash Singh directives required two-year minimum tenure and a Police Establishment Board to insulate transfers from politics",
+     "sources": [{"url": "https://www.humanrightsinitiative.org/download/1600346539Supreme Court Directives in Prakash Singh Judgment English.pdf", "title": "Supreme Court directives in Prakash Singh judgment (CHRI)", "date": "2006", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Unannounced decoy visits raised the chance that police registered a complaint by about 22 percentage points per prior visit", "kind": "statistic", "use": "Main evidence that monitoring-based incentives work inside a rigid bureaucracy",
+     "verdict": "fits", "note": "Experimental result; corroborated only by the research team's own J-PAL summary, which reports the same effect",
+     "sources": [{"url": "https://www.povertyactionlab.org/evaluation/police-performance-and-public-perception-rajasthan-india", "title": "Police Performance and Public Perception in Rajasthan, India (J-PAL)", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Training more of a station's staff raised victim satisfaction substantially, with little effect at 25% coverage", "kind": "statistic", "use": "Evidence that training works when it reaches enough of a station",
+     "verdict": "fits", "note": "J-PAL summary reports about 20% rise at 50% coverage, none at 25%; Rajasthan later scaled soft-skills training to about 100,000 staff",
+     "sources": [{"url": "https://www.povertyactionlab.org/evaluation/police-performance-and-public-perception-rajasthan-india", "title": "Police Performance and Public Perception in Rajasthan, India (J-PAL)", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Reforms that reduced station chiefs' discretion (weekly day off with rotation, community observers) faded to control levels because chiefs did not implement them", "kind": "causal", "use": "Explains null results and the managerial-autonomy lesson",
+     "verdict": "fits", "note": "J-PAL summary confirms day-off rotation drifted to control levels and observer presence halved; the chiefs' incentive explanation is the authors' interpretation",
+     "sources": [{"url": "https://www.povertyactionlab.org/evaluation/police-performance-and-public-perception-rajasthan-india", "title": "Police Performance and Public Perception in Rajasthan, India (J-PAL)", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Putting a band-aid on a corpse: incentives for nurses in the Indian public health care system (Banerjee, Duflo, Glennerster)", "url": "", "date": "2008", "relation": "Same state and team: monitoring incentives for public staff undermined by the administration; source extends to police and adds training and autonomy", "found_by": "snowball"},
+    {"id": "P2", "title": "Monitoring works: getting teachers to come to school (Duflo, Hanna, Ryan, NBER)", "url": "", "date": "2007", "relation": "External monitoring with incentives raised frontline effort", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Monitoring corruption: evidence from a field experiment in Indonesia (Olken)", "url": "", "date": "2007", "relation": "Audits versus grassroots monitoring of officials", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Measuring and explaining management practices across firms and countries (Bloom and Van Reenen)", "url": "", "date": "2007", "relation": "Cited; management practices drive performance", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Decoy (mystery-client) visits as an incentive for frontline bureaucrats", "description": "Unannounced visits by enumerators posing as clients, revealed afterwards, used not only to measure but to raise frontline compliance (e.g. police registering complaints), because staff cannot tell decoys from real clients", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0737", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1517", "kind": "case", "apt": true, "note": "Directly parallel: monitoring incentives in Rajasthan's public health system eroded by administrators"},
+    {"id": "A2", "name": "Prakash Singh Supreme Court police reform directives (2006)", "kind": "institution", "apt": true, "note": "Mandated tenure protection the transfer freeze mirrors"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0806", "resolved": true, "raised_by_paper": true, "how": "Pure control group never told of the study"},
+    {"id": "O2", "text": "Police may recognise decoys, biasing the decoy-visit results", "resolved": true, "raised_by_paper": true, "how": "Controlled for police suspicion; effect held"},
+    {"id": "O3", "text": "Baseline imbalance between treatment and control stations could drive the training results", "resolved": true, "raised_by_paper": true, "how": "Station fixed effects; results robust"},
+    {"id": "O4", "text": "Official records show near-full compliance, so implementation failure is unproven", "resolved": true, "raised_by_paper": true, "how": "Independent unannounced checks showed records were falsified"},
+    {"id": "O5", "text": "With only five interventions in one state, unobserved factors and external validity limit the lessons", "resolved": false, "raised_by_paper": true, "how": "Acknowledged"},
+    {"id": "O6", "text": "At scale, decoy programmes would be detected, gamed or resisted, and may divert effort to registering petty crimes", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "had every reason to try to undermine them", "where": "Discussion of station chiefs"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the monitoring-incentive and management-practice field experiments (notably the team's own nurse study) to police, adding decoy visits as an incentive and a training dose design.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Direct, apt parallels in the nurse-incentive study and the Supreme Court tenure directives, plus a large randomised design.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 4, "reason": "Each intervention is specified, randomised and measured independently, and the paper explains why some failed; a path to scale exists (training was later scaled), though the decoy scale-up path is untested.", "refs": ["C2", "C3", "C4", "K1"]},
+    "resilience": {"score": 4, "reason": "Resolves the main methodological objections with design features; external validity and gaming of decoys at scale remain open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Standard economics journal prose, tables and robustness sections, measured tone; human-typical."}
+}

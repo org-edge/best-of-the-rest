@@ -1,0 +1,224 @@
+{
+ "source_id": "PL15",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-02-07",
+ "first_public_basis": "arXiv v1",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Apple's EU alternative-distribution terms, with the per-install Core Technology Fee, can cost developers more than the 30% App Store commission",
+   "kind": "statistic",
+   "use": "Shows that vetting-linked terms go beyond what security requires",
+   "verdict": "fits",
+   "note": "EUR 0.50 per first annual install above one million; a free app with two million installs would owe over $500,000 a year with no revenue",
+   "sources": [
+    {
+     "url": "https://www.macrumors.com/2024/01/25/apple-eu-fees-could-bankrupt-app-developers/",
+     "title": "Apple's EU Core Technology Fee Could Bankrupt Freemium App Developers",
+     "date": "2024-01-25",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Secure end-to-end encrypted interoperation between messaging services is technically tractable",
+   "kind": "empirical",
+   "use": "Main example of an engineering concern that can be solved",
+   "verdict": "fits",
+   "note": "Meta built DMA interoperability on the Signal Protocol, though it says it cannot make the same promise about third-party endpoints",
+   "sources": [
+    {
+     "url": "https://engineering.fb.com/2024/03/06/security/whatsapp-messenger-messaging-interoperability-eu/",
+     "title": "Meta Engineering: Making messaging interoperability with third parties safe for users in Europe",
+     "date": "2024-03-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Platform restrictions defended on security grounds often extend beyond what security needs and serve business interests",
+   "kind": "causal",
+   "use": "Core thesis that security arguments must be judged alongside market power",
+   "verdict": "fits",
+   "note": "Epic v. Apple accepted App Review as a real security benefit but struck anti-steering rules that had no justification beyond entitlement; the paper concedes vetting is legitimate",
+   "sources": [
+    {
+     "url": "https://stratechery.com/2021/the-apple-v-epic-decision/",
+     "title": "The Apple v. Epic Decision (Stratechery)",
+     "date": "2021-09-13",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Privacy Pretexts (Van Loo, Cornell Law Review)",
+   "url": "https://scholarship.law.cornell.edu/clr/vol108/iss1/1/",
+   "date": "2022",
+   "relation": "Argues dominant firms use privacy as a pretext against competition; the paper extends this to security with a technical taxonomy",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Interoperability as a competition remedy for digital networks (Kades and Morton)",
+   "url": "https://equitablegrowth.org/working-papers/interoperability-as-a-competition-remedy-for-digital-networks/",
+   "date": "2020-09",
+   "relation": "Policy case for mandated interoperability addressing security and privacy objections",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Adversarial Interoperability (Doctorow, EFF)",
+   "url": "https://www.eff.org/deeplinks/2019/10/adversarial-interoperability",
+   "date": "2019-10",
+   "relation": "Argues incumbents invoke security to block interoperation",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "One Protocol to Rule Them All? On Securing Interoperable Messaging (Blessing and Anderson)",
+   "url": "https://arxiv.org/abs/2303.14178",
+   "date": "2023-03",
+   "relation": "Technical analysis of E2EE messaging interoperability under the DMA; covers the engineering case only",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Regulating Code (Brown and Marsden)",
+   "url": "https://mitpress.mit.edu/9780262018821/regulating-code/",
+   "date": "2013",
+   "relation": "Earlier treatment of interoperability as a regulatory tool across horizontal and vertical layers",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Engineering versus vetting taxonomy of security arguments against interoperability",
+   "description": "Classifies security objections as engineering concerns (securing horizontal interoperation, assessable technically), vetting concerns (screening third parties, mainly policy choices) or hybrids, to separate genuine limits from business motives",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0476",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0791",
+   "apt": true,
+   "note": "DMA interoperability specification for Apple devices"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0790",
+   "apt": true,
+   "note": "NFC host card emulation hybrid case"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0822",
+   "apt": true,
+   "note": "Sideloading and alternative app store vetting case"
+  },
+  {
+   "id": "A4",
+   "name": "Net neutrality debate over network management versus discrimination",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Earlier contest between technical justifications and business motives"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1117",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts vetting as legitimate but shows fees and policies exceed what security needs"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0040",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "For engineering cases, points to community protocols (Signal, MLS) that keep security under interoperation"
+  },
+  {
+   "id": "O3",
+   "text": "Interoperation moves security responsibility to third parties users cannot assess, so security falls below a single-provider guarantee",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says the trade-off falls to users but gives no mechanism for informed choice or liability"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Vetting third parties can be an important way to protect users",
+   "where": "Section 2.1.2"
+  },
+  {
+   "id": "Q2",
+   "text": "Security arguments should always be taken seriously",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Pretext arguments and interoperability-security debates predate it; the engineering/vetting/hybrid taxonomy is a useful new framing that systematises them.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, current regulatory cases plus the net neutrality analogy.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "The taxonomy is a usable analytic test and the paper proposes public protocols and fee scrutiny, but there is no procedure for regulators to apply it.",
+   "refs": [
+    "K1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Takes security seriously and answers the curation and fraud-control objections; the user-liability problem is named but unresolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Technical SoK prose, structured taxonomy and case studies, balanced hedged tone"
+ }
+}

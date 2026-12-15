@@ -1,0 +1,50 @@
+{
+  "source_id": "IG36", "scorer": "A", "read_depth": "full", "first_public": "2015-01-07", "first_public_basis": "Medium byline date (essay from Berkman's Internet Monitor 2014 annual report)",
+  "claims": [
+    {"id": "C1", "text": "Turkey blocked YouTube and Twitter in 2014 after the platforms did not comply with content-removal demands", "kind": "precedent", "use": "Example of balkanisation when intermediaries do not accommodate national law",
+     "verdict": "fits", "note": "Turkey justified the March 2014 blocks by the platforms' refusal to remove content despite court orders; leaked recordings were the trigger for YouTube",
+     "sources": [{"url": "https://edri.org/our-work/turkey-twitter-ban-lifted-youtube-still-blocked/", "title": "Turkey: Twitter ban lifted, YouTube still blocked (EDRi)", "date": "2014-05-07", "stance": "supports", "read": true},
+                 {"url": "https://www.hrw.org/news/2014/03/27/turkey-youtube-block-violates-free-expression", "title": "Turkey: YouTube block violates free expression (HRW)", "date": "2014-03-27", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Thailand reached an agreement under which YouTube blocked videos violating lese-majeste law for Thai users while leaving them available elsewhere", "kind": "precedent", "use": "Example of intermediaries accommodating national differences by geo-blocking",
+     "verdict": "fits", "note": "In 2007 YouTube agreed to block offending clips through Thai ISPs rather than remove them, and Thailand lifted its ban",
+     "sources": [{"url": "https://www.aljazeera.com/news/2007/8/31/thailand-lifts-youtube-ban", "title": "Thailand lifts YouTube ban (Al Jazeera)", "date": "2007-08-31", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In October 2013 the leaders of the main internet technical bodies issued a statement warning against national-level fragmentation, amid the Snowden revelations", "kind": "precedent", "use": "Shows the post-Snowden surge in governance activity and concern over balkanisation",
+     "verdict": "fits", "note": "The Montevideo Statement (7 October 2013), signed by ICANN, IETF, IAB, ISOC, W3C and the five RIRs, warned against fragmentation and pervasive monitoring",
+     "sources": [{"url": "https://www.internetsociety.org/news/statements/2013/montevideo-statement-on-the-future-of-internet-cooperation/", "title": "Montevideo Statement on the Future of Internet Cooperation (Internet Society)", "date": "2013-10-07", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1138", "use": "Intermediaries can cheaply apply country-specific rules (as with Google and Yahoo in Germany and France), the accommodation route the essay describes"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Who Controls the Internet? Illusions of a Borderless World (Goldsmith and Wu)", "url": "https://global.oup.com/academic/product/who-controls-the-internet-9780195340648", "date": "2006", "relation": "Closest prior work: governments reassert territorial control through intermediaries and geo-identification (including the Yahoo France case); the essay updates it for Snowden and NETmundial", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Networks and States: The Global Politics of Internet Governance (Mueller)", "url": "https://mitpress.mit.edu/9780262518574/networks-and-states/", "date": "2010", "relation": "Analyses the clash of national sovereignty and transnational internet governance, including multistakeholderism and ICANN", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The Global War for Internet Governance (DeNardis)", "url": "https://yalebooks.yale.edu/book/9780300181357/the-global-war-for-internet-governance/", "date": "2014-01", "relation": "Covers intermediary content governance, balkanisation and multistakeholder legitimacy", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0388", "relation": "describes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"},
+    {"id": "K3", "name": "Three responses to transnational legal conflict online", "description": "Conflicts between national law and global platforms resolve by harmonising standards, by intermediaries accommodating national differences (geo-blocking, local removal), or, when those fail, by national blocking and balkanisation", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Turkey's 2014 blocks of Twitter and YouTube", "kind": "case", "apt": true, "note": "Balkanisation after non-compliance"},
+    {"id": "A2", "name": "YouTube-Thailand lese-majeste geo-blocking agreement (2007)", "kind": "case", "apt": true, "note": "Intermediary accommodation"},
+    {"id": "A3", "name": "China's blocking of Western platforms and rise of domestic alternatives", "kind": "case", "apt": true, "note": "Balkanisation that also eased intermediary enlistment"},
+    {"id": "A4", "ref": "PR-0841", "kind": "case", "apt": true, "note": "Multistakeholder response after Snowden"},
+    {"id": "A5", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "ICANN and the pending end of the US contract"},
+    {"id": "A6", "name": "Mutual legal assistance treaties (MLATs) for cross-border data requests", "kind": "institution", "apt": true, "note": "Friction that protected some users from their own governments"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1214", "resolved": false, "raised_by_paper": true, "how": "Notes multistakeholder bodies lack standing in international law; not answered"},
+    {"id": "O2", "ref": "OB-0849", "resolved": false, "raised_by_paper": true, "how": "Notes it can be a 'fig leaf' for back-room deals; not answered"},
+    {"id": "O3", "text": "Authoritarian governments can use internet governance processes to weaken openness and legitimise content restrictions", "resolved": false, "raised_by_paper": true, "how": "Named, not answered"}
+  ],
+  "quotes": [{"id": "Q1", "text": "rough consensus and running code", "where": "conclusion"},
+             {"id": "Q2", "text": "a fig leaf that conceals the back room deals", "where": "on multistakeholder governance"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A tidy three-way typology and 2014 update of Goldsmith and Wu's account of territorial control through intermediaries, already developed by Mueller and DeNardis.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring":  {"score": 4, "reason": "Several apt, documented cases across countries (Turkey, Thailand, China, NETmundial, ICANN, MLATs).", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism":  {"score": 2, "reason": "Explains how conflicts resolve (harmonise, accommodate, block) but proposes no design and predicts only an untidy mix.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "States the legitimacy, fig-leaf and authoritarian-use objections even-handedly but resolves none.", "refs": ["O1", "O2", "O3", "Q2"]}
+  },
+  "style": {"description": "Balanced annual-report survey prose: dense examples, measured hedging, no drama; ends on an engineering catchphrase."}
+}

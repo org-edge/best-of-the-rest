@@ -1,0 +1,61 @@
+{
+ "source_id": "PL21", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-02-23", "first_public_basis": "CERRE publication date of the DMA@2 papers (presented 25 Feb 2026); PDF uploaded 2026-02",
+ "claims": [
+  {"id": "C1", "text": "Two years after Meta's Article 7 obligations began, only two small providers (BirdyChat and Haiket) had announced WhatsApp interoperability, and it was not yet operational", "kind": "empirical",
+   "use": "Main evidence that horizontal interoperability has had little uptake, grounding the advice not to extend Article 7 to social networks",
+   "verdict": "fits", "note": "Meta announced BirdyChat and Haiket in Nov 2025 with roll-out 'over the coming months'; by Dec 2026 one-to-one chats were live and group chats launched with one partner, so uptake remained small",
+   "current_verdict": "fits",
+   "sources": [{"url": "https://about.fb.com/news/2025/11/messaging-interoperability-whatsapp-enables-third-party-chats-for-users-in-europe/", "title": "Meta: WhatsApp enables third-party chats for users in Europe", "date": "2025-11-14", "stance": "supports", "read": true},
+               {"url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/", "title": "Meta: WhatsApp brings group messaging to third-party chats in Europe", "date": "2026-12-04", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "After Google complied with Article 6(5), direct traffic to hotels and airlines reportedly fell by up to 30% while aggregators gained", "kind": "statistic",
+   "use": "Key example of trade-offs between obligations and between inter- and intra-platform competition",
+   "verdict": "fits", "note": "Google (Apr 2024) reported more traffic to a few intermediaries and less to airlines and hotels, citing hotels' concern that direct booking clicks fell as much as 30%; the figure is the hotels' estimate",
+   "sources": [{"url": "https://blog.google/around-the-globe/google-europe/new-competition-rules-come-with-trade-offs/", "title": "Google: New competition rules come with trade-offs", "date": "2024-04-05", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "The Commission has adopted two specification decisions on Apple's interoperability obligations", "kind": "empirical",
+   "use": "Evidence for the Commission-led governance option and its use for legal certainty",
+   "verdict": "fits", "note": "On 19 March 2025 the Commission adopted two Article 6(7) decisions: nine connectivity features and Apple's request-handling process",
+   "sources": [{"url": "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-under-digital-markets-act-facilitate-development-innovative-products-2025-03-19_en", "title": "European Commission: guidance under the DMA on Apple interoperability", "date": "2025-03-19", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Public evidence on the DMA's impact is very thin: compliance and Commission reports describe actions taken, not outcomes", "kind": "empirical",
+   "use": "Premise of the call for output indicators and an evaluation framework",
+   "verdict": "fits", "note": "The Commission's own April 2026 review rested mainly on stakeholder responses with no outcome measurement and no cost side, which critics judged weak, consistent with the gap described",
+   "sources": [{"url": "https://ctse.aei.org/the-eus-marking-of-its-own-digital-markets-act-homework-found-wanting/", "title": "AEI: The EU's marking of its own DMA homework found wanting", "date": "2026-05-15", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "CERRE: DMA output indicators paper", "url": "", "date": "2024", "relation": "Same group's earlier proposal for standardised gatekeeper output indicators, which PL21 repeats as the core of its evaluation framework", "found_by": "snowball"},
+  {"id": "P2", "title": "DMA: Horizontal and Vertical Interoperability Obligations (Bourreau, CERRE)", "url": "https://cerre.eu/wp-content/uploads/2022/11/DMA_HorizontalandVerticalInteroperability.pdf", "date": "2022-11", "relation": "Earlier CERRE analysis of interoperability costs and benefits under the DMA", "source_ref": "PL20", "found_by": "graph"},
+  {"id": "P3", "title": "Equitable Interoperability: The 'Supertool' of Digital Platform Governance (Scott Morton et al.)", "url": "", "date": "2023", "relation": "Argues for broad interoperability including social media; PL21's SNS chapter argues the opposite", "source_ref": "PL08", "found_by": "graph"},
+  {"id": "P4", "title": "Regulation of online platforms: What can we learn from 150 years of telecoms regulation? (Unger)", "url": "", "date": "2019", "relation": "Telecom-regulation lessons for platforms, including access versus infrastructure competition, which PL21 applies to DMA trade-offs", "source_ref": "PL25", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Graduated governance of mandated platform openness", "description": "Data portability and interoperability duties governed along a spectrum (gatekeeper-led, hybrid or consensus-based with trusted intermediaries, Commission specification as backstop), with standing forums, predictable change management and pace set by sector", "relation": "proposes"},
+  {"id": "K2", "name": "Outcome-based evaluation framework for ex ante platform regulation", "description": "Standardised gatekeeper output indicators, collected with Article 21 powers, feeding a cost-benefit evaluation that prioritises obligations by net benefit and resolves conflicts between them before the next statutory review", "relation": "proposes"},
+  {"id": "K3", "ref": "K-0464", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0760", "apt": true, "note": "Third-party standards body model for hybrid openness governance"},
+  {"id": "A2", "name": "Data Transfer Initiative", "kind": "institution", "apt": true, "note": "Industry intermediary vetting portability recipients"},
+  {"id": "A3", "name": "Telecom ladder of investment (inter- versus intra-platform competition)", "kind": "analogy", "apt": true, "note": "Frames DMA access trade-offs"},
+  {"id": "A4", "name": "GDPR evaluations (2020, 2024)", "kind": "case", "apt": true, "note": "Weak evaluation model to avoid"},
+  {"id": "A5", "name": "Epic v. Google remedies (catalogue access, 2025 settlement)", "kind": "case", "apt": true, "note": "US remedies going further than the DMA and confounding its evaluation"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Industry studies show the DMA imposes very large costs on business users and gatekeepers", "resolved": true, "raised_by_paper": true, "how": "Shows the CCIA and LAMA studies are assumption-driven with weak survey methods"},
+  {"id": "O2", "text": "Gatekeeper-led compliance gives little predictability, so the Commission should specify compliance up front", "resolved": true, "raised_by_paper": true, "how": "Specification decisions reserved for legal certainty, with hybrid governance as the default"},
+  {"id": "O3", "text": "Overlapping national enforcement duplicates DMA obligations and risks ne bis in idem", "resolved": true, "raised_by_paper": true, "how": "Prefer Commission enforcement for EU-wide conduct and let firms extend existing DMA compliance to national requests"},
+  {"id": "O4", "text": "Low uptake of messaging interoperability reflects restrictive reference offers and gatekeeper sabotage rather than low demand, so using it to reject SNS interoperability is circular", "resolved": false, "raised_by_paper": false, "how": "The paper names sabotage incentives and BEREC's feature gaps but still reads low uptake as low benefit"},
+  {"id": "O5", "text": "Partial funding by gatekeepers (Apple, Google, Amazon) may bias the conclusions", "resolved": false, "raised_by_paper": true, "how": "Disclosed with a statement that the views are the authors' own"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "we do not recommend broadening the scope of Art. 7 to SNS", "where": "Social networking services paper"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Much repeats CERRE's own earlier indicator and interoperability work (P1, P2) and telecom lessons (P4); the graduated openness-governance spectrum and the net-benefit prioritisation framework are new applications to the DMA.", "refs": ["P1", "P2", "P4", "K1", "K2"]},
+  "anchoring": {"score": 4, "reason": "Apt parallels from Open Banking, the Data Transfer Initiative, telecom access regulation, GDPR evaluations and US remedies, each tied to a design point.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+  "mechanism": {"score": 4, "reason": "Concrete instruments (output indicators via Article 21, cost-benefit prioritisation, specification as backstop, joint EDPB guidance, Digital Clearing House, eventual EU agency) with a test point at the 2029 review.", "refs": ["K1", "K2", "C3"]},
+  "resilience": {"score": 3, "reason": "Answers cost studies, predictability and enforcement overlap, but the SNS conclusion rests on uptake data that its own sabotage point undermines, and funder influence is only disclosed.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Multi-author think-tank book of issue papers with executive summaries and numbered recommendations; dense legal-economic prose, British spelling, footnote-heavy, cautious hedging."}
+}

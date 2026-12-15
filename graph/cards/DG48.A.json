@@ -1,0 +1,184 @@
+{
+ "source_id": "DG48",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-09-27",
+ "first_public_basis": "Public Digital blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Most governments have 'added internet' to services designed for an analogue era rather than redesigning them as natively digital",
+   "kind": "empirical",
+   "use": "premise for the need for a new vocabulary and a relational digital state",
+   "verdict": "fits",
+   "note": "OECD DGI 2019 finds most countries still in transition from e-government, with weak user-driven and data-driven scores",
+   "sources": [
+    {
+     "url": "https://administracionelectronica.gob.es/pae_Home/eu/dam/jcr:2d2582fc-5088-40a8-978b-ffb47cae029a/digital-government-index-2019-highlights.pdf",
+     "title": "OECD Digital Government Index 2019 highlights",
+     "date": "2020-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0163",
+   "use": "India's DPI cited as an example of natively digital service at population scale"
+  },
+  {
+   "id": "C3",
+   "text": "The main barrier to better digital public services is a missing vocabulary: pre-digital metaphors cannot describe what databases or LLMs make possible",
+   "kind": "causal",
+   "use": "central thesis of the review",
+   "verdict": "unverifiable",
+   "note": "a conceptual assertion; no evidence offered and none that could test it found"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Government as a Platform (Tim O'Reilly, in Open Government)",
+   "url": "",
+   "date": "2010",
+   "relation": "already frames government as a platform that does the work for citizens; the review restates this lineage",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "OECD Recommendation on Digital Government Strategies (digital by design)",
+   "url": "",
+   "date": "2014-07",
+   "relation": "calls for redesigning processes rather than digitising analogue ones",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Digital Era Governance (Dunleavy, Margetts, Bastow, Tinkler)",
+   "url": "",
+   "date": "2006",
+   "relation": "reintegration and needs-based holism around digital change; same diagnosis of bolt-on e-government",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Platformland: an anatomy of next generation public services (Richard Pope)",
+   "url": "",
+   "date": "2024",
+   "relation": "the book reviewed; the review summarises its concepts",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0021",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Relational digital state",
+   "description": "Public services designed natively digital and relational, proactively doing the work for people, with power rebalanced towards citizens under checks against misuse",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0016",
+   "apt": true,
+   "note": "India Stack as population-scale digital public infrastructure"
+  },
+  {
+   "id": "A2",
+   "name": "Driving licence rethought for a smartphone world (thought experiment)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "asks what policy goal a licence serves rather than how to digitise the card"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "calls for checks and balances but does not say what they are"
+  },
+  {
+   "id": "O2",
+   "text": "Proactive, automated services fail people whose circumstances are unusual (e.g. foster carers) unless designed for exceptions",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "raised via the fostering passport example; no answer"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0073",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "accountable automation named but not specified"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "won't end well",
+   "where": "fostering passport example"
+  },
+  {
+   "id": "Q2",
+   "text": "added internet",
+   "where": "opening diagnosis"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A review that restates the book's concepts, which sit in a lineage of government-as-a-platform and digital-by-design work going back to 2006-2014.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "India's DPI and the driving-licence thought experiment are apt but brief; no working example of a relational service is described.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Names components (digital credentials, data as infrastructure, accountable automation) but no design or path to a pilot; that is left to the book.",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Raises surveillance and edge-case failure itself but answers neither.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "Q1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short, warm first-person review; conversational asides, a few punchy one-liners, no data."
+ }
+}

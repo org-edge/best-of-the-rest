@@ -1,0 +1,53 @@
+{
+  "source_id": "IG59", "scorer": "A", "read_depth": "full",
+  "first_public": "2015-05", "first_public_basis": "International Theory, first published online 22 May 2015",
+  "claims": [
+    {"id": "C1", "text": "The ITU is primarily hierarchical: only member states vote on key instruments and non-state sector members have subordinate roles",
+     "kind": "empirical", "use": "Key boundary case showing that not every body with stakeholders is multistakeholder",
+     "verdict": "fits", "note": "At the Plenipotentiary Conference sector members attend as observers, cannot submit proposals and have no right to speak; member states decide",
+     "sources": [{"url": "https://itu.int/plenipotentiary/2006/faq/index.html", "title": "ITU PP-06 FAQ on participation of Sector Members", "date": "2006", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-1489", "use": "Grounds the coding of the IETF as homogeneous polyarchy (rough consensus, no formal voting)"},
+    {"id": "C3", "text": "Much of Internet governance, such as interconnection and platform privacy policies, is carried out privately or by states rather than through multistakeholder institutions",
+     "kind": "empirical", "use": "Central to the claim that 'Internet governance' and 'multistakeholder' are not synonyms",
+     "verdict": "fits", "note": "DeNardis (2014) shows interconnection is private and largely outside government view, and that private intermediaries set public policy",
+     "sources": [{"url": "https://media-1.carnegiecouncil.org/cceia/import/studio/The_Global_War_for_Internet_Governance.pdf", "title": "DeNardis, The Global War for Internet Governance (Carnegie Council talk)", "date": "2014-02", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1058", "use": "Grounds the coding of the IGF as a talk shop rather than a governance institution"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Governance Triangle: Regulatory Standards Institutions and the Shadow of the State (Abbott and Snidal)", "url": "https://www.doi.org/10.1515/9781400830732.44", "date": "2009", "relation": "Classified transnational regulatory schemes by which actor classes (states, firms, NGOs) take part; Raymond and DeNardis add IGOs as a class and a second axis of authority relations (homogeneous and heterogeneous polyarchy)", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Multilateralism: the anatomy of an institution (Ruggie, International Organization)", "url": "", "date": "1992", "relation": "Template for defining an institutional form by actors and generalised principles of conduct; the paper adapts it to multistakeholderism", "found_by": "snowball"},
+    {"id": "P3", "title": "Networks and States: The Global Politics of Internet Governance (Mueller)", "url": "", "date": "2010", "relation": "Analysed multistakeholder Internet governance as networked, transnational governance; did not give a general typology", "found_by": "terms"},
+    {"id": "P4", "title": "Polyarchy: Participation and Opposition (Dahl)", "url": "", "date": "1971", "relation": "Source of the polyarchy concept the paper borrows for authority relations", "found_by": "snowball"},
+    {"id": "P5", "title": "Multi-stakeholderism in Internet governance: putting a fiction into practice (Hofmann)", "url": "", "date": "2016", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Multistakeholderism typology by actor classes and authority relations", "description": "Multistakeholder institutions defined as two or more actor classes (states, IGOs, firms, civil society) governing under polyarchic authority, either homogeneous (equal formal powers, e.g. IETF rough consensus) or heterogeneous (differentiated powers, e.g. ICANN), giving 22 possible forms; hierarchy and anarchy fall outside", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "apt": true, "note": "Coded as heterogeneous polyarchy with GAC leverage"},
+    {"id": "A2", "ref": "PR-0665", "apt": true, "note": "IETF and W3C coded as homogeneous polyarchy"},
+    {"id": "A3", "ref": "PR-0950", "apt": true, "note": "IGF coded as a deliberative forum, not governance"},
+    {"id": "A4", "name": "International Telecommunication Union (state-hierarchical membership)", "kind": "institution", "apt": true, "note": "Boundary case outside multistakeholderism"},
+    {"id": "A5", "name": "IOSCO and the UN Global Compact as multistakeholder bodies outside Internet governance", "kind": "institution", "apt": true, "note": "Cross-field cases showing the form is general"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "'Multistakeholder' is merely a buzzword with no distinct institutional content", "resolved": true, "raised_by_paper": true, "how": "Gives a thin definition and shows cases differ systematically on two axes, so the form is real if varied"},
+    {"id": "O2", "text": "Multistakeholderism can serve as a proxy in power struggles, letting governments claim new jurisdiction or incumbent firms exclude newcomers", "resolved": false, "raised_by_paper": true, "how": "Raised as a caveat in the conclusion"},
+    {"id": "O3", "ref": "OB-0849", "resolved": false, "raised_by_paper": true, "how": "Treats the IGF as a talk shop and warns against treating multistakeholderism as a value in itself, but gives no test of real influence"},
+    {"id": "O4", "text": "Coding institutions into polyarchy types is judgemental, with no measurement rules, so the typology may not classify cases reliably", "resolved": false, "raised_by_paper": false, "how": "Cases are coded by the authors' reading; speculative cases are flagged as such"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "forge a procedural modus vivendi", "where": "Conclusion"},
+    {"id": "Q2", "text": "as a value in itself", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Abbott and Snidal had classified regulatory schemes by actor mix; this adds IGOs and an authority-relations axis and uses it to separate multistakeholder from hierarchical and anarchic governance, and to map 43 Internet governance tasks.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 5, "reason": "Codes many working institutions inside and outside Internet governance (ICANN, IETF, W3C, ITU, IGF, IOSCO, Global Compact), all apt.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "A usable classification and a proposal to match governance forms to functions and agree procedures first, but no method for deciding which form fits which task.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the buzzword objection, but power-proxy and performative-participation worries are only named, and coding reliability is not addressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Dense IR theory prose with tables, long definitional passages and careful hedging; title echoes Ruggie."}
+}

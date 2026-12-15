@@ -1,0 +1,55 @@
+{
+  "source_id": "SC05", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-12", "first_public_basis": "The Forum 23(3-4), published online 22 Dec 2025",
+  "claims": [
+    {"id": "C1", "text": "GPRA alone did not change managers' performance-information use, but the GPRA Modernization Act's routines (e.g. quarterly data-driven reviews) were associated with greater use", "kind": "empirical",
+     "use": "the core evidence that embedded routines, not top-down mandates, make the civil service a problem-solver", "verdict": "fits",
+     "note": "Moynihan and Lavertu (2012): GPRA/PART involvement linked mainly to passive use; Moynihan and Kroll (2016): Modernization Act routines significantly related to purposeful use; both are the author's own studies and measure data use, not outcomes",
+     "sources": [{"url": "https://www.brookings.edu/articles/do-performance-reforms-change-how-federal-managers-manage", "title": "Brookings, Do performance reforms change how federal managers manage?", "date": "2012-10", "stance": "supports", "read": true},
+                 {"url": "https://www.govexec.com/management/2016/06/after-two-decades-agencies-finally-are-starting-make-performance-based-decisions/128719/?oref=ge-next-story", "title": "Government Executive, After two decades, agencies finally are starting to make performance-based decisions", "date": "2016-06", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Gilded Age civil service reform reduced turnover in post offices and improved postal performance", "kind": "causal",
+     "use": "evidence that protecting civil servants from politicisation builds expertise and performance", "verdict": "fits",
+     "note": "Aneja and Xu (AER 2024): delivery errors fell about 20% and productivity rose in reformed offices, mainly via lower turnover of clerks and carriers",
+     "sources": [{"url": "https://www.aeaweb.org/research/state-capacity-gilded-age", "title": "AEA Research Highlight, Strengthening state capacity in the Gilded Age", "date": "2024-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Federal programmes run by political appointees perform worse on programme metrics than those run by career managers", "kind": "empirical",
+     "use": "evidence against politicisation and at-will proposals", "verdict": "fits",
+     "note": "Lewis (JOP 2007): appointee-run programmes scored 5-6 points lower on PART; caveats on PART validity and endogeneity of assignment",
+     "sources": [{"url": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/411/2018/07/pendletonspremise.pdf", "title": "Lewis, Testing Pendleton's Premise: Do Political Appointees Make Worse Bureaucrats?", "date": "2007-11", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better", "url": "https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story", "date": "2023-06", "relation": "same diagnosis (procedural accountability traps, implementers without authority) and remedy (empower and hire problem-solvers); the paper adds performance-management and burden-reduction evidence and the politicisation threat", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Sparrow, The Regulatory Craft: Controlling Risks, Solving Problems, and Managing Compliance", "url": "", "date": "2000", "relation": "earlier account of public agencies organised around problem-solving rather than process compliance", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Moynihan and Kroll, Performance Management Routines That Work? (Public Administration Review)", "url": "https://www.govexec.com/management/2016/06/after-two-decades-agencies-finally-are-starting-make-performance-based-decisions/128719/?oref=ge-next-story", "date": "2016", "relation": "the author's own earlier finding that the paper generalises into the routines thesis", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Embedded routines of change in the civil service", "description": "Durable public-sector improvement comes from building problem-solving into recurring organisational routines (reviews, burden audits, expert hiring) backed by stable statute, rather than from top-down reform or market pressure", "relation": "extends"},
+    {"id": "K2", "name": "Administrative burden reduction", "description": "Identifying and cutting the learning, compliance and psychological costs people face in dealing with government, as a routine agency practice", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "GPRA (1993) and GPRA Modernization Act (2010)", "kind": "institution", "apt": true, "note": "statutory performance routines"},
+    {"id": "A2", "name": "Biden-era burden reduction (executive order, OMB A-11, PRA guidance) and the 2024 Government Service Delivery Improvement Act", "kind": "institution", "apt": true, "note": "a framework turned into routine practice"},
+    {"id": "A3", "name": "Subject Matter Expert Qualification Assessments (SME-QA)", "kind": "institution", "apt": true, "note": "working expert-led hiring"},
+    {"id": "A4", "name": "Pendleton-era postal reform", "kind": "case", "apt": true, "note": "depoliticisation improved performance"},
+    {"id": "A5", "name": "2012 GSA Las Vegas conference scandal", "kind": "case", "apt": true, "note": "blame avoidance producing lasting restrictive rules"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Civil service protections shield poor performers; at-will employment would make government more effective", "resolved": true, "raised_by_paper": true, "how": "concedes real frustration but cites evidence that politicisation lowers performance and effort (Lewis; Aneja and Xu; Richardson)"},
+    {"id": "O2", "text": "Public organisations lack market pressure, so they will not improve on their own", "resolved": true, "raised_by_paper": true, "how": "embedding change in routines substitutes for competitive pressure"},
+    {"id": "O3", "text": "Accountability and procedural rules exist for good reasons (preventing corruption), so cutting them is risky", "resolved": false, "raised_by_paper": true, "how": "acknowledged; argues the cumulative effect is caution but gives no method for deciding which rules to drop"},
+    {"id": "O4", "text": "Under an administration hostile to the civil service, the recommended routines and protections will not be adopted or will be dismantled", "resolved": false, "raised_by_paper": true, "how": "describes the threats (Schedule F, firings) but not how the lessons survive them"},
+    {"id": "O5", "text": "The evidence shows routines raise data use, not that they improve outcomes for the public", "resolved": false, "raised_by_paper": false, "how": "not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The logic of this approach is that government runs on routines.", "where": "Lessons"},
+    {"id": "Q2", "text": "embed institutions of change", "where": "Lessons"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely a synthesis of the author's own work (P3) and close to Pahlka's diagnosis and remedy (P1) and earlier problem-solving agency ideas (P2).", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents in US federal practice and historical reform, with evidence on each.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Concrete levers (routines, SME-QA hiring, stable statute) are named, but the lessons are labelled provisional and not tied into a design with a test path.", "refs": ["K1", "A3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the at-will and no-market-pressure objections with evidence, but leaves rule pruning, political hostility and outcome evidence open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Clear, measured academic essay; cites extensively, including much of the author's own work; restrained even on current threats."}
+}

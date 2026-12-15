@@ -1,0 +1,69 @@
+{
+  "source_id": "SC49", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-12-02", "first_public_basis": "FAS publication date on page",
+  "claims": [
+    {"id": "C1", "text": "BAAJA, passed by Congress in December 2026, limits courts to remanding (not vacating) permits for NEPA/NHPA violations so projects continue, shortens challenge windows and ties standing to earlier comments", "kind": "empirical",
+     "use": "Establishes the statutory design whose assumptions about agency capacity the piece interrogates",
+     "verdict": "fits", "note": "Beveridge & Diamond summary confirms remand without vacatur, project continues on remand, 150-day filing limit and issue exhaustion via comments; vote 249-176 House, 62-33 Senate confirmed",
+     "sources": [
+       {"url": "https://www.bdlaw.com/litigation/publications/baaja-delivers-long-awaited-federal-permit-reform/", "title": "BAAJA Delivers Long-Awaited Federal Permit Reform (Beveridge & Diamond)", "date": "2026-12-03", "stance": "supports", "read": true},
+       {"url": "https://marylandmatters.org/2026/12/02/repub/us-house-clears-bill-to-streamline-federal-environmental-permitting/", "title": "US House clears bill to streamline federal environmental permitting", "date": "2026-12-02", "stance": "supports", "read": true},
+       {"url": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/", "title": "Permitting bill heads to Trump's desk (Utility Dive)", "date": "2026-12-02", "stance": "context", "read": true}
+     ]},
+    {"id": "C2", "text": "Federal permitting-related staff are 20-30% lower than at the start of 2025", "kind": "statistic",
+     "use": "Grounds the claim that the capacity BAAJA assumes does not exist",
+     "verdict": "fits", "note": "FAS analysis of OPM data for permitting occupations at six agencies, Jan 2025 to Mar 2026; the piece cites its own organisation's analysis, method only briefly described",
+     "sources": [
+       {"url": "https://fas.org/publication/we-need-a-permitting-corps/", "title": "We Need a U.S. Permitting Corps (FAS)", "date": "2026-07-08", "stance": "supports", "read": true}
+     ]},
+    {"id": "C3", "text": "A national survey of wind-project neighbours found that having influence over project layout and design predicted more positive attitudes, even controlling for appearance and noise", "kind": "empirical",
+     "use": "Main evidence that early, real public influence improves outcomes rather than only adding delay",
+     "verdict": "fits", "note": "UDel/LBNL 2016 survey reported Feb 2018: developer transparency and community influence were strong predictors of positive attitude after controlling for aesthetics and sound",
+     "sources": [
+       {"url": "https://udel.edu/udaily/2018/february/wind-power-opinions-people-living-nearby", "title": "Wind power opinions of people living nearby (UDaily)", "date": "2018-02-07", "stance": "supports", "read": true}
+     ]},
+    {"id": "C4", "text": "Earlier, better community engagement on clean infrastructure reduces later conflict, legal challenges and delay (CATF/Acadia 2024 New England report)", "kind": "causal",
+     "use": "Supports treating engagement as core governance that saves time downstream",
+     "verdict": "fits", "note": "Report says better engagement reduces risk of failures, legal challenges and delays; evidence is qualitative (interviews, seven project case studies), no measured effect size",
+     "sources": [
+       {"url": "https://www.catf.us/2024/11/new-report-finds-improved-community-engagement-clean-infrastructure-projects-critical-new-englands-energy-transition/", "title": "New report finds improved community engagement critical to New England's energy transition (CATF/Acadia)", "date": "2024-11-25", "stance": "supports", "read": true}
+     ]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Public Participation IS the Ingenuity We Need", "url": "", "date": "2026-04-29", "relation": "Same argument that participation is a capacity input, not a veto; SC49 applies it to BAAJA's passed text and pairs it with the workforce argument", "source_ref": "DL20", "found_by": "graph"},
+    {"id": "P2", "title": "State Capacity for Building Infrastructure", "url": "", "date": "2024-11", "relation": "Already explains slow, costly building by thin in-house staff plus litigable procedure; SC49 adds that cutting procedure alone raises the stakes of first decisions", "source_ref": "SC09", "found_by": "graph"},
+    {"id": "P3", "title": "Bagley, The Procedure Fetish (Michigan Law Review)", "url": "", "date": "2019-12", "relation": "Argues procedure hobbles capable government; SC49 accepts the diagnosis but argues capacity, not just fewer steps, is the binding constraint", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "Argues risk-averse compliance culture and thin delivery capacity, not law alone, block outcomes; SC49 applies this to permitting after BAAJA", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0446", "relation": "extends"},
+    {"id": "K2", "ref": "K-0524", "relation": "extends"},
+    {"id": "K3", "ref": "K-0466", "relation": "extends"},
+    {"id": "K4", "name": "Outcome-based accountability for streamlined permitting", "description": "After procedural streamlining, hold permitting teams to shared regional build goals and outcome measures (projects delivered, community benefit) alongside review times, with top cover for reasonable risk, so speed metrics do not reward rubber-stamping (Goodhart)", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0962", "kind": "institution", "apt": true, "note": "Early NEPA engagement as a model for engagement while designs can still change"},
+    {"id": "A2", "name": "US wind-project neighbour survey (LBNL/UDel, 2016-18)", "kind": "case", "apt": true, "note": "Evidence that procedural influence shapes local acceptance"},
+    {"id": "A3", "name": "New England clean infrastructure siting cases (Vineyard Wind, Twin States Clean Energy Link and others, CATF/Acadia 2024)", "kind": "case", "apt": true, "note": "Qualitative cases on engagement and later conflict"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1057", "resolved": true, "raised_by_paper": true, "how": "Argues delay comes from timing and method, and cites wind and New England evidence that early real influence cuts later conflict"},
+    {"id": "O2", "ref": "OB-1054", "resolved": true, "raised_by_paper": true, "how": "Concedes procedure is a drag and BAAJA may prove right, but shows remand-only remedies make the first decision carry more weight, which needs capacity"},
+    {"id": "O3", "ref": "OB-1171", "resolved": false, "raised_by_paper": false, "how": "Notes the 20-30% staff loss but offers no political path to fund a rebuilt permitting workforce beyond a 'tiny downpayment'"},
+    {"id": "O4", "ref": "OB-1420", "resolved": false, "raised_by_paper": true, "how": "Calls for civil service and management reform but gives no design or route"},
+    {"id": "O5", "text": "Cheap AI-generated comments can flood dockets, so broader engagement may amplify non-human or organised voices", "resolved": false, "raised_by_paper": true, "how": "Named, with a call to seek out quieter voices, but no screening or verification design"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "less procedure will get us to good outcomes faster", "where": "statement of BAAJA's first assumption"},
+    {"id": "Q2", "text": "core governance, not a communications add-on", "where": "public as partner proposal"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The capacity-plus-participation argument already exists in DL20, SC09, Bagley and Pahlka; the new part is applying it to BAAJA's enacted remedies and proposing outcome measures to guard against speed-only accountability.", "refs": ["P1", "P2", "P3", "P4", "K4"]},
+    "anchoring": {"score": 3, "reason": "Apt but limited anchors: early NEPA engagement, the wind-neighbour survey and New England cases; no working precedent for the outcome-focused permitting workforce it proposes.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "A coherent menu (regional north-star goals, joint teams, early counsel, engagement leads, outcome tracking), but no owner, funding or pilot path for most parts.", "refs": ["K4", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers the delay and procedure objections with evidence, but funding politics, civil service reform and AI comment flooding stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Policy-shop essay; clear headings, a pun title, some 'not X but Y' framing, long sentences with parenthetical links, first-person OMB experience."}
+}

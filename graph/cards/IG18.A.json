@@ -1,0 +1,51 @@
+{
+  "source_id": "IG18", "scorer": "A", "read_depth": "full",
+  "first_public": "2020", "first_public_basis": "GigaNet 2020 symposium paper (earlier version); journal version Telecommunications Policy 45(6), 2021",
+  "claims": [
+    {"id": "C1", "text": "The HRPC research group, proposed in 2014, produced RFC 8280 (October 2017) setting out human rights considerations for protocol developers", "kind": "precedent",
+     "use": "The case at the centre of the ethnography",
+     "verdict": "fits", "note": "RFC 8280 is an IRTF Informational RFC of October 2017 with 19 guidelines, reflecting research-group not IETF consensus",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc8280.html", "title": "RFC 8280: Research into Human Rights Protocol Considerations", "date": "2017-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "RFC 8492's human rights considerations section invoked the right to bear arms, showing unintended uses of human rights text in standards", "kind": "precedent",
+     "use": "Key example that human rights sections can be bent to other agendas",
+     "verdict": "fits", "note": "RFC 8492 section 8 calls TLS-PWD a form of armament and cites the right to keep and bear arms",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc8492.html", "title": "RFC 8492: Secure Password Ciphersuites for TLS", "date": "2019-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "IETF engineers understand protocols as non-prescriptive (connectivity, permissionless innovation, voluntary interoperability, openness) and so resist human rights advocacy as prescriptive, limiting uptake of RFC 8280", "kind": "causal",
+     "use": "The paper's central finding and explanation",
+     "verdict": "unverifiable", "note": "Rests on the author's 65 interviews and participant observation (as a penholder); no independent data on uptake or engineer attitudes checked",
+     "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "DeNardis, Protocol Politics: The Globalization of Internet Governance", "url": "", "date": "2009", "relation": "Established that protocol standards embed public-policy and rights choices; IG18 adds an ethnography of why advocates struggle to act on that", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mueller and Badiei, Requiem for a Dream: On Advancing Human Rights via Internet Architecture", "url": "", "date": "2018", "relation": "Argues HRPC-style advocacy is futile and technologically determinist; IG18 counters with a cultural explanation", "found_by": "snowball"},
+    {"id": "P3", "title": "Braman, The framing years: policy fundamentals in the Internet design process, 1969-1979 (and related RFC-as-policy work)", "url": "", "date": "2011", "relation": "Shows early RFC authors explicitly debated social and policy questions, supporting IG18's claim that this practice is long-standing", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Protocol non-prescriptiveness", "description": "The shared engineering belief that Internet standards only enable and never mandate behaviour (voluntary adoption, permissionless innovation), which makes value-laden proposals such as human rights considerations look illegitimate in standards bodies", "relation": "proposes"},
+    {"id": "K2", "name": "Turn to the infrastructure in Internet governance", "description": "Studying how governance and values are enacted through technical infrastructure and standards bodies rather than only through formal policy institutions", "relation": "extends"},
+    {"id": "K3", "ref": "K-0443", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0691", "kind": "case", "apt": true, "note": "IETF did adopt a value-laden stance on pervasive monitoring, used to show its culture is malleable"},
+    {"id": "A2", "name": "RFC 6973 privacy considerations for Internet protocols", "kind": "institution", "apt": true, "note": "Template for considerations sections that HRPC copied"},
+    {"id": "A3", "ref": "PR-0665", "kind": "institution", "apt": true, "note": "IETF rough consensus and open process as the setting advocates must work in"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Human rights advocacy in protocol design is futile because it assumes technology determines social outcomes", "resolved": true, "raised_by_paper": true, "how": "Recasts the barrier as cultural and malleable, citing the IETF's history of engaging social questions and RFC 7258"},
+    {"id": "O2", "text": "Civil society in standards bodies lacks legitimacy and scale and depends on corporate funding, so its impact is limited", "resolved": false, "raised_by_paper": true, "how": "Cited (DeNardis) but not answered"},
+    {"id": "O3", "text": "The researcher co-authored RFC 8280, so her account of resistance to it may be partial", "resolved": false, "raised_by_paper": true, "how": "Disclosed as reflexive positionality, not tested"},
+    {"id": "O4", "text": "Engineers' resistance may track a real limit, since voluntary standards cannot enforce rights and loose rights language gets misused, not just a cultural belief", "resolved": false, "raised_by_paper": false, "how": "Missed: RFC 8492 is read as unintended consequence rather than as support for engineers' caution"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "connectivity is its own reward", "where": "Connectivity section, quoting RFC 1958"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on DeNardis and answers Mueller and Badiei; the named cultural mechanism (protocol non-prescriptiveness) and insider ethnography are a new framing of a known problem.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt precedents from inside the IETF (RFC 7258, RFC 6973, rough consensus) but little comparison with other standards bodies or value-sensitive design settings.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "An explanatory account, not a proposal: it offers no route for advocates beyond calling for further research on introducing norms.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Engages the main futility critique and answers it; legitimacy, positionality and the possibility that engineers are right remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic STS prose, reflexive first person, long literature framing, careful hedging."}
+}

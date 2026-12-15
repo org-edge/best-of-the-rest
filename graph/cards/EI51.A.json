@@ -1,0 +1,171 @@
+{
+ "source_id": "EI51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-12-24",
+ "first_public_basis": "Outside the Beltway post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Heritage's election fraud database holds about 1,300 convictions and legal findings since 1982, mixing petition forgery, false registration, vote buying and ineligible voting, with no denominator",
+   "kind": "statistic",
+   "use": "Shows the headline number is small and heterogeneous relative to votes cast",
+   "verdict": "fits",
+   "note": "Heritage reported 1,302 cases on 11 Dec 2020, says the list is not exhaustive, includes petition and registration cases, and gives no per-vote rate",
+   "sources": [
+    {
+     "url": "https://www.dailysignal.com/2020/12/11/the-heritage-foundations-election-fraud-database-tops-1300-cases/",
+     "title": "The Heritage Foundation's Election Fraud Database Tops 1,300 Cases",
+     "date": "2020-12-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Delaware County, Pennsylvania dead-relative ballot case was the only wrongdoing found after hundreds of tips, and the DA said it was not widespread fraud",
+   "kind": "empirical",
+   "use": "Shows real cases are caught and rare",
+   "verdict": "fits",
+   "note": "Task force had hundreds of calls and visits and found one instance; DA called it isolated",
+   "sources": [
+    {
+     "url": "https://www.inquirer.com/news/bruce-bartman-election-fraud-delaware-county-20201221.html",
+     "title": "Delaware County man charged with voting in dead mother's name (Philadelphia Inquirer)",
+     "date": "2020-12-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1398",
+   "use": "Example of serious fraud that was detected and remedied"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-1126",
+   "use": "Voter ID does not address petition or registration forgery"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Truth About Voter Fraud (Brennan Center)",
+   "url": "",
+   "date": "2007-11-09",
+   "relation": "Same core point: substantiated fraud is rare and should be measured as a rate; EI51 applies it to the Heritage database in 2020",
+   "source_ref": "EI15",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Levitt: a comprehensive investigation of voter impersonation finds 31 credible incidents out of one billion ballots",
+   "url": "",
+   "date": "2014-08",
+   "relation": "Rate-based measurement of impersonation fraud; EI51 calls for the same for the Heritage cases",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0504",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1126",
+   "apt": true,
+   "note": "Serious fraud detected and election rerun"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1128",
+   "apt": true,
+   "note": "Barr's 'not widespread' framing as the starting point"
+  },
+  {
+   "id": "A3",
+   "name": "Heritage Foundation election fraud database",
+   "kind": "case",
+   "apt": true,
+   "note": "The evidence base critiqued"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1211",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cases are rare relative to votes cast, and ID would not stop the petition and registration forgery in the database"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1213",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Includes petition, registration and vote-buying cases but argues they must be separated, not counted together"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1212",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed largely: argues prosecutions show the system catches offenders, but not how much goes undetected"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "practically nonexistent",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies the established rate-based view of voter fraud (Brennan 2007, Levitt 2014) to the Heritage database; the critique of category-mixing is useful but not new.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt real cases (NC-09, Pennsylvania, Heritage entries), used to illustrate rather than to anchor a proposal.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Proposes a better-classified database with vote estimates, but gives no design, owner or method.",
+   "refs": [
+    "K1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Engages the opposing database directly and answers the 'widespread' and 'narrow definition' objections; the detection-gap objection is only half addressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conversational political-science blog: first person, asides, quoted cases, a postscript."
+ }
+}

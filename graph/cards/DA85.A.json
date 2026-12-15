@@ -1,0 +1,40 @@
+{
+  "source_id": "DA85", "scorer": "A", "read_depth": "full", "first_public": "2020-10-16", "first_public_basis": "Phenomenal World post date (modified 2022-03-17)",
+  "claims": [
+    {"id": "C1", "ref": "CL-2191", "use": "Core premise: data's value and harm are relational, so individual-ordering institutions cannot govern it"},
+    {"id": "C2", "ref": "CL-0769", "use": "Shows commodified data markets let government sidestep constitutional limits (Carpenter)"},
+    {"id": "C3", "text": "A single person's data is worth very little on its own; value arises from aggregation, so individuals selling data have little bargaining power", "kind": "empirical", "use": "Main argument against data-as-property and data-as-labour payment schemes",
+     "verdict": "fits", "note": "Consistent with pre-2020 analyses that individual data is hard to price and gains value mainly in aggregate; stated survey prices are arbitrary",
+     "sources": [{"url": "https://www.weforum.org/stories/industries-in-depth/what-is-your-personal-data-worth-and-who-wants-it/", "title": "WEF: What is your personal data worth?", "date": "2015-08-17", "stance": "supports", "read": true},
+                 {"url": "https://blogs.ubc.ca/economicsperspectives/2019/04/03/personal-data-what-are-you-worth/", "title": "Personal data: what are you worth?", "date": "2019-04-03", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Fairfield and Engel, Privacy as a Public Good (Duke Law Journal)", "url": "", "date": "2015", "relation": "Already argued that data disclosure creates externalities on others, so privacy needs group-level rather than individual protection", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Barocas and Nissenbaum, Big Data's End Run around Anonymity and Consent", "url": "", "date": "2014", "relation": "Inference from others' data defeats individual consent; the relational premise the post builds on", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor?", "url": "", "date": "2018", "relation": "The data-as-labour position the post critiques", "found_by": "snowball"},
+    {"id": "P4", "title": "Bria et al., DECODE / Barcelona data commons programme", "url": "", "date": "2017", "relation": "Practical civic data commons with citizen say over purposes; the institutional form the post endorses", "found_by": "institution"},
+    {"id": "P5", "title": "Viljoen, Democratic Data: A Relational Theory for Data Governance (SSRN, later Yale LJ 2021)", "url": "", "date": "2020-11", "relation": "echoes"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0370", "relation": "proposes"}, {"id": "K2", "ref": "K-0583", "relation": "critiques"}, {"id": "K3", "ref": "K-0024", "relation": "extends"}],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0598", "kind": "institution", "apt": true, "note": "Barcelona civic data trust as citizen say over collection and purpose"},
+    {"id": "A2", "ref": "PR-0596", "kind": "institution", "apt": true, "note": "US Census strict purpose limits and confidentiality"},
+    {"id": "A3", "ref": "PR-0600", "kind": "institution", "apt": true, "note": "Worker data collectives countering workplace surveillance"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0387", "resolved": false, "raised_by_paper": false, "how": "Who the democratic body is and how it decides data purposes is left open"},
+    {"id": "O2", "ref": "OB-0797", "resolved": false, "raised_by_paper": false, "how": "Collective governance overriding individual interests is not discussed"},
+    {"id": "O3", "ref": "OB-0013", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: public, population-scale data governance can feed state surveillance; only the Census purpose limit is gestured at"},
+    {"id": "O4", "text": "Micropayment systems for data at scale would be impractical", "resolved": true, "raised_by_paper": true, "how": "Notes ad-auction systems handle similar scale, so the case against propertarian schemes rests elsewhere"}
+  ],
+  "quotes": [{"id": "Q1", "text": "data production places individuals in population-based relations with one another", "where": "data egalitarianism section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A clear new framing (propertarian vs dignitarian vs democratic) that synthesises privacy-as-public-good and inference-externality work with the data commons movement; the democratic-resource concept is distinctive but builds visibly on these.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt but briefly sketched precedents (Barcelona, Census, worker collectives), none examined for how they actually decide purposes.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Calls for population-scale democratic governance of data purposes but gives no institutional design: who decides, at what level, with what powers.", "refs": ["Q1", "O1"]},
+    "resilience": {"score": 2, "reason": "Answers critics of its critique but not objections to its own proposal: individual overrides, state surveillance and the vagueness of 'democratic' are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic essay form, long sentences, taxonomic structure (propertarian, dignitarian, egalitarian), heavy citation of theorists."}
+}

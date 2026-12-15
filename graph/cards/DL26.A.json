@@ -1,0 +1,197 @@
+{
+ "source_id": "DL26",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-04-16",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1177",
+   "use": "Shows participatory budgeting is widespread, so better aggregation matters"
+  },
+  {
+   "id": "C2",
+   "text": "The Method of Equal Shares funds a project only when its supporters' equal budget shares can cover its cost, so the support needed scales with cost",
+   "kind": "empirical",
+   "use": "The core mechanism the post proposes in place of fixed quotas",
+   "verdict": "fits",
+   "note": "equalshares.net: budget split equally among voters; projects funded when supporters can jointly afford them",
+   "sources": [
+    {
+     "url": "https://equalshares.net/explanation",
+     "title": "Explanation of the Method of Equal Shares",
+     "date": "2023",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Vote transfers discourage negative campaigning and encourage joint proposals",
+   "kind": "causal",
+   "use": "Claimed side benefit of transfer-based budgeting",
+   "verdict": "overstated",
+   "note": "Survey evidence shows voters perceive less negative campaigning under ranked voting in candidate races; untested for budget proposals",
+   "sources": [
+    {
+     "url": "https://iro.uiowa.edu/esploro/outputs/journalArticle/Campaign-civility-under-preferential-and-plurality/9983989276602771",
+     "title": "Donovan, Tolbert, Gracey, Campaign civility under preferential and plurality voting (Electoral Studies)",
+     "date": "2016-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Proportional Participatory Budgeting with Additive Utilities (Peters, Pierczynski, Skowron)",
+   "url": "https://arxiv.org/pdf/2008.13276",
+   "date": "2020-08",
+   "relation": "Introduced the Method of Equal Shares and its proportionality guarantees; the post explains it via STV quotas and wraps it in a polling tool",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "The (Computational) Social Choice Take on Indivisible Participatory Budgeting",
+   "url": "",
+   "date": "2023-03",
+   "relation": "Surveys proportional PB rules including MES",
+   "source_ref": "DL10",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "The Core of the Participatory Budgeting Problem (Fain, Goel, Munagala)",
+   "url": "",
+   "date": "2016",
+   "relation": "Cost-sharing (Lindahl-style) fairness in budget allocation, the economic idea behind equal shares",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0440",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0439",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0668",
+   "apt": true,
+   "note": "Participatory budgeting as the setting"
+  },
+  {
+   "id": "A2",
+   "name": "Single transferable vote quotas and transfers",
+   "kind": "institution",
+   "apt": true,
+   "note": "The logic MES generalises to costed projects"
+  },
+  {
+   "id": "A3",
+   "name": "City of Kitchener testing of voting algorithms",
+   "kind": "case",
+   "apt": true,
+   "note": "Mentioned as a trial; no results reported"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A biased project menu or unrepresentative participation yields biased results however fair the algorithm",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a limit of any aggregation rule"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1001",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1181",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O4",
+   "text": "Equal Shares can leave much of the budget unspent and needs ad hoc completion rules",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O5",
+   "text": "Algorithms cannot remove politics from budgeting",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts politics stays and limits the claim to fairer aggregation"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Budgets are a type of constrained resource optimization problem",
+   "where": "middle"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A clear popular account of the existing Method of Equal Shares; the STV-quota framing and the polling tool add little to the idea.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in PB and STV, both apt, but no cities using MES are cited and the Kitchener trial has no results.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "MES is a fully specified rule, implemented in a working tool with a municipal trial under way.",
+   "refs": [
+    "C2",
+    "A3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Concedes menu and participation bias but leaves strategic voting, co-optation and underspending unaddressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conversational, short punchy lines and one-line paragraphs, worked numeric example; human-typical."
+ }
+}

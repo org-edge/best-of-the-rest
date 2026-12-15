@@ -1,0 +1,193 @@
+{
+ "source_id": "DG39",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-07-13",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1328",
+   "use": "The EDD backlog is the headline example of culture, not technology, failing"
+  },
+  {
+   "id": "C2",
+   "text": "California's EDD got funding for about 5,300 new hires during COVID, but training needs meant they slowed the system",
+   "kind": "causal",
+   "use": "Shows adding resources does not fix process-bound bureaucracy",
+   "verdict": "fits",
+   "note": "The 2020 strike team assessment found new employees were lowering EDD's capacity below pre-pandemic levels",
+   "sources": [
+    {
+     "url": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2020/09/Assessment.pdf",
+     "title": "EDD Strike Team Detailed Assessment and Recommendations",
+     "date": "2020-09-16",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "After Prop 64, only 23 eligible people initially sought to clear marijuana convictions because of logistical hurdles",
+   "kind": "statistic",
+   "use": "Shows policy fails at delivery",
+   "verdict": "fits",
+   "note": "Only 23 people petitioned in San Francisco in the first year, against thousands of eligible convictions",
+   "sources": [
+    {
+     "url": "https://www.motherjones.com/criminal-justice/2018/01/san-francisco-plans-to-walk-back-thousands-of-marijuana-convictions/",
+     "title": "San Francisco Plans to Walk Back Thousands of Marijuana Convictions (Mother Jones)",
+     "date": "2018-01-31",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The SNAP application has 212 questions",
+   "kind": "statistic",
+   "use": "Illustrates compliance-driven service design",
+   "verdict": "fits",
+   "note": "California's pre-GetCalFresh online application had about 200 questions over 55 screens",
+   "sources": [
+    {
+     "url": "https://nextcity.org/urbanist-news/californias-streamlined-snap-app-pivots-to-meet-covid-19-demand",
+     "title": "California's Streamlined SNAP App Pivots to Meet COVID-19 Demand (Next City)",
+     "date": "2020-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Recoding America: Why Government Is Failing in the Digital Age (Pahlka)",
+   "url": "",
+   "date": "2023-06-13",
+   "relation": "The post is a review and interview restating the book's diagnosis",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Cascade of rigidity (graph concept K-0527)",
+   "url": "",
+   "date": "2023",
+   "relation": "Same mechanism of policy hardening into compliance",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0527",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0495",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1022",
+   "apt": true,
+   "note": "EDD collapse as the central example"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1237",
+   "apt": true,
+   "note": "Automated Prop 64 relief shows delivery fixes"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0635",
+   "apt": true,
+   "note": "Launch failure illustrating delivery risk"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0033",
+   "apt": true,
+   "note": "Digital benefits continuity in wartime Ukraine"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Requiring digital literacy for government workers would fix delivery",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Pahlka argues another requirement feeds the compliance mindset; evaluate leaders on implementation instead"
+  },
+  {
+   "id": "O2",
+   "text": "Code for America-scale interventions are tiny against an 18-million public workforce, so culture change may not scale",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Noted, not answered"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1440",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Risk aversion, culture eating policy, good people trying to get stuff done",
+   "where": "Pahlka interview"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A review of Recoding America that restates its diagnosis and examples.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working cases (EDD, Prop 64 relief, Healthcare.gov, Diia).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Remedies listed (hire for implementation, judge leaders on delivery, keep expectations high) without a path to put them in place.",
+   "refs": [
+    "O1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Resolves the digital-literacy alternative but leaves scale and entrenched-culture objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Newsletter book review with interview quotes; personal framing, plain prose, moderate length."
+ }
+}

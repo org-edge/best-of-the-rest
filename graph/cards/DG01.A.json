@@ -1,0 +1,241 @@
+{
+ "source_id": "DG01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-02",
+ "first_public_basis": "Oxford CTGA working paper, file dated 2017-02 (latest cited access Aug 2016)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Estonia's X-Road connects over 1,700 services and 900 organisations and handles over 500 million transactions a year",
+   "kind": "statistic",
+   "use": "evidence that Estonia came closest to the GaaP vision",
+   "verdict": "fits",
+   "note": "Cybernetica reports 450+ directly connected institutions, about 52,000 indirect users and 2,800+ services; counts depend on definition but the scale matches.",
+   "sources": [
+    {
+     "url": "https://cyber.ee/resources/case-studies/estonian-interoperability-framework-x-road/",
+     "title": "Cybernetica: Estonian interoperability framework X-Road",
+     "date": "2019",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Over 98% of Estonian tax returns were filed electronically by 2016",
+   "kind": "statistic",
+   "use": "evidence of simplicity and digital-by-default",
+   "verdict": "fits",
+   "note": "e-Estonia reports about 99% of declarations filed electronically.",
+   "sources": [
+    {
+     "url": "https://e-estonia.com/components/e-tax",
+     "title": "e-Estonia: e-Tax",
+     "date": "2026",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0061",
+   "use": "reused check: near-universal eID holding underpins the platform (paper says over 90%)"
+  },
+  {
+   "id": "C4",
+   "text": "The UK Government Digital Service claimed GBP 1.7 billion of savings to 2015",
+   "kind": "statistic",
+   "use": "evidence of the UK's partial success with a centralised approach",
+   "verdict": "fits",
+   "note": "GDS did claim GBP 1.7bn for 2014-15 against a 2009-10 baseline; the paper reports it as a claim, though NAO had criticised GDS savings methods in 2014.",
+   "sources": [
+    {
+     "url": "https://gds.blog.gov.uk/2015/10/23/how-digital-and-technology-transformation-saved-1-7bn-last-year",
+     "title": "GDS blog: how digital and technology transformation saved GBP 1.7bn last year",
+     "date": "2015-10",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.computerweekly.com/news/2240224660/NAO-scrutinises-GDS-IT-savings",
+     "title": "Computer Weekly: NAO criticises GDS IT savings method",
+     "date": "2014-07",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Tim O'Reilly, Government as a Platform (in Open Government)",
+   "url": "",
+   "date": "2010",
+   "relation": "Source of the seven principles; the paper tests them against two cases and critiques their neglect of central leadership. Cited and engaged.",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Brown, Fishenden and Thompson, Digitizing Government",
+   "url": "https://www.springer.com/book/9781137443649",
+   "date": "2014",
+   "relation": "Platform model for UK government services; the paper adds the Estonia comparison. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Dunleavy, Margetts et al., Digital Era Governance",
+   "url": "",
+   "date": "2006",
+   "relation": "Reintegration and needs-based holism; the paper applies the authors' earlier frame to GaaP. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Kitsing, Success without strategy: e-government development in Estonia",
+   "url": "",
+   "date": "2010",
+   "relation": "Argues Estonia's model depends on small size and no legacy; the paper engages it.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Vassil, Estonian e-Government Ecosystem (WDR 2016 background paper)",
+   "url": "",
+   "date": "2015",
+   "relation": "Descriptive account of the same Estonian architecture. Cited.",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0021",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Central leadership as a precondition of government as a platform",
+   "description": "GaaP succeeds through centrally driven openness, simplicity, participation and leading by example; O'Reilly's model underplays central leadership and the tensions between its principles",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Core case."
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0118",
+   "apt": true,
+   "note": "The model under test."
+  },
+  {
+   "id": "A3",
+   "name": "UK Government Digital Service and GOV.UK (2011-)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Comparison case."
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0088",
+   "apt": true,
+   "note": "Used to discuss security and openness."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0473",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Kitsing's small-size argument is rejected by interviewees without evidence."
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0051",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues openness and security are tightly linked (distributed registries, logged access) and cites recovery from 2007."
+  },
+  {
+   "id": "O3",
+   "text": "Separated registries and access audit trails create legal and organisational barriers to data mining across government",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes Sharemind secure computation, untested at scale."
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Notes only that no privacy lobby emerged in Estonia."
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Estonia has probably come nearer than any other country to realising the GaaP vision",
+   "where": "Introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "we did not have the resources to do anything complicated",
+   "where": "Simplicity"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies O'Reilly's principles as an evaluative lens to Estonia and the UK; the finding that GaaP needs central leadership is a new framing of prior platform and digital-era-governance work.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in two working national cases plus X-Road exports, all apt and described accurately.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Lessons and sector-level proposals (HMRC, DVLA, Sharemind) are sketched, but the path from them to a UK X-Road equivalent is not specified.",
+   "refs": [
+    "K2",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Transferability, the main objection, is raised but rejected without evidence; only the security objection is answered, and surveillance is barely touched.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic working-paper prose with interview quotes; even, measured, British spelling."
+ }
+}

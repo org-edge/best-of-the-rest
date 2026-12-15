@@ -1,0 +1,60 @@
+{
+  "source_id": "DL20", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-04-29", "first_public_basis": "FAS publication page date (04.29.26)",
+  "claims": [
+    {"id": "C1", "text": "A 2025 USGS study of 108 NEPA environmental impact statements found public comments led to meaningful changes in 62%, modified alternatives in 64% and changed mitigation in 42%", "kind": "statistic",
+     "use": "Main evidence that participation substantively improves decisions rather than only delaying them",
+     "verdict": "fits", "note": "Matches the Environmental Research Letters abstract (June 2025); the abstract's own counts do not fully reconcile with its percentages",
+     "sources": [{"url": "https://pubs.usgs.gov/publication/70272245", "title": "Stava et al., Quantifying the substantive influence of public comment on US federal environmental decisions under NEPA", "date": "2025-06-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In 2024 only about 21% of Americans thought the federal government listens to the public and 15% that it is transparent", "kind": "statistic",
+     "use": "Establishes the trust deficit that participation is meant to repair",
+     "verdict": "fits", "note": "Partnership for Public Service 2024 report gives 15% for transparency (down from 21% in 2022) and says the listening figure barely changed; the exact 21% listening figure was not seen in the pages read",
+     "sources": [{"url": "https://ourpublicservice.org/wp-content/uploads/2024/05/The-State-of-Public-Trust-in-Government_2024.pdf", "title": "Partnership for Public Service, The State of Public Trust in Government 2024", "date": "2024-06-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The St. Croix River bridge, stalled for about five decades, moved forward after structured collaboration among 28 stakeholder groups", "kind": "precedent",
+     "use": "Flagship example that early, structured participation unblocks infrastructure",
+     "verdict": "overstated", "note": "The 2002-05 process had 27 stakeholders and reached 26-of-27 agreement, but the Sierra Club sued, the National Park Service reversed its approval, and the bridge proceeded only after a 2012 congressional exemption from the Wild and Scenic Rivers Act",
+     "sources": [{"url": "https://udall.gov/OurPrograms/Institute/ProjectCaseSummary/440", "title": "Udall Foundation, St. Croix River Crossing project case summary", "date": "2010", "stance": "context", "read": true},
+                 {"url": "https://wpr.org/environment/646m-bridge-between-wisconsin-minnesota-open-traffic-after-20-year-battle", "title": "WPR, $646M bridge opens after 20-year battle", "date": "2017-08", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "ref": "CL-1047", "use": "Diagnosis that current notice-and-comment favours organised, well-resourced groups"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "OMB Memorandum M-25-07, Broadening Public Participation and Community Engagement with the Federal Government", "url": "https://www.whitehouse.gov/wp-content/uploads/2025/01/M-25-07-Broadening-Participation-and-Engagement.pdf", "date": "2025-01-15",
+     "relation": "Sets the same five principles (purposeful, respectful, transparent and accountable, accessible, learning-focused) and agency capacity steps; the piece, by authors who helped draft it, restates and argues for them and adds AI-tool guidance. Cited.", "found_by": "snowball"},
+    {"id": "P2", "title": "Arnstein, A Ladder of Citizen Participation", "url": "", "date": "1969",
+     "relation": "Distinguishes tokenistic consultation from participation with real influence, the piece's core contrast between compliance and strategic participation. Not cited.", "found_by": "graph"},
+    {"id": "P3", "title": "Fung, Varieties of Participation in Complex Governance (PAR)", "url": "", "date": "2006",
+     "relation": "Matches participation design (who, how, how much authority) to legitimacy and effectiveness aims, the same design-quality argument. Not cited.", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Public participation as strategic governance capacity", "description": "Treat participation as an early, designed, resourced input that improves decisions and their durability, not a late compliance step, judged against principles and backed by agency and public capacity", "relation": "describes"},
+    {"id": "K2", "ref": "K-0413", "relation": "extends"},
+    {"id": "K3", "ref": "K-0446", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "St. Croix River Crossing collaborative process (2002-05)", "kind": "case", "apt": true, "note": "Collaboration did produce the plan that was built, but the claimed causal path is overstated (C3)"},
+    {"id": "A2", "name": "France Grand Debat National (2019) AI-assisted analysis", "kind": "case", "apt": true, "note": "Used with caveats on bias and aggregation"},
+    {"id": "A3", "name": "UK government AI consultation-analysis tool", "kind": "case", "apt": true, "note": "Example of AI synthesis of large consultations"},
+    {"id": "A4", "name": "US Army Corps of Engineers flood-risk engagement pilot evaluation", "kind": "case", "apt": true, "note": "Agency pilot evaluated for engagement lessons"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1057", "resolved": false, "raised_by_paper": true, "how": "Calls the 'just build it' impulse a symptom of late engagement, but offers no evidence that earlier engagement shortens delivery times"},
+    {"id": "O2", "ref": "OB-1127", "resolved": true, "raised_by_paper": true, "how": "Stipends, trusted intermediaries, lower barriers and long-term relationships to widen who takes part"},
+    {"id": "O3", "text": "Participation gives organised local opponents a veto (NIMBY obstruction)", "resolved": true, "raised_by_paper": true, "how": "Design principle that participation informs decisions but gives no group veto; the goal is decisions that can move forward"},
+    {"id": "O4", "text": "AI tools for synthesising public input can bias or flatten what people said", "resolved": true, "raised_by_paper": true, "how": "AI tools must meet the same five standards, with transparency and human follow-through"},
+    {"id": "O5", "ref": "OB-1128", "resolved": false, "raised_by_paper": false, "how": "No adoption path is given under a federal executive hostile to the participation agenda the memo set"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Participation is not a distraction from governing", "where": "Building Blocks To Make Public Participation Solutions Work"},
+    {"id": "Q2", "text": "Legitimacy depends on follow-through.", "where": "Implications for democratic governance"},
+    {"id": "Q3", "text": "The goal isn't consensus — it's decisions that can move forward.", "where": "A Framework for Doing It Right"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the five principles and capacity steps of OMB M-25-07 and long-standing participation-design literature; new mainly in applying them to climate and infrastructure and to AI tools.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Several reasonable cases and an agency pilot, but the flagship St. Croix case is used for more than it shows.", "refs": ["A1", "A2", "A3", "A4", "C3"]},
+    "mechanism": {"score": 3, "reason": "Principles come with concrete 'what it looks like' steps and agency and public capacity measures, but there is no implementing authority, funding or test design.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers capture, veto and AI-bias objections by design, but the central delay objection is asserted away rather than shown, and political durability is not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Advocacy policy report; bolded maxims, 'not X but Y' constructions, principle lists with 'what it looks like' boxes."}
+}

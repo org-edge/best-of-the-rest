@@ -1,0 +1,39 @@
+{
+  "source_id": "EI56", "scorer": "A", "read_depth": "full", "first_public": "2021-02-03", "first_public_basis": "Hoover Institution posting of the guide (3 Feb 2021); PNAS version published 2 Nov 2021",
+  "claims": [
+    {"id": "C1", "ref": "CL-1822", "use": "Refutes the Dominion machine vote-share claim"},
+    {"id": "C2", "ref": "CL-1823", "use": "Refutes the bellwether-county claim"},
+    {"id": "C3", "ref": "CL-1824", "use": "Refutes the 'one-in-a-quadrillion' claim in the Texas lawsuit"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Statistical detection of systematic election irregularities (election forensics)", "url": "", "date": "2012-01", "relation": "Detects fraud from result distributions; EI56 instead tests fraud claims against proper null distributions", "source_ref": "EI05", "found_by": "graph"},
+    {"id": "P2", "title": "Repost: Last Thoughts On Voter Fraud", "url": "", "date": "2020-12", "relation": "Earlier informal debunk of 2020 fraud claims", "source_ref": "EI39", "found_by": "graph"},
+    {"id": "P3", "title": "The Reality of Electoral Fraud (Taylor)", "url": "", "date": "2020-12-24", "relation": "Earlier commentary on fraud claims", "source_ref": "EI51", "found_by": "graph"},
+    {"id": "P4", "title": "FactCheck.org, False Claim About Biden's Win Probability", "url": "https://www.factcheck.org/2020/12/false-claim-about-bidens-win-probability/", "date": "2020-12-14", "relation": "Expert critique of the Cicchetti test, quoting Grimmer, Mebane and Stark; EI56 formalises and extends it", "found_by": "terms"},
+    {"id": "P5", "title": "Justin Grimmer vs. the Hoover Institution commenters (Gelman)", "url": "", "date": "2021-02-05", "relation": "echoes", "source_ref": "EI49", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0703", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0392", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Applying the Cicchetti test to 1,498 past state elections and to Super Bowl ratings", "kind": "analogy", "apt": true, "note": "Shows the test rejects almost everything, so rejection says nothing about fraud"},
+    {"id": "A2", "name": "Straight- versus split-ticket slopes in Alabama 2008, with no fraud alleged", "kind": "case", "apt": true, "note": "Same pattern arises from regression to the mean"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Null statistical results cannot rule out small or localised fraud", "resolved": true, "raised_by_paper": true, "how": "Scope is limited to systematic fraud claims; authors state small fraud is not excluded"},
+    {"id": "O2", "text": "Voting machine use is not randomly assigned, so machine effects cannot be estimated causally", "resolved": true, "raised_by_paper": true, "how": "Uses 2016 baselines, controls and state fixed effects; estimates near zero either way"},
+    {"id": "O3", "ref": "OB-1717", "resolved": false, "raised_by_paper": false, "how": "Selection of which claims to test is not justified against a full list"},
+    {"id": "O4", "ref": "OB-1716", "resolved": false, "raised_by_paper": false, "how": "Proposals assume better evidence and expert voices will shift belief, without addressing identity-driven belief"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Debunks of individual claims existed (fact-checks, blogs); the paper's contribution is a general two-step test and systematic reanalysis", "refs": ["P2", "P4", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Each refutation is anchored by apt comparison cases (past elections, non-election data, a no-fraud state)", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 4, "reason": "The two-step test is a usable procedure applied end to end; institutional proposals (rapid expert review, platform responses) are only sketched", "refs": ["K1"]},
+    "resilience": {"score": 3, "reason": "Scope and causal-identification objections are handled; selection of claims and whether evidence changes belief remain open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Clear, didactic statistical prose; claim-by-claim structure; restrained tone despite a charged topic"}
+}

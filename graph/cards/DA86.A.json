@@ -1,0 +1,38 @@
+{
+  "source_id": "DA86", "scorer": "A", "read_depth": "full", "first_public": "2021-06-10", "first_public_basis": "Bennett School blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0782", "use": "Post says the UK was first to embrace data trusts for its AI industry, drawing on trust law; the graph check shows the 2017 review meant sharing frameworks, not legal trusts"},
+    {"id": "C2", "text": "Most operating data trusts rely on Tim Berners-Lee's Solid personal data store technology", "kind": "empirical", "use": "Describes how data trusts work in practice",
+     "verdict": "overstated", "note": "The ODI's 2018-19 pilots reached no operational trust and used no Solid stack; Solid is one personal-data-store model, not the basis of data trusts generally",
+     "sources": [{"url": "https://theodi.org/article/huge-appetite-for-data-trusts-according-to-new-odi-research/", "title": "ODI: Huge appetite for data trusts, according to new ODI research", "date": "2019-04-14", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Canada's Bill C-11 (Digital Charter Implementation Act) would create public data trusts to reuse de-identified data for socially beneficial purposes", "kind": "empirical", "use": "Evidence that governments are adopting public data trusts",
+     "verdict": "overstated", "note": "Section 39 lets firms disclose de-identified data without consent to public bodies for socially beneficial purposes; it does not create data trusts as such",
+     "sources": [{"url": "https://srinstitute.utoronto.ca/news/austin-lie-deidentified-personal-information-c11", "title": "Bill C-11 and exceptions to consent for de-identified personal information", "date": "2021-01-11", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Delacroix and Lawrence, Bottom-up data trusts: disturbing the 'one size fits all' approach to data governance", "url": "", "date": "2019", "relation": "The data-trust model the post summarises", "found_by": "snowball"},
+    {"id": "P2", "title": "Hall and Pesenti, Growing the Artificial Intelligence Industry in the UK", "url": "", "date": "2017-10", "relation": "Origin of data trusts as AI industrial policy, the framing the post adopts", "found_by": "snowball"},
+    {"id": "P3", "title": "ODI, Data trusts: lessons from three pilots", "url": "https://theodi.org/article/huge-appetite-for-data-trusts-according-to-new-odi-research/", "date": "2019-04", "relation": "Earlier landscape and pilot report on the same tension between data access and trust", "found_by": "institution"},
+    {"id": "P4", "title": "Ada Lovelace Institute, Exploring legal mechanisms for data stewardship", "url": "", "date": "2021-03", "relation": "Earlier and fuller survey of trusts, cooperatives and corporate stewardship models, cited by the post", "found_by": "snowball"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0814", "relation": "describes"}, {"id": "K2", "ref": "K-0376", "relation": "describes"}, {"id": "K3", "ref": "K-0377", "relation": "describes"}],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1151", "kind": "case", "apt": true, "note": "ODI-UK Office for AI pilots as the UK's adoption of data trusts"},
+    {"id": "A2", "name": "Canada Bill C-11 de-identified data disclosure for socially beneficial purposes", "kind": "institution", "apt": false, "note": "Presented as public data trusts, which the bill does not create"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0818", "resolved": false, "raised_by_paper": true, "how": "Reports critics' view that information fiduciaries trust platforms too much, without weighing it"},
+    {"id": "O2", "text": "Public data trusts built to feed national AI industries conflict with protecting individuals' privacy", "resolved": false, "raised_by_paper": true, "how": "Named as the central tension; resolution deferred to the second post"},
+    {"id": "O3", "ref": "OB-0819", "resolved": false, "raised_by_paper": false, "how": "Whether data rights can legally be pooled in a trust is not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "a policy buzzword", "where": "opening"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A landscape summary of existing data-trust proposals and policies; the 'global race' framing of privacy versus AI industrial policy was already present in the 2017 UK review and ODI work.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 2, "reason": "Names many national initiatives but describes them briefly, and the Canadian case is mischaracterised as a data trust.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "No mechanism proposed; it maps the field and defers implications.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "Names the core tension but resolves no objection and ignores the legal obstacles to pooling data rights.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short explanatory policy blog, survey-like, many links, mild buzzword framing."}
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "DA20", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-11-23", "first_public_basis": "ITU Journal: ICT Discoveries Special Issue 2 publication date",
+  "claims": [
+    {"id": "C1", "text": "Under the current (EU/German) regulatory regime there is no ownership right in data", "kind": "empirical",
+     "use": "Grounds the argument that data sovereignty cannot rest on property and must use consent, proxies and governance instead",
+     "verdict": "fits", "note": "Max Planck position statement (Aug 2017) confirms no data ownership right exists at EU or Member State level and argues against creating one",
+     "sources": [{"url": "https://www.ip.mpg.de/fileadmin/ipmpg/content/forschung/Argumentarium-Dateneigentum_eng.pdf", "title": "Max Planck Institute: Arguments against data ownership", "date": "2017-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Dynamic consent gives data subjects ongoing, granular control over data use, including real-time change and withdrawal", "kind": "empirical",
+     "use": "Dynamic consent is the paper's central instrument for turning constrainable flows into controllable ones",
+     "verdict": "fits", "note": "Kaye et al. (2015) describe dynamic consent as a working digital interface for biobank research allowing preference changes and partial withdrawal; evidence of scale beyond research cohorts is thin",
+     "sources": [{"url": "https://www.nature.com/articles/ejhg201471", "title": "Kaye et al., Dynamic consent: a patient interface for twenty-first century research networks (EJHG)", "date": "2015", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Bitcoin, though decentralised in design, is dominated by a small number of mining pools", "kind": "empirical",
+     "use": "Cautions against relying on blockchain to deliver decentralised data control",
+     "verdict": "fits", "note": "Cong, He and Li (Apr 2018): top-5 pools held about 74% of hash rate in 2016 and 54% in 2017",
+     "sources": [{"url": "https://www.law.nyu.edu/sites/default/files/upload_documents/SSRN-id3160046.pdf", "title": "Cong, He and Li, Decentralized Mining in Centralized Pools", "date": "2018-04-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "German Ethics Council, Big Data and Health: Data Sovereignty as the Shaping of Informational Freedom (Opinion)", "url": "https://www.ethikrat.org/fileadmin/Publikationen/Stellungnahmen/englisch/opinion-big-data-and-health-summary.pdf", "date": "2017-11-30",
+     "relation": "Already defines data sovereignty as responsible informational freedom beyond data protection, with data agents, cascading consent, data trustees, algorithm explanation and education; the paper (co-authored by the Council's chair) generalises it from health to ICT governance and adds gift theory and blockchain caveats. Cited.", "found_by": "snowball"},
+    {"id": "P2", "title": "Kaye et al., Dynamic consent: a patient interface for twenty-first century research networks", "url": "https://www.nature.com/articles/ejhg201471", "date": "2015",
+     "relation": "Origin of the dynamic consent mechanism the paper places at the centre; the paper applies it beyond biobanks. Cited via Budin-Ljosne et al.", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Max Planck Institute for Innovation and Competition, Arguments against data ownership", "url": "https://www.ip.mpg.de/fileadmin/ipmpg/content/forschung/Argumentarium-Dateneigentum_eng.pdf", "date": "2017-08",
+     "relation": "Same conclusion that a property right in data is neither existing nor desirable; the paper reaches it from an ethics rather than competition angle. Not cited.", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Individual data sovereignty (controllable data flows)", "description": "Data subjects should be able both to restrict and to actively share and steer their data, via dynamic consent, data agents, audit and portability, as a normative reference point for ICT governance beyond privacy", "relation": "extends"},
+    {"id": "K2", "ref": "K-0432", "relation": "extends"},
+    {"id": "K3", "ref": "K-0370", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Biobank broad, tiered and dynamic consent models", "kind": "institution", "apt": true, "note": "Working consent regimes in research that show granular, revisable consent is feasible in a bounded setting"},
+    {"id": "A2", "name": "GDPR Article 20 data portability right", "kind": "institution", "apt": true, "note": "Used as a first legal step toward controllable flows"},
+    {"id": "A3", "name": "Bitcoin mining pool concentration", "kind": "case", "apt": true, "note": "Apt cautionary case that decentralised technology can recentralise power"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Asking every individual to be data sovereign overburdens them and shifts blame for breaches onto users", "resolved": true, "raised_by_paper": true, "how": "Proposes data agents and trustees acting on predefined rules, with audit and rollback, plus output-oriented controls"},
+    {"id": "O2", "text": "Disclosing algorithm code is unintelligible to laypeople and harms IP and innovation incentives", "resolved": true, "raised_by_paper": true, "how": "Disclose purposes and aims rather than code, backed by audits and independent certification"},
+    {"id": "O3", "ref": "OB-0685", "resolved": false, "raised_by_paper": true, "how": "Notes the risk and keeps blockchain only for audit and consent logs, but gives no design to avoid recentralisation"},
+    {"id": "O4", "ref": "OB-0796", "resolved": true, "raised_by_paper": true, "how": "Argues data ownership would be property in title only and nationally limited, favouring proxy and cascading consent"},
+    {"id": "O5", "text": "Individual control cannot govern data whose disclosure reveals or affects others, so sovereignty framed per person misses relational and population-level effects", "resolved": false, "raised_by_paper": false, "how": "Sharing for solidarity is discussed, but not the effect of one person's sharing on non-consenting others"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "establishing data sovereignty means more than securing privacy", "where": "Abstract"},
+    {"id": "Q2", "text": "It thus demands not merely constrainable but controllable data flows.", "where": "Section 7, Outlook"},
+    {"id": "Q3", "text": "under the current regulatory regime there is no ownership of data", "where": "Section 5, Legal ramifications"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The core concept, its beyond-privacy framing and most instruments (data agents, cascading consent, trustees, education) are already in the German Ethics Council opinion a year earlier; the paper generalises it to ICT governance and adds gift theory and blockchain caveats.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable precedents (biobank consent models, GDPR portability, Bitcoin as a cautionary case), all apt but used briefly.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "A list of instruments (dynamic consent, data agents, audits, portability, blockchain logs) with no account of who runs agents, who pays, how consent binds downstream users or how to pilot it.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers burden, code disclosure and ownership objections, but leaves blockchain recentralisation open and misses the relational-data objection that undercuts a per-person sovereignty model.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Academic philosophical register, long sentences, heavy citation of Floridi; literary examples (Odysseus) and few data."}
+}

@@ -1,0 +1,55 @@
+{
+  "source_id": "PL23", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-02", "first_public_basis": "NTIA report release, February 2023",
+  "claims": [
+    {"id": "C1", "ref": "CL-1019", "use": "iOS and Android run on over 99% of mobile devices, so Apple and Google control app distribution"},
+    {"id": "C2", "text": "Apple and Google charge commissions of up to 30% on in-app purchases and earn very large app store profits, indicating substantial market power", "kind": "empirical",
+     "use": "Basis for the in-app payment and anti-steering recommendations",
+     "verdict": "fits", "note": "UK CMA found developers must accept terms that include 30% commissions, with very large Apple and Google profits; the Epic v. Apple court also found App Store margins extraordinarily high",
+     "sources": [{"url": "https://www.gov.uk/government/news/apple-and-google-duopoly-limits-competition-and-choice", "title": "CMA: Apple and Google duopoly limits competition and choice (interim report)", "date": "2021-12-14", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Sideloaded apps and alternative stores are not inherently riskier; security and competition are not necessarily in tension if narrow safeguards are kept", "kind": "causal",
+     "use": "Answers the platforms' main justification for closed distribution",
+     "verdict": "overstated", "note": "Google's own data showed devices installing only from Play were about nine times less likely to get harmful apps, though device-level scanning cut outside-Play harmful installs by over 60%; safeguards can work, but 'not inherently riskier' stretches the evidence",
+     "sources": [{"url": "https://security.googleblog.com/2018/03/android-security-2017-year-in-review.html", "title": "Google: Android Security 2017 Year in Review", "date": "2018-03-15", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "Google ties its Play Store to preinstallation of its other apps and pays OEMs and carriers for placement, entrenching Play's share of Android distribution", "kind": "empirical",
+     "use": "Supports recommendations on preinstallation, defaults and alternative stores",
+     "verdict": "fits", "note": "The European Commission found Google tied Search and Chrome to the Play Store licence and paid for exclusive preinstallation, an infringement decided in 2018",
+     "sources": [{"url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_18_4581/IP_18_4581_EN.pdf", "title": "European Commission IP/18/4581: Google Android decision", "date": "2018-07-18", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "UK CMA, Mobile ecosystems market study final report", "url": "https://www.gov.uk/government/publications/mobile-ecosystems-market-study-final-report", "date": "2022-06-10", "relation": "Same diagnosis (duopoly, 30% commissions, sideloading limits, WebKit rule) and similar remedies; NTIA is the US counterpart", "found_by": "institution"},
+    {"id": "P2", "title": "US House Judiciary Subcommittee, Investigation of Competition in Digital Markets", "url": "https://judiciary.house.gov/uploadedfiles/competition_in_digital_markets.pdf", "date": "2020-10", "relation": "Documented app store gatekeeping and proposed non-discrimination and interoperability rules", "found_by": "snowball"},
+    {"id": "P3", "title": "Netherlands ACM, Market study into mobile app stores", "url": "https://www.acm.nl/en/publications/market-study-mobile-app-stores", "date": "2019-04", "relation": "Earlier regulator study of app store power and commissions", "found_by": "snowball"},
+    {"id": "P4", "title": "Open App Markets Act (S.2710)", "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2710", "date": "2021-08", "relation": "The in-app payment, anti-steering, sideloading and self-preferencing measures NTIA recommends", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0520", "relation": "describes"},
+    {"id": "K2", "name": "Mandated alternative app distribution with security safeguards", "description": "Require mobile platforms to allow third-party app stores, sideloading and full-featured web apps and browsers, keeping only narrow, reasonable privacy, security and safety exceptions", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0822", "apt": true, "note": "Adopted DMA alternative-distribution duty as a legislative model"},
+    {"id": "A2", "name": "United States v. Microsoft browser distribution restrictions", "kind": "case", "apt": true, "note": "Prior US case on OS owner restricting rival distribution"},
+    {"id": "A3", "name": "Netherlands ACM order on alternative payments in dating apps (2022)", "kind": "case", "apt": true, "note": "Working enforcement of payment choice"},
+    {"id": "A4", "name": "macOS notarization for apps distributed outside the Mac App Store", "kind": "institution", "apt": true, "note": "Apple's own model of outside distribution with security checks"},
+    {"id": "A5", "name": "South Korea app store payment law (2021-22)", "kind": "institution", "apt": true, "note": "Working statutory precedent on alternative billing"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1117", "resolved": true, "raised_by_paper": true, "how": "Cites macOS notarization and technical evidence that outside apps can carry the same protections; keeps narrow security exceptions"},
+    {"id": "O2", "text": "App store fees fund security, developer tools and free apps, so restricting them harms the ecosystem", "resolved": false, "raised_by_paper": true, "how": "Notes commenters doubt it but does not test the cross-subsidy"},
+    {"id": "O3", "ref": "OB-1309", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a trade-off, left to further study"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "reasonable privacy, security and safety precautions", "where": "Recommendations, sideloading"},
+    {"id": "Q2", "text": "unclear how the current system benefits anyone other than Apple and Google", "where": "In-app payments"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Diagnosis and remedies track the CMA study, House Judiciary report, ACM study and the Open App Markets Act; the report adds a US executive-branch synthesis and a few study items.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents: DMA, Microsoft, the Dutch and Korean payment interventions, and Apple's own macOS notarization.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Specific conduct rules (default and uninstall rights, sideloading access, payment choice, anti-steering, review transparency, enforcement funding), but no designation test, enforcer design or anti-circumvention plan.", "refs": ["K2", "Q1", "O3"]},
+    "resilience": {"score": 2, "reason": "Answers the security objection reasonably, but leaves the cross-subsidy and investment objections open and misses gatekeeper circumvention through fees and security gates.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Agency report: dense footnoting of stakeholder comments, balanced 'commenters argue' framing, long sections, measured tone."}
+}

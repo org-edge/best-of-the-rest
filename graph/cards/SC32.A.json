@@ -1,0 +1,48 @@
+{
+  "source_id": "SC32", "scorer": "A", "read_depth": "full", "first_public": "2025-12-19", "first_public_basis": "HKS Reimagining the Economy blog post date",
+  "claims": [
+    {"id": "C1", "text": "A single state unemployment insurance system is governed by 7,119 pages of regulations, which paralysed delivery in a crisis", "kind": "statistic", "use": "Main illustration of procedural accretion as the cause of weak delivery",
+     "verdict": "unverifiable", "note": "No source given; searches found no record of the figure; reporting on California's EDD describes growing, incompatible rules only qualitatively",
+     "sources": [{"url": "https://insurancenewsnet.com/oarticle/californias-covid-19-unemployment-reckoning-goes-national", "title": "California's COVID-19 unemployment reckoning goes national", "date": "2021", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "A vendor proposed charging $8 million for functionality a government leader built as a simple website in about an hour", "kind": "empirical", "use": "Evidence of vendor capture and the cost of lacking in-house capability",
+     "verdict": "unverifiable", "note": "Anecdote with no named agency, date or source; no record found"},
+    {"id": "C3", "text": "The US federal civil service has not been substantially reformed since 1978, leaving slow hiring and rigid classification", "kind": "empirical", "use": "Grounds the workforce part of the capacity diagnosis",
+     "verdict": "fits", "note": "GAO (2018) says the 1978 CSRA still underpins the personnel system and that the GS classification system has not kept pace",
+     "sources": [{"url": "https://www.gao.gov/blog/marking-40-years-civil-service-reform-act", "title": "GAO, Marking 40 Years with the Civil Service Reform Act", "date": "2018-11-19", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Administrative burdens are often deliberate political choices, policymaking by other means, not accidental red tape", "kind": "causal", "use": "Frames burdens such as new work requirements as strategic and therefore a target for reform",
+     "verdict": "fits", "note": "Herd and Moynihan's 2018 book documents deliberate burdens in voting, abortion and benefits",
+     "sources": [{"url": "https://www.russellsage.org/node/14840", "title": "Russell Sage Foundation, Administrative Burden: Policymaking by Other Means", "date": "2018-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Jennifer Pahlka, Recoding America", "url": "https://www.recodingamerica.us/", "date": "2023-06", "relation": "Source of the procedural-accretion, product-model and in-house capability arguments the post reports", "found_by": "snowball"},
+    {"id": "P2", "title": "Pamela Herd and Donald Moynihan, Administrative Burden: Policymaking by Other Means", "url": "https://www.russellsage.org/node/14840", "date": "2018-12", "relation": "Source of the burden framework the post summarises", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0427", "relation": "describes"},
+    {"id": "K2", "ref": "K-0569", "relation": "describes"},
+    {"id": "K3", "ref": "K-0446", "relation": "describes"},
+    {"id": "K4", "ref": "K-0459", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US Civil Service Reform Act of 1978 as the unreformed personnel framework", "kind": "institution", "apt": true, "note": "Apt anchor for the workforce diagnosis"},
+    {"id": "A2", "name": "State unemployment insurance systems during Covid-19", "kind": "case", "apt": true, "note": "Apt case of delivery failure, though the specific page count is unsourced"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1086", "resolved": true, "raised_by_paper": true, "how": "Moynihan argues the make-or-buy framing misleads: government must understand and own a product to change it"},
+    {"id": "O2", "ref": "OB-0958", "resolved": false, "raised_by_paper": true, "how": "Politicisation and job instability are named as deterrents but no response is offered"},
+    {"id": "O3", "ref": "OB-1143", "resolved": false, "raised_by_paper": false, "how": "Pay gap with the private sector not discussed"},
+    {"id": "O4", "ref": "OB-1146", "resolved": false, "raised_by_paper": false, "how": "Weak track record of capacity reforms not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "policymaking through other means", "where": "Moynihan on administrative burden"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "An event write-up restating the panelists' published work (Recoding America, Administrative Burden) with nothing added.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 2, "reason": "Two apt but thin anchors (the 1978 framework, UI failures); the vivid cases are unsourced anecdotes.", "refs": ["A1", "A2", "C2"]},
+    "mechanism": {"score": 2, "reason": "Lists directions (product model, procurement reform, in-house skills, sorting statutory from habitual constraints) without saying how any would be enacted or tested.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the make-or-buy objection but leaves political hostility, pay gaps and the weak record of capacity reforms open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short, even-toned event recap in reported speech; conventional blog structure, no rhetorical flourishes"}
+}

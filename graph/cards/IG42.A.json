@@ -1,0 +1,49 @@
+{
+ "source_id": "IG42", "scorer": "A", "read_depth": "full",
+ "first_public": "2017-06-02", "first_public_basis": "Medium post date",
+ "claims": [
+  {"id": "C1", "text": "China, with Verisign's help, pushed rules requiring Chinese domain registrants to use government-licensed providers, which would aid surveillance of the opposition",
+   "kind": "empirical", "use": "example that technical governance decisions carry human rights stakes",
+   "verdict": "fits", "note": "ARTICLE 19 (Dec 2016): MIIT draft rules require registration through licensed domestic providers with real-name checks; Verisign built compliance technology approved by ICANN and proposed to the IETF.",
+   "sources": [
+    {"url": "https://www.article19.org/resources/corporate-actors-must-not-facilitate-human-rights-violations-through-new-chinese-rules", "title": "ARTICLE 19, Corporate actors must not facilitate human rights violations through new Chinese rules", "date": "2016-12-02", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "IETF engineers are working to encrypt DNS traffic so ISPs, governments and attackers cannot see browsing history",
+   "kind": "empirical", "use": "example of standards work that protects journalists and human rights defenders",
+   "verdict": "fits", "note": "RFC 7858 (May 2016) standardised DNS over TLS between stubs and resolvers to prevent eavesdropping.",
+   "sources": [
+    {"url": "https://www.rfc-editor.org/info/rfc7858", "title": "RFC 7858, Specification for DNS over Transport Layer Security (TLS)", "date": "2016-05", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-0803", "use": "acknowledged weakness: well-funded corporate actors outweigh Global South civil society in multistakeholder bodies"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "CIMA and ARTICLE 19 guidance on media and civil society engagement in internet governance", "url": "", "date": "2016", "relation": "The guide the post points readers to; same call for rights groups to engage; cited", "found_by": "snowball"},
+  {"id": "P2", "title": "DeNardis, The Global War for Internet Governance", "url": "", "date": "2014", "relation": "Argues technical governance decisions set rights online and need public engagement; not cited", "found_by": "vocabulary"},
+  {"id": "P3", "title": "IRTF Human Rights Protocol Considerations research group (proposed 2014; RFC 8280, Oct 2017)", "url": "", "date": "2014", "relation": "Organised effort to bring rights advocates into protocol work; not cited", "found_by": "graph"},
+  {"id": "P4", "title": "Global Partners Digital, Travel Guide to the Digital World: Internet Governance", "url": "", "date": "2013", "relation": "Primer to help human rights defenders enter internet governance; the post supports GPD", "found_by": "institution"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0515", "relation": "describes"},
+  {"id": "K2", "ref": "K-0402", "relation": "describes"},
+  {"id": "K3", "name": "Rights advocates as participants in technical internet governance", "description": "Free-expression, privacy and media-development groups join ICANN, IETF and ITU processes so that standards and policy decisions protect rights, supported by mentoring and dedicated stakeholder groups", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "multistakeholder venue with non-commercial stakeholder groups civil society can join"},
+  {"id": "A2", "name": "IETF DNS privacy work (DNS over TLS, RFC 7858)", "kind": "case", "apt": true, "note": "standards work with direct privacy effects"},
+  {"id": "A3", "name": "China's 2016 draft domain name management rules and Verisign compliance tooling", "kind": "case", "apt": true, "note": "technical choice with surveillance consequences"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1248", "resolved": false, "raised_by_paper": true, "how": "admits corporate actors outspend Global South civil society; still calls the model the best available"},
+  {"id": "O2", "text": "Open participation lets actors who do not prioritise human rights shape standards and policy", "resolved": false, "raised_by_paper": true, "how": "acknowledged without remedy"},
+  {"id": "O3", "ref": "OB-1483", "resolved": false, "raised_by_paper": false, "how": "engineers' view that rights advocacy is outside a technical body's remit is not addressed"},
+  {"id": "O4", "ref": "OB-0849", "resolved": false, "raised_by_paper": false, "how": "does not ask whether civil society participation actually changes outcomes"}
+ ],
+ "quotes": [{"id": "Q1", "text": "the best alternative at the moment", "where": "multistakeholder model"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 1, "reason": "Restates the established call for rights groups to engage in technical governance (P1, P2, P4) already institutionalised at the IETF (P3).", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+  "anchoring": {"score": 3, "reason": "Apt, current examples of technical decisions with rights stakes (A2, A3) and a named venue (A1), without evidence that participation has changed outcomes.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Points to guides, mentors and stakeholder groups, but gives no account of how civil society would gain influence against better-funded actors.", "refs": ["K3", "O1"]},
+  "resilience": {"score": 2, "reason": "Candidly names resource imbalance and co-optation (O1, O2) but resolves none, and misses the remit and effectiveness objections (O3, O4).", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Short advocacy call to action; second-person title, linked examples, list of organisations to join; mild urgency, no heavy drama."}
+}

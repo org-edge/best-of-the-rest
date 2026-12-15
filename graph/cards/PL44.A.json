@@ -1,0 +1,200 @@
+{
+ "source_id": "PL44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-11-08",
+ "first_public_basis": "Truth on the Market post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1431",
+   "use": "Gatekeepers chosen by thresholds rather than harm findings, nearly all US: the basis for reading designation as political"
+  },
+  {
+   "id": "C2",
+   "text": "Apple earns about 75% of its revenue from hardware",
+   "kind": "statistic",
+   "use": "Shows gatekeepers' business models differ, undercutting a common 'gatekeeper' category",
+   "verdict": "fits",
+   "note": "Products were 78% of FY2023 revenue",
+   "sources": [
+    {
+     "url": "https://www.forrester.com/blogs/apple-sales-and-profits-analysis-for-fy-2023-top-10-insights",
+     "title": "Apple Sales And Profits Analysis For FY 2023",
+     "date": "2023-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "AWS and advertising make up about 15% and 7% of Amazon's revenue",
+   "kind": "statistic",
+   "use": "Heterogeneity of gatekeeper business models",
+   "verdict": "fits",
+   "note": "2022: AWS $80.1bn and ads about $37.7bn of $514bn",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm",
+     "title": "Amazon Q4 2022 results (8-K exhibit)",
+     "date": "2023-02-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Europe has few major digital platforms, so European firms are mainly business users of US platforms",
+   "kind": "empirical",
+   "use": "Grounds the redistribution and protectionism motive",
+   "verdict": "fits",
+   "note": "Elcano: no European firms among the major platforms, Spotify the closest",
+   "sources": [
+    {
+     "url": "https://www.realinstitutoelcano.org/en/blog/europe-has-missed-the-boat-as-far-as-major-internet-platforms-are-concerned-other-opportunities-remain",
+     "title": "Europe has missed the boat as far as major Internet platforms are concerned",
+     "date": "2017-07-25",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The traits said to define gatekeepers (scale economies, network effects, lock-in, data advantages) are common across many industries and not unique to Big Tech",
+   "kind": "causal",
+   "use": "Central step: if the traits are not distinctive, the DMA's economic rationale fails and politics explains it",
+   "verdict": "unverifiable",
+   "note": "Argued, not evidenced; no source tests distinctiveness either way",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Digital Markets Act: European Precautionary Antitrust (Portuese, ITIF)",
+   "url": "https://itif.org/publications/2021/05/24/digital-markets-act-european-precautionary-antitrust",
+   "date": "2021-05-24",
+   "relation": "Already called the gatekeeper concept indeterminate, noted targets are mostly US firms and questioned the tech-sovereignty rationale",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Digital Single Market and the EU Competition Regime: An Explanation of Policy Change (Cini and Czulno, Journal of European Integration)",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/07036337.2022.2024426",
+   "date": "2022-01",
+   "relation": "Explains the DMA as a shift in EU competition paradigm, which the post recasts as 'left neoliberalism'",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0520",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "DMA as political redistribution (left-neoliberal turn in EU competition policy)",
+   "description": "Gatekeeper regulation explained by rent redistribution to business users, support for EU firms, control of US firms and expanded Commission power, rather than by a distinct economic theory of harm",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Macron's call to adapt competition law for European champions (technology sovereignty)",
+   "kind": "case",
+   "apt": true,
+   "note": "Evidence of industrial-policy motive"
+  },
+  {
+   "id": "A2",
+   "name": "Commission Article 102 Guidance Paper amendments (2023)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Cited as lowering enforcement burden and enlarging Commission powers"
+  },
+  {
+   "id": "A3",
+   "name": "Interoperability and anti-bundling remedies used in other markets",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Shows DMA remedies are not specific to digital"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Scale, network effects and data advantages in digital platforms create harms conventional competition law cannot reach",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues the traits and remedies occur in other industries, so they do not justify a special regime"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1523",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged: documented gatekeeper conduct (anti-steering, 30% fees) is not discussed"
+  },
+  {
+   "id": "O3",
+   "text": "Political motives do not show a rule is wrong; a politically motivated rule can still correct real market failures",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the argument moves from motive to illegitimacy"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the DMA was not passed because gatekeepers exist",
+   "where": "thesis"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The political-economy critique of the gatekeeper concept and sovereignty motive was already made by Portuese; Cini and Czulno already framed a paradigm shift. 'Left neoliberalism' is a relabelling.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable precedents (Macron statements, Article 102 guidance, remedies elsewhere) but no comparative case showing a politically driven competition regime and its effects.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A critique with no proposal; the causal account (motives to designation) is sketched but not tested against the legislative record.",
+   "refs": [
+    "Q1",
+    "C5"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the 'digital is different' objection but not documented gatekeeper harms or the motive-versus-merit gap.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Think-tank polemic: long, heavily linked, ironic labels ('left neoliberalism'), confident claims of hidden motive."
+ }
+}

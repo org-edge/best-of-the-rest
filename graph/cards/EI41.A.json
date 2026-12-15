@@ -1,0 +1,45 @@
+{
+  "source_id": "EI41", "scorer": "A", "read_depth": "full", "first_public": "2026-04-05", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Inaccurate voter rolls (wrong addresses, duplicates, ineligible registrants) are silently failing millions of Americans and can corrupt election outcomes", "kind": "causal",
+     "use": "Core premise: roll accuracy, not counting, decides election integrity", "verdict": "overstated",
+     "note": "Pew found ~24 million inaccurate records, but attributes them to outdated systems and does not link them to fraud or changed outcomes",
+     "sources": [{"url": "https://www.pew.org/en/research-and-analysis/reports/2012/02/14/inaccurate-costly-and-inefficient", "title": "Pew, Inaccurate, Costly, and Inefficient", "date": "2012-02-14", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Because the citizenship checkbox is rarely challenged and most DMV registrations lack proof of citizenship, noncitizens get onto voter rolls", "kind": "causal",
+     "use": "Justifies citizenship cross-checks and volunteer roll monitoring", "verdict": "overstated",
+     "note": "The pathway exists, but Georgia's 2024 audit of 8.2 million registrants found 20 noncitizens; incidence is tiny",
+     "sources": [{"url": "https://www.wabe.org/georgia-citizenship-audit-finds-few-noncitizens-on-voter-rolls/", "title": "WABE/AP: Georgia citizenship audit finds few noncitizens on voter rolls", "date": "2024-10-23", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Tammany Hall's machine relied on manipulating the rolls (naturalisation mills, fictitious registrations, repeaters) more than on vote counting", "kind": "precedent",
+     "use": "Historical anchor for the claim that the list, not the count, is decisive", "verdict": "overstated",
+     "note": "Naturalisation mills and repeaters are documented, but Tweed testified that 'the counters made the result'",
+     "sources": [{"url": "https://www.city-journal.org/article/how-to-steal-an-election", "title": "Fund, How to Steal an Election (City Journal)", "date": "2004-11-01", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Pew Center on the States, Inaccurate, Costly, and Inefficient", "url": "https://www.pew.org/en/research-and-analysis/reports/2012/02/14/inaccurate-costly-and-inefficient", "date": "2012-02-14", "relation": "Documents roll inaccuracy and proposes cross-state data matching (later ERIC); the post adds a citizenship focus and a commercial product", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Electronic Registration Information Center (ERIC) cross-state matching with DMV, death and NCOA data", "url": "", "date": "2012", "relation": "Existing institutional version of the same matching (address, duplicates, deaths)", "found_by": "institution"},
+    {"id": "P3", "title": "Interstate Voter Registration Crosscheck Program", "url": "", "date": "2005", "relation": "Earlier cross-state duplicate matching, criticised for false positives", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0563", "relation": "extends"},
+    {"id": "K2", "name": "Volunteer-verified commercial voter-roll monitoring", "description": "A private service runs address, change-of-address, cross-state, property and death-record matches on state voter files, and volunteers verify hits and pass them to county officials for removal", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1059", "apt": false, "note": "Pre-secret-ballot machine fraud is a strained guide to modern registration systems, and counting fraud was central"},
+    {"id": "A2", "name": "1888 Quay door-to-door canvass challenging fraudulent New York registrations", "kind": "case", "apt": true, "note": "Historical citizen canvass as model for volunteer verification"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Paper ballots and hand counts would secure elections without roll maintenance", "resolved": true, "raised_by_paper": true, "how": "Argues an inaccurate list corrupts results however votes are counted"},
+    {"id": "O2", "ref": "OB-1416", "resolved": false, "raised_by_paper": false, "how": "False-positive matches and documentation burdens removing eligible voters are not discussed"},
+    {"id": "O3", "ref": "OB-1414", "resolved": false, "raised_by_paper": false, "how": "Evidence that substantiated fraud is rare is not engaged"}
+  ],
+  "quotes": [{"id": "Q1", "text": "If the list is corrupt, the outcome can be corrupt", "where": "opening"}],
+  "flags": [{"flag": "selective_evidence", "reason": "Audit and Pew evidence that roll errors rarely become ineligible votes, and that noncitizen registration is rare, is ignored while the scale of the threat is asserted", "refs": ["C1", "C2"]}],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "Cross-database roll matching already exists institutionally (P2) and was proposed by Pew (P1); the post repackages it as a commercial service plus volunteers.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring":  {"score": 2, "reason": "Main historical anchor (Tammany) is strained; the Quay canvass is a single apt but thin case.", "refs": ["A1", "A2", "C3"]},
+    "mechanism":  {"score": 3, "reason": "Concrete data sources (CASS, DPV, NCOA, property, obituaries) and a volunteer-to-county pipeline, but no legal process, error handling or NVRA constraints.", "refs": ["K2"]},
+    "resilience": {"score": 2, "reason": "Answers the paper-ballot objection but not false positives or rarity of fraud.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Advocacy newsletter promoting the author's product; personal anecdote, historical storytelling, bold assertions, one-line punch sentences."}
+}

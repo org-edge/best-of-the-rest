@@ -1,0 +1,49 @@
+{
+  "source_id": "IG67", "scorer": "A", "read_depth": "full", "first_public": "2016-09-30", "first_public_basis": "Internet Policy Review 5(3) publication date (received April 2016)",
+  "claims": [
+    {"id": "C1", "text": "Almost 750 RFCs were published between 1969 and 1979, forming the documentary record of early internet design", "kind": "empirical", "use": "Defines the corpus on which the coping-technique taxonomy rests",
+     "verdict": "fits", "note": "RFC 760 is dated January 1980, so roughly 750-760 RFC numbers were issued by end-1979",
+     "sources": [{"url": "https://www.rfc-editor.org/info/rfc760", "title": "RFC 760: DoD standard Internet Protocol", "date": "1980-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Jon Postel proposed that a 'czar', himself, hand out official socket numbers (RFC 349, 1972)", "kind": "precedent", "use": "Shows early consensus was overstated and coordination was partly centralised",
+     "verdict": "fits", "note": "RFC 349 proposes a czar '(me ?)' to hand out socket numbers",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc349", "title": "RFC 349: Proposed Standard Socket Numbers", "date": "1972-05-30", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Internet designers' technical protocol choices were de facto policy decisions, making them policy-makers", "kind": "causal", "use": "Premise that design techniques are policy techniques transferable to infrastructure governance",
+     "verdict": "fits", "note": "Well established before 2016, e.g. DeNardis on protocols as political",
+     "sources": [{"url": "https://law.yale.edu/isp/publications/protocol-politics-globalization-internet-governance", "title": "Protocol Politics (DeNardis, MIT Press)", "date": "2009", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Instability, rather than convergence, has become the central problem for telecommunications and internet policy", "kind": "causal", "use": "Framing that motivates the whole analysis",
+     "verdict": "unverifiable", "note": "Interpretive framing with no measure or test offered; neither supported nor contradicted by evidence found", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Understanding Infrastructure: Dynamics, Tensions, and Design (Edwards, Jackson, Bowker, Knobel)", "url": "", "date": "2007", "relation": "Infrastructure studies on how large systems cope with change and tension; source adds RFC-derived practitioner techniques", "found_by": "institution"},
+    {"id": "P2", "title": "Design theory for dynamic complexity in information infrastructures: the case of building internet (Hanseth and Lyytinen)", "url": "", "date": "2010", "relation": "Design rules for evolving infrastructures under complexity, drawn from internet history; closest in aim", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Tussle in cyberspace: defining tomorrow's internet (Clark, Wroclawski, Sollins, Braden)", "url": "", "date": "2002", "relation": "Engineering principles (design for variation and tussle) for an internet under changing interests", "found_by": "vocabulary"},
+    {"id": "P4", "title": "The framing years: policy fundamentals in the Internet design process (Braman)", "url": "", "date": "2011", "relation": "Author's own earlier RFC analysis of designers as policy-makers", "found_by": "snowball"},
+    {"id": "P5", "title": "Steps toward an ecology of infrastructure (Star and Ruhleder)", "url": "", "date": "1996", "relation": "Cited; infrastructure as relational and emergent", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Coping techniques for instability in infrastructure design", "description": "A taxonomy of practices early internet designers used to cope with constant unpredictable change (problem definition, conceptual labour, getting along, making it work: adaptive capacity, postponement, deliberate experimentation, redundancy, provoking failures), offered as a toolkit for governing large sociotechnical infrastructures", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0648", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "ARPANET RFC design process (1969-1979)", "kind": "case", "apt": true, "note": "The case the techniques are drawn from"},
+    {"id": "A2", "name": "Federalism and subsidiarity as models for universal-versus-local design tensions", "kind": "analogy", "apt": true, "note": "Reasonable structural analogy, lightly developed"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Analysing coping techniques sets aside value conflicts among designers", "resolved": false, "raised_by_paper": true, "how": "Declared out of scope"},
+    {"id": "O2", "text": "Early internet design consensus is overstated; some coordination was self-appointed central authority", "resolved": false, "raised_by_paper": true, "how": "Acknowledged (Postel as czar) but not reconciled with the toolkit"},
+    {"id": "O3", "text": "Complete specification is unattainable, so strict specifications create a 'golem' problem", "resolved": true, "raised_by_paper": true, "how": "Answered by adaptive capacity, genre specifications and postponement"},
+    {"id": "O4", "text": "Techniques from a small, collegial 1970s research community may not transfer to large, commercial and adversarial infrastructures", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "unpredictable but constant change in one's environment", "where": "Definition of instability"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "New framing of RFC practice as coping with instability; infrastructure studies and Hanseth and Lyytinen had already drawn design rules for evolving infrastructures from internet history.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Grounded in one deep, apt case (the RFC record) plus a light federalism analogy; no working precedents of the toolkit applied elsewhere.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 2, "reason": "A taxonomy of techniques with no account of how a present-day infrastructure body would adopt or test them.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Only the specification problem is answered; value conflict, overstated consensus and transferability stay open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic STS prose, long enumerated taxonomy with many RFC citations, dense and even; human-typical."}
+}

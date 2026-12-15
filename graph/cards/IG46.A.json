@@ -1,0 +1,58 @@
+{
+  "source_id": "IG46", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-10-05", "first_public_basis": "cr.yp.to blog post date (version 2025.10.07 is a typo fix)",
+  "claims": [
+    {"id": "C1", "text": "A 2024 IETF community survey found only 31% of 1,060 respondents think RFCs almost always reflect consensus", "kind": "statistic",
+     "use": "Shows that confidence in IETF consensus is already weak, so suppressing objections matters",
+     "verdict": "unverifiable", "note": "The 2024 survey exists (about 1,400 respondents) but the 31% figure could not be found in the pages that could be opened; the full report PDF was not reachable",
+     "sources": [{"url": "https://www.ietf.org/blog/ietf-community-survey-2024/", "title": "IETF Community Survey 2024", "date": "2025-05-22", "stance": "context", "read": true},
+                 {"url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/VU3zCO0D2SLjxyuRhKy1Gk9Cesk", "title": "Draft report on IETF Community Survey 2024", "date": "2025-04-23", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The IESG has used BCP 83 (RFC 3683) posting-rights bans five times, including a 2022-2025 ban on Dan Harkins", "kind": "empirical",
+     "use": "Evidence that existing exclusion powers are already used against dissenters, so MODPOD expands a live power",
+     "verdict": "fits", "note": "IETF's list shows five actions before October 2025 (2006 x2, 2019, 2022, 2024); Harkins' 2022 action was nullified in June 2025",
+     "sources": [{"url": "https://www.ietf.org/about/groups/iesg/posting-rights-actions/", "title": "IESG Posting Rights Actions", "date": "2025-06-17", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The MODPOD draft creates an IETF-wide team of at least five moderators who may impose temporary or permanent bans across fora, with open-ended examples of disruption such as incessant requests for evidence", "kind": "empirical",
+     "use": "The core factual basis for the charge that MODPOD expands censorship",
+     "verdict": "fits", "note": "draft-ietf-modpod-group-processes-04 (May 2025) has a team of no fewer than five, permanent bans in one or more fora as an example action, and 'sealioning' defined as incessant requests for evidence; examples are non-normative",
+     "sources": [{"url": "https://datatracker.ietf.org/doc/html/draft-ietf-modpod-group-processes-04", "title": "draft-ietf-modpod-group-processes-04", "date": "2025-05-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "ANSI's Essential Requirements oblige standards developers to respond in writing to each objector, which IETF does not require", "kind": "precedent",
+     "use": "Anchors the proposal that IETF chairs must answer every objection in writing",
+     "verdict": "fits", "note": "ANSI requires prompt consideration of written objections, an effort to resolve them, and written advice to each objector of the disposition and appeal rights",
+     "sources": [{"url": "https://ansi.org/american-national-standards/info-for-standards-developers/ans-approval/steps/step-5", "title": "ANSI: Consideration of views and objections", "date": "2025-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "RFC 7282: On Consensus and Humming in the IETF (Resnick)", "url": "https://www.rfc-editor.org/rfc/rfc7282.html", "date": "2014-06", "relation": "Already defines rough consensus as no unaddressed objections; the source turns this into an enforceable duty with written answers", "found_by": "vocabulary"},
+    {"id": "P2", "title": "ANSI Essential Requirements: due process for American National Standards", "url": "https://www.nist.gov/document/2010ansiessentialrequirementspdf", "date": "2010", "relation": "Written response to each objector is long-standing ANSI due process; the source transfers it to the IETF", "found_by": "institution"},
+    {"id": "P3", "title": "RFC 3683: A Practice for Revoking Posting Rights (BCP 83)", "url": "https://www.rfc-editor.org/rfc/rfc3683", "date": "2004-03", "relation": "The existing exclusion power that MODPOD would replace and widen", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0553", "relation": "extends"},
+    {"id": "K2", "ref": "K-0595", "relation": "describes"},
+    {"id": "K3", "name": "Standards-body-wide moderation team with exclusion powers", "description": "A central team appointed by a standards body's leadership that can restrict, suspend or permanently ban participants across all its forums for broadly defined disruptive behaviour, replacing per-group chair moderation", "relation": "critiques"},
+    {"id": "K4", "name": "Mandatory written disposition of every objection before consensus", "description": "Chairs of a standards group must log each objection, publish a written answer to it, and may not declare consensus until every logged objection has been answered, as in ANSI due process", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "ANSI Essential Requirements due-process rules (written response to objectors)", "kind": "institution", "apt": true, "note": "A working standards regime that already requires written answers to objections"},
+    {"id": "A2", "name": "IETF BCP 83 posting-rights actions, including the 2022 Dan Harkins ban", "kind": "case", "apt": true, "note": "Shows exclusion powers in use; whether Harkins' ban suppressed dissent is the author's reading"},
+    {"id": "A3", "ref": "PR-0665", "apt": true, "note": "IETF rough consensus as the practice the source wants to protect"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Tracking and answering objections is outside the moderation working group's charter", "resolved": true, "raised_by_paper": true, "how": "Argues the charter's moderation language covers handling of objections"},
+    {"id": "O2", "text": "Central moderation will reduce, not expand, arbitrary exclusion by making it consistent", "resolved": false, "raised_by_paper": true, "how": "Points to proponents' contradictory claims but does not test the draft's appeal path"},
+    {"id": "O3", "text": "A duty to answer every objection in writing lets persistent objectors stall work and burdens volunteer chairs", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Participants need protection from harassment, and codes of conduct with removal powers are standard practice in open communities", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "you can't have it both ways", "where": "objections section, quoting Simon Josefsson"},
+    {"id": "Q2", "text": "dearth of upheld appeals", "where": "BCP 94 section, quoting the IETF Executive Director"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Applies ANSI's written-response rule and RFC 7282's account of consensus to IETF moderation; the critique of MODPOD is new, the remedy is a transfer of existing practice.", "refs": ["P1", "P2", "K4"]},
+    "anchoring":  {"score": 4, "reason": "Anchored in apt working precedents: ANSI due process, IETF's own BCP 83 record and the drafted text itself.", "refs": ["A1", "A2", "A3", "C3"]},
+    "mechanism":  {"score": 3, "reason": "A concrete rule (log, answer in writing, no consensus until answered), but no detail on appeals, deadlines or limits on repeat objections.", "refs": ["K4", "C4"]},
+    "resilience": {"score": 2, "reason": "Answers the scope objection, but not the filibuster risk of mandatory answers or the case for harassment protection.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long, dense, heavily linked advocacy; sarcastic asides, rhetorical questions and dated call to action; human-typical irregular structure."}
+}

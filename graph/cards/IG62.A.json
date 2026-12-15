@@ -1,0 +1,50 @@
+{
+  "source_id": "IG62", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-08-26", "first_public_basis": "eScholarship posting of the UCLA Public Law draft chapter",
+  "claims": [
+    {"id": "C1", "ref": "CL-1127", "use": "Shows multistakeholder governance can work and that US control was relinquished in 2016"},
+    {"id": "C2", "ref": "CL-0835", "use": "Example of states pushing Internet governance into multilateral (ITU) forums and fracturing treaty commitments"},
+    {"id": "C3", "text": "The 2021 UN GGE report affirmed that international humanitarian law applies to cyber operations, which China had previously resisted", "kind": "empirical",
+     "use": "Evidence that state-led norm-making is advancing",
+     "verdict": "fits", "note": "The 2021 report expressly acknowledged IHL; Russia, China, Cuba and others had blocked the term in the 2016-17 GGE",
+     "sources": [{"url": "https://www.justsecurity.org/76864/the-sixth-united-nations-gge-and-international-law-in-cyberspace/", "title": "The Sixth United Nations GGE and International Law in Cyberspace (Just Security)", "date": "2021-06-10", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Digital governance is shifting from multistakeholder origins toward state-led, sovereignty-focused control", "kind": "causal",
+     "use": "The chapter's central trend claim",
+     "verdict": "fits", "note": "ITIF counts data-localisation barriers rising from 67 in 35 countries (2017) to 144 in 62 countries (2021), consistent with a sovereignty turn, though core technical bodies remain multistakeholder",
+     "sources": [{"url": "https://itif.org/publications/2021/07/19/how-barriers-cross-border-data-flows-are-spreading-globally-what-they-cost/", "title": "How Barriers to Cross-Border Data Flows Are Spreading Globally (ITIF)", "date": "2021-07-19", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Regime Complex for Managing Global Cyber Activities (Nye)", "url": "", "date": "2014-05", "relation": "Already maps cyber governance as a regime complex; the chapter updates it to 2021 and stresses the multistakeholder-to-multilateral shift", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Four Internets: The Geopolitics of Digital Governance (O'Hara and Hall)", "url": "", "date": "2018-12", "relation": "Silicon Valley, Beijing and Brussels models closely match the chapter's Californian, Chinese and Carolingian visions", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The Regime Complex for Plant Genetic Resources (Raustiala and Victor)", "url": "", "date": "2004", "relation": "Origin of the regime-complex concept the chapter applies", "found_by": "snowball"},
+    {"id": "P4", "title": "The Global War for Internet Governance (DeNardis)", "url": "", "date": "2014", "relation": "Internet governance as contested control points across private and state actors", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Networks and States (Mueller)", "url": "", "date": "2010", "relation": "Tension between transnational networked governance and state sovereignty", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0402", "relation": "describes"},
+    {"id": "K2", "name": "Embedded openness (Carolingian compromise)", "description": "An open global network kept alongside national content and data controls, by analogy with Ruggie's embedded liberalism in the postwar trade order", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0388", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "apt": true, "note": "Evidence that multistakeholder governance can work"},
+    {"id": "A2", "ref": "PR-0656", "apt": true, "note": "Multilateral push and treaty fragmentation"},
+    {"id": "A3", "name": "UN GGE and OEWG cyber norms processes", "kind": "institution", "apt": true, "note": "State-led norm-making for cyberspace"},
+    {"id": "A4", "name": "Ruggie's embedded liberalism (postwar trade order)", "kind": "analogy", "apt": true, "note": "Model for combining openness with domestic control"},
+    {"id": "A5", "name": "Paris Call for Trust and Security in Cyberspace (2018)", "kind": "institution", "apt": true, "note": "Multistakeholder norm initiative with over 1,000 signatories"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The US backed multistakeholderism mainly to protect American firms, so the model masks US power", "resolved": false, "raised_by_paper": true, "how": "Reported as a view without assessment"},
+    {"id": "O2", "ref": "OB-1214", "resolved": false, "raised_by_paper": true, "how": "Described as the sovereigntist position; not answered"},
+    {"id": "O3", "text": "Western content regulation is itself sovereigntist, blurring the line between open and sovereign models", "resolved": true, "raised_by_paper": true, "how": "Treats the EU as a distinct third, rights-based 'Carolingian' vision that could anchor embedded openness"}
+  ],
+  "quotes": [{"id": "Q1", "text": "increasingly being won by the sovereignty-focused Chinese vision", "where": "Section on contemporary contestation"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Close to Nye's cyber regime complex and O'Hara and Hall's competing Internets; 'embedded openness' is a brief new framing.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt institutional precedents (ICANN, WCIT, GGE, Paris Call) and a well-chosen embedded-liberalism analogy.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "A handbook survey; embedded openness is named but its institutions and path are not worked out.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Reports the main debates but resolves only the EU-as-sovereigntist point.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Academic handbook chapter: survey tone, historical narrative, coined triads (Californian, Chinese, Carolingian)."}
+}

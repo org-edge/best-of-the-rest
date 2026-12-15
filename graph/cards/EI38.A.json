@@ -1,0 +1,262 @@
+{
+ "source_id": "EI38",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-12-19",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In January 2021 operatives copied Coffee County, Georgia's Dominion election software and equipment images, which were then distributed to election skeptics in several states",
+   "kind": "empirical",
+   "use": "Establishes 'means': the voting software was in hostile hands before 2024",
+   "verdict": "fits",
+   "note": "Forensic copies of the EMS server, BMDs and scanner were made and later accessed by more than a dozen people across several states",
+   "sources": [
+    {
+     "url": "https://www.lawfaremedia.org/article/what-happened-in-coffee-county-georgia",
+     "title": "What happened in Coffee County, Georgia (Lawfare)",
+     "date": "2023-08-15",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Halderman showed in federal court (Jan 2024) that Georgia's Dominion touchscreens can be tampered with, and CISA confirmed nine ImageCast X vulnerabilities in June 2022",
+   "kind": "empirical",
+   "use": "Establishes 'means': machines are exploitable",
+   "verdict": "fits",
+   "note": "Demonstration and advisory are real; both note no evidence of exploitation in an actual election and that attacks shown work machine by machine",
+   "sources": [
+    {
+     "url": "https://www.ajc.com/politics/witness-shows-how-to-tamper-with-georgia-elections-in-security-trial/WUVKCYNV3ZGOVNB6X6TDX2GEFQ",
+     "title": "Witness shows how to tamper with Georgia elections in security trial (AJC)",
+     "date": "2024-01-22",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://wjla.com/news/nation-world/cyber-agency-voting-software-vulnerable-in-some-states-voter-fraud-hacking-election-atlanta-georgia",
+     "title": "Cyber agency: Voting software vulnerable in some states (AP)",
+     "date": "2022-05-31",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Walter Mebane's forensic analysis flagged about 111,088 Pennsylvania 2024 presidential votes as fraudulent",
+   "kind": "statistic",
+   "use": "Corroboration that 2024 results were manipulated",
+   "verdict": "overstated",
+   "note": "A working report estimating a wide range (25,000-225,440) of possibly fraudulent votes from statistical models; its own sponsors say statistics cannot prove fraud",
+   "sources": [
+    {
+     "url": "https://www.streetinsider.com/PRNewswire/Election+Forensics+Expert+Finds+Vote+Manipulation+Concerns+in+Pennsylvania/24944909.html",
+     "title": "Election Forensics Expert Finds Vote Manipulation Concerns in Pennsylvania (PRNewswire/ETA)",
+     "date": "2025-06-17",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Pro V&V approved 2024 voting-system changes as 'de minimis' that in fact changed cryptographic keys",
+   "kind": "empirical",
+   "use": "Suggests certification was bypassed to enable tampering",
+   "verdict": "unverifiable",
+   "note": "EAC engineering change orders reviewed by Pro V&V are marked de minimis, but the one checked concerns a card reader; no record found of key changes",
+   "sources": [
+    {
+     "url": "https://eac.gov/sites/default/files/2024-10/DVS%20ECO%20101007%20Analysis%2000.pdf",
+     "title": "DVS ECO 101007 analysis (EAC)",
+     "date": "2024-10-11",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The 2024 presidential result in swing states was likely altered through voting-system manipulation",
+   "kind": "causal",
+   "use": "The conclusion the motive-means-opportunity case leads to",
+   "verdict": "contradicted",
+   "note": "Post-election hand-count audits found no machine miscounts or tampering, e.g. Wisconsin's audit of 327,230 ballots in 336 municipalities found zero machine errors",
+   "sources": [
+    {
+     "url": "https://pbswisconsin.org/news-item/audit-of-trumps-2024-victory-in-wisconsin-finds-not-a-single-voting-machine-error/",
+     "title": "Audit of Trump's 2024 victory in Wisconsin finds not a single voting machine error (AP/PBS Wisconsin)",
+     "date": "2025-03-03",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.pa.gov/en/agencies/dos/newsroom/post-election-audits-confirm-accuracy-of-2024-general-election.html",
+     "title": "Post-Election Audits Confirm Accuracy of 2024 General Election (PA DOS)",
+     "date": "2024-12",
+     "stance": "contradicts",
+     "read": false
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Election denialism emerges on the left after Trump's win (NBC News)",
+   "url": "https://www.nbcnews.com/tech/tech-news/election-denialism-emerges-on-left-trumps-win-rcna179797",
+   "date": "2024-11",
+   "relation": "Documents the same left-wing claim that 2024 was rigged (Starlink, Musk, machines); the source compiles it into a motive-means-opportunity case",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Election Truth Alliance / Mebane Pennsylvania forensics release",
+   "url": "https://www.streetinsider.com/PRNewswire/Election+Forensics+Expert+Finds+Vote+Manipulation+Concerns+in+Pennsylvania/24944909.html",
+   "date": "2025-06-17",
+   "relation": "Prior statistical case for 2024 manipulation that the source relies on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Trump 2020 'stolen election' case (Stop the Steal)",
+   "url": "",
+   "date": "2020-11",
+   "relation": "Same argumentative template (vulnerabilities plus anomalies imply theft), mirrored for the other party",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0392",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0637",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0739",
+   "apt": true,
+   "note": "2020 overturn attempts are real and support 'motive'"
+  },
+  {
+   "id": "A2",
+   "name": "Coffee County, Georgia voting-system breach (January 2021)",
+   "kind": "case",
+   "apt": true,
+   "note": "Real unauthorised copying of election software; apt for 'means'"
+  },
+  {
+   "id": "A3",
+   "name": "Rockland County, New York 2024 election anomalies lawsuit",
+   "kind": "case",
+   "apt": false,
+   "note": "Dismissed for lack of standing; used as corroboration of theft though no finding was made"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Post-election hand-count and risk-limiting audits in 2024 swing states found no machine miscounts or tampering",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "text": "Demonstrated voting-machine vulnerabilities need access, act machine by machine and show no evidence of exploitation in a real election",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cites officials' reasons only to dismiss them"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1621",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1622",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "potential criminal conspiracy",
+   "where": "Opportunity section, quoting the 2023 experts' letter"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Ignores the 2024 post-election audits that directly test machine manipulation",
+   "refs": [
+    "C5",
+    "O1"
+   ]
+  },
+  {
+   "flag": "sensationalism",
+   "reason": "Moves from vulnerabilities and unauthorised access to 'stolen' with no chain of evidence that any 2024 count was altered",
+   "refs": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the left-wing 2024 rigging narrative and the 2020 theft template, organised as motive, means and opportunity; adds a compilation, not a new idea.",
+   "refs": [
+    "P1",
+    "P3"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "The real cases (2020 overturn attempts, Coffee County) anchor motive and means, but none anchors outcome alteration, and the Rockland suit is used inaptly.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No mechanism for testing or remedying the alleged theft beyond urging readers to press the DNC.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "The decisive objection, that audits found no tampering, is not addressed; vulnerability caveats are dismissed.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long advocacy compilation with sectioned case-file structure, rhetorical questions and merchandise and donation calls; heavy use of linked sources."
+ }
+}

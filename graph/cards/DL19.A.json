@@ -1,0 +1,53 @@
+{
+  "source_id": "DL19", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-09", "first_public_basis": "EPRS briefing PE 762.412 publication month",
+  "claims": [
+    {"id": "C1", "text": "Participatory budgeting has spread to about 11,690-11,825 cases in 71 countries (PB World Atlas 2019)", "kind": "statistic",
+     "use": "establishes PB as a mature, widely diffused democratic innovation worth EU attention",
+     "verdict": "fits", "note": "Atlas reports over 11,000 processes and authors across 71 countries, while warning counts are approximate",
+     "sources": [{"url": "https://pbnetwork.org.uk/pb-world-atlas-list-over-11000-participatory-budgeting-experiences", "title": "PB World Atlas lists over 11,000 participatory budgeting experiences (PB Network UK)", "date": "2019", "stance": "supports", "read": true},
+                 {"url": "https://oficina-atlas.onesource.pt/en/pb-world-atlas-2019", "title": "PB World Atlas 2019 (Oficina)", "date": "2019", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "About 85% of PB cases occur in countries with immature democracies", "kind": "statistic",
+     "use": "supports the case that PB can strengthen democracy where it is weak",
+     "verdict": "unverifiable", "note": "Atlas pages opened compare with the Democracy Index but give no such share; the Atlas PDF could not be fetched",
+     "sources": [{"url": "https://oficina-atlas.onesource.pt/en/pb-world-atlas-2019", "title": "PB World Atlas 2019 (Oficina)", "date": "2019", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Brazil, PB's birthplace, has largely abandoned participatory budgeting", "kind": "empirical",
+     "use": "the main caution about PB's durability",
+     "verdict": "fits", "note": "Brazilian PB peaked at 137 cases in 2004 and declined every year to 2016, driven by fiscal rigidity; the briefing's 'since 2020' dating is loose",
+     "sources": [{"url": "https://www.scielo.br/j/bpsr/a/Tx6VMmgTLphDZXvCRsccLMq/?lang=en", "title": "Why has Participatory Budgeting Declined in Brazil? (Brazilian Political Science Review)", "date": "2022-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Sgueo, Participatory budgeting: An innovative approach (EPRS briefing)", "url": "", "date": "2016-02", "relation": "the earlier briefing DL19 updates, with the same framing and structure", "found_by": "terms"},
+    {"id": "P2", "title": "Dias, Enríquez and Júlio (eds), Participatory Budgeting World Atlas", "url": "https://oficina-atlas.onesource.pt/en/pb-world-atlas-2019", "date": "2019", "relation": "source of the diffusion data and typology DL19 summarises", "found_by": "snowball"},
+    {"id": "P3", "title": "Wampler, Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability", "url": "", "date": "2007", "relation": "earlier account of PB's conditions of success and failure, including fiscal limits", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Baiocchi and Ganuza, Popular Democracy: The Paradox of Participation", "url": "", "date": "2017", "relation": "already argued PB travelled as a depoliticised technique; DL19 cites Ganuza and Baiocchi 2019 on the same point", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0496", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "apt": true, "note": "origin case"},
+    {"id": "A2", "ref": "PR-0875", "apt": true, "note": "large city budgets (Paris EUR 500m over five years, NYC)"},
+    {"id": "A3", "name": "Poland's 2018 law mandating participatory budgets in large cities", "kind": "institution", "apt": true, "note": "statutory institutionalisation"},
+    {"id": "A4", "name": "Portugal national participatory budget (2017)", "kind": "institution", "apt": true, "note": "nearest precedent for PB above city level, relevant to an EU-budget pilot"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0364", "resolved": false, "raised_by_paper": true, "how": "notes participants skew to the already engaged and calls for outreach to youth and migrants, with no mechanism"},
+    {"id": "O2", "ref": "OB-1181", "resolved": false, "raised_by_paper": true, "how": "co-optation and short-lived political experiments acknowledged, not answered"},
+    {"id": "O3", "text": "Bureaucratic and procurement delays in delivering chosen projects discourage participation", "resolved": false, "raised_by_paper": true, "how": "listed as a limitation"},
+    {"id": "O4", "text": "Fiscal rigidity and small discretionary budgets hollow out PB, as Brazil's decline showed", "resolved": false, "raised_by_paper": false, "how": "Brazil's abandonment is reported but its fiscal cause, and what it implies for an EU-budget pilot, are not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "many PB initiatives are short-lived political experiments subject to frequent changes", "where": "challenges"},
+    {"id": "Q2", "text": "PB is not integrated into the EU's legislative procedure", "where": "EU level"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "A literature briefing that updates the 2016 EPRS briefing with Atlas data; no new framing beyond a passing EU-budget pilot suggestion.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Many apt, working precedents across levels of government (Porto Alegre, Paris, Poland, Portugal).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Recommendations are goals (broaden participation, link to assemblies); the EU-budget PB idea is mentioned without design.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 2, "reason": "Names representativeness, co-optation and delivery delays honestly but resolves none, and misses the fiscal-rigidity lesson from Brazil.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Neutral institutional briefing; dense figures, even paragraphs, no rhetoric."}
+}

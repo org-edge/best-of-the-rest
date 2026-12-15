@@ -1,0 +1,58 @@
+{
+  "source_id": "PL16", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-03-13", "first_public_basis": "Publication date of the Digital Competition Expert Panel report on GOV.UK (March 2019)",
+  "claims": [
+    {"id": "C1", "text": "Amazon, Apple, Facebook, Google and Microsoft made over 400 acquisitions globally in the last decade, none was blocked and very few were scrutinised", "kind": "statistic",
+     "use": "Main evidence of merger under-enforcement motivating SMS notification duties and the balance-of-harms test",
+     "verdict": "fits", "note": "CMA chief executive repeated the same figures (over 400, close to 250 in five years, none blocked) drawing on the CMA's Lear review",
+     "sources": [{"url": "https://www.gov.uk/government/speeches/competition-in-the-digital-age-reflecting-on-digital-merger-investigations", "title": "Coscelli, Competition in the digital age: reflecting on digital merger investigations (CMA)", "date": "2019-06-03", "stance": "supports", "read": true},
+                 {"url": "https://www.gov.uk/government/publications/assessment-of-merger-control-decisions-in-digital-markets", "title": "CMA: Assessment of merger control decisions in digital markets (Lear)", "date": "2019-06-03", "stance": "context", "read": true}]},
+    {"id": "C2", "ref": "CL-0857", "use": "Concentration in search as evidence that digital markets tip to one winner"},
+    {"id": "C3", "text": "Google and Facebook were expected to take 54% of UK digital advertising spend in 2017", "kind": "statistic",
+     "use": "Concentration in advertising, the revenue base of the platforms",
+     "verdict": "fits", "note": "eMarketer forecast reported a 54% combined share; its total (GBP 10.9bn) differs slightly from the report's GBP 11.55bn",
+     "sources": [{"url": "https://www.digitallook.com/news/technology/google-and-facebook-take-in-more-than-half-of-uk-digital-ad-revenues--2863745.html", "title": "Google and Facebook grab over half of UK digital ad revenues (eMarketer)", "date": "2017-09", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0969", "use": "Core causal account of tipping that justifies ex ante pro-competition rules and data mobility"},
+    {"id": "C5", "ref": "CL-0967", "use": "Open Banking as the template for mandated data mobility and open standards"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "ACCC, Digital Platforms Inquiry: Preliminary Report", "url": "https://www.accc.gov.au/about-us/publications/digital-platforms-inquiry-preliminary-report", "date": "2018-12-10", "relation": "Earlier proposal for a specialist regulator branch to monitor dominant platforms and stronger merger scrutiny; Furman adds SMS designation, a binding code and data mobility", "found_by": "institution"},
+    {"id": "P2", "title": "Lina Khan, Amazon's Antitrust Paradox (Yale Law Journal)", "url": "https://www.yalelawjournal.org/note/amazons-antitrust-paradox", "date": "2017-01", "relation": "Earlier critique of consumer-welfare antitrust for platforms; Furman keeps the consumer welfare standard and proposes ex ante pro-competition rules instead", "found_by": "vocabulary"},
+    {"id": "P3", "title": "CMA, Retail banking market investigation final report (Open Banking remedy)", "url": "https://www.gov.uk/cma-cases/review-of-banking-for-small-and-medium-sized-businesses-smes-in-the-uk", "date": "2016-08", "relation": "Mandated data-sharing standards via an implementation entity; Furman generalises this to digital platforms", "found_by": "snowball"},
+    {"id": "P4", "title": "Cremer, de Montjoye and Schweitzer, Competition policy for the digital era (European Commission)", "url": "https://ec.europa.eu/competition/publications/reports/kd0419345enn.pdf", "date": "2019-04-04", "relation": "echoes"},
+    {"id": "P5", "title": "Stigler Committee on Digital Platforms, Final Report", "url": "https://www.chicagobooth.edu/research/stigler/news-and-media/committee-on-digital-platforms-final-report", "date": "2019-09", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Strategic market status regime with a pro-competition digital markets unit", "description": "A dedicated unit designates firms with enduring market power over a strategic bottleneck and applies a binding, principles-based code of conduct, data mobility and open standards, and data access, cooperatively with powers to impose and enforce, alongside mandatory merger notification for designated firms", "relation": "proposes"},
+    {"id": "K2", "name": "Balance-of-harms merger test", "description": "Merger control that weighs both the likelihood and the size of harm (and benefits) rather than requiring harm to be more likely than not, so acquisitions of uncertain future competitors can be blocked", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0464", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0760", "kind": "institution", "apt": true, "note": "Mandated standards through a funded implementation entity"},
+    {"id": "A2", "ref": "PR-0745", "kind": "institution", "apt": true, "note": "Portability that came only when regulators required it"},
+    {"id": "A3", "ref": "PR-0710", "kind": "case", "apt": true, "note": "Historic antitrust against dominant computing firms and its slowness"},
+    {"id": "A4", "name": "FCA and Payment Systems Regulator principles-based regulation", "kind": "institution", "apt": true, "note": "Model for a principles-led code with ex ante supervision"},
+    {"id": "A5", "name": "Email interoperability standards arising through cooperation", "kind": "analogy", "apt": true, "note": "Shows open standards can emerge without mandate, and when they do not"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Digital platforms are natural monopolies, so utility-style regulation or break-up is needed rather than pro-competition rules", "resolved": true, "raised_by_paper": true, "how": "Argues tipping can be countered with data mobility, interoperability and merger control, keeping competition possible"},
+    {"id": "O2", "text": "The existing merger test is flexible enough", "resolved": true, "raised_by_paper": true, "how": "No digital merger intervention and no case law blocking deals where harm is not most likely"},
+    {"id": "O3", "text": "Tougher merger control will hurt start-up exits and venture investment", "resolved": true, "raised_by_paper": true, "how": "Targets only SMS firms and likely competitors, so the effect on exit incentives is argued to be negligible"},
+    {"id": "O4", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Liability and data-protection questions for interoperability are left open"},
+    {"id": "O5", "ref": "OB-0933", "resolved": false, "raised_by_paper": false, "how": "A cooperative, code-based unit dealing repeatedly with a few designated firms risks capture; not addressed"},
+    {"id": "O6", "text": "Data openness and mobility conflict with privacy", "resolved": false, "raised_by_paper": true, "how": "Limits openness to non-personal or anonymised data without showing anonymisation holds"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "enduring market power over a strategic bottleneck market", "where": "Recommendation 5"},
+    {"id": "Q2", "text": "in multiples of weeks or months, but not years", "where": "Para 2.47"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "The ACCC had proposed a specialist platform branch and the CMA built Open Banking, but the SMS designation plus binding code plus data mobility, with a balance-of-harms merger test, was a new institutional design; the EU and Stigler reports came after.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring": {"score": 5, "reason": "Several apt working precedents: Open Banking, number portability, the FCA and PSR models, email standards and the Microsoft case.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "Designation test, code principles, enforcement timescales, merger notification and legislative steps are specified; the code's content and the unit's home are left to consultation.", "refs": ["K1", "K2", "Q1", "Q2"]},
+    "resilience": {"score": 4, "reason": "Answers the natural-monopoly, merger-test and start-up-exit objections; leaves interoperability liability, capture of a cooperative regulator and privacy limits open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Official expert-panel report; numbered paragraphs and boxed recommendations, measured economist prose, British spelling."}
+}

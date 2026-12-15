@@ -1,0 +1,49 @@
+{
+ "source_id": "EI42", "scorer": "A", "read_depth": "full",
+ "first_public": "2018-10-25", "first_public_basis": "Freedom to Tinker blog post date",
+ "claims": [
+  {"id": "C1", "text": "Voters cannot be relied on to verify machine-printed or machine-displayed ballots, so many will miss votes a cheating machine has changed",
+   "kind": "empirical", "use": "core premise: BMD and DRE+VVPAT paper is not trustworthy evidence of voter intent",
+   "verdict": "fits", "note": "Everett (Rice, 2007): only 37% of 101 participants noticed votes flipped on review screens; later mock-election studies confirm, though pre-2018 evidence was mostly from review screens and lab settings.",
+   "sources": [
+    {"url": "https://wheresthepaper.org/BradBlog070613GideonVotersFailToNoticeVoteFlipping.htm", "title": "Report on Everett, The Usability of Electronic Voting Machines and How Votes Can Be Changed Without Detection (Rice PhD thesis)", "date": "2007-06", "stance": "supports", "read": true}]},
+  {"id": "C2", "ref": "CL-0801", "use": "risk-limiting audits of hand-marked paper catch outcome-changing scanner fraud"},
+  {"id": "C3", "ref": "CL-0800", "use": "only a voter-marked or voter-verified paper record makes the outcome auditable"},
+  {"id": "C4", "text": "Audits that check scanned ballot images rather than the paper cannot catch a hacked scanner, because the scanner can alter the images",
+   "kind": "causal", "use": "rules out 'digital audits' as a substitute for human inspection of paper",
+   "verdict": "fits", "note": "Chilingirian, Stark, Rivest, Teague et al. warn a malicious component could alter scanned images, so evidence must come from the paper ballots.",
+   "sources": [
+    {"url": "https://arxiv.org/pdf/1610.00127", "title": "Chilingirian et al., Auditing Australian Senate Ballots", "date": "2016-11-08", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Rivest and Wack, On the notion of software independence in voting systems", "url": "", "date": "2006", "relation": "Principle that an undetected software change must not be able to change the outcome; the post applies it design by design", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Stark and Wagner, Evidence-Based Elections (IEEE Security and Privacy)", "url": "", "date": "2012", "relation": "Trustworthy paper record plus compliance and risk-limiting audits; the post maps attacks against this frame", "found_by": "graph"},
+  {"id": "P3", "title": "Everett, The Usability of Electronic Voting Machines and How Votes Can Be Changed Without Detection", "url": "", "date": "2007", "relation": "Evidence that voters miss changed votes on review screens, the basis of the post's distrust of voter verification", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Appel, DeMillo and Stark, Ballot-Marking Devices Cannot Assure the Will of the Voters", "url": "", "date": "2019", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0399", "relation": "extends"},
+  {"id": "K2", "ref": "K-0385", "relation": "describes"},
+  {"id": "K3", "name": "Attack taxonomy for paper-ballot voting designs (plausibly deniable machine cheating)", "description": "Enumerating how a compromised scanner, BMD, DRE+VVPAT or all-in-one machine could alter outcomes while looking like error, and which audit or recount (human paper inspection, ballot-comparison, image-based) would catch each, to rank designs by auditability", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Rhode Island 2018 risk-limiting audit pilot (serial-number legibility)", "kind": "case", "apt": true, "note": "practical lesson for ballot-comparison audits"},
+  {"id": "A2", "name": "ES&S ExpressVote and Dominion ImageCast Evolution all-in-one designs", "kind": "case", "apt": true, "note": "real machines whose design enables the described attacks"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0877", "resolved": true, "raised_by_paper": true, "how": "shows voter verification of printouts is unreliable and some attacks print the fraud in both text and bar code"},
+  {"id": "O2", "text": "Printing serial numbers on scanned ballots lets the scanner tamper with or identify votes", "resolved": true, "raised_by_paper": true, "how": "safe if the printer cannot reach the vote-marking area; use scanner-invisible ink"},
+  {"id": "O3", "ref": "OB-0875", "resolved": false, "raised_by_paper": false, "how": "accessibility needs of voters who cannot hand-mark are not addressed"},
+  {"id": "O4", "ref": "OB-0924", "resolved": false, "raised_by_paper": false, "how": "parallel testing and spoiled-ballot monitoring as detection for BMDs are not discussed"}
+ ],
+ "quotes": [{"id": "Q1", "text": "Ten ways to make voting machines cheat with plausible deniability", "where": "title"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Applies software independence and evidence-based elections (P1, P2) and known usability findings (P3) in a new, systematic attack-by-design taxonomy (K3); later formalised by the same author (P4).", "refs": ["P1", "P2", "P3", "K3"]},
+  "anchoring": {"score": 4, "reason": "Grounded in real certified machines (A2), a live state audit pilot (A1) and established audit practice (C2).", "refs": ["A1", "A2", "C2"]},
+  "mechanism": {"score": 4, "reason": "A clear threat model tied to concrete remedies (hand-marked ballots, human paper audits, ballot-comparison with scanner-invisible serials) that jurisdictions can adopt now.", "refs": ["K3", "C4", "O2"]},
+  "resilience": {"score": 3, "reason": "Answers the voter-verification and serial-number objections (O1, O2) but not accessibility or parallel-testing counter-arguments (O3, O4).", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Technical blog enumeration with numbered methods and diagrams; dry, precise, occasional wry asides; title count off by one."}
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "SC76", "scorer": "A", "read_depth": "full", "first_public": "2023-08-24", "first_public_basis": "Marginal Revolution post date",
+  "claims": [
+    {"id": "C1", "text": "In the US federal bureaucracy 1817-1905, places with cheaper communication and transport to Washington got more federal presence, more delegated authority and lower staff turnover", "kind": "empirical",
+     "use": "frames state capacity as an organisational monitoring problem that technology relaxes",
+     "verdict": "fits", "note": "Matches the Mastrorocco-Teso NBER abstract, identified from staggered railroad and telegraph rollout.",
+     "sources": [{"url": "https://www.nber.org/papers/w31591", "title": "Mastrorocco and Teso, State Capacity as an Organizational Problem (NBER w31591)", "date": "2023-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The collapsed I-95 section in Philadelphia was quickly repaired (reopened within about 12 days in June 2023), showing priorities alone can suffice", "kind": "empirical",
+     "use": "concedes Caplan's priorities point for urgent, narrow tasks",
+     "verdict": "fits", "note": "Collapse 11 June, reopened 12 days later with temporary lanes, federally funded.",
+     "sources": [{"url": "https://www.axios.com/2023/06/23/i-95-reopens-collapse-philadelphia", "title": "I-95 reopens nearly two weeks after deadly collapse", "date": "2023-06-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The US lacks enough lawyers and bureaucrats to repeal many regulations at once", "kind": "causal",
+     "use": "closing argument that capacity binds even for deregulation",
+     "verdict": "unverifiable", "note": "Asserted without evidence; no source found either way.", "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Francis Fukuyama, State-Building: Governance and World Order in the 21st Century (scope versus strength of the state)", "url": "", "date": "2004", "relation": "Already separates what a state chooses to do (scope) from its ability to do it (strength); Cowen's demand/supply split restates this", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Cowen, What libertarianism has become and will become: State Capacity Libertarianism", "url": "", "date": "2020-01", "relation": "Author's own earlier case that capacity matters; this post defends it against the priorities critique", "source_ref": "SC61", "found_by": "graph"},
+    {"id": "P3", "title": "Besley and Persson, The Origins of State Capacity", "url": "", "date": "2009", "relation": "Canonical capacity framing on the supply side", "source_ref": "SC59", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "extends"},
+    {"id": "K2", "ref": "K-0646", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "I-95 Philadelphia emergency rebuild (2023)", "kind": "case", "apt": true, "note": "narrow priority task done fast"},
+    {"id": "A2", "name": "Railroad and telegraph expansion of the 19th-century US federal bureaucracy", "kind": "case", "apt": true, "note": "lower monitoring costs enabled delegation"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Poor US state performance reflects wrong priorities, not lack of capacity, so 'state capacity' should give way to 'state priorities'", "resolved": true, "raised_by_paper": true, "how": "Treats priorities as demand and capacity as supply; I-95 shows priorities suffice for narrow tasks, broad upgrades need both"},
+    {"id": "O2", "ref": "OB-0952", "resolved": false, "raised_by_paper": false, "how": "Talks of national capacity throughout"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The demand/supply split restates Fukuyama's scope versus strength distinction; the post adds a timely example and the Mastrorocco-Teso link.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Two apt cases, one historical and one current, but thinly developed.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 1, "reason": "A short conceptual rebuttal with no mechanism for building capacity.", "refs": ["C3"]},
+    "resilience": {"score": 2, "reason": "Answers Caplan's objection but leaves the aggregation problem and its own unsupported closing claim open.", "refs": ["O1", "O2", "C3"]}
+  },
+  "style": {"description": "Terse blog post: quoted abstract, then a few clipped paragraphs and a wry closing line."}
+}

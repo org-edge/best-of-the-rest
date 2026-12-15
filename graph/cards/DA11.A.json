@@ -1,0 +1,55 @@
+{
+ "source_id": "DA11", "scorer": "A", "read_depth": "full",
+ "first_public": "2022-12", "first_public_basis": "Federal Communications Law Journal 74(3) issue (eScholarship posting dated 2022-12-24); no earlier preprint found on author's page",
+ "claims": [
+  {"id": "C1", "text": "The GDPR's choice framework rests on opt-in consent and the CCPA's on opt-out, so neither combines opt-in and opt-out", "kind": "empirical",
+   "use": "frames the gap the tiered opt-in/opt-out proposal fills",
+   "verdict": "overstated",
+   "note": "Broadly right as a contrast, but the CCPA itself already pairs an opt-out of sale with an opt-in for consumers under 16 (s.1798.120(c)).",
+   "sources": [{"url": "https://law.justia.com/codes/california/2020/code-civ/division-3/part-4/title-1-81-5/section-1798-120/", "title": "California Civil Code s.1798.120 (2020)", "date": "2020", "stance": "contradicts", "read": true}]},
+  {"id": "C2", "text": "Identifiability is a spectrum rather than a personal/non-personal binary, so legal duties should vary by degree of identifiability", "kind": "causal",
+   "use": "basis for the reasonably identifiable / pseudonymous / non-trackable tiers",
+   "verdict": "fits",
+   "note": "Matches Schwartz and Solove's PII 2.0 continuum and Polonetsky et al.'s Shades of Gray, which the paper relies on.",
+   "sources": [{"url": "https://paulschwartz.net/wp-content/uploads/2019/01/schwartz-solove-PII-2.0-BNA-2012.pdf", "title": "Schwartz and Solove, PII 2.0 (abridged from 86 NYU L Rev 1814, 2011)", "date": "2012-11", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Privacy policies often treat persistent identifiers such as device IDs and IP addresses as non-personal information", "kind": "empirical",
+   "use": "shows current notices mislead and motivates mandatory classification in notices",
+   "verdict": "fits",
+   "note": "Industry and some courts treated device identifiers as non-PII while the FTC said reasonably linkable identifiers warrant protection; the paper's policy examples fit this.",
+   "sources": [{"url": "https://www.insideprivacy.com/united-states/ftcs-jessica-rich-argues-ip-addresses-and-other-persistent-identifiers-are-personally-identifiable/", "title": "Covington Inside Privacy, FTC's Jessica Rich argues persistent identifiers are PII", "date": "2016-04", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Schwartz and Solove, The PII Problem: Privacy and a New Concept of Personally Identifiable Information (PII 2.0)", "url": "https://paulschwartz.net/wp-content/uploads/2019/01/schwartz-solove-PII-2.0-BNA-2012.pdf", "date": "2011", "relation": "Three-tier identified/identifiable/non-identifiable scheme with obligations scaled by tier; DA11 adds a pseudonymous and non-trackable tier and ties tiers to opt-in/opt-out choice rather than FIPPs in general", "found_by": "vocabulary"},
+  {"id": "P2", "title": "FCC Broadband Privacy Order (Protecting the Privacy of Customers of Broadband and Other Telecommunications Services)", "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/2016/10/28/fcc-adopts-broadband-consumer-privacy-rules/", "date": "2016-10", "relation": "Already used implied consent for service provision, opt-out for non-sensitive and opt-in for sensitive data; DA11 generalises this to all controllers and adds identifiability as a second axis", "found_by": "institution"},
+  {"id": "P3", "title": "Polonetsky, Tene and Finch, Shades of Gray: Seeing the Full Spectrum of Practical Data De-identification", "url": "", "date": "2016", "relation": "Identifiability spectrum with calibrated controls; cited and used by DA11 for its categories", "found_by": "snowball"},
+  {"id": "P4", "title": "FTC, Protecting Consumer Privacy in an Era of Rapid Change", "url": "https://www.ftc.gov/sites/default/files/documents/reports/federal-trade-commission-report-protecting-consumer-privacy-era-rapid-change-recommendations/120326privacyreport.pdf", "date": "2012-03", "relation": "Reasonably-linkable standard and de-identification commitments (reasonable measures, public commitment, contractual flow-down) that DA11 reuses as its legal controls", "found_by": "terms"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Identifiability-tiered choice rules", "description": "Privacy choice duties (mandated, opt-out, opt-in) set by a grid of identifiability tier (reasonably identifiable, pseudonymous, non-trackable), sensitivity and functional versus non-functional use, raised one level in markets without effective competition", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0429", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0105", "apt": true, "note": "GDPR used as the opt-in comparator"},
+  {"id": "A2", "name": "California Consumer Privacy Act opt-out of sale", "kind": "institution", "apt": true, "note": "CCPA used as the opt-out comparator"},
+  {"id": "A3", "name": "FCC 2015 net neutrality transparency rule as a notice model", "kind": "institution", "apt": true, "note": "used as a template for notice language"},
+  {"id": "A4", "name": "Communications Act privacy provisions (47 USC 222, 605) for communications services", "kind": "institution", "apt": true, "note": "grounds the higher choice threshold for communications"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0067", "resolved": false, "raised_by_paper": false, "how": "The paper concedes notice and choice will stay central but never engages evidence that people cannot read or act on notices; the strongest objection it misses."},
+  {"id": "O2", "text": "Device identifiers and IP addresses are not personal information, so tracking data should fall outside choice rules (industry view)", "resolved": true, "raised_by_paper": true, "how": "Rejected with a pseudonymous tier and the point that household- or device-linked data relates to persons."},
+  {"id": "O3", "text": "Notice and choice should give way to duties of care, loyalty or fiduciary obligations", "resolved": false, "raised_by_paper": true, "how": "Summarised as alternatives; the paper says such duties could coexist but does not show its grid beats them."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "neither the GDPR nor the CCPA incentivize the use of pseudonyms", "where": "Part on identifiability"},
+  {"id": "Q2", "text": "privacy policies often assert that personal information is non-personal", "where": "Part on notice"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "A synthesis: PII 2.0's identifiability tiers crossed with the FCC 2016 order's sensitivity and implied-consent tiers, plus a pseudonymous/non-trackable split and a competition uplift.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 4, "reason": "Apt, explicit comparisons with GDPR, CCPA and FCC notice and communications rules, with real privacy policies as examples.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 4, "reason": "Full definitions, choice tables and draft statutory text tie categories to duties; it is ready to legislate though untested with users.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 3, "reason": "Answers the industry 'identifiers are not personal' line but leaves the consent-fatigue critique and the duty-of-loyalty alternative open.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Dense, methodical law-review prose with numbered tables; no rhetorical drama."}
+}

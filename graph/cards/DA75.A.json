@@ -1,0 +1,198 @@
+{
+ "source_id": "DA75",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-01-16",
+ "first_public_basis": "EA Forum post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0767",
+   "use": "example of platform data misuse motivating caution"
+  },
+  {
+   "id": "C2",
+   "text": "Therapy records stolen from Finnish clinic Vastaamo were used to blackmail patients",
+   "kind": "precedent",
+   "use": "shows the harm when sensitive internal records leak from a third party",
+   "verdict": "fits",
+   "note": "Breach went public Oct 2020; patients extorted for about EUR 200 each",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/2020/10/26/finland_psychotherapy_clinic_ransom_attack/",
+     "title": "The Register: Finnish psychotherapy clinic ransom attack",
+     "date": "2020-10-26",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Kazakhstan required users to trust a government certificate to intercept HTTPS traffic",
+   "kind": "precedent",
+   "use": "example of state actors surveilling platform traffic",
+   "verdict": "fits",
+   "note": "July 2019; browsers blocked it in August 2019",
+   "sources": [
+    {
+     "url": "https://www.eff.org/deeplinks/2019/08/browsers-take-stand-against-kazakhstans-invasive-internet-surveillance",
+     "title": "EFF: Browsers take a stand against Kazakhstan",
+     "date": "2019-08-22",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Self-hosting open-source tools makes an organisation a smaller target and gives it control, so it is safer than mainstream cloud platforms",
+   "kind": "causal",
+   "use": "the core reason to default to self-hosting",
+   "verdict": "overstated",
+   "note": "Control and jurisdiction benefits are real, but NCSC (2020) advises a well-run SaaS is usually more secure than self-maintained services",
+   "sources": [
+    {
+     "url": "https://www.ncsc.gov.uk/blog-post/ncsc-it-theres-confidence-and-then-theres-saas",
+     "title": "NCSC IT: There's confidence and then there's SaaS",
+     "date": "2020-04-08",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Tactical Tech, Holistic Security: A Strategy Manual for Human Rights Defenders",
+   "url": "https://holistic-security.tacticaltech.org/ckeditor_assets/attachments/61/hs_complete_hires.pdf",
+   "date": "2016",
+   "relation": "Threat modelling and organisational digital security for at-risk civil society; the post applies it to EA orgs and adds lock-in and long-horizon framing",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Organisational data sovereignty via self-hosting",
+   "description": "Mission-driven organisations default to self-hosted open-source collaboration tools and minimal third-party data, trading convenience now for control against future state or non-state adversaries",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0543",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0836",
+   "kind": "case",
+   "apt": true,
+   "note": "Platform data misuse"
+  },
+  {
+   "id": "A2",
+   "name": "Vastaamo therapy-records breach and extortion (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Harm from third-party custody of sensitive records"
+  },
+  {
+   "id": "A3",
+   "name": "Kazakhstan HTTPS interception certificate (2019)",
+   "kind": "case",
+   "apt": true,
+   "note": "State surveillance of traffic"
+  },
+  {
+   "id": "A4",
+   "name": "Zoom's acquisition of Keybase (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Lock-in risk when a trusted tool is acquired"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Self-hosted servers run by small organisations are usually less secure than well-run managed SaaS",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Answered with 'smaller target' and control, not evidence"
+  },
+  {
+   "id": "O2",
+   "text": "Worse user experience of self-hosted tools will cut participation and growth",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded at the margin; offered as a forecast question"
+  },
+  {
+   "id": "O3",
+   "text": "Maintaining self-hosted infrastructure costs too much staff time",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Funded sysadmins or managed open-source hosting"
+  },
+  {
+   "id": "O4",
+   "text": "Organisations can switch platforms once threats become real",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Gradual-change argument, no evidence"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We may not have anything to hide yet",
+   "where": "TL;DR"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Threat modelling for at-risk organisations is established (Holistic Security); the post applies it to EA with a lock-in framing.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Several apt breach and surveillance cases, though none shows self-hosting would have avoided the harm.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete steps (data minimisation, documented alternatives, an ops-sec consultancy, forecast questions) but no costing or adoption path.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Engages eight objections; resolves maintenance cost but not the security comparison or UX cost.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Forum essay with epistemic-status note, numbered objections and replies, footnotes and forecast questions."
+ }
+}

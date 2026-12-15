@@ -1,0 +1,53 @@
+{
+  "source_id": "EI17", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-11", "first_public_basis": "GOV.UK publication of the Year 1 evaluation, November 2023",
+  "claims": [
+    {"id": "C1", "text": "About 0.25% of would-be voters (around 14,000) were turned away for lacking accepted photo ID and did not return in May 2023", "kind": "statistic",
+     "use": "Main measure of the ID requirement's direct exclusion effect",
+     "verdict": "fits", "note": "Matches Electoral Commission interim analysis; the Commission itself called it an underestimate because people deterred before the desk were not counted",
+     "sources": [{"url": "https://localgovernmentlawyer.co.uk/governance/396-governance-news/54243-at-least-14-000-people-could-not-vote-in-may-elections-because-of-voter-id-requirement-electoral-commission-says", "title": "At least 14,000 people could not vote in May elections because of voter ID requirement", "date": "2023-06", "stance": "supports", "read": true},
+                 {"url": "https://fullfact.org/news/voter-id-may-2023/", "title": "Full Fact: Were 99.75% of people able to cast their vote?", "date": "2024-05", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Only two personation allegations were reported to police, in line with previous elections, so the effect on personation cannot be concluded", "kind": "empirical",
+     "use": "Tests the policy's core rationale",
+     "verdict": "fits", "note": "Reported identically by critics; base rate was already near zero",
+     "sources": [{"url": "https://electoral-reform.org.uk/?p=7620", "title": "ERS: Government report can't say if voter ID made any difference", "date": "2023-12", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "70,017 Voter Authority Certificate applications were made and 92% issued before polls closed, so the free ID route was accessible", "kind": "statistic",
+     "use": "Basis for judging the VAC access claim met",
+     "verdict": "unverifiable", "note": "Electoral Commission figures cite about 89,500 applications by the deadline, likely a different base; the 70,017 figure could not be matched to a source",
+     "sources": [{"url": "https://localgovernmentlawyer.co.uk/governance/396-governance-news/54243-at-least-14-000-people-could-not-vote-in-may-elections-because-of-voter-id-requirement-electoral-commission-says", "title": "Electoral Commission interim findings as reported", "date": "2023-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Electoral Commission evaluations of the 2018 and 2019 voter identification pilots", "url": "", "date": "2018-07", "relation": "Same questions (turned away, awareness, personation) at pilot scale; EI17 applies them to national rollout with a theory-based design", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mayne, Addressing attribution through contribution analysis", "url": "", "date": "2001", "relation": "Evaluation method EI17 applies", "found_by": "terms"},
+    {"id": "P3", "title": "Electoral Integrity Programme Evaluation Year 2 report", "url": "https://assets.publishing.service.gov.uk/media/68245b4deef73e50f3644af9/Electoral_Integrity_Programme_Evaluation_Year_2_Report.pdf", "date": "2025-05", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Photo voter identification at polling stations", "description": "Requiring accepted photographic ID to vote in person, with a free state-issued certificate for those without, to prevent personation", "relation": "describes"},
+    {"id": "K2", "name": "Theory-based contribution analysis for electoral reform evaluation", "description": "Evaluating electoral law changes by testing stated contribution claims from a theory of change against multiple data sources rather than estimating causal effects", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Electoral Commission 2018-2019 voter ID pilots", "kind": "case", "apt": true, "note": "Direct predecessors used as baseline"},
+    {"id": "A2", "name": "Northern Ireland photo ID requirement (since 2003)", "kind": "institution", "apt": true, "note": "UK precedent for photo ID at polls with a free electoral ID card"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Electoral administrators and polling staff could not implement the change in time", "resolved": true, "raised_by_paper": true, "how": "Survey and case-study evidence that staff were prepared and legal duties met"},
+    {"id": "O2", "text": "Turned-away counts miss people deterred before reaching the polling station, so exclusion is understated", "resolved": false, "raised_by_paper": true, "how": "Notes long-term deterrence cannot yet be assessed"},
+    {"id": "O3", "text": "Personation was already near zero, so any reduction cannot be detected", "resolved": false, "raised_by_paper": true, "how": "Concludes it is difficult to conclude"},
+    {"id": "O4", "text": "Low-turnout local elections may not predict effects at a general election", "resolved": false, "raised_by_paper": true, "how": "Flags as a limitation and recommends more lead time"},
+    {"id": "O5", "ref": "OB-1204", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O6", "text": "The evaluation does not weigh costs and exclusion against the near-zero fraud benefit", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the evidence base was not sufficiently developed to tell us", "where": "conclusions on contribution claims"},
+    {"id": "Q2", "text": "trust in the in-person voting system remains high", "where": "findings"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Repeats the Electoral Commission pilot evaluations' questions at national scale with a standard contribution-analysis method; little conceptual addition.", "refs": ["P1", "P2", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Uses the 2018-19 pilots as baseline and has the Northern Ireland precedent available; reasonable but thin comparative anchoring.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 3, "reason": "Clear theory of change and multi-source design with claim-by-claim verdicts, but recommendations are general and no design tests the core fraud rationale.", "refs": ["Q1", "K2"]},
+    "resilience": {"score": 2, "reason": "Shows delivery was ready but leaves deterrence, undetectable fraud effect, generalisability, cost-benefit and commissioning-incentive objections open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Government evaluation report: numbered claims, tables, cautious civil-service hedging."}
+}

@@ -1,0 +1,49 @@
+{
+  "source_id": "IG71", "scorer": "A", "read_depth": "full", "first_public": "2014-11", "first_public_basis": "RMO publication URL date 2014/11/01",
+  "claims": [
+    {"id": "C1", "ref": "CL-1290", "use": "Delegation of DNS governance to ICANN under a US contract is the lead example of private governance"},
+    {"id": "C2", "text": "In January 2012 Twitter introduced country-specific withholding of tweets to comply with local law", "kind": "empirical", "use": "Example of states reasserting digital territory through intermediaries",
+     "verdict": "fits", "note": "Twitter announced it could block content by country, e.g. pro-Nazi content in Germany",
+     "sources": [{"url": "https://www.npr.org/sections/thetwo-way/2012/01/27/145956895/twitter-announces-it-can-now-block-content-by-country", "title": "NPR, Twitter Announces It Can Now Block Content By Country", "date": "2012-01-27", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Stuxnet delayed Iran's Natanz centrifuge programme only for months, with limited strategic effect", "kind": "empirical", "use": "Grounds the argument that cyber-doom claims are overstated",
+     "verdict": "fits", "note": "ISIS found a 2010 delay but continued LEU build-up and quick centrifuge replacement",
+     "sources": [{"url": "https://www.cbsnews.com/news/iran-nuclear-facility-recovers-from-cyberattack", "title": "CBS News / Washington Post, Iran nuclear facility recovers from cyberattack", "date": "2011-02-16", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Goldsmith and Wu, Who Controls the Internet? Illusions of a Borderless World", "url": "", "date": "2006", "relation": "Covered states reasserting territory online; the survey adds private delegation, identity and securitisation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "DeNardis, The Global War for Internet Governance", "url": "", "date": "2014-01", "relation": "Already analysed privatised governance through infrastructure and intermediaries", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Mueller, Networks and States", "url": "", "date": "2010", "relation": "Co-author's earlier account of states versus transnational networks; the survey condenses and updates it", "found_by": "snowball"},
+    {"id": "P4", "title": "Lemley, The Splinternet", "url": "", "date": "2020-09", "relation": "echoes", "source_ref": "IG70"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0625", "relation": "describes"},
+    {"id": "K2", "ref": "K-0764", "relation": "describes"},
+    {"id": "K3", "ref": "K-0388", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "apt": true, "note": "Delegated private governance by contract"},
+    {"id": "A2", "ref": "PR-0666", "apt": true, "note": "DigiNotar takeover shows delegation bypassing procedural safeguards"},
+    {"id": "A3", "ref": "PR-1299", "apt": true, "note": "Failed attempt to reassert territorial control through DNS"},
+    {"id": "A4", "name": "Satellite broadcasting 'receiving state' principle (1970s-80s)", "kind": "analogy", "apt": true, "note": "Earlier cross-border media governance problem"},
+    {"id": "A5", "name": "Iceland crowd-sourced constitution (2011-12)", "kind": "case", "apt": true, "note": "Test of online peer production in governance"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The internet would remove intermediaries (disintermediation)", "resolved": true, "raised_by_paper": true, "how": "Shows concentrated new intermediaries emerged through network effects and lock-in"},
+    {"id": "O2", "text": "Online activism is shallow slacktivism", "resolved": true, "raised_by_paper": true, "how": "Cites evidence that online tools strengthen offline mobilisation"},
+    {"id": "O3", "text": "Cyber attacks threaten a 'cyber Pearl Harbor'", "resolved": true, "raised_by_paper": true, "how": "No cyberattack has altered geopolitical relations; Stuxnet's effect was limited"},
+    {"id": "O4", "text": "Treating platforms as public utilities would stifle innovation", "resolved": false, "raised_by_paper": true, "how": "Reported without resolution"},
+    {"id": "O5", "text": "A survey without recommendations gives the state no guidance on which developments to resist, use or regulate", "resolved": false, "raised_by_paper": true, "how": "The authors defer recommendations to the council's later advice"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "cannot be ignored", "where": "In sum"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "A useful synthesis of eight shifts for a policy council; each strand is already in Goldsmith and Wu, DeNardis and Mueller.", "refs": ["P1", "P2", "P3"]},
+    "anchoring":  {"score": 4, "reason": "Many explicit, apt cases across the eight themes (ICANN, DigiNotar, SOPA, satellite broadcasting, Iceland).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 1, "reason": "By design a survey with no proposals; it flags tensions but offers no mechanism.", "refs": ["O5", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers several popular theses with evidence, but these are objections to others' claims, and platform-utility regulation is left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Dry academic survey with thematic chapters and literature citations; even, low-drama prose."}
+}

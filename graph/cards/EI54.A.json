@@ -1,0 +1,45 @@
+{
+  "source_id": "EI54", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-09-06", "first_public_basis": "EA Forum post date",
+  "claims": [
+    {"id": "C1", "text": "US elections are decentralised: county and local officials administer most of the process under state law", "kind": "empirical",
+     "use": "premise for focusing attention on local officials and swing-state legislators",
+     "verdict": "fits", "note": "NACo: the 3,069 counties traditionally administer and fund elections, under laws set by each state.",
+     "sources": [{"url": "https://www.naco.org/sites/default/files/documents/Counties-matter_elections%202018.pdf", "title": "NACo, Counties Matter: elections", "date": "2018", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Mail voting may be undermined in 2020, including by slowing the US Postal Service", "kind": "causal",
+     "use": "motivates voter education on mail timelines, drop boxes and in-person voting",
+     "verdict": "fits", "note": "Hedged claim fits what was known by early September 2020: DeJoy's sorter removals and overtime cuts caused documented delays, USPS warned 46 states about ballot deadlines, changes were paused on 18 Aug; intent was disputed.",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/2020_United_States_Postal_Service_crisis", "title": "2020 United States Postal Service crisis", "date": "", "stance": "supports", "read": true},
+                 {"url": "https://www.npr.org/2020/09/01/908395806/postal-service-watchdog-outlines-concerns-surrounding-election-readiness", "title": "NPR, Postal Service watchdog outlines concerns surrounding election readiness", "date": "2020-09-01", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "A contested election night is a serious risk: an early victory claim before mail ballots are counted, and swing-state legislatures possibly appointing electors, with a long uncertain period open to executive abuse", "kind": "causal",
+     "use": "central scenario that makes swing-state officials and legislators the high-leverage targets",
+     "verdict": "fits", "note": "Matches the bipartisan Transition Integrity Project war games (June 2020, reported July 2020): attacks on later-counted mail ballots, competing elector slates from divided swing states, executive escalation.",
+     "sources": [{"url": "https://www.bostonglobe.com/2020/07/25/nation/bipartisan-group-secretly-gathered-game-out-contested-trump-biden-election-it-wasnt-pretty/?outputType=amp", "title": "Boston Globe, Bipartisan group secretly gathered to game out a contested Trump-Biden election", "date": "2020-07-25", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Transition Integrity Project war games and report 'Preventing a Disrupted Presidential Election and Transition'", "url": "https://www.bostonglobe.com/2020/07/25/nation/bipartisan-group-secretly-gathered-game-out-contested-trump-biden-election-it-wasnt-pretty/?outputType=amp", "date": "2020-08", "relation": "Same contested-election scenarios and swing-state focus; the post compresses them into a volunteer to-do list", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Edward B. Foley, Preparing for a Disputed Presidential Election: An Exercise in Election Risk Assessment and Management (Loyola Univ. Chicago Law Journal)", "url": "", "date": "2019", "relation": "Earlier risk analysis of a late-count 'blue shift' and disputed electoral votes; the post adds nothing to the scenario", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Nils Gilman, war-gaming the 2020 election (The American Interest)", "url": "", "date": "2020", "relation": "Cited source for the extended-uncertainty scenario; the post relays it", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Contested-election contingency preparation", "description": "Preparing officials, voters and civil society ahead of an election for a slow count, premature victory claims and disputes over electors, through public expectation-setting, monitoring and pressure on key officials", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Transition Integrity Project 2020 election war games", "kind": "analogy", "apt": true, "note": "scenario exercise anticipating the contested-count risks the post lists"},
+    {"id": "A2", "name": "County-level administration of US elections", "kind": "institution", "apt": true, "note": "grounds the focus on local officials"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Generic volunteer actions (poll work, voter education, protests) are already crowded by large organised efforts, so the post does not show they are higher leverage at the margin", "resolved": false, "raised_by_paper": false, "how": "no comparison of leverage or cost-effectiveness is made"},
+    {"id": "O2", "text": "A non-expert outsider's reading of news may misjudge where real vulnerabilities lie", "resolved": false, "raised_by_paper": true, "how": "the author discloses non-expertise but does not compensate with expert sources beyond press"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Restates the contested-election scenarios already set out by the Transition Integrity Project and earlier risk analysis (P1, P2), with a standard volunteer list.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Rests on apt but thin anchors (A1, A2); no historical precedents such as earlier disputed counts are used.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "A list of actions with no account of how each changes outcomes or who coordinates them; leverage is asserted, not shown.", "refs": ["C3", "O1"]},
+    "resilience": {"score": 1, "reason": "The core 'higher leverage' claim is left open to the obvious crowding objection (O1); the non-expert caveat (O2) is not addressed.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Short, hedged news roundup in bullet form with many press links; plain, informal, non-expert voice."}
+}

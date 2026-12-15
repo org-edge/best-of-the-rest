@@ -1,0 +1,48 @@
+{
+  "source_id": "PL63", "scorer": "A", "read_depth": "full", "first_public": "2021", "first_public_basis": "Journal of Free Speech Law vol. 1 (2021), (c) 2021; latest sources cited mid-2021; no earlier preprint date found",
+  "claims": [
+    {"id": "C1", "text": "Republican Section 230 proposals seek to stop platforms removing lawful content, while Democratic proposals seek to make platforms act against more harmful content", "kind": "empirical",
+     "use": "The central example of contradictory demands behind the apparent bipartisan consensus",
+     "verdict": "fits", "note": "2021 bill tracker shows Republican must-carry, anti-censorship and common-carrier bills and Democratic harm-focused bills (SAFE TECH); some bills are bipartisan",
+     "sources": [{"url": "https://slate.com/technology/2021/03/section-230-reform-legislative-tracker.html", "title": "Slate Future Tense, Section 230 legislative tracker", "date": "2021-03", "stance": "supports", "read": true},
+                 {"url": "https://www.brookings.edu/articles/legislative-efforts-and-policy-frameworks-within-the-section-230-debate/", "title": "Riley and Morar, Legislative efforts and policy frameworks within the Section 230 debate", "date": "2021-09-21", "stance": "context", "read": true}]},
+    {"id": "C2", "ref": "CL-2088", "use": "Regulation raises compliance costs that entrench incumbents, the core argument for competition over regulation"},
+    {"id": "C3", "ref": "CL-1020", "use": "Example of privacy regulation entrenching the incumbent"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Stigler, The Theory of Economic Regulation", "url": "", "date": "1971", "relation": "Capture and incumbent entrenchment by regulation; Lemley applies it to platforms", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Masnick, Protocols, Not Platforms: A Technological Approach to Free Speech", "url": "", "date": "2019-08", "relation": "Interoperability and decentralisation as an alternative to regulating platform speech", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fukuyama et al., Report of the Working Group on Platform Scale (middleware)", "url": "", "date": "2020-11", "relation": "Middleware via open APIs as a competition answer to content power; cited by Lemley", "found_by": "snowball"},
+    {"id": "P4", "title": "Stigler Committee on Digital Platforms, Final Report", "url": "", "date": "2019-09", "relation": "Competition and interoperability remedies for platforms, though paired with a new regulator", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Contradictory demands thesis of platform regulation", "description": "The apparent cross-party consensus to regulate big tech hides mutually incompatible goals (more vs less moderation, more vs less data sharing, privacy vs competition), so regulation will be incoherent and entrench incumbents; restoring competition is preferred", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0479", "relation": "describes"},
+    {"id": "K3", "ref": "K-0423", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0344", "apt": true, "note": "The statute at the centre of the contradictory proposals"},
+    {"id": "A2", "ref": "PR-0898", "apt": true, "note": "Parties' reversed positions on net neutrality versus platform neutrality"},
+    {"id": "A3", "name": "EU copyright directive Article 15 and French fine on Google for news links", "kind": "case", "apt": true, "note": "Example of regulation producing contradictory obligations"},
+    {"id": "A4", "name": "EU data retention versus data deletion requirements", "kind": "case", "apt": true, "note": "Conflicting legal duties on the same firm"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "More competition means more firms holding and trading personal data, so competition remedies can worsen privacy", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as an unavoidable trade-off"},
+    {"id": "O2", "text": "The real choice is between regulating platforms and doing nothing", "resolved": true, "raised_by_paper": true, "how": "Offers competition and interoperability remedies as a third path"},
+    {"id": "O3", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Apparent contradictions dissolve once goals are prioritised or assigned to separate instruments (privacy law, antitrust, speech rules), so incoherence of demands is no argument against regulation as such", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the political consensus around regulating the tech industry is illusory.", "where": "Introduction"},
+    {"id": "Q2", "text": "Regulation can't serve that need.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Collecting the contradictions across Section 230, antitrust, privacy and encryption into one argument is a useful new framing; the capture and competition-over-regulation positions are long established.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt, concrete legal examples of conflicting demands in the US and EU.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Competition, structural separation and interoperability are named as the path but not designed; the paper concedes interoperability may not be enough.", "refs": ["K1", "K3", "Q2"]},
+    "resilience": {"score": 2, "reason": "Answers the regulate-or-nothing framing, but leaves the privacy cost of competition, interoperability's security costs and the instrument-assignment reply open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Brisk, argumentative law-review prose with wry asides and frequent rhetorical contrasts."}
+}

@@ -1,0 +1,47 @@
+{
+  "source_id": "DA62", "scorer": "A", "read_depth": "full",
+  "first_public": "2012-11-15", "first_public_basis": "SSRN posting (written 5 Nov 2012); published Harvard Law Review 126, May 2013",
+  "claims": [
+    {"id": "C1", "text": "Privacy International ranked the United States an 'endemic surveillance society'", "kind": "empirical",
+     "use": "Establishes the scale of US surveillance the essay responds to",
+     "verdict": "fits", "note": "The 2007 Privacy International/EPIC ranking of 47 countries put the US in the worst category",
+     "sources": [{"url": "https://www.aclu.org/news/national-security/us-now-among-worlds-worst-surveillance-societies", "title": "U.S. Now Among World's Worst Surveillance Societies (ACLU)", "date": "2008-01-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Pervasive surveillance and modulation chill the play, tinkering and experimentation that innovation and critical selfhood depend on", "kind": "causal",
+     "use": "Load-bearing for reversing the 'privacy versus innovation' trade-off",
+     "verdict": "unverifiable", "note": "As of late 2012 the claim rested on theory; the empirical chilling-effect studies found (Penney, Stoycheff) date from 2016 onward and cannot support it as of first_public",
+     "sources": [{"url": "https://policyreview.info/articles/analysis/internet-surveillance-regulation-and-chilling-effects-online-comparative-case", "title": "Internet surveillance, regulation, and chilling effects online (Penney)", "date": "2017", "stance": "context", "read": false}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Configuring the Networked Self (Cohen)", "url": "", "date": "2012-01", "relation": "The author's book already develops the postliberal self, semantic discontinuity and the value of play; the essay condenses it and sharpens the innovation argument", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Environment and Social Behavior: privacy as boundary regulation (Altman)", "url": "", "date": "1975", "relation": "Privacy as dynamic boundary regulation between self and others; Cohen's 'boundary management' follows it", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Privacy in Context (Nissenbaum)", "url": "", "date": "2010", "relation": "Contextual integrity; Cohen's semantic discontinuity also protects separation between contexts", "found_by": "graph"},
+    {"id": "P4", "title": "Postscript on the Societies of Control (Deleuze)", "url": "", "date": "1992", "relation": "Source of 'modulation' as the mode of control; Cohen applies it to informational capitalism and law", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Privacy and Democracy in Cyberspace (Schwartz)", "url": "", "date": "1999", "relation": "Privacy as constitutive of deliberative democracy and self-determination rather than individual control", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Privacy as breathing room for socially situated self-formation", "description": "Privacy protects room for the boundary management through which socially constructed selves develop, sheltering them from efforts to make people fixed, transparent and predictable; valued for democracy and innovation, not only for individuals", "relation": "proposes"},
+    {"id": "K2", "name": "Modulation (networked surveillance as continuous personalised adjustment)", "description": "Surveillance by commercial firms, with government as secondary beneficiary, that continuously tailors what people see to steer them into predictable consumers", "relation": "extends"},
+    {"id": "K3", "ref": "K-0412", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0499", "apt": true, "note": "Big Data experiments on people run without the human-subjects safeguards research must follow"},
+    {"id": "A2", "name": "FTC consent decrees with Google and Facebook (2011)", "kind": "case", "apt": true, "note": "Shows the limits of notice-and-choice privacy governance"},
+    {"id": "A3", "name": "Trade-secret barriers to scrutiny of electronic voting machines", "kind": "case", "apt": true, "note": "Example of opaque systems resisting accountability"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Privacy also shields socially worthless or harmful conduct", "resolved": false, "raised_by_paper": true, "how": "Concedes privacy will not always yield valuable expression and leaves open which claims deserve protection"},
+    {"id": "O2", "text": "Privacy rules impede data-driven innovation", "resolved": true, "raised_by_paper": true, "how": "Argues innovation is nonlinear and depends on play and serendipity that surveillance chills"},
+    {"id": "O3", "text": "A postliberal account of the self abandons liberal rights and autonomy", "resolved": true, "raised_by_paper": true, "how": "Keeps the liberal self as an aspiration whose capacities privacy helps produce"},
+    {"id": "O4", "ref": "OB-0973", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "breathing room to engage in socially situated processes of boundary management", "where": "Introduction"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely condenses the author's 2012 book, building on Altman's boundary regulation, Deleuze's modulation and contextual integrity; the sharpened privacy-for-innovation inversion is the main addition.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "A few apt cases and analogies (human-subjects rules, FTC decrees, e-voting secrecy), used illustratively.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Semantic discontinuity, operational transparency and due process are named directions, but no criteria, baselines or institutions are specified.", "refs": ["K1", "K2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the innovation and illiberalism objections in argument, but leaves the harmful-conduct objection open and does not face evidence that people trade privacy willingly.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Dense theoretical law-review essay; long sentences, abstract nouns, building argument by critique of prior frames."}
+}

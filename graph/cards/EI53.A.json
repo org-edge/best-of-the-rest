@@ -1,0 +1,60 @@
+{
+ "source_id": "EI53", "scorer": "A", "read_depth": "full",
+ "first_public": "2019-06-06", "first_public_basis": "Democratic Audit UK blog post date (summarising IPSR 40(3) special issue)",
+ "claims": [
+  {"id": "C1", "text": "Over 500 officials died running Indonesia's April 2019 combined elections, which involved over seven million officials", "kind": "statistic",
+   "use": "opening example that the people and working conditions of election administration matter",
+   "verdict": "fits",
+   "note": "KPU figures by mid-May 2019: 469 polling committee members, 92 supervisors and 22 police dead, out of over 7 million workers; attribution to workload was debated.",
+   "sources": [
+    {"url": "https://www.thejakartapost.com/news/2019/05/12/were-deaths-of-polling-station-workers-really-caused-by-elections.html", "title": "Jakarta Post: Were deaths of polling station workers really caused by elections?", "date": "2019-05-12", "stance": "supports", "read": true}
+   ]},
+  {"id": "C2", "text": "Where electoral management bodies operate independently of government, elections have significantly higher integrity", "kind": "empirical",
+   "use": "core finding behind the recommendation to promote EMB independence",
+   "verdict": "fits",
+   "note": "Supported for de facto independence (Birch and van Ham 2017: about 32% higher integrity across the autonomy range) but not for formal independence, a distinction the post itself draws.",
+   "sources": [
+    {"url": "https://www.cambridge.org/core/product/245D43D186E04E92AC10FC7F54745052/core-reader", "title": "Birch and van Ham: Getting away with foul play? Oversight institutions and electoral integrity (EJPR 2017)", "date": "2017-08", "stance": "supports", "read": true},
+    {"url": "https://journals.sagepub.com/doi/pdf/10.1177/0192512119828206", "title": "James, Garnett, Loeber and van Ham: Electoral management and the organisational determinants of electoral integrity (IPSR 2019)", "date": "2019-06", "stance": "context", "read": true}
+   ]},
+  {"id": "C3", "ref": "CL-0832", "use": "de facto independence only weakly tied to formal design, so design reform is one intervention among several"},
+  {"id": "C4", "text": "Electoral management bodies with better working conditions, lower staff stress and more staff involvement in decisions run elections better", "kind": "empirical",
+   "use": "basis for recommending attention to EMB workforce conditions and staff voice",
+   "verdict": "fits",
+   "note": "Reported from the authors' staff survey across about 51 countries (2016-17); the evidence is cross-sectional and the sample self-selected, so it shows association rather than effect.",
+   "sources": [
+    {"url": "https://www.uea.ac.uk/about/news/article/empowering-electoral-officials-is-crucial-to-building-better-elections", "title": "UEA: Empowering electoral officials is crucial to building better elections (study release)", "date": "2019-06-06", "stance": "supports", "read": true}
+   ]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Lopez-Pintor: Electoral Management Bodies as Institutions of Governance (UNDP)", "url": "https://www.undp.org/publications/electoral-management-bodies-institutions-governance", "date": "2000", "relation": "Earlier comparative typology of EMBs and the case for independence; EI53 adds cross-national survey evidence on workforce and capacity", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Birch and van Ham: Getting away with foul play? (EJPR)", "url": "https://www.cambridge.org/core/product/245D43D186E04E92AC10FC7F54745052/core-reader", "date": "2017-08", "relation": "Already showed de facto, not de jure, EMB autonomy predicts integrity", "found_by": "snowball"},
+  {"id": "P3", "title": "Mozaffar and Schedler: The comparative study of electoral governance (IPSR)", "url": "https://journals.sagepub.com/doi/10.1177/0192512102023001001", "date": "2002", "relation": "Founding agenda on electoral governance as an object of study", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0401", "relation": "describes"},
+  {"id": "K2", "ref": "K-0513", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Indonesia 2019 combined elections and poll-worker deaths", "kind": "case", "apt": true, "note": "Shows the human cost of poor workforce conditions"},
+  {"id": "A2", "name": "UK organisation of the 2019 European Parliament elections at under two weeks' notice", "kind": "case", "apt": true, "note": "Shows resource and time pressure on administrators, with EU citizens failing to register"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0883", "resolved": true, "raised_by_paper": true, "how": "Distinguishes de facto from formal independence and treats design reform as one of several interventions"},
+  {"id": "O2", "ref": "OB-0939", "resolved": false, "raised_by_paper": false, "how": "Cross-national associations between EMB conditions and integrity may reflect better-governed states having both; not addressed"},
+  {"id": "O3", "text": "Survey responses from EMBs and their staff are self-selected and may not represent weaker or less open bodies", "resolved": false, "raised_by_paper": false, "how": "Not mentioned in the post (acknowledged in the journal introduction)"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "significantly higher integrity", "where": "findings"},
+  {"id": "Q2", "text": "the largest peacetime logistical operation", "where": "introduction"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Brings personnel and workforce conditions into a long-standing EMB independence agenda; the independence finding itself was already shown by Birch and van Ham.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Two apt cases plus comparative survey data, but no working examples of reforms that improved EMB workforce conditions.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 2, "reason": "Recommendations (independence, capacity, gender balance, less stress, staff voice) are goals without instruments, sequencing or a test.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 3, "reason": "Handles the formal-versus-real independence objection, but leaves causation and sample representativeness open.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Short academic blog summary; plain, measured, British spelling, opens with a news hook."}
+}

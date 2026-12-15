@@ -1,0 +1,50 @@
+{
+  "source_id": "DG33", "scorer": "A", "read_depth": "full", "first_public": "2025-04-17", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1192", "use": "Pilot satisfaction, trust and launch cost figures that show Direct File was liked and cheap"},
+    {"id": "C2", "text": "Once fully operating, Direct File was estimated to save taxpayers about $11 billion a year and unlock about $12 billion in unclaimed benefits", "kind": "statistic", "use": "Main evidence of the value destroyed by ending the programme",
+     "verdict": "fits", "note": "Reported accurately as an estimate (Code for America / Economic Security Project); it is a 2029 projection assuming about 50m switchers against 140k pilot users",
+     "sources": [{"url": "https://economicsecurityproject.org/wp-content/uploads/240310-The-Impact-of-Direct-File-by-the-Numbers.pdf", "title": "Economic Security Project, The Impact of Direct File by the Numbers", "date": "2024-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Intuit and the tax-preparation industry have lobbied for decades to block a free government tax filing option", "kind": "empirical", "use": "Supplies the motive for killing a popular product",
+     "verdict": "fits", "note": "ProPublica documented two decades of Intuit lobbying and the Free File deal's no-compete clause; later reporting shows continued spending to end Direct File",
+     "sources": [{"url": "https://www.propublica.org/article/inside-turbotax-20-year-fight-to-stop-americans-from-filing-their-taxes-for-free", "title": "ProPublica, Inside TurboTax's 20-Year Fight to Stop Americans From Filing Their Taxes for Free", "date": "2019-10-17", "stance": "supports", "read": true},
+                 {"url": "https://news.bloomberglaw.com/bankruptcy-law/tax-prep-gop-aligned-groups-lobby-to-end-irs-direct-file", "title": "Bloomberg Law, Tax Prep, GOP-Aligned Groups Lobby to End IRS Direct File", "date": "2025-10-23", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "DOGE has effectively eliminated 18F and the US Digital Service as civic tech capacity", "kind": "empirical", "use": "Places the Direct File decision in a wider dismantling of government tech capacity",
+     "verdict": "fits", "note": "GSA eliminated 18F on 1 March 2025 and USDS was turned into DOGE, with legacy staff fired or resigning",
+     "sources": [{"url": "https://nextgov.com/people/2025/03/gsa-eliminates-18f/403400", "title": "Nextgov, GSA eliminates 18F", "date": "2025-03-01", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "About one in four Direct File users had not filed the previous year, a higher rate than any other filing option", "kind": "statistic", "use": "Supports the claim that Direct File drew low-income non-filers into benefits delivered through the tax system",
+     "verdict": "unverifiable", "note": "No source located dated before the post; the Economic Security Project usage analysis read does not report the non-filer share"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "ProPublica, Inside TurboTax's 20-Year Fight to Stop Americans From Filing Their Taxes for Free", "url": "https://www.propublica.org/article/inside-turbotax-20-year-fight-to-stop-americans-from-filing-their-taxes-for-free", "date": "2019-10-17", "relation": "Established the industry-capture account of free filing that the post applies to Direct File's end", "found_by": "terms"},
+    {"id": "P2", "title": "Pamela Herd and Donald Moynihan, Administrative Burden: Policymaking by Other Means", "url": "https://www.russellsage.org/node/14840", "date": "2018-12", "relation": "Author's own framework in which burdens and their removal are political choices; the post applies it to tax filing", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Economic Security Project, The Impact of Direct File by the Numbers", "url": "https://economicsecurityproject.org/wp-content/uploads/240310-The-Impact-of-Direct-File-by-the-Numbers.pdf", "date": "2024-03", "relation": "Source of the value case the post repeats", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0199", "relation": "describes"},
+    {"id": "K2", "ref": "K-0403", "relation": "extends"},
+    {"id": "K3", "ref": "K-0427", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0635", "apt": true, "note": "Healthcare.gov failure led to USDS and 18F, the capacity now being removed"},
+    {"id": "A2", "name": "Free government tax filing in other countries", "kind": "case", "apt": true, "note": "Apt but only gestured at; no country named or compared"},
+    {"id": "A3", "name": "IRS Free File Alliance agreement (2002-)", "kind": "institution", "apt": true, "note": "Apt history of the industry substitute and its no-compete terms"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1291", "resolved": false, "raised_by_paper": true, "how": "Says cost was small and value high, relying on full-scale projections rather than pilot-scale cost per return"},
+    {"id": "O2", "text": "Direct File served only simple returns and most eligible taxpayers never used it", "resolved": true, "raised_by_paper": true, "how": "Argues this reflects deliberate early product scope and that coverage was expanding year on year (12 to 25 states, data import added)"},
+    {"id": "O3", "text": "The private Free File programme already offers free filing, so a public product duplicates it", "resolved": false, "raised_by_paper": false, "how": "Free File's low take-up is not used to answer this directly"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Tech for good not welcome in the Trump administration", "where": "subtitle"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies the established industry-capture and burden accounts to Direct File's cancellation; a timely case, not a new idea.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "Apt anchors in Healthcare.gov and the Free File history; foreign free filing is gestured at without cases.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Calls to object, document lessons and keep pushing for public tech; no mechanism to protect such services from cancellation.", "refs": ["Q1", "O1"]},
+    "resilience": {"score": 2, "reason": "Answers the limited-scope objection but not pilot-scale cost per return or the private-substitute argument.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Fast advocacy blog post, quotes from former staff, partisan framing in headings; plain sentences with some rhetorical punch"}
+}

@@ -1,0 +1,44 @@
+{
+  "source_id": "DG70", "scorer": "A", "read_depth": "full", "first_public": "2015-03-29", "first_public_basis": "GDS blog post date",
+  "claims": [
+    {"id": "C1", "text": "Replacing Directgov and Business Link with GOV.UK alone saves more than GBP 60m a year", "kind": "statistic",
+     "use": "Main evidence that shared platforms cut cost, offered as proof of the GaaP case",
+     "verdict": "unverifiable", "note": "Only government-reported figures exist; the 2013 official figure read was 'up to GBP 50m a year'; no independent source for GBP 60m found",
+     "sources": [{"url": "https://gov.uk/government/news/govuk-1-year-old-and-improving-all-the-time", "title": "Cabinet Office, GOV.UK 1 year old", "date": "2013-10-18", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "GOV.UK Verify is a working cross-government identity platform, first of its kind, already used by HMRC, DEFRA and BIS", "kind": "empirical",
+     "use": "Second exemplar showing platforms are already delivering",
+     "verdict": "superseded", "note": "True in early 2015 (HMRC, DEFRA Rural Payments and BIS Redundancy Payments connected in beta); NAO 2019 found adoption and success far below forecast and the IPA recommended closure",
+     "sources": [{"url": "https://identityassurance.blog.gov.uk/2015/01/05/services-planning-to-use-gov-uk-verify-update/", "title": "GDS, Services planning to use GOV.UK Verify: update", "date": "2015-01-05", "stance": "supports", "read": true},
+                 {"url": "https://www.nao.org.uk/press-release/investigation-into-verify/", "title": "NAO, Investigation into Verify (press release)", "date": "2019-03-05", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "O'Reilly, Government as a Platform (Open Government / Innovations)", "url": "https://direct.mit.edu/itgg/article/6/1/13/9649/Government-as-a-Platform", "date": "2010", "relation": "Coined the concept; the post credits it and adapts it to shared cross-government components in the UK", "found_by": "terms"},
+    {"id": "P2", "title": "NAO, Digital Britain One: shared infrastructure and services for government online", "url": "https://www.nao.org.uk/reports/digital-britain-one-shared-infrastructure-and-services-for-government-online/", "date": "2011-12", "relation": "Earlier audit case for shared online infrastructure across departments (Directgov, Business Link, Gateway)", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Pope, Playbook: Government as a Platform (Ash Center)", "url": "https://ash.harvard.edu/publications/playbook-government-platform", "date": "2019-11", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0021", "relation": "extends"},
+    {"id": "K2", "ref": "K-0414", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0607", "kind": "case", "apt": true, "note": "GOV.UK replacing Directgov and Business Link: apt example of a shared publishing platform"},
+    {"id": "A2", "ref": "PR-0062", "kind": "case", "apt": true, "note": "Verify cited as live platform; apt as of 2015 though later failed"},
+    {"id": "A3", "ref": "PR-0118", "kind": "institution", "apt": true, "note": "O'Reilly's GaaP framing adapted to UK"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1210", "resolved": false, "raised_by_paper": false, "how": "Not addressed: no mandate or incentive for departmental adoption"},
+    {"id": "O2", "ref": "OB-1470", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O3", "ref": "OB-0024", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Siloed approaches to transformation don't work.", "where": "Opening"},
+             {"id": "Q2", "text": "a common core infrastructure of shared digital systems, technology and processes", "where": "Definition"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies O'Reilly's 2010 concept to UK shared components, building on earlier shared-infrastructure thinking; little beyond a UK programme announcement.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Anchored in real UK platforms (GOV.UK, Verify) that were reasonable exemplars at the time.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Names the idea and candidate platforms (payments, case management, booking) but gives no funding, governance, adoption mandate or standards; details deferred.", "refs": ["Q2", "C2"]},
+    "resilience": {"score": 1, "reason": "No objections raised; the adoption problem that later sank Verify is not anticipated.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short official blog announcement: confident, upbeat, promissory; links to related posts; human-typical institutional voice."}
+}

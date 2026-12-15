@@ -1,0 +1,52 @@
+{
+  "source_id": "DG08", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-10", "first_public_basis": "Australian Journal of Public Administration, accepted 24 Oct 2023 (early view); vol 82(4) 2023",
+  "claims": [
+    {"id": "C1", "text": "Australia's Digital Service Standard (2015) required new or redesigned services to pass staged Alpha, Beta and Live assessments against its criteria, with reports published by the DTA", "kind": "empirical", "use": "Defines the stage-gate instrument the paper evaluates",
+     "verdict": "fits", "note": "DTA guidance describes staged checkpoints with published reports; iTnews confirms mandatory assessment of in-scope services",
+     "sources": [{"url": "https://dta.gov.au/node/131", "title": "DTA: Staged assessments", "date": "2017", "stance": "supports", "read": true},
+                 {"url": "https://www.itnews.com.au/news/dta-reviews-digital-service-standard-474689", "title": "iTnews: DTA reviews digital service standard", "date": "2017-10-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Only about 45 DSS assessments were published from 2015 to 2021, peaking early and falling to one in 2021, with about 98% passing", "kind": "statistic", "use": "Core dataset behind the findings of weak uptake and toothless gates",
+     "verdict": "unverifiable", "note": "Drawn from DTA web pages not re-counted here; the paper itself gives 45 vs 46 assessments, 98% vs over 95% pass, and two different peak years",
+     "sources": []},
+    {"id": "C3", "text": "Fifteen large federal agencies had no published assessment, showing the DSS was not broadly adopted", "kind": "causal", "use": "Basis for the 'broader adoption' recommendation",
+     "verdict": "overstated", "note": "DTA ran in-flight assessments alongside staged ones and only encouraged agencies to share those reports for publication, so absence from the website need not mean non-use; the paper notes this as a limitation",
+     "sources": [{"url": "https://dta.gov.au/blog/in-flight-assessment-model", "title": "DTA: In-flight assessments", "date": "2017", "stance": "contradicts", "read": true},
+                 {"url": "https://www.itnews.com.au/news/dta-reviews-digital-service-standard-474689", "title": "iTnews: DTA reviews digital service standard", "date": "2017-10-04", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "OECD OPSI, Innovation Facets Brief: Innovation Portfolios", "url": "https://oecd-opsi.org/wp-content/uploads/2021/10/OECD-Innovation-Facets-Brief-Innovation-Portfolios-2021.pdf", "date": "2021-10", "relation": "Already applies portfolio management across innovation types to the public sector; the paper applies it to one gate standard and adds profiling by newness and degree", "found_by": "institution"},
+    {"id": "P2", "title": "Cooper, Stage-Gate systems: a new tool for managing new products", "url": "https://www.sciencedirect.com/science/article/pii/000768139090040I", "date": "1990", "relation": "Source of the stage-and-gate process model, including kill gates", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Project governance and portfolio management in government digitalization (Transforming Government)", "url": "https://emerald.com/insight/content/doi/10.1108/TG-11-2018-0068/full/html", "date": "2019", "relation": "Portfolio and project governance applied to government digitalisation", "found_by": "terms"},
+    {"id": "P4", "title": "Patterson, Managing digital innovation projects (POMS conference)", "url": "https://www.slideshare.net/EricPatterson16/managing-digital-innovation-projects-poms-conference-presentation-12-dec-2017", "date": "2017-12", "relation": "Author's earlier presentation of the same analysis", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Profiled stage-gate innovation management for digital service standards", "description": "Tailor government digital service gates by service newness and innovation degree, give gates power to stop projects, and extend them across agencies, applying private-sector innovation process and portfolio management", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0601", "apt": true, "note": "The UK GDS service standard that the Australian DSS copied"},
+    {"id": "A2", "name": "Stage-gate new product development (Cooper)", "kind": "analogy", "apt": true, "note": "Private-sector model the paper tests the DSS against"},
+    {"id": "A3", "name": "Australian Treasury Two-Gate ICT investment approval process", "kind": "institution", "apt": true, "note": "Parallel government gate process, noted as an alternative route agencies use"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A near-universal pass rate may reflect selective publication or box-ticking rather than success", "resolved": false, "raised_by_paper": true, "how": "Named as a limitation; not tested"},
+    {"id": "O2", "text": "Using only published assessments, with no interviews, cannot show how teams actually used the standard", "resolved": false, "raised_by_paper": true, "how": "Acknowledged limitation"},
+    {"id": "O3", "text": "Agencies use their own gate processes, so absence from the DTA site need not mean the standard was ignored", "resolved": false, "raised_by_paper": true, "how": "Noted but uptake conclusions kept"},
+    {"id": "O4", "text": "If agencies self-profile their projects, they can classify them as incremental to skip stages", "resolved": false, "raised_by_paper": false, "how": "Who assigns the profile is not specified"},
+    {"id": "O5", "text": "Gates that can stop projects clash with ministerial commitments and sunk-cost politics, so they may never be used", "resolved": false, "raised_by_paper": false, "how": "No enforcement design or authority for stopping projects"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "gates with no teeth", "where": "Digital Marketplace case"},
+    {"id": "Q2", "text": "Innovation management techniques are emerging but remain immature in the public sector", "where": "Points for practitioners"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A new application of stage-gate and portfolio management to an evaluated government standard; OECD had already brought portfolio thinking to public innovation.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable anchors in UK GDS, Cooper's stage-gate and Treasury's two-gate process, without evidence that profiled gates work in government.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Four improvements are sketched (profiling, tailored stages, gates that stop projects, wider adoption) but who profiles and who enforces stops are missing.", "refs": ["K1", "Q1", "O4", "O5"]},
+    "resilience": {"score": 2, "reason": "Honest about data limits but resolves none; gaming of profiles and political limits on stopping projects are not raised.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Conventional management-journal prose with tables and case boxes; some internal numeric inconsistencies; low drama."}
+}

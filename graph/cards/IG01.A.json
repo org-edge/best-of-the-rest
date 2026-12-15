@@ -1,0 +1,215 @@
+{
+ "source_id": "IG01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-12-02",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Anthropic published four papers on 30 November reporting that unreleased Claude models helped find a theoretical quantum algorithm against the lattice maths behind ML-KEM and ML-DSA, not a practical attack",
+   "kind": "empirical",
+   "use": "the triggering event showing frontier AI can reach internet-security-relevant capability",
+   "verdict": "fits",
+   "note": "Four papers with Lean proofs; independent cryptographers called the attack's scale 'galactic'; recommendation is to keep migrating to PQC.",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+     "title": "The Hacker News: Anthropic's AI discovers new attack on lattice cryptography",
+     "date": "2026-12-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Capabilities that could break internet security sit with a few private AI labs and no institutions exist to scrutinise them",
+   "kind": "causal",
+   "use": "the governance gap the post asks to fill",
+   "verdict": "overstated",
+   "note": "Concentration is real, but Anthropic pre-disclosed to a 21-member independent cryptographer group and the US government before publishing, and an international AISI network already tests models.",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+     "title": "The Hacker News: Anthropic's AI discovers new attack on lattice cryptography",
+     "date": "2026-12-01",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.nist.gov/document/international-network-ai-safety-institutes-mission-statement",
+     "title": "International Network of AI Safety Institutes mission statement",
+     "date": "2024-11-21",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The IETF answered the Snowden disclosures with RFC 7258 (BCP 188, May 2014), declaring pervasive monitoring a technical attack",
+   "kind": "precedent",
+   "use": "the model of distributed technical governance the post holds up",
+   "verdict": "fits",
+   "note": "RFC 7258 published May 2014 as BCP 188.",
+   "sources": [
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc7258",
+     "title": "RFC 7258: Pervasive Monitoring Is an Attack",
+     "date": "2014-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The International Network of AI Safety Institutes, launched November 2024 on the Seoul Statement of Intent, covers research, testing, guidance and inclusion",
+   "kind": "empirical",
+   "use": "the institutions the post proposes as nodes",
+   "verdict": "fits",
+   "note": "Launched 21 November 2024 in San Francisco with ten members; four priority areas as stated.",
+   "sources": [
+    {
+     "url": "https://www.nist.gov/document/international-network-ai-safety-institutes-mission-statement",
+     "title": "International Network of AI Safety Institutes mission statement",
+     "date": "2024-11-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Konstantinos Komaitis, AI governance needs an internet-style network, not a global overseer (Tech Policy Press)",
+   "url": "https://techpolicy.press/ai-governance-needs-an-internet-style-network-not-a-global-overseer",
+   "date": "2026-10-13",
+   "relation": "Author's own piece seven weeks earlier: same IETF/CERT analogy, AI safety institutes as nodes, common evaluation and disclosure standards. The post adds the cryptography trigger and the Snowden case.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Kerry, Meltzer, Renda and Wyckoff, Network architecture for global AI policy (Brookings)",
+   "url": "https://www.brookings.edu/articles/network-architecture-for-global-ai-policy",
+   "date": "2025-02-10",
+   "relation": "Network-of-networks AI governance modelled on internet governance, including the AISI network.",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0143",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "AI safety institutes as nodes of an IETF-style technical community",
+   "description": "Distributed governance of frontier-AI security discoveries through a shared technical community (independent scrutiny, pre-disclosure, evaluation and incident standards) with safety institutes as institutional nodes rather than government evaluators",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "IETF response to Snowden (Perpass, STRINT workshop, RFC 7258)",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt for community norm-setting, though the IETF controls protocols while AI labs' capabilities are not standards it can amend."
+  },
+  {
+   "id": "A2",
+   "name": "International Network of AI Safety Institutes (2024-)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Existing body proposed as nodes."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The IETF did not stop surveillance and its arrangements left power imbalances in place",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded without a remedy."
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0258",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "Thin pre-disclosure channels to independent experts and governments already exist, so the gap is narrower than claimed",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "text": "Labs have commercial and security incentives to withhold dangerous discoveries from a voluntary community",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "It was, quite literally, a distributed response to a distributed problem.",
+   "where": "Snowden section"
+  },
+  {
+   "id": "Q2",
+   "text": "No single AI laboratory should be the sole authority",
+   "where": "proposals"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the author's October 2026 Tech Policy Press argument and the Brookings network-of-networks proposal; new only in the cryptography trigger and Snowden case.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "The IETF post-Snowden case is described accurately and is a reasonable parallel for norm-setting, but its fit to private lab capabilities is loose; one other precedent.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Five lessons are goals (shared understanding, scrutiny, standards, participation, inclusion) with no convenor, membership, authority or funding specified.",
+   "refs": [
+    "K2",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Concedes the IETF's limits without answer and does not address enforceability, lab incentives or existing disclosure channels.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Substack essay; short paragraphs, rhetorical contrasts ('regulation vs governance'), a numbered list of lessons, punchy closing line."
+ }
+}

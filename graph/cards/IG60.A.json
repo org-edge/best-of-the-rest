@@ -1,0 +1,51 @@
+{
+  "source_id": "IG60", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-06", "first_public_basis": "Southampton ePrints accepted version of the CACM viewpoint (accepted June 2019); the authors' fuller CIGI paper of Dec 2018 is listed as prior work",
+  "claims": [
+    {"id": "C1", "text": "Brazil's new general data protection law is very similar to the GDPR, showing the Brussels model spreading", "kind": "empirical",
+     "use": "Evidence that the Brussels Bourgeois Internet is an exportable model competing for influence",
+     "verdict": "fits", "note": "IAPP comparison calls LGPD very similar to GDPR in context, structure and rationale, with some differences",
+     "sources": [{"url": "https://iapp.org/news/a/gdpr-matchup-brazils-general-data-protection-law", "title": "GDPR matchup: Brazil's General Data Protection Law (IAPP)", "date": "2018-10-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Uganda's tax on social media/Internet use led to a large fall in Internet subscriptions", "kind": "causal",
+     "use": "Shows paternalist control measures shaping access, and the cost of non-open models",
+     "verdict": "fits", "note": "UCC data reported about 3 million fewer Internet users in the quarter after the July 2018 OTT tax",
+     "sources": [{"url": "https://thenextweb.com/news/uganda-loses-5-million-internet-users-as-a-result-of-social-media-tax", "title": "Uganda loses millions of internet users as a result of social media tax (TNW)", "date": "2019-02-18", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Russia was preparing to test its cyberdefences by temporarily disconnecting from the global Internet", "kind": "empirical",
+     "use": "Illustrates state moves toward a sovereign, separable national Internet",
+     "verdict": "fits", "note": "Feb 2019 reports of a planned Runet isolation test tied to the sovereign-internet bill",
+     "sources": [{"url": "https://www.npr.org/2019/02/11/693538900/russia-is-considering-an-experiment-to-disconnect-from-the-internet", "title": "Russia is considering an experiment to disconnect from the Internet (NPR)", "date": "2019-02-11", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Drake, Cerf and Kleinwächter, Internet Fragmentation: An Overview (WEF)", "url": "https://weforum.org/publications/internet-fragmentation-an-overview", "date": "2016-01-23", "relation": "Maps technical, governmental and commercial fragmentation; O'Hara and Hall instead group the drivers into competing value-laden visions with geographic exemplars", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mueller, Will the Internet Fragment? Sovereignty, Globalization and Cyberspace", "url": "", "date": "2017", "relation": "Argues 'fragmentation' is the wrong frame and stresses sovereignty; the source engages and partly rejects this", "found_by": "snowball"},
+    {"id": "P3", "title": "O'Hara and Hall, Four Internets: The Geopolitics of Digital Governance (CIGI Paper 206)", "url": "https://www.cigionline.org/publications/four-internets-geopolitics-digital-governance/", "date": "2018-12", "relation": "The authors' own fuller first statement of the same four-model typology; this viewpoint condenses it, so novelty is judged on the idea against others' work", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Four Internets (competing value models of Internet governance)", "description": "Internet governance as rivalry among ideological visions: open (Silicon Valley), commercial (Washington DC), bourgeois-regulated (Brussels), paternal (Beijing), plus a parasitic spoiler (Moscow)", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0388", "relation": "extends"},
+    {"id": "K3", "ref": "K-0473", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0240", "apt": true, "note": "GDPR and its emulation (Brazil) as the Brussels model in action"},
+    {"id": "A2", "ref": "PR-0786", "apt": true, "note": "Planned Runet isolation test"},
+    {"id": "A3", "ref": "PR-0008", "apt": true, "note": "Social credit pilots cited cautiously as a possible paternal-model tool"},
+    {"id": "A4", "ref": "PR-0281", "apt": true, "note": "Open TCP/IP layering versus earlier proprietary protocols (AppleTalk, DECnet, AOL-Prodigy walls)"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "'Fragmentation' is the wrong frame: network effects keep the Internet compatible and the issue is sovereignty (Mueller)", "resolved": true, "raised_by_paper": true, "how": "Agrees it may not fragment but argues the models project values and foreign policy beyond sovereignty, and network effects are not a guarantee"},
+    {"id": "O2", "text": "Values belong only in upper layers; the IP layer is neutral (Cerf)", "resolved": true, "raised_by_paper": true, "how": "Argues protocol choices such as non-backward-compatible IPv6 carry values at lower levels"},
+    {"id": "O3", "text": "Interoperability is value-neutral", "resolved": true, "raised_by_paper": true, "how": "Shows openness itself reflects a libertarian vision"},
+    {"id": "O4", "text": "The four models are ideal types that blur in practice (the US and EU mix commercial and regulatory traits, China's model is also commercial), so the typology may not predict behaviour", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "ref": "OB-1080", "resolved": false, "raised_by_paper": false, "how": "Its call to accept diversity while preserving open standards does not change states' incentives"}
+  ],
+  "quotes": [{"id": "Q1", "text": "the wrong word with which to approach this problem", "where": "quoting Mueller"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A new framing that recasts fragmentation (WEF 2016, Mueller 2017) as rivalry among value-laden models with named exemplars; the typology is the authors' own from their 2018 CIGI paper.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Each model is tied to apt working cases: GDPR and its emulation, Runet isolation, social credit pilots and the history of open versus proprietary protocols.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Its prescription is to accept diversity while preserving open standards and dignity, with no institution or process for doing so.", "refs": ["K1", "O5"]},
+    "resilience": {"score": 3, "reason": "Answers Mueller and Cerf directly, but the ideal-type objection and the incentives gap behind its prescription stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short viewpoint; lively labels (Brussels Bourgeois, Moscow Spoiler), mixed sentence lengths, some irony; UK spelling."}
+}

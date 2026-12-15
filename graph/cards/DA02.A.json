@@ -1,0 +1,48 @@
+{
+  "source_id": "DA02", "scorer": "A", "read_depth": "full", "first_public": "2005-02", "first_public_basis": "SSRN v1 posted 16 Feb 2005 (journal version U Pa L Rev 154(3), Jan 2006)",
+  "claims": [
+    {"id": "C1", "text": "Prosser's four privacy torts (1960) summarised tort cases only and do not cover constitutional, statutory or information-age privacy problems", "kind": "empirical", "use": "Establishes the gap the taxonomy is built to fill",
+     "verdict": "fits", "note": "Prosser's four torts were a summary of case law on intrusion, disclosure, false light and appropriation; he admitted inconsistency in the cases",
+     "sources": [{"url": "https://plato.stanford.edu/archives/win2006/entries/privacy/", "title": "Stanford Encyclopedia of Philosophy: Privacy (Winter 2006 archive)", "date": "2006", "stance": "supports", "read": true},
+                 {"url": "https://papers.ssrn.com/abstract=667622", "title": "Solove, A Taxonomy of Privacy (SSRN abstract)", "date": "2005-02", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Aggregating individually public records can itself harm privacy, as the Supreme Court recognised for FBI rap sheets in Reporters Committee (1989)", "kind": "precedent", "use": "Key example that the secrecy paradigm misses harms the taxonomy names (aggregation)",
+     "verdict": "fits", "note": "Court held compiled rap sheets carry a substantial privacy interest ('practical obscurity') though the underlying records are public",
+     "sources": [{"url": "https://www.law.cornell.edu/supremecourt/text/489/749", "title": "DOJ v. Reporters Committee for Freedom of the Press, 489 U.S. 749 (1989)", "date": "1989-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Prosser, Privacy (48 Cal. L. Rev. 383)", "url": "", "date": "1960", "relation": "Four-tort classification of privacy harms; Solove widens to 16 harms across tort, constitutional and statutory law", "found_by": "terms"},
+    {"id": "P2", "title": "DeCew, In Pursuit of Privacy: Law, Ethics and the Rise of Technology (privacy as a cluster concept)", "url": "https://plato.stanford.edu/archives/win2006/entries/privacy/", "date": "1997", "relation": "Cluster account with three interests (information, access, decisions); Solove rejects any common core and maps activities that cause harm", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Solove, Conceptualizing Privacy (90 Cal. L. Rev. 1087)", "url": "", "date": "2002", "relation": "Author's own earlier pragmatic, family-resemblance method; the taxonomy is its application", "found_by": "snowball"},
+    {"id": "P4", "title": "Nissenbaum, Privacy as Contextual Integrity (79 Wash. L. Rev. 119)", "url": "https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10", "date": "2004", "relation": "Rival unified framework that also rejects the public/private dichotomy for public surveillance; Solove offers a plural harm list instead of one norm-based test", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Westin, Privacy and Freedom", "url": "", "date": "1967", "relation": "Earlier typology of privacy states; Solove finds such categories too broad for law", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Taxonomy of privacy harms (Solove)", "description": "Privacy treated as a family of distinct harmful activities in four groups (information collection, processing, dissemination, invasion; 16 harms) rather than one essence, to guide courts and lawmakers", "relation": "proposes"},
+    {"id": "K2", "name": "Secrecy paradigm of privacy", "description": "View that privacy protects only concealed information, so anything exposed to others or in public loses protection", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Prosser's four privacy torts in US tort law", "kind": "institution", "apt": true, "note": "Working legal classification the taxonomy extends and contrasts with"},
+    {"id": "A2", "name": "DOJ v. Reporters Committee (1989) practical obscurity of compiled records", "kind": "case", "apt": true, "note": "Court recognising aggregation harm from public records"},
+    {"id": "A3", "name": "US privacy statutes (ECPA, FOIA privacy exemptions, rape shield laws, evidentiary privileges)", "kind": "institution", "apt": true, "note": "Used to show the law already protects several of the harms beyond tort"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "If privacy is only a set of distinct harms, the umbrella term privacy is redundant", "resolved": true, "raised_by_paper": true, "how": "Argues the harms share family resemblances, so the common term stays useful"},
+    {"id": "O2", "text": "Consent removes most of these activities from being privacy violations", "resolved": true, "raised_by_paper": true, "how": "Treats consent within each harm and argues opt-out consent is not informed consent (exclusion, secondary use)"},
+    {"id": "O3", "text": "A descriptive taxonomy gives courts no normative test for how much weight each privacy harm deserves against competing interests", "resolved": false, "raised_by_paper": true, "how": "Says privacy need not always win and must be balanced, but supplies no weighting method"},
+    {"id": "O4", "text": "A unified norm-based theory such as contextual integrity explains the same harms more parsimoniously than a list of sixteen", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Privacy is a concept in disarray.", "where": "Introduction"},
+    {"id": "Q2", "text": "Privacy problems, however, are caused not by technology alone", "where": "Conclusion"},
+    {"id": "Q3", "text": "This does not mean that privacy should always win in the balance", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 4, "reason": "A harm-by-activity map across all of privacy law is new against Prosser's tort list, DeCew's cluster and Westin's states; it applies the author's own 2002 method and competes with contextual integrity.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 5, "reason": "Each category is tied to working legal precedents: Prosser's torts, Reporters Committee and a range of statutes.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Deliberately descriptive: it names problems for courts and legislators but proposes no rules, tests or institutions.", "refs": ["Q2", "Q3", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers the redundancy and consent objections, but leaves the weighting problem open and does not face a unified rival theory.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long, orderly law-review prose; short declarative topic sentences, heavy footnoting, few rhetorical devices."}
+}

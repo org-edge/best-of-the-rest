@@ -1,0 +1,64 @@
+{
+ "source_id": "DG54", "scorer": "A", "read_depth": "full",
+ "first_public": "2025-09-25", "first_public_basis": "EA Forum post date (draft)",
+ "claims": [
+  {"id": "C1", "text": "Digital government reforms from Sao Paulo to India cut delivery costs by up to 95%, sped benefits by 20%, returned as much as 27:1 and can swing trust by 70 points", "kind": "statistic",
+   "use": "opening evidence of the size of the payoff from fixing government operations",
+   "verdict": "unverifiable",
+   "note": "Quoted from a LinkedIn post by a Bloomberg Philanthropies executive with no underlying studies; no original source for these figures could be found.",
+   "sources": []},
+  {"id": "C2", "text": "California's Water Data Collaborative saved utilities over $20 million and produced the first statewide water efficiency benchmarks", "kind": "empirical",
+   "use": "the proof case that the ARGO public data utility model works",
+   "verdict": "unverifiable",
+   "note": "The collaborative and its ARGO-built platform exist, and California did adopt water-use objectives, but no independent source gives the $20m figure or credits the benchmarks to the collaborative.",
+   "sources": [
+    {"url": "https://www.datacollaboratives.org/cases/california-data-collaborative-cadc-coalition-of-water-utilities.html", "title": "GovLab Data Collaboratives: California Data Collaborative case", "date": "2018", "stance": "context", "read": true},
+    {"url": "https://www.bewaterwise.com/assets/2018icp--argo.pdf", "title": "ARGO final report, 2018 Innovative Conservation Program (Flip My Lawn)", "date": "2019-07", "stance": "context", "read": true}
+   ]},
+  {"id": "C3", "ref": "CL-0189", "use": "Estonia's X-Road as an example that interoperable data exchange makes digital services near-universal"},
+  {"id": "C4", "text": "MOSIP, an open-source digital ID framework, has been deployed in the Philippines and Morocco", "kind": "empirical",
+   "use": "example of a reusable open digital public good adopted by governments",
+   "verdict": "fits",
+   "note": "Both countries built national ID or civil registration systems on MOSIP (Philippines ~78m registrations by 2023).",
+   "sources": [
+    {"url": "https://www.biometricupdate.com/202308/a-tale-of-two-mosip-implementations-philippines-and-morocco", "title": "Biometric Update: A tale of two MOSIP implementations, Philippines and Morocco", "date": "2023-08-03", "stance": "supports", "read": true}
+   ]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Tim O'Reilly: Government as a Platform", "url": "https://direct.mit.edu/itgg/article/6/1/13/9649/Government-as-a-Platform", "date": "2010", "relation": "Shared, open government data and services as infrastructure others build on; DG54 adds a nonprofit utility operator", "found_by": "graph"},
+  {"id": "P2", "title": "Verhulst and Sangokoya (GovLab): Data Collaboratives, exchanging data to improve people's lives", "url": "https://www.datacollaboratives.org/", "date": "2015", "relation": "Pooled data across organisations for public value; DG54's data collaborative mechanism is this idea", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Locke: The (California) case for State Capacity as an EA cause area", "url": "https://forum.effectivealtruism.org/posts/wBre7Rm6tBzKbZ86B/the-california-case-for-state-capacity-as-an-ea-cause-area", "date": "2022-08-04", "relation": "Same author already proposed EA funding for shared public data infrastructure and data collaboratives", "source_ref": "DG53", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Nonprofit public data utility", "description": "A nonprofit shared-service operator that pools local governments' data through collaboratives and open standards, turning administrative data into public dashboards, modelled on public water utilities", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0021", "relation": "extends"},
+  {"id": "K3", "ref": "K-0029", "relation": "describes"},
+  {"id": "K4", "ref": "K-0004", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0011", "apt": true, "note": "Interoperable data exchange across agencies"},
+  {"id": "A2", "ref": "PR-0060", "apt": true, "note": "Open-source DPG reused across countries"},
+  {"id": "A3", "ref": "PR-0016", "apt": true, "note": "Open APIs enabling third-party services"},
+  {"id": "A4", "ref": "PR-0601", "apt": true, "note": "Digital service teams as proof better government tech is possible"},
+  {"id": "A5", "name": "Early twentieth-century public water utilities as model for a data utility", "kind": "analogy", "apt": true, "note": "Loose but fair: shared infrastructure run as a public service; the post does not carry over utility regulation or financing"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "A nonprofit data utility can itself become a rent-seeking or captured monopoly supplier", "resolved": false, "raised_by_paper": true, "how": "Named only as a design goal (stewardship), with no governance mechanism"},
+  {"id": "O2", "ref": "OB-0059", "resolved": false, "raised_by_paper": false, "how": "No funding model beyond catalytic philanthropy"},
+  {"id": "O3", "ref": "OB-1689", "resolved": false, "raised_by_paper": false, "how": "Not discussed"},
+  {"id": "O4", "text": "Sensor vehicles surveying streets collect imagery and location data that raise privacy concerns", "resolved": false, "raised_by_paper": false, "how": "Not discussed"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Kafkaesque equilibrium", "where": "street quality section"},
+  {"id": "Q2", "text": "a handful of cars driving around a city", "where": "SQUID section"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The nonprofit data utility recombines government-as-a-platform and data collaboratives, and repeats the author's own 2022 proposal; the street-survey application is a small addition.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Apt DPI precedents (X-Road, MOSIP, India Stack, GDS) and a fair utility analogy, but none is tied to how the proposed utility would run or be funded.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+  "mechanism": {"score": 3, "reason": "ARGO's parts (collaboratives, a standard platform, nonprofit operator) and the SQUID sensor-car pilot are named, but governance, financing and adoption by governments are missing.", "refs": ["K1", "Q2"]},
+  "resilience": {"score": 1, "reason": "No objection is engaged; capture is mentioned only as a goal, and funding, commons decay and privacy are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Short draft, bullet-heavy and promotional of the author's own projects; leans on borrowed quotes and coined labels ('Kafka Index')."}
+}

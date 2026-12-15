@@ -1,0 +1,52 @@
+{
+ "source_id": "PL11", "scorer": "A", "read_depth": "full",
+ "first_public": "2024-05", "first_public_basis": "SSRN 4826150 v1 posted 29 May 2024 (journal received 15 May 2024); scored text is the IRLE 83 version published online 27 March 2025, which adds 2025 developments",
+ "claims": [
+  {"id": "C1", "text": "Refusal-to-interoperate cases under EU competition law face the Bronner indispensability test, which is hard to satisfy, so antitrust struggles to deliver interoperability", "kind": "empirical",
+   "use": "premise that regulation (the DMA) is better placed than competition law",
+   "verdict": "superseded",
+   "note": "Accurate as of 2024; the CJEU's Android Auto ruling (Feb 2025) held refusal can be abusive without indispensability for platforms built for third parties, which the later version discusses.",
+   "sources": [{"url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250019en.pdf", "title": "CJEU press release 19/25, Case C-233/23 Alphabet and Others (Android Auto)", "date": "2025-02", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "Apple's DMA interoperability compliance relies on a request-based process in which Apple decides case by case, which falls short of Article 6(7)", "kind": "empirical",
+   "use": "central evidence for doubting the DMA will deliver",
+   "verdict": "fits",
+   "note": "The Commission's March 2025 specification decisions imposed nine connected-device features and fixed the request process's documentation, timelines and predictability, consistent with the shortfall.",
+   "sources": [{"url": "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-under-digital-markets-act-facilitate-development-innovative-products-2025-03-19_en", "title": "European Commission, Commission provides guidance under the DMA to facilitate development of innovative products on Apple's platforms", "date": "2025-03", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-0858", "use": "US contrast: refusal-to-deal doctrine too narrow, so interoperability must be legislated"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Kerber and Schweitzer, Interoperability in the Digital Economy (JIPITEC)", "url": "", "date": "2017", "relation": "Compared competition-law and regulatory routes to interoperability; PL11 applies the comparison to mobile ecosystems and DMA compliance", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Cremer, de Montjoye and Schweitzer, Competition Policy for the Digital Era (EC report)", "url": "", "date": "2019-04", "relation": "Argued ex ante interoperability duties may be needed for dominant platforms; PL11 tests whether the DMA realised this", "found_by": "institution"},
+  {"id": "P3", "title": "Bourreau, Kramer and Buiten, Interoperability in Digital Markets (CERRE)", "url": "", "date": "2022", "relation": "Vertical versus horizontal interoperability typology and DMA design; PL11 adds a compliance assessment of Apple", "found_by": "institution"},
+  {"id": "P4", "title": "Colangelo and Ribera Martinez, Interoperability by Design or Denial? The DMA's Notion of Vertical Interoperability", "url": "https://papers.ssrn.com/abstract=5121387", "date": "2025-02", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0423", "relation": "extends"},
+  {"id": "K2", "ref": "K-0410", "relation": "critiques"},
+  {"id": "K3", "name": "Anti-circumvention enforcement of ex ante interoperability duties", "description": "Regulators must actively specify and police gatekeepers' compliance designs (request processes, fees, security gates) or a mandated interoperability duty adds little beyond antitrust", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "CJEU Android Auto ruling (C-233/23, 2025)", "kind": "case", "apt": true, "note": "competition-law route to platform interoperability"},
+  {"id": "A2", "name": "Bronner essential facilities doctrine", "kind": "case", "apt": true, "note": "traditional refusal-to-supply test"},
+  {"id": "A3", "name": "Apple NFC commitments to the European Commission (2024)", "kind": "case", "apt": true, "note": "Article 102 commitments on contactless payments"},
+  {"id": "A4", "name": "Commission DMA specification decisions on Apple interoperability (March 2025)", "kind": "case", "apt": true, "note": "Article 8(2) proceedings"},
+  {"id": "A5", "name": "US DoJ v Apple smartwatch interoperability allegations (2024)", "kind": "case", "apt": true, "note": "example of degradation"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Security and integrity defences are channelled through the strictly-necessary-and-proportionate test, but the authors concede genuine and strategic restrictions are hard to tell apart."},
+  {"id": "O2", "text": "After Android Auto, competition law can deliver interoperability and the DMA adds little", "resolved": true, "raised_by_paper": true, "how": "Argues antitrust remains ex post and case-specific and requires authorities to design products, so structural interoperability needs regulation."},
+  {"id": "O3", "ref": "OB-0909", "resolved": false, "raised_by_paper": true, "how": "Discussed for horizontal interoperability only; no innovation-incentive analysis for vertical mandates."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Apple's compliance solution largely falls short of meeting the legal requirements", "where": "Section 4"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Applies the established antitrust-versus-regulation interoperability comparison to mobile ecosystems with a fresh, document-based assessment of Apple's compliance.", "refs": ["P1", "P2", "P3", "K3"]},
+  "anchoring": {"score": 4, "reason": "Several apt, current legal precedents across EU and US law.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+  "mechanism": {"score": 3, "reason": "Explains how the DMA provisions and specification procedure should work, but the remedy (operationalise anti-circumvention) is only sketched.", "refs": ["K3", "Q1"]},
+  "resilience": {"score": 3, "reason": "Answers the 'antitrust now suffices' objection; security pretext and innovation effects of vertical mandates stay open.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Formal law-and-economics article, heavily footnoted, cautious and descriptive."}
+}

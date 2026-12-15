@@ -1,0 +1,44 @@
+{
+  "source_id": "DA82", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-02-23", "first_public_basis": "Noema Magazine publication date",
+  "claims": [
+    {"id": "C1", "text": "Britain's 1710 copyright statute was created to protect authors after the printing press concentrated power in publishers", "kind": "precedent",
+     "use": "the historical template for a new legal regime that rebalances power between creators and intermediaries",
+     "verdict": "overstated", "note": "The Stationers' Company lobbied for the Act. Historians (Deazley, Bracha, before 2021) see mixed aims and little effect on authors. It did vest copyright in authors first.",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Statute_of_Anne", "title": "Statute of Anne (Wikipedia, summarising Deazley and Bracha)", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "ref": "CL-2191", "use": "data is relational, so it cannot be individually owned and must be governed collectively"},
+    {"id": "C3", "ref": "CL-0780", "use": "GDPR rights cannot now be delegated to an intermediary, so lawmakers must allow delegation to coalitions"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Delacroix and Lawrence, Bottom-up data trusts", "url": "", "date": "2018", "relation": "already proposed competing member-chosen trusts with fiduciary duties and exit, the core of 'data coalitions'", "source_ref": "DA06", "found_by": "graph"},
+    {"id": "P2", "title": "Element AI and Nesta, Data Trusts: a new tool for data governance", "url": "", "date": "2019", "relation": "proposed a statutory duty on firms to negotiate with data trusts, the 'necessary counterparty' element", "source_ref": "DA28", "found_by": "graph"},
+    {"id": "P3", "title": "Posner and Weyl, Radical Markets, ch. 5 (data as labour, data unions)", "url": "", "date": "2018", "relation": "collective bargaining over data through unions, including withholding", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data coalitions as mandatory bargaining counterparties", "description": "Member-controlled, specially regulated fiduciary intermediaries that firms must negotiate with to use data about any member; coalitions compete for members, decide by direct or delegated vote, and back their terms with collective withdrawal ('strikes')", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0596", "relation": "extends"},
+    {"id": "K3", "ref": "K-0376", "relation": "extends"},
+    {"id": "K4", "ref": "K-0558", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Credit unions and mutual insurers as member-owned fiduciary institutions", "kind": "analogy", "apt": true, "note": "model for coalition governance and regulation"},
+    {"id": "A2", "name": "Labour unions and collective bargaining", "kind": "analogy", "apt": true, "note": "model for strikes and bargaining leverage"},
+    {"id": "A3", "name": "Statute of Anne (1710) and the birth of copyright", "kind": "case", "apt": false, "note": "presented as an author-protection rebalancing; its aims were mixed and publisher-driven (see C1)"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Individual data ownership or sovereignty is the better remedy", "resolved": true, "raised_by_paper": true, "how": "data is entangled across people, so individual ownership cannot work"},
+    {"id": "O2", "text": "Opening data publicly would reduce concentration", "resolved": true, "raised_by_paper": true, "how": "open data favours the firms with the best processing capacity"},
+    {"id": "O3", "ref": "OB-1353", "resolved": false, "raised_by_paper": false, "how": "the mandate addresses enforcement but not free-riding or low membership"},
+    {"id": "O4", "text": "Coalitions could be captured by insiders or become new concentrated intermediaries, with member votes dominated by an active few", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "Data cannot be owned, but must be governed.", "where": "argument against individual ownership"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Competing fiduciary trusts with exit (Delacroix and Lawrence 2018) and a statutory duty to negotiate (Element AI and Nesta 2019) already make up most of the proposal. Prewitt adds the voting and 'strike' framing and a future-history presentation.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "The credit union, mutual and union analogies are reasonable. The copyright origin story is presented more cleanly than the history supports.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "It names three legislative steps (mandatory counterparty, special regulation, delegable GDPR/CCPA rights) and sketches governance, but leaves bargaining rules, scope and the legal basis for strikes unspecified.", "refs": ["K1", "C3", "Q1"]},
+    "resilience": {"score": 2, "reason": "It answers the ownership and open-data alternatives but misses free-riding, capture and voter apathy in the coalitions themselves.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Speculative future-history essay narrated from a 2022 vantage point; fluent, polemical, sweeping historical analogy."}
+}

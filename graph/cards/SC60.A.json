@@ -1,0 +1,43 @@
+{
+  "source_id": "SC60", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-08-09", "first_public_basis": "Journal of Politics online publication (83(4)); an earlier working-paper version could not be confirmed",
+  "claims": [
+    {"id": "C1", "text": "State capacity is multidimensional (extractive, coercive, administrative) and its dimensions are interrelated and mutually reinforcing", "kind": "causal",
+     "use": "Theoretical justification for measuring capacity as one latent variable rather than separate indices",
+     "verdict": "fits", "note": "Besley and Persson model state capacity as joint investments in fiscal and legal capacity; Tilly-style accounts link coercion and extraction",
+     "sources": [{"url": "https://www.nber.org/papers/w13028", "title": "Besley and Persson, The Origins of State Capacity: Property Rights, Taxation and Politics (AER 2009)", "date": "2009-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Indicators of state capacity are empirically hard to separate into distinct dimensions and are well captured by one underlying factor", "kind": "empirical",
+     "use": "Justifies reporting a single Capacity score after multidimensional models failed to converge",
+     "verdict": "fits", "note": "Hendrix's factor analysis of 15 capacity measures found low dimensionality led by a bureaucratic-administrative factor, though two further factors cut across categories",
+     "sources": [{"url": "https://ideas.repec.org/a/sae/joupea/v47y2010i3p273-285.html", "title": "Hendrix, Measuring state capacity: theoretical and empirical implications for the study of civil conflict (JPR 2010)", "date": "2010-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Hendrix, Measuring state capacity: theoretical and empirical implications for the study of civil conflict", "url": "https://ideas.repec.org/a/sae/joupea/v47y2010i3p273-285.html", "date": "2010-05", "relation": "Factor-analysed existing capacity proxies and found low dimensionality; Hanson and Sigman build a Bayesian latent index over 21 indicators, 163 countries and 56 years that handles missing data", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Besley and Persson, The Origins of State Capacity", "url": "https://www.nber.org/papers/w13028", "date": "2007-04", "relation": "Theory of complementary fiscal and legal capacity that the measure operationalises", "found_by": "snowball"},
+    {"id": "P3", "title": "Pemstein, Meserve and Melton, Unified Democracy Scores (latent-variable aggregation of regime indices)", "url": "", "date": "2010", "relation": "Same Bayesian latent-variable approach to aggregating many indicators, applied to democracy rather than capacity", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "extends"},
+    {"id": "K2", "name": "Bayesian latent state capacity index (Capacity)", "description": "A general-purpose annual country measure of state capacity estimated as one latent variable from 21 extractive, coercive and administrative indicators, robust to missing data", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0714", "apt": true, "note": "War-making and extraction as interlinked roots of capacity"},
+    {"id": "A2", "name": "Latent-variable aggregation of governance and regime indicators (Unified Democracy Scores, Arel-Bundock and Mebane)", "kind": "analogy", "apt": true, "note": "Methodological precedent for pooling noisy indicators"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Outcome-based proxies (schooling, mortality, WGI effectiveness) conflate capacity with policy choices and development", "resolved": true, "raised_by_paper": true, "how": "Excludes outcome indicators and focuses the definition on core state functions"},
+    {"id": "O2", "text": "The three dimensions could not be separated empirically, undermining the multidimensional theory", "resolved": true, "raised_by_paper": true, "how": "Reads non-separability as support for interrelated dimensions"},
+    {"id": "O3", "text": "Security personnel counts correlate weakly with the measure, so coercive capacity is poorly captured", "resolved": false, "raised_by_paper": true, "how": "Offers explanations (conflict, quality over headcount) without a fix"},
+    {"id": "O4", "ref": "OB-0952", "resolved": false, "raised_by_paper": false, "how": "Country-level latent index hides within-state variation by agency"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Leviathan's Latent Dimensions", "where": "title"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the latent-variable approach used for democracy scores to state capacity, extending Hendrix's factor analysis to wider coverage; a new application rather than a new concept.", "refs": ["P1", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Anchored in established state-building theory and an apt methodological precedent.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 4, "reason": "A complete, public measurement model with convergent, discriminant and predictive validation, ready for use and testing.", "refs": ["K2", "C2"]},
+    "resilience": {"score": 3, "reason": "Handles the outcome-conflation and dimensionality objections, but weak coercive indicators and within-state variation remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Standard quantitative political science article; plain, even prose, tables and validation sections."}
+}

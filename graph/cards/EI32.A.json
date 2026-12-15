@@ -1,0 +1,49 @@
+{
+  "source_id": "EI32", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-04-22", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Precinct Deviation Analysis shows unusually low turnout in Democratic-leaning Clark County precincts in 2024, with Democrats and Republicans turning out at roughly equal rates, which may point to uncounted ballots or suppression", "kind": "empirical",
+     "use": "The live anomaly the post argues should be investigated rapidly, and the showcase for its method",
+     "verdict": "overstated", "note": "Low Clark turnout is real, but reporting before the post found Republicans out-voted Democrats across almost all age groups, a 54,000 drop in Democratic registration and a nonpartisan surge; these benign explanations undercut the equal-rates premise",
+     "sources": [{"url": "https://thenevadaindependent.com/article/anatomy-of-a-red-wave-how-trump-won-nevada", "title": "Anatomy of a red wave: How Trump won Nevada (Nevada Independent)", "date": "2024-11-10", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Cyber Ninjas' claim of tens of thousands of unexplained extra mail ballots in Maricopa County was a data artefact, not evidence of fraud", "kind": "empirical",
+     "use": "Shows why fraud claims must pass a sanity test and replication",
+     "verdict": "fits", "note": "The 74,243 figure came from comparing early-voting files with different coverage windows; the post attributes it to an outdated list, a detail that differs from the documented cause",
+     "sources": [{"url": "https://www.politifact.com/factchecks/2021/jul/19/donald-trump/no-evidence-74000-ariz-mail-ballots-cast-2020-elec", "title": "No evidence 74,000 Arizona mail ballots were cast without being sent (PolitiFact)", "date": "2021-07-19", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In Monmouth County, NJ (2022), ballots were counted twice and a recount after certification changed the outcome of at least one race", "kind": "empirical",
+     "use": "Proof that real tabulation errors happen and can be fixed after certification if raised quickly",
+     "verdict": "fits", "note": "ES&S admitted a programming error causing double counting; the hand recount reversed the Ocean Township school board result",
+     "sources": [{"url": "https://newjerseyglobe.com/local/monmouth-recount-after-ess-screwup-changes-results-of-2022-election/", "title": "Monmouth recount after ES&S screwup changes results of 2022 election (New Jersey Globe)", "date": "2023-02-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mebane, election forensics toolkit (digit tests and turnout/vote-share models)", "url": "", "date": "2006", "relation": "Established statistical screening of unit-level results; PDA is a simpler registration-based variant", "found_by": "graph"},
+    {"id": "P2", "title": "Klimek et al., Statistical detection of systematic election irregularities (PNAS)", "url": "", "date": "2012-10", "relation": "Turnout and vote-share fingerprinting at unit level, with known false-positive limits", "found_by": "graph"},
+    {"id": "P3", "title": "Stark, Conservative statistical post-election audits", "url": "", "date": "2008", "relation": "Risk-limiting audits, the established route from anomaly to confirmed outcome that the post's audit proposals sit beside", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Humboldt County Election Transparency Project (ballot image auditing)", "url": "", "date": "2008", "relation": "Early public ballot-image audit, the model for the post's preferred audit type", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0392", "relation": "extends"},
+    {"id": "K2", "name": "Staged vetting protocol for election-fraud claims", "description": "Before acting on a fraud claim: sanity test, independent replication, check for visual or statistical distortion, then weigh natural against malicious causes, followed by rapid public-data review and ballot-image audits", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Monmouth County, NJ 2022 double-count and post-certification recount", "kind": "case", "apt": true, "note": "Real error found and fixed after certification"},
+    {"id": "A2", "name": "Cyber Ninjas Maricopa County review (2021)", "kind": "case", "apt": true, "note": "Cautionary case of an unvetted fraud claim"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Precinct turnout gaps have ordinary explanations (differential partisan turnout, registration shifts, demographics), so anomaly screening produces false positives", "resolved": false, "raised_by_paper": true, "how": "Says unproven natural causes should not be accepted as definitive, shifting the burden rather than ruling them out"},
+    {"id": "O2", "text": "Publicising unproven anomalies feeds false fraud narratives and erodes trust in elections", "resolved": true, "raised_by_paper": true, "how": "Vetting steps and repeated debunking of weak claims set a high bar before alleging fraud"},
+    {"id": "O3", "text": "Ballot-image audits depend on the integrity of images and access to them, so they cannot substitute for checks of the paper record", "resolved": false, "raised_by_paper": false, "how": "Not addressed; risk-limiting audits are criticised but the image-integrity issue is not"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Does the claim even make basic sense?", "where": "Step 1: Sanity Test"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The vetting steps and precinct screening restate established election forensics and audit practice (Mebane, Klimek, Stark, ballot-image auditing) for a lay audience.", "refs": ["P1", "P2", "P3", "P4", "K2"]},
+    "anchoring": {"score": 3, "reason": "Apt cases of both a real error and a false claim, but no working precedent for the PDA screen itself.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "A clear four-step process and practical legal timing advice, but the PDA thresholds and the route from anomaly to audit are not specified.", "refs": ["K2", "C1"]},
+    "resilience": {"score": 2, "reason": "Handles the trust objection, but not the false-positive problem in its own showcase anomaly or the limits of image audits.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Long, discursive practitioner post with numbered steps, charts and footnotes; plain language, some asides, sceptical of both sides."}
+}

@@ -1,0 +1,42 @@
+{
+  "source_id": "DA71", "scorer": "A", "read_depth": "full", "first_public": "2018-10-19", "first_public_basis": "ODI blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0781", "use": "Premise that the legal-trust form (trustors, fiduciary trustees, beneficiaries) can be applied to data"},
+    {"id": "C2", "ref": "CL-0782", "use": "The term 'data trust' was in use with broad, non-trust meanings, motivating the narrower definition"},
+    {"id": "C3", "ref": "CL-1310", "use": "Data trusts were untested, so the post rests its case on planned pilots"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Edwards, The Problem with Privacy: A Modest Proposal", "url": "", "date": "2004", "relation": "Proposed holding personal data in trust for users; the post narrows this into an operational definition and checklist", "found_by": "snowball"},
+    {"id": "P2", "title": "Hall and Pesenti, Growing the Artificial Intelligence Industry in the UK", "url": "", "date": "2017-10", "relation": "Used 'data trust' for repeatable data-sharing frameworks; the post insists on a legal trust with fiduciary trustees", "found_by": "graph"},
+    {"id": "P3", "title": "Balkin, Information Fiduciaries and the First Amendment", "url": "", "date": "2016", "relation": "Fiduciary duties placed on data holders themselves; the post places them on an independent third-party steward", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Delacroix and Lawrence, Bottom-up data trusts (IDPL)", "url": "https://academic.oup.com/idpl/article/9/4/236/5579842", "date": "2019", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data trust as independent legal stewardship of data (ODI definition)", "description": "A legal structure in which trustors grant rights over data to trustees who owe binding fiduciary duties to beneficiaries and decide who may access data and why; judged against six characteristics: clear purpose, legal structure, rights and duties, decision process, benefit sharing and sustainable funding", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0561", "relation": "describes"},
+    {"id": "K3", "ref": "K-0377", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0610", "apt": true, "note": "Legal trusts for property and investments are the explicit model"},
+    {"id": "A2", "ref": "PR-0599", "apt": true, "note": "Cited (via McDonald and Wylie) as an early civic data trust experiment, then still a proposal"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Data trusts could be misused to obscure profits or avoid data protection duties, as trusts have been used to avoid tax", "resolved": false, "raised_by_paper": true, "how": "Asserts trusts must be transparent and open, but gives no mechanism to enforce it"},
+    {"id": "O2", "ref": "OB-0819", "resolved": false, "raised_by_paper": true, "how": "Listed only as a pilot research question (how GDPR controller and processor roles map onto trusts)"},
+    {"id": "O3", "ref": "OB-1513", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Counting data users as beneficiaries alongside data subjects splits trustees' fiduciary loyalty, weakening the protection meant to secure trust", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "A data trust is a legal structure that provides independent stewardship of data", "where": "Definition"},
+    {"id": "Q2", "text": "They will need to be transparent and work openly", "where": "Motives section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Narrows earlier data-trust proposals (Edwards, Hall-Pesenti) into a clear definition and checklist; a useful synthesis, not a new institution.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in the legal trust, an apt and central precedent, plus one early civic experiment; no working data trust to point to.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 3, "reason": "Defines roles, six characteristics and a pilot programme, but decision rules, funding, wind-down and the GDPR mapping are left open.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Misuse risk and GDPR fit are named but not answered, and the conflict of loyalty between data users and data subjects is missed.", "refs": ["O1", "O2", "O4"]}
+  },
+  "style": {"description": "Plain institutional blog prose with bulleted characteristics; short paragraphs, little drama, no AI-typical tics."}
+}

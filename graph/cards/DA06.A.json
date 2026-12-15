@@ -1,0 +1,60 @@
+{
+  "source_id": "DA06", "scorer": "A", "read_depth": "full",
+  "first_public": "2018", "first_public_basis": "SSRN working paper 3265315 ('forthcoming in IDPL'); journal version IDPL 9(4) 2019",
+  "claims": [
+    {"id": "C1", "text": "GDPR Article 80(1) lets a mandated body exercise only complaint, remedy and compensation rights, not access, erasure or portability, so pooling these rights in a data trust needs regulatory change", "kind": "empirical",
+     "use": "Sets the legal gap the proposal must close and what reform it asks for",
+     "verdict": "fits", "note": "Art 80(1) covers Arts 77-79 and 82 only; Arts 15, 17 and 20 are not listed",
+     "sources": [{"url": "https://www.legislation.gov.uk/eur/2016/679/article/80?view=plain", "title": "UK GDPR Article 80: Representation of data subjects (text mirrors EU GDPR 80(1))", "date": "2016-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Data subjects' rights over personal data (not the data itself) can be held on trust by an independent trustee, so data's uncertain property status does not block a legal data trust", "kind": "empirical",
+     "use": "Answers the main doctrinal objection to data trusts as true trusts",
+     "verdict": "fits", "note": "Trust-law scholarship agrees personal and non-assignable rights can be held on trust; whether GDPR rights can be vested in a trustee is the open 'big if', which the paper concedes",
+     "sources": [{"url": "https://blogs.law.ox.ac.uk/research-and-subject-groups/property-law/blog/2019/10/data-trusts-and-defining-property", "title": "McFarlane, Data trusts and defining property (Oxford Property Law blog)", "date": "2019-10-29", "stance": "supports", "read": true},
+                 {"url": "https://theodi.org/article/data-trusts-legal-report/", "title": "ODI data trusts legal report", "date": "2019-04", "stance": "contradicts", "read": false}]},
+    {"id": "C3", "text": "The UK Hall-Pesenti AI review (2017) used 'data trust' for repeatable data-sharing frameworks between organisations, not legal trusts with fiduciary trustees", "kind": "empirical",
+     "use": "Distinguishes the bottom-up proposal from the prevailing top-down policy usage",
+     "verdict": "fits", "note": "Review describes data trusts as 'not a legal entity or institution' but a set of relationships",
+     "sources": [{"url": "https://www.pinsentmasons.com/out-law/news/review-calls-for-data-trusts-to-help-grow-artificial-intelligence-in-the-uk", "title": "Out-Law: Review calls for data trusts to help grow AI in the UK", "date": "2017-10-17", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Lawrence, Data trusts could allay our privacy fears (The Guardian)", "url": "","date": "2016-06", "relation": "Authors' own earlier op-ed sketching the idea; the paper supplies the legal mechanism", "found_by": "snowball"},
+    {"id": "P2", "title": "Balkin, Information fiduciaries and the First Amendment", "url": "", "date": "2016", "relation": "Imposes fiduciary duties on existing controllers; the paper rejects this as conflicted and puts fiduciaries on the data subjects' side", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Hafen, Kossmann and Brand, Health data cooperatives: citizen empowerment (MIDATA)", "url": "", "date": "2014", "relation": "Collective, member-controlled pooling of personal data via cooperatives rather than trusts; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should we treat data as labor? (data unions)", "url": "", "date": "2017-12", "relation": "Collective bargaining intermediaries for data; same power-imbalance logic, market rather than fiduciary framing; not cited", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Edwards, The problem with privacy (implied data trusts)", "url": "", "date": "2004", "relation": "Earlier trust framing imposed on collectors; the paper replaces it with express, subject-initiated trusts", "found_by": "snowball"},
+    {"id": "P6", "title": "Hall and Pesenti, Growing the AI industry in the UK", "url": "https://www.gov.uk/government/publications/growing-the-artificial-intelligence-industry-in-the-uk", "date": "2017-10", "relation": "Top-down 'data trust' as sharing framework; paper differentiates", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Bottom-up data trusts", "description": "Data subjects pool their data rights in express legal trusts whose independent trustees owe undivided fiduciary loyalty and negotiate data use with controllers; many competing trusts with different terms, with exit and publicly funded defaults", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0024", "relation": "extends"},
+    {"id": "K3", "name": "Information fiduciaries", "description": "Balkin's proposal that firms collecting personal data owe fiduciary duties of care and loyalty to their users", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Trust law and the court of equity (fiduciary trustees, undivided loyalty)", "kind": "institution", "apt": true, "note": "Working legal institution the mechanism borrows directly"},
+    {"id": "A2", "name": "19th-century Land Societies as collective vehicles for political voice", "kind": "analogy", "apt": true, "note": "Pooling to gain leverage individuals lack; loose but fair parallel"},
+    {"id": "A3", "name": "Collective exercise of GDPR access rights (Mahieu et al.)", "kind": "case", "apt": true, "note": "Shows coordinated rights exercise is feasible"},
+    {"id": "A4", "name": "Personal data store initiatives (midata, Citizen.me)", "kind": "case", "apt": true, "note": "Existing intermediaries, though not trusts"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0045", "resolved": true, "raised_by_paper": true, "how": "Trust law supplies the vehicle; trustees represent the pooled beneficiaries"},
+    {"id": "O2", "text": "Data is not property, so it cannot be the subject of a valid trust", "resolved": true, "raised_by_paper": true, "how": "Trust property is the data subjects' rights, not the data"},
+    {"id": "O3", "text": "Fiduciary duties could instead be imposed on existing data controllers (information fiduciaries)", "resolved": true, "raised_by_paper": true, "how": "Profit-driven controllers cannot owe undivided loyalty to users"},
+    {"id": "O4", "ref": "OB-0374", "resolved": false, "raised_by_paper": true, "how": "Low-barrier entry and publicly funded default trusts proposed, but uptake untested and defaults raise paternalism"},
+    {"id": "O5", "text": "GDPR rights cannot currently be mandated to a data trustee, so the model needs legislative change", "resolved": false, "raised_by_paper": true, "how": "Argues change would not breach EU law but leaves it to future reform"},
+    {"id": "O6", "text": "Civil-law jurisdictions do not recognise domestic trusts, limiting the model outside common-law countries", "resolved": false, "raised_by_paper": true, "how": "Footnoted only"},
+    {"id": "O7", "text": "Controllers can process on bases other than consent (contract, legitimate interest), so a trust's collective leverage over consent may be weak", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Bound by a fiduciary obligation of undivided loyalty", "where": "mechanism section"},
+    {"id": "Q2", "text": "take the reins", "where": "introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Fiduciary duties (Balkin) and collective data intermediaries (cooperatives, data unions) existed, but express trusts of subjects' pooled GDPR rights, in a plural ecosystem with exit, is a distinct legal mechanism beyond the 2016 op-ed sketch.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in a working legal institution (trusts and equity) plus collective access-request practice and existing data intermediaries; the Land Societies parallel is looser.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Specifies settlors, beneficiaries, trustee duties, burden of proof, GDPR hooks, plurality, defaults and five sector cases, and calls for seeded pilots; funding of trustees and the needed legal change are left open.", "refs": ["C1", "Q1", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the property and information-fiduciary objections well, but mandatability, civil-law reach, uptake and controllers bypassing consent stay open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7"]}
+  },
+  "style": {"description": "Dense academic legal prose with long footnoted paragraphs, some metaphor (feudalism, riparian rights), little rhetorical drama."}
+}

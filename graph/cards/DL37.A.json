@@ -1,0 +1,45 @@
+{
+  "source_id": "DL37", "scorer": "A", "read_depth": "full", "first_public": "2024-09-17", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "In Ohio v. EPA (2024) a 5-4 Court stayed EPA's Good Neighbor Plan because EPA had not reasonably explained its response to comments, without deciding EPA's authority", "kind": "precedent", "use": "The central case the argument turns on",
+     "verdict": "fits", "note": "Gorsuch majority stayed the plan for failure to explain why controls should apply once fewer states were covered; Barrett and three others dissented",
+     "sources": [{"url": "https://www.scotusblog.com/2024/06/supreme-court-blocks-epas-good-neighbor-air-pollution-rule/", "title": "Supreme Court blocks EPA's good neighbor air pollution rule (SCOTUSblog)", "date": "2024-06-27", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The comments the majority relied on did not raise the specific issue the Court decided on", "kind": "empirical", "use": "Shows the comment-response rationale was stretched, supporting the 'Trojan horse' reading",
+     "verdict": "fits", "note": "This is the dissent's reading: the key words were the Court's, not the commenters'; the majority held the comments raised it with reasonable specificity",
+     "sources": [{"url": "https://eelp.law.harvard.edu/the-supreme-court-pauses-the-good-neighbor-plan/", "title": "The Supreme Court pauses the Good Neighbor Plan (Harvard EELP)", "date": "2024-07-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In 2024 the Supreme Court overruled Chevron deference (Loper Bright), adding to the major questions doctrine in shifting power from agencies to courts", "kind": "precedent", "use": "Places Ohio v. EPA in a run of rulings that together constrain agencies",
+     "verdict": "fits", "note": "Loper Bright and Relentless overruled Chevron 6-3 on 28 June 2024",
+     "sources": [{"url": "https://news.ballotpedia.org/2024/06/28/supreme-court-overturns-chevron-deference/", "title": "Supreme Court overturns Chevron deference (Ballotpedia News)", "date": "2024-06-28", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Ohio v. EPA will produce 'deregulation through delay': more voluminous, vaguely supported comments, more lawsuits, and agency money diverted to comment review", "kind": "causal", "use": "The post's main prediction and warning",
+     "verdict": "unverifiable", "note": "A forecast made weeks after the ruling; no evidence either way at the post date", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Some thoughts on 'deossifying' the rulemaking process (McGarity)", "url": "https://scholarship.law.duke.edu/dlj/vol41/iss6/3/", "date": "1992", "relation": "Classic account of how procedural burdens and hard-look review slow and deter rules; the post applies it to comment-response review", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Bending Science: How Special Interests Corrupt Public Health Research (McGarity and Wagner)", "url": "https://www.hup.harvard.edu/books/9780674047143", "date": "2008", "relation": "Describes regulated parties using scientific-integrity language (e.g. Data Quality Act petitions) to delay regulation, the 'Trojan horse' idea", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The Supreme Court pauses the Good Neighbor Plan (Harvard EELP)", "url": "https://eelp.law.harvard.edu/the-supreme-court-pauses-the-good-neighbor-plan/", "date": "2024-07", "relation": "Earlier analysis of the same ruling and the dissent's point on comments", "found_by": "terms"},
+    {"id": "P4", "title": "The Duty to Respond to Rulemaking Comments (Levin, Yale Law Journal Forum)", "url": "https://www.yalelawjournal.org/forum/the-duty-to-respond-to-rulemaking-comments", "date": "2025-03", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Deregulation through comment-response review", "description": "Courts' demand that agencies answer every arguably significant comment lets regulated parties delay or defeat rules by flooding the record and litigating response gaps, while public-interest commenters gain leverage only if they file well-reasoned comments", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Ohio v. EPA (2024) stay of the Good Neighbor Plan", "kind": "case", "apt": true, "note": "Directly on point"},
+    {"id": "A2", "name": "Loper Bright v. Raimondo (2024) overruling Chevron", "kind": "case", "apt": true, "note": "Apt as part of the shift of interpretive power to courts"},
+    {"id": "A3", "name": "West Virginia v. EPA (2022) and the major questions doctrine", "kind": "case", "apt": true, "note": "Apt companion constraint on agencies"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Ohio v. EPA was an interim stay on an emergency application, so its comment-response holding may have limited precedential reach", "resolved": false, "raised_by_paper": false, "how": "Not discussed"},
+    {"id": "O2", "text": "Stricter review of responses could improve rule quality and reward strong public-interest comments rather than only enabling delay", "resolved": false, "raised_by_paper": true, "how": "Named as a 'silver lining' but not weighed against the delay prediction"}
+  ],
+  "quotes": [{"id": "Q1", "text": "deregulatory Trojan Horse", "where": "on Ohio v. EPA"},
+             {"id": "Q2", "text": "deregulation through delay", "where": "predicted effects"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Applies the long-standing ossification and science-as-delay critiques, and the dissent's own point, to one new ruling.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Three apt, current Supreme Court precedents, but no evidence from past episodes of comment-driven delay.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Sketches how delay would arise (flooding, litigation, diverted budgets) but offers only 'write strong comments' as a response.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Notes the possible upside but resolves neither it nor the limited reach of an interim stay.", "refs": ["O1", "O2", "Q1"]}
+  },
+  "style": {"description": "Advocacy-explainer prose from a watchdog group: case background, vote breakdown, quoted catchphrases and a call to action."}
+}

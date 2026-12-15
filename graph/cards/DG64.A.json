@@ -1,0 +1,43 @@
+{
+  "source_id": "DG64", "scorer": "A", "read_depth": "full", "first_public": "2021-01", "first_public_basis": "UCL IIPP Working Paper WP 2021/01 (earlier version of the same study); journal version DGOV Dec 2023",
+  "claims": [
+    {"id": "C1", "ref": "CL-0776", "use": "Evidence of GDS's early delivery model succeeding cheaply"},
+    {"id": "C2", "ref": "CL-0777", "use": "Shows political backing and scale-up of GDS"},
+    {"id": "C3", "ref": "CL-0868", "use": "Savings figures used as evidence that the GDS model delivered value"},
+    {"id": "C4", "ref": "CL-0221", "use": "Explains uneven platform uptake in the government-as-a-platform phase"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Clarke, Digital government units: origins, orthodoxy and critical considerations (IPMJ, online 2019)", "url": "https://informahealthcare.com/doi/abs/10.1080/10967494.2019.1686447", "date": "2019-11", "relation": "Already characterises GDS-style units and their orthodoxy; the paper adds a life-cycle account of professionalisation", "found_by": "snowball"},
+    {"id": "P2", "title": "Greenway, Terrett, Bracken and Loosemore, Digital Transformation at Scale", "url": "", "date": "2018", "relation": "Insider account of GDS's model and lessons; the paper adds an outside analytic frame and the routinisation phase", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Kattel and Mazzucato, Mission-oriented innovation policy and dynamic capabilities in the public sector", "url": "", "date": "2018", "relation": "Dynamic-capabilities frame for public organisations that the case applies", "found_by": "snowball"},
+    {"id": "P4", "title": "Mergel, Digital service teams in government (third space of IT governance)", "url": "", "date": "2019", "relation": "Prior account of digital service teams as a distinct organisational form", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0374", "relation": "extends"},
+    {"id": "K2", "ref": "K-0743", "relation": "describes"},
+    {"id": "K3", "ref": "K-0021", "relation": "describes"},
+    {"id": "K4", "name": "Paradigmatic public digital agency life cycle", "description": "A central digital agency that sets a new paradigm for government IT moves from disruptive delivery, to platform building, to professionalising its practices across government as a profession, and in doing so becomes routine and loses its original dynamism", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0601", "apt": true, "note": "The case itself"},
+    {"id": "A2", "ref": "PR-0602", "apt": true, "note": "Comparator digital government units following the GDS model"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0809", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation; departmental views left to future work"},
+    {"id": "O2", "ref": "OB-0802", "resolved": true, "raised_by_paper": true, "how": "Professionalisation through a cross-government DDaT profession spreads capability into departments, reducing the two-tier problem"},
+    {"id": "O3", "ref": "OB-0811", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "GDS offers a blueprint, but not one that should be followed blindly.", "where": "Conclusion"},
+    {"id": "Q2", "text": "the hackers have become the new mandarins", "where": "Professionalisation phase"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A useful life-cycle framing (disruption, platform, profession) of a much-studied unit; the orthodoxy and the insider lessons were already set out by Clarke and Greenway et al.", "refs": ["P1", "P2", "K4"]},
+    "anchoring": {"score": 3, "reason": "Rich single case grounded in GDS itself, with only passing comparison to other digital units.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Explains how routines spread (spend controls, Fast Stream, DDaT profession, normative hiring) and draws lessons, but does not say how an agency could keep dynamism while professionalising.", "refs": ["K4", "Q2"]},
+    "resilience": {"score": 2, "reason": "Names its insider-sample limitation and answers the two-tier problem through professionalisation, but relies on contested self-reported savings without engaging the challenge.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Standard case-study prose with interview quotes and phase headings; some internal inconsistencies in dates and counts."}
+}

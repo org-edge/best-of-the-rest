@@ -1,0 +1,60 @@
+{
+  "source_id": "DA44", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-04-19", "first_public_basis": "Public Seminar essay publication date",
+  "claims": [
+    {"id": "C1", "text": "Member-governed data cooperatives already work: MIDATA (founded 2015) lets members control access to their health data and reinvests revenue in research, and Salus Coop (2017) does similar in Barcelona", "kind": "precedent",
+     "use": "Shows the proposed institution is feasible", "verdict": "fits",
+     "note": "Nesta's profile confirms MIDATA's 2015 founding, member control of access, conditional access for pharma and reinvestment of revenue as members decide; scale is not reported",
+     "sources": [{"url": "https://www.nesta.org.uk/feature/me-my-data-and-i/midatacoop/", "title": "MIDATA.coop (Nesta, Me, My Data and I)", "date": "2020", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The pandemic exposed a data divide: unequal access to and awareness of digital health technologies (Ada Lovelace Institute)", "kind": "empirical",
+     "use": "Motivates community-governed data as a response to inequality", "verdict": "fits",
+     "note": "Ada Lovelace/Health Foundation survey: 19% without smartphones, 14% without broadband, with the clinically vulnerable and low-income most affected",
+     "sources": [{"url": "https://www.digitalhealth.net/2021/04/surge-in-digital-health-tools-during-covid-19-led-to-data-divide/", "title": "Surge in digital health tools during Covid-19 'led to data divide' (Digital Health)", "date": "2021-04", "stance": "supports", "read": true},
+                 {"url": "https://www.adalovelaceinstitute.org/wp-content/uploads/2021/03/The-data-divide_25March_final-1.pdf", "title": "The data divide (Ada Lovelace Institute)", "date": "2021-03-25", "stance": "supports", "read": false}]},
+    {"id": "C3", "text": "Google pays Apple an estimated $8-12 billion a year, 14-21% of Apple's annual profits, showing incumbents cooperate with each other better than co-ops do", "kind": "statistic",
+     "use": "Contrast used to argue co-ops must cooperate among themselves to compete", "verdict": "fits",
+     "note": "Matches the NYT figures as reported on 25 October 2020; the inference about co-ops is the authors' own",
+     "sources": [{"url": "https://www.macrumors.com/2020/10/25/google-apple-search-default-8-12-billion/", "title": "Google reportedly pays Apple $8-12 billion per year to be default iOS search engine (MacRumors, citing NYT)", "date": "2020-10-25", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "In the US, data exchange among co-ops may be treated as cartel formation under the Sherman Act", "kind": "causal",
+     "use": "Legal barrier motivating the call for regulatory change and mandated portability", "verdict": "unverifiable",
+     "note": "No case or authority is cited and none was found applying the Sherman Act to data sharing among cooperatives",
+     "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Health data cooperatives: citizen empowerment (Hafen, Kossmann, Brand; Methods of Information in Medicine)", "url": "", "date": "2014", "relation": "Founding case for member-owned health data cooperatives that fund research; the essay generalises it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Data Cooperatives: Towards a Foundation for Decentralized Personal Data Management (Hardjono and Pentland)", "url": "https://ar5iv.arxiv.org/html/1905.08819", "date": "2019-05-15", "relation": "Proposed fiduciary data cooperatives modelled on credit unions; the essay critiques the credit-union model and stresses local, practitioner-led design", "found_by": "terms"},
+    {"id": "P3", "title": "Platform Cooperativism: Challenging the Corporate Sharing Economy (Scholz)", "url": "", "date": "2016", "relation": "The authors' own earlier framework, extended here to data", "found_by": "snowball"},
+    {"id": "P4", "title": "Bottom-up data trusts (Delacroix and Lawrence)", "url": "", "date": "2019", "relation": "Parallel institution pooling data rights under fiduciaries; the essay mentions UK data trusts without engaging this design", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0561", "relation": "describes"},
+    {"id": "K2", "name": "Local, federated data cooperatives co-designed with co-op practitioners", "description": "Member-owned local data cooperatives with fiduciary duties and member-set rules, federated by sector (health, transport, energy), with revenue for public research, designed with co-op practitioners and marginalised communities to avoid 'co-op whitewashing', and paired with mandated platform portability", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0376", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "MIDATA and Salus Coop health data cooperatives", "kind": "institution", "apt": true, "note": "Working member-governed health data co-ops"},
+    {"id": "A2", "ref": "PR-1055", "apt": true, "note": "Driver-owned data co-op named as a pioneer"},
+    {"id": "A3", "ref": "PR-0310", "apt": true, "note": "Credit-union model discussed critically as a scale precedent"},
+    {"id": "A4", "ref": "PR-0598", "apt": true, "note": "Barcelona's technological sovereignty demands"},
+    {"id": "A5", "name": "Colonial and state-imposed cooperatives (British colonies, Kenya, South Africa, Kerala, Brazil 1994 labour law)", "kind": "case", "apt": true, "note": "Cautionary cases of top-down or abused co-op forms"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Local data co-ops depend on context and are hard to replicate or scale", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; federation is suggested but not designed"},
+    {"id": "O2", "ref": "OB-0374", "resolved": false, "raised_by_paper": true, "how": "Notes membership change may erode governance; no safeguard proposed"},
+    {"id": "O3", "text": "Co-op forms can be abused (co-op whitewashing, sham co-ops, state-imposed co-ops)", "resolved": true, "raised_by_paper": true, "how": "Requires voluntary, autonomous co-ops co-developed with practitioners, with governments only setting enabling conditions"},
+    {"id": "O4", "text": "Data co-ops still depend on proprietary software and commercial cloud, so data ownership is limited", "resolved": false, "raised_by_paper": true, "how": "Proposes a gradual alliance of margin-based services, without a path"},
+    {"id": "O5", "ref": "OB-0552", "resolved": false, "raised_by_paper": false, "how": "Not addressed: whether pooled member data has enough value to sustain co-ops"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "co-op whitewashing", "where": "warning on co-design"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Data cooperatives were proposed by Hafen et al. (2014) and Hardjono and Pentland (2019); the essay's additions are the co-design warning and sectoral federation, a modest reframing.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (MIDATA, Salus, Driver's Seat, Eva) and cautionary historical cases of imposed co-ops.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Lists components (member rules, fiduciary duty, federation, portability, toolbox) but gives no governance, financing or legal design to tie them together.", "refs": ["K2", "C4"]},
+    "resilience": {"score": 2, "reason": "Candid about limits and answers the whitewashing risk, but scale, governance erosion, cloud dependence and economic viability remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long, wide-ranging essay mixing history, theory and case lists; dense name-dropping, academic register, human-typical."}
+}

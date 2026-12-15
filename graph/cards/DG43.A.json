@@ -1,0 +1,53 @@
+{
+  "source_id": "DG43", "scorer": "A", "read_depth": "full",
+  "first_public": "2019", "first_public_basis": "Post title dates the text to 2019 (Pope's Platform Land / Ash Center GaaP playbook work); Ash Center playbook published 2020-02, Medium repost 2020-06-08",
+  "claims": [
+    {"id": "C1", "text": "Government as a Platform has been defined in many inconsistent ways, so a working definition is needed", "kind": "empirical",
+     "use": "The premise for the typology and the proposed definition", "verdict": "fits",
+     "note": "Brown, Fishenden, Thompson and Venters (GIQ 2017) found GaaP 'interpreted inconsistently'; Margetts and Naumann (2017) note UK and Estonian versions differ",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf", "title": "Appraising the impact and role of platform models and GaaP in UK government public service reform (Brown et al., GIQ)", "date": "2017-06", "stance": "supports", "read": true},
+                 {"url": "https://www.politics.ox.ac.uk/sites/default/files/2022-03/201702-CTGA-Margetts%20H-Naumann%20A-governmentasaplatform.pdf", "title": "Government as a Platform: What can Estonia show the world? (Margetts and Naumann)", "date": "2017-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "India's Aadhaar shows that centralising data in a shared platform raises serious privacy questions that GaaP debates neglect", "kind": "precedent",
+     "use": "Main case for putting safety and privacy alongside efficiency in the definition", "verdict": "fits",
+     "note": "The 2018 Puttaswamy judgment upheld Aadhaar by majority but struck several provisions on privacy grounds, with a dissent finding it unconstitutional",
+     "sources": [{"url": "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/", "title": "Constitutionality of Aadhaar Act: judgment summary (Supreme Court Observer)", "date": "2018-09-26", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0916", "use": "Thompson's critique that the UK built a platform for government rather than government as a platform, used in the toolkit framing"},
+    {"id": "C4", "ref": "CL-0117", "use": "X-Road as the exemplar of shared data exchange behind 'invisible' joined-up services"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Government as a Platform (O'Reilly, Open Government ch. 2; Innovations 6(1))", "url": "https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html", "date": "2010", "relation": "Originated the concept; Pope surveys its later uses rather than extending the core idea", "found_by": "terms"},
+    {"id": "P2", "title": "Appraising the impact and role of platform models and GaaP in UK government public service reform (Brown, Fishenden, Thompson, Venters)", "url": "https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf", "date": "2017-06", "relation": "Closest prior work: already argued GaaP is used inconsistently, distinguished platform for government from GaaP and raised democratic accountability; Pope adds a seven-way typology and a practitioner definition", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Government as a Platform: What can Estonia show the world? (Margetts and Naumann)", "url": "https://www.politics.ox.ac.uk/sites/default/files/2022-03/201702-CTGA-Margetts%20H-Naumann%20A-governmentasaplatform.pdf", "date": "2017-02", "relation": "Compared UK and Estonian GaaP and flagged privacy and central leadership; overlaps Pope's institutional and safety points", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0021", "relation": "extends"},
+    {"id": "K2", "ref": "K-0435", "relation": "describes"},
+    {"id": "K3", "ref": "K-0004", "relation": "describes"},
+    {"id": "K4", "name": "Working definition of government as a platform (shared APIs, components, open standards, canonical datasets; safety, accountability and democracy co-equal with efficiency)", "description": "A practitioner definition reorganising government work around shared APIs, components, open standards and canonical datasets so many actors can deliver services, with safety, accountability and democratic oversight weighed equally with efficiency and treated as institutional reform", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0685", "apt": true, "note": "GDS adoption of GaaP and shared components such as GOV.UK Pay"},
+    {"id": "A2", "ref": "PR-0011", "apt": true, "note": "Shared data exchange enabling life-event services"},
+    {"id": "A3", "ref": "PR-0016", "apt": true, "note": "Open APIs for identity, payments and documents for outside builders"},
+    {"id": "A4", "ref": "PR-0196", "apt": true, "note": "Privacy contest over a centralised platform"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0099", "resolved": false, "raised_by_paper": true, "how": "Asks who is accountable when a shared platform fails, but gives no answer"},
+    {"id": "O2", "ref": "OB-0024", "resolved": false, "raised_by_paper": true, "how": "Raises privacy risk via Aadhaar; the definition names safety as co-equal but supplies no safeguard design"},
+    {"id": "O3", "name": "", "text": "Central platforms shared by national and local government can erode local democracy and devolved power", "resolved": false, "raised_by_paper": true, "how": "Named as an open question only"},
+    {"id": "O4", "ref": "OB-0843", "resolved": false, "raised_by_paper": false, "how": "Not addressed: who governs the central platform owner and how it avoids top-down capture"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "GaaP should reorganize the work of government around a network of shared APIs", "where": "working definition"},
+    {"id": "Q2", "text": "more safely, efficiently, and accountably", "where": "working definition"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A useful synthesis: the seven-framing typology and a definition giving safety, accountability and democracy equal weight are new framing, but Brown et al. (2017) had already shown the term's inconsistency and raised accountability.", "refs": ["P2", "P1", "K4"]},
+    "anchoring": {"score": 4, "reason": "Each framing is tied to apt working programmes in several countries (GDS, X-Road, India Stack, Aadhaar litigation).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Names the building blocks and a test teams can apply to projects, but gives no institutional design for ownership, funding, mandates or the accountability it calls for.", "refs": ["Q1", "K4"]},
+    "resilience": {"score": 2, "reason": "Raises accountability, privacy and local-democracy risks itself, but answers none of them.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Structured, citation-heavy practitioner essay with numbered framings and many quotations from officials; measured, human-typical."}
+}

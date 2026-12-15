@@ -1,0 +1,50 @@
+{
+  "source_id": "EI33", "scorer": "A", "read_depth": "full", "first_public": "2026-05-12", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The Heritage Foundation's own election fraud database records only a few dozen noncitizen voting cases (about 77) over more than two decades", "kind": "statistic", "use": "Central evidence that the problem the SAVE Act targets is tiny, from a source not inclined to minimise fraud",
+     "verdict": "fits", "note": "Analysis of the database found 68 noncitizen cases among 1,546 entries as of Aug 2024, under 0.0001% of votes; the count varies slightly by date",
+     "sources": [{"url": "https://www.americanimmigrationcouncil.org/blog/noncitizen-voting-heritage-foundation-data-2024/", "title": "American Immigration Council, How Heritage Foundation's own data proves noncitizen voting is not a problem", "date": "2024-08-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Utah's months-long review of about two million registered voters found no noncitizen votes", "kind": "empirical", "use": "Recent state-level audit evidence, from a Republican official, of negligible noncitizen voting",
+     "verdict": "fits", "note": "Review of 2,069,640 active registrations found one apparent noncitizen, who never voted",
+     "sources": [{"url": "https://www.democracydocket.com/news-alerts/utah-reviewed-its-voter-rolls-for-noncitizens/", "title": "Democracy Docket: Utah reviewed its voter rolls for noncitizens. It found one", "date": "2026-01-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1037", "use": "Over sixty courts and the Trump DOJ rejected 2020 fraud claims, part of the cross-partisan record of little fraud"},
+    {"id": "C4", "text": "The SAVE Act would require documentary proof of citizenship to register, effectively end online and mail registration, and penalise officials who register voters without it", "kind": "empirical", "use": "Establishes the scale of the remedy for the proportionality argument",
+     "verdict": "fits", "note": "Brennan Center's analysis of the House-passed bill confirms in-person documentary proof, the end of online and mail registration and criminal penalties for officials; the essay's point on registration drives was not confirmed",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/analysis-opinion/dangers-congresss-latest-election-bill", "title": "Brennan Center, The Dangers of Congress's Latest Election Bill", "date": "2025-04-10", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Elite claims of widespread fraud lower public confidence in elections", "kind": "causal", "use": "Grounds the argument that fraud rhetoric, not fraud, is eroding confidence",
+     "verdict": "fits", "note": "A preregistered panel experiment found Trump's fraud tweets lowered trust in elections among his approvers (about 0.24 SD), with no effect in the full sample",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8201918", "title": "Clayton et al., Elite rhetoric can undermine democratic norms (PNAS)", "date": "2021-06-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Lorraine Minnite, The Myth of Voter Fraud", "url": "https://www.cornellpress.cornell.edu/book/9780801448485/the-myth-of-voter-fraud/", "date": "2010", "relation": "Argues voter fraud is rare and fraud claims are used to justify restrictions; the essay applies this to the SAVE Act", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Justin Levitt, The Truth About Voter Fraud (Brennan Center)", "url": "https://www.brennancenter.org/our-work/research-reports/truth-about-voter-fraud", "date": "2007", "relation": "Same rarity-of-fraud argument against restrictive voting rules", "found_by": "institution"},
+    {"id": "P3", "title": "Brennan Center, The Dangers of Congress's Latest Election Bill", "url": "https://www.brennancenter.org/our-work/analysis-opinion/dangers-congresss-latest-election-bill", "date": "2025-04-10", "relation": "Already makes the burden-versus-problem case against the SAVE Act", "found_by": "terms"},
+    {"id": "P4", "title": "Clayton et al., Elite rhetoric can undermine democratic norms", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8201918", "date": "2021-06-02", "relation": "Evidence base for the rhetoric-erodes-confidence link the essay builds on", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0504", "relation": "describes"},
+    {"id": "K2", "name": "Proportionality test for election-integrity legislation", "description": "Election rules that burden eligible voters should be proportionate to the documented scale of the problem they target, judged on evidence from across the political spectrum", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "2020 post-election litigation and DOJ findings", "kind": "case", "apt": true, "note": "Apt cross-partisan record of claims tested and rejected"},
+    {"id": "A2", "name": "Fish v. Kobach (Kansas documentary proof-of-citizenship law)", "kind": "case", "apt": true, "note": "Apt direct precedent of a similar law blocking eligible citizens; cited in the author's sources note"},
+    {"id": "A3", "name": "Cyber Ninjas Arizona audit (2021)", "kind": "case", "apt": true, "note": "Apt: a partisan-commissioned audit that confirmed the result"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Even a small number of illegal votes justifies preventive safeguards", "resolved": true, "raised_by_paper": true, "how": "Argues proportionality: the burden on millions of eligible citizens outweighs a handful of cases"},
+    {"id": "O2", "text": "Low prosecution counts reflect weak detection, not low incidence of noncitizen voting", "resolved": true, "raised_by_paper": false, "how": "Utah's active citizenship review of the whole roll, not just prosecutions, found no noncitizen votes"},
+    {"id": "O3", "text": "Visible safeguards may raise confidence among sceptical voters even if fraud is rare", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the essay assumes restrictions feed a cycle of suspicion"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the fraud that wasn't there", "where": "subtitle"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the long-standing fraud-is-rare case (Minnite, Levitt) and the Brennan Center's burden critique of the SAVE Act, adding recent Utah data and a proportionality framing.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 3, "reason": "Apt cases (2020 litigation, Fish v. Kobach, the Arizona audit), mostly relegated to a sources note rather than worked into the argument.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Offers proportionality as a test but no alternative policy or way to apply the test to legislation.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Handles the small-numbers and detection objections; misses the argument that visible safeguards could raise confidence.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Measured essay with explicit good-faith caveats; evidence pushed into a long sources comment; some 'not X but Y' constructions and even paragraphing"}
+}

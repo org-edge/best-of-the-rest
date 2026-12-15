@@ -1,0 +1,242 @@
+{
+ "source_id": "EI01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-04",
+ "first_public_basis": "SSRN v1 April 2019; scored text is the 2020-02-14 revision accepted by Election Law Journal",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In a realistic mock election with BMDs altering one vote per ballot, only 6.6% of voters told a pollworker something was wrong",
+   "kind": "statistic",
+   "use": "central evidence that voters seldom catch BMD alterations (added in the 2020 revision)",
+   "verdict": "fits",
+   "note": "Bernhard et al.: 6.6% reported unprompted; about 40% examined printouts; verbal prompts plus slates raised reporting to about 62%.",
+   "sources": [
+    {
+     "url": "https://jhalderm.com/pub/papers/bmd-verifiability-sp20.pdf",
+     "title": "Bernhard et al., Can Voters Detect Malicious Manipulation of Ballot Marking Devices? (IEEE S&P 2020)",
+     "date": "2020-05",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://arxiv.org/pdf/2204.09780",
+     "title": "Kortum et al., Can Voters Detect Errors on Their Printed Ballots? Absolutely",
+     "date": "2022",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In a 2018 Tennessee observation, about half of BMD voters did not look at their printed ballot and the rest spent about 4 seconds on 18 contests",
+   "kind": "statistic",
+   "use": "evidence that real voters do not verify BMD printouts",
+   "verdict": "fits",
+   "note": "87 voters observed in Gatlinburg: 47% did not look; others averaged 3.9 seconds.",
+   "sources": [
+    {
+     "url": "https://blog.citp.princeton.edu/2018/12/03/why-voters-should-mark-ballots-by-hand",
+     "title": "Appel, Why voters should mark ballots by hand (CITP)",
+     "date": "2018-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In Minnesota's 2008 Senate recount, 99.95-99.99% of optical-scan paper ballots were unambiguously marked",
+   "kind": "statistic",
+   "use": "shows hand-marked ballots reliably record voter intent, the alternative the paper proposes",
+   "verdict": "fits",
+   "note": "About 0.05% challenged and 0.01% undeterminable; the estimate is Appel's own and does not split hand-marked from other ballots.",
+   "sources": [
+    {
+     "url": "https://blog.citp.princeton.edu/2009/01/21/optical-scan-voting-extremely-accurate-minnesota",
+     "title": "Appel, Optical-scan voting extremely accurate in Minnesota (CITP)",
+     "date": "2009-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Rivest and Wack, On the notion of software independence in voting systems",
+   "url": "",
+   "date": "2006",
+   "relation": "Software independence; the paper adds contestability and defensibility to say who detects and what follows. Cited and engaged.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Stark and Wagner, Evidence-based elections",
+   "url": "",
+   "date": "2012",
+   "relation": "Resilience via audits of a trustworthy paper trail; the paper argues BMD paper is not trustworthy. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Sarah Everett, The usability of electronic voting machines and how votes can be changed without detection (PhD thesis)",
+   "url": "",
+   "date": "2007",
+   "relation": "Showed most voters miss changes on DRE review screens; the paper carries the finding to BMD printouts. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Rebecca Mercuri, A better ballot box? (IEEE Spectrum, voter-verified paper ballot)",
+   "url": "",
+   "date": "2002",
+   "relation": "Voter-verified paper requirement; the paper argues verification by voters is not enough. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Kortum et al., Can Voters Detect Errors on Their Printed Ballots? Absolutely",
+   "url": "https://arxiv.org/pdf/2204.09780",
+   "date": "2022",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Contestability and defensibility of voting systems",
+   "description": "A voting system is contestable if an outcome-changing error always yields public evidence the outcome is untrustworthy, and defensible if a correct outcome can always be shown correct with public evidence; BMDs fail both because voter-detected misprints yield only private evidence",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Risk-limiting audit",
+   "description": "Statistical post-election audit that hand-inspects random paper ballots until the chance an incorrect outcome goes uncorrected is below a set risk limit",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Minnesota 2008 Senate recount of optical-scan ballots",
+   "kind": "case",
+   "apt": true,
+   "note": "Evidence that hand-marked ballots are legible."
+  },
+  {
+   "id": "A2",
+   "name": "Volkswagen emissions defeat devices (Dieselgate)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Devices that detect testing and behave differently; apt to logic-and-accuracy and parallel testing."
+  },
+  {
+   "id": "A3",
+   "name": "ES&S ExpressVote all-in-one with auto-cast ('permission to cheat')",
+   "kind": "case",
+   "apt": true,
+   "note": "Concrete deployed design with the flaw."
+  },
+  {
+   "id": "A4",
+   "name": "Diebold AccuVote-TS vote-stealing virus analysis (Feldman, Halderman, Felten)",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows viral spread via ballot-definition media."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Voters with disabilities need BMDs, so all voters should use them for equal treatment",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "HAVA and ADA require accommodation, not uniform use; each voter uses the method suited to them."
+  },
+  {
+   "id": "O2",
+   "text": "Accessible BMDs that few voters use are poorly maintained and fail on election day",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "A maintenance problem that does not justify exposing all voters to BMD risk."
+  },
+  {
+   "id": "O3",
+   "text": "If only disabled voters use BMDs, their ballots are identifiable and lose secrecy",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "BMDs can print marks not easily distinguished from hand marks."
+  },
+  {
+   "id": "O4",
+   "text": "Parallel testing or monitoring spoiled-ballot rates can detect hacked BMDs",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Malware can detect tests; detecting a spoilage shift needs about 28,000 votes per contest, beyond most jurisdictions."
+  },
+  {
+   "id": "O5",
+   "text": "Prompts and printed slates can raise voter verification enough to make BMD paper trails auditable",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "\"Trust me\" does not count as public evidence",
+   "where": "definitions"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Builds on software independence, evidence-based elections and Everett's review-screen findings, but contestability and defensibility as system criteria, and the argument that private voter evidence cannot trigger correction, are new.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt cases and analogies: Minnesota recount, Dieselgate defeat devices, ExpressVote auto-cast, Diebold virus.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Hand-marked ballots, BMDs only for those who need them, risk-limiting and compliance audits fit together and are already practised; detail on accessible-marking design is thin.",
+   "refs": [
+    "K1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers accessibility, secrecy and detection-by-testing objections in detail; leaves open whether verification interventions could rescue BMD trails.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Technical-legal prose; numbered definitions, worked calculations, dry asides; few intensifiers."
+ }
+}

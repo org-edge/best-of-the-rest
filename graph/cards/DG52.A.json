@@ -1,0 +1,219 @@
+{
+ "source_id": "DG52",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-08-11",
+ "first_public_basis": "EA Forum post date (theses drafted 2016-18, unpublished then)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Only about $1 in every $100 of US government spending is backed by rigorous evidence that it works",
+   "kind": "statistic",
+   "use": "Core case for measuring outcomes by default (thesis 5)",
+   "verdict": "fits",
+   "note": "Bridgeland and Orszag (2013) give 'less than $1 out of every $100' as a rough estimate; the post credits it via NYU GovLab and it remains a rough calculation, not a measured share",
+   "sources": [
+    {
+     "url": "https://results4america.org/tools/atlantic-can-government-play-moneyball/",
+     "title": "Bridgeland and Orszag: Can Government Play Moneyball? (The Atlantic)",
+     "date": "2013-06-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Civilian Conservation Corps planted nearly 3 billion trees",
+   "kind": "statistic",
+   "use": "Anchors the Public Tech Corps proposal in a successful public works corps (thesis 2)",
+   "verdict": "fits",
+   "note": "CCC Legacy gives about 3 billion (estimates 2.3 to 3.5 billion) for 1933-42",
+   "sources": [
+    {
+     "url": "https://ccclegacy.org/history/accomplishments",
+     "title": "CCC Legacy: CCC accomplishments",
+     "date": "1942",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Transportation produces about 27% of US greenhouse gas emissions",
+   "kind": "statistic",
+   "use": "Motivates taming autonomous vehicles and shared mobility (thesis 10)",
+   "verdict": "fits",
+   "note": "EPA inventory figures were about 26-29% in the period; EPA's page gives 26% for 2014",
+   "sources": [
+    {
+     "url": "https://19january2017snapshot.epa.gov/greenvehicles/fast-facts-transportation-greenhouse-gas-emissions_.html",
+     "title": "EPA Fast Facts: US transportation sector GHG emissions",
+     "date": "2016",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "O'Reilly: Government as a Platform (in Open Government)",
+   "url": "https://oreilly.com/library/view/open-government/9781449381936/ch02.html",
+   "date": "2010",
+   "relation": "Already framed government as shared data and service infrastructure that others build on; DG52 restates this as public data infrastructure",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Pope: Government as a Platform, the hard problems: data infrastructure and registers",
+   "url": "",
+   "date": "2019-08-05",
+   "relation": "Detailed earlier case for canonical, shared government data infrastructure; DG52 is far less specific",
+   "source_ref": "DG41",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Pahlka: Neglecting the machinery of government is a choice",
+   "url": "",
+   "date": "2018-04-02",
+   "relation": "Earlier argument that state digital capacity must be deliberately funded and staffed",
+   "source_ref": "DG44",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "GSA U.S. Digital Corps (launched 2021) and Code for America fellowships (2009-)",
+   "url": "https://digitalcorps.gsa.gov/",
+   "date": "2021-08",
+   "relation": "A working public technologist corps already existed before the post, so the Public Tech Corps idea was not new at first_public",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Public Tech Corps",
+   "description": "A state-funded corps of public technologists, modelled on the Civilian Conservation Corps and Army Corps of Engineers, that builds and maintains shared municipal data infrastructure from reallocated funds",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Public data managed like a water utility",
+   "description": "Treating government data as shared infrastructure, standardised and flowing across municipalities like a public water system, with open-by-default release and vetted access to sensitive records",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Civilian Conservation Corps (1933-42)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Mass public works corps; apt as an organisational model, though it used unskilled labour rather than scarce technical skills"
+  },
+  {
+   "id": "A2",
+   "name": "UK Administrative Data Research Network",
+   "kind": "institution",
+   "apt": true,
+   "note": "Vetted researcher access to linked administrative data"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0635",
+   "apt": true,
+   "note": "Cited as a cautionary case for public technology"
+  },
+  {
+   "id": "A4",
+   "name": "Progressive-era municipal reform and public water utilities",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Historical case of large systemic change in city services"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Past e-government and digital modernisation drives have mostly failed, so a new push is likely to fail too",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for historical humility but says nothing on what would be done differently"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Limits sensitive data to vetted researchers, but integration across municipalities is not safeguarded"
+  },
+  {
+   "id": "O3",
+   "text": "Governments cannot recruit or keep enough technical talent at public pay and within civil service rules",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed beyond sharing staff between cities"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Why not manage public data like water",
+   "where": "Thesis 1"
+  },
+  {
+   "id": "Q2",
+   "text": "backed by rigorous evidence",
+   "where": "Thesis 5"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates government-as-a-platform and civic-tech ideas long in circulation; a public technologist corps already existed when it was posted.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable analogies (CCC, water utilities, ADRN) but used loosely, with little on how they map.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Mostly a list of goals; the Corps is named with a funding idea but no structure, governance or pilot.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Concedes past failures and privacy risk without answering them; talent constraints unaddressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Numbered theses with headings, startup-pitch register, stacked examples and a manifesto epigraph; little hedging."
+ }
+}

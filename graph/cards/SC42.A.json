@@ -1,0 +1,44 @@
+{
+ "source_id": "SC42", "scorer": "A", "read_depth": "full",
+ "first_public": "2020-01-07", "first_public_basis": "Institute for Government blog post date",
+ "claims": [
+  {"id": "C1", "text": "The 1968 Fulton reforms had good Prime Ministerial support, but branding civil servants 'amateurs' made them harder to sell",
+   "kind": "precedent", "use": "historical warning that Cummings' antagonistic tone could sink reform",
+   "verdict": "overstated", "note": "Fulton met strong official opposition ('mandarins were rattled'), but accounts attribute its limited effect mainly to lack of ministerial interest, not tone, and question how far Wilson backed specific proposals.",
+   "sources": [
+    {"url": "https://civilservant.org.uk/csr-fulton_report-background.html", "title": "Understanding the Civil Service, The Fulton Report: background", "date": "", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "Lasting civil service reform needs sustained Prime Ministerial backing and a ministerial lead with political clout, as with Francis Maude after 2010",
+   "kind": "causal", "use": "core of the argument: a No.10 team alone will not deliver reform",
+   "verdict": "fits", "note": "IfG's review found almost all successful reforms of the past 50 years had significant PM sponsorship; Maude's energy delivered where central resources existed but he struggled for departmental buy-in.",
+   "sources": [
+    {"url": "https://www.instituteforgovernment.org.uk/sites/default/files/publications/310314%20LCCS%20MASTER%20FINAL.pdf", "title": "Institute for Government, Leading Change in the Civil Service", "date": "2014-03", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Institute for Government, Leading Change in the Civil Service", "url": "https://www.instituteforgovernment.org.uk/sites/default/files/publications/310314%20LCCS%20MASTER%20FINAL.pdf", "date": "2014-03", "relation": "Same conditions for reform (PM sponsorship, ministerial lead, departmental buy-in, mix of compulsion and persuasion); the post applies them to Cummings", "found_by": "institution"},
+  {"id": "P2", "title": "Hennessy, Whitehall", "url": "", "date": "1989", "relation": "History of failed and partial Whitehall reforms including Fulton and the role of political backing", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Kotter, Leading Change", "url": "", "date": "1996", "relation": "General change-management conditions (guiding coalition, sustained sponsorship) that the post's checklist mirrors", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0465", "relation": "describes"},
+  {"id": "K2", "name": "Political conditions for lasting civil service reform", "description": "Reform of the civil service sticks only with a clear plan, an executor, allies among officials and Cabinet, non-antagonistic framing, a senior ministerial lead and sustained Prime Ministerial priority over time", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0847", "kind": "case", "apt": true, "note": "past reform weakened by opposition and limited follow-through"},
+  {"id": "A2", "name": "Francis Maude's Cabinet Office reforms (2010-2015)", "kind": "case", "apt": true, "note": "progress where a senior minister had clout and PM backing"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Reform can be driven from No.10 by recruiting a new team, without wider buy-in", "resolved": true, "raised_by_paper": true, "how": "shows implementation runs through the Cabinet Office, Treasury, Civil Service Commission and departments"},
+  {"id": "O2", "ref": "OB-1365", "resolved": false, "raised_by_paper": true, "how": "notes crises and reshuffles erode PM attention, without a way to sustain it"},
+  {"id": "O3", "text": "Seeking civil service and departmental buy-in lets officials water down reform, as consensual past reforms were diluted", "resolved": false, "raised_by_paper": false, "how": "the disruptive case for Cummings' approach is not engaged"}
+ ],
+ "quotes": [{"id": "Q1", "text": "not a monolith", "where": "implementation section"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Applies the IfG's own earlier conditions for reform (P1) and familiar history (P2) to the Cummings moment; little new beyond the application.", "refs": ["P1", "P2", "K2"]},
+  "anchoring": {"score": 3, "reason": "Apt UK precedents (A1, A2) grounded in institutional research, though the Fulton lesson is stretched (C1).", "refs": ["A1", "A2", "C1"]},
+  "mechanism": {"score": 2, "reason": "A checklist of conditions (plan, executor, ministerial lead, PM backing) without a reform design or sequence.", "refs": ["K2"]},
+  "resilience": {"score": 2, "reason": "Answers the No.10-alone view (O1) but leaves PM distraction open (O2) and ignores the case that buy-in dilutes reform (O3).", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Think-tank blog: brisk, practical, historically informed, headed sections, mild irony in the title; no drama."}
+}

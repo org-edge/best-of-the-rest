@@ -1,0 +1,42 @@
+{
+  "source_id": "DG80", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-06", "first_public_basis": "Brunel working paper 2 (an earlier 2015 draft was shared privately at a November 2015 workshop, not published)",
+  "claims": [
+    {"id": "C1", "text": "Three decades of UK public management and IT reform produced no evidence that government worked better or cost less (Hood and Dixon)", "kind": "empirical",
+     "use": "establishes that e-government under the NPM 'service business' model failed to transform",
+     "verdict": "fits", "note": "Hood and Dixon: real running costs up about two-fifths 1980-2010, driven by consultancy and IT, while complaints and legal challenges rose",
+     "sources": [{"url": "https://blogs.lse.ac.uk/politicsandpolicy/central-government-makeovers", "title": "Central government makeovers (Hood and Dixon, LSE blog)", "date": "2014-06-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-1912", "use": "stage models that place 'transformation' as the last phase were never borne out"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Tools of Government in the Digital Age (Hood and Margetts)", "url": "", "date": "2007", "relation": "the NATO instrument typology and the idea that digital technology changes government's tools; DG80 turns it into a definition of transformation and a classification for assessing ICT", "found_by": "snowball"},
+    {"id": "P2", "title": "Digital Era Governance (Dunleavy, Margetts, Bastow, Tinkler)", "url": "", "date": "2006", "relation": "earlier argument that NPM-style IT failed and digital change must reintegrate government around needs", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Building the Virtual State: Information Technology and Institutional Change (Fountain)", "url": "", "date": "2001", "relation": "earlier claim that technology is enacted through existing institutions, so online services alone do not transform government", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0843", "relation": "proposes"},
+    {"id": "K2", "name": "Transformation as change in the policy instrument set", "description": "Digital transformation of government defined and assessed as changing which policy instruments (Nodality, Authority, Treasure, Organisation) a government uses and how they are designed, judged by demand management, administrative burden reduction and availability", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0732", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1697", "apt": true, "note": "technology enabling a new instrument design (congestion charge)"},
+    {"id": "A2", "ref": "PR-1468", "apt": true, "note": "Tell Us Once and online self-assessment as e-administration that shifts rather than removes burden"},
+    {"id": "A3", "name": "Abolition of the UK paper car tax disc (2014)", "kind": "case", "apt": true, "note": "an instrument redesigned because data made the physical token redundant"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "E-government has delivered real value (good information sites, efficient online payment)", "resolved": true, "raised_by_paper": true, "how": "accepts it but shows net value is rarely measured and transformation did not follow"},
+    {"id": "O2", "text": "Context differs by country, so lessons and best practice do not transfer", "resolved": true, "raised_by_paper": true, "how": "instruments are common across nations even if combinations differ"},
+    {"id": "O3", "ref": "OB-1408", "resolved": false, "raised_by_paper": false, "how": "the policy-first programme assumes political appetite to redesign instruments, which it does not show"},
+    {"id": "O4", "text": "Service-design units (e.g. GDS) already redesign around user needs and policy, so the critique of the 'service' frame targets an outdated version", "resolved": false, "raised_by_paper": false, "how": "GDS-era practice is not discussed"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on Hood and Margetts's NATO tools and DEG's critique of NPM IT; the new step is defining transformation as change in the instrument set, with a classification and assessment concepts.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt, concrete UK cases (congestion charge, car tax, Tell Us Once) show instruments changing or not.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "A classification plus three assessment concepts and proposals (policy-first design, multidisciplinary teams, appraisal), but no worked method or pilot for applying it to a programme.", "refs": ["K1", "K2"]},
+    "resilience": {"score": 3, "reason": "Answers the 'e-gov delivered value' and transferability objections; political feasibility and the GDS-era service-design counterexample are not addressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic working paper: long, definitional, tables and figures, measured tone with pointed critique of benchmarks and fashions."}
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "IG66", "scorer": "A", "read_depth": "full", "first_public": "2016-09-30", "first_public_basis": "Internet Policy Review 5(3) publication date",
+  "claims": [
+    {"id": "C1", "text": "NSFNET-era inter-domain routing relied on a hierarchical tree (EGP) and a central routing policy database at the backbone to control which routes were accepted", "kind": "empirical", "use": "Shows that the early internet's routing safety rested on central control, not decentralisation",
+     "verdict": "fits", "note": "RFC 1092 says EGP assumes a spanning tree, NSFNET does not fit it, and bilateral policies go into a Routing Policy Data Base at the backbone NOC, with unauthorised advertisements ignored",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc1092.html", "title": "RFC 1092: EGP and Policy Based Routing in the New NSFNET Backbone", "date": "1989-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "BGP was standardised without security mechanisms, so route integrity depends on trust and coordination among operators, and hijacks and misconfigurations persist", "kind": "empirical", "use": "Core evidence that power and trust are concentrated in operator communities and central positions",
+     "verdict": "fits", "note": "RFC 4272 states BGP has no internal mechanism to authenticate messages or validate an AS's authority to announce prefixes",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc4272.html", "title": "RFC 4272: BGP Security Vulnerabilities Analysis", "date": "2006-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1148", "use": "Example of operators coordinating socially to contain a hijack"},
+    {"id": "C4", "text": "Although the internet comprises tens of thousands of networks, a small number of networks occupy central, transit-providing positions on which others depend", "kind": "empirical", "use": "Shows the topology is distributed but concentrated",
+     "verdict": "fits", "note": "Labovitz et al. (NANOG47, 2009) found about 150 origin ASes produced over half of inter-domain traffic, down from 2,000+ two years earlier",
+     "sources": [{"url": "https://inl.info.ucl.ac.be/blogs/09-10-20-internet-traffic-changing.html", "title": "Internet traffic is changing (report on Labovitz et al., NANOG47)", "date": "2009-10-20", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Baran, On Distributed Communications (RAND)", "url": "", "date": "1964", "relation": "Original distinction between centralised, decentralised and distributed networks; Mathew re-applies it to show routing is distributed with concentrated control", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Galloway, Protocol: How Control Exists after Decentralization", "url": "", "date": "2004", "relation": "Already argues control persists and relocates in distributed networks; Mathew adds an empirical BGP history from operator interviews", "found_by": "vocabulary"},
+    {"id": "P3", "title": "DeNardis, Protocol Politics: The Globalization of Internet Governance", "url": "", "date": "2009", "relation": "Treats protocols and their administration (including routing security) as sites of power", "found_by": "institution"},
+    {"id": "P4", "title": "Nottingham, RFC 9518: Centralization, Decentralization, and Internet Standards", "url": "", "date": "2023-12", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Internet as distributed system with concentrated centres of power", "description": "Replace the decentralised-versus-centralised dichotomy with analysis of distributed systems whose administrative and topological centres hold power, and design for those centres' function and accountability through combined technical and political means", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0443", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0280", "apt": true, "note": "ARPANET gateways centrally managed by a single contractor"},
+    {"id": "A2", "ref": "PR-0912", "apt": true, "note": "Operator community as the trust infrastructure of routing"},
+    {"id": "A3", "name": "NSFNET backbone with EGP and routing policy database", "kind": "case", "apt": true, "note": "Hierarchical, centrally filtered routing"},
+    {"id": "A4", "name": "Routing Arbiter RADb and Internet Route Registries", "kind": "case", "apt": true, "note": "Voluntary registries left incomplete by competitive withholding"},
+    {"id": "A5", "name": "RPKI deployment led by Regional Internet Registries", "kind": "case", "apt": true, "note": "Security fix that re-centralises authority"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Packet switching makes the internet decentralised by design", "resolved": true, "raised_by_paper": true, "how": "Shows route diversity and decentralised map-building are also needed and historically absent"},
+    {"id": "O2", "text": "Decentralised technologies escape control", "resolved": true, "raised_by_paper": true, "how": "Shows control shifts to operators, registries and central networks rather than disappearing"},
+    {"id": "O3", "text": "Cryptographic routing security (RPKI) centralises authority in registries and states", "resolved": false, "raised_by_paper": true, "how": "Noted operators' distrust but not resolved"},
+    {"id": "O4", "text": "Calling for accountability of centres of power gives no mechanism for who enforces it across jurisdictions", "resolved": false, "raised_by_paper": false, "how": "Proposals stay at the level of principle"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Baran's distributed/decentralised distinction and Galloway's control-after-decentralisation argument precede it; the contribution is an interview-based history of BGP that grounds the point.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt historical cases from routing itself (ARPANET, NSFNET, RADb, RPKI, operator groups).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 2, "reason": "Recommends designing for accountable centres and mixing political and technical means, with no concrete institutional design.", "refs": ["K1"]},
+    "resilience": {"score": 3, "reason": "Resolves the main objections to the descriptive thesis but leaves RPKI centralisation and enforceable accountability open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic STS essay, historical narrative with interview material, measured tone."}
+}

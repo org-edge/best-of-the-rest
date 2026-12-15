@@ -1,0 +1,161 @@
+{
+ "source_id": "DG82",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-12",
+ "first_public_basis": "Blog post date (December 2024)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1243",
+   "use": "Supports the book's 'efficiency is a trap' point that digitisation often reproduces the status quo more cheaply"
+  },
+  {
+   "id": "C2",
+   "text": "Where digital credentials are stored is contested between the state and private wallet providers (Apple, Google, Samsung), so the design choice is political",
+   "kind": "empirical",
+   "use": "The reviewer's example that every design decision in digital government has a political dimension",
+   "verdict": "fits",
+   "note": "From 2022 US states issued driver's licences into Apple Wallet, placing state credentials in a private platform",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2022/03/23/apple-lets-you-store-your-drivers-license-on-your-iphone-in-arizona.html",
+     "title": "Apple lets you store your driver's license on your iPhone in Arizona (CNBC)",
+     "date": "2022-03-23",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Platformland (Richard Pope)",
+   "url": "",
+   "date": "2024",
+   "relation": "The book under review; the post restates its arguments with brief endorsement",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Government as a Platform (Tim O'Reilly), Innovations",
+   "url": "https://doi.org/10.1162/INOV_a_00056",
+   "date": "2011",
+   "relation": "Origin of the government-as-a-platform idea the book builds on",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Playbook: Government as a Platform (Richard Pope, Harvard Ash Center)",
+   "url": "",
+   "date": "2019-11",
+   "relation": "Pope's earlier statement of the same programme",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0644",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0021",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0685",
+   "apt": true,
+   "note": "Pope's and the reviewer's shared GOV.UK history"
+  },
+  {
+   "id": "A2",
+   "name": "NHSX Covid-19 contact tracing app (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Reviewer calls the book's account a fair assessment"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0038",
+   "apt": true,
+   "note": "State versus private wallets for credentials"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Reviewer and author share a professional history and friendships, so the review may lack independence",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Disclosed, not mitigated"
+  },
+  {
+   "id": "O2",
+   "text": "Efficiency gains are a legitimate and politically necessary aim of digitisation under fiscal pressure, so calling efficiency a trap understates its value",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  },
+  {
+   "id": "O3",
+   "text": "The book under-engages with the politics of the period that shaped which projects were dropped",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Noted as a gap"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "efficiency is a trap",
+   "where": "quoted from the book"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A short review that restates Platformland's arguments, themselves extending O'Reilly and Pope's own earlier playbook.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Mentions apt cases (GOV.UK, NHSX app, wallets) but only in passing.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No mechanism of its own; recommends reading the book.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No counterarguments to the book are engaged and its own conflict of interest is only disclosed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Brief personal-blog review: warm, first-person, British spelling, a few quoted lines and a star rating."
+ }
+}

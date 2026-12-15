@@ -1,0 +1,45 @@
+{
+  "source_id": "SC71", "scorer": "A", "read_depth": "full", "first_public": "2020-01-09", "first_public_basis": "Hoover Institution web publication date",
+  "claims": [
+    {"id": "C1", "text": "Real US K-12 government spending per pupil rose about 40% in roughly three decades, to about $12,760", "kind": "statistic", "use": "Evidence that more state spending has not bought better schools",
+     "verdict": "fits", "note": "NCES: $9,261 (1989-90) to $12,794 (2016-17) in 2018-19 dollars, about 38%; consistent with the post's figures",
+     "sources": [{"url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_236.65.asp", "title": "NCES Digest 2019, Table 236.65", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The US had no major drug problem before the Harrison Narcotics Act of 1914", "kind": "causal", "use": "Implies state drug control, not drugs, created the problem",
+     "verdict": "overstated", "note": "Historians document an 1890s opiate epidemic (about 1 in 200 Americans), though mostly medical rather than criminal",
+     "sources": [{"url": "https://www.smithsonianmag.com/history/inside-story-americas-19th-century-opiate-addiction-180967673", "title": "Smithsonian, The Inside Story of America's 19th-Century Opiate Addiction", "date": "2018-01-04", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Federal rules long barred states from charging tolls on federally funded highways", "kind": "empirical", "use": "Shows congestion stems from policy limits on pricing, not low state capacity",
+     "verdict": "fits", "note": "Ban dates from 1916; relaxed for non-Interstate roads in 1987 and 1991; Interstate tolling still largely barred",
+     "sources": [{"url": "https://enotrans.org/article/history-tolling-ban-federal-aid-highways/", "title": "Eno Center, History of the Tolling Ban on Federal-Aid Highways", "date": "2017", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Buchanan and Tullock, The Calculus of Consent", "url": "", "date": "1962", "relation": "Public-choice case that officials spend others' money with weak incentives; the post applies it to SCL", "found_by": "vocabulary"},
+    {"id": "P2", "title": "West, Education and the State", "url": "", "date": "1965", "relation": "Cited source for mass private schooling before state provision", "found_by": "snowball"},
+    {"id": "P3", "title": "Cowen, What libertarianism has become and will become - State Capacity Libertarianism", "url": "https://marginalrevolution.com/marginalrevolution/2020/01/what-libertarianism-has-become-and-will-become-state-capacity-libertarianism.html", "date": "2020-01-01", "relation": "The target of the critique", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0646", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Legal opiates and cocaine in the US before 1914", "kind": "case", "apt": false, "note": "The era had a widespread medical opiate epidemic, so it is a weak model of a problem-free drug market"},
+    {"id": "A2", "name": "Mass private schooling in mid-19th-century Britain (West)", "kind": "case", "apt": true, "note": "Supports the claim that education is bought without state provision"},
+    {"id": "A3", "name": "Highway tolling and private toll roads", "kind": "analogy", "apt": true, "note": "Pricing as a market answer to congestion"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Climate change is a commons problem that needs state capacity, for example a carbon tax", "resolved": false, "raised_by_paper": true, "how": "Concedes the point, then doubts governments would choose the right policy"},
+    {"id": "O2", "text": "Educated women are leaving narrow libertarianism (Cowen)", "resolved": false, "raised_by_paper": true, "how": "Counters that libertarian women grew in number, with no source given"},
+    {"id": "O3", "text": "The reforms the author favours (road pricing, school choice, legalisation) themselves need competent state administration to implement", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Cowen doesn't really make a case.", "where": "Opening"},
+    {"id": "Q2", "text": "whereas state capacity is fraught with danger.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Applies standard public-choice and classical-libertarian arguments to Cowen's post; nothing beyond the prior tradition.", "refs": ["P1", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Several concrete precedents (schooling, tolls), but the pre-1914 drug example is inapt, which caps anchoring.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Suggests tolls, school tax relief and legalisation as alternatives, but only in passing.", "refs": ["A2", "A3"]},
+    "resilience": {"score": 2, "reason": "Engages Cowen's points but resolves none, and misses that its own market reforms need state capacity.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Conversational op-ed: first person, short paragraphs, rhetorical questions and anecdote; human-typical."}
+}

@@ -1,0 +1,51 @@
+{
+  "source_id": "EI06", "scorer": "A", "read_depth": "full",
+  "first_public": "2019", "first_public_basis": "International Political Science Review 40(3), 2019; online-first date not found",
+  "claims": [
+    {"id": "C1", "text": "The organisational determinants of electoral integrity have long been overlooked, with EMB research largely confined to single-country case studies", "kind": "empirical",
+     "use": "Motivates the research agenda as filling a gap",
+     "verdict": "overstated", "note": "Cross-national work already tested EMB design against election quality, e.g. Hartlyn, McCoy and Mustillo on 19 Latin American countries (2008)",
+     "sources": [{"url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_59807259", "title": "Hartlyn, McCoy and Mustillo, Electoral governance matters (Comparative Political Studies) record and abstract", "date": "2008-01", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Formally independent EMBs may be independent in name only, so formal design does not guarantee practical independence", "kind": "causal",
+     "use": "Justifies measuring de facto design and performance, not just legal type",
+     "verdict": "fits", "note": "Hartlyn et al.: professional independent commissions help, but formal-legal independence matters mainly where rules are respected",
+     "sources": [{"url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_59807259", "title": "Hartlyn, McCoy and Mustillo, Electoral governance matters", "date": "2008-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The Electoral Management Survey (2016-17) collected structural data on EMBs in 72 countries and personnel data from over 50 countries", "kind": "statistic",
+     "use": "The new data the agenda rests on",
+     "verdict": "fits", "note": "UEA release: 72 countries structural, 51 countries workforce, July 2016-Oct 2017 (paper says 52)",
+     "sources": [{"url": "https://www.uea.ac.uk/about/news/article/empowering-electoral-officials-is-crucial-to-building-better-elections", "title": "UEA news: Empowering electoral officials is crucial to building better elections", "date": "2019-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mozaffar and Schedler, The comparative study of electoral governance", "url": "", "date": "2002", "relation": "Earlier dimensions of electoral governance the paper extends to seven", "found_by": "snowball"},
+    {"id": "P2", "title": "Hartlyn, McCoy and Mustillo, Electoral governance matters", "url": "", "date": "2008-01", "relation": "Cross-national test of EMB independence and professionalism on election quality; weakens the 'overlooked' framing", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Lopez-Pintor, Electoral Management Bodies as Institutions of Governance (UNDP)", "url": "", "date": "2000", "relation": "Earlier comparative typology of EMBs", "found_by": "institution"},
+    {"id": "P4", "title": "Birch, Electoral institutions and popular confidence in electoral processes", "url": "", "date": "2008", "relation": "Cross-national link from EMB independence to confidence", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Wall et al., Electoral Management Design: The International IDEA Handbook", "url": "", "date": "2006", "relation": "Practitioner framework of EMB design dimensions", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Organisational determinants of electoral integrity", "description": "Research agenda treating EMB design (centralisation, independence, capacity, task scope, external relations, technology, personnel) as drivers of EMB performance and hence electoral integrity, borrowing public administration theory", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Public administration theories (Weber, Lipsky street-level bureaucracy, NPM, collaborative governance)", "kind": "analogy", "apt": true, "note": "Apt sources of hypotheses about organisational performance"},
+    {"id": "A2", "name": "National EMBs surveyed in 72 countries (EMS, ELECT)", "kind": "case", "apt": true, "note": "Working institutions as the evidence base"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Self-reported surveys of EMB officials are biased and non-representative of all EMBs", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limit"},
+    {"id": "O2", "text": "The causal chain from EMB design to integrity is confounded by democracy level, development and conflict", "resolved": false, "raised_by_paper": true, "how": "Named as intervening factors; not tested in the introduction"},
+    {"id": "O3", "text": "Formal typologies (independent, governmental, mixed) miss how EMBs actually work", "resolved": true, "raised_by_paper": true, "how": "Replaces typology with seven measured design dimensions"},
+    {"id": "O4", "text": "EMB design is endogenous: incumbents choose EMB structures to suit the integrity they want", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the organisational determinants of electoral integrity have long been overlooked", "where": "introduction"},
+    {"id": "Q2", "text": "remain independent in name only", "where": "independence section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Extends Mozaffar and Schedler's dimensions and imports public administration theory into a broader framework with new survey data; cross-national EMB-design work already existed.", "refs": ["P1", "P2", "P3", "P5", "K1"]},
+    "anchoring": {"score": 4, "reason": "Draws on established public administration theory and a large set of real EMBs surveyed across 72 countries.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "A clear hypothesised design-performance-integrity chain with operational dimensions and data, but untested here.", "refs": ["K1", "C3"]},
+    "resilience": {"score": 2, "reason": "Limits are named, but self-report bias, confounding and endogeneity of design are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conventional special-issue introduction: framework, data overview, article summaries; plain and descriptive."}
+}

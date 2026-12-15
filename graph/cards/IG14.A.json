@@ -1,0 +1,48 @@
+{
+  "source_id": "IG14", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-09-30", "first_public_basis": "Internet Policy Review 5(3) publication date",
+  "claims": [
+    {"id": "C1", "text": "Manual address tracking at the SRI Network Information Center kept breaking down as the network grew, creating the 'problem of future users' that the DNS was built to solve", "kind": "causal",
+     "use": "Establishes the design problem from which the paper derives early governance work",
+     "verdict": "fits", "note": "Mockapetris confirms HOSTS.TXT size, distribution cost and central control drove the DNS design",
+     "sources": [{"url": "https://www.cs.princeton.edu/courses/archive/fall08/cos561/papers/mockapetris88.pdf", "title": "Development of the Domain Name System (Mockapetris and Dunlap, SIGCOMM)", "date": "1988", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "RFC 920 (1984) set up the GOV, EDU, COM, MIL and ORG top-level domains and required a responsible person with administrative authority for each domain", "kind": "empirical",
+     "use": "Shows domains defined as administrative jurisdictions, the paper's core evidence that design was governance",
+     "verdict": "fits", "note": "RFC 920 (Oct 1984) lists these TLDs plus country codes and requires an individual with administrative authority per domain",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc920.html", "title": "RFC 920: Domain requirements (Postel and Reynolds)", "date": "1984-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "ICANN's authority rests on the hierarchical naming and delegation structure set by early designers, so later institutions inherited rather than created DNS governance", "kind": "causal",
+     "use": "Links the micro-history to the macro claim that governance was done before institutions",
+     "verdict": "overstated", "note": "Mueller shows ICANN formed around a root built earlier, but also that 1990s institutional choices (NSI, Commerce, artificial scarcity) shaped governance as much as design did",
+     "sources": [{"url": "https://c4dt.epfl.ch/?p=8237", "title": "Digital Governance Book Review: Ruling the Root (2002)", "date": "2002", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Ruling the Root: Internet Governance and the Taming of Cyberspace (Mueller)", "url": "https://www.penguinrandomhouse.com/books/654844/ruling-the-root-by-milton-l-mueller/9780262632980/", "date": "2002", "relation": "Institutional history of how the DNS root became a governed resource; Malcic moves the origin earlier, to RFC-level design work, but does not engage Mueller", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Inventing the Internet (Abbate)", "url": "", "date": "1999", "relation": "Social history of ARPANET design choices; cited as background", "found_by": "snowball"},
+    {"id": "P3", "title": "Hidden levers of Internet control / Protocol Politics (DeNardis)", "url": "", "date": "2009", "relation": "Governance through technical architecture and protocols; Malcic applies this view historically to naming", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Internet governance as everyday design and ordering work", "description": "Treating early technical design decisions (naming, addressing, delegation) as governance in their own right, prior to and constraining later institutions such as ICANN", "relation": "proposes"},
+    {"id": "K2", "name": "Path dependence in infrastructure governance", "description": "Early technical and administrative choices lock in through positive feedback and constrain the institutions that later govern the infrastructure", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "SRI-NIC host tables and Feinler's 1973 directory", "kind": "case", "apt": true, "note": "Archival case of manual ordering before DNS"},
+    {"id": "A2", "ref": "PR-0056", "apt": true, "note": "ICANN as the later institution that inherited the DNS structure"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Hierarchical naming was the obvious technical solution to scale, so describing it as socially constructed governance overstates contingency", "resolved": false, "raised_by_paper": false, "how": "Not addressed; Mockapetris described hierarchy as the obvious minimal solution"},
+    {"id": "O2", "text": "Later commercial and political struggles of the 1990s, not early design, decided how the DNS is governed", "resolved": false, "raised_by_paper": false, "how": "Kleinwächter treated as complementary; Mueller's account not engaged"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Internet governance is not a product or result of organisations like ICANN.", "where": "conclusion"},
+    {"id": "Q2", "text": "ICANN is itself based on the historical contingencies of ordering the early internet.", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Mueller, Abbate and DeNardis already treated DNS architecture and its institutions as political; the new part is pushing governance back to 1970s-80s RFC and archival design work with a path-dependence lens.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Well grounded in archival cases and RFCs, but these are the object of study rather than parallels; no comparison with other infrastructures.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Offers a causal story (design problem leads to lock-in) but no proposal or test of how the insight would change governance practice.", "refs": ["Q1", "K2"]},
+    "resilience": {"score": 2, "reason": "Does not raise or answer the technical-necessity or later-commercialisation alternatives.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Academic STS history: archival detail, theory-led framing, steady measured prose."}
+}

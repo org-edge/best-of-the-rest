@@ -1,0 +1,52 @@
+{
+  "source_id": "IG13", "scorer": "A", "read_depth": "full",
+  "first_public": "2015-12-16", "first_public_basis": "Internet Policy Review 4(4) publication date",
+  "claims": [
+    {"id": "C1", "text": "The IGF is a non-binding forum with no oversight or decision function and only a weak link to bodies that can act", "kind": "empirical", "use": "Main example of a process failing the empowered-space criterion",
+     "verdict": "fits", "note": "Tunis Agenda para 72 gives discussion and optional recommendations; para 77 says no oversight function and a non-binding process",
+     "sources": [{"url": "https://www.itu.int/net/wsis/outcome/booklet/tunis-agenda_C.html", "title": "Tunis Agenda for the Information Society, Internet governance section", "date": "2005-11-18", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The NETmundial statement called for meaningful participation by anyone affected and for stakeholder roles interpreted flexibly by issue", "kind": "precedent", "use": "Source of the 'meaningful participation' standard and of rejecting fixed stakeholder roles",
+     "verdict": "fits", "note": "NETmundial Multistakeholder Statement, 24 April 2014, states both principles",
+     "sources": [{"url": "https://cgi.br/media/docs/publicacoes/1/CadernosCGIbr_DeclaracaoNETmundial.pdf", "title": "NETmundial Multistakeholder Statement (CGI.br edition)", "date": "2014-04-24", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The WSIS Tunis Agenda fixed stakeholder categories with set roles and reserved Internet public policy authority to states", "kind": "empirical", "use": "The rigid model the criteria are designed to move beyond",
+     "verdict": "fits", "note": "Para 35: policy authority for Internet-related public policy is the sovereign right of States, with separate roles for other groups",
+     "sources": [{"url": "https://www.itu.int/net/wsis/outcome/booklet/tunis-agenda_C.html", "title": "Tunis Agenda for the Information Society, Internet governance section", "date": "2005-11-18", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Gasser, Budish & West, Multistakeholder as Governance Groups: Observations from Case Studies (Berkman Center)", "url": "https://cyber.harvard.edu/publications/2015/multistakeholder_as_governance_groups", "date": "2015-01", "relation": "Already drew design factors (inclusion, transparency, accountability, link to decisions) from multistakeholder case studies, descriptively; this paper turns them into normative criteria", "found_by": "institution"},
+    {"id": "P2", "title": "Raymond & DeNardis, Multistakeholderism: anatomy of an inchoate global institution (International Theory)", "url": "https://aura.american.edu/articles/journal_contribution/Multistakeholderism_Anatomy_of_an_inchoate_global_institution/23891070/1", "date": "2015", "relation": "contemporaneous: classifies arrangements by actor classes and authority relations, a taxonomy rather than legitimacy criteria", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Aarhus Convention on public participation in environmental decision-making", "url": "https://unece.org/environment-policy/public-participation/aarhus-convention/text", "date": "1998-06-25", "relation": "Earlier binding criteria for meaningful participation (early involvement, information, due account of input) in another field; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Malcolm, Multi-Stakeholder Governance and the Internet Governance Forum", "url": "https://www.malcolm.id.au/thesis", "date": "2008", "relation": "Author's own earlier book on deliberative multistakeholder governance; this paper condenses it into four criteria", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Four criteria of meaningful stakeholder inclusion", "description": "A governance process is legitimately multistakeholder if it includes the right stakeholders, balances their power through deliberation, has accountability both ways, and is empowered or formally linked to bodies that can act at each governance stage", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0665", "apt": true, "note": "Deliberation and rough consensus without predefined stakeholder groups"},
+    {"id": "A2", "ref": "PR-0056", "apt": true, "note": "A directly empowered multistakeholder body"},
+    {"id": "A3", "name": "NETmundial meeting (2014)", "kind": "case", "apt": true, "note": "Deliberative multistakeholder drafting with flexible roles"},
+    {"id": "A4", "name": "OECD advisory committees (CSISAC, BIAC, TUAC)", "kind": "institution", "apt": true, "note": "Formal channels linking stakeholder groups to an intergovernmental body"},
+    {"id": "A5", "name": "Brazil Marco Civil da Internet drafting", "kind": "case", "apt": true, "note": "Multistakeholder draft formally linked to a legislature that enacted it"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Multistakeholderism is corporate self-regulation under another name and displaces governments", "resolved": true, "raised_by_paper": true, "how": "The balance, accountability and empowerment criteria are designed to separate captured processes from legitimate ones"},
+    {"id": "O2", "text": "Giving multistakeholder bodies recommendation or decision power is regulatory overreach", "resolved": true, "raised_by_paper": true, "how": "Links empowerment to governance stages and formal ties to accountable institutions"},
+    {"id": "O3", "text": "Legitimate inclusion requires equal numeric votes for each stakeholder group", "resolved": true, "raised_by_paper": true, "how": "Argues balance comes from deliberation and roles by expertise, not vote counting"},
+    {"id": "O4", "text": "With no certifier and only qualitative factors, any process can claim to meet the criteria, so the proposed quality seal cannot be applied", "resolved": false, "raised_by_paper": false, "how": "No scoring method or assessing body is given"},
+    {"id": "O5", "ref": "OB-0849", "resolved": false, "raised_by_paper": true, "how": "Capture is met with deliberation and funding transparency, without showing these work against dominant actors"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Mechanisms of accountability must exist between the body and its stakeholders", "where": "Criterion 3"},
+    {"id": "Q2", "text": "can become an instrument of domination by the powerful", "where": "Section on balanced participation"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Gasser et al. had drawn similar design factors descriptively and Aarhus had codified meaningful participation elsewhere; turning them into four normative, independent criteria for Internet processes is a new synthesis", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents (IETF, ICANN, NETmundial, OECD committees, Marco Civil) illustrate each criterion", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 3, "reason": "Criteria come with factors per criterion, but there is no scoring method, assessor or test, so the quality seal is not operational", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the left, right and numeric-vote critiques; capture and the lack of an assessor stay open", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Clear, structured policy-journal prose with numbered criteria and examples; advocacy present but measured"}
+}

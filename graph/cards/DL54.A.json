@@ -1,0 +1,55 @@
+{
+ "source_id": "DL54", "scorer": "A", "read_depth": "full",
+ "first_public": "2020-12-31", "first_public_basis": "EA Forum post date",
+ "claims": [
+  {"id": "C1", "text": "Nationwide participation tools such as referenda and participatory budgeting draw little interest or give poor results because citizens lack incentives to be informed and honest", "kind": "causal",
+   "use": "the problem the forecasting-of-priorities design is meant to fix",
+   "verdict": "overstated",
+   "note": "Low turnout is well documented (Paris 2016: 7% in any PB initiative, 4% in the main vote), but the cause is asserted; participation costs and design are obvious alternative explanations the post does not consider.",
+   "sources": [
+    {"url": "https://www.apur.org/en/our-works/participatory-budget-ballot-box", "title": "APUR: The Paris participatory budget at the ballot box (2016 data)", "date": "2017", "stance": "supports", "read": true}
+   ]},
+  {"id": "C2", "text": "Forecasting tournaments can identify skilled forecasters and produce accurate, accountable forecasts that improve public debate", "kind": "empirical",
+   "use": "the premise that tournament incentives can be borrowed to improve political participation",
+   "verdict": "fits",
+   "note": "The Good Judgment Project won IARPA's tournament, beating controls by 60%, and its authors proposed tournaments to improve debate; this concerns short-horizon geopolitical questions, not 3-year priority judgments.",
+   "sources": [
+    {"url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---forecasting-tournaments-tools-for-increasing-transparency-and-improving-debate.pdf", "title": "Tetlock, Mellers, Rohrbaugh and Chen: Forecasting tournaments, tools for increasing transparency and improving debate (2014)", "date": "2014", "stance": "supports", "read": true}
+   ]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Robin Hanson: Shall we vote on values, but bet on beliefs? (futarchy)", "url": "https://mason.gmu.edu/~rhanson/futarchy.html", "date": "2000", "relation": "Separates citizens' values from rewarded predictions; DL54 instead rewards citizens for predicting future expert priorities within a budget allocation", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Tetlock et al.: Forecasting tournaments for transparency and debate", "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---forecasting-tournaments-tools-for-increasing-transparency-and-improving-debate.pdf", "date": "2014", "relation": "Proposed tournaments to improve public debate; DL54 ties them to citizen budget allocation", "found_by": "snowball"},
+  {"id": "P3", "title": "Lalley and Weyl: Quadratic voting", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2003531", "date": "2012", "relation": "Supplies the allocation rule DL54 uses", "found_by": "terms"},
+  {"id": "P4", "title": "Public Projects with Preferences and Predictions (arXiv)", "url": "https://arxiv.org/html/2403.01042v2", "date": "2024-03", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Forecasting of priorities (citizen budget allocation with rewards for predicting future expert priorities)", "description": "Each voter gets an annual credit to allocate across public causes by quadratic voting; those whose allocations best anticipate the priorities named by a Delphi expert panel three years later win cash rewards", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0496", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Good Judgment Project / IARPA ACE forecasting tournament (2011-2015)", "kind": "case", "apt": true, "note": "Shows tournaments can find and reward skilled forecasters"},
+  {"id": "A2", "ref": "PR-0157", "apt": true, "note": "Democracy Dollars as a voucher-style citizen allocation to improve incentives"},
+  {"id": "A3", "name": "Delphi expert panels (RAND)", "kind": "institution", "apt": true, "note": "Used as the resolution mechanism for what counts as a priority"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "If many people anticipate a cause becoming a priority and fund it, it may stop becoming a priority (fixed-point problem)", "resolved": true, "raised_by_paper": true, "how": "Causes are broad and the budget too small to solve them in 3 years"},
+  {"id": "O2", "text": "Forecasters can make their predictions self-fulfilling by persuading others through comments", "resolved": false, "raised_by_paper": true, "how": "Acknowledged, treated as partly benign, not designed against"},
+  {"id": "O3", "text": "Commenting lets people spread harmful hoaxes about causes", "resolved": true, "raised_by_paper": true, "how": "Commenting requires allocating one's own credit, so hoaxes cost the author"},
+  {"id": "O4", "text": "Rewarding prediction of what an expert panel will say gives a weak link to reality; experts may be detached and predictable", "resolved": false, "raised_by_paper": false, "how": "Raised in comments; reply (hidden expert identities) is partial"},
+  {"id": "O5", "ref": "OB-0644", "resolved": false, "raised_by_paper": false, "how": "The Delphi panel's selection and bias decide the rewards; who picks experts is not specified"},
+  {"id": "O6", "text": "Governments and politicians have little reason to cede budget share to such a process, so it may be a veneer over a token budget", "resolved": false, "raised_by_paper": false, "how": "Raised in comments; author says even 1% would help"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Forecasting tournaments can be useful in structuring the process", "where": "introduction"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 4, "reason": "Combines citizen budget allocation, quadratic voting and rewards for predicting future expert priorities into one institution; futarchy and tournaments are close but none rewards citizens' budget choices by later expert judgment.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Apt precedents in forecasting tournaments, Democracy Dollars and Delphi panels, but no working precedent of the combined design and little on how each transfers.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 4, "reason": "A concrete mechanism (annual credit, 20-40 cause list, QV, Y+3 Delphi resolution, top-percentile rewards) with a funded pilot path, though expert selection and budget linkage are thin.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 3, "reason": "Engages several design attacks (fixed point, hoaxes, self-fulfilment) and answers two, but the weak expert-resolution link and political uptake stay open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+ },
+ "style": {"description": "Exploratory design memo with honest guesses flagged as guesses; question-mark title; plain, slightly non-native English."}
+}

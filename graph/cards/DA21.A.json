@@ -1,0 +1,51 @@
+{
+ "source_id": "DA21", "scorer": "A", "read_depth": "full",
+ "first_public": "2023-03", "first_public_basis": "UCLA JOLT 28(2), Winter 2023; PDF posted March 2023 (URL path)",
+ "claims": [
+  {"id": "C1", "text": "A survey of 30 US cities in three size cohorts found police use-of-force, firearm and complaint data online in every large city but in none of the ten small cities, a 'data divide' tracking city size", "kind": "empirical",
+   "use": "The paper's original evidence that portals fail to meet community information needs unevenly",
+   "verdict": "unverifiable", "note": "Original audit by the authors; method is described but the 2022 portal states cannot be re-checked now, and the sample is small and limited to one data type",
+   "sources": []},
+  {"id": "C2", "text": "A Sunlight Foundation study of 52 municipalities found a 33% drop in public records request volume where open data portals were robust", "kind": "statistic",
+   "use": "Supports the case that well-chosen open data serves public needs and eases FOIA burden",
+   "verdict": "fits", "note": "Stern (2018): robust portals (crime, budget, spending data) associated with a 33% fall in monthly requests versus controls; observational, cities not randomly selected",
+   "sources": [{"url": "https://sunlightfoundation.com/2018/10/09/research-cities-save-time-on-records-requests-by-doing-open-data-right/", "title": "Sunlight Foundation: Cities can save time on records requests by doing open data right", "date": "2018-10-09", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "A Government Technology review of about 55,000 datasets found 90% viewed 2,200 times or fewer, with a Dallas police call log and a Connecticut COVID dashboard most viewed", "kind": "statistic",
+   "use": "Evidence that most published data goes unused, motivating prioritisation by civic need",
+   "verdict": "unverifiable", "note": "Original review not located; Sunlight's 2017 analysis of 21,000+ datasets found police and crime the most popular topic but gives no such usage distribution",
+   "sources": [{"url": "https://sunlightfoundation.com/2017/09/11/whos-at-the-popular-table-our-analysis-found-which-open-data-the-public-likes", "title": "Sunlight Foundation: Who's at the popular table", "date": "2017-09-11", "stance": "context", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Transparency Deserts (Koningisor, Northwestern University Law Review)", "url": "", "date": "2020", "relation": "Already showed local transparency gaps tied to jurisdiction size and capacity; DA21 adds a portal audit and dataset-prioritisation criteria. Cited", "found_by": "snowball"},
+  {"id": "P2", "title": "Tactical Data Engagement (Sunlight Foundation)", "url": "", "date": "2017", "relation": "User-driven model for publishing data communities need; DA21 adopts it and adds verifiability and auditing. Cited", "found_by": "snowball"},
+  {"id": "P3", "title": "EU Open Data Directive high-value datasets", "url": "", "date": "2019", "relation": "Prioritises publication of high-value datasets by socio-economic benefit; DA21's urgent-actionable-verifiable test is a civic-accountability variant. Not cited", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Civic-value prioritisation and audit of open government data", "description": "Agencies rank datasets for publication by whether they are urgent, actionable and verifiable, favour hard-to-manipulate data about government rather than individuals, design records for redaction from the outset, and have auditors trace published datapoints to source as with financial records", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Dallas police 911 call database used to expose the Tony Timpa death", "kind": "case", "apt": true, "note": "Shows raw police data enabling accountability reporting"},
+  {"id": "A2", "name": "Federal Police Data Initiative (2015-)", "kind": "case", "apt": true, "note": "Cautionary: 120 agencies claimed, complaint data from only six"},
+  {"id": "A3", "name": "Financial audit sampling applied to published data", "kind": "analogy", "apt": true, "note": "Model for auditing open data accuracy"},
+  {"id": "A4", "name": "Streetsblog NYC analysis of a million NYC crash records (2022)", "kind": "case", "apt": true, "note": "Open data plus reporting producing public-interest journalism"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Agencies have a conflict of interest and will withhold data that reflects badly on them", "resolved": true, "raised_by_paper": true, "how": "Open data is framed as one tool; FOIA, independent validation and journalists remain needed to pry loose misconduct data"},
+  {"id": "O2", "text": "Portals become a cop-out that diverts resources from FOIA compliance", "resolved": true, "raised_by_paper": true, "how": "Recommends expediting FOIA and narrowing exemptions alongside portals"},
+  {"id": "O3", "text": "Incomplete or inconsistent data can be worse than none", "resolved": true, "raised_by_paper": true, "how": "Verifiability criterion, documentation standards and audits of published data"},
+  {"id": "O4", "text": "Publishing police and complaint data breaches personal privacy", "resolved": true, "raised_by_paper": true, "how": "Separates identifying fields at design stage and argues misconduct data about officials is not shielded by privacy"},
+  {"id": "O5", "text": "Small municipalities lack the staff and money to curate, document and audit portals, so the recommendations may widen the data divide the paper documents", "resolved": false, "raised_by_paper": false, "how": "Not addressed: capacity remedies target users (library training), not small publishers"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Without independent validation, more information is just more information", "where": "Conclusion"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Builds on transparency-desert and tactical-engagement work (P1, P2) and resembles high-value-dataset prioritisation (P3); the urgent-actionable-verifiable test and audit of published data are a new application to local accountability data.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 4, "reason": "Several apt cases of police and city data used for accountability, a cautionary federal initiative, and a working audit analogy.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Clear prioritisation test and design rules, but who performs audits, how they are funded and how small cities comply are left open.", "refs": ["K1", "O5"]},
+  "resilience": {"score": 4, "reason": "Engages agency self-interest, FOIA displacement, data quality and privacy, with answers to each; misses the capacity gap of small publishers.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Law-review article with an empirical audit, long footnoted legal sections and journalism anecdotes; measured, practical tone with a few punchy lines."}
+}

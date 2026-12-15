@@ -1,0 +1,238 @@
+{
+ "source_id": "EI08",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-09-20",
+ "first_public_basis": "SSRN draft (abstract 3926381) announced on Election Law listserv 20 Sep 2021; Harvard Law Review Forum 2022",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Trump asked Georgia's Secretary of State to 'find' 11,780 votes and was refused",
+   "kind": "empirical",
+   "use": "Shows pressure on election officials, one of the three subversion routes",
+   "verdict": "fits",
+   "note": "Recorded call of 2 Jan 2021; Raffensperger said they stood by their numbers",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2021/01/03/953012128/this-was-a-scam-in-recorded-call-trump-pushed-official-to-overturn-georgia-vote",
+     "title": "NPR: In recorded call, Trump pushed official to overturn Georgia vote",
+     "date": "2021-01-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In 2021, 216 bills in 41 states sought to give partisan legislators more control over election administration",
+   "kind": "statistic",
+   "use": "Shows the risk is structural and growing, not a 2020 one-off",
+   "verdict": "fits",
+   "note": "States United/Protect Democracy counted at least 216 bills in 41 states by June 2021; most were proposals, not enacted laws",
+   "sources": [
+    {
+     "url": "https://statesunited.org/resources/democracy-crisis-in-the-making-how-state-legislatures-are-politicizing-criminalizing-and-interfering-with-elections/",
+     "title": "States United: Democracy Crisis in the Making",
+     "date": "2021-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Most Republicans (about 78%) said Biden did not legitimately win, and 59% said believing Trump won is important to being Republican",
+   "kind": "statistic",
+   "use": "Shows a political base that rewards officials who would subvert results",
+   "verdict": "fits",
+   "note": "CNN poll (Sept 2021) reported 78% saying Biden did not legitimately win and 59% (36% very, 23% somewhat) calling belief Trump won important",
+   "sources": [
+    {
+     "url": "https://amp.cnn.com/cnn/2021/09/15/politics/big-lie-republican-belief-trump",
+     "title": "CNN: Big lie Republican belief in Trump",
+     "date": "2021-09-15",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.motherjones.com/mojo-wire/2021/09/59-percent-of-republicans-say-its-important-to-believe-trump-won-the-election/",
+     "title": "Mother Jones: 59 percent of Republicans say it's important to believe Trump won",
+     "date": "2021-09-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Siegel, The Conscientious Congressman's Guide to the Electoral Count Act of 1887 (Florida Law Review)",
+   "url": "https://scholarship.law.ufl.edu/flr/vol56/iss3/1/",
+   "date": "2004",
+   "relation": "Identified the ECA's ambiguities as a risk for disputed counts; Hasen adds legislatures, officials and violence as a joint threat",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Foley, Preparing for a Disputed Presidential Election (Loyola Univ. Chicago Law Journal)",
+   "url": "https://lawecommons.luc.edu/luclj/vol51/iss2/",
+   "date": "2019",
+   "relation": "Scenario analysis of a contested count and ECA reform; Hasen generalises to deliberate subversion",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Levitsky & Ziblatt, How Democracies Die",
+   "url": "https://www.howdemocraciesdie.com/",
+   "date": "2018-01",
+   "relation": "Comparative account of capture of referees and norm erosion; Hasen applies it to US election administration with legal fixes",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Hasen, Election Meltdown",
+   "url": "https://yalebooks.yale.edu/book/9780300248197/election-meltdown/",
+   "date": "2020-02",
+   "relation": "Author's earlier book on threats to confidence; this paper shifts from meltdown to subversion",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Just Security: Election subversion and Electoral Count Act reform",
+   "url": "https://www.justsecurity.org/80059/election-subversion-and-electoral-count-act-reform/",
+   "date": "2022-02",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Election subversion",
+   "description": "Declaring the loser the winner through legislatures usurping choice, partisan officials manipulating administration or counts, or violent and disruptive private action, as distinct from voter suppression",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0385",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0380",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "2020 US election overturn attempts (Georgia call, Michigan canvassers, Eastman memo, January 6)",
+   "kind": "case",
+   "apt": true,
+   "note": "Direct evidence of each subversion route"
+  },
+  {
+   "id": "A2",
+   "name": "Electoral Count Act of 1887 and the disputed 1876 election",
+   "kind": "institution",
+   "apt": true,
+   "note": "Shows the counting law's history and gaps the reform targets"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0650",
+   "apt": true,
+   "note": "Working risk-limiting audits on paper records, which the paper wants everywhere"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Laws against election disinformation will collide with the First Amendment",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Flags the need for care and defers fuller treatment"
+  },
+  {
+   "id": "O2",
+   "text": "Congress will not pass reform given a 50-50 Senate and the filibuster",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; turns to political organizing"
+  },
+  {
+   "id": "O3",
+   "text": "Stiffer criminal penalties add little because the conduct is already illegal",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Concedes marginal effect but pairs penalties with enforcement resources"
+  },
+  {
+   "id": "O4",
+   "text": "Institutions held in 2020, so the risk is overstated",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows that it depended on a few officials, now being replaced or threatened, and on legal changes since"
+  },
+  {
+   "id": "O5",
+   "text": "Federal rules limiting state legislatures and certifiers could themselves be bent by a future partisan federal majority",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The United States faces a serious risk that the 2024 presidential election",
+   "where": "Opening sentence"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The three-route subversion framing and joint legal agenda is a new synthesis, but ECA risk, disputed-election scenarios and referee capture were already analysed.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in documented 2020 events, the ECA's history and working risk-limiting audits.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete legal levers (paper ballots, RLAs, ministerial certification, ECA thresholds, penalties) with a live bill as vehicle; disinformation rules are left unworked.",
+   "refs": [
+    "K1",
+    "K2",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the 'institutions held' and deterrence objections, but leaves speech limits, congressional gridlock and federal misuse open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Urgent but measured legal-academic prose, heavy footnoting, occasional rhetorical alarm; list-driven reform agenda."
+ }
+}

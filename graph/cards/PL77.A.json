@@ -1,0 +1,48 @@
+{
+  "source_id": "PL77", "scorer": "A", "read_depth": "full", "first_public": "2025-12-10", "first_public_basis": "Tech Policy Press post date",
+  "claims": [
+    {"id": "C1", "text": "The Commission fined Apple EUR 500 million for anti-steering and Meta EUR 200 million for breaching DMA Article 5(2)", "kind": "empirical",
+     "use": "main evidence that the DMA has delivered enforcement",
+     "verdict": "fits", "note": "Commission decisions of 23 April 2025 match the amounts and obligations.",
+     "sources": [{"url": "https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en?prefLang=it", "title": "Commission finds Apple and Meta in breach of the Digital Markets Act", "date": "2025-04-23", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "On 13 November 2025 the Commission opened DMA proceedings into whether Google demotes media publishers in search", "kind": "empirical",
+     "use": "evidence of continuing enforcement momentum",
+     "verdict": "fits", "note": "Proceedings opened 13 Nov 2025 over the site reputation abuse policy.",
+     "sources": [{"url": "https://digital-strategy.ec.europa.eu/en/news/commission-opens-investigation-potential-digital-markets-act-breach-google-demoting-media", "title": "Commission opens investigation into potential DMA breach by Google in demoting media publishers' content", "date": "2025-11-13", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The Commission has designated about 22 core platform services (search engines, social networks, operating systems) across gatekeepers", "kind": "statistic",
+     "use": "scale of the regime",
+     "verdict": "fits", "note": "Commission gatekeeper page lists 7 gatekeepers and 23 services (its summary says 22); close enough for the point made.",
+     "sources": [{"url": "https://digital-markets-act.ec.europa.eu/gatekeepers_en", "title": "DMA gatekeepers", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "DMA enforcers face a harsh imbalance of resources compared with gatekeepers", "kind": "empirical",
+     "use": "explains slow dialogue and why civil society input is needed",
+     "verdict": "unverifiable", "note": "No staffing or budget figures given and none checked; plausible but unquantified in the source.", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "European Parliament Research Service, Digital Markets Act enforcement: State of play", "url": "https://epthinktank.eu/2025/04/24/digital-markets-act-enforcement-state-of-play/", "date": "2025-04-24", "relation": "Earlier stock-take of designations, proceedings and compliance; the source updates it with the fines and Google probe and adds a civil-society view of gaps", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0464", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "DMA non-compliance decisions against Apple and Meta (April 2025)", "kind": "case", "apt": true, "note": "first DMA fines"},
+    {"id": "A2", "ref": "PR-0762", "apt": true, "note": "interoperability duties previewed for follow-up pieces"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Malicious compliance and slow regulatory dialogue blunt DMA enforcement", "resolved": false, "raised_by_paper": true, "how": "Named as a shortcoming; remedies deferred to later articles"},
+    {"id": "O2", "text": "Political pressure, notably from the US, may push the Commission to soften DMA enforcement", "resolved": false, "raised_by_paper": true, "how": "Noted, not addressed"},
+    {"id": "O3", "ref": "OB-1341", "resolved": false, "raised_by_paper": false, "how": "Costs to business users and gatekeepers not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The regulatory dialogue is slow", "where": "shortcomings section"},
+    {"id": "Q2", "text": "a harsh imbalance of resources when compared to gatekeepers", "where": "shortcomings section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "An enforcement stock-take and series introduction; the earlier EPRS state-of-play covers the same ground and the piece adds no new idea.", "refs": ["P1", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Rests on real, apt DMA cases but offers no parallels beyond the DMA itself.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 1, "reason": "No proposal; recommendations are deferred to five follow-up pieces.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "Names shortcomings but answers none, and ignores the cost objection.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short advocacy round-up with list-like paragraphs and a preview of a series; plain, not dramatic."}
+}

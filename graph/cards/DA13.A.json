@@ -1,0 +1,54 @@
+{
+  "source_id": "DA13", "scorer": "A", "read_depth": "full",
+  "first_public": "2015-03-19", "first_public_basis": "Princeton working-paper PDF dated 19 March 2015; later chapter in Data Protection on the Move (Springer 2016)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0821", "use": "Shows quasi-identifiers like ZIP, birth date and sex single out most people, so removing names is not anonymisation"},
+    {"id": "C2", "ref": "CL-0822", "use": "Targeted re-identification with little auxiliary knowledge: core example that ad hoc de-identification fails"},
+    {"id": "C3", "text": "In mobility data, four spatio-temporal points uniquely identify about 95% of individuals (de Montjoye et al. 2013)", "kind": "statistic", "use": "Shows high-dimensional behavioural data is inherently identifying, supporting the case that risk is unknowable",
+     "verdict": "fits", "note": "Scientific Reports abstract: four points at hourly, antenna resolution identify 95% of 1.5m people",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247", "title": "de Montjoye et al., Unique in the Crowd: The privacy bounds of human mobility", "date": "2013-03-25", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "NYC's 2013 taxi trip release hashed medallion and licence numbers so simply that drivers could be identified in under two hours", "kind": "empirical", "use": "Concrete case that naive pseudonymisation of released government data is reversible",
+     "verdict": "fits", "note": "Pandurangan reversed the MD5 hashes by enumerating the small number space in minutes, June 2014",
+     "sources": [{"url": "https://www.helpnetsecurity.com/2014/06/24/improperly-anonymized-taxi-logs-reveal-drivers-identity-movements/", "title": "Help Net Security: Improperly anonymized taxi logs reveal drivers' identity, movements", "date": "2014-06-24", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Differential privacy is already deployed in practice, e.g. the US Census Bureau's OnTheMap and Google's RAPPOR in Chrome", "kind": "precedent", "use": "Shows the provable-privacy alternative the paper recommends is workable, not only theoretical",
+     "verdict": "fits", "note": "OnTheMap (2008) was the first DP deployment; RAPPOR (2014) the first widespread local DP; both before first_public",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/List_of_implementations_of_differentially_private_analyses", "title": "List of implementations of differentially private analyses", "date": "2014", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Ohm, Broken Promises of Privacy: Responding to the Surprising Failure of Anonymization", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1450006", "date": "2009-08", "relation": "Already argued anonymisation fails and the law should stop relying on it; this paper adds a burden-shifting default, provable privacy as the preferred alternative and a release-options checklist", "found_by": "graph"},
+    {"id": "P2", "title": "Dwork, Differential Privacy (ICALP)", "url": "https://link.springer.com/chapter/10.1007/11787006_1", "date": "2006-07", "relation": "The technical method the paper promotes; the paper adds a policy framework for when to require it", "found_by": "snowball"},
+    {"id": "P3", "title": "Article 29 Working Party, Opinion 05/2014 on Anonymisation Techniques (WP216)", "url": "https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf", "date": "2014-04-10", "relation": "Already rejected release-and-forget and required case-by-case residual-risk assessment; did not shift the burden of justification or prefer provable methods", "found_by": "institution"},
+    {"id": "P4", "title": "PCAST, Big Data and Privacy: A Technological Perspective", "url": "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_big_data_and_privacy_-_may_2014.pdf", "date": "2014-05", "relation": "Concluded anonymisation is not a robust safeguard and favoured regulating use; the paper instead regulates release", "found_by": "institution"},
+    {"id": "P5", "title": "Sunstein, Laws of Fear: Beyond the Precautionary Principle", "url": "https://www.cambridge.org/core/books/laws-of-fear/", "date": "2005", "relation": "Source of the weak/strong precautionary distinction the paper borrows; the paper applies the weak form to data release", "found_by": "vocabulary"},
+    {"id": "P6", "title": "US Census Bureau adoption of differential privacy for the 2020 Census", "url": "https://www.census.gov/about/policies/privacy/statistical_safeguards/disclosure-avoidance-2020-census.html", "date": "2018", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Weak precautionary default for public data release", "description": "Public release of ad hoc de-identified data is not the default; the releaser bears the burden of justifying it, preferring provable-privacy methods, aggregates, query servers or vetted access instead", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0397", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "HCUP State Inpatient Databases gated access (training, data-use agreement, identity disclosure)", "kind": "institution", "apt": true, "note": "Working walled-garden model for research access without public release"},
+    {"id": "A2", "name": "US Census OnTheMap and Google RAPPOR differential privacy deployments", "kind": "institution", "apt": true, "note": "Live deployments showing provable privacy can be used"},
+    {"id": "A3", "name": "Provable security in cryptography", "kind": "analogy", "apt": true, "note": "Shift from penetrate-and-patch to proofs against a defined adversary maps well to data release"},
+    {"id": "A4", "ref": "PR-0646", "apt": true, "note": "Used as an example of the ad hoc identifier-removal approach the paper critiques"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0873", "resolved": true, "raised_by_paper": true, "how": "Restricted access, aggregates, query servers and narrower releases keep most research benefit"},
+    {"id": "O2", "ref": "OB-0874", "resolved": true, "raised_by_paper": true, "how": "Shows such measured rates are lower bounds resting on fragile adversary assumptions and that attacks are underreported"},
+    {"id": "O3", "text": "A precautionary principle paralyses action because every option, including withholding data, carries risk", "resolved": true, "raised_by_paper": true, "how": "Adopts only a weak version: no proof of zero risk, only a justified, narrowed release"},
+    {"id": "O4", "text": "Differential privacy's accuracy loss makes it unusable for many high-dimensional or small-population datasets, leaving the burden test without a workable alternative", "resolved": false, "raised_by_paper": false, "how": "Acknowledges a privacy-utility trade-off but does not show provable methods fit the case-study data"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Once released to the public, data cannot be taken back.", "where": "Introduction"},
+    {"id": "Q2", "text": "The probability of a privacy violation in the future is essentially unknowable.", "where": "Section 2"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Ohm and the Article 29 WP had already rejected release-and-forget; the paper's contribution is the weak-precautionary burden shift and a graded options checklist, a new framing of known parts", "refs": ["P1", "P3", "P5", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Anchored on apt working precedents: gated research databases, live DP deployments and the provable-security shift in cryptography", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 4, "reason": "Specifies the default, three policy levers (funding, transparency, procurement) and case-by-case release options across six settings; no enforcing body or test for adequate justification", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 4, "reason": "Answers the utility, de-identification-works and paralysis objections directly; the utility limits of provable methods for real datasets stay open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Measured academic prose with long, qualified sentences, numbered cases and a checklist; human-typical footnote density, little drama"}
+}

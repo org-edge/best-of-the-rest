@@ -1,0 +1,194 @@
+{
+ "source_id": "SC15",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-11-17",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Haiti and the Dominican Republic had the same GDP per capita in 1965, and the Dominican Republic's is now about five times higher",
+   "kind": "statistic",
+   "use": "Used to argue contingency and policy, not colonial history alone, explain divergence",
+   "verdict": "overstated",
+   "note": "Divergence is real, but 1960s parity depends on the PPP benchmark used, and recent ratios range from about 4 to 10",
+   "sources": [
+    {
+     "url": "https://www.rug.nl/ggdc/blog/maddison-project-re-don-t-believe-the-haiti-dr-graph?lang=en",
+     "title": "Maddison Project: Re 'Don't believe the Haiti-DR graph'",
+     "date": "2021-09-24",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "India's slow 'Hindu rate of growth' disappeared once policy changed, showing cultural explanations are just-so stories",
+   "kind": "causal",
+   "use": "Supports scepticism of cultural explanations of state performance",
+   "verdict": "fits",
+   "note": "Growth accelerated around 1980 with a pro-business policy shift, before 1991 liberalisation; the point against a cultural explanation holds though the timing is earlier than implied",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/W10376",
+     "title": "Rodrik and Subramanian, From 'Hindu Growth' to Productivity Surge",
+     "date": "2004",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Fukuyama shows that states which built capable bureaucracies before mass democracy avoided patronage, while early democratisers like the US got clientelism",
+   "kind": "causal",
+   "use": "The sequencing argument the post builds its takeaways on",
+   "verdict": "fits",
+   "note": "Matches the book as reviewed: democracy before modern state institutions made good governance harder, with the US as the main case",
+   "sources": [
+    {
+     "url": "https://frompoverty.oxfam.org.uk/fukuyamas-history-of-the-state-book-2-political-order-and-political-decay/",
+     "title": "Green, Fukuyama's history of the state book 2 (Oxfam From Poverty to Power)",
+     "date": "2015-07-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Political Order and Political Decay (Fukuyama)",
+   "url": "https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay/",
+   "date": "2014-09",
+   "relation": "The post summarises this book's three pillars and sequencing argument",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Party and Patronage: Germany, England, and Italy (Shefter, Politics & Society)",
+   "url": "https://doi.org/10.1177/003232927700700402",
+   "date": "1977",
+   "relation": "Original sequencing argument: bureaucratisation before mass suffrage prevents patronage parties",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Political Order in Changing Societies (Huntington)",
+   "url": "https://yalebooks.yale.edu/book/9780300116205/political-order-in-changing-societies/",
+   "date": "1968",
+   "relation": "Institutionalisation before participation",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0391",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0446",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Sequencing of state-building before democratisation",
+   "description": "Countries that build an impersonal, capable bureaucracy before mass suffrage avoid patronage and clientelism; early democratisers must reform later",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Haiti versus Dominican Republic divergence",
+   "kind": "case",
+   "apt": true,
+   "note": "Contingency case, though the parity baseline is overstated"
+  },
+  {
+   "id": "A2",
+   "name": "Prussian and British civil service reform versus US patronage politics",
+   "kind": "case",
+   "apt": true,
+   "note": "Fukuyama's sequencing cases"
+  },
+  {
+   "id": "A3",
+   "name": "US Progressive Era civil service reform",
+   "kind": "case",
+   "apt": true,
+   "note": "Offered as the outlier period of high US capacity"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Courts strengthen rule of law, so blaming an active judiciary for weak state capacity misreads the pillars",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Raised by a commenter; not answered in the post"
+  },
+  {
+   "id": "O2",
+   "text": "Structural and colonial legacies, not contingency, explain poor state performance (e.g. Haiti)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Answers with the Haiti-Dominican Republic contrast, though on an overstated baseline"
+  },
+  {
+   "id": "O3",
+   "text": "Sequencing arguments cannot guide today's democracies, which cannot undo early democratisation",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A reading of Fukuyama whose sequencing thesis goes back to Shefter and Huntington; the Abundance link is commentary, not a new idea.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable historical cases, mostly inherited from Fukuyama, one resting on an overstated statistic.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal; ends with an open question about combining fewer judicial vetoes with democratic state capacity.",
+   "refs": [
+    "O1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the structural-determinism objection but leaves the judiciary and applicability objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conversational book-review blog, numbered takeaways, first-person asides, moderate hedging"
+ }
+}

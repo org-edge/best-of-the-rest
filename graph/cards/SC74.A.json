@@ -1,0 +1,180 @@
+{
+ "source_id": "SC74",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-08-04",
+ "first_public_basis": "EA Forum post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1744",
+   "use": "headline example of California state capacity failure"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1742",
+   "use": "scale of procedural burden"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1502",
+   "use": "vetocracy explanation of slow building"
+  },
+  {
+   "id": "C4",
+   "text": "Only about one dollar in a hundred of US government spending is backed by rigorous evidence",
+   "kind": "statistic",
+   "use": "supports tractability via evidence-based government",
+   "verdict": "fits",
+   "note": "Orszag and Bridgeland (2013) give this as a rough calculation; the post attributes it to NYU GovLab",
+   "sources": [
+    {
+     "url": "https://results4america.org/tools/atlantic-can-government-play-moneyball/",
+     "title": "Orszag and Bridgeland, Can Government Play Moneyball?",
+     "date": "2013-06-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Cowen, State Capacity Libertarianism",
+   "url": "https://www.niskanencenter.org/three-motivations-for-state-capacity-libertarianism/",
+   "date": "2020-01",
+   "relation": "Already made state capacity a cause for pro-progress thinkers; the post recasts it in EA cause-area terms with California cases",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Teles, Kludgeocracy in America",
+   "url": "",
+   "date": "2013",
+   "relation": "Procedural complexity diagnosis the post cites",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0646",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0446",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "State capacity as an effective-altruism cause area",
+   "description": "Treat government ability to build and deliver as a scale-tractability-neglectedness cause, funded through case studies, civic tech grants, writers and shared data infrastructure",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0748",
+   "kind": "institution",
+   "apt": true,
+   "note": "Fast delivery under emergency"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0747",
+   "kind": "case",
+   "apt": true,
+   "note": "Past US capacity to build"
+  },
+  {
+   "id": "A3",
+   "name": "Taiwan high-speed rail",
+   "kind": "case",
+   "apt": true,
+   "note": "Comparable project completed"
+  },
+  {
+   "id": "A4",
+   "name": "Singapore port expansion",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Contrast with LA port constraints"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Government is inherently slow and bureaucratic, so state capacity is intractable",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Counterexamples: Warp Speed, East Asian Covid response, past public works"
+  },
+  {
+   "id": "O2",
+   "text": "Emergency successes such as Operation Warp Speed are outliers that say little about routine reform tractability",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O3",
+   "text": "Government reform is already crowded and politically contested, so EA's marginal contribution is small",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Asserts state capacity specifically is neglected without evidence"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The debate over what should be outputted is politics.",
+   "where": "Tractability"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Repackages state capacity libertarianism and the kludgeocracy diagnosis in EA cause-area terms.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt but anecdotal precedents, chosen for contrast rather than analysed.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A list of grant ideas without theory of change or route from grants to capacity.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the 'government is slow' objection with counterexamples but not selection or neglectedness doubts.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Forum pitch: personal framing, rhetorical hook, list of reading canon and grant ideas."
+ }
+}

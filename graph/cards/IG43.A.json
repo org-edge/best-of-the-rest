@@ -1,0 +1,54 @@
+{
+  "source_id": "IG43", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-11-01", "first_public_basis": "mnot.net blog post date",
+  "claims": [
+    {"id": "C1", "text": "Private standards bodies working across borders are a recognised form of transnational private regulation, alongside bodies such as the IASB, FSC and Fairtrade, filling gaps where states lack expertise or reach", "kind": "empirical",
+     "use": "The premise that lets the post classify the IETF and W3C as regulators", "verdict": "fits",
+     "note": "Buthe and Mattli (2011) document private international standard setters (ISO, IEC, IASB) as global rule-makers to which states delegate for want of expertise; IETF/W3C fit the same category",
+     "sources": [{"url": "https://www.theregreview.org/2011/05/24/the-privatization-of-regulation-in-the-world-economy/", "title": "The Privatization of Regulation in the World Economy (Buthe and Mattli, RegReview)", "date": "2011-05-24", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Technical architecture regulates behaviour by limiting what is possible, as one of four modalities alongside law, norms and markets (Lessig)", "kind": "empirical",
+     "use": "Explains how SDOs regulate without sanctions", "verdict": "fits",
+     "note": "Accurately reflects Lessig's 1998 'New Chicago School' and Code (1999)",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Pathetic_dot_theory", "title": "Pathetic dot theory (Lessig's four modalities)", "date": "1998", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0875", "use": "Example of technically framed policy advocacy by an SDO"},
+    {"id": "C4", "text": "The IETF HTTP cookie specification is moving toward eliminating third-party cookies for privacy, a case where architectural regulation suits the problem", "kind": "empirical",
+     "use": "Worked example of matching regulatory tool to problem", "verdict": "fits",
+     "note": "rfc6265bis draft (Nov 2023) notes some user agents completely block third-party cookies and recommends policies 'as restrictive as compatibility constraints permit'",
+     "sources": [{"url": "https://www.ietf.org/archive/id/draft-ietf-httpbis-rfc6265bis-13.txt", "title": "draft-ietf-httpbis-rfc6265bis-13, Cookies: HTTP State Management Mechanism", "date": "2023-11-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The New Global Rulers: The Privatization of Regulation in the World Economy (Buthe and Mattli)", "url": "https://www.politics.ox.ac.uk/publication/new-global-rulers-privatization-regulation-world-economy", "date": "2011", "relation": "Closest: treats private international standard setters as regulators; the post applies this lens to Internet SDOs and draws operational advice", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The New Chicago School (Lessig, Journal of Legal Studies) / Code and Other Laws of Cyberspace", "url": "https://chicagounbound.uchicago.edu/jls/vol27/iss3/7/", "date": "1998", "relation": "Architecture as regulation; the post adopts it directly and cites it", "found_by": "terms"},
+    {"id": "P3", "title": "Regulation of transnational private regulators / decentred regulation (Black; Cafaggi)", "url": "https://eprints.lse.ac.uk/35985/1/Disspaper4-1.pdf", "date": "2002", "relation": "Decentred regulation and TPR legitimacy (input, output, throughput); cited and applied", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Internet standards bodies as transnational private architectural regulators", "description": "IETF and W3C understood as non-state transnational regulators that act through architecture rather than sanctions, whose legitimacy comes from expertise, process and adoption, and which should coordinate with but not defer to national regulators, each using the tools suited to the problem", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0515", "relation": "extends"},
+    {"id": "K3", "ref": "K-0555", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Lex mercatoria (medieval merchant law)", "kind": "analogy", "apt": true, "note": "Classic non-state regulation across borders"},
+    {"id": "A2", "name": "Transnational private regulators: FSC, Fairtrade, IASB, ISEAL", "kind": "institution", "apt": true, "note": "Working TPRs used to place SDOs in a category"},
+    {"id": "A3", "ref": "PR-0691", "apt": true, "note": "RFC 7258 as technically framed advocacy"},
+    {"id": "A4", "name": "Third-party cookie restrictions in rfc6265bis and browsers", "kind": "case", "apt": true, "note": "Architecture used where legal regulation struggled"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0895", "resolved": true, "raised_by_paper": true, "how": "Argues TPR legitimacy rests on input, output and throughput, plus adoption as 'qualified proof of cooperation', not democratic mandate"},
+    {"id": "O2", "text": "Standards are voluntary, so standards bodies cannot really regulate", "resolved": true, "raised_by_paper": true, "how": "Once widely adopted, standards constrain everyone and become effectively mandatory"},
+    {"id": "O3", "ref": "OB-1045", "resolved": false, "raised_by_paper": true, "how": "Mentions the big-tech-dominated view but does not answer it"},
+    {"id": "O4", "ref": "OB-0926", "resolved": false, "raised_by_paper": false, "how": "Not addressed: limits of architectural regulation where incumbents control deployment"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "shaping behaviour by limiting what is possible in the world", "where": "architectural regulation"},
+    {"id": "Q2", "text": "A successful, widely adopted standard is (qualified) proof of cooperation", "where": "legitimacy"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies established private-regulation and architecture theory (Buthe and Mattli; Lessig; Black) to Internet SDOs; the operational advice on SDO-regulator relations is a new application rather than a new concept.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt parallels: lex mercatoria, FSC, Fairtrade and IASB as working TPRs, plus RFC 7258 and cookies as SDO cases.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Gives concrete guidance (coordinate without deferring, add policy considerations, choose architecture where it works) but no process for how coordination or conflict resolution would run.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the legitimacy and voluntariness objections well, but leaves corporate domination of SDOs and the limits of architecture against incumbents open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Measured insider essay with headed sections, academic citations and one worked example; plain prose, human-typical."}
+}

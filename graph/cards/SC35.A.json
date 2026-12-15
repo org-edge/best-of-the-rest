@@ -1,0 +1,45 @@
+{
+  "source_id": "SC35", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-05-30", "first_public_basis": "Outside the Beltway post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1006", "use": "Klein's per-km rail cost comparison (US ~$538m vs $80-287m in Spain, Japan, Canada, Germany), accepted by Joyner as proof the US builds badly"},
+    {"id": "C2", "text": "Countries that build rail far more cheaply than the US have higher union density, so unions do not explain the US cost gap", "kind": "causal",
+     "use": "Rules out labour as the explanation, leaving process and state capacity",
+     "verdict": "fits", "note": "US density ~10.8% (2020) versus Germany ~15%, with Canada and Japan also higher; Spain is only slightly higher. Supports the narrow inference that unionisation alone is not the cause",
+     "sources": [{"url": "https://www.jil.go.jp/english/estatis/eshuyo/e0702.html", "title": "Trade Union Density Rate of Selected Countries (JILPT, from BLS/OECD)", "date": "2022", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Procedural rules meant to protect legitimacy (environmental review, notice-and-comment, litigation) are a main reason US infrastructure is slow and costly", "kind": "causal",
+     "use": "Joyner's central diagnosis, drawing on Klein, Bagley and Lindsey",
+     "verdict": "overstated", "note": "Brooks and Liscow (2019) find interstate costs per mile tripled from the 1960s to 1980s, coinciding with the rise of citizen voice, but rising incomes and house prices almost fully explain it statistically; evidence as of 2022 is suggestive, not decisive",
+     "sources": [{"url": "https://www.brookings.edu/articles/how-high-are-infrastructure-costs", "title": "How high are infrastructure costs? (Brooks and Liscow, Brookings)", "date": "2019-08-19", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Adversarial Legalism: The American Way of Law (Kagan)", "url": "", "date": "2001", "relation": "The account of litigation-driven governance the post relies on via Bagley", "found_by": "snowball"},
+    {"id": "P2", "title": "Political Order and Political Decay (Fukuyama; 'vetocracy')", "url": "", "date": "2014", "relation": "Earlier diagnosis of US decay through veto points and court-driven governance", "found_by": "vocabulary"},
+    {"id": "P3", "title": "What America Needs Is a Liberalism That Builds (Klein, NYT)", "url": "", "date": "2022-05", "relation": "The column the post responds to; most of the argument is Klein's", "found_by": "terms"},
+    {"id": "P4", "title": "The Procedure Fetish (Bagley, Michigan Law Review)", "url": "", "date": "2019", "relation": "Argues US administrative law prizes procedure over outcomes; quoted by the post", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0446", "relation": "describes"},
+    {"id": "K2", "ref": "K-0391", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Empire State Building construction (1930-31)", "kind": "case", "apt": false, "note": "Used to show past speed, but a private building under a different regulatory and safety regime is a weak comparator for public infrastructure"},
+    {"id": "A2", "name": "OECD peer countries' rail construction costs", "kind": "case", "apt": true, "note": "Joyner rightly treats peer democracies, not the 1860s, as the fair comparison"},
+    {"id": "A3", "ref": "PR-0965", "apt": true, "note": "NEPA and judicial review as the procedural regime at issue"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1028", "resolved": false, "raised_by_paper": true, "how": "Acknowledges procedures protect legitimacy but says only that their costs are rarely weighed"},
+    {"id": "O2", "text": "Reforming environmental review would split the Democratic coalition", "resolved": false, "raised_by_paper": true, "how": "Named as a political obstacle, not answered"},
+    {"id": "O3", "text": "Historic US building speed is not a fair benchmark because modern safety and environmental obstacles are real", "resolved": true, "raised_by_paper": true, "how": "Concedes the point and shifts the comparison to peer OECD democracies"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Clearly, we're doing something wrong.", "where": "After the rail-cost comparison"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Largely summarises Klein's column and the Kagan, Bagley and Lindsey arguments it draws on; the conservative framing of industrial policy adds little.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt peer-country comparison and the procedural regime at issue, but the Empire State Building example is a weak comparator.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "No proposal beyond saying costs of procedure should be weighed and capacity built.", "refs": ["Q1", "K1"]},
+    "resilience": {"score": 2, "reason": "Answers the unfair-benchmark objection but leaves the legitimacy and coalition objections open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Blog commentary built around long block quotes with short reactions; conversational, hedged ('not sure he gets the answer right')."}
+}

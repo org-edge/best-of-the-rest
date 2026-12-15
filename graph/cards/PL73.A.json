@@ -1,0 +1,184 @@
+{
+ "source_id": "PL73",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-02-13",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1569",
+   "use": "Prodigy/CompuServe trap is the origin story the argument rests on"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1094",
+   "use": "FOSTA-SESTA as proof that carve-outs fail and harm marginal speakers"
+  },
+  {
+   "id": "C3",
+   "text": "A bipartisan Senate bill introduced in December 2025 by Graham and Durbin would sunset Section 230",
+   "kind": "empirical",
+   "use": "establishes the repeal threat the post responds to",
+   "verdict": "fits",
+   "note": "Bill (S.3546) introduced 18 Dec 2025; repeal takes effect 2 years after enactment, not a fixed January 2027 date as the post says",
+   "sources": [
+    {
+     "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-graham-introduce-bill-to-sunset-section-230-immunity-for-tech-companies-protect-americans-online",
+     "title": "Durbin, Graham introduce bill to sunset Section 230",
+     "date": "2025-12-18",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.congress.gov/119/bills/s3546/BILLS-119s3546is.htm",
+     "title": "S.3546 text",
+     "date": "2025-12",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Repealing or narrowing Section 230 would entrench large incumbents that can absorb compliance and litigation costs small platforms cannot",
+   "kind": "causal",
+   "use": "core reason repeal is said to concentrate control over speech",
+   "verdict": "fits",
+   "note": "Consistent with Facebook's 2021 push for conditional immunity and EFF's analysis that it would suit only dominant services; a forecast, not measured",
+   "sources": [
+    {
+     "url": "https://www.eff.org/deeplinks/2021/03/facebooks-pitch-congress-section-230-me-not-thee",
+     "title": "EFF: Facebook's pitch to Congress: Section 230 for me, not thee",
+     "date": "2021-03-24",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Twenty-Six Words That Created the Internet (Kosseff)",
+   "url": "https://muse.jhu.edu/book/68383",
+   "date": "2019-04",
+   "relation": "Book-length case that Section 230 underpins online speech; the post restates this framing with a 2025-26 bill list",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "EFF: Facebook's pitch to Congress: Section 230 for me, not thee",
+   "url": "https://www.eff.org/deeplinks/2021/03/facebooks-pitch-congress-section-230-me-not-thee",
+   "date": "2021-03-24",
+   "relation": "Already argued reform would entrench incumbents; post repeats it",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0493",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0639",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1252",
+   "kind": "case",
+   "apt": true,
+   "note": "Correctly framed as the moderator's dilemma 230 fixed"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0869",
+   "kind": "case",
+   "apt": true,
+   "note": "Apt example of a carve-out with collateral harm"
+  },
+  {
+   "id": "A3",
+   "name": "Madison's Federalist Nos. 10 and 51 on factions and competing powers",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Rhetorical: factions theory does not bear on intermediary liability design"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Section 230 goes beyond the First Amendment: it immunises hosting and distribution of unprotected content such as defamation, so the equivalence fails",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; the title equates the two"
+  },
+  {
+   "id": "O2",
+   "text": "Section 230 immunity leaves victims of platform-enabled harms (e.g. Herrick v. Grindr) without remedy even where platforms ignore notice",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Harms are attributed to missing privacy and antitrust law, without showing those would supply a remedy"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1174",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Section 230 Is the First Amendment for the Internet",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the established Kosseff/EFF framing of 230 as speech infrastructure and the incumbent-entrenchment argument; adds only a current bill list.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Prodigy/CompuServe and FOSTA are apt precedents; the Madison analogy is decorative.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Alternatives (federal privacy law, antitrust, digital property rights, decentralised protocols) are listed as goals with no design or sequencing.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Does not address the strongest objections: that 230 exceeds First Amendment protection and leaves notice-ignored harms unremedied.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy explainer with calls to action, bold headings and lists; earnest civic tone."
+ }
+}

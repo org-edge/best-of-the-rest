@@ -53,6 +53,8 @@ def topic_sources(con, topic):
 def build(gdir, out, ann_path=None):
     con = sqlite3.connect(os.path.join(gdir, "graph.db"))
     ann = json.load(open(ann_path)) if ann_path and os.path.exists(ann_path) else {}
+    ep = os.path.join(gdir, "expert_canon.json")
+    expert = {k: v for k, v in json.load(open(ep)).items() if not k.startswith("_")} if os.path.exists(ep) else {}
     os.makedirs(f"{out}/topics", exist_ok=True); os.makedirs(f"{out}/data", exist_ok=True)
     topics = {r[0]: dict(name=r[1], parent=r[2], desc=r[3], cadence=r[4]) for r in q(con, "SELECT id,name,parent,description,cadence FROM topics")}
     leaves = [t for t in topics if not any(x["parent"] == t for x in topics.values())]
@@ -88,9 +90,29 @@ def build(gdir, out, ann_path=None):
                 if w != s: citers[w].add(s)
         for w, ss in citers.items(): cites[w] = len(ss)
         popular = [s for s in scored if tier.get(s, 0) >= 4]
+        exp = [w for w in expert.get(t, []) if w in work]
         ranked = sorted(set(list(cites) + popular), key=lambda w: (-(cites[w] + (2 if w in popular else 0)), w))
-        canon = [w for w in ranked if cites[w] >= 2 or w in popular][:CANON_MAX]
+        canon = exp + [w for w in ranked if (cites[w] >= 2 or w in popular) and w not in exp][:max(0, CANON_MAX - len(exp))]
         if len(canon) < CANON_MIN: canon += [w for w in ranked if w not in canon][:CANON_MIN - len(canon)]
+        # ---- grounding: canon works a gem doesn't cite, that predate it and sit on its argument (shared concept)
+        cset = set(canon)
+        conc = collections.defaultdict(set)
+        for s_, k_ in q(con, "SELECT source, concept FROM concept_links"): conc[s_].add(k_)
+        def wconcepts(w):  # a scanned work's own concepts, or the concepts of the pieces that cite it
+            return conc.get(w) or set().union(*[conc.get(x, set()) for x in citers.get(w, ())]) if (conc.get(w) or citers.get(w)) else set()
+        def missing(s):
+            cited = {w for (w,) in q(con, "SELECT r.work FROM work_refs r WHERE r.card=?", main[s])}
+            fp = (srcinfo[s][4] or "")[:4]
+            out = []
+            for w in canon:
+                if w == s or w in cited: continue
+                y = (work[w][2] or "")[:4]
+                if not (y and fp and y < fp): continue
+                mine = conc.get(s, set())
+                if w in conc: on_arg = len(mine & conc[w]) >= 2           # scanned work: its own concepts
+                else: on_arg = sum(1 for x in citers.get(w, ()) if x != s and len(mine & conc.get(x, set())) >= 2) >= 2
+                if on_arg: out.append(w)
+            return out
         # ---- protagonists: people (and institutions) whose work this topic's pieces cite, by distinct citing pieces
         pc = collections.defaultdict(set); pw = collections.defaultdict(set)
         for w, ss in citers.items():
@@ -103,11 +125,16 @@ def build(gdir, out, ann_path=None):
             if publisher.get(w): ic[publisher[w]] |= ss
         insts = sorted(ic, key=lambda n: (-len(ic[n]), n))[:8]
         # ---- gems
-        gems = collections.defaultdict(list)
+        gems = collections.defaultdict(list); grounding = {}
         for s in scored:
             idea, how, ev = axes(con, main[s]); c = classify(idea, how, ev, main[s] in flagged)
             if c and tier.get(s, 0) <= HIDDEN_TIER:
-                gems[c].append((s, idea, how, ev, ann.get(s, {}).get("next") or next_step(con, main[s], c)))
+                nxt = ann.get(s, {}).get("next") or next_step(con, main[s], c)
+                miss = missing(s)
+                if len(miss) >= 2:
+                    grounding[s] = miss
+                    nxt = (nxt + "; " if nxt else "") + "*Needs grounding:* read " + "; ".join(link(w) for w in miss[:3])
+                gems[c].append((s, idea, how, ev, nxt))
         # ---- field map
         concepts = q(con, f"""SELECT k.name, count(DISTINCT l.source) n FROM concept_links l JOIN concepts k ON k.id=l.concept
                               WHERE l.source IN ({','.join('?'*len(scored))}) GROUP BY k.id HAVING n>=2 ORDER BY n DESC LIMIT 10""", *scored) if scored else []
@@ -123,13 +150,16 @@ def build(gdir, out, ann_path=None):
         L.append(f"# {T['name']}\n\n{T['desc']}\n")
         parent = topics.get(T["parent"], {}).get("name", "")
         L.append(f"*Part of {parent}. {len(scored)} pieces scored. Refresh: {T['cadence'] or 'as needed'}.*\n")
-        L.append("## Start here: the canon\n\nThe works this field's own writing builds on most, plus widely read pieces from the scan. "
+        L.append("## Start here: the canon\n\nWorks on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. "
                  "Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.\n")
         for w in canon:
             sc = ""
             if w in main:
                 i, h, e = axes(con, main[w]); sc = f" — idea {i:g}, how {h:g}, evidence {e:g}"
-            why = ann.get(w, {}).get("summary") or (f"cited as prior work by {cites[w]} pieces" if cites[w] else "widely read")
+            src_ = []
+            if w in exp: src_.append("on two or more independent expert reading lists")
+            if cites[w]: src_.append(f"cited as prior work by {cites[w]} pieces")
+            why = ann.get(w, {}).get("summary") or ("; ".join(src_) if src_ else "widely read")
             y = (work[w][2] or "")[:4]
             L.append(f"- **{link(w)}** ({byline(w)}{', ' + y if y else ''}). {why}{sc}.")
         L.append("\n## Hidden gems, by what each needs next\n\nStrong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, claps or citations.\n")
@@ -163,7 +193,8 @@ def build(gdir, out, ann_path=None):
         if related:
             L.append("## Overlaps\n\n" + "\n".join(f"- [{topics[r]['name']}]({r}.md): {shared[r]} shared pieces" for r in related) + "\n")
         open(f"{out}/topics/{t}.md", "w").write("\n".join(L) + "\n")
-        json.dump(dict(topic=t, canon=canon, gems={k: [g[0] for g in v] for k, v in gems.items()}, protagonists=prots,
+        json.dump(dict(topic=t, canon=canon, expert_canon=exp, gems={k: [g[0] for g in v] for k, v in gems.items()},
+                       needs_grounding=grounding, protagonists=prots,
                        institutions=insts, scored=scored), open(f"{out}/data/{t}.json", "w"), indent=1)
         index_rows.append((t, len(scored), len(canon), sum(len(v) for v in gems.values()), len(prots), len(concepts), len(related)))
     # ---- index and exports

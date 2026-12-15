@@ -1,0 +1,54 @@
+{
+  "source_id": "DA35", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-06", "first_public_basis": "Reason Foundation report date (June 2025)",
+  "claims": [
+    {"id": "C1", "text": "Under Apple's App Tracking Transparency only about 25% of users opted in to tracking, and Meta estimated a roughly $10 billion 2022 revenue hit", "kind": "statistic",
+     "use": "Shows opt-in defaults sharply cut data use and shift market power; central to the opt-in versus opt-out trade-off",
+     "verdict": "fits", "note": "Adjust reported ~25% industry-wide opt-in for 2021; Meta said in Feb 2022 ATT would cost about $10bn that year",
+     "sources": [{"url": "https://www.mediapost.com/publications/article/373613/privacy-update-att-idfa-opt-in-rate-at-25-overal.html", "title": "Privacy update: ATT IDFA opt-in rate at 25% overall (Adjust data)", "date": "2022-05-05", "stance": "supports", "read": true},
+                 {"url": "https://finance.yahoo.com/news/how-apple-app-tracking-transparency-works-162225922-220141435.html", "title": "What to know about the Apple privacy changes that crushed Facebook parent Meta", "date": "2022-02-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Initial CCPA compliance costs were estimated at about $55 billion, roughly 1.8% of California's gross state product", "kind": "statistic",
+     "use": "Anchors the cost side of consent mandates and the case for lighter, tiered rules",
+     "verdict": "fits", "note": "Figure is the 2019 standardized regulatory impact assessment for the Attorney General (by Berkeley Economic Advising and Research); 1.8% of 2018 gross state product",
+     "sources": [{"url": "https://ana.net/content/show/id/56167", "title": "California Estimates $55 Billion Initial Cost for State Businesses to Comply with New Data Privacy Law", "date": "2019-09-26", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1020", "use": "Report cites Geradin et al. that GDPR helped Google consolidate data; basis for the claim that consent regimes favour large incumbents"},
+    {"id": "C4", "ref": "CL-0911", "use": "Premise that opt-in (GDPR) consent does not deliver meaningful, informed consent either"},
+    {"id": "C5", "text": "Consent management platforms commonly make refusing consent harder than accepting it (Nouwens et al. 2020)", "kind": "empirical",
+     "use": "Shows consent outcomes are driven by interface design, motivating universal signals and outcome-based rules",
+     "verdict": "fits", "note": "Only 11.8% of CMP pop-ups on top UK sites met minimal legal requirements; removing the first-page reject option raised consent 22-23 points",
+     "sources": [{"url": "https://arxiv.org/abs/2001.02479v1", "title": "Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence", "date": "2020-01-08", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Notice and consent in a world of Big Data (Cate and Mayer-Schonberger, International Data Privacy Law)", "url": "https://www.repository.law.indiana.edu/facpub/2662", "date": "2013", "relation": "Already argued notice-and-consent is overused and should give way to alternative, use-focused protection models; the report applies this to the US state-law patchwork", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Privacy and Regulatory Innovation: Moving Beyond Voluntary Codes (Rubinstein; FPF guest post)", "url": "https://fpf.org/blog/guest-blog-on-privacy-safe-harbors/", "date": "2010-06-07", "relation": "Proposed expanding privacy safe harbors through co-regulatory codes, the core of the report's accountability-code proposal", "found_by": "vocabulary"},
+    {"id": "P3", "title": "White House Consumer Privacy Bill of Rights (enforceable multistakeholder codes with FTC safe harbor)", "url": "", "date": "2012-02", "relation": "Proposed industry codes developed through multistakeholder processes and enforced by the FTC, close to the report's FTC-approved codes", "found_by": "graph"},
+    {"id": "P4", "title": "Murky consent (Solove)", "url": "", "date": "2023", "relation": "Proposes consent duties scaled to risk; report's tiered consent overlaps", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0454", "relation": "extends"},
+    {"id": "K2", "ref": "K-0431", "relation": "describes"},
+    {"id": "K3", "name": "Outcome-based consent regime with FTC-approved co-regulatory codes", "description": "Replace uniform opt-in or opt-out mandates with risk-tiered consent, universal opt-out signals and industry codes that earn a compliance presumption from an FTC that Congress explicitly authorises, judged by reduced harmful uses rather than consent rates", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0105", "apt": true, "note": "GDPR opt-in regime as the opt-in model"},
+    {"id": "A2", "name": "California CCPA/CPRA opt-out regime", "kind": "institution", "apt": true, "note": "Opt-out model and de facto national standard for large firms"},
+    {"id": "A3", "name": "Apple App Tracking Transparency (2021)", "kind": "case", "apt": true, "note": "Real-world opt-in prompt at scale with measured opt-in rates and market effects"},
+    {"id": "A4", "name": "Global Privacy Control browser opt-out signal recognised under state laws", "kind": "institution", "apt": true, "note": "Working universal opt-out mechanism the report builds on"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0067", "resolved": true, "raised_by_paper": true, "how": "Proposes universal signals and risk tiering so people decide once and prompts concentrate on high-risk data"},
+    {"id": "O2", "text": "Opt-in consent mandates burden small firms and reduce engagement more than large firms can absorb", "resolved": true, "raised_by_paper": true, "how": "Tiered consent and lighter low-risk disclosures reduce fixed compliance costs"},
+    {"id": "O3", "ref": "OB-0879", "resolved": false, "raised_by_paper": true, "how": "Report documents incumbent advantage from consent regimes but its industry-alliance codes could also favour incumbents"},
+    {"id": "O4", "text": "Industry-drafted privacy codes with compliance presumptions invite capture and weak enforcement, as past self-regulatory ad-choice programmes showed", "resolved": false, "raised_by_paper": false, "how": "Not addressed beyond annual audits"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Consent is a means to that end, not an end in itself.", "where": "Part 5"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Risk-scaled consent, use/outcome-based protection and co-regulatory safe-harbor codes all predate the report (Cate and Mayer-Schonberger 2013, Rubinstein 2010, the 2012 White House codes); the Loper Bright angle on FTC authority is a small new application.", "refs": ["P1", "P2", "P3", "K1", "K3"]},
+    "anchoring": {"score": 4, "reason": "Grounded in several apt working regimes (GDPR, CCPA, ATT, Global Privacy Control) with measured effects.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Tiers, universal signals and FTC-approved codes are named and linked to a legislative step, but tier boundaries, outcome metrics and code enforcement are left unspecified.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers consent fatigue and small-firm burden, but its own industry-code route is exposed to incumbent advantage and capture it does not address.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Measured think-tank report prose with numbered recommendations; few rhetorical devices; libertarian framing explicit."}
+}

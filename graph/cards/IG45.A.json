@@ -1,0 +1,241 @@
+{
+ "source_id": "IG45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-11-02",
+ "first_public_basis": "berthub.eu post date (transcript of NANOG 83 keynote, Nov 2021)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Turkey blocked Wikipedia for about three years, yet Turkish Wikipedia grew by about 30,000 articles in that time",
+   "kind": "statistic",
+   "use": "Shows national blocking is porous and ineffective",
+   "verdict": "fits",
+   "note": "Block ran April 2017 to January 2020; articles rose from about 289,000 to 339,000 (about 49,000), so the figure is conservative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Block_of_Wikipedia_in_Turkey",
+     "title": "Block of Wikipedia in Turkey",
+     "date": "2020",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Russia's regulator blocked large ranges of Amazon and other cloud IP space, collaterally blocking unrelated services",
+   "kind": "empirical",
+   "use": "Shows crude state blocking harms the blocker's own economy",
+   "verdict": "fits",
+   "note": "In April 2018 Roskomnadzor blocked millions of Amazon and Google cloud addresses, disrupting unrelated services; DigitalOcean not mentioned in this report",
+   "sources": [
+    {
+     "url": "https://meduza.io/en/news/2018/04/17/russia-s-federal-censor-blocks-millions-of-ip-addresses-in-crackdown-on-telegram-disrupting-internet-services-across-the-country",
+     "title": "Russia's federal censor blocks millions of IP addresses",
+     "date": "2018-04-17",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Facebook agreed with Vietnam's government to restrict opposition and anti-state content",
+   "kind": "empirical",
+   "use": "Shows private platforms exercise censorship at state request without due process",
+   "verdict": "fits",
+   "note": "Reuters sources (April 2020): Facebook agreed after Vietnam throttled its traffic for about seven weeks",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2020/04/21/facebook-agrees-to-restrict-anti-government-content-in-vietnam-after-months-of-throttling",
+     "title": "Facebook agrees to restrict anti-government content in Vietnam after months of throttling",
+     "date": "2020-04-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0830",
+   "use": "China's New IP proposal as a state bid to reshape Internet control"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The New Governors: The People, Rules, and Processes Governing Online Speech (Klonick, Harvard Law Review)",
+   "url": "",
+   "date": "2018-04",
+   "relation": "Describes platforms as private governors with rules, adjudication and appeals; the keynote's kangaroo-court framing restates this for network engineers; not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Santa Clara Principles on Transparency and Accountability in Content Moderation",
+   "url": "",
+   "date": "2018-05",
+   "relation": "Already demands notice, appeal and transparency from platforms: the keynote's due-process ask",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Lawless: The Secret Rules That Govern Our Digital Lives (Suzor)",
+   "url": "",
+   "date": "2019",
+   "relation": "Argues for applying rule-of-law and due-process values to platform governance",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "European Commission proposal for a Digital Services Act",
+   "url": "",
+   "date": "2020-12",
+   "relation": "Proposes statement of reasons, internal complaint handling and out-of-court dispute settlement for platforms: a legislated version of the keynote's ask",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0421",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Due process duties for dominant private internet gatekeepers",
+   "description": "Firms with major market power over reach, mail delivery, browsing safety or monetisation must apply evidence standards, formal appeals and transparency before blocking or demonetising",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0741",
+   "apt": true,
+   "note": "State attempt to re-architect the Internet for control"
+  },
+  {
+   "id": "A2",
+   "name": "Turkey's 2017-2020 Wikipedia block",
+   "kind": "case",
+   "apt": true,
+   "note": "Porous national blocking"
+  },
+  {
+   "id": "A3",
+   "name": "Russia's 2018 Telegram blocking of cloud IP ranges",
+   "kind": "case",
+   "apt": true,
+   "note": "Collateral damage of crude blocking"
+  },
+  {
+   "id": "A4",
+   "name": "Google Safe Browsing and Microsoft mail blocking of small sites without appeal",
+   "kind": "case",
+   "apt": true,
+   "note": "Author's first-hand examples of private adjudication"
+  },
+  {
+   "id": "A5",
+   "name": "Facebook-Vietnam content restriction agreement (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Platform censorship at state request"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "No one controls the Internet: large distributed systems have no single controller",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Censorship in North Korea, China and Iran shows real control over ordinary users"
+  },
+  {
+   "id": "O2",
+   "text": "Technically skilled users can circumvent blocks",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "The talk concerns ordinary users, for whom circumvention is impractical"
+  },
+  {
+   "id": "O3",
+   "text": "Due process at the scale of billions of automated moderation and abuse decisions is costly and slow, and could make platforms more permissive toward spam and abuse",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  },
+  {
+   "id": "O4",
+   "text": "Mandating due process for private firms invites state rule-setting over speech and network access, the very control the talk criticises",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed; no enforcer for the due-process demand is named"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "they run their own kangaroo courts that decide who wins and who loses.",
+   "where": "Big tech section"
+  },
+  {
+   "id": "Q2",
+   "text": "Because due process really is a lovely thing.",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The private-governor diagnosis and due-process remedy were set out by Klonick (2018), the Santa Clara Principles (2018), Suzor (2019) and the DSA proposal (2020); the keynote adds a network-operator vantage and first-hand cases.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt, concrete cases across states and platforms, several first-hand.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "The remedy is a demand for evidence standards, appeals and transparency, with no enforcer, threshold for 'major market power' or process design.",
+   "refs": [
+    "K2",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Rebuts the 'no one controls it' and circumvention objections but not the scale and state-capture objections to its own remedy.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Spoken-keynote transcript: conversational, anecdotal, wry asides and country-by-country tour; human-typical irregular rhythm."
+ }
+}

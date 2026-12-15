@@ -1,0 +1,55 @@
+{
+  "source_id": "IG20", "scorer": "A", "read_depth": "full",
+  "first_public": "2001-09-02", "first_public_basis": "TPRC 2001 preliminary draft dated 2 Sept 2001, posted as arXiv cs/0109099v1",
+  "claims": [
+    {"id": "C1", "text": "ICANN's 2000 new-TLD round required a non-refundable $50,000 fee per application, drew about 47 applicants (44 heard) and the Board picked seven in a single meeting", "kind": "empirical",
+     "use": "Core factual basis for the charge that ICANN ran an ad hoc comparative licensing process",
+     "verdict": "fits", "note": "Computerworld reports 44 valid proposals each with a $50,000 fee and seven selected (.biz, .info, .name, .pro, .aero, .museum, .coop)",
+     "sources": [{"url": "https://www.computerworld.com/article/1355029/icann-picks-seven-new-top-level-net-domains.html", "title": "Computerworld, ICANN picks seven new top-level net domains", "date": "2001-01-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The scarcity of top-level domains is a policy choice, not a technical necessity", "kind": "causal",
+     "use": "Load-bearing: ICANN's regulatory power is said to flow from scarcity it chose to maintain",
+     "verdict": "fits", "note": "Postel's 1996 IANA draft proposed up to 150 new TLDs in the first year and set no technical ceiling on the root, citing administrative rather than technical limits",
+     "sources": [{"url": "https://datatracker.ietf.org/doc/html/draft-postel-iana-itld-admin-01", "title": "Postel, New Registries and the Delegation of International Top Level Domains (Internet-Draft -01)", "date": "1996-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The FCC's comparative hearings for broadcast licences proved arbitrary and were abandoned", "kind": "precedent",
+     "use": "The analogy through which ICANN's selection process is judged",
+     "verdict": "fits", "note": "Bechtel v. FCC (D.C. Cir. 1993) held the integration criterion arbitrary; the FCC froze comparative cases in 1994 and Congress moved broadcast licensing to auctions in 1997",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Comparative_hearing", "title": "Wikipedia, Comparative hearing", "date": "2026", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Froomkin, Wrong Turn in Cyberspace: Using ICANN to Route Around the APA and the Constitution (Duke Law Journal)", "url": "", "date": "2000-10",
+     "relation": "Already argues ICANN exercises delegated regulatory power over the DNS outside administrative-law safeguards; Weinberg adds the scarcity mechanism and the FCC comparative-hearing parallel. Cited only in a footnote.", "found_by": "snowball"},
+    {"id": "P2", "title": "Weinberg, ICANN and the Problem of Legitimacy (Duke Law Journal)", "url": "", "date": "2000-10",
+     "relation": "Author's own earlier analysis of ICANN as a policy-making body lacking legitimacy; this paper narrows to the TLD selection process. Cited.", "found_by": "snowball"},
+    {"id": "P3", "title": "Mueller, ICANN and Internet Governance: Sharing Policy Authority Among the Stakeholders (info)", "url": "", "date": "1999",
+     "relation": "Treats ICANN's control of the root as policy authority over a contested resource; Weinberg develops the scarcity-to-regulation link through the 2000 round. Cited.", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Mueller, Ruling the Root", "url": "", "date": "2002", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "ICANN as regulator through maintained root-zone scarcity", "description": "ICANN's regulatory power over registries stems from the artificial scarcity of top-level domains it maintains, which it exercises through comparative selection and detailed registry contracts, like FCC broadcast licensing", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0490", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "FCC comparative hearings for broadcast licences", "kind": "institution", "apt": true, "note": "Close structural parallel: scarce licences awarded by discretionary merit comparison, later abandoned as arbitrary"},
+    {"id": "A2", "name": "RFC 1591 delegation criteria for TLD registries", "kind": "institution", "apt": true, "note": "Earlier lightweight, rule-based delegation contrasted with ICANN's discretionary process"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1186", "resolved": true, "raised_by_paper": true, "how": "Shows ICANN choosing registries on business-model and social-value criteria and imposing detailed contracts, i.e. regulation not technical coordination"},
+    {"id": "O2", "text": "Limiting new TLDs is needed for Internet stability", "resolved": false, "raised_by_paper": true, "how": "Questions whether scarcity was technically needed but explicitly defers the answer to later work"},
+    {"id": "O3", "text": "Subjective judgement is inherent in choosing among TLD applicants, so the process was not arbitrary", "resolved": true, "raised_by_paper": true, "how": "Documents shifting criteria, a report released one working day before the meeting and three-minute presentations, and contrasts objective-criteria alternatives"},
+    {"id": "O4", "text": "Rule-based alternatives (lotteries, auctions, open entry) would bring their own harms, such as trademark land rushes and speculation", "resolved": false, "raised_by_paper": false, "how": "Alternatives are raised as questions only; their costs are not weighed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "ICANN's regulatory imperative has flowed largely from scarcity", "where": "Introduction"},
+    {"id": "Q2", "text": "The scarcity of top level domains is not a technological artifact", "where": "Introduction"},
+    {"id": "Q3", "text": "ICANN's selection process was badly dysfunctional", "where": "Introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "That ICANN regulates was argued by Froomkin and Mueller; the paper's addition is the scarcity-as-source-of-power mechanism and the detailed parallel to FCC comparative licensing.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "One close, apt institutional parallel (FCC comparative hearings) plus RFC delegation history; few other precedents.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "A history with no proposal; it explicitly defers what ICANN should do instead.", "refs": ["Q1", "K1"]},
+    "resilience": {"score": 2, "reason": "Rebuts the 'merely technical' and 'subjectivity is inherent' defences, but leaves the stability justification and the costs of alternatives open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Law-review history; long footnoted narrative, dry irony, careful hedging."}
+}

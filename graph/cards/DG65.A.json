@@ -1,0 +1,47 @@
+{
+  "source_id": "DG65", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-06-12", "first_public_basis": "Medium post date on Digital HKS (page metadata shows a 2020 re-import)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0773", "use": "Background: digital service units spread from the UK GDS (2011) to many countries and states"},
+    {"id": "C2", "text": "Digital service units' successes have been mostly at the project level, with few or no enterprise-wide transformation successes", "kind": "empirical",
+     "use": "Core diagnosis behind 'end of the beginning': expectations reset to project wins, enterprise change still ahead",
+     "verdict": "fits", "note": "NAO (2017) found mixed results: exemplars mostly launched but only 12 of 22 had positive NPV, and transformation had not yet changed government enough to cut costs",
+     "sources": [{"url": "https://www.nao.org.uk/wp-content/uploads/2017/03/Digital-transformation-in-government-Summary.pdf", "title": "Digital transformation in government: Summary (NAO)", "date": "2017-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "A focus only on user-facing services can leave legacy back-end systems untouched, while platform work alone lacks short-term wins and adoption", "kind": "causal",
+     "use": "The tension between the two consensus tactics that the piece says units must manage",
+     "verdict": "fits", "note": "NAO (2017): in nearly two-thirds of exemplars better online services did not lead to reconfigured back-end systems; Verify platform take-up lagged and mandation was softened",
+     "sources": [{"url": "https://www.nao.org.uk/wp-content/uploads/2017/03/Digital-transformation-in-government-Summary.pdf", "title": "Digital transformation in government: Summary (NAO)", "date": "2017-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Digital Service Teams: Challenges and Recommendations for Government (Mergel)", "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/3e0bfe7e-475d-4c33-9974-cd3ff0bb3ebb/content", "date": "2017-05", "relation": "Already surveys digital service teams' spread, mandates, political backing and sustainability across changes of government; Eaves adds the user-vs-platform tension and the 'end of the beginning' framing", "source_ref": "DG61", "found_by": "graph"},
+    {"id": "P2", "title": "Digital transformation in government (UK National Audit Office)", "url": "https://www.nao.org.uk/wp-content/uploads/2017/03/Digital-transformation-in-government-Summary.pdf", "date": "2017-03", "relation": "Audit already found project-level gains but weak end-to-end transformation and platform adoption", "found_by": "institution"},
+    {"id": "P3", "title": "Government as a Platform (Tim O'Reilly, Innovations)", "url": "", "date": "2011", "relation": "Source of the platform end-goal the piece calls a consensus north star", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Creating Public Value (Mark Moore)", "url": "", "date": "1995", "relation": "Strategic triangle and building authorising environment, which the piece invokes as 'capacity for authority'", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0371", "relation": "describes"},
+    {"id": "K2", "ref": "K-0021", "relation": "describes"},
+    {"id": "K3", "ref": "K-0743", "relation": "describes"},
+    {"id": "K4", "name": "Two-track digital service strategy (user-facing wins plus platform building)", "description": "Digital service units must balance quick user-centred project wins, which earn political capital, with slower building of shared government platforms, which is needed for enterprise-wide change", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0601", "apt": true, "note": "The 2011 founding unit the field copied"},
+    {"id": "A2", "ref": "PR-0602", "apt": true, "note": "Playbook, College Scorecard, TechFAR and procurement training as project-level outputs"},
+    {"id": "A3", "name": "Long-running digital government leaders (Estonia, Israel, Singapore)", "kind": "case", "apt": true, "note": "Named as pioneers only, not analysed"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Digital service units given strong central enforcement powers create rivals inside government, while persuasion-only units lack the leverage for enterprise change", "resolved": false, "raised_by_paper": true, "how": "Named as a dilemma; no answer given"},
+    {"id": "O2", "text": "Digital service units may not survive changes of government or keep cross-party support", "resolved": false, "raised_by_paper": true, "how": "Named as a continuing challenge"},
+    {"id": "O3", "ref": "OB-0799", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "no unqualified successes", "where": "Current state section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Mergel (2017) and the NAO (2017) had already set out the spread, project-level gains and political fragility of digital service units; the user-vs-platform tension is a modest new framing.", "refs": ["P1", "P2", "K4"]},
+    "anchoring": {"score": 3, "reason": "Several apt working units are named (GDS, USDS, Estonia, Singapore) but used as examples rather than analysed parallels.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Advice amounts to goals (keep delivering, push platforms, build political capital) with no account of how a unit gets from project wins to restructuring government.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 2, "reason": "Buy-in and survival problems are named honestly but left open, and the weak evidence base for unit performance is not addressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short convening preface: plain, hedged, practitioner tone, a few coined phrases, no data."}
+}

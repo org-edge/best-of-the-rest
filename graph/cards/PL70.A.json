@@ -1,0 +1,49 @@
+{
+  "source_id": "PL70", "scorer": "A", "read_depth": "full", "first_public": "2022-05-01", "first_public_basis": "Pluralistic post date (later updated 2023-10)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1595", "use": "The DMA's messaging interoperability duty is the policy the post responds to"},
+    {"id": "C2", "text": "After WhatsApp's 2021 privacy-policy change few users fully left: about a quarter wanted to move some chats, and about 0.5% uninstalled WhatsApp", "kind": "statistic", "use": "Shows network effects trap users, which is why interoperability matters",
+     "verdict": "fits", "note": "Griggio reports 25.97% wanted to switch at least partly and 0.5% uninstalled WhatsApp",
+     "sources": [{"url": "https://medium.com/@carlagriggio/the-great-messaging-app-migration-that-didnt-really-happen-56af637bc5d8", "title": "Griggio, The Great Messaging-App Migration (That Didn't Really Happen)", "date": "2022-03-14", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "WhatsApp took about five years after adopting end-to-end encryption to offer encrypted cloud backups", "kind": "empirical", "use": "Shows dominant platforms lag on privacy, so users need the option to leave",
+     "verdict": "fits", "note": "E2EE messaging from 2016; EFF (Sept 2021) confirms backups were then still unencrypted and encryption was only being introduced",
+     "sources": [{"url": "https://www.eff.org/deeplinks/2021/09/whats-whatsapp-encrypted-backups", "title": "EFF, What's WhatsApp's encrypted backups", "date": "2021-09-16", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "OpenPGP, the main interoperable encrypted-email standard, has tiny adoption and depended on a single underfunded maintainer", "kind": "empirical", "use": "Used to argue interoperable E2EE is possible and that its failure owes to neglect, not the concept",
+     "verdict": "fits", "note": "ProPublica (2015) shows GnuPG kept alive almost single-handedly by an underfunded developer; adoption level not separately checked",
+     "sources": [{"url": "https://www.propublica.org/article/the-worlds-email-encryption-software-relies-on-one-guy-who-is-going-broke", "title": "ProPublica, The World's Email Encryption Software Relies on One Guy, Who is Going Broke", "date": "2015-02-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Matrix.org, Interoperability without sacrificing privacy: Matrix and the DMA", "url": "https://matrix.org/blog/2022/03/25/interoperability-without-sacrificing-privacy-matrix-and-the-dma/", "date": "2022-03-25", "relation": "Argued E2EE messaging interop is feasible now on an open standard; the post agrees it is feasible but argues to defer it", "found_by": "terms"},
+    {"id": "P2", "title": "9to5Mac, security experts on messaging interoperability encryption challenges", "url": "https://9to5mac.com/2022/03/29/messaging-interoperability-encryption-challenges/", "date": "2022-03-29", "relation": "Security experts warned E2EE interop is unsafe; the post accepts the risk but keeps interop as the goal and proposes sequencing", "found_by": "terms"},
+    {"id": "P3", "title": "Cyphers and Doctorow (EFF), Privacy Without Monopoly: Data Protection and Interoperability", "url": "", "date": "2021", "relation": "General case that interoperability and privacy can coexist; the post applies it to DMA messaging and adds sequencing", "found_by": "institution"},
+    {"id": "P4", "title": "Stoltz, Crocker and Schmon (EFF), DMA interoperability rule addresses important need, raises difficult questions", "url": "https://www.eff.org/deeplinks/2022/04/eu-digital-markets-acts-interoperability-rule-addresses-important-need-raises", "date": "2022-05-02", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Sequenced interoperability mandates (encrypted messaging last)", "description": "Impose interoperability duties first on lower-risk services such as social media and app stores, learn from them, and only then extend them to end-to-end encrypted messaging, where mistakes expose users to surveillance", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0645", "relation": "extends"},
+    {"id": "K3", "ref": "K-0520", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "OpenPGP / GnuPG interoperable encrypted email", "kind": "case", "apt": true, "note": "Shows interoperable E2EE is possible but hard to make usable"},
+    {"id": "A2", "name": "SMS interoperability across mobile carriers", "kind": "analogy", "apt": true, "note": "Explains why officials found messaging interop plausible"},
+    {"id": "A3", "name": "NSO Group spyware attacks on WhatsApp users (2019)", "kind": "case", "apt": true, "note": "Shows the surveillance stakes of a security mistake in messaging"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0040", "resolved": true, "raised_by_paper": true, "how": "Accepts the security risk and answers it by deferring E2EE messaging until lessons are learned from other interop duties"},
+    {"id": "O2", "text": "Governments hostile to encryption would shape E2EE interop standards, risking weakened encryption", "resolved": false, "raised_by_paper": true, "how": "Named as a reason for suspicion; no safeguard proposed"},
+    {"id": "O3", "text": "End-to-end encrypted interoperability is technically impossible", "resolved": true, "raised_by_paper": true, "how": "OpenPGP shows it is possible; its failure is attributed to age, design and neglect"},
+    {"id": "O4", "text": "Deferring messaging interop leaves the most locked-in market untouched while gatekeepers entrench, with no trigger or timeline for ending the deferral", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "End-To-End Encryption is Too Important to Be Proprietary", "where": "Title"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Joins a live March 2022 debate (Matrix for interop now, security experts against) with a new framing: keep interop as the goal but sequence it.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Reasonable precedents (OpenPGP, SMS, NSO attacks), but none of a sequenced mandate actually working.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Sequencing is sketched, but there are no criteria, timeline or decision-maker for moving from other services to messaging.", "refs": ["K1"]},
+    "resilience": {"score": 3, "reason": "Answers the security and impossibility objections, but leaves government influence and the cost of delay open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Doctorow's blog voice: long link-dense sentences, coined terms, asides and a confident first person; human-typical, not AI-typical."}
+}

@@ -1,0 +1,198 @@
+{
+ "source_id": "PL49",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-09-05",
+ "first_public_basis": "Bennett School blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Only about 22 forums have closed because of the Online Safety Act (Neil Brown's count), and some have since returned",
+   "kind": "statistic",
+   "use": "rebuts the claim that the Act is killing small forums",
+   "verdict": "fits",
+   "note": "Archive Team's list has about 22 entries, roughly 13 closures and 4 UK geoblocks, one closure later reversed",
+   "sources": [
+    {
+     "url": "https://wiki.archiveteam.org/index.php/UK_Online_Safety_Act_2023",
+     "title": "UK Online Safety Act 2023 (Archive Team wiki)",
+     "date": "2025",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Denmark's MitID uses zero-knowledge proofs to confirm a user is over 18 without revealing identity",
+   "kind": "precedent",
+   "use": "shows privacy-preserving age verification is feasible, answering the privacy objection",
+   "verdict": "overstated",
+   "note": "Denmark announced a separate age-verification wallet app due in early 2026; it was not yet live and the agency page does not mention ZKPs or MitID",
+   "sources": [
+    {
+     "url": "https://en.digst.dk/news/news-archive/2025/april/startskud-givet-til-ny-digital-identitetstegnebog/",
+     "title": "Digital ID app (Danish Agency for Digital Government)",
+     "date": "2025-04",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The Online Safety Act is the first serious government attempt to address online harms",
+   "kind": "empirical",
+   "use": "main reason not to repeal",
+   "verdict": "overstated",
+   "note": "Australia's Online Safety Act 2021 (in force January 2022) already set takedown powers and Basic Online Safety Expectations",
+   "sources": [
+    {
+     "url": "https://infrastructure.gov.au/department/media/news/new-online-safety-act-commences",
+     "title": "New Online Safety Act commences (Australian Government)",
+     "date": "2022-01",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Online Harms White Paper (UK DCMS/Home Office)",
+   "url": "",
+   "date": "2019-04",
+   "relation": "the statutory duty-of-care design the Act grew from, with the same proportionality debate",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Online harm reduction: a statutory duty of care and regulator (Woods and Perrin, Carnegie UK Trust)",
+   "url": "",
+   "date": "2019-04",
+   "relation": "the case for a systemic duty of care; the post defends its outcome",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Australia Online Safety Act 2021",
+   "url": "https://www.legislation.gov.au/C2021A00076/asmade",
+   "date": "2021-07",
+   "relation": "earlier national online-harms regime",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Privacy-preserving age assurance",
+   "description": "Proving a user is over an age threshold without disclosing identity, e.g. via zero-knowledge proofs from a state eID or mobile-operator checks",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0629",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Denmark age-verification digital wallet (planned 2026)",
+   "kind": "institution",
+   "apt": true,
+   "note": "apt in kind, but described as already part of MitID when it was not yet live"
+  },
+  {
+   "id": "A2",
+   "name": "Streaming services' VPN detection",
+   "kind": "analogy",
+   "apt": true,
+   "note": "shows VPN use can be detected commercially"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1550",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "accepts over-moderation as a price worth paying; no evidence on its size"
+  },
+  {
+   "id": "O2",
+   "text": "Compliance burdens under the Online Safety Act force small volunteer forums to close",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "concedes heavy guidance but shows few closures"
+  },
+  {
+   "id": "O3",
+   "text": "Age checks are easily bypassed with VPNs, so they do not protect children",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "VPNs are detectable and checks need not be perfect to reduce harm"
+  },
+  {
+   "id": "O4",
+   "text": "ID-upload age verification creates data-breach and privacy risks",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "points to ZKP and mobile-operator options, but the UK has no such system yet"
+  },
+  {
+   "id": "O5",
+   "text": "There is not yet evidence that the Act reduces children's exposure to harm",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A defence of the existing Act along the lines of the 2019 duty-of-care case; the privacy-preserving age-check suggestion is already established.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Uses concrete precedents (Danish wallet, VPN detection) but the Danish one is described ahead of its launch.",
+   "refs": [
+    "A1",
+    "A2",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Proposes no change beyond hoping a market for ZKP age checks emerges or using mobile-operator checks; no design.",
+   "refs": [
+    "K1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the forum-burden and VPN objections with evidence; leaves privacy, over-removal and lack of harm evidence open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Balanced op-ed structured around critics' arguments, with a first-person compliance anecdote; plain, unhurried prose."
+ }
+}

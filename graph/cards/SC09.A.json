@@ -1,0 +1,60 @@
+{
+  "source_id": "SC09", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-11", "first_public_basis": "Aspen Economic Strategy Group volume PDF, November 2024",
+  "claims": [
+    {"id": "C1", "text": "US urban rail transit is among the most expensive to build in the world per km, and more so once its lower tunnelling share is accounted for", "kind": "statistic",
+     "use": "Establishes the cost problem the paper explains by weak state capacity",
+     "verdict": "fits", "note": "Transit Costs Project ranks the US sixth most expensive of 59 countries despite tunnelling only 37% of track.",
+     "sources": [{"url": "https://transitcosts.com/?p=12338", "title": "Transit Costs Project Final Report", "date": "2023-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Real interstate highway costs per mile roughly tripled from the 1960s to the 1980s, not explained by wages or material prices, with citizen voice after 1970 a plausible driver", "kind": "causal",
+     "use": "Links rising costs to procedure rather than input prices",
+     "verdict": "fits", "note": "Brooks and Liscow find costs tripled, rule out input prices and point to citizen voice.",
+     "sources": [{"url": "https://www.brookings.edu/articles/what-is-driving-up-the-cost-of-highway-construction/", "title": "What is driving up the cost of highway construction? (Brookings)", "date": "2019-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0976", "use": "Personnel pillar: more DOT staff capacity associated with lower costs"},
+    {"id": "C4", "text": "New York's Second Avenue Subway spent about 21% of construction costs on design and management contracts, versus 5-10% typical in France", "kind": "statistic",
+     "use": "Evidence that outsourcing planning and management raises costs",
+     "verdict": "fits", "note": "Matches the Transit Costs Project figures.",
+     "sources": [{"url": "https://transitcosts.com/?p=12338", "title": "Transit Costs Project Final Report", "date": "2023-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Infrastructure Costs (Brooks & Liscow)", "url": "https://papers.ssrn.com/abstract=3428675", "date": "2019", "relation": "Author's own evidence on rising highway costs; the new paper integrates it into a state-capacity framework with policy proposals", "found_by": "terms"},
+    {"id": "P2", "title": "Procurement and Infrastructure Costs (Liscow, Nober & Slattery)", "url": "https://www.nber.org/papers/w31705", "date": "2023", "relation": "Source of the staffing and consultant evidence", "found_by": "snowball"},
+    {"id": "P3", "title": "Transit Costs Project Final Report (NYU Marron Institute)", "url": "https://transitcosts.com/?p=12338", "date": "2023-02", "relation": "Already identified in-house capacity, soft-cost outsourcing and procedure as drivers of US transit costs; the paper generalises to all infrastructure", "found_by": "institution"},
+    {"id": "P4", "title": "Adversarial Legalism: The American Way of Law (Kagan)", "url": "", "date": "2001", "relation": "Classic account of litigation-driven delay in US policy implementation, the basis of the procedure pillar", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Political Order and Political Decay (Fukuyama) on vetocracy", "url": "", "date": "2014", "relation": "US state weakness from veto points and courts; the paper applies this to infrastructure with specific fixes", "found_by": "vocabulary"},
+    {"id": "P6", "title": "Recoding America (Pahlka)", "url": "", "date": "2023-06", "relation": "Implementation capacity, in-house expertise and process accretion in US government, in the digital domain", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "extends"},
+    {"id": "K2", "ref": "K-0446", "relation": "describes"},
+    {"id": "K3", "name": "Infrastructure state capacity (personnel, procedure, tools)", "description": "Explaining high US infrastructure costs as weak state capacity in three parts: too few and underpaid in-house planners and managers, slow litigable procedure, and poor cost data and long-term planning, each with targeted fixes", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0749", "apt": true, "note": "Milan, France and Spain building with in-house capacity at lower cost"},
+    {"id": "A2", "name": "Philadelphia I-95 reopening in 12 days under emergency waivers (2023)", "kind": "case", "apt": true, "note": "Shows procedure, not engineering, sets timelines"},
+    {"id": "A3", "name": "Russian procurement-officer quality effects (Best et al.)", "kind": "case", "apt": true, "note": "Bureaucrat quality strongly affects prices paid"},
+    {"id": "A4", "name": "FCC preemption for cell-tower siting as a model for transmission permitting", "kind": "institution", "apt": true, "note": "Working centralised approval process"},
+    {"id": "A5", "name": "1940s national planning of the interstate highway system", "kind": "case", "apt": true, "note": "Precedent for a national transmission plan"},
+    {"id": "A6", "name": "Cape Wind offshore project (2001-2017)", "kind": "case", "apt": true, "note": "Litigation and delay killing a project"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A more powerful state risks bureaucratic overreach and central planning that ignores local knowledge", "resolved": true, "raised_by_paper": true, "how": "Argues good projects need capable government and decentralisation also has efficiency costs; proposes targeted, not general, centralisation"},
+    {"id": "O2", "text": "Procedural checks and judicial review guard against corruption and Moses-style unaccountable projects", "resolved": true, "raised_by_paper": true, "how": "Keeps review but narrows it to issues likely to change the decision and limits injunctions, arguing delay costs exceed corruption savings"},
+    {"id": "O3", "text": "Outsourcing to the private sector is more efficient than public provision", "resolved": true, "raised_by_paper": true, "how": "Distinguishes easily contracted outputs from project choice and contract management, where outsourcing does poorly"},
+    {"id": "O4", "text": "Public participation is valuable and curbing it silences affected communities", "resolved": false, "raised_by_paper": true, "how": "Proposes early non-litigable input but admits no simple way to define good feedback"},
+    {"id": "O5", "text": "Staffing and consultant evidence is correlational, so more hiring may not cut costs", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; no causal design offered"},
+    {"id": "O6", "text": "Narrowing review and litigation faces strong opposition from environmental and community groups, and past highway harms to minority neighbourhoods make this politically hard", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "State capacity for building infrastructure", "where": "title"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A clear synthesis: cost evidence (P1, P2, P3) and vetocracy and adversarial-legalism accounts (P4, P5) organised into a three-part state-capacity framework (K3) with fixes.", "refs": ["P1", "P2", "P3", "P4", "P5", "K3"]},
+    "anchoring": {"score": 5, "reason": "Many apt working precedents across countries, sectors and US history, from Milan and France to I-95, FCC preemption and interstate planning.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 4, "reason": "Specific levers (insourcing, pay, procurement on past performance, narrower judicial review, data reporting as a condition of federal funds) with named legislative vehicles and measurable cost data for testing.", "refs": ["K3", "C3", "C4"]},
+    "resilience": {"score": 3, "reason": "Answers overreach, anti-corruption and outsourcing objections, but causal evidence on staffing and the politics of curbing participation stay open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Policy-economics prose, clear and structured with numbered proposals, hedged causal language; human-typical, low drama."}
+}

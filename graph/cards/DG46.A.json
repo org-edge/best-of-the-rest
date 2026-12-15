@@ -1,0 +1,206 @@
+{
+ "source_id": "DG46",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-05-30",
+ "first_public_basis": "sboots.ca post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1382",
+   "use": "Context: 18F and USDS were shut down"
+  },
+  {
+   "id": "C2",
+   "text": "A scrum team costs roughly $1-2 million a year, so a bid can be translated into team-years to judge whether its price is sensible",
+   "kind": "statistic",
+   "use": "The core practical tool the post promotes",
+   "verdict": "fits",
+   "note": "The 18F State Software Budgeting Handbook gives $1-2 million a year for a 5-9 person team; the team-years test is Jaquith's extension",
+   "sources": [
+    {
+     "url": "https://guides.18f.gov/derisking/state-field-guide/budgeting-tech",
+     "title": "State Software Budgeting Handbook: budgeting tech",
+     "date": "2019-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Government custom software costs have spiralled for 20 years because decision-makers cannot judge prices and rely on vendors' estimates",
+   "kind": "causal",
+   "use": "Diagnosis that justifies the procurement reforms",
+   "verdict": "overstated",
+   "note": "The handbook supports the capacity gap, but no source quantifies a 20-year spiral or isolates vendor anchoring as its cause",
+   "sources": [
+    {
+     "url": "https://guides.18f.gov/derisking/state-field-guide/budgeting-tech",
+     "title": "State Software Budgeting Handbook: budgeting tech",
+     "date": "2019-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "18F and USDS procurement work saved the government hundreds of millions of dollars",
+   "kind": "statistic",
+   "use": "Evidence of the legacy's value",
+   "verdict": "unverifiable",
+   "note": "Lawfare repeats 'hundreds of millions' for CALC but links only a LinkedIn post; authors are 18F founders",
+   "sources": [
+    {
+     "url": "https://www.lawfaremedia.org/article/learning-from-the-legacy-of-18f",
+     "title": "Learning from the legacy of 18F",
+     "date": "2025",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "De-risking Government Technology: Federal Agency Field Guide (18F)",
+   "url": "https://guides.18f.gov/assets/derisking/dist/federal-field-guide.pdf",
+   "date": "2020",
+   "relation": "Source of the procurement ideas the post praises",
+   "source_ref": "DG16",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "State Software Budgeting Handbook (18F: Jaquith, Carnahan, Hart)",
+   "url": "https://guides.18f.gov/derisking/state-field-guide/budgeting-tech",
+   "date": "2019-08",
+   "relation": "Contains the team-cost rule of thumb; cited",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Learning from the legacy of 18F (Lawfare)",
+   "url": "https://www.lawfaremedia.org/article/learning-from-the-legacy-of-18f",
+   "date": "2025",
+   "relation": "Contemporaneous legacy essay stressing procurement tools such as CALC",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0511",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Team-years as a price sanity check for custom software",
+   "description": "Translate a vendor's bid into scrum-team-years at about $1-2 million each so non-technical officials can judge whether the price is plausible",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0602",
+   "apt": true,
+   "note": "The teams whose legacy is assessed"
+  },
+  {
+   "id": "A2",
+   "name": "Canadian Digital Service (inspired by USDS/18F)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Diffusion of the model to Canada"
+  },
+  {
+   "id": "A3",
+   "name": "Jaquith testimony to a Michigan Senate committee on software budgeting",
+   "kind": "case",
+   "apt": true,
+   "note": "Use of the method with legislators"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Vendors justify rising costs by inflation and project complexity",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Team-years give officials a unit to test those justifications"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1464",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1462",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed for the Canadian context"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "decision-makers have no idea how much money a custom software project should cost",
+   "where": "Core problem (quoted)"
+  },
+  {
+   "id": "Q2",
+   "text": "20 years of spiraling of costs for custom software in government",
+   "where": "Core problem (quoted)"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "A tribute that restates 18F's published procurement guidance (2019 handbook, 2020 field guide).",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt precedents: 18F, USDS, CDS and Jaquith's legislative testimony.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "The team-years heuristic is concrete and testable, but no path is given for adopting it in Canadian procurement.",
+   "refs": [
+    "C2",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles the vendor-cost excuse but not the in-house capacity and procurement-law objections.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short personal blog post, link-heavy, warm and appreciative; first person, Canadian framing."
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "source_id": "EI26",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-04",
+ "first_public_basis": "Ash Center PDF upload folder (2026/04)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Police presence at polling places cut African American turnout by 32% in Alabama's 2017 special election (Niven 2022)",
+   "kind": "statistic",
+   "use": "Main evidence for keeping police available but not visible at polls",
+   "verdict": "unverifiable",
+   "note": "Article exists (Democracy and Security 18(2), 2022) but its figure could not be read; other work finds more police officers raise Black turnout",
+   "sources": [
+    {
+     "url": "https://brennancenter.org/sites/default/files/2024-03/Niven%20-%20Voting%20Obstacles%202024.pdf",
+     "title": "Niven, Voting Obstacles (Brennan Center, bibliography cites the 2022 article)",
+     "date": "2024-03",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.mpsanet.org/more-cops-higher-turnout/",
+     "title": "Romero, More COPS, Higher Turnout?",
+     "date": "2024",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "38% of local election officials reported threats, harassment or abuse (Brennan Center 2024)",
+   "kind": "statistic",
+   "use": "Establishes the threat environment that makes a police partnership necessary",
+   "verdict": "fits",
+   "note": "Brennan Center 2024 survey reported 38%",
+   "sources": [
+    {
+     "url": "https://www.nbcnews.com/politics/elections/40-percent-us-local-election-officials-report-threats-abuse-rcna149949",
+     "title": "NBC News, 40% of US local election officials report threats or abuse",
+     "date": "2024-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Election official turnover rose from 28% in 2004 to 34% in 2020",
+   "kind": "statistic",
+   "use": "Shows threats are driving experienced officials out",
+   "verdict": "fits",
+   "note": "BPC/UCLA data: 28% in 2004 rising to 39% by 2022; the 2020 value is consistent with the trend",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2024/04/09/1242811437/election-voting-officials-threats-turnover",
+     "title": "NPR, The most detailed look yet at the exodus of local voting officials",
+     "date": "2024-04-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Committee for Safe and Secure Elections law enforcement guides and trainings",
+   "url": "",
+   "date": "2022",
+   "relation": "Already runs joint trainings and tabletop exercises for police and election officials; the paper documents and endorses them",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Election Officials Under Attack (Brennan Center)",
+   "url": "",
+   "date": "2021-06",
+   "relation": "Called for law enforcement protection and training for election officials",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "DOJ Election Threats Task Force",
+   "url": "",
+   "date": "2021-06",
+   "relation": "Federal coordination on threats against election workers",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Low-visibility police-election official partnership",
+   "description": "Joint planning, training and direct contacts so police are available and responsive to threats against election workers without a visible presence that may intimidate voters",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0452",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Georgia one-hour police training on election law",
+   "kind": "institution",
+   "apt": true,
+   "note": "Model for state training of officers"
+  },
+  {
+   "id": "A2",
+   "name": "CSSE presentations and tabletop exercises (2024)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Over 150 presentations in 38 states"
+  },
+  {
+   "id": "A3",
+   "name": "Washington State election security scenario planning with CISA (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Joint drills including ballot transport"
+  },
+  {
+   "id": "A4",
+   "name": "18 U.S.C. 592 ban on troops at polling places",
+   "kind": "institution",
+   "apt": true,
+   "note": "Legal precedent for keeping armed state presence away from polls"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1313",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Separates availability from visibility and calls for training on policing history"
+  },
+  {
+   "id": "O2",
+   "text": "Partisan or elected sheriffs could use the partnership to interfere in elections",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Asserts nonpartisan aims; no safeguard"
+  },
+  {
+   "id": "O3",
+   "text": "Police lack election-law knowledge and many threats are hard to prosecute",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Training, legal guides and prosecutor involvement"
+  },
+  {
+   "id": "O4",
+   "text": "Federal retreat (CISA cuts) leaves local partnerships underfunded",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for lobbying and restored funding"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "presence and availability is not the same as visibility",
+   "where": "Recommendations"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Documents and endorses partnerships already run by CSSE and urged by Brennan since 2021; the availability-versus-visibility distinction is the main framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working programmes and legal precedents (Georgia training, CSSE, Washington drills, Section 592).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Thirteen concrete recommendations (tabletops, contacts, training) but no design for oversight or measurement of results.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers intimidation and police-knowledge objections; partisan sheriffs and funding remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Report prose, chronological history, numbered recommendations; human-typical, little drama."
+ }
+}

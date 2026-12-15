@@ -1,0 +1,48 @@
+{
+  "source_id": "DL27", "scorer": "A", "read_depth": "full", "first_public": "2026-11-16", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The BC Citizens' Assembly on Electoral Reform was the first modern citizens' assembly and served as a model elsewhere", "kind": "precedent", "use": "Anchors the depth that assemblies bring",
+     "verdict": "fits", "note": "Standard description; earlier mini-publics (citizens' juries, planning cells) existed under other names, but BC 2004 was the first to hand electoral-system design to lot-chosen citizens",
+     "sources": [{"url": "https://www.participedia.net/case/1", "title": "Participedia: British Columbia Citizens' Assembly on Electoral Reform", "date": "2004", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "NYC's People's Money is already testing the combination: randomly selected assemblies building the menu for a public participatory budget vote", "kind": "precedent", "use": "Shows the hybrid is practical, not hypothetical",
+     "verdict": "fits", "note": "NYC Civic Engagement Commission: randomly selected Borough Assemblies decide which ideas reach the ballot; public votes after (Feb 2026)",
+     "sources": [{"url": "https://www.nyc.gov/site/civicengagement/news/ny-set-ballot-through-borough-assemblies-peoples-money.page", "title": "New Yorkers set the ballot through Borough Assemblies for The People's Money", "date": "2026-02-03", "stance": "supports", "read": true},
+                 {"url": "https://www.participate.nyc.gov/pages/how-assembly-members-are-selected", "title": "How Assembly members are selected", "date": "2026", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Mamdani's Office of Mass Engagement creates potential for rolling the combination out at scale", "kind": "causal", "use": "Path to scale in the conclusion",
+     "verdict": "fits", "note": "The office exists (EO, Jan 2026) with a broad engagement remit; its founding announcement does not mention PB or assemblies, so the link is the author's hope, stated as potential",
+     "sources": [{"url": "https://www.nyc.gov/mayors-office/news/2026/01/mayor-mamdani-establishes-office-of-mass-engagement-to-transform", "title": "Mayor Mamdani establishes Office of Mass Engagement", "date": "2026-01-02", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The People's Money borough assemblies (NYC Civic Engagement Commission)", "url": "https://www.nyc.gov/site/civicengagement/news/ny-set-ballot-through-borough-assemblies-peoples-money.page", "date": "2026-02", "relation": "Already runs the post's model 1 (assembly sets the ballot, public votes); the post names it", "found_by": "terms"},
+    {"id": "P2", "title": "City of Melbourne People's Panel on the 10-year financial plan (newDemocracy Foundation)", "url": "https://www.newdemocracy.com.au/2014/11/01/city-of-melbourne-people-s-panel/", "date": "2014", "relation": "A lot-chosen panel allocating a city budget, i.e. the post's model 2", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Deliberative democracy in an unlikely place: deliberative polling in China (Fishkin, He, Luskin and Siu, on Zeguo township budget)", "url": "https://doi.org/10.1017/S0007123409990330", "date": "2010", "relation": "A random sample deliberated and ranked public works projects that shaped the township budget (2005)", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0209", "relation": "extends"},
+    {"id": "K2", "ref": "K-0439", "relation": "describes"},
+    {"id": "K3", "name": "Assembly-curated participatory budgeting", "description": "A lot-chosen assembly vets, costs and prunes projects into a ballot that the public then votes on (or allocates the budget itself), joining mini-public depth to PB breadth", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0021", "kind": "institution", "apt": true, "note": "Shows what lot-chosen citizens can do with time and expert support"},
+    {"id": "A2", "name": "NYC People's Money borough assemblies (2025-26 cycle)", "kind": "institution", "apt": true, "note": "Live example of the proposed hybrid"},
+    {"id": "A3", "name": "NYC Mayor's Office of Mass Engagement (2026)", "kind": "institution", "apt": true, "note": "Possible vehicle for scale, not yet linked to PB"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Citizens' assemblies are tied to narrow yes/no questions and cannot handle everyday trade-offs", "resolved": true, "raised_by_paper": true, "how": "PB supplies the breadth of many small trade-offs"},
+    {"id": "O2", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "The sampled assembly supplies representative depth that open PB meetings lack"},
+    {"id": "O3", "ref": "OB-0808", "resolved": false, "raised_by_paper": false, "how": "Missed: staff and experts who support the assembly can frame the menu, and the assembly can prune options the public wanted"},
+    {"id": "O4", "ref": "OB-0035", "resolved": false, "raised_by_paper": false, "how": "Missed for model 2, where a small lot-chosen body decides spending without a public vote"},
+    {"id": "O5", "text": "PB pots are a tiny share of city budgets, so the hybrid's depth is spent on small stakes", "resolved": false, "raised_by_paper": false, "how": "Missed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "a thin way of engaging people", "where": "on PB voting"},
+             {"id": "Q2", "text": "what comes next?", "where": "conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Both models already exist: People's Money runs model 1 and Melbourne's People's Panel and Zeguo's deliberative poll ran budget allocation by lot-chosen citizens; the post frames them as a pairing but adds no new design.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Apt precedents (BC assembly, People's Money) but no evidence on how they performed.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Two clear models with selection and sequencing, but no detail on assembly size, budget share, voting rule, staff role or how to evaluate a pilot.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the depth/breadth and representativeness objections by design, but misses agenda framing by organisers, the legitimacy gap in model 2 and the small stakes of PB.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short, conversational post with personal anecdote and plain argument; light rhetorical questions, little evidence."}
+}

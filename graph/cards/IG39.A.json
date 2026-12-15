@@ -1,0 +1,40 @@
+{
+  "source_id": "IG39", "scorer": "A", "read_depth": "full", "first_public": "2019-03-15", "first_public_basis": "Medium post date",
+  "claims": [
+    {"id": "C1", "text": "W3C already reviews specifications for internationalisation, accessibility, privacy and security, including a TAG security and privacy self-review questionnaire that an ethics questionnaire could copy", "kind": "empirical",
+     "use": "The proposal extends this existing review framework and models the ethics questionnaire on it",
+     "verdict": "fits", "note": "The TAG published the security and privacy self-review questionnaire as a Group Note in December 2015; horizontal review areas are documented by W3C",
+     "sources": [
+       {"url": "https://www.w3.org/news/2015/tag-draft-self-review-questionnaire-security-and-privacy/", "title": "TAG Draft: Self-Review Questionnaire: Security and Privacy", "date": "2015-12-09", "stance": "supports", "read": true},
+       {"url": "https://www.w3.org/2020/10/TPAC/talk/HorizontalReview", "title": "W3C TPAC 2020 talk: Horizontal Review", "date": "2020-10", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "RFC 8280: Research into Human Rights Protocol Considerations", "url": "", "date": "2017-10", "relation": "A human rights considerations questionnaire for protocol authors; the post applies the same self-review approach to web platform features with a broader ethics list; not cited", "source_ref": "IG24", "found_by": "graph"},
+    {"id": "P2", "title": "W3C TAG Self-Review Questionnaire: Security and Privacy", "url": "https://www.w3.org/news/2015/tag-draft-self-review-questionnaire-security-and-privacy/", "date": "2015-12", "relation": "The explicit template; the post extends it from security and privacy to ethics and human rights", "found_by": "terms"},
+    {"id": "P3", "title": "Contract for the Web (Web Foundation principles)", "url": "", "date": "2018-11", "relation": "Earlier principle set for governments, companies and citizens on an open, safe web; the post narrows it to web platform design review; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "W3C TAG Ethical Web Principles", "url": "https://www.w3.org/2001/tag/doc/ethical-web-principles-20190530", "date": "2019-05-30", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0545", "relation": "extends"},
+    {"id": "K2", "name": "Ethical self-review for web platform features", "description": "Extend W3C horizontal review with a set of ethical web principles (human rights, one web, agency, sustainability, inspectability, user control) and a self-review questionnaire that specification authors apply to new web features", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "W3C TAG Security and Privacy Self-Review Questionnaire (2015)", "kind": "institution", "apt": true, "note": "A working self-review instrument in the same standards body, the direct model"},
+    {"id": "A2", "name": "W3C horizontal review for accessibility and internationalisation", "kind": "institution", "apt": true, "note": "Shows cross-cutting values already shape web standards review"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1483", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the post assumes a technical body should take on human rights"},
+    {"id": "O2", "ref": "OB-0258", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: a voluntary questionnaire has no enforcement and no route to stop a harmful feature"},
+    {"id": "O3", "ref": "OB-1355", "resolved": false, "raised_by_paper": false, "how": "Principles such as inspectability, privacy and free expression can conflict; no rule for trade-offs"}
+  ],
+  "quotes": [{"id": "Q1", "text": "We Need a More Ethical Web", "where": "title"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Applies the existing self-review model (P2) and the RFC 8280 human rights questionnaire (P1) to web platform ethics; a new application rather than a new mechanism, though it seeded the later W3C principles (P4).", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in apt W3C precedents (A1, A2) but none outside the standards body and no evidence that self-review changes outcomes.", "refs": ["A1", "A2", "C1"]},
+    "mechanism":  {"score": 2, "reason": "Names a questionnaire and draft principles but gives no questions, no review authority and no consequence when a feature fails.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 1, "reason": "Raises no objections; enforcement, remit and conflicts between principles are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short anniversary call to action followed by a bulleted principle list; plain, earnest, invites community comment; few rhetorical devices."}
+}

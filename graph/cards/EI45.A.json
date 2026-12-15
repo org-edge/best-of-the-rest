@@ -1,0 +1,219 @@
+{
+ "source_id": "EI45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-01-09",
+ "first_public_basis": "Educated Guesswork post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Blockchains do not solve Internet voting's core weakness (compromised voter devices) and add their own failure modes such as censorship, flooding and lack of service guarantees",
+   "kind": "causal",
+   "use": "Core technical case against blockchain voting",
+   "verdict": "fits",
+   "note": "Park, Specter, Narula and Rivest (2020) make the same points: no software independence, censorship by colluding miners, fee-flooding DoS",
+   "sources": [
+    {
+     "url": "https://people.csail.mit.edu/rivest/pubs/PSNR20.pdf",
+     "title": "Going from bad to worse: from Internet voting to blockchain voting",
+     "date": "2020-11-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Paper-based systems can report fast (Florida had results on election night 2022); slow counts mostly reflect policy choices such as accepting late-arriving mail ballots and cure periods",
+   "kind": "empirical",
+   "use": "Rebuts the speed argument for blockchain or Internet voting",
+   "verdict": "fits",
+   "note": "PolitiFact attributes Florida's speed to early processing rules and slower states' delays to late-arriving ballots and cure windows",
+   "sources": [
+    {
+     "url": "https://politifact.com/factchecks/2022/nov/16/instagram-posts/florida-midterm-results-came-out-fast-why-do-other/",
+     "title": "PolitiFact: Florida midterm results came out fast; why do other states take longer?",
+     "date": "2022-11-16",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Key management is too hard for ordinary people: even Binance's CEO said most people would lose self-custodied crypto",
+   "kind": "empirical",
+   "use": "Shows voters could not safely hold voting keys",
+   "verdict": "fits",
+   "note": "CZ said on 14 December 2022 that most people self-custodying would lose their crypto",
+   "sources": [
+    {
+     "url": "https://cointelegraph.com/news/only-1-of-people-can-handle-crypto-self-custody-right-now-binance-ceo",
+     "title": "Only 1% of people can handle crypto self-custody right now: Binance CEO",
+     "date": "2022-12-15",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0791",
+   "use": "Paper ballots with audits (software independence, RLAs) remain the verifiable alternative"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Going from bad to worse: from Internet voting to blockchain voting (Park, Specter, Narula, Rivest)",
+   "url": "https://people.csail.mit.edu/rivest/pubs/PSNR20.pdf",
+   "date": "2020-11",
+   "relation": "Makes nearly the whole technical argument; the post popularises it for a crypto audience and adds the counting-speed rebuttal; cited and engaged",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Evidence-Based Elections: Create a Meaningful Paper Trail, Then Audit (Appel and Stark)",
+   "url": "",
+   "date": "2020",
+   "relation": "Software independence and risk-limiting audits as the verifiable alternative",
+   "source_ref": "EI03",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Securing the Vote: Protecting American Democracy (National Academies)",
+   "url": "",
+   "date": "2018-09",
+   "relation": "Recommended against Internet ballot return and blockchain voting; post does not cite it",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0086",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0386",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0385",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Florida 2022 election-night results from paper ballots",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows paper systems can be fast"
+  },
+  {
+   "id": "A2",
+   "name": "Georgia 2020 full hand count of the presidential race",
+   "kind": "case",
+   "apt": true,
+   "note": "Verification does not end motivated disputes"
+  },
+  {
+   "id": "A3",
+   "name": "Cryptocurrency thefts and lost keys among sophisticated holders",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Device and key insecurity carries over to voting keys"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A blockchain is needed as a public bulletin board for end-to-end verifiable voting",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Signatures and proofs already give verifiability; partition attacks are beaten by publishing a hash through ordinary channels"
+  },
+  {
+   "id": "O2",
+   "text": "Blockchain or Internet voting would deliver results faster",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Scanner throughput and Florida show speed is a policy choice; online voting is only faster if everyone uses it"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1284",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Convenience gains would come at the cost of disenfranchising voters without modern devices"
+  },
+  {
+   "id": "O4",
+   "text": "Some voters (overseas, military, disabled) already rely on electronic ballot return, so the real choice is how to secure remote voting, not whether",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "not magical",
+   "where": "Bigger picture (citing Nottingham)"
+  },
+  {
+   "id": "Q2",
+   "text": "handwaving",
+   "where": "Scanner footnote"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The technical case closely follows Park et al. (2020) and the National Academies (2018); the speed-is-policy rebuttal with scanner arithmetic is the main addition.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt cases: Florida's 2022 count, Georgia's hand count, crypto key losses, plus the MIT analysis.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Explains why blockchain consensus does not supply verifiability and lays out the alternative (scanners, RLAs, policy changes) with rough cost arithmetic.",
+   "refs": [
+    "C2",
+    "C4",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers the bulletin-board, speed and convenience arguments directly; leaves out the existing remote-voting populations.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Technical blog voice with numbered sections, footnotes, asides and dry humour in the title; long, varied sentences."
+ }
+}

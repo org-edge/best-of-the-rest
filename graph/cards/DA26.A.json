@@ -1,0 +1,218 @@
+{
+ "source_id": "DA26",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-03",
+ "first_public_basis": "SSRN abstract 4048582 author's original version (sources visited 2 March 2022)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "California's CPRA provides that agreement obtained through dark patterns is not valid consent",
+   "kind": "empirical",
+   "use": "Main legislative precedent for treating dark patterns as invalidating consent",
+   "verdict": "fits",
+   "note": "CPRA added a consent definition excluding agreement obtained through dark patterns",
+   "sources": [
+    {
+     "url": "https://www.dwt.com/blogs/privacy--security-law-blog/2020/12/dark-patterns-cpra",
+     "title": "DWT, Dark Patterns Make Their Appearance in California's New Privacy Law",
+     "date": "2020-12-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "After the GDPR only about 11.8% of consent pop-ups met minimal legal requirements (Nouwens et al.)",
+   "kind": "statistic",
+   "use": "Shows dark patterns in data collection are widespread despite the GDPR",
+   "verdict": "fits",
+   "note": "Nouwens et al. found 11.8% met minimal requirements",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2001.02479v1",
+     "title": "Nouwens et al., Dark Patterns after the GDPR",
+     "date": "2020-01-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns (Bosch et al.)",
+   "url": "",
+   "date": "2016",
+   "relation": "Earlier taxonomy of privacy dark patterns; Jarovsky adds a legal taxonomy keyed to contract-law defects of consent",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "The Dark (Patterns) Side of UX Design (Gray et al.)",
+   "url": "",
+   "date": "2018",
+   "relation": "Design-side taxonomy (nagging, obstruction, sneaking, interface interference, forced action) close to pressure, hinder and mislead",
+   "found_by": "terms"
+  },
+  {
+   "id": "P3",
+   "title": "Deceived by Design (Forbrukerradet)",
+   "url": "",
+   "date": "2018-06",
+   "relation": "Documented privacy dark patterns and argued GDPR breach",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Cognitive biases, dark patterns, and the 'privacy paradox' (Waldman)",
+   "url": "",
+   "date": "2020",
+   "relation": "Already argued that design exploiting biases undermines privacy law's consent model",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "EDPB Guidelines 03/2022 on dark patterns in social media platform interfaces",
+   "url": "",
+   "date": "2022-03",
+   "relation": "contemporaneous",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Contract-law defects of consent as a taxonomy of privacy dark patterns",
+   "description": "Classify dark patterns in data collection as pressure, hinder, mislead and misrepresent, mapped to threat, excessive benefit, mistake and fraud in European contract law, to judge when consent is vitiated",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Homo manipulable premise for data protection law",
+   "description": "Data protection law should assume data subjects are manipulable and regulate the pre-processing interface stage, defining fairness to cover fair interface design",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0105",
+   "apt": true,
+   "note": "Consent requirements the dark patterns breach"
+  },
+  {
+   "id": "A2",
+   "name": "Principles of European Contract Law defects of consent (threat, excessive benefit, mistake, fraud)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Source of the four-way taxonomy"
+  },
+  {
+   "id": "A3",
+   "name": "California CPRA dark-pattern consent rule",
+   "kind": "institution",
+   "apt": true,
+   "note": "Statute denying consent effect to dark patterns"
+  },
+  {
+   "id": "A4",
+   "name": "US DETOUR Act proposal (S.1084)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Proposed ban on manipulative consent interfaces; not enacted"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Privacy-protective nudges also manipulate, so banning manipulation catches good design",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Defines dark patterns by harm to the user and benefit to the controller, excluding protective nudges"
+  },
+  {
+   "id": "O2",
+   "text": "Users can always choose otherwise, so dark patterns do not vitiate consent",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues effective nudges leave little room for reflection, so the choice is not genuine"
+  },
+  {
+   "id": "O3",
+   "text": "Cognitive biases can be adaptive heuristics, so exploiting them is not clearly harmful",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Noted and set aside"
+  },
+  {
+   "id": "O4",
+   "text": "An undefined fairness standard gives regulators wide discretion and controllers legal uncertainty",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Calls for defining fairness but offers no definition"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0067",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes refining consent rather than replacing it, so consent fatigue remains"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "consent given under their influence cannot be said to be genuine",
+   "where": "Section on lawfulness"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Privacy dark-pattern taxonomies and bias-based critiques of consent precede it; mapping them to contract-law defects of consent is a new legal framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt legal anchors: GDPR consent rules, European contract-law defects, the CPRA and the DETOUR proposal.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Proposals (define fairness, regulate pre-processing, adopt the manipulable-subject premise) are goals without a mechanism or test.",
+   "refs": [
+    "K2",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the nudge and free-choice objections; adaptive biases, vague fairness and consent fatigue remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Academic legal prose, long footnoted paragraphs, careful definitions; human-typical."
+ }
+}

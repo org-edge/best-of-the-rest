@@ -1,0 +1,231 @@
+{
+ "source_id": "DA01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2004-02",
+ "first_public_basis": "Washington Law Review 79(1), February 2004 (author PDF)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Under US Fourth Amendment doctrine, what a person exposes in public carries no reasonable expectation of privacy, so public surveillance falls outside the dominant privacy principles",
+   "kind": "precedent",
+   "use": "establishes the gap (privacy in public) that contextual integrity is built to fill",
+   "verdict": "fits",
+   "note": "Knotts (1983) holds a driver on public roads has no reasonable expectation of privacy in his movements; Katz test applied as described.",
+   "sources": [
+    {
+     "url": "https://www.law.cornell.edu/supremecourt/text/460/276",
+     "title": "United States v. Knotts, 460 U.S. 276",
+     "date": "1983-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Lotus MarketPlace: Households, a database on about 120 million people built from individually public data, was withdrawn after mass public protest",
+   "kind": "empirical",
+   "use": "key example that aggregation of public information breaches norms people hold",
+   "verdict": "fits",
+   "note": "About 120 million people / 80 million households; cancelled January 1991 after protests and 30,000+ removal requests.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Lotus_Marketplace",
+     "title": "Lotus Marketplace (Wikipedia)",
+     "date": "2026",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Actress Rebecca Schaeffer was murdered in 1989 by a stalker who obtained her address through state DMV records",
+   "kind": "empirical",
+   "use": "illustrates harm when public records flow beyond their original context",
+   "verdict": "fits",
+   "note": "Bardo found her address via a private investigator's use of DMV records; DPPA (1994) followed, also prompted by harassment of abortion providers.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Driver%27s_Privacy_Protection_Act",
+     "title": "Driver's Privacy Protection Act (Wikipedia)",
+     "date": "2026",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Michael Walzer, Spheres of Justice",
+   "url": "",
+   "date": "1983",
+   "relation": "Distributive spheres and complex equality; the source transposes this to information flows. Cited and engaged.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "James Rachels, Why Privacy Is Important (Philosophy & Public Affairs)",
+   "url": "",
+   "date": "1975",
+   "relation": "Privacy as varying with relationships; the source generalises from relationships to institutional contexts. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "OECD Guidelines on the Protection of Privacy and Transborder Flows of Personal Data (purpose specification, use limitation)",
+   "url": "",
+   "date": "1980",
+   "relation": "Ties permissible data use to the purpose of collection, a narrower form of flow norms; the source extends this to all social contexts and to public information. Not engaged.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Helen Nissenbaum, Protecting Privacy in an Information Age: The Problem of Privacy in Public (Law and Philosophy)",
+   "url": "https://link.springer.com/article/10.1023/A:1006184504201",
+   "date": "1998",
+   "relation": "Author's own earlier statement of the privacy-in-public problem and contextual norms; the 2004 paper supplies the full two-norm framework and its evaluation method.",
+   "found_by": "terms"
+  },
+  {
+   "id": "P5",
+   "title": "Alan Westin, Privacy and Freedom (privacy as control over information)",
+   "url": "",
+   "date": "1967",
+   "relation": "Control theory the source contrasts with; contextual integrity replaces individual control with context norms.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P6",
+   "title": "Helen Nissenbaum, Privacy in Context (book)",
+   "url": "",
+   "date": "2010",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Contextual integrity",
+   "description": "Privacy as appropriate information flow: a flow violates privacy when it breaches the context's norms of appropriateness or of distribution; novel flows are judged against the values and ends of the context",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Walzer's complex equality across distributive spheres",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Direct conceptual parent for distribution norms."
+  },
+  {
+   "id": "A2",
+   "name": "Lotus MarketPlace: Households withdrawal (1991)",
+   "kind": "case",
+   "apt": true,
+   "note": "Public reaction to aggregation of public data."
+  },
+  {
+   "id": "A3",
+   "name": "Katz reasonable-expectation-of-privacy test",
+   "kind": "case",
+   "apt": true,
+   "note": "Used as the contrast case the framework improves on."
+  },
+  {
+   "id": "A4",
+   "name": "HEW 1973 report on computerised records (fair information practices)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Earlier institutional response to data flows."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Contextual integrity is conservative: it entrenches existing information norms and blocks beneficial new practices",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Status quo is only a presumption; novel flows can win if they better serve the context's values and ends (e.g. online malpractice records)."
+  },
+  {
+   "id": "O2",
+   "text": "Information norms simply drift with practice, so they carry no normative authority",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Separates what is practised from what ought to be by evaluating flows against moral and political values."
+  },
+  {
+   "id": "O3",
+   "text": "Aversion to public surveillance is mere preference, not a privacy right (reasonable-expectation view)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues the expectation test tracks practice and leaves privacy claims too weak; grounds claims in context norms instead."
+  },
+  {
+   "id": "O4",
+   "text": "Context norms are indeterminate: contexts overlap and are contested, and new digital settings have no settled norms, so the test can be read to fit any conclusion",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "there are no arenas of life not governed by norms of information flow",
+   "where": "Part III"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Builds on Walzer, Rachels, purpose limitation and the author's 1998 privacy-in-public paper, but the two-norm flow framework with a values-based test for novel flows is a new concept not found in that prior work.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Explicit, apt anchors in Walzer's spheres, the Katz line of cases, fair information practices and the Lotus case; all are used accurately.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Gives a judgement procedure (identify context and norms, test the flow, weigh against values) and triggers for legal response, but no operational way to determine norms or institution to apply it.",
+   "refs": [
+    "K1",
+    "Q1",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers conservatism, drift and mere-preference objections, but leaves open the strongest one: indeterminacy of which norms govern overlapping or new contexts.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long-form legal-philosophical prose; methodical, few intensifiers, extensive footnotes, human-typical asides."
+ }
+}

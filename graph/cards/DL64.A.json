@@ -1,0 +1,49 @@
+{
+  "source_id": "DL64", "scorer": "A", "read_depth": "full",
+  "first_public": "2004", "first_public_basis": "Annual Review of Political Science 7 (2004); no earlier working paper found",
+  "claims": [
+    {"id": "C1", "text": "Discursive participation is widespread in the US: in the authors' survey 68% talked about public issues at least a few times a month and 25% attended a meeting on public issues in the past year", "kind": "statistic",
+     "use": "Establishes that public talk is a common form of participation worth studying",
+     "verdict": "unverifiable", "note": "The authors' own 2003 survey had no independent public report before this review; later reports by the same team restate it",
+     "sources": [{"url": "https://www.ipr.northwestern.edu/our-work/working-papers/2005/ipr-wp-05-08.html", "title": "Who Deliberates? (IPR WP 05-08)", "date": "2005", "stance": "context", "read": false}]},
+    {"id": "C2", "ref": "CL-0764", "use": "Deliberative Polls show learning and opinion change, part of the positive evidence reviewed"},
+    {"id": "C3", "text": "In small-group discussion, majorities tend to prevail through social pressure and influence concentrates in talkative, high-status members", "kind": "empirical",
+     "use": "Main contrary evidence that deliberation can reproduce inequality and polarise",
+     "verdict": "fits", "note": "Mendelberg's 2002 review of social psychology finds majority pressure, status-driven influence and polarisation on value questions",
+     "sources": [{"url": "https://talim.scholar.princeton.edu/sites/g/files/toruqf3946/files/documents/mendelberg%20-%20deliberative%20citizen.pdf", "title": "The Deliberative Citizen: Theory and Evidence (Mendelberg)", "date": "2002", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Deliberative Citizen: Theory and Evidence (Mendelberg)", "url": "https://talim.scholar.princeton.edu/sites/g/files/toruqf3946/files/documents/mendelberg%20-%20deliberative%20citizen.pdf", "date": "2002", "relation": "Earlier review of the evidence on deliberation, centred on small-group psychology; this review widens to everyday talk, forums and online", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The deliberative potential of political discussion (Conover, Searing and Crewe, British Journal of Political Science)", "url": "", "date": "2002", "relation": "Already studied everyday political talk as a deliberative practice", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Stealth Democracy (Hibbing and Theiss-Morse)", "url": "", "date": "2002", "relation": "Critique that many citizens prefer not to deliberate, discussed in the review", "found_by": "snowball"},
+    {"id": "P4", "title": "Democracy and Deliberation (Fishkin)", "url": "", "date": "1991", "relation": "Source of the Deliberative Poll and its hypotheses", "found_by": "snowball"},
+    {"id": "P5", "title": "Voice and Equality (Verba, Schlozman and Brady)", "url": "", "date": "1995", "relation": "Participation surveys that measured political talk, used for prevalence", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Discursive participation", "description": "Citizens talking with one another about public issues, face to face, by phone or online, in formal or informal settings, treated as a form of political participation alongside voting and contacting officials", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0001", "relation": "describes"},
+    {"id": "K3", "ref": "K-0007", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0023", "apt": true, "note": "Main structured evidence base for learning and opinion change"},
+    {"id": "A2", "ref": "PR-0022", "apt": true, "note": "Jury service and later voting (Gastil et al.)"},
+    {"id": "A3", "name": "Community forums and online deliberation experiments in the US", "kind": "case", "apt": true, "note": "Mixed evidence of learning, frustration and polarisation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0795", "resolved": false, "raised_by_paper": true, "how": "Reviewed as an open empirical question"},
+    {"id": "O2", "ref": "OB-0407", "resolved": false, "raised_by_paper": true, "how": "Notes that voice without influence can increase frustration"},
+    {"id": "O3", "ref": "OB-0011", "resolved": false, "raised_by_paper": true, "how": "Evidence reported as mixed and context-dependent"},
+    {"id": "O4", "text": "Many citizens do not want to take part in deliberation and prefer delegating to trusted officials (stealth democracy)", "resolved": false, "raised_by_paper": true, "how": "Noted alongside the prevalence data, not settled"},
+    {"id": "O5", "ref": "OB-0794", "resolved": false, "raised_by_paper": true, "how": "Listed among critiques"}
+  ],
+  "quotes": [{"id": "Q1", "text": "suggestive and promising, but to date still inconclusive", "where": "Conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A synthesis that widens Mendelberg's small-group review to everyday talk and coins 'discursive participation' as a measurable form of participation.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Grounded in several apt, working institutions and studies: Deliberative Polls, juries, forums and online experiments.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "As a review it offers a research agenda (theory-linked hypotheses, mixed methods, context and durability), not a mechanism.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Sets out the main critiques fairly but, by design, resolves none.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Annual Review survey: dense, neutral academic prose, long citation strings, tables of prevalence data."}
+}

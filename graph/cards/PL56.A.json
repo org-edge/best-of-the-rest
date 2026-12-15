@@ -1,0 +1,44 @@
+{
+  "source_id": "PL56", "scorer": "A", "read_depth": "full", "first_public": "2020-09", "first_public_basis": "Washington Center for Equitable Growth working paper, September 2020 (file dated 23 September 2020)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0969", "use": "Core premise: network effects plus costly multihoming entrench Facebook, so entry needs interoperability"},
+    {"id": "C2", "text": "The Microsoft final judgment's technical committee and protocol-licensing remedy had little effect and suffered long delays in compliance", "kind": "precedent", "use": "Lesson that shapes the proposed remedy: agency-controlled committee, deadlines and penalties",
+     "verdict": "fits", "note": "Page (2009) says protocol licensing did little to advance the decree's goals, with repeated extensions and thousands of documentation issues",
+     "sources": [{"url": "https://truthonthemarket.com/2009/05/06/section-2-symposium-bill-page-on-microsofts-forward-looking-monopolization-remedy", "title": "Bill Page on Microsoft's forward-looking monopolization remedy", "date": "2009-05-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Stigler Committee on Digital Platforms: Final Report", "url": "", "date": "2019-07", "relation": "Recommends interoperability and portability against platform network effects; PL56 supplies a detailed remedy design", "source_ref": "PL17", "found_by": "graph"},
+    {"id": "P2", "title": "Crémer, de Montjoye and Schweitzer, Competition Policy for the Digital Era", "url": "https://www.imperial.ac.uk/news/190812/dont-break-digital-giants-force-them/", "date": "2019-04", "relation": "Proposes data interoperability for dominant players as an alternative to breakup", "found_by": "institution"},
+    {"id": "P3", "title": "Adversarial Interoperability (Doctorow)", "url": "", "date": "2019-10-02", "relation": "Argues for interoperability against platform lock-in, without a remedy governance design", "source_ref": "PL40", "found_by": "graph"},
+    {"id": "P4", "title": "Unlocking digital competition (Furman review)", "url": "", "date": "2019-03-13", "relation": "Recommends open standards and data mobility under a digital markets unit", "source_ref": "PL16", "found_by": "graph"},
+    {"id": "P5", "title": "Equitable Interoperability: The 'Supertool' of Digital Platform Governance", "url": "", "date": "2021-07-13", "relation": "echoes", "source_ref": "PL08", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0453", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0410", "relation": "extends"},
+    {"id": "K3", "ref": "K-0423", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0761", "apt": true, "note": "Mandated attachment rights opened telephone equipment markets"},
+    {"id": "A2", "ref": "PR-0709", "apt": true, "note": "Interconnection and court supervision under the AT&T decree"},
+    {"id": "A3", "ref": "PR-0675", "apt": true, "note": "Used as a negative lesson on committee design and delay"},
+    {"id": "A4", "ref": "PR-0921", "apt": true, "note": "Open protocol letting competing providers share one network"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Innovation effect argued to be smaller than entry gains and non-standard features stay free; security and fraud control are not addressed"},
+    {"id": "O2", "ref": "OB-1132", "resolved": true, "raised_by_paper": true, "how": "Bans storing or monetising incoming friends' data, licence revocation and per-user daily fines"},
+    {"id": "O3", "text": "The dominant firm will obstruct or capture standard-setting with pretextual technical or safety objections", "resolved": true, "raised_by_paper": true, "how": "Agency-controlled technical committee funded by the defendant, daily revenue-based fines and executive removal"},
+    {"id": "O4", "text": "The FTC's authority to impose such remedies and fines administratively is legally uncertain", "resolved": false, "raised_by_paper": true, "how": "Flagged (Heater, nondelegation) and left outside scope"},
+    {"id": "O5", "text": "Users already multihome across social apps cheaply, so network effects are weaker than assumed and interoperability may be unnecessary", "resolved": false, "raised_by_paper": false, "how": "Paper's own overlap data imply multihoming but it is not engaged as an objection"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Interoperability as a platform remedy was already proposed (Stigler, EU expert report, Doctorow); the new part is the remedy's governance design, which later work repeats", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Explicit, apt parallels to telephone interconnection, Carterfone and email, with Microsoft used as a lesson", "refs": ["A1", "A2", "A3", "A4", "C2"]},
+    "mechanism":  {"score": 4, "reason": "A drafted rule ties standard, licence, reciprocity, committee, conduct conditions and penalties together with a legal path via FTC rulemaking; the technical standard itself is left unspecified", "refs": ["K1", "O3"]},
+    "resilience": {"score": 3, "reason": "Privacy and obstruction objections are answered; legal authority, security and multihoming objections remain open", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Legal-policy prose with a drafted model rule; precise, footnote-heavy, few rhetorical devices"}
+}

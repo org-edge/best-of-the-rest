@@ -1,0 +1,54 @@
+{
+  "source_id": "IG04", "scorer": "A", "read_depth": "full", "first_public": "2024-02", "first_public_basis": "The New Yorker online, 5 Feb 2024 (Substack republication July 2026)",
+  "claims": [
+    {"id": "C1", "text": "India's digital stack handles about 10 billion payments a month, nearly half of the world's real-time digital payments", "kind": "statistic",
+     "use": "Main evidence that India's DPI is a working model worth exporting",
+     "verdict": "fits", "note": "ACI Worldwide: India had 46% of global real-time transactions (89.5bn) in 2022",
+     "sources": [{"url": "https://www.businesswire.com/news/home/20230328005314/en/World%E2%80%99s-Major-Economies-Playing-Catch-Up-as-Widespread-Adoption-Drives-Global-Real-Time-Payments-Growth-%E2%80%93-ACI-Worldwide-Report", "title": "ACI Worldwide Prime Time for Real-Time 2023 press release", "date": "2023-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0205", "use": "The ~$34bn savings from reduced corruption (2013-2021) is the essay's figure for DPI's public benefit"},
+    {"id": "C3", "text": "The Philippines enrolled about 76 million of its 110 million people in a digital ID built on Indian-origin open-source technology", "kind": "statistic",
+     "use": "Shows the India model spreading abroad, the essay's alternative to US/China/EU models",
+     "verdict": "fits", "note": "PSA reported 80 million registered by July 2023 and that PhilSys uses MOSIP",
+     "sources": [{"url": "https://psa.gov.ph/content/80m-filipinos-now-philsys-registered", "title": "PSA: 80M Filipinos now PhilSys-registered", "date": "2023-07", "stance": "supports", "read": true},
+                 {"url": "https://psa.gov.ph/content/psa-recognized-open-source-adaptation-philsys-award-giving-body", "title": "PSA recognized for open-source adaptation of PhilSys", "date": "2024-02", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "China's 2019 'New IP' proposal at the ITU would have allowed the Internet to split along national lines and was blocked by Western and technical-community opposition", "kind": "empirical",
+     "use": "Evidence for the state-driven fragmentation threat and for the resilience of the existing order",
+     "verdict": "fits", "note": "Huawei/Chinese operators proposed it at ITU-T TSAG Sept 2019; critics warned of fragmentation; SG13/SG11 declined work items Dec 2020",
+     "sources": [{"url": "https://www.internetsociety.org/resources/doc/2022/huaweis-new-ip-proposal-faq/", "title": "Internet Society: Huawei's New IP proposal FAQ", "date": "2022-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bradford, Digital Empires: The Global Battle to Regulate Technology", "url": "", "date": "2023-09", "relation": "Supplies the US market / China state / EU rights typology the essay reviews and builds on", "found_by": "terms"},
+    {"id": "P2", "title": "Goldsmith & Wu, Who Controls the Internet? Illusions of a Borderless World", "url": "", "date": "2006", "relation": "Earlier argument that states can and do govern the Internet, against Barlow's independence claim", "found_by": "terms"},
+    {"id": "P3", "title": "Mueller, Will the Internet Fragment? Sovereignty, Globalization and Cyberspace", "url": "", "date": "2017", "relation": "Analyses sovereignty-driven fragmentation, the essay's splinternet theme", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Nilekani & Shah, Rebooting India: Realizing a Billion Aspirations", "url": "", "date": "2015", "relation": "Advocates India's state-built open digital stack as a development model; the essay positions it as a fourth governance model", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0004", "relation": "describes"},
+    {"id": "K2", "ref": "K-0388", "relation": "describes"},
+    {"id": "K3", "name": "India's DPI as a fourth model of Internet governance", "description": "State-built open base layer (ID, payments, data) with private services on top, offered as an alternative to US market, Chinese state and EU rights-driven models", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "apt": true, "note": "Shows the Internet was never fully stateless: US Commerce oversight until 2016"},
+    {"id": "A2", "ref": "PR-0240", "apt": true, "note": "EU regulation spreading globally"},
+    {"id": "A3", "ref": "PR-0016", "apt": true, "note": "The India stack model"},
+    {"id": "A4", "name": "Philippines PhilSys national ID on MOSIP", "kind": "case", "apt": true, "note": "Export of India-origin DPI"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Heavy platform regulation stifles innovation and entrenches large firms that can afford compliance", "resolved": false, "raised_by_paper": true, "how": "Reported from the books reviewed, not answered"},
+    {"id": "O2", "ref": "OB-0013", "resolved": false, "raised_by_paper": true, "how": "Surveillance and exclusion risks of India's model noted in passing"},
+    {"id": "O3", "ref": "OB-0017", "resolved": false, "raised_by_paper": false, "how": "Does not ask how a state-built stack is kept from political misuse when exported to weaker democracies"},
+    {"id": "O4", "text": "Privacy rules such as GDPR and cookie consent do little to protect users in practice", "resolved": false, "raised_by_paper": true, "how": "Named as a limit of the EU model only"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Can the Internet be governed?", "where": "Title"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A review essay restating Bradford's three digital empires and Goldsmith and Wu's state-control thesis; adding India's DPI as a fourth model was already argued by India Stack advocates.", "refs": ["P1", "P2", "P4", "K3"]},
+    "anchoring":  {"score": 4, "reason": "Well anchored in apt real cases: ICANN oversight, the Brussels effect, New IP at the ITU, India's stack and its export to the Philippines.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 1, "reason": "Surveys proposals from the books (regulation, co-ops, blockchain, DPI) and leans toward the India model without saying how it would govern the Internet beyond payments and ID.", "refs": ["K3"]},
+    "resilience": {"score": 2, "reason": "Names surveillance, exclusion, innovation and fragmentation objections but resolves none, and does not weigh the contested savings figure.", "refs": ["O1", "O2", "O3", "O4", "C2"]}
+  },
+  "style": {"description": "Long-form magazine essay: narrative opening, author portraits, rhetorical title question, balanced survey of books; human-typical rhythm."}
+}

@@ -1,0 +1,50 @@
+{
+  "source_id": "DG73", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-05-17", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "DOGE's anti-fraud phone checks at Social Security found two probably fraudulent claims out of over 110,000 while slowing retirement claim processing by 25%", "kind": "statistic",
+     "use": "Main evidence that DOGE's ignorance of government caused harm without benefit",
+     "verdict": "fits", "note": "Nextgov reports over 110,000 phone claims checked, two high-probability fraud, and an internal SSA document citing a 25% slowdown",
+     "sources": [{"url": "https://www.nextgov.com/digital-government/2025/05/DOGE-went-looking-phone-fraud-ssa-and-found-almost-none/405346/", "title": "Nextgov: DOGE went looking for phone fraud at SSA and found almost none", "date": "2025-05-15", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A DOGE engineer at the VA, Sahil Lavingia, said government was not as inefficient as he had expected", "kind": "empirical",
+     "use": "Insider evidence that DOGE's premise of rampant inefficiency was wrong",
+     "verdict": "fits", "note": "Quoted in Fast Company: 'not as inefficient as I was expecting'",
+     "sources": [{"url": "https://www.fastcompany.com/91330297/doge-sahil-lavignia-gumroad", "title": "Fast Company interview with Sahil Lavingia", "date": "2025-05-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "A Nature analysis estimates US foreign aid cuts could cause up to 25 million deaths", "kind": "statistic",
+     "use": "Scale of harm from DOGE's USAID shutdown",
+     "verdict": "fits", "note": "Nature news (1 May 2025) headlined 25 million deaths as what could happen if the US ends global health funding; it is a scenario estimate reported in news, not a Nature research paper",
+     "sources": [{"url": "https://academicnewsletter.sufe.edu.cn/info/246499", "title": "Nature news: 25 million deaths: what could happen if the US ends global health funding (metadata)", "date": "2025-05-01", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1382", "use": "Civic-tech capacity (USDS, 18F) that DOGE displaced"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Pahlka, Recoding America", "url": "https://www.recodingamerica.us/", "date": "2023-06", "relation": "Lessons of the civic tech movement: internal capacity, humility about implementation, working with career staff. The post applies them to DOGE", "found_by": "snowball"},
+    {"id": "P2", "title": "Farrell, on blitzscaling and DOGE", "url": "https://www.programmablemutter.com/", "date": "2025-02", "relation": "Argued that start-up 'move fast' tactics do damage when applied to accountable public agencies; the post cites and reuses it", "found_by": "snowball"},
+    {"id": "P3", "title": "Sifry, Born Under Punchcards (review of Recoding America)", "url": "https://theconnector.substack.com/p/born-under-punchcards-when-govt-met", "date": "2023-05-30", "relation": "Also argued that the open-data, transparency theory of change was insufficient and that governance and politics are the binding problem", "source_ref": "DG74", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0743", "relation": "describes"},
+    {"id": "K2", "ref": "K-0403", "relation": "extends"},
+    {"id": "K3", "name": "Transparency is not capacity (limits of open-data reform)", "description": "Open data and open-source code do not by themselves change government or legitimise action; reform needs permanent internal technical staff, lawful process and knowledge of how agencies work", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0602", "apt": true, "note": "Contrast case: civic tech worked within law and with career staff"},
+    {"id": "A2", "name": "DOGE anti-fraud phone checks at Social Security (2025)", "kind": "case", "apt": true, "note": "Shows cost of ignoring agency knowledge"},
+    {"id": "A3", "name": "DOGE shutdown of USAID payments (2025)", "kind": "case", "apt": true, "note": "Shows harm of ignoring legal and operational constraints"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "DOGE's open-source code and published savings make its work transparent and so accountable", "resolved": true, "raised_by_paper": true, "how": "Shows opaque practices (Signal, FOIA firings) and that open code does not confer legitimacy"},
+    {"id": "O2", "text": "DOGE is a needed reform of an inefficient government", "resolved": true, "raised_by_paper": true, "how": "Counters with SSA and USAID evidence and Lavingia's own testimony"},
+    {"id": "O3", "ref": "OB-1715", "resolved": false, "raised_by_paper": false, "how": "Does not reckon with the civic tech movement's own limited scale and fragility, which DOGE was able to absorb"},
+    {"id": "O4", "text": "Generalising from a few DOGE episodes and one engineer's testimony overstates DOGE-wide failure", "resolved": false, "raised_by_paper": true, "how": "Acknowledges caveats about overgeneralising but does not test them"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely applies Pahlka's civic-tech lessons and Farrell's blitzscaling critique to DOGE; the transparency-is-not-capacity point was also made earlier by Sifry.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt contrast with USDS/18F and well-documented DOGE cases at SSA and USAID.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Diagnoses failure well but the remedy (internal capacity, hiring and procurement reform, enforcing law) is a list, not a mechanism.", "refs": ["K3", "K2"]},
+    "resilience": {"score": 3, "reason": "Answers DOGE's transparency and reform defences with evidence; leaves open the weakness of civic tech itself and the generalisation from a few cases.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long, link-dense Substack essay; conversational first person, admits earlier hopes, quotes interviews heavily, moderate drama in USAID section."}
+}

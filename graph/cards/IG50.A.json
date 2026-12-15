@@ -1,0 +1,54 @@
+{
+  "source_id": "IG50", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-02-23", "first_public_basis": "Tech Policy Press publication date",
+  "claims": [
+    {"id": "C1", "text": "Even after the 2016 IANA stewardship transition, the Internet's core coordination (ICANN and the IANA functions) stayed within US jurisdiction and US law", "kind": "empirical",
+     "use": "Grounds the 'hidden sovereign' thesis that US capacity to intervene persisted behind multistakeholder governance",
+     "verdict": "fits", "note": "ICANN's Work Stream 2 jurisdiction recommendations deal with OFAC sanctions licences and California governing law in contracts, showing US law still binds ICANN",
+     "sources": [
+       {"url": "https://Icann.Org/resources/work-stream-2-implementation/jurisdiction-en", "title": "ICANN Work Stream 2 - Recommendations on Jurisdiction", "date": "2023", "stance": "supports", "read": true}
+     ]},
+    {"id": "C2", "ref": "CL-0802", "use": "Fragmentation through sovereignty and security policies is the trend the piece explains"},
+    {"id": "C3", "ref": "CL-0830", "use": "China's New IP push is cited as the 'mask coming off' in standards"},
+    {"id": "C4", "text": "The availability of US extraterritorial laws and sanctions drives other states to pre-emptive sovereignty measures such as sovereign cloud requirements, even without US misuse", "kind": "causal",
+     "use": "The core 'anticipatory sovereignty' mechanism of fragmentation",
+     "verdict": "fits", "note": "EUISS brief links EU cloud 'sovereignty' requirements to US Patriot Act, CLOUD Act and FISA access, though industrial interests and threat perceptions also drive member states",
+     "sources": [
+       {"url": "https://www.iss.europa.eu/publications/briefs/technical-political-when-cloud-certification-scheme-divides-europe", "title": "Technical or political? When a cloud certification scheme divides Europe (EUISS)", "date": "2025-11-03", "stance": "supports", "read": true}
+     ]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Farrell and Newman, Weaponized Interdependence: How Global Economic Networks Shape State Coercion (International Security)", "url": "", "date": "2019-07", "relation": "Already argues control of network hubs gives the US coercive power and that others respond by insulating themselves; IG50 applies it to Internet governance and adds the 'anticipatory' label", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Mueller, Will the Internet Fragment? Sovereignty, Globalization and Cyberspace", "url": "", "date": "2017", "relation": "Fragmentation as an alignment of governance with territorial sovereignty; IG50 adds US infrastructure power as a driver", "found_by": "vocabulary"},
+    {"id": "P3", "title": "International Issues: Transnational Legal Tensions and Internet Governance", "url": "", "date": "2015-01-07", "relation": "Earlier account of extraterritorial law and jurisdiction conflicts fragmenting governance", "source_ref": "IG36", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0388", "relation": "extends"},
+    {"id": "K2", "name": "Anticipatory sovereignty", "description": "States build data localisation, sovereign cloud and national routing in response to the mere availability of a dominant power's infrastructural and legal leverage, producing fragmentation through accumulated friction rather than a single break", "relation": "proposes"},
+    {"id": "K3", "name": "Layered sovereignty with diffusion of control", "description": "Technical bodies keep protocol autonomy while powerful states accept institutionalised limits on using infrastructure and law for unilateral ends, with infrastructure, jurisdiction, platforms and standards kept from converging in one actor and obligations scaled to influence", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1173", "kind": "institution", "apt": true, "note": "The IANA transition as transfer of oversight without change of jurisdiction"},
+    {"id": "A2", "ref": "PR-0741", "kind": "case", "apt": true, "note": "State push to reshape standards"},
+    {"id": "A3", "ref": "PR-0786", "kind": "case", "apt": true, "note": "Sovereign-internet law as fragmentation"},
+    {"id": "A4", "name": "Trade-law limits on unilateral measures (WTO) as a model for limiting infrastructural coercion", "kind": "analogy", "apt": true, "note": "Reasonable model of rule-bound restraint, though national-security exceptions weaken it and the piece does not discuss them"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "No serious actor expects Washington to seize the Internet, so fears of US control are overblown", "resolved": true, "raised_by_paper": true, "how": "Argues anticipatory sovereignty needs no bad faith: the capacity alone changes behaviour"},
+    {"id": "O2", "ref": "OB-1214", "resolved": false, "raised_by_paper": true, "how": "Rejects a return to state monopoly but does not answer why sovereignist states would accept the layered model"},
+    {"id": "O3", "text": "Dominant states have no incentive to accept binding limits on their infrastructural leverage and no body exists to enforce such limits", "resolved": false, "raised_by_paper": false, "how": "Not addressed, though the piece itself says values without enforcement are polite suggestions"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Values without enforcement are just polite suggestions.", "where": "proposals"},
+    {"id": "Q2", "text": "connectivity is political, and governance must accept that fact", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Weaponised interdependence and sovereignty-driven fragmentation predate it; the 'anticipatory sovereignty' framing and the layered-sovereignty proposal are a new synthesis for Internet governance.", "refs": ["P1", "P2", "P3", "K2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Apt cases (IANA transition, New IP, RuNet) support the diagnosis; the remedies rest on trade law and political theory analogies rather than working precedents.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Layered sovereignty and diffusion of control are principles; no institution, treaty text, enforcer or pilot is described.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the 'no one will seize it' objection well, but the incentive and enforcement problem for its own proposal is left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Essay with heavy theoretical framing (Hobbes to Ostrom); aphoristic sentences, coined labels, section headings in dramatic register, no data."}
+}

@@ -1,0 +1,63 @@
+{
+  "source_id": "IG37", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-10-07", "first_public_basis": "Medium publication date; body carries a 19 Sep 2020 dateline and a later update, but no earlier public copy was found",
+  "claims": [
+    {"id": "C1", "text": "ICANN disregarded about 98% of public comments opposing removal of .ORG price caps", "kind": "statistic",
+     "use": "key evidence that ICANN ignores its stakeholders", "verdict": "fits",
+     "note": "Over 3,200 comments, more than 98% opposed; ICANN removed the caps in June 2019.",
+     "sources": [{"url": "https://www.benton.org/headlines/icann-eliminates-org-domain-price-caps-despite-lopsided-opposition", "title": "ICANN eliminates .org domain price caps despite lopsided opposition", "date": "2019-07-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "ICANN let Verisign raise .COM wholesale prices by up to 7% a year alongside a $20 million Verisign payment to ICANN over five years", "kind": "empirical",
+     "use": "evidence of ICANN favouring a monopoly registry for its own funding", "verdict": "fits",
+     "note": "Increases of up to 7% in each of the final four years of each six-year period; $20m over five years from 2021 under a letter of intent agreed with the amendment. The 'in exchange' framing is the author's.",
+     "sources": [{"url": "https://investor.verisign.com/node/21061/pdf", "title": "Verisign press release on .COM amendment", "date": "2020-01-03", "stance": "supports", "read": true},
+                 {"url": "https://icann.org/en/blogs/details/icann-decides-on-com-amendment-and-proposed-binding-letter-of-intent-between-icann-and-verisign-27-3-2020-en", "title": "ICANN decides on .COM amendment and binding letter of intent", "date": "2020-03-27", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Post-GDPR redaction of WHOIS data has obstructed law-enforcement and security investigations", "kind": "causal",
+     "use": "the headline harm attributed to ICANN's governance", "verdict": "fits",
+     "note": "Broad coalition of security and brand groups (Nov 2020) reported most access requests, including from agencies, denied; sources are largely interested parties.",
+     "sources": [{"url": "https://cybertechaccord.org/uploads/prod/2021/02/20-11-24-Joint-letter-re-WHOIS-1.pdf", "title": "Joint letter re WHOIS (21 organisations)", "date": "2020-11-24", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The 2016 IANA transition did not meet NTIA's four conditions", "kind": "empirical",
+     "use": "frames the transition as the origin of the crisis", "verdict": "contradicted",
+     "note": "NTIA's formal assessment found the proposal met all four criteria; the post does not engage that finding.",
+     "sources": [{"url": "https://www.ntia.gov/press-release/2016/ntia-finds-iana-stewardship-transition-proposal-meets-criteria-complete", "title": "NTIA finds IANA stewardship transition proposal meets criteria", "date": "2016-06-09", "stance": "contradicts", "read": true}]},
+    {"id": "C5", "text": "ICANN repeatedly deferred enforcement of Thick WHOIS for Verisign's .COM, with a fifth deferral in November 2019", "kind": "empirical",
+     "use": "example of ICANN failing to enforce its own policy against a contracted party", "verdict": "fits",
+     "note": "Board resolution 2019.11.07.13 calls it the fifth deferral, tied to the EPDP.",
+     "sources": [{"url": "https://www.icann.org/resources/board-material/resolutions-2019-11-07-en", "title": "ICANN Board approved resolutions, 7 Nov 2019", "date": "2019-11-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mueller, Ruling the Root: Internet Governance and the Taming of Cyberspace", "url": "", "date": "2002", "relation": "detailed account of ICANN's legitimacy and accountability deficits and registry capture", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Froomkin, Wrong Turn in Cyberspace: Using ICANN to Route Around the APA and the Constitution", "url": "", "date": "2000", "relation": "argues ICANN escapes public accountability", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Crash goes ICANN's multistakeholder model (American University WCL)", "url": "https://www.american.edu/wcl/academics/experientialedu/clinical/faculty/upload/crash-goes-icanns-multistakeholder-model.pdf", "date": "2020", "relation": "same critique of post-transition ICANN accountability via .ORG and .COM decisions", "found_by": "terms"},
+    {"id": "P4", "title": "Multi-stakeholder Internet governance is captured and presumed dead (CircleID)", "url": "https://circleid.com/posts/20210802-multi-stakeholder-internet-governance-is-captured-presumed-dead", "date": "2021-08-02", "relation": "captured-ICANN critique, same contracted-party examples", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0531", "relation": "describes"},
+    {"id": "K2", "ref": "K-0387", "relation": "critiques"},
+    {"id": "K3", "name": "Renewed US oversight of DNS intermediaries after the IANA transition", "description": "Congress and regulators reassert oversight of ICANN and large registries and registrars to force WHOIS access, abuse enforcement and price safeguards", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1130", "kind": "case", "apt": true, "note": "central case of governance failure the post builds on"},
+    {"id": "A2", "name": "Blocking of the PIR/.ORG sale to Ethos Capital after California AG objection (2020)", "kind": "case", "apt": true, "note": "shows external legal pressure can check ICANN"},
+    {"id": "A3", "name": "Senator Burns's 2002 oversight hearings on ICANN", "kind": "case", "apt": true, "note": "earlier congressional oversight the author wants revived"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "GDPR legally required ICANN to redact public WHOIS data", "resolved": false, "raised_by_paper": true, "how": "dismissed as a pretext without legal argument"},
+    {"id": "O2", "text": "ICANN's compliance duty is limited to contract terms; it cannot enforce beyond them", "resolved": false, "raised_by_paper": true, "how": "rejected rhetorically"},
+    {"id": "O3", "ref": "OB-1073", "resolved": false, "raised_by_paper": false, "how": "not addressed"},
+    {"id": "O4", "text": "Open WHOIS exposes registrants' personal data to spammers, stalkers and harassment", "resolved": false, "raised_by_paper": false, "how": "privacy interest of registrants not weighed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Internet plumbing monopolies", "where": "framing throughout"}
+  ],
+  "flags": [
+    {"flag": "selective_evidence", "reason": "Presents the transition as failing NTIA's conditions without engaging NTIA's own finding that they were met, and omits registrant privacy interests behind WHOIS redaction", "refs": ["C4", "O4"]}
+  ],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The accountability critique of ICANN and its registries is long-established (P1, P2) and the .ORG/.COM examples had been made before (P3); the post adds an industry-and-law-enforcement framing.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 2, "reason": "Precedents are cases of failure plus the .ORG reversal; no working model of the oversight it wants is described.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Calls on Congress and regulators to act and lists outcomes (thick WHOIS, RPMs, price caps) without saying how oversight would be structured.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 1, "reason": "Opposing arguments (GDPR, contract limits) are dismissed rather than answered; privacy and post-2016 accountability mechanisms are ignored.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long advocacy memoir-polemic; insider anecdotes, loaded labels, extended block quotes from agency letters."}
+}

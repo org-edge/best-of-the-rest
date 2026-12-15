@@ -1,0 +1,48 @@
+{
+  "source_id": "DL38", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-04-15", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Calgary's 2026 hearings on repealing blanket rezoning drew 300+ speakers and thousands of written submissions, less than two years after the hearings that adopted it", "kind": "empirical",
+     "use": "the case that motivates the argument that hearings feel pointless", "verdict": "fits",
+     "note": "411 speakers and 3,293 written submissions in March-April 2026, after the 2024 adoption hearing (736 speakers, 6,100+ submissions).",
+     "sources": [{"url": "https://livewirecalgary.com/2026/04/07/2026-calgary-citywide-rezoning-public-hearing-complete/", "title": "The 2026 version of Calgary's citywide rezoning public hearing is now in the books", "date": "2026-04-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Councillors cited the volume of submissions and speakers against rezoning as proof of public opinion when voting to repeal", "kind": "empirical",
+     "use": "the behaviour the author asks councillors to stop", "verdict": "fits",
+     "note": "Councillors Chabot and Jamieson cited the balance of submissions and speakers; first reading passed 12-3.",
+     "sources": [{"url": "https://livewirecalgary.com/2026/04/08/calgary-city-council-repeal-citywide-blanket-rezoning/", "title": "Calgary city council approves the repeal of citywide rezoning", "date": "2026-04-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1118", "use": "hearing attendees are unrepresentative, so headcounts mislead"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Innes and Booher, Reframing Public Participation: Strategies for the 21st Century", "url": "", "date": "2004", "relation": "argues statutory hearings fail to inform decisions and must be reframed as part of collaborative processes", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Einstein, Glick and Palmer, Neighborhood Defenders", "url": "", "date": "2019", "relation": "documents unrepresentative hearing participation and its effect on housing decisions", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Arnstein, A Ladder of Citizen Participation", "url": "", "date": "1969", "relation": "classic critique of hearings as tokenism", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0627", "relation": "describes"},
+    {"id": "K2", "ref": "K-0607", "relation": "describes"},
+    {"id": "K3", "name": "Public hearing as a record and organising touchpoint", "description": "Treat a public hearing not as a referendum but as a formal record of grievances and one step in ongoing organising: recruiting allies, following up with officials and backing candidates", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Calgary blanket rezoning adoption (2024) and repeal (2026) hearings", "kind": "case", "apt": true, "note": "the case analysed"},
+    {"id": "A2", "name": "Freedom Convoy and Black Lives Matter as movements of people who felt unheard", "kind": "analogy", "apt": false, "note": "loose link between hearing design and mass protest, with no evidence offered"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0364", "resolved": false, "raised_by_paper": true, "how": "acknowledged; asks councillors to discount headcounts but keeps the hearing as is"},
+    {"id": "O2", "text": "Engagement processes are flawed and council votes are often predetermined", "resolved": false, "raised_by_paper": true, "how": "sidestepped by urging citizens to change their own approach rather than the system"},
+    {"id": "O3", "text": "Politicians exploit anxieties, so facts presented at hearings may not persuade", "resolved": false, "raised_by_paper": true, "how": "noted"},
+    {"id": "O4", "text": "Representative methods (surveys, mini-publics) would measure public opinion better than any reframing of hearings", "resolved": false, "raised_by_paper": false, "how": "not considered"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "one side of people will always feel like their words were ignored", "where": "opening"},
+    {"id": "Q2", "text": "it really is up to us to break the cycle", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The critique of hearings as unrepresentative and the call to reframe them sit well inside existing work (P1, P2, P3); the organising-step framing is a small personal twist.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 2, "reason": "One well-documented local case; the protest-movement analogy is strained.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Advice to councillors and citizens with no institutional change or way to check it works.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 2, "reason": "Names the main objections but answers none; representative alternatives are not considered.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Personal civic blog; conversational, first person, short paragraphs, some exhortation."}
+}

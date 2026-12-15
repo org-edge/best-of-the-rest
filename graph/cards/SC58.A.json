@@ -1,0 +1,211 @@
+{
+ "source_id": "SC58",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "1999-03",
+ "first_public_basis": "UC San Diego Economics Discussion Paper 99-06, March 1999 (J. Public Economics 2000)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Meritocratic recruitment into core economic agencies raises bureaucratic performance (about a third to a half standard deviation on corruption, quality and delay per SD of merit), controlling for income and education; career stability adds nothing once merit is included",
+   "kind": "causal",
+   "use": "the central finding and the basis for prioritising merit recruitment",
+   "verdict": "unverifiable",
+   "note": "No independent cross-national test existed in 1999 (earlier evidence used the authors' own data); later independent work (Dahlstrom, Lapuente and Teorell 2012) confirms merit matters and career stability does not",
+   "sources": [
+    {
+     "url": "https://portal.research.lu.se/en/publications/the-merit-of-meritocratization-politics-bureaucracy-and-the-insti/",
+     "title": "Dahlstrom, Lapuente and Teorell, The Merit of Meritocratization (PRQ)",
+     "date": "2012",
+     "stance": "supports",
+     "read": true
+    }
+   ],
+   "current_verdict": "fits"
+  },
+  {
+   "id": "C2",
+   "text": "Competitive civil-service salaries have no clear effect on bureaucratic performance once merit recruitment is controlled",
+   "kind": "empirical",
+   "use": "steers reform away from pay toward recruitment",
+   "verdict": "overstated",
+   "note": "Hedged in the paper, but prior IMF cross-country work found civil-service wages negatively related to corruption; later work agrees salaries add little beyond merit",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/p/imf/imfwpa/1997-073.html",
+     "title": "Van Rijckeghem and Weder, Corruption and the Rate of Temptation (IMF WP 97/73)",
+     "date": "1997",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://portal.research.lu.se/en/publications/the-merit-of-meritocratization-politics-bureaucracy-and-the-insti/",
+     "title": "Dahlstrom, Lapuente and Teorell, The Merit of Meritocratization",
+     "date": "2012",
+     "stance": "context",
+     "read": true
+    }
+   ],
+   "current_verdict": "fits"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Evans, Embedded Autonomy: States and Industrial Transformation",
+   "url": "",
+   "date": "1995",
+   "relation": "qualitative case studies (Korea, Brazil, India, Zaire) arguing Weberian bureaucracy underpins developmental states; SC58 measures and tests it across 35 countries",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "World Bank, World Development Report 1997: The State in a Changing World",
+   "url": "",
+   "date": "1997-06",
+   "relation": "argued for merit recruitment and competitive pay to build state capability, drawing on preliminary versions of this dataset",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Van Rijckeghem and Weder, Corruption and the Rate of Temptation (IMF WP 97/73)",
+   "url": "https://ideas.repec.org/p/imf/imfwpa/1997-073.html",
+   "date": "1997",
+   "relation": "civil-service pay and corruption across developing countries; SC58 adds recruitment and career structure",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Mauro, Corruption and Growth (QJE)",
+   "url": "https://doi.org/10.2307/2946696",
+   "date": "1995-08",
+   "relation": "uses the same Business International corruption and red-tape indices as outcomes of bureaucratic efficiency",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Dahlstrom, Lapuente and Teorell, The Merit of Meritocratization",
+   "url": "https://portal.research.lu.se/en/publications/the-merit-of-meritocratization-politics-bureaucracy-and-the-insti/",
+   "date": "2012",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Weberianness scale (expert-coded bureaucratic structure)",
+   "description": "Measuring how far a country's core economic agencies follow Weberian structure (meritocratic recruitment, internal promotion and career stability, competitive salaries) through expert surveys, and testing it against performance",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0390",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "East Asian developmental-state bureaucracies (Korea, Taiwan, Singapore)",
+   "kind": "case",
+   "apt": true,
+   "note": "High-Weberianness cases in the sample; results on delay sensitive to Singapore and an East Asia dummy"
+  },
+  {
+   "id": "A2",
+   "name": "Weber's ideal-type bureaucracy",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Theoretical source of the three measured dimensions"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0939",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Bureaucratic structures were in place well before the 1980s performance measures, making reverse causation implausible"
+  },
+  {
+   "id": "O2",
+   "text": "Bureaucratic quality indices partly measure the same structural features, making the test circular",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Uses corruption, delay and red-tape measures that do not encode structure"
+  },
+  {
+   "id": "O3",
+   "text": "Results are driven by East Asia and Singapore",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Main results survive regional dummies but delay results do not"
+  },
+  {
+   "id": "O4",
+   "text": "A 26-35 country expert survey is too small and coarse to separate structure from omitted country factors such as colonial history or political competition",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges small sample; no instruments"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0952",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Weberian state hypothesis",
+   "where": "introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "The Weberian idea and qualitative case work (Evans 1995, WDR 1997) existed, and pay-corruption work existed; the cross-national measurement of bureaucratic structure and its test against performance is new.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in Weber's model and the apt East Asian developmental-state cases.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Explicit causal channels (merit recruitment builds competence and cohesion) tested dimension by dimension, giving a clear reform priority; how to introduce merit recruitment is not addressed.",
+   "refs": [
+    "K1",
+    "C1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles reverse causation and circularity of measures, but sample size, omitted country factors and within-state variation remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Concise empirical economics paper; plain, hedged, table-driven, no rhetoric."
+ }
+}

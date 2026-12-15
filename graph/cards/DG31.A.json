@@ -1,0 +1,46 @@
+{
+ "source_id": "DG31", "scorer": "A", "read_depth": "full", "first_public": "2025", "first_public_basis": "Page shows no date; candidates file gives 2025, and the content post-dates EO 14158 (20 Jan 2025)",
+ "claims": [
+  {"id": "C1", "text": "Civic tech began outside government in the mid-1990s and moved inside as practitioners found public-facing tools depended on dysfunctional internal systems", "kind": "empirical",
+   "use": "Origin story behind the lessons", "verdict": "fits",
+   "note": "The Civic Tech and Design Timeline's 1990s entries are 1996-98 (Baltimore 311, Gov Works), consistent with a mid-to-late 1990s start",
+   "sources": [{"url": "https://civic-tech-timeline.github.io", "title": "Civic Tech and Design Timeline", "date": "2025", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "USDS grew out of a broader movement and years of groundwork, not only the healthcare.gov rescue", "kind": "empirical",
+   "use": "Supports the claim that sustained talent investment, not a single crisis, built capacity", "verdict": "fits",
+   "note": "The interviewees' USDS oral history (Shorenstein) says USDS was born from years of groundwork before healthcare.gov",
+   "sources": [{"url": "https://shorensteincenter.org/article/united-states-digital-service-origins/", "title": "U.S. Digital Service Origins", "date": "2025-06-13", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "USDS and DOGE share a premise but differ in structure (USDS under the federal CIO, DOGE its own component), mission (service vs cost-cutting) and personnel", "kind": "empirical",
+   "use": "Central contrast of the piece", "verdict": "overstated",
+   "note": "The mission contrast fits, but DOGE was USDS itself renamed in the Executive Office of the President by EO 14158, so the structural contrast is overdrawn",
+   "sources": [{"url": "https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-02005.htm", "title": "Executive Order 14158", "date": "2025-01-20", "stance": "contradicts", "read": true},
+               {"url": "https://route-fifty.com/digital-government/2025/06/civic-tech-leaders-worry-doge-tarnishing-its-tools-improve-government/406014", "title": "Civic tech leaders worry DOGE is 'tarnishing' its tools to improve government", "date": "2025-06-12", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Mergel, Digital service teams in government", "url": "https://kops.uni-konstanz.de/bitstreams/881f43db-65cc-4c31-80b9-7aea25e06ece/download", "date": "2019-08", "relation": "Already set out small, centrally placed, politically backed digital teams and their success factors", "source_ref": "DG04", "found_by": "graph"},
+  {"id": "P2", "title": "Code for America, Delivery-Driven Policy", "url": "https://digitalgovernmenthub.org/wp-content/uploads/2022/07/delivery-driven-policy-code-for-america.pdf", "date": "2019-11", "relation": "Same lessons on policy-delivery entanglement and outcomes over outputs", "source_ref": "DG17", "found_by": "graph"},
+  {"id": "P3", "title": "Civic tech leaders worry DOGE is 'tarnishing' its tools (Route Fifty)", "url": "https://route-fifty.com/digital-government/2025/06/civic-tech-leaders-worry-doge-tarnishing-its-tools-improve-government/406014", "date": "2025-06-12", "relation": "contemporaneous USDS-versus-DOGE contrast", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0371", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0635", "apt": true, "note": "The crisis that made USDS possible"},
+  {"id": "A2", "name": "UK Government Digital Service", "kind": "institution", "apt": true, "note": "Model for USDS"},
+  {"id": "A3", "name": "18F and Code for America", "kind": "institution", "apt": true, "note": "Sister civic tech institutions"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0047", "resolved": true, "raised_by_paper": true, "how": "Both interviewees say technology is neither the problem nor the solution; outcomes and people come first"},
+  {"id": "O2", "text": "The policy establishment and data-focused institutions share responsibility for government failures", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as uncomfortable, not answered"},
+  {"id": "O3", "ref": "OB-0801", "resolved": false, "raised_by_paper": false, "how": "DOGE's takeover of USDS shows the risk, but the piece offers no way to protect such units"}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Success factors and lessons restate the digital-service-team literature from 2019; the DOGE contrast was being drawn by others at the same time.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Apt anchors in USDS, GDS, 18F and healthcare.gov, from first-hand participants.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "A list of success factors (small teams, executive backing, discovery sprints) without a path to rebuild or test them.", "refs": ["K1"]},
+  "resilience": {"score": 2, "reason": "Rebuts techno-solutionism but leaves dependence on political sponsors, the lesson DOGE taught, unanswered.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Interview-based newsletter post; conversational, first-hand recollection, lists of lessons."}
+}

@@ -1,0 +1,265 @@
+{
+ "source_id": "EI23",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-09",
+ "first_public_basis": "No printed date; booklet gives Scorecard data 'as of September 2025' and citations accessed July 2025",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Pew (2012) found about 1.8 million deceased people on voter rolls and about 2.75 million registered in more than one state",
+   "kind": "statistic",
+   "use": "Shows rolls are inaccurate and so vulnerable to fraud, motivating roll-maintenance reforms",
+   "verdict": "fits",
+   "note": "Figures match Pew's report; Pew itself makes no finding of fraud from them, which the booklet frames only as vulnerability",
+   "sources": [
+    {
+     "url": "https://www.pew.org/en/research-and-analysis/reports/2012/02/14/inaccurate-costly-and-inefficient-evidence-that-americas-voter-registration-system-needs-an-upgrade",
+     "title": "Pew: Inaccurate, Costly, and Inefficient",
+     "date": "2012-02-14",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "PILF's 2020 analysis of 42 states found over 144,000 cases of potential voter fraud (double votes, votes credited to dead registrants) in 2016 and 2018",
+   "kind": "statistic",
+   "use": "Main modern quantitative evidence that fraud is a live problem",
+   "verdict": "overstated",
+   "note": "PILF counts are unverified matches on state voting-credit records; PILF itself says they may reflect data errors and need official determination, and name/DOB matching is known to yield false positives (cf. CL-1124); PILF's earlier 2020 report had a large data error",
+   "sources": [
+    {
+     "url": "https://publicinterestlegal.org/pilf-files/Report-Critical_Condition-Web-FINAL-FINAL.pdf",
+     "title": "PILF: Critical Condition (Sept 2020)",
+     "date": "2020-09",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.propublica.org/article/a-conservative-legal-group-significantly-miscalculated-data-in-a-report-on-mail-in-voting",
+     "title": "ProPublica: A conservative legal group significantly miscalculated data",
+     "date": "2020-05-02",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Strict voter ID laws have no significant negative effect on turnout (Cantoni and Pons)",
+   "kind": "empirical",
+   "use": "Rebuts the main objection that ID requirements disenfranchise eligible voters",
+   "verdict": "fits",
+   "note": "Cantoni and Pons find no negative effect on registration or turnout overall or by group",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w25522",
+     "title": "Cantoni and Pons, Strict ID Laws Don't Stop Voters (NBER w25522; QJE 2021)",
+     "date": "2019-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Photo voter ID and related 'commonsense' reforms prevent fraud and so protect votes",
+   "kind": "causal",
+   "use": "The causal link from the proposed reforms to the booklet's goal of honest elections",
+   "verdict": "contradicted",
+   "note": "The same Cantoni and Pons study the booklet cites finds strict ID laws had no effect on fraud, actual or perceived; impersonation, the fraud ID targets, is vanishingly rare",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w25522",
+     "title": "Cantoni and Pons, Strict ID Laws Don't Stop Voters",
+     "date": "2019-02",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://www.brennancenter.org/our-work/research-reports/truth-about-voter-fraud",
+     "title": "Brennan Center: The Truth About Voter Fraud",
+     "date": "2007-11-09",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Election fraud occurs at a scale that can decide close modern US elections",
+   "kind": "causal",
+   "use": "Joins the historical cases and thin margins into the case for reform",
+   "verdict": "overstated",
+   "note": "Historical cases (machine-era, official ballot stuffing) are real and some races are razor-thin, but substantiated modern voter fraud is extremely rare (cf. CL-1125) and the booklet shows no modern race decided by the kinds of fraud its reforms target",
+   "sources": [
+    {
+     "url": "https://www.brennancenter.org/our-work/research-reports/truth-about-voter-fraud",
+     "title": "Brennan Center: The Truth About Voter Fraud",
+     "date": "2007-11-09",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Commission on Federal Election Reform (Carter-Baker), Building Confidence in U.S. Elections",
+   "url": "https://www.legislationline.org/download/id/1472/file/3b50795b2d0374cbef5c29766256.pdf",
+   "date": "2005-09",
+   "relation": "Already recommended photo ID with free ID cards and cross-database list matching; the booklet repeats these for a lay audience",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Crawford v. Marion County Election Board, 553 U.S. 181",
+   "url": "https://supreme.justia.com/cases/federal/us/553/181/",
+   "date": "2008-04-28",
+   "relation": "Upheld Indiana photo ID on fraud-prevention and confidence grounds; the booklet quotes its reasoning",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0509",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Voter-roll accuracy through cross-database matching and proof of citizenship",
+   "description": "Maintain voter rolls by checking registrations against DMV, Social Security, DHS, court juror records and death records, and require documentary proof of citizenship to register",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Crawford v. Marion County (2008) upholding Indiana photo ID",
+   "kind": "case",
+   "apt": true,
+   "note": "Real legal anchor for ID requirements"
+  },
+  {
+   "id": "A2",
+   "name": "Ballot Box 13, 1948 Texas Senate runoff",
+   "kind": "case",
+   "apt": false,
+   "note": "Ballot stuffing by local officials; voter ID or roll checks would not have stopped it"
+  },
+  {
+   "id": "A3",
+   "name": "Tammany Hall machine fraud (1844 New York)",
+   "kind": "case",
+   "apt": false,
+   "note": "Nineteenth-century machine fraud before secret ballots and modern registration; weak guide to current risk"
+  },
+  {
+   "id": "A4",
+   "name": "Virginia 2017 House of Delegates tie decided by lot",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows close margins are real, though no fraud was involved"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Voter ID requirements suppress turnout among eligible voters",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cites Cantoni and Pons finding no turnout effect"
+  },
+  {
+   "id": "O2",
+   "text": "Substantiated voter fraud is too rare to justify new burdens on voting",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Answers only with thin margins, not with evidence of fraud's modern scale"
+  },
+  {
+   "id": "O3",
+   "text": "Photo ID and roll checks do not address the fraud actually documented (absentee ballot fraud, vote buying, official ballot stuffing and count alteration)",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "text": "Database matching for roll maintenance and proof-of-citizenship rules wrongly remove or block eligible voters through false-positive matches and documentation burdens",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "could affect the outcome of a close election",
+   "where": "Importance section, quoting the Supreme Court"
+  },
+  {
+   "id": "Q2",
+   "text": "not a comprehensive list",
+   "where": "Election Fraud Map section"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "selective_evidence",
+   "reason": "Cites Cantoni and Pons for no turnout effect but omits the same study's finding that ID laws had no effect on fraud, which undercuts the booklet's rationale",
+   "refs": [
+    "C3",
+    "C4"
+   ]
+  }
+ ],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Photo ID with free IDs, cross-database list matching and the fraud-in-close-races rationale were set out by Carter-Baker in 2005 and endorsed in Crawford; the booklet restates them.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Crawford and the Virginia tie are real anchors, but the headline historical cases are official or machine fraud that the proposed voter-side reforms would not touch.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete measures (free photo ID, juror and DMV/SSA/DHS matching, proof of citizenship, model bills, state scorecard) with a legislative path, but no account of how they stop the fraud types the booklet lists, and no error-handling for matching.",
+   "refs": [
+    "K3",
+    "C4",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the turnout objection with evidence, but leaves rarity unanswered and misses that the reforms do not target documented fraud and that matching removes eligible voters.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Civic-education advocacy booklet: myth/fact format, historical vignettes, loaded framing of opponents ('outright lies'), calls to action; short even sections."
+ }
+}

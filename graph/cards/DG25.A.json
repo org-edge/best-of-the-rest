@@ -1,0 +1,45 @@
+{
+  "source_id": "DG25", "scorer": "A", "read_depth": "full", "first_public": "2022-04-18", "first_public_basis": "Policy Lab web publication date",
+  "claims": [
+    {"id": "C1", "text": "Only 82% of eligible people receive SNAP, with some states as low as 55%", "kind": "statistic", "use": "Shows burdens depress take-up, motivating the piece",
+     "verdict": "fits", "note": "USDA/Mathematica FY2018: 82% nationally, Wyoming lowest at 54%; the piece gives no source",
+     "sources": [{"url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/Reaching2018.pdf", "title": "Reaching Those in Need: State SNAP Participation Rates in 2018", "date": "2021-05", "stance": "supports", "read": true},
+                 {"url": "https://www.fna.usda.gov/research/snap/state-participation-rates/2018", "title": "USDA FNS state participation rates 2018", "date": "2021-05", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Digital self-service can lower psychological costs of claiming benefits while raising learning and compliance costs", "kind": "empirical", "use": "Core thesis that digitisation shifts rather than removes burden",
+     "verdict": "fits", "note": "Madsen, Lindgren and Melin (GIQ, online Nov 2021) find exactly this mix from qualitative work with Danish applicants",
+     "sources": [{"url": "https://pure.itu.dk/da/publications/the-accidental-caseworker-how-digital-self-service-influences-cit/", "title": "The accidental caseworker: how digital self-service influences citizens' administrative burden", "date": "2021-11", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Administrative burdens weigh more on people with lower human capital and so reinforce inequality", "kind": "causal", "use": "Grounds the equity case for simplification and keeping human support",
+     "verdict": "fits", "note": "Christensen et al. (PAR 2020) argue this, mostly theoretically with indirect evidence; the piece cites it accurately",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988471", "title": "Human Capital and Administrative Burden: The Role of Cognitive Resources in Citizen-State Interactions", "date": "2019-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Administrative Burden: Policymaking by Other Means (Herd and Moynihan)", "url": "https://www.russellsage.org/publications/administrative-burden", "date": "2018", "relation": "Establishes the learning/compliance/psychological cost frame and the take-up and inequality argument the piece summarises", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The accidental caseworker (Madsen, Lindgren and Melin)", "url": "https://pure.itu.dk/da/publications/the-accidental-caseworker-how-digital-self-service-influences-cit/", "date": "2021-11", "relation": "Makes the piece's central point that digital self-service shifts burdens onto citizens; the piece adds no new evidence", "found_by": "snowball"},
+    {"id": "P3", "title": "Understanding the complexity of electronic government: implications from the digital divide literature (Helbig, Gil-Garcia and Ferro)", "url": "https://doi.org/10.1016/j.giq.2008.05.004", "date": "2009", "relation": "Earlier e-government digital divide work on unequal capacity to use online services", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0427", "relation": "describes"},
+    {"id": "K2", "name": "Digital burden shifting", "description": "Digitising government services moves administrative work (learning, data entry, compliance) from caseworkers to citizens, lowering some costs and raising others, worst for atypical cases and low digital skill", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US Executive Order 14058 on customer experience and service delivery (2021)", "kind": "institution", "apt": true, "note": "Cited as federal recognition of burden reduction; not evaluated"},
+    {"id": "A2", "ref": "PR-0602", "kind": "institution", "apt": true, "note": "USDS mentioned as a delivery capacity, without evidence of burden effects"},
+    {"id": "A3", "name": "Medicare Plan Finder prefilling prescription data", "kind": "case", "apt": true, "note": "A concrete example of data reuse cutting learning costs"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0025", "resolved": true, "raised_by_paper": true, "how": "Recommends preserving human support channels and designing for low digital skill"},
+    {"id": "O2", "text": "Fully automated services leave atypical cases un-automatable and most exposed to burden", "resolved": false, "raised_by_paper": true, "how": "Named via Larsson but no design answer beyond keeping staff"},
+    {"id": "O3", "text": "Many burdens are deliberate policy choices, so better service design will not remove them without political change", "resolved": false, "raised_by_paper": false, "how": "Missed; the piece treats burden as a design problem"},
+    {"id": "O4", "text": "Agencies digitise to cut staff costs, so keeping parallel human channels conflicts with the budget case for digitisation", "resolved": false, "raised_by_paper": false, "how": "Missed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "radical change in the way citizen-state interactions are designed", "where": "conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "A short literature summary that restates Herd and Moynihan's burden frame and Madsen et al.'s finding on digital self-service; no new idea or application to New Jersey.", "refs": ["P1", "P2", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Names reasonable US precedents (EO 14058, USDS, Medicare Plan Finder) but only in passing, with no evidence of their effects.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Recommendations are a list of goals (simplify, fewer uploads, standard forms, keep human help) with no delivery path, owner or test; the call for radical redesign is not specified.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Addresses the digital divide by keeping human channels, but leaves atypical cases, deliberate burdens and the cost of parallel channels open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Brief academic-brief prose, citation-dense, plain, no drama; reads as a student policy brief."}
+}

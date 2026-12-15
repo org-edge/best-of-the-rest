@@ -1,0 +1,56 @@
+{
+ "source_id": "DG29", "scorer": "A", "read_depth": "full", "first_public": "2024-12-20", "first_public_basis": "Statecraft Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Universal Credit's first, traditional build (policy, requirements, outsourcing) spent about half a billion over three years before a reset to a small multidisciplinary team", "kind": "statistic",
+   "use": "Main case that test-and-learn teams beat waterfall delivery", "verdict": "fits",
+   "note": "NAO (2013): GBP 425m spent by 2013, over 70% on IT, GBP 34m written off, national rollout halted; the dollar figure understates rather than inflates",
+   "sources": [{"url": "https://www.nao.org.uk/press-release/universal-credit-early-progress", "title": "NAO: Universal Credit early progress", "date": "2013-09", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The rebuilt Universal Credit system absorbed a roughly twelvefold surge in claims during COVID in 2020", "kind": "statistic",
+   "use": "Evidence that the reset approach produced resilient capacity", "verdict": "overstated",
+   "note": "DWP Digital: spikes up to about 10x normal, one fortnight of 950,000 claims (about 9.5x); system scaled without queuing. Direction right, multiple stretched",
+   "sources": [{"url": "https://dwpdigital.blog.gov.uk/2020/12/14/dwps-agile-response-to-covid-19-scaling-universal-credit-to-meet-demand/", "title": "DWP Digital: scaling Universal Credit to meet demand", "date": "2020-12-14", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "The NHS National Programme for IT cost roughly GBP 12 billion and failed", "kind": "statistic",
+   "use": "Shows failure is systemic across governments, not partisan", "verdict": "fits",
+   "note": "NAO estimated GBP 12.7bn (2008) and 9.6bn (2012); final FOI figure about GBP 10.1bn; programme dismantled",
+   "sources": [{"url": "https://www.theregister.com/2013/08/22/nhs_national_programme_for_it_10_billion_pounds/", "title": "The Register: NPfIT costs", "date": "2013-08-22", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "During COVID California's unemployment agency had a backlog of over a million claims, driven by manual identity checks and legacy process rather than mainly COBOL", "kind": "empirical",
+   "use": "US case for process and policy debt as the root of delivery failure", "verdict": "fits",
+   "note": "Strike team found backlog reaching about 1.6m and 78% of manual reviews due to identity problems; the 1.3m figure sits within the range reported",
+   "sources": [{"url": "https://www.route-fifty.com/digital-government/2020/10/californias-unemployment-1-million-backlog-automation/169693/?oref=rf-next-story", "title": "Route Fifty: California's unemployment backlog", "date": "2020-10", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Recoding America (Pahlka)", "url": "https://www.recodingamerica.us/", "date": "2023-06", "relation": "Same argument (policy and process debt, closing the loop, EDD case) in book form; interview restates it", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Digital Transformation at Scale: Why the Strategy Is Delivery (Greenway, Terrett, Bracken, Loosemore)", "url": "https://public.digital/", "date": "2018", "relation": "GDS lessons on multidisciplinary teams and spend control; interview adds US comparison", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Mergel: digital service teams in government (third-space IT governance)", "url": "", "date": "2019", "relation": "Academic account of GDS/USDS-style units and their diffusion", "found_by": "graph"},
+  {"id": "P4", "title": "What Did Civic Tech Learn in the Last Decade? (Vinton)", "url": "https://donmoynihan.substack.com/p/what-did-civic-tech-learn-over-the", "date": "2026-07", "relation": "echoes", "source_ref": "DG30"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0371", "relation": "describes"},
+  {"id": "K2", "ref": "K-0446", "relation": "describes"},
+  {"id": "K3", "ref": "K-0522", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0601", "apt": true, "note": "GDS as origin of the model, set up under a centre-right minister"},
+  {"id": "A2", "name": "Universal Credit reset to a small multidisciplinary team (2013-2020)", "kind": "case", "apt": true, "note": "Reset then scaled; handled COVID surge"},
+  {"id": "A3", "ref": "PR-0602", "apt": true, "note": "USDS and Presidential Innovation Fellows modelled on GDS"},
+  {"id": "A4", "ref": "PR-0886", "apt": true, "note": "Cited as a US program that works"},
+  {"id": "A5", "name": "Australian automated rooftop solar permitting", "kind": "case", "apt": true, "note": "Contrast with slow US permitting; asserted, not detailed"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Speeding delivery and relaxing checks invites benefit fraud", "resolved": true, "raised_by_paper": true, "how": "EDD example: defensive checks flagged honest claimants while bots passed, so better process cuts both delay and fraud"},
+  {"id": "O2", "text": "UK closing-the-loop successes came from crisis and exceptional leaders, not durable structures", "resolved": false, "raised_by_paper": true, "how": "Acknowledged by Greenway; no structural fix offered beyond the agenda"},
+  {"id": "O3", "text": "Civil service reform that eases firing is Schedule F-style politicisation", "resolved": true, "raised_by_paper": true, "how": "Pahlka separates merit-based hiring and firing from Schedule F"},
+  {"id": "O4", "ref": "OB-1141", "resolved": true, "raised_by_paper": false, "how": "Universal Credit reset scaled iteratively to national volume"},
+  {"id": "O5", "ref": "OB-1171", "resolved": false, "raised_by_paper": false, "how": "USDS pass-the-hat funding is noted but no route around opponents of funding capacity"}
+ ],
+ "quotes": [{"id": "Q1", "text": "the ability of a government to achieve its policy goals", "where": "Pahlka, definition"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "A conversation restating the guests' published agenda (Recoding America, Digital Transformation at Scale); the UK-US comparison is the only new framing.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 4, "reason": "Several apt working precedents on both sides of the Atlantic (GDS, Universal Credit reset, USDS, Direct File), told with costs and outcomes.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Four levers (personnel, product funding with stop rights, procedural subtraction, selective digitisation) are named but not specified as a reform package or pilot path.", "refs": ["Q1", "C1"]},
+  "resilience": {"score": 3, "reason": "Answers fraud and politicisation objections, but concedes success depended on exceptional leaders and does not show how capacity survives hostile funders.", "refs": ["O1", "O2", "O3", "O5"]}
+ },
+ "style": {"description": "Edited interview; conversational, anecdotal, light humour; few figures, British and American registers side by side."}
+}

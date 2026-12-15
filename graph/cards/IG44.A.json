@@ -1,0 +1,226 @@
+{
+ "source_id": "IG44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-07-05",
+ "first_public_basis": "Original mnot.net post (date from the URL the APNIC repost links); APNIC repost 2024-08-05",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The OSI called 'open standards' a feel-good term with no actual technical meaning",
+   "kind": "empirical",
+   "use": "Opens the case that the term is used inconsistently",
+   "verdict": "fits",
+   "note": "OSI 2007 post says this of the term before its own requirements work; the author flags it as an overstatement",
+   "sources": [
+    {
+     "url": "https://opensource.org/?p=18910",
+     "title": "Open Source and Open Standards (OSI)",
+     "date": "2007-02-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "US (OMB A-119) and EU (Regulation 1025/2012) definitions of open standards rest on process openness, while the UK's rest on availability",
+   "kind": "empirical",
+   "use": "Frames availability versus process openness",
+   "verdict": "fits",
+   "note": "A-119 defines openness as non-discriminatory participation and transparent procedures",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2020/07/revised_circular_a-119_as_of_1_22.pdf",
+     "title": "OMB Circular A-119 (revised)",
+     "date": "2016-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Some W3C specifications are published under a permissive licence that allows derivative works, so they can be forked",
+   "kind": "empirical",
+   "use": "Shows modifiability can check a standards body's control",
+   "verdict": "fits",
+   "note": "W3C dual-licensed HTML WG specs under CC-BY in 2013 to allow forking",
+   "sources": [
+    {
+     "url": "https://www.w3.org/blog/2013/a-dual-license-for-the-html-working-group",
+     "title": "A Dual License for the HTML Working Group",
+     "date": "2013-09-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Participation in standards work is costly (learning curve, travel, unpaid time) and dominated by small expert groups, so open participation does not ensure real input",
+   "kind": "empirical",
+   "use": "Core reason openness is necessary but insufficient",
+   "verdict": "fits",
+   "note": "Werle and Iversen document participation costs and vendor dominance even in the IETF",
+   "sources": [
+    {
+     "url": "https://eldorado.tu-dortmund.de:443/bitstream/2003/26733/1/iversen-werle-230306.pdf",
+     "title": "Promoting Legitimacy in Technical Standardization (Werle and Iversen)",
+     "date": "2006-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Promoting Legitimacy in Technical Standardization (Werle and Iversen, STI Studies)",
+   "url": "https://eldorado.tu-dortmund.de/handle/2003/26733",
+   "date": "2006-03",
+   "relation": "Already argued input legitimacy via open participation is insufficient for standards bodies, which lean on output legitimacy; the post adds throughput and the copyright lever",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Governing in Europe: Effective and Democratic? (Scharpf)",
+   "url": "",
+   "date": "1999",
+   "relation": "Source of the input/output legitimacy distinction",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Democracy and Legitimacy in the European Union Revisited: Input, Output and 'Throughput' (Schmidt, Political Studies)",
+   "url": "",
+   "date": "2013",
+   "relation": "Source of throughput legitimacy, applied here to SDOs",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Opening Standards: The Global Politics of Interoperability (DeNardis, ed.)",
+   "url": "",
+   "date": "2011",
+   "relation": "Earlier survey of what 'open standard' means across availability and process",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Specification copyright as a centralisation lever in standards governance",
+   "description": "Whoever holds the right to modify a standard controls its future; permissive licences that allow forking check a captured, failing or badly governed standards body, at some cost to interoperability",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0498",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0665",
+   "apt": true,
+   "note": "IETF and W3C processes as the working cases of process openness"
+  },
+  {
+   "id": "A2",
+   "name": "WHATWG continuation of HTML outside the W3C",
+   "kind": "case",
+   "apt": true,
+   "note": "Example of forking a specification when a body's direction is contested"
+  },
+  {
+   "id": "A3",
+   "name": "OMB A-119, EU Regulation 1025/2012 and UK Open Standards Principles",
+   "kind": "institution",
+   "apt": true,
+   "note": "Official definitions compared"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1045",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes expert gatekeeping; openness only gives a presumption of opportunity"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0122",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes IETF resistance to derivative RFCs and the interoperability value of centralisation, without settling the trade-off"
+  },
+  {
+   "id": "O3",
+   "text": "Remote participation tools remove the cost barrier, so process openness is enough",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues remote tools are poor substitutes for in-person engagement"
+  },
+  {
+   "id": "O4",
+   "text": "Throughput and output legitimacy are judged mostly by insiders, so they cannot discipline a body captured by its participants",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; deferred to a later post on governance"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Openness in Internet standards: Necessary, but insufficient",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applying input/output legitimacy to standards bodies was done by Werle and Iversen; adding throughput and treating specification copyright and forkability as a governance check is a new framing.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt parallels across several working bodies and legal definitions (IETF, W3C, WHATWG, A-119, EU and UK rules).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Diagnostic only; improvements (onboarding, scrutiny, not claiming democratic legitimacy) are implied and the governance proposal is deferred.",
+   "refs": [
+    "Q1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Raises capture and fork-fragmentation objections honestly but resolves only the remote-participation one.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Engineer's essay: plain, hedged, numbered sections, dry asides, British spelling; low drama."
+ }
+}

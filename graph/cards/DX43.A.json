@@ -1,0 +1,48 @@
+{
+ "source_id": "DX43", "scorer": "A", "read_depth": "full", "first_public": "2025-02-27", "first_public_basis": "Project Syndicate publication date",
+ "claims": [
+  {"id": "C1", "ref": "CL-0014", "use": "Sizes the problem universal digital ID must solve (850 million without legal ID)"},
+  {"id": "C2", "text": "McKinsey estimates digital ID programmes could raise a country's GDP by 3-13% in 2030", "kind": "statistic", "use": "Economic case for investing in universal digital ID",
+   "verdict": "overstated", "note": "McKinsey gives value equivalent to 3-13% of GDP for seven focus countries assuming full high-quality coverage, explicitly not a forecast and not all captured in GDP; about 6% for emerging economies generally",
+   "sources": [{"url": "https://www.mckinsey.com/mgi/our-research/digital-identification-a-key-to-inclusive-growth", "title": "McKinsey Global Institute, Digital identification: A key to inclusive growth", "date": "2019-04-17", "stance": "context", "read": true}]},
+  {"id": "C3", "text": "Digital IDs let people in war-torn Ukraine and flood-hit Brazil whose paper documents were lost receive critical support", "kind": "empirical", "use": "Shows resilience benefit of digital over paper ID",
+   "verdict": "fits", "note": "Brazil's 2024 Auxilio Reconstrucao required gov.br digital login and the new CIN allowed immediate reissue; Ukraine not separately checked (see PR-0033)",
+   "sources": [{"url": "https://agenciagov.ebc.com.br/noticias/202405/resgate-da-cidadania-e-parte-essencial-da-reconstrucao-do-rio-grande-do-sul", "title": "Agencia Gov: Resgate da cidadania e parte essencial da reconstrucao do RS", "date": "2024-05-20", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "UNDP's DPI safeguards were endorsed by all 193 UN member states as part of the Global Digital Compact", "kind": "empirical", "use": "Presents an agreed global standard as the foundation for safe digital ID",
+   "verdict": "overstated", "note": "UNDP says the Universal DPI Safeguards Framework launched alongside the GDC, in which 193 states recognised DPI's potential; the Framework itself was not endorsed by member states",
+   "sources": [{"url": "https://www.undp.org/press-releases/un-releases-universal-dpi-safeguards-framework-promote-safe-and-inclusive-digital-public-infrastructure", "title": "UNDP: UN releases Universal DPI Safeguards Framework", "date": "2024-09-24", "stance": "contradicts", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "World Bank et al., Principles on Identification for Sustainable Development", "url": "https://www.worldbank.org/en/topic/id4d", "date": "2017-02", "relation": "Already sets inclusion, robust design and governance principles for ID systems endorsed by 25+ organisations; the column restates similar principles with a country-size tailoring", "found_by": "institution"},
+  {"id": "P2", "title": "UN Tech Envoy and UNDP, Universal DPI Safeguards Framework", "url": "https://www.undp.org/press-releases/un-releases-universal-dpi-safeguards-framework-promote-safe-and-inclusive-digital-public-infrastructure", "date": "2024-09", "relation": "Covers safeguards, civil-society participation and minimisation the column recommends", "found_by": "terms"},
+  {"id": "P3", "title": "McKinsey Global Institute, Digital identification: A key to inclusive growth", "url": "https://www.mckinsey.com/mgi/our-research/digital-identification-a-key-to-inclusive-growth", "date": "2019-04", "relation": "Prior economic case and 'good ID' design criteria", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Country-size tailoring of digital ID strategy", "description": "Large countries build reference models, mid-sized economies cultivate civil-society oversight, small countries adopt low-cost internationally supported open-source systems", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0029", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0060", "kind": "institution", "apt": true, "note": "Low-cost open-source ID platform"},
+  {"id": "A2", "ref": "PR-0033", "kind": "case", "apt": true, "note": "Digital ID kept services running in war"},
+  {"id": "A3", "ref": "PR-0163", "kind": "institution", "apt": true, "note": "Civic-tech participation and selective disclosure in Taiwan"},
+  {"id": "A4", "name": "Jamaica NIDS rollout and loss of trust", "kind": "case", "apt": true, "note": "Cautionary case of low civil-society engagement"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "A one-size-fits-all digital ID design is impractical across countries", "resolved": true, "raised_by_paper": true, "how": "Proposes tailoring by country size and context"},
+  {"id": "O2", "ref": "OB-0158", "resolved": true, "raised_by_paper": true, "how": "Open-source platforms such as MOSIP and donor funding cut cost"},
+  {"id": "O3", "ref": "OB-0017", "resolved": false, "raised_by_paper": true, "how": "Acknowledges state misuse and lack of a global legal framework; relies on voluntary safeguards and civil-society monitors"},
+  {"id": "O4", "ref": "OB-0022", "resolved": false, "raised_by_paper": false, "how": "Exclusion through data errors and biometric failure is not discussed"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "establishing stronger global technical and governance standards is crucial", "where": "Fourth approach"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The five approaches largely restate the 2017 ID principles and the UN safeguards framework; the country-size tailoring is the main new element.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 4, "reason": "Several apt working cases (MOSIP, Ukraine, Brazil, Taiwan) and a cautionary one (Jamaica).", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 2, "reason": "A list of approaches with examples; no funding model, sequencing or accountability path beyond voluntary standards.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 2, "reason": "Answers design-uniformity and cost, but leaves state misuse open and does not address exclusion from enrolment and authentication failures.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Op-ed register, numbered 'first... fifth' approaches, upbeat policy tone; even paragraphs, mildly template-like."}
+}

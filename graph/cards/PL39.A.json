@@ -1,0 +1,49 @@
+{
+  "source_id": "PL39", "scorer": "A", "read_depth": "full", "first_public": "2020-11", "first_public_basis": "Substack page shows no date; essay discussed by title in a Reddit r/theschism comment dated 19 Nov 2020",
+  "claims": [
+    {"id": "C1", "text": "Publishing a platform's network protocol need not weaken its security, because by Kerckhoffs's principle a system should stay secure when everything but the key is public", "kind": "causal",
+     "use": "Answers the security objection to forced protocol disclosure",
+     "verdict": "fits", "note": "Standard cryptographic principle dating from 1883; covers secrecy of design, not abuse by malicious clients",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle", "title": "Kerckhoffs's principle (citing La cryptographie militaire, 1883)", "date": "1883", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Platforms restrict third-party clients to keep users in official apps where they can show ads, so independent clients would strip ads", "kind": "causal",
+     "use": "Explains the official client's conflict of interest and the predicted commercial effect",
+     "verdict": "fits", "note": "Twitter's 2012 API caps on third-party clients were widely read as protecting promoted-tweet placement",
+     "sources": [{"url": "https://stratechery.com/2015/twitter-might/", "title": "Twitter Might (Stratechery)", "date": "2015-04-15", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Losing ad revenue to ad-free independent clients would push platforms toward user subscriptions, making users the customers", "kind": "causal",
+     "use": "Carries the claimed commercial and political benefits of the proposal",
+     "verdict": "unverifiable", "note": "A forecast with no evidence offered; platforms could instead charge for protocol access or degrade it", "sources": []},
+    {"id": "C4", "ref": "CL-0856", "use": "Reused check: compelled interconnection did more for telecom competition than breakup, consistent with an access remedy over divestiture"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Protocols, Not Platforms: A Technological Approach to Free Speech", "url": "", "date": "2019-08-21", "relation": "Proposes competing clients and filters on open protocols; the essay adds a legal mandate forcing dominant platforms to open their existing protocols; not cited", "source_ref": "IG29", "found_by": "graph"},
+    {"id": "P2", "title": "Adversarial Interoperability (EFF, Doctorow)", "url": "", "date": "2019-10", "relation": "Legal room for unauthorised interoperation; the essay rejects federation but its right to read and write protocols is a close cousin", "found_by": "vocabulary"},
+    {"id": "P3", "title": "United States v. Microsoft final judgment: API and communications protocol disclosure", "url": "", "date": "2002-11", "relation": "A court-ordered protocol disclosure remedy against a monopolist; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Selective transfer of telecom regulation lessons to platforms (interface unbundling)", "url": "", "date": "2019-10-01", "relation": "Proposes interface unbundling borrowed from telecoms", "source_ref": "PL25", "found_by": "graph"},
+    {"id": "P5", "title": "Stanford Working Group on Platform Scale: middleware report (Fukuyama et al.)", "url": "", "date": "2020-11", "relation": "contemporaneous: third-party middleware on top of platforms rather than unbundled clients", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0566", "relation": "extends"},
+    {"id": "K2", "name": "Protocol transparency mandate (client-server unbundling)", "description": "Require dominant platforms to publish their client-server protocols and give the public a legal right to read and write messages in them, so independent clients compete with the official app and the platform splits into a server business and a client market", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0633", "apt": true, "note": "Structural separation in telecoms; the closer analogue is equal access rather than divestiture (C4)"},
+    {"id": "A2", "ref": "PR-1240", "apt": true, "note": "Cited as evidence that federation is slow to gain users"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1652", "resolved": false, "raised_by_paper": true, "how": "Kerckhoffs answers protocol secrecy (C1) but not data harvesting or abuse by malicious third-party clients"},
+    {"id": "O2", "ref": "OB-0908", "resolved": false, "raised_by_paper": false, "how": "No answer to platforms churning or obfuscating protocols, or to who supervises compliance"},
+    {"id": "O3", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": "Argues subscriptions replace ads (C3) but offers no evidence that investment incentives survive"},
+    {"id": "O4", "text": "Federated server-to-server interoperability is a better remedy than opening client protocols", "resolved": true, "raised_by_paper": true, "how": "Argues federation is harder to achieve and yields low-value compliance APIs, citing Mastodon"},
+    {"id": "O5", "text": "Making platforms liable for moderation is a better fix than structural opening", "resolved": true, "raised_by_paper": true, "how": "Argues liability would be ineffective and drift toward a Fairness Doctrine-style regime"}
+  ],
+  "quotes": [{"id": "Q1", "text": "protocol transparency", "where": "proposal"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "A legal right to read and write existing platform protocols is a distinct twist on protocols-not-platforms (P1) and EFF interoperability (P2), but protocol disclosure remedies already existed (P3).", "refs": ["P1", "P2", "P3", "P4", "K1", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Uses AT&T separation and Mastodon aptly but misses the closest precedents (Microsoft disclosure decree, Carterfone).", "refs": ["A1", "A2", "C4"]},
+    "mechanism":  {"score": 3, "reason": "The right is defined and its market effects traced, but there is no test for which platforms qualify, no enforcer and no handling of protocol change or client abuse.", "refs": ["K2", "Q1", "C2", "C3"]},
+    "resilience": {"score": 2, "reason": "Answers the federation and liability alternatives but leaves privacy and abuse by third-party clients, supervision and incentives open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long discursive essay with confident asides, coined labels and contrarian framing; argues by analogy more than evidence; ends by calling its own proposal a hack."}
+}

@@ -1,0 +1,41 @@
+{
+  "source_id": "PL66", "scorer": "A", "read_depth": "full", "first_public": "2022-04", "first_public_basis": "EFF Deeplinks post (URL path 2022/04; page shows 2 May 2022)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1214", "use": "Central premise: preserving end-to-end encryption across separately built messengers is hard"},
+    {"id": "C2", "text": "The DMA political agreement requires gatekeepers to open one-to-one messaging on request quickly, group chats within two years and voice and video calls within four", "kind": "empirical", "use": "Basis for the argument that timelines are too short for secure implementation",
+     "verdict": "fits", "note": "Reporting on the 24 March 2022 deal gives the same phasing for groups (two years) and calls (four years), starting with one-to-one messaging",
+     "sources": [{"url": "https://techcrunch.com/2022/03/25/how-europe-has-expanded-its-bid-to-disrupt-big-tech/", "title": "TechCrunch: How Europe has expanded its bid to disrupt Big Tech", "date": "2022-03-25", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Meta's 2019 plan to unify and encrypt its own messaging services was still unfinished years later, showing secure interoperation takes longer than the DMA allows", "kind": "precedent", "use": "Main evidence for extending timelines",
+     "verdict": "fits", "note": "In November 2021 Meta delayed full default E2EE for Messenger and Instagram to 'sometime in 2023'",
+     "sources": [{"url": "https://techcrunch.com/2021/11/22/facebook-delays-completing-e2ee-until-2023/", "title": "TechCrunch: Facebook delays completing E2EE until 2023", "date": "2021-11-22", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Crémer, de Montjoye and Schweitzer, Competition Policy for the Digital Era (report for the European Commission)", "url": "", "date": "2019-04", "relation": "Already proposed protocol interoperability duties for dominant messaging and noted technical constraints; EFF adds security-specific amendments", "found_by": "institution"},
+    {"id": "P2", "title": "Doctorow, Adversarial Interoperability (EFF)", "url": "", "date": "2019-10", "relation": "EFF's own earlier case for interoperability against incumbents and their security pretexts", "found_by": "snowball"},
+    {"id": "P3", "title": "Brown, Interoperability as a tool for competition regulation (OpenForum Academy)", "url": "", "date": "2020", "relation": "Surveyed messaging interoperability models and their security trade-offs", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Security-gated messaging interoperability", "description": "Mandated messaging interoperability whose enforcement waits on resolved security questions: a security exception covering both current and future security, exclusion of requesters that break end-to-end encryption (client-side scanning, ghost participants), longer timelines and regulator tools to vet requesters", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0815", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Meta's 2019 plan to unify and encrypt Messenger, Instagram and WhatsApp", "kind": "case", "apt": true, "note": "Even within one firm, secure integration took years"},
+    {"id": "A2", "name": "US encryption-access proposals (EARN IT Act, 'responsible encryption')", "kind": "case", "apt": true, "note": "Shows state pressure to weaken E2EE that interoperability could be used for"},
+    {"id": "A3", "name": "Dominant firms citing security to exclude rivals (Apple monopoly case)", "kind": "case", "apt": true, "note": "Motivates guarding against pretextual security claims"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2103", "resolved": true, "raised_by_paper": true, "how": "Proposes that services breaking E2EE, including via client-side scanning or ghost participants, cannot demand interoperability"},
+    {"id": "O2", "ref": "OB-2104", "resolved": false, "raised_by_paper": true, "how": "Acknowledges experts see secure interoperability as possibly insurmountable; offers delay, not a path"},
+    {"id": "O3", "text": "Longer timelines and gatekeeper security-information requests hand gatekeepers tools to stall rivals indefinitely", "resolved": false, "raised_by_paper": true, "how": "Warns against unfounded security claims but proposes measures that widen that opening"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Messaging interoperability and its security trade-offs were in the Crémer report and Brown's survey; the specific security-exception, exclusion and timeline amendments are a new application.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Apt but few precedents, mostly cautionary; no working secure-interoperability precedent is cited.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Concrete textual amendments to the DMA, but no technical design for how secure interoperation would work or be tested.", "refs": ["K1", "C2"]},
+    "resilience": {"score": 2, "reason": "Guards against interoperability being used to weaken encryption, but leaves feasibility and gatekeeper stalling open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Advocacy blog post, plain explanatory register, numbered recommendations."}
+}

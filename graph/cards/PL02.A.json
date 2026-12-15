@@ -1,0 +1,57 @@
+{
+  "source_id": "PL02", "scorer": "A", "read_depth": "full", "first_public": "2019-05", "first_public_basis": "Columbia Law Review 119(4), May 2019",
+  "claims": [
+    {"id": "C1", "text": "Amazon captures about half of US online retail spending", "kind": "statistic", "use": "Establishes Amazon's gatekeeper position over sellers",
+     "verdict": "fits", "note": "eMarketer estimated 49.1% for 2018; the paper's ~52% is a near-term projection of the same series",
+     "sources": [{"url": "https://techcrunch.com/2018/07/13/amazons-share-of-the-us-e-commerce-market-is-now-49-or-5-of-all-retail-spend", "title": "TechCrunch, Amazon's share of the US e-commerce market is now 49%", "date": "2018-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "FTC staff in 2012 found Google favoured its own vertical services in search results and took rivals' content", "kind": "empirical", "use": "Core evidence of the platform conflict of interest in search",
+     "verdict": "fits", "note": "Leaked staff report: Google Shopping and Local ranked above more relevant rivals; content copied from TripAdvisor, Amazon and others; commissioners closed the case",
+     "sources": [{"url": "https://www.pcworld.com/article/2899832/leaked-us-antitrust-report-on-google-adds-weight-to-rivals-complaints.html", "title": "PCWorld, Leaked US antitrust report on Google adds weight to rivals' complaints", "date": "2015-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Amazon uses its position over third-party sellers to identify successful products and enter against them", "kind": "causal", "use": "Core evidence of the conflict of interest in e-commerce",
+     "verdict": "fits", "note": "Zhu and Liu find Amazon targets high-sales, well-rated third-party products and affected sellers shrink; direct proof of data misuse rested on press reports in 2019, which the paper attributes as reports",
+     "sources": [{"url": "https://dash.harvard.edu/bitstream/handle/1/37377131/zhu,liu_competing-with-complementors.pdf?sequence=1", "title": "Zhu and Liu, Competing with complementors: An empirical look at Amazon.com (SMJ)", "date": "2018-10", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The 1906 Hepburn Act's commodities clause barred railroads from carrying goods they produced or owned, a working structural separation", "kind": "precedent", "use": "Lead historical precedent for separating carriage from commerce",
+     "verdict": "fits", "note": "Upheld as construed in Delaware & Hudson (1909); Harlan's dissent would have reached stock ownership",
+     "sources": [{"url": "https://www.law.cornell.edu/supremecourt/text/213/366", "title": "United States v. Delaware & Hudson Co., 213 U.S. 366 (1909)", "date": "1909", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Standalone nondiscrimination remedies are ineffective against dominant platforms, as the EU Google Shopping remedy shows", "kind": "causal", "use": "Rules out the main alternative remedy",
+     "verdict": "fits", "note": "By 2018 rival comparison-shopping firms told the Commission the remedy had not ended the harm; article undated, letter from 2018; this is complainants' testimony, and the paper hedges ('would risk')",
+     "sources": [{"url": "https://searchengineland.com/googles-antitrust-infringement-continues-unabated-google-shopping-competitors-tell-european-commission-293273", "title": "Search Engine Land, Google Shopping competitors tell European Commission infringement continues", "date": "2018", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Wu, The Master Switch: The Rise and Fall of Information Empires (separations principle)", "url": "https://ijoc.org/index.php/ijoc/article/download/1059/509", "date": "2010", "relation": "Already proposes separating information producers, network owners and access gatekeepers; Khan grounds this in antitrust and regulatory history and applies it to marketplace platforms", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kahn, The Economics of Regulation", "url": "", "date": "1970", "relation": "Regulatory-economics case for line-of-business restrictions in network industries", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Zhu and Liu, Competing with complementors: An empirical look at Amazon.com", "url": "https://dash.harvard.edu/bitstream/handle/1/37377131/zhu,liu_competing-with-complementors.pdf?sequence=1", "date": "2018-10", "relation": "Empirical evidence of platform entry against complementors; supplies the problem, not the remedy", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Khan, Amazon's Antitrust Paradox (Yale Law Journal)", "url": "", "date": "2017", "relation": "Author's earlier diagnosis of Amazon's conflicts; this article develops the structural remedy", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Structural separation of platforms and commerce", "description": "Bar dominant digital platforms from competing in markets that depend on them, or require separate affiliates, as an ex ante rule rather than case-by-case nondiscrimination", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0121", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Hepburn Act commodities clause for railroads (1906)", "kind": "institution", "apt": true, "note": "Carriage separated from production"},
+    {"id": "A2", "name": "Bank Holding Company Act separation of banking and commerce", "kind": "institution", "apt": true, "note": "Including denied commercial ILC bids such as Walmart's"},
+    {"id": "A3", "name": "FCC financial interest and syndication rules for TV networks", "kind": "institution", "apt": true, "note": "Separation to protect programme diversity"},
+    {"id": "A4", "name": "FCC Computer Inquiries and AT&T breakup", "kind": "institution", "apt": true, "note": "Separation of basic network from enhanced services"},
+    {"id": "A5", "name": "Paramount consent decrees (1948) separating film distribution and exhibition", "kind": "case", "apt": true, "note": "Vertical separation in media"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Separations give up efficiencies of vertical integration such as avoiding double markups", "resolved": true, "raised_by_paper": true, "how": "Weighs these against innovation gains from complementors free of exclusion risk"},
+    {"id": "O2", "text": "Separations would cut platform investment and deter startup investment by closing an acquisition exit", "resolved": true, "raised_by_paper": true, "how": "Argues the effect is limited and ambiguous"},
+    {"id": "O3", "text": "A nondiscrimination rule or tribunal would address self-preferencing at lower cost", "resolved": true, "raised_by_paper": true, "how": "Ex post, case-by-case enforcement relies on dependent small firms who cannot detect or contest discrimination; EU Shopping remedy cited"},
+    {"id": "O4", "text": "The line between platform and commerce is hard to draw for integrated features, and separating them may degrade products consumers value", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Structural separations place clear limits on the lines of business", "where": "Introduction"},
+    {"id": "Q2", "text": "A standalone nondiscrimination remedy would risk being ineffective.", "where": "Part V"},
+    {"id": "Q3", "text": "Separations may come at a cost.", "where": "Part V"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Applies the long-standing separations remedy, already proposed for information industries by Wu, to marketplace platforms with a fuller legal history; a strong application, not a new institution.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 5, "reason": "Several apt, working separations across railroads, banking, broadcasting, telecoms and film.", "refs": ["A1", "A2", "A3", "A4", "A5", "C4"]},
+    "mechanism":  {"score": 3, "reason": "The remedy is clear in kind, but the paper leaves open which platforms and lines of business it should cover and how to define them.", "refs": ["K1", "O4", "Q1"]},
+    "resilience": {"score": 4, "reason": "Answers efficiency, investment and alternative-remedy objections; the boundary-drawing problem is not addressed.", "refs": ["O1", "O2", "O3", "O4", "Q3"]}
+  },
+  "style": {"description": "Dense law-review argument, heavily footnoted; occasional pointed quotation, otherwise sober."}
+}

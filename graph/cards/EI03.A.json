@@ -1,0 +1,223 @@
+{
+ "source_id": "EI03",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020",
+ "first_public_basis": "Author preprint marked 'to appear in Georgetown Law Technology Review, 2020' (sources accessed March 2020)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In a Tennessee 2018 observation, 47% of voters did not look at their BMD printout and the rest looked for an average of 3.9 seconds",
+   "kind": "statistic",
+   "use": "Shows voters do not verify machine-marked ballots, so BMD paper is not voter-verified evidence",
+   "verdict": "fits",
+   "note": "CITP post reports 87 voters observed, 47% did not look, 53% for 3.9 s; small single-site sample, and the study authors are DeMillo, Kadel and Marks",
+   "sources": [
+    {
+     "url": "https://blog.citp.princeton.edu/2018/12/03/why-voters-should-mark-ballots-by-hand",
+     "title": "Appel, Why voters should mark ballots by hand (CITP)",
+     "date": "2018-12-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "When BMDs deliberately misprinted one contest per ballot in a mock election, only about 7% of voters noticed (Bernhard et al.)",
+   "kind": "empirical",
+   "use": "Shows even attentive voters miss altered selections, so hacked BMDs could change outcomes undetected",
+   "verdict": "fits",
+   "note": "Michigan study published January 2020: voters missed over 93% of errors",
+   "sources": [
+    {
+     "url": "https://news.engin.umich.edu/2020/01/new-study-finds-voters-not-detecting-ballot-errors-potential-hacks/",
+     "title": "U-M Engineering: voters not detecting ballot errors",
+     "date": "2020-01-08",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://jhalderm.com/pub/papers/bmd-verifiability-sp20.pdf",
+     "title": "Bernhard et al., Can Voters Detect Malicious Manipulation of Ballot Marking Devices?",
+     "date": "2020",
+     "stance": "supports",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Risk-limiting audits are required by statute in several US states (Colorado, Rhode Island and others) and are practical to run",
+   "kind": "precedent",
+   "use": "Shows the proposed audit mechanism is already working law, not only theory",
+   "verdict": "fits",
+   "note": "Colorado has required RLAs since 2014 and Rhode Island legislated in 2018; Virginia and Nevada not checked separately",
+   "sources": [
+    {
+     "url": "https://stateofelections.pages.wm.edu/2018/01/29/passing-vote-security-rise-risk-limiting-audits-rhode-island/",
+     "title": "State of Elections: the rise of risk-limiting audits in Rhode Island",
+     "date": "2018-01-29",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf",
+   "date": "2012",
+   "relation": "Coined evidence-based elections (paper trail, compliance audit, RLA); this paper restates it for lawmakers and adds the BMD case and legislative principles",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Lindeman & Stark, A Gentle Introduction to Risk-Limiting Audits",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf",
+   "date": "2012",
+   "relation": "Sets out RLA methods the paper relies on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Rivest & Wack, On the notion of software independence in voting systems",
+   "url": "https://people.csail.mit.edu/rivest/RivestWack-OnTheNotionOfSoftwareIndependenceInVotingSystems.pdf",
+   "date": "2006",
+   "relation": "Earlier auditability criterion the paper criticizes as too weak and replaces with contestable/defensible",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Appel, DeMillo & Stark, Ballot-Marking Devices Cannot Ensure the Will of the Voters",
+   "url": "https://www.stat.berkeley.edu/%7Estark/Preprints/appelEtal20.pdf",
+   "date": "2019",
+   "relation": "Same authors' earlier BMD argument, reused here",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Evidence-based elections (trustworthy paper record, compliance audit, risk-limiting audit)",
+   "description": "Officials must produce convincing public evidence that reported winners won: hand-marked paper ballots kept securely, compliance audits of custody and accounting, then statistical audits with a statutory risk limit",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0086",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Colorado statewide risk-limiting audits with public dice-roll seed",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working statutory RLA programme"
+  },
+  {
+   "id": "A2",
+   "name": "Minnesota 2008 Senate hand recount",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows hand-marked ballot ambiguity is about 0.01%"
+  },
+  {
+   "id": "A3",
+   "name": "Cuyahoga County 2004 recount manipulation",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows why audit sample selection must follow ballot commitment"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Voters with disabilities need ballot-marking devices, so BMDs for all is more equal",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Keeps BMDs available for voters who need them while making hand-marked ballots the default"
+  },
+  {
+   "id": "O2",
+   "text": "Audits are too costly and slow for election officials",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Gives per-ballot time costs and Colorado's experience that RLAs are easier than old audits"
+  },
+  {
+   "id": "O3",
+   "text": "VVPAT and BMD printouts let voters check their own vote, so they give adequate evidence",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cites verification and detection studies showing voters rarely check or notice"
+  },
+  {
+   "id": "O4",
+   "text": "Many jurisdictions lack legal authority, staff and data (ballot manifests, cast-vote records) to run RLAs across multi-jurisdiction contests",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Recommends pilots and statutory principles but does not address capacity or funding"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "There is no perfect, infallible way to count votes.",
+   "where": "Introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "Internet voting cannot be secured by any currently known technology.",
+   "where": "Internet voting section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Evidence-based elections and RLAs were set out by Stark and others years earlier, and the BMD argument repeats the authors' 2019 paper; the new parts are the contestable/defensible framing and six legislative principles.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Rests on working statutory audit regimes, a large recount and a documented manipulation case, all apt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 5,
+   "reason": "A full mechanism: paper ballots, compliance audits, statistical RLAs with risk limits in statute, public seeds, open-source tools, and a pilot path.",
+   "refs": [
+    "K1",
+    "A1"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Resolves the accessibility, cost and voter-verification objections with evidence; leaves official capacity and multi-jurisdiction logistics largely open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Clear expository law-review prose with worked numerical examples and numbered principles; plain, human-typical."
+ }
+}

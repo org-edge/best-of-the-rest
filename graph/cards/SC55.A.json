@@ -1,0 +1,41 @@
+{
+  "source_id": "SC55", "scorer": "A", "read_depth": "full", "first_public": "2016-01", "first_public_basis": "Harvard CID Working Paper No. 318, January 2016 (opening chapter of Building State Capability)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1770", "use": "Core premise: developing states are stuck, with stagnant or declining implementation capability despite decades of reform"},
+    {"id": "C2", "text": "On a 0-10 state capability index for 102 developing countries, only 8 are strong, 36 are weak and declining since 1996, and at business-as-usual rates most weak states would never or only after centuries reach strong capability", "kind": "statistic", "use": "Quantifies the 'big stuck' and motivates abandoning orthodox best-practice reform",
+     "verdict": "fits", "note": "Arithmetic follows from rescaled QoG, FSI and WGI series; but WGI authors publish margins of error and warn against reading small changes over time, so the centuries-long extrapolations are illustrative rather than precise",
+     "sources": [{"url": "https://www.brookings.edu/articles/the-worldwide-governance-indicators-methodology-and-analytical-issues/", "title": "Kaufmann, Kraay and Mastruzzi, The Worldwide Governance Indicators: Methodology and Analytical Issues", "date": "2010-09-24", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Under the same Universal Postal Union rule, the share of misaddressed letters returned within 90 days ranged from 0% to 100% across countries", "kind": "empirical", "use": "Illustrates that identical formal rules yield very different implementation",
+     "verdict": "fits", "note": "NBER digest of Chong et al. (159 countries, 10 letters each): 35% returned within three months; some countries returned all, many none",
+     "sources": [{"url": "https://www.nber.org/digest/dec12/letter-grading-government-efficiency", "title": "Letter Grading Government Efficiency (NBER Digest)", "date": "2012-12-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Looking Like a State: Techniques of Persistent Failure in State Capability for Implementation (Capability Traps?)", "url": "", "date": "2010-12-07", "relation": "Same authors already argued capability traps and estimated centuries to reach high capability from governance indicators; SC55 updates the index and counts", "source_ref": "SC52", "found_by": "graph"},
+    {"id": "P2", "title": "Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)", "url": "", "date": "2012-06", "relation": "Same authors proposed PDIA as the remedy; SC55 restates it", "source_ref": "SC54", "found_by": "graph"},
+    {"id": "P3", "title": "Letter Grading Government Efficiency (Chong, La Porta, Lopez-de-Silanes, Shleifer)", "url": "https://www.nber.org/digest/dec12/letter-grading-government-efficiency", "date": "2012", "relation": "Independent measure of implementation capability via a common rule; SC55 uses it as illustration", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0727", "relation": "extends"},
+    {"id": "K2", "ref": "K-0688", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Universal Postal Union return-to-sender rule and cross-country letter-return experiment (Chong et al.)", "kind": "case", "apt": true, "note": "Same formal rule, divergent implementation: apt illustration of form versus function"},
+    {"id": "A2", "name": "State capability gains in South Korea, Chile and Singapore", "kind": "case", "apt": true, "note": "Shows capability can be built, though authors note several measured successes are resource-rich"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Governance indicators conflate implementation capability with democracy, rights or general 'goodness'", "resolved": true, "raised_by_paper": true, "how": "Excludes voice and rights indicators and cites factor analysis separating capability from politics"},
+    {"id": "O2", "ref": "OB-1859", "resolved": false, "raised_by_paper": true, "how": "Measurement error acknowledged in footnotes but extrapolations still presented as headline figures"},
+    {"id": "O3", "text": "Growth or education, not reform strategy, drive capability, so the stuck states will improve as they get richer", "resolved": true, "raised_by_paper": true, "how": "Shows level correlations do not hold in changes; China and India grew fast while capability fell"},
+    {"id": "O4", "ref": "OB-1780", "resolved": false, "raised_by_paper": false, "how": "Chapter offers PDIA without evidence it works at scale"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The capability-trap diagnosis, the centuries-to-capability extrapolation and PDIA all appear in the same authors' 2010 and 2012 papers; this adds an updated composite index and counts", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Apt cases (letter-return experiment, Korea, Chile, Singapore) but few working precedents for the proposed PDIA remedy itself", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 3, "reason": "PDIA is named with its four elements (local problems, positive deviance, iteration, diffusion) but in this chapter it is a sketch without a pilot design", "refs": ["K2"]},
+    "resilience": {"score": 3, "reason": "Handles the conflation and growth objections; the noisy-indicator extrapolation and unproven-remedy objections stay open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain academic prose with vivid illustrative figures (6,000 years for Uganda); long paragraphs, few rhetorical flourishes"}
+}

@@ -1,0 +1,42 @@
+{
+  "source_id": "PL81", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-04-10", "first_public_basis": "Internet Governance Project blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-2136", "use": "the DMA messaging interoperability mandate the post argues against"},
+    {"id": "C2", "ref": "CL-1214", "use": "interoperability would undermine or delay end-to-end encryption"},
+    {"id": "C3", "text": "Network effects in messaging are extremely weak at best, because apps are free and installing another costs almost nothing", "kind": "empirical",
+     "use": "the core reason given for why interoperability brings little competitive benefit",
+     "verdict": "overstated", "note": "Multihoming is near universal (median 5 apps), but a March 2022 survey found network effects kept users on WhatsApp: only 0.5% uninstalled it after the 2021 policy change",
+     "sources": [{"url": "https://medium.com/@carlagriggio/the-great-messaging-app-migration-that-didnt-really-happen-56af637bc5d8", "title": "Griggio, The Great Messaging-App Migration (That Didn't Really Happen), summarising CHI 2022 paper", "date": "2022-03-14", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "ref": "CL-1264", "use": "users moved from SMS to WhatsApp without interconnection, so new entrants can win without mandates"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Brown, Interoperability as a tool for competition regulation (OpenForum Academy)", "url": "", "date": "2020", "relation": "the main pro-mandate case, which discusses messaging and E2EE. Mueller argues against this position without citing it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Cremer, de Montjoye and Schweitzer, Competition Policy for the Digital Era (EU Commission)", "url": "", "date": "2019-04", "relation": "weighed interoperability duties against innovation incentives in dynamic terms", "found_by": "institution"},
+    {"id": "P3", "title": "FTC v. Facebook complaint seeking divestiture of Instagram and WhatsApp", "url": "", "date": "2020-12", "relation": "the structural remedy Mueller floats was already being sought", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Non-interoperability as a spur to dynamic competition on privacy and security", "description": "Leaving dominant messaging services closed lets providers differentiate on privacy, security, spam control and moderation; mandated interoperability pushes these toward a lowest common denominator", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0410", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0745", "apt": true, "note": "contrasted: portability lowered switching costs where they were high"},
+    {"id": "A2", "name": "Mobile network interconnection (without it users would pay for each network)", "kind": "analogy", "apt": true, "note": "used to show interconnection matters where multihoming is costly, unlike messaging"},
+    {"id": "A3", "name": "Voluntary Internet interoperability (TCP/IP, email)", "kind": "analogy", "apt": true, "note": "voluntary standards as the successful path"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Messaging network effects still lock users in despite multihoming, as WhatsApp's dominance in many countries shows", "resolved": false, "raised_by_paper": true, "how": "dismissed by assertion; contrary evidence not engaged"},
+    {"id": "O2", "text": "Without interoperability, the dominant platforms' privacy differentiation entrenches them further", "resolved": false, "raised_by_paper": true, "how": "named as a real tension, then set aside"},
+    {"id": "O3", "text": "Divesting WhatsApp from Meta is a heavier intervention than interoperability, and no case is made that it would improve competition", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "an easy one to reject", "where": "conclusion, on the DMA messaging mandate"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Brown (2020) and Cremer et al. (2019) already set out the trade-off between interoperability and dynamic competition. The new element is framing closed messaging as competition on privacy.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Telephony interconnection, number portability and voluntary Internet standards are reasonable contrasts, but they are used briefly.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "The post argues against a mandate. The alternative, divesting WhatsApp, is floated explicitly without design.", "refs": ["K1", "O3"]},
+    "resilience": {"score": 2, "reason": "The network-effects objection is dismissed rather than answered, and the entrenchment tension it names is left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, punchy policy blog post; contrarian framing, numbered points, a hedged closing ('not advocating this, at least not yet')."}
+}

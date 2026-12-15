@@ -1,0 +1,169 @@
+{
+ "source_id": "DA45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-03-06",
+ "first_public_basis": "AdExchanger column post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0912",
+   "use": "Core premise: people cannot be expected to read long, dense policies"
+  },
+  {
+   "id": "C2",
+   "text": "An FTC commissioner stated that the prevailing notice-and-choice regime has failed to protect users",
+   "kind": "empirical",
+   "use": "Authority for the claim notice and choice has failed",
+   "verdict": "fits",
+   "note": "Slaughter ANPR statement, 11 August 2022",
+   "sources": [
+    {
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/RKS ANPR Statement 08112022.pdf",
+     "title": "Statement of Commissioner Rebecca Kelly Slaughter on the commercial surveillance ANPR",
+     "date": "2022-08-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Apple is building out its own advertising business while ATT limits third-party tracking",
+   "kind": "empirical",
+   "use": "The concession that Apple's motives are self-serving",
+   "verdict": "fits",
+   "note": "2022 reports of more App Store ad slots, ad-team growth and a DSP",
+   "sources": [
+    {
+     "url": "https://adguard.com/en/blog/apple-tracking-ads-business.html",
+     "title": "Did Apple's privacy feature help to drive its own ad business?",
+     "date": "2022-10-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A single yes-or-no ATT prompt gives more transparent, user-friendly consent than privacy policies and repeated website consent banners",
+   "kind": "causal",
+   "use": "The column's positive conclusion",
+   "verdict": "unverifiable",
+   "note": "Asserted without evidence on comprehension or choice quality",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Privacy Self-Management and the Consent Dilemma (Solove)",
+   "url": "https://papers.ssrn.com/abstract=2171018",
+   "date": "2012-11-04",
+   "relation": "Fully develops the failure of notice and choice the column restates",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "The Cost of Reading Privacy Policies (McDonald and Cranor)",
+   "url": "",
+   "date": "2008",
+   "relation": "The empirical basis for 'nobody reads them'",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "The Failure of Fair Information Practice Principles (Cate)",
+   "url": "",
+   "date": "2006",
+   "relation": "Earlier case that notice-and-choice is unworkable",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0433",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1162",
+   "apt": true,
+   "note": "ATT as the example of simple binary consent"
+  },
+  {
+   "id": "A2",
+   "name": "South Park 'HUMANCENTiPAD' episode (2011)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Illustrates unread terms; illustrative, not evidence"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Apple's ATT serves its own ad business, so its privacy framing is self-serving",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "ATT still limits cross-app tracking whatever Apple's motive"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0067",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed: binary prompts face the same fatigue and comprehension limits"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a fig leaf",
+   "where": "description of notice and choice"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the long-established critique of notice and choice (Cate, McDonald and Cranor, Solove); the ATT endorsement is an opinion, not a new idea.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "ATT is apt but used as a single example; the South Park reference is illustration only.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal beyond an implied preference for yes-or-no prompts.",
+   "refs": [
+    "C4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles the Apple-motive objection but not consent fatigue, which applies to its own preferred prompt.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Trade-press column: chatty, pop-culture hook, first person, quick asides; short."
+ }
+}

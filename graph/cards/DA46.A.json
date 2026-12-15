@@ -1,0 +1,251 @@
+{
+ "source_id": "DA46",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-09-08",
+ "first_public_basis": "CBA page publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1269",
+   "use": "California as the model of an explicit dark-pattern consent rule"
+  },
+  {
+   "id": "C2",
+   "text": "The 2021 CCPA regulation amendments ban dark patterns that impair opt-outs, such as confusing language and extra steps",
+   "kind": "empirical",
+   "use": "Second US precedent for explicit regulation",
+   "verdict": "fits",
+   "note": "Approved March 2021; EFF confirms the ban on confusing language and unnecessary steps in opt-outs",
+   "sources": [
+    {
+     "url": "https://www.eff.org/deeplinks/2021/03/additional-regulations-approved-california-consumer-privacy-act",
+     "title": "Additional regulations approved for the California Consumer Privacy Act",
+     "date": "2021-03-17",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Bill C-11 had broad consent exceptions; the Privacy Commissioner called it 'a step back overall' and it died at dissolution in 2021",
+   "kind": "empirical",
+   "use": "Shows Canada's reform attempt failed to address manipulative consent",
+   "verdict": "fits",
+   "note": "OPC news release of 11 May 2021 uses the phrase and criticises broad, ill-defined consent exceptions",
+   "sources": [
+    {
+     "url": "https://priv.gc.ca/en/opc-news/news-and-announcements/2021/nr-c_210511",
+     "title": "OPC: Bill C-11 a step back overall for privacy",
+     "date": "2021-05-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "PIPEDA's consent-centred model, with implied consent and a reasonable-expectation standard, cannot curb privacy dark patterns",
+   "kind": "causal",
+   "use": "Central diagnosis justifying an explicit ban",
+   "verdict": "unverifiable",
+   "note": "A legal-interpretive claim; no study of PIPEDA's effect on dark patterns was found, and the OPC release concerns C-11 rather than PIPEDA",
+   "sources": [
+    {
+     "url": "https://priv.gc.ca/en/opc-news/news-and-announcements/2021/nr-c_210511",
+     "title": "OPC: Bill C-11 a step back overall for privacy",
+     "date": "2021-05-11",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Dark Patterns at Scale (Mathur et al.)",
+   "url": "",
+   "date": "2019",
+   "relation": "Empirical taxonomy the essay draws on; cited",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Shining a Light on Dark Patterns (Luguri and Strahilevitz, Journal of Legal Analysis)",
+   "url": "",
+   "date": "2021",
+   "relation": "Argues existing US law can and should ban dark patterns with effect-based tests; the essay's effect-over-intent proposal overlaps; not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "EDPB Guidelines 3/2022 on dark patterns in social media interfaces",
+   "url": "",
+   "date": "2022-03-14",
+   "relation": "Regulator taxonomy and GDPR mapping; cited",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Bill C-27, Digital Charter Implementation Act 2022",
+   "url": "https://www.parl.ca/LegisInfo/en/bill/44-1/C-27",
+   "date": "2022-06-16",
+   "relation": "Canada's successor bill, tabled three months before publication; not engaged",
+   "found_by": "institution"
+  },
+  {
+   "id": "P5",
+   "title": "Dark Patterns in Personal Data Collection: Definition, Taxonomy and Lawfulness (Jarovsky)",
+   "url": "",
+   "date": "2022",
+   "relation": "Contemporaneous lawfulness analysis of privacy dark patterns",
+   "source_ref": "DA26",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0549",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0476",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Effect-based statutory ban on privacy dark patterns",
+   "description": "Define and prohibit privacy dark patterns by their effect on autonomy and regulatory aims rather than intent, with graded penalties, annual compliance returns for large collectors, certification seals and app-store enforcement",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1017",
+   "apt": true,
+   "note": "Explicit statutory model"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0105",
+   "apt": true,
+   "note": "Consent requirements implicitly bar many dark patterns"
+  },
+  {
+   "id": "A3",
+   "name": "Colorado Privacy Act dark-pattern consent rule (2021)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Second state model"
+  },
+  {
+   "id": "A4",
+   "name": "Alberta, BC and Quebec rules voiding consent obtained by deception",
+   "kind": "institution",
+   "apt": true,
+   "note": "Domestic partial precedents"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Dark patterns are hard to define and there is no consensus on what qualifies",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes an effect test tied to autonomy and regulatory objectives"
+  },
+  {
+   "id": "O2",
+   "text": "Intent to manipulate is hard to prove, so firms will deny it",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Effect-based standard makes intent secondary"
+  },
+  {
+   "id": "O3",
+   "text": "Existing consent law suffices with better guidance (EU view)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows PIPEDA's implied consent and soft 'should' duties leave gaps that guidance cannot fill"
+  },
+  {
+   "id": "O4",
+   "text": "Bill C-27, tabled in June 2022, already changes the consent regime, so the proposals must be judged against it",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged"
+  },
+  {
+   "id": "O5",
+   "text": "Using app stores and web hosts to enforce design rules deputises private gatekeepers without due process",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a step back overall for privacy",
+   "where": "Bill C-11 (quoting OPC)"
+  },
+  {
+   "id": "Q2",
+   "text": "a legislative gap",
+   "where": "EU approach (quoting BEUC)"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Explicit, effect-based dark-pattern bans were already in CPRA, CCPA regulations and Luguri and Strahilevitz (2021); the essay applies them to Canada and adds enforcement extras (returns, seals, app-store enforcement).",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt statutory precedents from California, Colorado, the EU and Canadian provinces.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "C1",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A concrete package of definitions, tests, penalties and enforcement channels, but no draft text, thresholds or regulator capacity plan.",
+   "refs": [
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves definitional, intent and sufficiency objections; misses the C-27 bill tabled before publication and gatekeeper deputisation.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Law-school essay: long footnoted sections, formal register, survey structure across jurisdictions."
+ }
+}

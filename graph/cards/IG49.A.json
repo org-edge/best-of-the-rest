@@ -1,0 +1,196 @@
+{
+ "source_id": "IG49",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-03-30",
+ "first_public_basis": "IGP blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0971",
+   "use": "Main rebuttal: the reported central 'shut up' capability is undocumented in the public material"
+  },
+  {
+   "id": "C2",
+   "text": "What the FT called a Chinese 'new Internet' standard is a forward-looking ITU white paper whose main proposal is to set up research",
+   "kind": "empirical",
+   "use": "Central claim that the story inflated research into imminent standardisation",
+   "verdict": "overstated",
+   "note": "Not a standard, but TSAG C83 (September 2019, reported by the FT) sought a top-down New IP system to ultimately replace TCP/IP, more than a white paper",
+   "sources": [
+    {
+     "url": "https://www.internetsociety.org/resources/doc/2020/discussion-paper-an-analysis-of-the-new-ip-proposal-to-the-itu-t/",
+     "title": "An Analysis of the New IP Proposal to the ITU-T (ISOC), describing TSAG C83 of September 2019",
+     "date": "2020-04-24",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "IPv6, created about 20 years earlier, still had not replaced IPv4",
+   "kind": "precedent",
+   "use": "Shows that replacing the installed Internet protocol is very hard, so a 'New IP' is no imminent threat",
+   "verdict": "fits",
+   "note": "Google measured roughly 26-32% of users reaching it over IPv6 in spring 2020",
+   "sources": [
+    {
+     "url": "https://tech.slashdot.org/story/20/05/30/0412238/ipv6-adoption-hits-32-will-stats-show-how-many-returned-to-the-office",
+     "title": "IPv6 adoption hits 32% (Google statistics)",
+     "date": "2020-05-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Protocol Politics: The Globalization of Internet Governance (DeNardis)",
+   "url": "",
+   "date": "2009",
+   "relation": "Argues protocols such as IPv6 embed political and economic interests; the source argues the opposite for New IP",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Will the Internet Fragment? Sovereignty, Globalization and Cyberspace (Mueller)",
+   "url": "",
+   "date": "2017",
+   "relation": "Same author's earlier argument that alarm about fragmentation and national standards is overstated",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "An Analysis of the New IP Proposal to the ITU-T (ISOC)",
+   "url": "https://www.internetsociety.org/resources/doc/2020/discussion-paper-an-analysis-of-the-new-ip-proposal-to-the-itu-t/",
+   "date": "2020-04-24",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0402",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Depoliticised assessment of technical standards proposals",
+   "description": "Judge protocol proposals by their technical content, deployment prospects and voluntary adoption rather than by the national origin of their sponsors, since standards alone do not carry political values",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0741",
+   "apt": true,
+   "note": "The case under discussion"
+  },
+  {
+   "id": "A2",
+   "name": "IPv4 to IPv6 transition",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows the inertia of the installed protocol base"
+  },
+  {
+   "id": "A3",
+   "name": "2G and 3G standards developed in ETSI and 3GPP before ITU coordination",
+   "kind": "case",
+   "apt": true,
+   "note": "Standards emerge outside the ITU"
+  },
+  {
+   "id": "A4",
+   "name": "US GENI future-internet research programme",
+   "kind": "case",
+   "apt": true,
+   "note": "Clean-slate research by the US itself"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A Chinese-backed new protocol could become dominant and displace the Internet",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "TCP/IP network effects and the slow IPv6 transition make displacement implausible"
+  },
+  {
+   "id": "O2",
+   "text": "The ITU could take over Internet standardisation from the IETF",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "ITU has no current role in Internet protocols and adoption is voluntary"
+  },
+  {
+   "id": "O3",
+   "text": "New IP reveals an authoritarian design intent",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "No specifications exist to support it, and operators can already block addresses"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1051",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "don't hold your breath waiting for that new IP",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies the author's established scepticism of fragmentation alarm (2017) to a news story, against the protocols-are-political view.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt precedents from protocol history: IPv6, ETSI/3GPP mobile standards, GENI.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A rebuttal with general advice (treat it as research, don't politicise standards) and no process for handling such proposals.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the main alarmist objections but not the governance-shift concern that ITU work items move power to states even without adoption.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Combative blog rebuttal with sarcasm, scare quotes and direct attacks on sources."
+ }
+}

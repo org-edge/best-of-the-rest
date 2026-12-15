@@ -1,0 +1,273 @@
+{
+ "source_id": "PL45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-01",
+ "first_public_basis": "URL path /2024/01/ (no visible date)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Google pays Apple 36% of search revenue from Safari for default placement",
+   "kind": "statistic",
+   "use": "Evidence of Apple's incentive to suppress browser competition and underfund WebKit",
+   "verdict": "fits",
+   "note": "Testimony by Kevin Murphy (13 Nov 2023), confirmed by Pichai; the underfunding inference is the author's",
+   "sources": [
+    {
+     "url": "https://www.engadget.com/google-reportedly-pays-apple-36-percent-of-ad-search-revenues-from-safari-191730783.html",
+     "title": "Google pays Apple 36 percent of search advertising revenues from Safari",
+     "date": "2023-11-13",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "On Android only Chrome can mint WebAPKs, so rival browsers cannot offer full PWA installation or web app stores",
+   "kind": "empirical",
+   "use": "Shows Google also blocks browser-led competition with its store",
+   "verdict": "fits",
+   "note": "Google's 2017 WebAPK docs say Chrome generates them and other browsers are not supported; OWA (2024) reports this still holds outside Samsung devices",
+   "sources": [
+    {
+     "url": "https://web.dev/articles/webapks",
+     "title": "WebAPKs on Android",
+     "date": "2017-05-21",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://open-web-advocacy.org/blog/google-must-share-the-ability-to-install-web-apps-in-android/",
+     "title": "Google must share the ability to install web apps in Android",
+     "date": "2024-09-19",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Apple took about eight years to ship web push notifications on iOS (2023)",
+   "kind": "empirical",
+   "use": "Shows Apple delays features that would let web apps substitute for native apps",
+   "verdict": "fits",
+   "note": "Chrome shipped web push in 2015; iOS 16.4 added it for Home Screen web apps in 2023",
+   "sources": [
+    {
+     "url": "https://blog.chromium.org/2015/03/chrome-42-beta-push-notifications_12.html",
+     "title": "Chrome 42 Beta: Push notifications",
+     "date": "2015-03-12",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://webkit.org/?p=13878",
+     "title": "Web Push for Web Apps on iOS and iPadOS",
+     "date": "2023-02-16",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A US jury found Google's Play Store to be an illegal monopoly in Epic v. Google",
+   "kind": "empirical",
+   "use": "Regulatory and legal momentum against app store duopoly",
+   "verdict": "fits",
+   "note": "Unanimous jury verdict, December 2023",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2023/12/11/1218681439/a-jury-decided-googles-android-app-store-benefits-from-anticompetitive-barriers",
+     "title": "A jury decided Google's Android app store benefits from anticompetitive barriers",
+     "date": "2023-12-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Freed browsers and capable web apps could substitute for native apps and break the Apple/Google app distribution duopoly",
+   "kind": "causal",
+   "use": "Central thesis",
+   "verdict": "fits",
+   "note": "The CMA (2022) found web apps could weaken the duopoly but are held back by iOS restrictions; it also noted low current developer uptake",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/62a228228fa8f50395c0a104/Final_report_summary_doc.pdf",
+     "title": "CMA Mobile ecosystems market study: final report summary",
+     "date": "2022-06-10",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "CMA Mobile ecosystems market study final report",
+   "url": "https://www.gov.uk/government/publications/mobile-ecosystems-market-study-final-report",
+   "date": "2022-06-10",
+   "relation": "Already identifies WebKit restriction and web-app suppression as limiting competition with app stores, and proposes engine choice and API access remedies; the post adds a press-critique framing and Android WebAPK point",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Open Web Advocacy, Bringing Competition to Walled Gardens",
+   "url": "",
+   "date": "2022",
+   "relation": "Advocacy case that browser competition and web apps can contest app stores; the author is closely associated with this line of argument",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Competition in the Mobile Application Ecosystem (NTIA)",
+   "url": "",
+   "date": "2023-02",
+   "relation": "US report on app stores the post says underplays the web angle",
+   "source_ref": "PL23",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "United States v. Microsoft (browser as platform threat)",
+   "url": "",
+   "date": "1998",
+   "relation": "Earlier recognition that browsers can commoditise a platform owner's distribution control",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0567",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0520",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Browsers and web apps as the contestability path for mobile app distribution",
+   "description": "Remove browser engine bans and give all browsers equal access to installation and device APIs so web apps and web app directories can compete with native app stores",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "EU Digital Markets Act browser and engine choice obligations (2024)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Regulatory lever for engine choice on iOS"
+  },
+  {
+   "id": "A2",
+   "apt": true,
+   "note": "Epic v. Google verdict as legal momentum",
+   "name": "Epic v. Google jury verdict (December 2023)",
+   "kind": "case"
+  },
+  {
+   "id": "A3",
+   "name": "UK CMA mobile browsers and cloud gaming market investigation",
+   "kind": "institution",
+   "apt": true,
+   "note": "Regulator investigating engine restrictions"
+  },
+  {
+   "id": "A4",
+   "name": "Desktop web as the main substitute for native software",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Shows web apps can carry most everyday tasks when browsers are capable"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0040",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues browser sandboxes are safer than native apps and app store review has a poor record"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1435",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Predicts Apple delay and malicious compliance; asks regulators to enforce but gives no design"
+  },
+  {
+   "id": "O3",
+   "text": "Developers and users may still prefer native apps for capability, performance and monetisation even if engine choice arrives, so substitution may not happen",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Attributed to Apple's restrictions without evidence on post-remedy uptake"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Browsers are the most likely disruptor of the mobile duopoly",
+   "where": "Opening"
+  },
+  {
+   "id": "Q2",
+   "text": "Delay favours the monopolist.",
+   "where": "Apple's legal strategy"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The CMA's 2022 final report and Open Web Advocacy had already set out browsers and web apps as the route to contest app stores; the post connects scattered legal events and adds the Android WebAPK point.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt regulatory and legal precedents (DMA, CMA, Epic v. Google) and the desktop web analogy.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "C4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Names the levers (engine choice, API access, open installation for all browsers) but not how web app directories, payments or discovery would work or be enforced.",
+   "refs": [
+    "K3",
+    "C2",
+    "C5"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the security objection; names Apple's delay tactics without a remedy and skips developer-preference evidence.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long, combative advocacy blog with heavy links, asides and pointed one-liners; insider tone."
+ }
+}

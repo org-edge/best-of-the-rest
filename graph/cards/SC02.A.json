@@ -1,0 +1,49 @@
+{
+  "source_id": "SC02", "scorer": "A", "read_depth": "full", "first_public": "2020-09", "first_public_basis": "Author working paper dated 24 September 2020 (Oxford ORA)",
+  "claims": [
+    {"id": "C1", "text": "Bureaucratic performance varies widely between organisations within the same state, linked to management practices", "kind": "empirical", "use": "Core evidence that state-level capacity hides the variation that matters",
+     "verdict": "fits", "note": "In Nigeria's civil service a 1 SD rise in autonomy goes with 18% higher project completion, incentive/monitoring practices with 14% lower; 38% of projects never started",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/id/eprint/58161", "title": "Rasul and Rogger, Management of bureaucrats and public service delivery: Evidence from the Nigerian civil service", "date": "2013", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A high-capacity state can still fail to implement a policy, as with the healthcare.gov launch", "kind": "precedent", "use": "Illustrates that capacity does not predict performance",
+     "verdict": "fits", "note": "GAO traced the failed launch to capacity planning, unfixed code and missing functionality under weak CMS oversight",
+     "sources": [{"url": "https://www.gao.gov/products/gao-15-238", "title": "GAO-15-238, report on the Healthcare.gov launch problems", "date": "2015-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "About a quarter of the US$55 billion of overseas development assistance supports capacity building", "kind": "statistic", "use": "Shows the practical stakes of the capacity concept for donors",
+     "verdict": "unverifiable", "note": "Attributed to World Bank (2016); the original figure could not be located in two searches",
+     "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Pressman and Wildavsky, Implementation", "url": "", "date": "1973", "relation": "Classic account of implementation failure through many actors and clearance points; the paper revives this lens against aggregate capacity", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Wilson, Bureaucracy: What Government Agencies Do and Why They Do It", "url": "", "date": "1989", "relation": "Agency-level variation from culture, tasks and multiple political principals", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fukuyama, What Is Governance? (Governance 26(3))", "url": "", "date": "2013", "relation": "Already critiques capacity and governance measures and argues for output and procedural measures", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Andrews, Pritchett and Woolcock, Building State Capability", "url": "", "date": "2017", "relation": "Capability traps and problem-driven iterative adaptation; shares the critique of donor capacity building; cited", "found_by": "snowball"},
+    {"id": "P5", "title": "Centeno, Kohli and Yashar (eds.), States in the Developing World", "url": "", "date": "2017", "relation": "Disaggregates state performance by function and context", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Bureaucratic performance over state capacity", "description": "Study and measure the realised performance of particular bureaucracies in implementing particular policies, as collective actors with multiple principals, rather than an aggregate latent capacity of the state", "relation": "proposes"},
+    {"id": "K2", "name": "State capacity", "description": "A state's aggregate ability to implement policy, extract revenue and enforce law, usually measured at country level", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Healthcare.gov launch failure (2013)", "kind": "case", "apt": true, "note": "Implementation failure in a high-capacity state"},
+    {"id": "A2", "name": "Nigerian civil service management and project completion", "kind": "case", "apt": true, "note": "Within-state variation by management practice"},
+    {"id": "A3", "name": "Post-conflict policing reform in Liberia", "kind": "case", "apt": true, "note": "Context-specific implementation outcomes"},
+    {"id": "A4", "name": "USAID 2017 shift from capacity to performance measurement", "kind": "institution", "apt": true, "note": "Donor practice moving in the proposed direction"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Dropping state capacity loses a useful macro-comparative tool", "resolved": true, "raised_by_paper": true, "how": "Keeps capacity for macro-historical work and confines the critique to specific bureaucracies and reforms"},
+    {"id": "O2", "text": "Performance measures are also contestable and value-laden", "resolved": true, "raised_by_paper": true, "how": "Concedes it, arguing measurement makes the trade-offs explicit"},
+    {"id": "O3", "text": "Observed performance reflects task difficulty and context, so it misattributes quality and cannot guide ex ante reform targeting the way a capacity estimate is meant to", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Capacity is a form of potential; it is not visible until it is used.", "where": "Section on measurement"},
+    {"id": "Q2", "text": "People (i.e., individuals) have goals; collectivities of people do not.", "where": "Collective action"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Brings implementation and organisational theory (Pressman and Wildavsky, Wilson) and Fukuyama's measurement critique to bear on the state-capacity literature; a sharp synthesis, not a new concept.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Apt cases of within-state variation and high-capacity failure, plus a donor already shifting practice.", "refs": ["A1", "A2", "A3", "A4", "C1", "C2"]},
+    "mechanism":  {"score": 3, "reason": "Sets a research and measurement agenda (collective action, multiple principals, performance metrics) but not a worked method or test.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 4, "reason": "Pre-empts the main objections by keeping capacity for macro work and conceding measurement problems; the endogeneity of performance to context remains open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Careful review-essay prose with explicit hedges and signposting; plain, few rhetorical devices."}
+}

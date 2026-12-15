@@ -1,0 +1,263 @@
+{
+ "source_id": "DL12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016-01",
+ "first_public_basis": "World Bank WDR 2016 background paper (January 2016); IDS Bulletin version same month",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Of 23 ICT citizen-voice platforms, only 7 showed high government responsiveness, and high uptake rarely coincided with high responsiveness",
+   "kind": "empirical",
+   "use": "Central finding that uptake ('yelp') is not responsiveness ('teeth')",
+   "verdict": "unverifiable",
+   "note": "Rests on the authors' own coding of cases; no independent dataset to check against",
+   "sources": []
+  },
+  {
+   "id": "C2",
+   "text": "Kenya's MajiVoice produced strong responsiveness by routing complaints into a tracked work-order system",
+   "kind": "empirical",
+   "use": "Key positive case for the internal-capacity (upward accountability) pathway",
+   "verdict": "fits",
+   "note": "World Bank case study describes time-stamped ticketing, manager sign-off and regulator dashboard, with improved response times",
+   "sources": [
+    {
+     "url": "https://documents1.worldbank.org/curated/pt/490581471506846151/pdf/107180-WP-PUBLIC-ICT-Case-Study-Kenya-Final.pdf",
+     "title": "ICT case study Kenya: MajiVoice (World Bank)",
+     "date": "2015-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Punjab's Citizen Feedback Model contacted millions of service users proactively, with roughly 10-15% responding",
+   "kind": "statistic",
+   "use": "Example of proactive, undisclosed feedback reaching senior managers",
+   "verdict": "fits",
+   "note": "World Bank blog (June 2015) reports over 4m SMS requests and over 400,000 responses; scale and rate consistent",
+   "sources": [
+    {
+     "url": "https://blogs.worldbank.org/en/governance/what-s-proactive-governance",
+     "title": "What's proactive governance? (World Bank blog)",
+     "date": "2015-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "U-Report Uganda had about 299,000 users, skewed to university-educated and government employees, with no systematic evidence of policy effect",
+   "kind": "empirical",
+   "use": "Shows high uptake without demonstrable responsiveness and with unrepresentative users",
+   "verdict": "unverifiable",
+   "note": "User count (~280-290k) confirmed; education and occupation shares not found; policy use reported only anecdotally",
+   "sources": [
+    {
+     "url": "https://www.participedia.net/case/4389",
+     "title": "U-Report Uganda (Participedia)",
+     "date": "2016-03",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "EDE Este's proactive re-contact of complainants, tied to staff sanctions and bonuses, cut corruption cases by 70%",
+   "kind": "statistic",
+   "use": "Strongest quantitative example of feedback producing institutional response",
+   "verdict": "unverifiable",
+   "note": "No independent source found for the 70% figure",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Exit, Voice, and Loyalty (Hirschman)",
+   "url": "",
+   "date": "1970",
+   "relation": "Voice as a feedback mechanism to organisations; DL12 asks when digitally channelled voice gets a response",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "World Development Report 2004: Making Services Work for Poor People (World Bank)",
+   "url": "",
+   "date": "2003-09",
+   "relation": "Short and long routes of accountability via client power; DL12's upward/downward pathways refine this for ICT feedback",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Social Accountability: What Does the Evidence Really Say? (Fox, World Development)",
+   "url": "",
+   "date": "2015",
+   "relation": "Voice needs teeth; DL12 applies the argument to ICT platforms with a 23-case scan",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Closing the Feedback Loop: Can Technology Bridge the Accountability Gap? (Gigler and Bailur, World Bank)",
+   "url": "",
+   "date": "2014",
+   "relation": "Earlier collection on ICT feedback and accountability",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Widgets or Watchdogs? Conceptual Explorations in Social Accountability (Joshi and Houtzager)",
+   "url": "",
+   "date": "2012",
+   "relation": "Distinguishes tool-led from actor-led social accountability, close to DL12's uptake vs responsiveness split",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P6",
+   "title": "The Civic Tech Landscape in the Global South (Peixoto and Sifry, World Bank)",
+   "url": "https://documents1.worldbank.org/curated/en/717091503398213001/pdf/119037-PUB-P133525-PUBLIC-21-8-2017-16-46-30-CivicTechPeixotoSify.pdf",
+   "date": "2017-08",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Yelp versus teeth in ICT-enabled citizen voice",
+   "description": "Citizen uptake of feedback platforms does not produce government responsiveness unless institutions have both the capacity (complaints routed to units that can act, tracked) and the willingness (professional or political motivation) to respond",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Upward and downward accountability pathways for citizen feedback",
+   "description": "Feedback can drive responsiveness either upward (undisclosed feedback used by managers to discipline frontline staff) or downward (public disclosure and collective action raising political cost)",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "MajiVoice (Kenya water-utility complaints system)",
+   "kind": "case",
+   "apt": true,
+   "note": "Feedback linked to work orders"
+  },
+  {
+   "id": "A2",
+   "name": "Punjab Citizen Feedback Model (Pakistan)",
+   "kind": "case",
+   "apt": true,
+   "note": "Proactive government outreach"
+  },
+  {
+   "id": "A3",
+   "name": "Rio Grande do Sul digital participatory budgeting (Brazil)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Mandated link from votes to budget"
+  },
+  {
+   "id": "A4",
+   "name": "Citizen reporting platforms (FixMyStreet, I Paid a Bribe, U-Report, Change.org)",
+   "kind": "case",
+   "apt": true,
+   "note": "Low or medium responsiveness without institutional links"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A small, non-representative sample of 23 platforms cannot support general conclusions",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; findings framed as exploratory"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0167",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes U-Report's skewed users but offers no remedy"
+  },
+  {
+   "id": "O3",
+   "text": "Public disclosure of complaints ('sunshine') is enough to make providers respond",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cases show disclosure is neither necessary nor sufficient"
+  },
+  {
+   "id": "O4",
+   "text": "High citizen uptake shows a platform is working",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Separates uptake (output) from responsiveness (outcome) and shows they diverge"
+  },
+  {
+   "id": "O5",
+   "text": "Short-run, partly self-reported response measures cannot show that services or outcomes actually improved",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes limited long-run evidence"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the feedback loop actually closes",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the voice-and-teeth argument (P3) and WDR 2004 accountability routes (P2) to ICT platforms, adding a willingness/capacity split and comparative scan.",
+   "refs": [
+    "P2",
+    "P3",
+    "P5",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in many apt working platforms across countries, though several key outcome figures cannot be verified.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete design levers (link to work orders, disclose response data, government partnership) but no testing path.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Rebuts the sunshine and uptake assumptions; sample, representativeness and outcome objections stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Clear policy-research prose with typologies and tables; restrained, some catchy labels (yelp vs teeth)."
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "source_id": "EI02", "scorer": "A", "read_depth": "full", "first_public": "2012-03", "first_public_basis": "Author preprint last edited 16 March 2012; published IEEE Security & Privacy 2012",
+  "claims": [
+    {"id": "C1", "text": "At a 10% risk limit a ballot-polling audit needs on average about 120 ballots when the winner has 60%, 480 at 55% and 3,860 at 52%", "kind": "statistic", "use": "Shows RLAs are cheap for typical margins, the practical case for adoption",
+     "verdict": "fits", "note": "BRAVO simulations give means of 119, 469 and 2,900; the paper's 52% figure is higher, i.e. conservative",
+     "sources": [{"url": "https://www.stat.berkeley.edu/~stark/Preprints/bpa2pp.pdf", "title": "Stark, ballot-polling audit sample size tables (BRAVO)", "date": "2012-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Only software-independent systems with a voter-marked or voter-verified paper trail can be audited this way; paperless DREs cannot", "kind": "causal", "use": "Precondition on which the whole method depends",
+     "verdict": "fits", "note": "Rivest and Wack define software independence and state DREs without a voter-verifiable paper trail are not software-independent",
+     "sources": [{"url": "https://nist.gov/system/files/si-in-voting.pdf", "title": "Rivest and Wack, On the notion of software independence in voting systems (NIST draft)", "date": "2006-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "A risk-limiting audit has a known maximum chance of failing to escalate to a full hand count when the reported outcome is wrong", "kind": "empirical", "use": "Defines the guarantee that distinguishes RLAs from fixed-percentage audits",
+     "verdict": "fits", "note": "Stark (2008) gives a sequential test that confirms a wrong outcome with probability at most the significance level, escalating otherwise to a full count",
+     "sources": [{"url": "https://arxiv.org/abs/0807.4005", "title": "Stark, Conservative statistical post-election audits", "date": "2008-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Stark, Conservative statistical post-election audits (Annals of Applied Statistics)", "url": "https://arxiv.org/abs/0807.4005", "date": "2008-07", "relation": "Original risk-limiting sequential audit; the paper restates it for non-specialists", "found_by": "terms"},
+    {"id": "P2", "title": "Rivest and Wack, On the notion of software independence in voting systems", "url": "https://nist.gov/system/files/si-in-voting.pdf", "date": "2006-07", "relation": "Supplies the precondition (software independence) the paper adopts", "found_by": "snowball"},
+    {"id": "P3", "title": "Wald, Sequential probability ratio test", "url": "", "date": "1945", "relation": "Statistical basis of ballot-polling audits; concept-first link to sequential acceptance sampling", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Lindeman, Stark and Yates, BRAVO: Ballot-polling risk-limiting audits to verify outcomes (EVT/WOTE)", "url": "https://www.stat.berkeley.edu/~stark/Preprints/bpa2pp.pdf", "date": "2012", "relation": "contemporaneous: same authors' technical version of the ballot-polling method", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Risk-limiting audit", "description": "Post-election manual check of a random sample of a trustworthy paper record that stops only when it gives strong evidence the reported winner is right, otherwise escalating to a full hand count; the risk limit caps the chance a wrong outcome stands", "relation": "describes"},
+    {"id": "K2", "name": "Software independence", "description": "A voting system property: an undetected software error cannot cause an undetectable change in the outcome, typically achieved with a voter-verified paper record", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Merced County, California RLA pilot (Nov 2011) with transitive audit", "kind": "case", "apt": true, "note": "Worked example of a ballot-level transitive comparison audit in a real election"},
+    {"id": "A2", "name": "California 2008 presidential result as sample-size illustration", "kind": "analogy", "apt": true, "note": "Shows sample size depends on margin, not contest size"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Ballot-level audits raise ballot privacy concerns and ballot labelling may be prohibited", "resolved": false, "raised_by_paper": true, "how": "Acknowledged, not solved"},
+    {"id": "O2", "text": "An audit is meaningless if the paper trail itself may have been altered", "resolved": true, "raised_by_paper": true, "how": "Requires a compliance audit and ballot manifest before the RLA"},
+    {"id": "O3", "text": "Commercial voting systems do not export per-ballot interpretations needed for efficient comparison audits", "resolved": true, "raised_by_paper": true, "how": "Transitive audits through an unofficial parallel system"},
+    {"id": "O4", "text": "Sample sizes grow very large for narrow margins", "resolved": true, "raised_by_paper": true, "how": "Escalation to a full hand count is the designed response, and ballot-level comparison cuts sample sizes"},
+    {"id": "O5", "text": "Ranked-choice (IRV) contests are hard to audit because the margin is hard to compute", "resolved": false, "raised_by_paper": true, "how": "Left as a research topic"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Risk-limiting audits do not guarantee that the electoral outcome is right", "where": "Introduction"},
+    {"id": "Q2", "text": "a risk-limiting audit may be mere theater", "where": "Prerequisites"},
+    {"id": "Q3", "text": "Ballot-level auditing elevates privacy concerns.", "where": "Ballot-level audits"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "An accessible tutorial on methods first set out in Stark (2008), software independence and Wald's sequential test; ballot polling appears in the same-year BRAVO paper.", "refs": ["P1", "P2", "P3", "P4"]},
+    "anchoring":  {"score": 4, "reason": "Anchored in a real county pilot and worked numerical examples, though few working deployments existed by 2012.", "refs": ["A1", "A2", "C1"]},
+    "mechanism":  {"score": 5, "reason": "Complete procedure: prerequisites, sampling, stopping rules, formulas and verifiable randomness, already piloted.", "refs": ["K1", "C3", "A1"]},
+    "resilience": {"score": 4, "reason": "Answers trail integrity, vendor data and narrow-margin objections; privacy and IRV are left open and stated plainly.", "refs": ["O1", "O2", "O3", "O4", "O5", "Q2"]}
+  },
+  "style": {"description": "Clear expository statistics writing with worked examples and tables; restrained, frank about limits."}
+}

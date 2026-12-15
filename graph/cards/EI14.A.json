@@ -1,0 +1,53 @@
+{
+  "source_id": "EI14", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-11", "first_public_basis": "SSRN posting noted on Election Law Blog, 13 Nov 2025; published NYU L. Rev. 101 (May 2026)",
+  "claims": [
+    {"id": "C1", "text": "In 40 of 50 states a single official (38 secretaries of state, 2 lieutenant governors) is chief election official rather than a board", "kind": "statistic",
+     "use": "Establishes the scale of the unitary chief election official the paper analyses",
+     "verdict": "fits", "note": "Election Reformers Network lists 38 SoS, 2 Lt Gov (AK, UT) and 10 boards or commissions",
+     "sources": [{"url": "https://electionreformers.org/who-runs-elections-in-each-state-map/", "title": "Who runs elections in each state? (Election Reformers Network)", "date": "2022-03-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Georgia's secretary of state Brian Kemp, while also a gubernatorial candidate, oversaw removal of over half a million voters from the rolls", "kind": "empirical",
+     "use": "Lead example of unilateral registration power used with a conflict of interest",
+     "verdict": "fits", "note": "About 560,000 removed in one day in July 2017 under Kemp's office; APM estimates 107,000 would otherwise have been eligible",
+     "sources": [{"url": "https://www.apmreports.org/story/2019/10/29/georgia-voting-registration-records-removed", "title": "After the Purge (APM Reports)", "date": "2019-10-29", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Poor ballot layout in Broward County, Florida (2018) produced tens of thousands fewer votes in the US Senate race", "kind": "empirical",
+     "use": "Shows ballot-design discretion can affect outcomes",
+     "verdict": "fits", "note": "Study reported by WLRN estimates the design cost Nelson 9,658 votes in a race lost by 10,033; the layout was a county decision, which the paper attributes to the wider ballot-design power",
+     "sources": [{"url": "https://www.wlrn.org/news/2019-07-12/bad-ballot-design-in-broward-county-cost-bill-nelson-9-658-votes-in-ultra-tight-loss-to-rick-scott", "title": "Bad ballot design in Broward County cost Bill Nelson 9,658 votes", "date": "2019-07-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Beyond the Margin of Litigation: Reforming U.S. Election Administration to Avoid Electoral Meltdown (Hasen)", "url": "", "date": "2005", "relation": "Argued for nonpartisan election administration to stop partisan officials tilting results; Martin instead designs an accountability regime around the existing unitary office", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Future of Election Reform: From Rules to Institutions (Tokaji)", "url": "https://www.astrid-online.it/static/upload/protected/Toka/Tokaji_Yale-Law---Policy-Review_27_2009.pdf", "date": "2009", "relation": "Shifts reform focus to the institutions running elections and partisan control; Martin adds a power taxonomy and ex ante and internal checks", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Voting Rights Act Section 5 preclearance", "url": "", "date": "1965", "relation": "Federal ex ante review model that Martin adapts into internal and judicial preclearance of chief official decisions", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0452", "relation": "extends"},
+    {"id": "K2", "name": "Ex ante and internal accountability for unitary chief election officials", "description": "Checking a single state election official mainly through ex ante legal rules (qualifications, timing limits, preclearance of high-stakes decisions) and internal tools (audits, administrative sanctions, citizen complaint arbitration) rather than elections or lawsuits", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "VRA Section 5 preclearance (before Shelby County, 2013)", "kind": "institution", "apt": true, "note": "Working model of ex ante review of election changes"},
+    {"id": "A2", "name": "Wisconsin Elections Commission and Michigan Board of State Canvassers", "kind": "institution", "apt": true, "note": "Bipartisan bodies acting as neutral checks"},
+    {"id": "A3", "name": "HAVA administrative complaint procedures", "kind": "institution", "apt": true, "note": "Existing administrative dispute-resolution channel to build on"},
+    {"id": "A4", "name": "State auditors reviewing election administration", "kind": "institution", "apt": true, "note": "Auditing as internal accountability"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Preclearance and sanctions will burden or freeze election officials, especially near elections", "resolved": true, "raised_by_paper": true, "how": "Limits preclearance to high-stakes actions, expedites it near elections and reserves criminal sanctions for knowing abuse"},
+    {"id": "O2", "text": "Unelected oversight of an elected official is undemocratic", "resolved": true, "raised_by_paper": true, "how": "Argues the office protects process, not popular will, and adds citizen complaint channels"},
+    {"id": "O3", "text": "Courts reviewing preclearance are themselves politicised", "resolved": true, "raised_by_paper": true, "how": "Points to more neutral appointed judges and design of appointment processes"},
+    {"id": "O4", "text": "Legislatures controlled by the same party as a captured official will not enact these safeguards, or will restructure the overseers", "resolved": false, "raised_by_paper": true, "how": "Concedes the proposals are normative, citing Virginia; the risk of capturing the overseeing body is not answered"},
+    {"id": "O5", "text": "A nonpartisan or independent election commission would solve the problem more directly", "resolved": false, "raised_by_paper": true, "how": "Stays largely neutral and defers a specialist office to future work"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The unitary chief election official wields immense power.", "where": "introduction"},
+    {"id": "Q2", "text": "we should channel more resources to ex ante legal and internal modes of accountability", "where": "Part III"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Hasen and Tokaji had already argued that partisan election officials need institutional insulation; the new part is the power taxonomy and an accountability regime that applies preclearance and audit internally.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Uses several apt working precedents: VRA preclearance, bipartisan boards in Wisconsin and Michigan, HAVA complaint procedures and state audits.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Specific tools tied to the power taxonomy (internal preclearance of ballot language, equipment and purges; expedited review; arbitration without official choice of arbitrator), though no pilot path.", "refs": ["Q2", "K2"]},
+    "resilience": {"score": 3, "reason": "Resolves burden, democratic-legitimacy and court-politicisation objections; leaves enactment by captured legislatures and the independent-commission alternative open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Law-review prose, systematic and signposted with taxonomies; careful hedging, few rhetorical flourishes."}
+}

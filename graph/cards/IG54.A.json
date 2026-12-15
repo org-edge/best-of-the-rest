@@ -1,0 +1,49 @@
+{
+  "source_id": "IG54", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-10-13", "first_public_basis": "CircleID post date",
+  "claims": [
+    {"id": "C1", "text": "The DNS root is governed through private-law instruments (ICANN contracts, the Root Zone Maintainer Agreement with Verisign, MoUs) rather than any public international legal regime", "kind": "empirical",
+     "use": "the diagnosis the whole public-law argument rests on",
+     "verdict": "fits", "note": "Since 2016 Verisign maintains the root under a bilateral ICANN contract (RZMA) that replaced the NTIA cooperative agreement role; no treaty regime governs the root.",
+     "sources": [{"url": "https://www.icann.org/en/blogs/details/root-zone-maintainer-service-agreement-is-now-effective-20-10-2016-en", "title": "ICANN, Root Zone Maintainer Service Agreement is now effective", "date": "2016-10-20", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "ICANN's Applicant Support Program for the next gTLD round is a discretionary policy choice, not a legal entitlement", "kind": "empirical",
+     "use": "motivates turning applicant support into a rights-based mechanism",
+     "verdict": "fits", "note": "ASP offers 75-85% fee reductions to applicants who pass an ICANN-run need and eligibility evaluation; it is a programme created by ICANN policy, with no right of access.",
+     "sources": [{"url": "https://newgtldprogram.icann.org/sites/default/files/documents/asp-info-sheet-web-27aug24-en.pdf", "title": "ICANN, Applicant Support Program info sheet", "date": "2024-08-27", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Remedies against ICANN decisions are limited to internal review rather than external adjudication", "kind": "empirical",
+     "use": "key gap the proposed ombuds/tribunal with binding remedies would fill",
+     "verdict": "overstated", "note": "The Independent Review Process is administered by the ICDR with independent standing-panel arbitrators, and post-2016 bylaws give the Empowered Community binding IRP (graph CL-1560); it is not purely internal, though it is not public adjudication either.",
+     "sources": [{"url": "https://www.adr.org/sites/default/files/Interim_Supplementary_Procedures_ICANN_Independent_Review_Process_0.pdf", "title": "ICDR Interim Supplementary Procedures for ICANN Independent Review Process", "date": "2018-10-25", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "A. Michael Froomkin, Wrong Turn in Cyberspace: Using ICANN to Route Around the APA and the Constitution (Duke Law Journal)", "url": "", "date": "2000", "relation": "Core prior argument that ICANN's contract-based design evades public-law constraints on DNS governance; the post applies the same diagnosis to the 2026 gTLD round", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kingsbury, Krisch and Stewart, The Emergence of Global Administrative Law", "url": "", "date": "2005", "relation": "Proposes administrative-law principles (participation, reasoned decisions, review) for hybrid private-public global bodies including ICANN; the post's procedural-fairness proposals follow this line", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Milton Mueller, Ruling the Root", "url": "", "date": "2002", "relation": "Root-zone scarcity and ICANN's private regulatory power; the post adds the applicant-support and UN-linkage angle", "found_by": "vocabulary"},
+    {"id": "P4", "title": "CCWG-Accountability Work Stream 1 and the 2016 Empowered Community bylaws", "url": "", "date": "2016", "relation": "Earlier reform creating binding independent review and community powers; the post does not engage it", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Public-law approach to DNS root governance", "description": "Subject ICANN's root-zone decisions to public-law guarantees (codified procedural fairness, reviewable decisions, rights-based applicant support, independent binding remedies, linkage to UN processes) while keeping the multistakeholder model", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0531", "relation": "extends"},
+    {"id": "K3", "ref": "K-0505", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "AFRINIC governance crisis (2021-2025)", "kind": "case", "apt": true, "note": "shows registry governance failing under private-law remedies"},
+    {"id": "A2", "name": "Global Digital Compact and WSIS+20 review", "kind": "institution", "apt": true, "note": "proposed anchor for linking ICANN to UN processes, though not itself a working public-law remedy"},
+    {"id": "A3", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "the existing multistakeholder model the proposal would keep"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A public-law turn for the DNS root would slide into intergovernmental control and undermine multistakeholderism", "resolved": false, "raised_by_paper": true, "how": "asserts it need not, but gives no design that keeps states from gaining leverage"},
+    {"id": "O2", "text": "ICANN already has external, binding review (ICDR-run IRP) and Empowered Community powers, so the gap is smaller than claimed", "resolved": false, "raised_by_paper": false, "how": "raised by commenters; the post does not engage the IRP or EC"},
+    {"id": "O3", "ref": "OB-1214", "resolved": false, "raised_by_paper": false, "how": "the sovereignist critique is not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "public-law turn", "where": "proposals section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The diagnosis that ICANN's private-law design escapes public-law accountability goes back to Froomkin and global administrative law (P1, P2); the application to applicant support and the next round is the new part.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Precedents are problem cases and a UN process (A1, A2), not working examples of the proposed public-law remedies; existing ICANN review mechanisms are skipped.", "refs": ["A1", "A2", "A3", "P4"]},
+    "mechanism": {"score": 2, "reason": "Proposals are headings (codify fairness, an ombuds or tribunal with binding remedies) with no account of who enacts them, how they bind ICANN or how they differ from the existing IRP.", "refs": ["Q1", "C3"]},
+    "resilience": {"score": 2, "reason": "Names the intergovernmental-control objection but only denies it (O1); misses the existing-mechanisms objection (O2).", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Measured academic op-ed; long sentences, policy vocabulary, few rhetorical devices."}
+}

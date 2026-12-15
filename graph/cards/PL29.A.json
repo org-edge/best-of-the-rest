@@ -1,0 +1,52 @@
+{
+ "source_id": "PL29", "scorer": "A", "read_depth": "full", "first_public": "2024-03-22", "first_public_basis": "Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Apple requires developers to use its App Store and payment system and takes a fee of roughly 30%", "kind": "statistic",
+   "use": "Core example of value extracted from businesses that depend on the platform", "verdict": "fits",
+   "note": "Standard commission is 30%, 15% under the Small Business Program for developers under $1m",
+   "sources": [{"url": "https://www.apple.com/newsroom/2020/11/apple-announces-app-store-small-business-program/", "title": "Apple announces App Store Small Business Program", "date": "2020-11-18", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Apple, Google and other Silicon Valley firms agreed not to poach each other's staff, holding wages down", "kind": "empirical",
+   "use": "Illustrates harms of bigness beyond consumer prices", "verdict": "fits",
+   "note": "Apple, Google, Intel and Adobe settled the no-poach wage class action for $415m (2015)",
+   "sources": [{"url": "https://www.npr.org/sections/alltechconsidered/2015/01/16/377614477/tech-giants-will-pay-415-million-to-settle-employees-lawsuit", "title": "NPR: Tech giants will pay $415 million", "date": "2015-01-16", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "The DMA designates gatekeepers and regulates chosen core platform services (for Apple the App Store, browser and iOS) through openness duties rather than break-up", "kind": "empirical",
+   "use": "Defines the EU alternative the post contrasts with US antitrust", "verdict": "fits",
+   "note": "Commission designated Apple on 6 September 2023 for App Store, Safari and iOS",
+   "sources": [{"url": "https://www.macrumors.com/2023/09/06/app-store-safari-and-ios-designated-gatekeepers", "title": "MacRumors: App Store, Safari and iOS designated", "date": "2023-09-06", "stance": "supports", "read": true},
+               {"url": "https://digital-markets-act.ec.europa.eu/commission-designates-six-gatekeepers-under-digital-markets-act-2023-09-06_en", "title": "Commission designates six gatekeepers", "date": "2023-09-06", "stance": "context", "read": true}]},
+  {"id": "C4", "text": "Apple has complied with the DMA in ways that disregard the spirit of the law", "kind": "empirical",
+   "use": "Sets up the EU-US 'natural experiment' and doubts about enforcement", "verdict": "fits",
+   "note": "Three days after the post the Commission opened non-compliance proceedings on Apple's steering rules and browser choice screen; critics had said so since January 2024",
+   "sources": [{"url": "https://digital-markets-act.ec.europa.eu/commission-opens-non-compliance-investigations-against-alphabet-apple-and-meta-under-digital-markets-2024-03-25_en", "title": "Commission opens non-compliance investigations", "date": "2024-03-25", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Khan, Amazon's Antitrust Paradox (Yale Law Journal)", "url": "", "date": "2017-01", "relation": "Critique of consumer-welfare antitrust for platforms that extract from dependent businesses; the post restates it", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Wu, The Curse of Bigness", "url": "", "date": "2018-11", "relation": "Source of the 'curse of bigness' framing the post uses", "found_by": "terms"},
+  {"id": "P3", "title": "Cremer, de Montjoye and Schweitzer, Competition policy for the digital era (EC report)", "url": "", "date": "2019-04", "relation": "Groundwork for ex ante gatekeeper rules later enacted as the DMA", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0520", "relation": "describes"},
+  {"id": "K2", "ref": "K-0418", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Ancient guilds, cartels and Roman grain price regulation", "kind": "analogy", "apt": false, "note": "Loose historical gesture with no link to platform economics"},
+  {"id": "A2", "name": "Earlier EU tech rules (right to be forgotten, common charger, GDPR)", "kind": "institution", "apt": true, "note": "Shows the EU's habit of ex ante tech regulation"},
+  {"id": "A3", "name": "US DOJ monopolisation suit against Apple (2024)", "kind": "case", "apt": true, "note": "US comparator for the natural experiment"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Competition among a few giants is enough; let them fight", "resolved": false, "raised_by_paper": true, "how": "Noted, not answered"},
+  {"id": "O2", "text": "Break-ups are hard to win and sustain on appeal", "resolved": true, "raised_by_paper": true, "how": "Uses this to explain why the DMA's openness duties are preferable to break-up"},
+  {"id": "O3", "text": "Apple may comply only formally, defeating the DMA", "resolved": false, "raised_by_paper": true, "how": "Raised as an open question"},
+  {"id": "O4", "ref": "OB-1117", "resolved": false, "raised_by_paper": false, "how": "Security and privacy rationale for the walled garden not discussed"}
+ ],
+ "quotes": [{"id": "Q1", "text": "a Gatekeeper is value-neutral", "where": "DMA section"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 1, "reason": "An accessible restatement of neo-Brandeisian critiques of consumer-welfare antitrust and of the DMA design already set out in Khan, Wu and the EC experts' report.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 2, "reason": "EU tech rules and the DOJ case are apt, but the historical guild and grain analogy is strained.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 1, "reason": "Explains the DMA but proposes nothing and offers no way to judge the natural experiment it names.", "refs": ["Q1", "C3"]},
+  "resilience": {"score": 2, "reason": "Raises three objections and answers only the break-up one; the security defence of the walled garden is not considered.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Explainer essay; brand-slogan opener ('It just works'), metaphors and a light, conversational register."}
+}

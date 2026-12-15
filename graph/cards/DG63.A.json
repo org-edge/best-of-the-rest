@@ -1,0 +1,44 @@
+{
+  "source_id": "DG63", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-02-16", "first_public_basis": "GOV.UK page 'first published' date (last updated 6 Apr 2022)",
+  "claims": [
+    {"id": "C1", "text": "Agile, iterative delivery suits government services better than waterfall, because needs and policy change and waterfall gives feedback only at the end", "kind": "causal",
+     "use": "The page's whole case for agile as the default approach",
+     "verdict": "overstated", "note": "Exemplars such as Lasting Power of Attorney support it, but the NAO found the agile CAP Delivery Programme ran 40% over budget, partly from applying agile at scale without skills; the page gives no caveats",
+     "sources": [{"url": "https://gds.blog.gov.uk/2014/05/29/lasting-power-of-attorney-live/", "title": "Lasting Power of Attorney: live (GDS blog)", "date": "2014-05-29", "stance": "supports", "read": true},
+                 {"url": "https://www.nao.org.uk/wp-content/uploads/2015/11/Early-review-of-the-Common-Agricultural-Policy-Delivery-Programme-Summary.pdf", "title": "Early review of the Common Agricultural Policy Delivery Programme (NAO)", "date": "2015-12-01", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "The Office of the Public Guardian's Lasting Power of Attorney service shows agile working for a government service", "kind": "precedent",
+     "use": "Case study offered as proof",
+     "verdict": "fits", "note": "First exemplar to pass the Digital by Default service standard, after 30+ small releases in beta; benefits reported qualitatively",
+     "sources": [{"url": "https://gds.blog.gov.uk/2014/05/29/lasting-power-of-attorney-live/", "title": "Lasting Power of Attorney: live (GDS blog)", "date": "2014-05-29", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Manifesto for Agile Software Development", "url": "", "date": "2001-02", "relation": "The page restates its principles for government services", "found_by": "terms"},
+    {"id": "P2", "title": "Managing the Development of Large Software Systems (Royce)", "url": "", "date": "1970", "relation": "Early critique of one-pass sequential development and call for iteration", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Governance for Agile delivery (UK National Audit Office)", "url": "", "date": "2012-07", "relation": "Earlier UK government guidance on agile delivery and its governance", "found_by": "graph"},
+    {"id": "P4", "title": "US Digital Services Playbook", "url": "", "date": "2014-08", "relation": "Same build-small, test-with-users, iterate principle for US federal services", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Phased agile delivery of government services (discovery, alpha, beta, live)", "description": "Government services built by starting small, researching and prototyping, then building and going live only once user feedback and data show the service works, with continued iteration after launch", "relation": "describes"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Office of the Public Guardian Lasting Power of Attorney digital service (2013-14)", "kind": "case", "apt": true, "note": "Exemplar built with agile methods"},
+    {"id": "A2", "name": "HM Courts and Tribunals Service court fees redesign", "kind": "case", "apt": true, "note": "Second case study linked"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Agile methods break down in large, complex government programmes without the skills to run them at scale", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "ref": "OB-1462", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "Spending controls and business cases demand fixed scope and cost upfront, which agile defers", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "used to build and run government digital services", "where": "Opening"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Restates the Agile Manifesto and earlier UK and US government guidance.", "refs": ["P1", "P3", "P4"]},
+    "anchoring": {"score": 3, "reason": "Two apt in-house case studies and the manifesto; no wider evidence.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Phases and practices are sketched and link to the fuller service manual, but the page itself omits governance, funding and team setup.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 1, "reason": "No objections addressed; scale, procurement and spending-control problems are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short guidance web page: plain English, second person, brief paragraphs and links."}
+}

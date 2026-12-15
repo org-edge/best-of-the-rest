@@ -1,0 +1,43 @@
+{
+ "source_id": "DL42", "scorer": "A", "read_depth": "full",
+ "first_public": "2019-07-03", "first_public_basis": "Medium visible post date (page metadata gives 2020-10-01)",
+ "claims": [
+  {"id": "C1", "ref": "CL-1306", "use": "Porto Alegre's outcome gains (infant mortality, poverty) as the case for PB"},
+  {"id": "C2", "text": "At its peak Porto Alegre's participatory budget drew over 50,000 residents from across demographics, not only the middle classes",
+   "kind": "empirical", "use": "shows PB can engage poorer citizens, the basis for proposing it to revive British democracy",
+   "verdict": "fits", "note": "Baiocchi's 1998 survey: first-round participants were below the city average in income and education; better-off residents under-represented. Peak count not separately confirmed.",
+   "sources": [
+    {"url": "https://ssc.wisc.edu/soc/faculty/pages/wright/929-utopias-2013/Real%20Utopia%20Readings/Baiocchi%20--%20chapter%202%20in%20Fung%20&%20Wright%20Deepening%20democracy.pdf", "title": "Baiocchi, Participation, Activism and Politics: the Porto Alegre Experiment (in Fung and Wright, Deepening Democracy)", "date": "2003", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-1179", "use": "acknowledged decline of PB since its peak"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "UK Communities and Local Government, Participatory Budgeting: a draft national strategy", "url": "", "date": "2008", "relation": "UK government already promoted PB pilots in English councils; not mentioned", "found_by": "institution"},
+  {"id": "P2", "title": "Scottish Government and COSLA agreement that at least 1% of council budgets go through PB (Community Choices)", "url": "", "date": "2017-10", "relation": "PB already being scaled in Britain; not mentioned", "found_by": "institution"},
+  {"id": "P3", "title": "Baiocchi, Participation, Activism and Politics: the Porto Alegre Experiment", "url": "", "date": "2003", "relation": "Detailed account of the case the post summarises", "found_by": "vocabulary"},
+  {"id": "P4", "title": "WRI, Porto Alegre: Participatory Budgeting and the Challenge of Sustaining Transformative Change", "url": "https://www.wri.org/publication/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change", "date": "2018-06", "relation": "Covers the decline and 2017 suspension of Porto Alegre's PB that the post touches through an interview", "found_by": "institution"},
+  {"id": "P5", "title": "Wampler, Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability", "url": "", "date": "2007", "relation": "Comparative analysis of why PB succeeds or fails across Brazilian cities, including party and mayoral support", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Participatory budgeting pilots to renew trust in British democracy", "description": "Running controlled local pilots in which residents direct part of council spending (e.g. school repairs, potholes), mobilised through party canvassing networks and apps, as a response to political distrust", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0536", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0668", "kind": "institution", "apt": true, "note": "the model case, described with its later decline"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1275", "resolved": false, "raised_by_paper": true, "how": "notes strained UK local budgets and resistance; no answer"},
+  {"id": "O2", "text": "Political parties capture participatory budgeting, turning districts into party fiefdoms", "resolved": false, "raised_by_paper": true, "how": "named as the harder problem, left open"},
+  {"id": "O3", "ref": "OB-1473", "resolved": false, "raised_by_paper": true, "how": "interviewee notes the earmarked share was small; not addressed"},
+  {"id": "O4", "text": "Britain has already run participatory budgeting (England's 2000s pilots, Scotland's 1% target) with small pots and modest effects, so new pilots would repeat known results", "resolved": false, "raised_by_paper": false, "how": "UK experience not mentioned"}
+ ],
+ "quotes": [{"id": "Q1", "text": "not the magic wand", "where": "conclusion"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 1, "reason": "Proposes PB pilots for Britain more than a decade after the UK government's own PB strategy and pilots (P1) and after Scotland's 1% commitment (P2).", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 2, "reason": "One apt, well-described precedent (A1), but no use of the many PB cases nearer Britain.", "refs": ["A1", "P2"]},
+  "mechanism": {"score": 2, "reason": "Pilots on local spending with party canvassers and apps are sketched; budget share, rules, selection and link to councils are missing.", "refs": ["K1"]},
+  "resilience": {"score": 2, "reason": "Candidly names capture, budgets and small stakes (O1-O3) but resolves none, and misses Britain's own PB record (O4).", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Student-essay register with an interview inserted; candid hedging ('not the magic wand'), uneven sourcing, modest drama."}
+}

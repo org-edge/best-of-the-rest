@@ -1,0 +1,59 @@
+{
+ "source_id": "DG21", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-10-13", "first_public_basis": "Niskanen Center publication date",
+ "claims": [
+  {"id": "C1", "text": "Most state modernization funds are project-based; Maryland's fund, for example, covers operations and maintenance only for the first 12 months after implementation", "kind": "empirical",
+   "use": "Core evidence that modernization money stops when the project ends, leaving services unsustained",
+   "verdict": "fits", "note": "Maryland statute lets the fund pay for the first 12 months of operation and maintenance of a major IT project; the fund was renamed the IT Investment Fund in 2024",
+   "sources": [{"url": "https://law.justia.com/codes/maryland/2013/article-gsf/section-3a-309/", "title": "Maryland Code SF 3A-309 (2013)", "date": "2013", "stance": "supports", "read": true},
+               {"url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2026fy-budget-docs-operating-F50-Department-of-Information-Technology.pdf", "title": "Maryland DLS FY2026 budget analysis, Department of IT", "date": "2025", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "Federal UI administrative funding lost about 20% of its inflation-adjusted purchasing power from 2010 to 2024 (Washington ESD)", "kind": "statistic",
+   "use": "Shows recurring operating funding for services eroding while one-time modernization money is available",
+   "verdict": "fits", "note": "Washington ESD's January 2025 legislative report on the federal funding shortfall gives the 20% CPI-adjusted loss for FFY 2010-2024",
+   "sources": [{"url": "https://esd.wa.gov/media/3091", "title": "Washington ESD: Federal Funding Shortfall legislative report", "date": "2025-01", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Colorado's 2024 law requires annual depreciation-equivalent payments to reserve money for future lifecycle costs of IT projects", "kind": "precedent",
+   "use": "Main working example of funding the lifecycle rather than the project",
+   "verdict": "fits", "note": "SB24-224 (Mitigate Future State Technology Debt), signed June 2024, requires depreciation-lease equivalent set-asides for IT capital projects from FY2025-26 and technical-debt reporting",
+   "sources": [{"url": "https://leg.colorado.gov/bills/SB24-224", "title": "Colorado SB24-224 Mitigate Future State Technology Debt", "date": "2024-06", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "A review of all 50 states found 22 with a dedicated modernization fund or formal program and 28 without, most of them structured around discrete projects", "kind": "empirical",
+   "use": "The paper's original evidence base for the pattern it diagnoses",
+   "verdict": "unverifiable", "note": "Author's own review and 20 interviews; NASCIO's 2025 typology confirms the fund types (recurring, one-time, bond, revolving, competitive) but gives no count and does not address O&M",
+   "sources": [{"url": "https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Energy%20and%20Digital/Digital%20Infrastructure/W~Doug%20Robinson~State%20IT%20Funding%20Models-%20Trends%20and%20Perspectives~4-2-2025.pdf", "title": "NASCIO (Robinson): State IT funding models, trends and perspectives", "date": "2025-04", "stance": "context", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "State Software Budgeting Handbook (18F De-risking Guide)", "url": "https://guides.18f.gov/derisking/state-field-guide/budgeting-tech", "date": "2019", "relation": "Already told state legislatures to fund ongoing teams, treat software as never done and release funds iteratively; DG21 adds a 50-state review of modernization funds and an ownership frame (authority, capability, money, trust)", "found_by": "vocabulary"},
+  {"id": "P2", "title": "The Product Operating Model (Pahlka and Lewis, Niskanen)", "url": "https://www.niskanencenter.org/the-product-operating-model-how-government-should-deliver-digital-services/", "date": "2025", "relation": "Product-over-project delivery model that DG21 cites and applies to state funding instruments", "found_by": "snowball"},
+  {"id": "P3", "title": "De-risking Government Technology: Federal Agency Field Guide", "url": "", "date": "2020", "relation": "Modular, iterative funding and contracting with a government product owner; DG21 moves the lens from procurement to the budget instrument", "source_ref": "DG16", "found_by": "graph"},
+  {"id": "P4", "title": "Fixing digital funding in government (BCG)", "url": "https://www.bcg.com/publications/2021/fixing-digital-funding-in-government", "date": "2021", "relation": "Earlier argument for persistent, product-based digital funding in government; DG21 adds state-level statutory detail", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Lifecycle funding and ownership of public digital services", "description": "States fund modernization as staged, recurring investment in a service (discovery money, gated releases, depreciation-equivalent reserves, recurring improvement budgets) with a clear owner holding authority, in-house capability, money and legible accountability to legislators, instead of one-time project funds", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0463", "relation": "extends"},
+  {"id": "K3", "ref": "K-0511", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Colorado SB24-224 depreciation-lease equivalent payments for IT projects (2024)", "kind": "institution", "apt": true, "note": "Statutory reserve for lifecycle costs"},
+  {"id": "A2", "name": "Washington ESD portfolio oversight with gated funding", "kind": "institution", "apt": true, "note": "Legislature sets purpose and scope; agency manages releases within limits"},
+  {"id": "A3", "name": "Maryland Benefits monthly product reviews and pilot set-asides", "kind": "case", "apt": true, "note": "Iterative review in a state benefits programme"},
+  {"id": "A4", "name": "New Jersey Office of Innovation codified in state law", "kind": "institution", "apt": true, "note": "Trust built through results, then made permanent"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Responsibility for services is legitimately shared between agencies and central IT, so a single owner is unrealistic", "resolved": true, "raised_by_paper": true, "how": "Shared work is accepted but ownership must be clear enough for someone to be accountable"},
+  {"id": "O2", "ref": "OB-1068", "resolved": true, "raised_by_paper": true, "how": "Legislature approves purpose and scope while agency manages releases, with monthly reviews making progress legible"},
+  {"id": "O3", "ref": "OB-1119", "resolved": true, "raised_by_paper": true, "how": "Aims only for enough in-house capability to direct vendors, not to hire every skill"},
+  {"id": "O4", "text": "Wider legal authority alone does not change how money is managed", "resolved": true, "raised_by_paper": true, "how": "Pairs authority with money, capability and trust"},
+  {"id": "O5", "text": "Recurring improvement budgets are the first thing cut in fiscal downturns, and the evidence that the ownership model improves outcomes is a handful of state anecdotes", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the strongest objection missed"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Sustaining the service after the initial investment ends requires something more", "where": "Introduction"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Funding ongoing teams and releasing money iteratively was already advised to state legislatures (P1, P4) and framed as a product model (P2). The 50-state fund review and the four-part ownership frame are a useful new synthesis and application.", "refs": ["P1", "P2", "P4", "K1"]},
+  "anchoring": {"score": 4, "reason": "Several working state precedents, each tied to a specific design point (lifecycle reserves, gated releases, product reviews, codified innovation office).", "refs": ["A1", "A2", "A3", "A4", "C3"]},
+  "mechanism": {"score": 4, "reason": "Concrete instruments (discovery funds, gated releases, depreciation reserves, portfolio oversight) linked by an ownership model, with existing state models to copy; no explicit test or evaluation design.", "refs": ["K1", "A1", "A2", "Q1"]},
+  "resilience": {"score": 3, "reason": "Answers shared ownership, accountability of flexible work, in-house capacity and authority, but not the fragility of recurring budgets in downturns or the thin outcome evidence.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Plain, practitioner policy report: short declarative sentences, state examples in lists, a named four-part framework, few intensifiers; reads human-written with consultant structure."}
+}

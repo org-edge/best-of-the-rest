@@ -1,0 +1,48 @@
+{
+  "source_id": "DA61", "scorer": "A", "read_depth": "full",
+  "first_public": "2017", "first_public_basis": "Yale Law Journal 126:1180 (2017) book review; no earlier preprint date confirmed",
+  "claims": [
+    {"id": "C1", "text": "The Norwegian Consumer Council showed the terms of the apps on a typical phone take over 24 hours to read aloud", "kind": "statistic",
+     "use": "Illustrates that notice and choice burdens individuals with impossible reading",
+     "verdict": "fits", "note": "The May 2016 read-aloud of a standard phone's app terms ran about 32 hours or more",
+     "sources": [{"url": "https://www.forbrukerradet.no/side/the-consumer-council-and-friends-read-app-terms-for-32-hours/", "title": "The Consumer Council and friends read app terms for 32 hours (Forbrukerradet)", "date": "2016-05-25", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0912", "use": "Premise that notice and choice cannot carry meaningful consent, motivating a trust-based alternative"},
+    {"id": "C3", "text": "Law is not too slow to build trust: recent reforms such as California's warrant requirement for electronic data (CalECPA) show progress", "kind": "precedent",
+     "use": "Answers the objection that self-help like obfuscation is needed because law will not act",
+     "verdict": "fits", "note": "CalECPA, signed Oct 2015, requires a warrant for most government access to electronic information",
+     "sources": [{"url": "https://www.goodwinlaw.com/en/insights/publications/2015/10/10_14_15-california-enacts-calecpa-requiring-a-search-warrant-to-obtain-or-access-users-electronic", "title": "California Enacts CalECPA (Goodwin)", "date": "2015-10-14", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Richards and Hartzog, Taking Trust Seriously in Privacy Law (19 Stan. Tech. L. Rev. 431)", "url": "https://law.stanford.edu/publications/taking-trust-seriously-in-privacy-law/", "date": "2016-10-01", "relation": "The authors' own earlier statement of privacy as enabling trust, with loyalty as a new principle; the review restates it as a reply to obfuscation", "found_by": "terms"},
+    {"id": "P2", "title": "Balkin, Information Fiduciaries and the First Amendment", "url": "", "date": "2016", "relation": "Fiduciary duties of care and loyalty for data collectors, which the review adopts as one legal route", "found_by": "graph"},
+    {"id": "P3", "title": "Brunton and Nissenbaum, Obfuscation: A User's Guide for Privacy and Protest", "url": "", "date": "2015", "relation": "The book under review; its self-help model is the foil", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Trust-based privacy (honest, discreet, protective, loyal data stewards)", "description": "Privacy law aimed at making information relationships trustworthy through duties of honesty, discretion, protection and loyalty, rather than individual notice, choice or self-help", "relation": "extends"},
+    {"id": "K2", "ref": "K-0377", "relation": "extends"},
+    {"id": "K3", "name": "Obfuscation as privacy self-help", "description": "Individuals add misleading or noisy data to defeat surveillance and profiling", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1370", "apt": true, "note": "Confidentiality duties of doctors and lawyers as the model for discretion"},
+    {"id": "A2", "ref": "PR-0728", "apt": true, "note": "Fiduciary law as the source of loyalty duties"},
+    {"id": "A3", "name": "California Electronic Communications Privacy Act (CalECPA, 2015)", "kind": "institution", "apt": true, "note": "Warrant requirement as legal trust-building"},
+    {"id": "A4", "name": "Apple's 2016 resistance to the FBI's demand to unlock an iPhone", "kind": "case", "apt": true, "note": "Firm voluntarily acting as a protective, loyal steward"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Obfuscation is good enough as privacy protection", "resolved": true, "raised_by_paper": true, "how": "It is individualistic, leaves power imbalances intact and can be used by the powerful"},
+    {"id": "O2", "text": "Obfuscation empowers the weak against powerful watchers", "resolved": true, "raised_by_paper": true, "how": "It depends on trusted designers and confederates, and bad data corrodes social trust"},
+    {"id": "O3", "text": "Law is too slow to protect privacy, so self-help is needed", "resolved": true, "raised_by_paper": true, "how": "Cites CalECPA, FTC enforcement, state laws and attorneys general"},
+    {"id": "O4", "text": "Duties of loyalty conflict with data-driven advertising business models and duties to shareholders, so firms will resist them", "resolved": false, "raised_by_paper": false, "how": "Only conceded that some firms will pursue 'data strip mining'"},
+    {"id": "O5", "text": "Trust can be misplaced and betrayed, producing lasting distrust", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limit"}
+  ],
+  "quotes": [{"id": "Q1", "text": "privacy's trust gap", "where": "title and Part III"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely restates the authors' 2016 trust framework and Balkin's information fiduciaries as a reply to the obfuscation book; the four-duty list and the first-best/second-best contrast add little beyond them.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt precedents in professional confidentiality, fiduciary law, CalECPA and corporate resistance to government demands.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Names routes (FTC unfairness, a baseline federal law, information fiduciaries, breach-of-confidence tort) but not how duties would be defined or enforced.", "refs": ["K1", "K2"]},
+    "resilience": {"score": 3, "reason": "Answers the case for obfuscation and the 'law is too slow' objection, but the business-model conflict with loyalty is left open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Law review book review; confident, readable prose with coined phrases ('trust gap', 'data strip mining'), some rhetorical contrasts."}
+}

@@ -1,0 +1,56 @@
+{
+ "source_id": "DL29", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-12-09", "first_public_basis": "Abundance Project Substack post date",
+ "claims": [
+  {"id": "C1", "text": "In Gallup's 2025 survey 64% said the federal government has great power to improve lives but only 31% trusted it to act in society's interest, with state and local government trusted and rated effective more often",
+   "kind": "statistic", "use": "the paradox of a powerful but distrusted state, and the case for starting locally",
+   "verdict": "fits", "note": "Gallup Aug 2025: 64% great deal of power; 31% trust federal vs 50% state/local; 51% vs 62-63% effective.",
+   "sources": [{"url": "https://news.gallup.com/poll/693446/federal-government-least-trusted-act-society-interest.aspx", "title": "Gallup, Federal government least trusted to act in society's interest", "date": "2025-08-19", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Columbus, Ohio's first participatory budget reserves $9 million of capital funding, $1 million for each of nine council districts",
+   "kind": "precedent", "use": "worked example of citizens setting priorities locally",
+   "verdict": "fits", "note": "Axios confirms $9M from the capital budget across nine districts; a small share of a $2.9B capital budget.",
+   "sources": [{"url": "https://www.axios.com/local/columbus/2026/07/06/city-council-participatory-budget-9-million", "title": "Axios Columbus, New Columbus program lets residents decide the budget", "date": "2026-07-06", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Distrust of government produces more safeguards, which cause more failures, which justify still more safeguards",
+   "kind": "causal", "use": "the vicious circle that civic abundance is meant to break",
+   "verdict": "unverifiable", "note": "Stated as a mechanism without evidence; a theoretical argument (Fukuyama, Bagley) rather than a tested finding."},
+  {"id": "C4", "text": "Unmet desire for agency drives people toward partisan tribalism and eventually an appetite for extraordinary executive power",
+   "kind": "causal", "use": "why giving citizens real local power matters beyond service delivery",
+   "verdict": "unverifiable", "note": "Unsourced causal claim; no evidence offered."}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Fukuyama, Political Order and Political Decay (vetocracy)", "url": "", "date": "2014-09", "relation": "Source of the vetocracy diagnosis the post adopts. Named, not linked.", "found_by": "terms"},
+  {"id": "P2", "title": "Fung and Wright, Deepening Democracy: Empowered Participatory Governance", "url": "", "date": "2003", "relation": "Citizens set priorities and monitor, officials implement under accountable autonomy; the core of the post's model. Not cited.", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Dunkelman, Why Nothing Works", "url": "", "date": "2025-02", "relation": "Argues progressive localism and participation created veto points; the post answers by moving participation upstream. Not cited.", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Klein and Thompson, Abundance", "url": "", "date": "2025-03", "relation": "The abundance frame the series extends to civic life. Not cited.", "found_by": "vocabulary"},
+  {"id": "P5", "title": "Fukuyama, Why American Governments Can't Get Things Done (Persuasion)", "url": "https://www.persuasion.community/p/why-american-governments-cant-get", "date": "2026-02-18", "relation": "Same diagnosis (veto points, delegate authority with accountability); the post adds citizen priority-setting.", "source_ref": "SC28", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Civic abundance", "description": "Giving citizens bounded but real power to set priorities and judge results while officials get clear authority to execute, with subsidiarity and local accountability, as an alternative to both vetocracy and technocracy", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0446", "relation": "extends"},
+  {"id": "K3", "ref": "K-0559", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Columbus 'Our Voice, Our Choice' participatory budget (2025-26)", "kind": "institution", "apt": true, "note": "Real but new and small."},
+  {"id": "A2", "name": "Tocqueville's New England townships", "kind": "analogy", "apt": true, "note": "Self-government as school of citizenship."}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1276", "resolved": false, "raised_by_paper": true, "how": "Proposes legal bounds and upstream visioning, but no mechanism stops organised opponents vetoing projects later."},
+  {"id": "O2", "ref": "OB-0803", "resolved": false, "raised_by_paper": true, "how": "Acknowledges activist domination of PB; suggests representative selection without detail."},
+  {"id": "O3", "ref": "OB-0795", "resolved": false, "raised_by_paper": true, "how": "Offers broader participation methods and practical support; no evidence they work."},
+  {"id": "O4", "text": "Technocratic delivery is faster, so adding citizen participation will slow delivery further", "resolved": true, "raised_by_paper": true, "how": "Argues participation is confined to priority-setting and judging results, with officials free to execute, so it adds legitimacy without new vetoes."},
+  {"id": "O5", "text": "Participatory budgets control a tiny share of spending, so they cannot give citizens meaningful agency at scale", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "America has democratized obstruction more successfully than authorship", "where": "diagnosis"},
+  {"id": "Q2", "text": "Self-government cannot be outsourced", "where": "conclusion"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Joins the vetocracy/abundance critique with empowered participatory governance; the split of citizen authorship from official execution is a useful reframing, not a new institution.", "refs": ["P2", "P3", "P5", "K1"]},
+  "anchoring": {"score": 3, "reason": "One apt live precedent (Columbus PB) and a classic analogy; no evidence from places where upstream participation reduced vetoes.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 3, "reason": "Sketches visioning, PB, standing assemblies and clear execution authority; how vetoes are actually removed and who binds officials are missing.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 2, "reason": "Raises the main objections and answers the technocracy one; NIMBY veto, activist capture, unequal participation and small scale stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Movement essay in a series; aphorisms, 'not X but Y' contrasts, paired rhetorical questions, even paragraphs, no byline."}
+}

@@ -1,0 +1,52 @@
+{
+  "source_id": "DA32", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-09", "first_public_basis": "FAS/Day One Project PDF upload path and stated date, September 2021",
+  "claims": [
+    {"id": "C1", "text": "OMB had not issued the implementation guidance on comprehensive data inventories that the OPEN Government Data Act required by July 2019, stalling agency compliance", "kind": "empirical",
+     "use": "Key diagnosis behind the executive and legislative recommendations to force the Phase II guidance",
+     "verdict": "fits", "note": "GAO (reported October 2020) found OMB had missed the July 2019 guidance deadline and had no release timeline",
+     "sources": [{"url": "https://www.nextgov.com/digital-government/2020/10/omb-behind-schedule-open-data-initiatives-gao-says/169197/?oref=ng-next-story", "title": "OMB Behind Schedule on Open Data Initiatives, GAO Says (Nextgov)", "date": "2020-10-13", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "McKinsey estimates open data could generate over $3 trillion a year across seven sectors", "kind": "statistic",
+     "use": "Headline estimate of the economic value of opening data",
+     "verdict": "fits", "note": "MGI (2013) gives $3-5 trillion a year across seven sectors; note it is global and includes shared private data, not US federal data alone",
+     "sources": [{"url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/open-data-unlocking-innovation-and-performance-with-liquid-information", "title": "Open data: Unlocking innovation and performance with liquid information (McKinsey Global Institute)", "date": "2013-10-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Over half of agencies did not post data governance materials by the 31 January 2020 Federal Data Strategy deadline, and 2,258 datasets from posting agencies remained non-public", "kind": "statistic",
+     "use": "Evidence that agency compliance with existing open data mandates is lagging",
+     "verdict": "unverifiable", "note": "The Federal Data Strategy progress pages opened show milestones and deadlines but neither figure; no other source found",
+     "sources": [{"url": "https://strategy.data.gov/2020/progress/", "title": "Federal Data Strategy 2020 Action Plan progress", "date": "2021-01-29", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Commission on Evidence-Based Policymaking, The Promise of Evidence-Based Policymaking", "url": "", "date": "2017-09", "relation": "Proposed the National Secure Data Service and agency data leadership; the playbook repackages these for 2021 with staffing and funding levers", "found_by": "snowball"},
+    {"id": "P2", "title": "OMB M-13-13 Open Data Policy and Project Open Data", "url": "", "date": "2013-05", "relation": "Earlier federal open data mandate with inventories and data.gov listings", "found_by": "institution"},
+    {"id": "P3", "title": "Federal Data Strategy 2020 Action Plan", "url": "https://strategy.data.gov/action-plan/", "date": "2019-12-23", "relation": "Sets most of the agency actions the playbook asks leaders to enforce", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "National Secure Data Service", "description": "A federal service that links and provides privacy-protected access to government data for statistical and evidence-building use, as proposed by the Evidence Commission", "relation": "describes"},
+    {"id": "K2", "name": "Leadership levers for federal open data", "description": "Driving open data through a PMA cross-agency priority goal, a dedicated deputy CTO, TMF funding, a data science job series and tours of duty, overdue OMB guidance and appropriations", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0521", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "OPEN Government Data Act and Foundations for Evidence-Based Policymaking Act (2018)", "kind": "institution", "apt": true, "note": "The statutory base the recommendations build on"},
+    {"id": "A2", "name": "Technology Modernization Fund", "kind": "institution", "apt": true, "note": "Existing incremental funding route proposed for open data projects"},
+    {"id": "A3", "name": "Federal prize and ideation competitions (Obama era)", "kind": "institution", "apt": true, "note": "Used as the model for identifying high-priority datasets"},
+    {"id": "A4", "name": "IPA and direct-hire 'tour of duty' technical hiring", "kind": "institution", "apt": true, "note": "Existing hiring flexibilities for data talent"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Open data mandates are unfunded, so agencies cannot resource them", "resolved": true, "raised_by_paper": true, "how": "Appropriations lines and TMF applications"},
+    {"id": "O2", "text": "Opening data risks exposing personal information and agencies lack privacy expertise", "resolved": true, "raised_by_paper": true, "how": "Rotational NSF privacy researchers, CISA and FedRAMP guidance and a National Secure Data Service for sensitive data"},
+    {"id": "O3", "text": "Agencies prioritise mission work over publishing and maintaining data", "resolved": false, "raised_by_paper": true, "how": "An unspecified incentive programme"},
+    {"id": "O4", "text": "Published government datasets are often little used, so supply-side opening may not deliver the promised value", "resolved": false, "raised_by_paper": false, "how": "Not addressed; value is taken from the McKinsey estimate"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Unsophisticated and messy data is useless.", "where": "Quality challenge"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Assembles levers already in the Evidence Commission report, M-13-13 and the Federal Data Strategy; the contribution is packaging and assigning owners.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt US precedents for nearly every recommendation (statutes, TMF, hiring flexibilities, prize competitions).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Twenty concrete actions with named owners, but no sequencing, priorities or measures of success, and incentives for agencies are left vague.", "refs": ["K2", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers funding and privacy objections, but not agency incentives or the risk that opened data goes unused.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Policy playbook format: numbered recommendations, FAQ, challenge headings, bureaucratic register, footnoted."}
+}

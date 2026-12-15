@@ -1,0 +1,251 @@
+{
+ "source_id": "PL01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-01",
+ "first_public_basis": "Yale Law Journal 126(3), January 2017",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Amazon priced bestselling e-books at $9.99, below wholesale cost, and held about 90% of the e-book market in 2009",
+   "kind": "empirical",
+   "use": "main case of below-cost pricing to win a market",
+   "verdict": "fits",
+   "note": "Estimated losses of $3-4 per bestseller and 90% share in 2009; DOJ's view that the e-book line was profitable overall is engaged in the paper.",
+   "sources": [
+    {
+     "url": "https://tidbits.com/2013/07/10/explaining-the-apple-ebook-price-fixing-suit/",
+     "title": "TidBITS: Explaining the Apple ebook price fixing suit",
+     "date": "2013-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Amazon cut baby-product prices to undercut Diapers.com at heavy loss, then acquired its parent Quidsi (about $540-545 million) and the FTC cleared the deal",
+   "kind": "empirical",
+   "use": "main case of predation followed by acquisition",
+   "verdict": "fits",
+   "note": "Later-released Amazon emails confirm a plan to weaken Quidsi on price before buying it for $545 million.",
+   "sources": [
+    {
+     "url": "https://www.bloomberg.com/news/articles/2020-07-29/amazon-emails-show-effort-to-weaken-diapers-com-before-buying-it",
+     "title": "Bloomberg: Amazon emails show effort to weaken Diapers.com before buying it",
+     "date": "2020-07",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://fortune.com/2010/11/06/amazon-to-buy-diapers-com-for-540-million/",
+     "title": "Fortune: Amazon to buy Diapers.com for $540 million",
+     "date": "2010-11",
+     "stance": "context",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Since Brooke Group (1993), the recoupment requirement has made predatory pricing claims almost impossible to win",
+   "kind": "causal",
+   "use": "why current doctrine cannot reach platform predation",
+   "verdict": "fits",
+   "note": "DOJ 2008 report cites the accepted wisdom that no plaintiff had won a verdict since Brooke Group, with some later wins and settlements; before 1993 plaintiffs won most cases.",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/archives/atr/competition-and-monopoly-single-firm-conduct-under-section-2-sherman-act-chapter-4",
+     "title": "DOJ, Competition and Monopoly: Single-Firm Conduct, ch. 4 (2008, withdrawn 2009)",
+     "date": "2008-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Robert Bork, The Antitrust Paradox",
+   "url": "",
+   "date": "1978",
+   "relation": "The consumer-welfare framework the article critiques. Cited and engaged.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Robert Pitofsky, The Political Content of Antitrust",
+   "url": "",
+   "date": "1979",
+   "relation": "Non-economic, structural goals of antitrust; the article applies them to platforms. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Barry Lynn, Cornered: The New Monopoly Capitalism",
+   "url": "",
+   "date": "2010",
+   "relation": "Popular case for structural antitrust against dominant retailers; the article supplies the doctrinal argument. Cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Tim Wu, The Master Switch (separations principle for information industries)",
+   "url": "",
+   "date": "2010",
+   "relation": "Structural separation of information-network layers; the article applies separation to platform and retail lines.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Ezrachi and Stucke, Virtual Competition",
+   "url": "",
+   "date": "2016",
+   "relation": "Algorithmic pricing and platform power harms beyond price; contemporaneous complement.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P6",
+   "title": "US House Judiciary Subcommittee, Investigation of Competition in Digital Markets",
+   "url": "",
+   "date": "2020-10",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Structuralist antitrust for dominant platforms",
+   "description": "Assess platform power by market structure and the competitive process rather than short-run consumer prices, with a presumption of predation for below-cost pricing by dominant platforms and structural separation of platforms from businesses that depend on them",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Brooke Group v. Brown & Williamson (1993) recoupment test",
+   "kind": "case",
+   "apt": true,
+   "note": "Doctrine critiqued, described accurately."
+  },
+  {
+   "id": "A2",
+   "name": "Amazon-Quidsi (Diapers.com) acquisition (2010)",
+   "kind": "case",
+   "apt": true,
+   "note": "Predation-then-acquisition example."
+  },
+  {
+   "id": "A3",
+   "name": "Amazon e-book pricing and US v. Apple",
+   "kind": "case",
+   "apt": true,
+   "note": "Below-cost pricing case."
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0211",
+   "apt": true,
+   "note": "Common-carrier and utility regimes offered as an alternative."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Low prices benefit consumers, so platform pricing that lowers prices is not an antitrust harm",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows harms to quality, choice, suppliers and concentration that price tests miss."
+  },
+  {
+   "id": "O2",
+   "text": "Investor-funded losses are rational and cannot be recouped in contestable online markets",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Investor backing signals expected recoupment; recoupment can come through other lines, personalised pricing and fees."
+  },
+  {
+   "id": "O3",
+   "text": "Rivals are one click away, so online dominance is fragile",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cites switching costs, habit and Prime lock-in."
+  },
+  {
+   "id": "O4",
+   "text": "A presumption of predation would chill legitimate discounting and scale-building (false positives)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Business-justification defences screen out matching competitors and scale building."
+  },
+  {
+   "id": "O5",
+   "text": "Public-utility regulation of platforms invites rent-seeking and regulatory capture",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges the historical critique; notes renewed interest only."
+  },
+  {
+   "id": "O6",
+   "text": "A structure-based standard lacks an administrable limiting principle and invites arbitrary or politicised enforcement",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Antitrust law and competition policy should promote not welfare but competitive markets.",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Structural antitrust goals (Pitofsky), structural separation (Wu) and populist critique (Lynn) preceded it, but applying predation-without-recoupment and line-of-business separation to platform economics is a new doctrinal synthesis.",
+   "refs": [
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt cases (Brooke Group, Quidsi, e-books) and utility and common-carrier regimes used accurately.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Specific doctrinal changes (presumption with share thresholds, merger review for data, separation of retail and marketplace, nondiscrimination) with a path through courts and enforcers.",
+   "refs": [
+    "K1",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the main consumer-welfare defences, but leaves capture under utility regulation and the administrability of a structural standard open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Law-review note; dense footnoting, measured tone, occasional memorable lines ('marched toward monopoly')."
+ }
+}

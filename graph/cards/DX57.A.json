@@ -1,0 +1,56 @@
+{
+  "source_id": "DX57", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-05", "first_public_basis": "BIS publication page dated 29 May 2026",
+  "claims": [
+    {"id": "C1", "text": "Open finance frameworks exist in about 95 jurisdictions, each with its own standards and rules", "kind": "statistic",
+     "use": "Establishes the fragmentation problem the layer solves",
+     "verdict": "fits", "note": "CCAF 2024 global open banking/finance report covers 95 jurisdictions",
+     "sources": [{"url": "https://www.jbs.cam.ac.uk/2024/open-banking-and-finance-gain-global-momentum/", "title": "CCAF: Open banking and finance gain global momentum", "date": "2024-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A prototype linking five jurisdictions' open finance networks through a neutral layer showed secure cross-border data portability is technically feasible without changing domestic frameworks", "kind": "empirical",
+     "use": "The project's main finding",
+     "verdict": "fits", "note": "Confirmed by a participating central bank; feasibility is technical only, in a sandbox with synthetic data, which the report states",
+     "sources": [{"url": "https://www.centralbank.ae/media/az4j0hdi/cbuae-completes-project-aperta-transforming-cross-border-open-finance-en.pdf", "title": "CBUAE: completes Project Aperta", "date": "2026-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Interoperability layers can reduce the need for broad regulatory convergence across jurisdictions", "kind": "causal",
+     "use": "Policy case for the network-of-networks approach over harmonisation",
+     "verdict": "overstated", "note": "Holds for message and data-model translation, as in Nexus, but the report's own list of needed legal changes (TPP recognition, liability, consent portability, localisation) shows live use still needs substantial legal alignment",
+     "sources": [{"url": "https://bis.org/publ/othp39.htm", "title": "BIS: Nexus, a blueprint for instant cross-border payments", "date": "2021-07", "stance": "context", "read": true},
+                 {"url": "https://www.centralbank.ae/media/az4j0hdi/cbuae-completes-project-aperta-transforming-cross-border-open-finance-en.pdf", "title": "CBUAE: completes Project Aperta", "date": "2026-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "BIS Innovation Hub and MAS, Nexus: a blueprint for instant cross-border payments", "url": "https://bis.org/publ/othp39.htm", "date": "2021-07", "relation": "Same hub-and-translation 'integrate once' model for linking domestic instant payment systems; Aperta transposes it to consented account data and trade documents", "found_by": "vocabulary"},
+    {"id": "P2", "title": "UPI-PayNow bilateral linkage", "url": "", "date": "2023-02", "relation": "Bilateral linkage of domestic rails; Aperta generalises to multilateral data sharing", "found_by": "graph"},
+    {"id": "P3", "title": "Japan G20 Osaka 'Data Free Flow with Trust'", "url": "", "date": "2019-06", "relation": "Policy concept of trusted cross-border data flows via interoperable rules rather than harmonisation; Aperta is a concrete financial-sector instance", "found_by": "vocabulary"},
+    {"id": "P4", "title": "OpenID Foundation, OpenID Federation specification drafts", "url": "", "date": "2019", "relation": "Federated trust model Aperta keeps as Option 4", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Network of networks for open finance", "description": "A neutral cross-border layer (trust registry mirroring domestic TPP registrations, discovery, translation, encryption) that links domestic open finance schemes without changing them; consent stays domestic and the layer acts as processor", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0022", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "BIS Project Nexus (instant payments interlinking)", "kind": "institution", "apt": true, "note": "Direct architectural template"},
+    {"id": "A2", "ref": "PR-0760", "apt": true, "note": "Domestic directory-based open banking network linked by Aperta"},
+    {"id": "A3", "ref": "PR-0043", "apt": true, "note": "Consent-based domestic data sharing network linked by Aperta"},
+    {"id": "A4", "ref": "PR-0816", "apt": true, "note": "Working cross-border linkage of domestic rails"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Cross-border consent and data-controller roles are unclear when data leaves the domestic scheme", "resolved": true, "raised_by_paper": true, "how": "Consent stays in domestic journeys; the layer never stores consent and acts only as processor"},
+    {"id": "O2", "ref": "OB-0040", "resolved": true, "raised_by_paper": true, "how": "Trust registry mirroring domestic accreditation, certificates and end-to-end encryption"},
+    {"id": "O3", "text": "TPPs lack cross-border legal recognition and there is no liability or redress framework across jurisdictions", "resolved": false, "raised_by_paper": true, "how": "Listed as legal work needed before live use"},
+    {"id": "O4", "text": "Data localisation and sovereignty rules may bar the flows", "resolved": false, "raised_by_paper": true, "how": "Listed, no route proposed"},
+    {"id": "O5", "text": "A central aggregator creates a single point of failure and an operator whose funding and governance are undecided", "resolved": false, "raised_by_paper": true, "how": "Sketches operator options and a federated Option 4 pilot, no choice made"},
+    {"id": "O6", "text": "A synthetic-data sandbox shows nothing about live demand, performance or whether banks will join without a mandate", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "never stores or transfers the consent object itself", "where": "consent design"},
+    {"id": "Q2", "text": "Code libraries are static and not updated as part of the project", "where": "limitations"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Transposes Nexus's hub-and-translation model and DFFT-style interoperability to open finance data; a new application with a tested design, not a new mechanism.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Builds explicitly on working domestic schemes and the Nexus and UPI-PayNow linkages, all apt; these anchor the design but are not yet evidence for cross-border data sharing.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 5, "reason": "Specified architecture (trust registry, discovery, translation, encryption, consent handling), reference code tested by 21 organisations, and a stated pilot path through a small jurisdiction coalition.", "refs": ["K1", "C2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Resolves consent and security objections in the design, names but leaves open legal recognition, liability, localisation and operator governance, and does not address uptake without mandates.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Technical institutional report: numbered options, diagrams, cautious register, no rhetoric."}
+}

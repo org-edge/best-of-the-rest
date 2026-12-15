@@ -1,0 +1,55 @@
+{
+  "source_id": "PL24", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-06-28", "first_public_basis": "AAI publication date on the paper",
+  "claims": [
+    {"id": "C1", "text": "Section 2 monopolisation cases against dominant tech firms are slow and uncertain; US v. IBM ran 13 years before being dropped", "kind": "precedent",
+     "use": "Grounds the finding that structural remedies through litigation are unlikely and breakups need legislation",
+     "verdict": "fits", "note": "Filed January 1969, trial from 1975, withdrawn January 1982 as without merit",
+     "sources": [{"url": "https://www.historyofinformation.com/detail.php?id=923", "title": "The Antitrust Case, U.S. v. IBM, is Tried and Eventually Withdrawn", "date": "2020", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The FTC's Google investigation ended without a case, with only voluntary commitments", "kind": "precedent",
+     "use": "Shows antitrust enforcement against self-preferencing is uncertain, supporting the call to amend the law",
+     "verdict": "fits", "note": "FTC closed the search-bias inquiry in January 2013; Google gave voluntary commitments on scraping, multihoming and APIs",
+     "sources": [{"url": "https://www.ftc.gov/sites/default/files/documents/public_statements/statement-commission-regarding-googles-search-practices/130103brillgooglesearchstmt.pdf", "title": "FTC Statement regarding Google's search practices", "date": "2013-01-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "About 210 million people worldwide suffer from pathological internet or social media use", "kind": "statistic",
+     "use": "Sizes the addiction-by-design harm the paper ranks as the hardest for antitrust",
+     "verdict": "unverifiable", "note": "The figure traces to Longstreet and Brooks (2017), whose abstract states it as an estimate without giving a source or method",
+     "sources": [{"url": "https://ideas.repec.org/a/eee/teinso/v50y2017icp73-77.html", "title": "Longstreet and Brooks, Life satisfaction: A key to managing internet and social media addiction (2017)", "date": "2017", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Stigler Committee on Digital Platforms, Final Report", "url": "https://www.chicagobooth.edu/research/stigler/news-and-media/committee-on-digital-platforms-final-report", "date": "2019-09", "relation": "Already argued antitrust alone is insufficient for platform harms (privacy, media, political power) and proposed a complementary Digital Authority", "found_by": "institution"},
+    {"id": "P2", "title": "Furman et al., Unlocking Digital Competition", "url": "https://www.gov.uk/government/publications/unlocking-digital-competition-report-of-the-digital-competition-expert-panel", "date": "2019-03", "relation": "Paired competition enforcement with an ex ante digital markets unit", "found_by": "institution"},
+    {"id": "P3", "title": "US House Judiciary Subcommittee, Investigation of Competition in Digital Markets", "url": "https://judiciary.house.gov/uploadedfiles/competition_in_digital_markets.pdf", "date": "2020-10", "relation": "Proposed amending antitrust law (self-preferencing, structural separation) for the same firms", "found_by": "snowball"},
+    {"id": "P4", "title": "Lina Khan, Amazon's Antitrust Paradox", "url": "https://www.yalelawjournal.org/note/amazons-antitrust-paradox", "date": "2017-01", "relation": "Argued consumer-welfare antitrust misses non-price platform harms", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Uncertainty framework for antitrust fitness on digital harms", "description": "Judge whether antitrust can deter and remedy a given digital harm by five variables: market failure, welfare trade-offs from lawful competition, detectability of a forced wealth transfer, price versus non-price harm, and whether effects are commensurable and aligned", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0516", "relation": "describes"},
+    {"id": "K3", "ref": "K-0470", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0710", "apt": true, "note": "Shows Section 2 breakup remedies are hard to sustain"},
+    {"id": "A2", "name": "United States v. IBM (1969-1982)", "kind": "case", "apt": true, "note": "Long, failed monopolisation case"},
+    {"id": "A3", "name": "FTC Google search investigation closed with commitments (2013)", "kind": "case", "apt": true, "note": "Self-preferencing enforcement ending without a case"},
+    {"id": "A4", "name": "FTC $5 billion Facebook privacy order (2019)", "kind": "case", "apt": true, "note": "Privacy handled through consumer protection rather than antitrust"},
+    {"id": "A5", "name": "High-tech employee no-poach case (US v. Adobe et al., 2010)", "kind": "case", "apt": true, "note": "Antitrust reaching labour harms in tech"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1100", "resolved": true, "raised_by_paper": true, "how": "Agrees privacy needs its own law but shows plausible non-price antitrust claims still deter"},
+    {"id": "O2", "text": "Qualitative non-price harms are too speculative for courts to assess under antitrust", "resolved": true, "raised_by_paper": true, "how": "Argues viable but uncertain cases still deter and settle, while pairing them with regulation"},
+    {"id": "O3", "text": "New regulators or rules for digital harms will be captured or slow to adapt, so case-by-case antitrust is the safer tool", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-1101", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "cannot rely on current antitrust law alone", "where": "Labor section recommendations"},
+    {"id": "Q2", "text": "Antitrust litigation must be paired with existing or new complementary laws", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The conclusion that antitrust needs complementary regulation was in Stigler, Furman and the House report; the paper adds a five-variable uncertainty framework applied consistently across eight harms.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt case precedents for each limit it identifies: Microsoft and IBM on remedies, FTC Google and Facebook on enforcement, the no-poach case on labour.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "The framework is a diagnostic tool; the 'actionable agenda' stays general (explore alternatives, amend law, legislate breakups) with no specific statutory or institutional design.", "refs": ["K1", "Q1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Engages the speculative-harm and privacy-law objections, but does not weigh the capture and design risks of the regulatory alternatives it recommends or the two-sided-market (Amex) barrier.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Legal policy paper: repeated section template, tables of findings, cautious hedged prose, heavy footnoting."}
+}

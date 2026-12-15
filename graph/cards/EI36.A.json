@@ -1,0 +1,187 @@
+{
+ "source_id": "EI36",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-02-03",
+ "first_public_basis": "Substack guest post date (same day as the Issue One report it summarises)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "About half of chief local election officials in 11 Western states (over 250 people) have left since November 2020, with departures in 211 of 414 counties",
+   "kind": "statistic",
+   "use": "The headline evidence of a turnover crisis",
+   "verdict": "fits",
+   "note": "Matches Issue One's report: 50%, more than 250 people, 211 of 414 counties, data through November 2025",
+   "sources": [
+    {
+     "url": "https://issueone.org/articles/turning-the-tide-on-turnover/",
+     "title": "Turning the Tide on Turnover (Issue One)",
+     "date": "2026-02-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Officials are leaving because of threats, harassment, stress and scrutiny that have not eased since 2020",
+   "kind": "causal",
+   "use": "Links turnover to hostility, which motivates the protection proposals",
+   "verdict": "overstated",
+   "note": "The report shows widespread intimidation and harassment, but about 76% of departures were voluntary, mostly for personal reasons, and it gives no share attributable to threats",
+   "sources": [
+    {
+     "url": "https://issueone.org/articles/turning-the-tide-on-turnover/",
+     "title": "Turning the Tide on Turnover (Issue One)",
+     "date": "2026-02-03",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0966",
+   "use": "Departures take institutional knowledge with them, so turnover harms election quality"
+  },
+  {
+   "id": "C4",
+   "text": "The SAVE Act and similar bills would require documentary proof of citizenship at registration, an unfunded mandate, though states already verify voters' identity and citizenship",
+   "kind": "empirical",
+   "use": "Grounds the authors' opposition to the bills as costly and unnecessary",
+   "verdict": "overstated",
+   "note": "The documentary-proof requirement and lack of funding fit, but states' citizenship check at registration is mainly an attestation under penalty of perjury, not verification",
+   "sources": [
+    {
+     "url": "https://campaignlegal.org/sites/default/files/2025-02/SAVE%20Act%20explainer%20for%20state%20partners_formatted.pdf",
+     "title": "SAVE Act explainer for state partners (Campaign Legal Center)",
+     "date": "2025-02",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The High Cost of High Turnover (Issue One)",
+   "url": "https://issueone.org/articles/the-high-cost-of-high-turnover",
+   "date": "2023-09",
+   "relation": "Same organisation's earlier turnover study and recommendations; the post updates the numbers",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Local Election Officials Survey (Brennan Center)",
+   "url": "",
+   "date": "2024-04",
+   "relation": "Documents threats and expected departures and recommends protection and funding",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0538",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0452",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0563",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Issue One Western-states turnover study (2020-2025)",
+   "kind": "case",
+   "apt": true,
+   "note": "The evidence base itself"
+  },
+  {
+   "id": "A2",
+   "name": "Attack on a rural Colorado county clerk's office",
+   "kind": "case",
+   "apt": true,
+   "note": "Illustrates threats, anecdotally"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Documentary proof of citizenship is needed to keep noncitizens off the rolls",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues states already check identity and citizenship and the bills add unfunded cost on an unrealistic timeline"
+  },
+  {
+   "id": "O2",
+   "text": "Election official turnover was already high and rising before 2020, so recent departures may reflect retirements and normal churn rather than hostility",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Reports 76% voluntary departures without comparing pre-2020 rates"
+  },
+  {
+   "id": "O3",
+   "text": "Calls to fund election administration and cool rhetoric face fiscal limits and partisan incentives that the post does not address",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "have to have Teflon skin to work in this space",
+   "where": "quoting Karen Brinson Bell"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the authors' own 2023 turnover report and the Brennan Center's protection and funding recommendations with new numbers.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Rests on one regional data set and anecdotes; no working programme of protection or retention is cited as a model.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A list of goals (protect, fund, recruit, cool rhetoric, no unfunded mandates) with no design, cost or owner.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the citizenship-proof argument, though on an overstated premise, and leaves baseline turnover and funding feasibility open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Think-tank op-ed: urgent framing, statistics up front, bipartisan quotes, bulleted asks and a closing policy stance."
+ }
+}

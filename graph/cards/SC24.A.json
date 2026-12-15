@@ -1,0 +1,58 @@
+{
+  "source_id": "SC24", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-10-23", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The share of US government spending going to employee wages has fallen sharply since the mid-1970s (from about 34% to about 18%)", "kind": "statistic",
+     "use": "Core evidence that the US has shifted from doing work in-house to paying others",
+     "verdict": "fits", "note": "EPI/BEA series shows federal civilian compensation falling from about 12% of federal spending in 1970 to under 6% by 2019-2023, the same downward pattern; Smith's all-government wage series is a FRED ratio",
+     "sources": [{"url": "https://www.epi.org/chart/doge-2025-figure-2-stagnant-federal-employment-administers-more-federal-dollars-compensation-of-civilian-federal-employees-as-of-federal-government-expenditure-1948-2023/", "title": "EPI: compensation of civilian federal employees as % of federal expenditure, 1948-2023", "date": "2025", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "US governments spend roughly $850 billion a year (about 13% of government spending) through nonprofits, based on 2016 nonprofit revenue of $2.62 trillion with 32.3% from government", "kind": "statistic",
+     "use": "Sizes the outsourcing of state capacity to nonprofits",
+     "verdict": "overstated", "note": "The $2.62 trillion total fits, but the roughly one-third government share applies to public charities ($2.04 trillion), so the derivation inflates the figure (closer to $650-700 billion); the author flags it as rough",
+     "sources": [{"url": "https://urbaninstitute.github.io/nccs-legacy/briefs/sector-brief-2019", "title": "Urban Institute: The Nonprofit Sector in Brief 2019", "date": "2020-06", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-1008", "use": "Second Avenue Subway consultant share as evidence that outsourcing design and management raises costs"},
+    {"id": "C4", "ref": "CL-0976", "use": "Liscow et al.: higher-capacity state DOT staff linked to lower highway costs, the causal core of 'more bureaucrats cut costs'"},
+    {"id": "C5", "text": "Each dollar Medicare spends on monitoring/audits saves about $24-29, mainly by deterring low-value care", "kind": "empirical",
+     "use": "Shows the high return to hiring bureaucrats to oversee spending",
+     "verdict": "fits", "note": "Matches Shi's NBER paper; mechanism is deterrence",
+     "sources": [{"url": "https://www.nber.org/papers/w31559", "title": "Shi, Monitoring for Waste: Evidence from Medicare Audits (NBER w31559)", "date": "2023-08", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "John J. DiIulio Jr., Bring Back the Bureaucrats: Why More Federal Workers Will Lead to Better (and Smaller!) Government", "url": "https://www.templetonpress.org/books/bring-back-bureaucrats", "date": "2014", "relation": "Same thesis and slogan: flat federal headcount plus proxy administration via states, contractors and nonprofits; Smith adds transit, permitting and defence examples", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Donald F. Kettl, Government by Proxy: (Mis?)Managing Federal Programs", "url": "https://archive.org/details/governmentbyprox0000kett", "date": "1988", "relation": "Original account of federal work done through contractors, grantees and nonprofits and its accountability problems", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Francis Fukuyama, Political Order and Political Decay (vetocracy, US court-and-litigation governance)", "url": "https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay", "date": "2014", "relation": "Already argued US substitutes courts and litigation for bureaucratic capacity; Smith applies it to NEPA/CEQA", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Paul C. Light, The True Size of Government", "url": "https://www.brookings.edu/books/the-true-size-of-government/", "date": "1999", "relation": "Measured the 'shadow' federal workforce of contractors and grantees hidden behind flat headcount", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0446", "relation": "describes"},
+    {"id": "K2", "ref": "K-0403", "relation": "extends"},
+    {"id": "K3", "ref": "K-0466", "relation": "describes"},
+    {"id": "K4", "name": "Ministerial (as-of-right) permitting", "description": "Replace litigable discretionary environmental review with approval by officials who check compliance with codified standards, so capacity sits in bureaucrats rather than courts and citizen suits", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Japan's ministerial, as-of-right land-use and building approval", "kind": "institution", "apt": true, "note": "Working model of rule-based approval without litigation-driven review"},
+    {"id": "A2", "name": "French and Italian in-house transit engineering with low consultant shares", "kind": "case", "apt": true, "note": "Comparable projects at much lower cost with in-house capacity"},
+    {"id": "A3", "name": "WWII US production agencies (War Production Board and allied agencies)", "kind": "institution", "apt": true, "note": "Historical precedent for building bureaucratic capacity for industrial mobilisation"},
+    {"id": "A4", "name": "Medicare audit (RAC) monitoring", "kind": "institution", "apt": true, "note": "Measured return to in-house oversight staff"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1086", "resolved": true, "raised_by_paper": true, "how": "Consultant-share, DOT and nonprofit-oversight evidence that outsourcing raised costs and weakened control"},
+    {"id": "O2", "text": "Bureaucrats are budget-maximisers with perverse incentives, so more of them means waste", "resolved": false, "raised_by_paper": true, "how": "Argues nonprofits are harder to control, which shifts but does not answer the incentive problem"},
+    {"id": "O3", "ref": "OB-1088", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Civil service hiring, pay and firing rules limit quality, so adding headcount without personnel reform will not build capacity", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "ref": "OB-1089", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "America needs a better bureaucracy.", "where": "Conclusion"},
+    {"id": "Q2", "text": "That experiment has failed.", "where": "On post-1970s outsourcing"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The diagnosis (proxy government hollowing out capacity, courts substituting for bureaucrats) and the slogan come from Kettl, Light, Fukuyama and DiIulio; Smith's added value is a timely synthesis across transit, permitting, health and defence.", "refs": ["P1", "P2", "P3", "P4", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents in different fields: Japanese ministerial approval, French and Italian transit, Medicare audits and WWII production agencies.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A direction (hire, fund, insource, ministerial permits) with no plan for pay, hiring reform, financing or sequencing, and no pilot path.", "refs": ["K4", "Q1", "O4"]},
+    "resilience": {"score": 2, "reason": "Rebuts the efficiency-of-outsourcing claim with evidence but leaves the incentive objection open and misses correlational evidence, civil service rules and the politics of narrowing review.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Conversational blog essay: charts and links, pop-culture asides (Ghostbusters, Simpsons), short punchy slogans, first-person opinion; irregular paragraph lengths."}
+}

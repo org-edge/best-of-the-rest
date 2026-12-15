@@ -1,0 +1,42 @@
+{
+  "source_id": "PL47", "scorer": "A", "read_depth": "full", "first_public": "2024-01-29", "first_public_basis": "Kluwer Competition Law Blog post date",
+  "claims": [
+    {"id": "C1", "text": "Alternative app marketplaces on iOS in the EU need an Apple entitlement backed by a EUR 1 million stand-by letter of credit from an A-rated institution", "kind": "empirical", "use": "Shows Apple keeps an authorisation gate over rival marketplaces, the core of the 'still an orchestrator' thesis",
+     "verdict": "fits", "note": "TechCrunch's reading of Apple's terms confirms the EUR 1,000,000 letter of credit and entitlement",
+     "sources": [{"url": "https://techcrunch.com/2024/01/30/reading-the-fine-print-of-apples-dma-rules-25-things-app-developers-need-to-know/", "title": "TechCrunch: Reading the fine print of Apple's DMA rules", "date": "2024-01-30", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Under Apple's new EU terms the commission falls to 17% (10% for small businesses or later-year subscriptions), plus 3% for Apple payment processing, and developers cannot combine in-app purchase with alternative payments", "kind": "empirical", "use": "Basis for the argument that the opt-in terms steer developers back to Apple",
+     "verdict": "fits", "note": "Rates and the no-mixing rule match the published terms as reported",
+     "sources": [{"url": "https://techcrunch.com/2024/01/30/reading-the-fine-print-of-apples-dma-rules-25-things-app-developers-need-to-know/", "title": "TechCrunch: Reading the fine print of Apple's DMA rules", "date": "2024-01-30", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1130", "use": "Core Technology Fee can leave developers worse off, the first of the three main concerns"},
+    {"id": "C4", "ref": "CL-1002", "use": "Case-by-case interoperability requests decided by Apple keep gatekeeping power"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mandrescu, The ACM vs. Apple App Store - A Second Chance At Getting it Right (Kluwer Competition Law Blog)", "url": "https://legalblogs.wolterskluwer.com/competition-blog/the-acm-vs-apple-app-store-a-second-chance-at-getting-it-right/", "date": "2023-11-07", "relation": "Already showed Apple meeting an opening-up order with a near-unchanged commission and a no-mixing rule that neutralise the remedy; the post applies the same reading to the DMA plan, article by article", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0464", "relation": "extends"},
+    {"id": "K2", "ref": "K-0520", "relation": "describes"},
+    {"id": "K3", "ref": "K-0476", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0822", "apt": true, "note": "The DMA alternative app store regime is the object of analysis"},
+    {"id": "A2", "name": "Brussels effect of EU digital regulation", "kind": "analogy", "apt": true, "note": "Used to argue EU-only scope (browser engines) weakens global spillover"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Apple says about 99% of developers will pay the same or less under the new terms", "resolved": true, "raised_by_paper": true, "how": "Counters with the broad 'first annual install' definition covering reinstalls and updates, and a worked fee example"},
+    {"id": "O2", "text": "The EUR 1 million credit requirement and notarisation are legitimate anti-scam and security measures", "resolved": false, "raised_by_paper": true, "how": "Noted as some actors' view, not answered"},
+    {"id": "O3", "text": "The DMA lets gatekeepers take strictly necessary and proportionate measures and be paid for their IP, so fees and gates may be lawful", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: the legal room for fees under Art. 6(4) and 6(7) is not analysed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the demise of ecosystem orchestrators is nowhere near to be seen", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "An early article-by-article reading of Apple's plan, but the core insight, that Apple meets opening orders with fees and gates that neutralise them, was already made for the Dutch dating-app case.", "refs": ["P1", "K1"]},
+    "anchoring": {"score": 3, "reason": "Tied closely to the DMA text and Apple's published terms, with the Brussels-effect analogy; no comparison to earlier remedies such as the ACM case.", "refs": ["A1", "A2", "C1", "C2"]},
+    "mechanism": {"score": 2, "reason": "Identifies the DMA articles that may be breached (6(4), 13(6), 6(9)) and hands the decision to the Commission, without proposing a remedy or test.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Rebuts Apple's 99% claim, but leaves the security justification and the DMA's allowance for proportionate measures unanswered.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Formal, hedged legal commentary with long sentences and hyperlinked sources; turns first-person in the conclusion."}
+}

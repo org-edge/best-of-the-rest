@@ -1,0 +1,54 @@
+{
+  "source_id": "DG04", "scorer": "A", "read_depth": "full", "first_public": "2019-08", "first_public_basis": "Government Information Quarterly online first, 7 Aug 2019 (received Dec 2017); no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "Large public IT failures such as HealthCare.gov were the tipping point that led the US (and UK) to create digital service teams", "kind": "causal",
+     "use": "Core external-context finding explaining why DSTs were created",
+     "verdict": "fits", "note": "Contemporary coverage ties USDS's August 2014 founding to the HealthCare.gov rescue team",
+     "sources": [{"url": "https://www.engadget.com/2014/08/12/us-digital-service-team/", "title": "Engadget: Government forms digital task force to avoid future Healthcare.gov disasters", "date": "2014-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "New Public Management era outsourcing of IT left governments with weak in-house digital skills and weak oversight of contractors", "kind": "causal",
+     "use": "Explains the capability gap DSTs were built to close",
+     "verdict": "fits", "note": "Matches Dunleavy/Margetts digital-era governance research on outsourcing lock-in",
+     "sources": [{"url": "https://lse.ac.uk/Research/research-impact-case-studies/improving-uk-governments-delivery-online-services", "title": "LSE impact case: Improving UK government's delivery of online services", "date": "2014", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Most digital service teams were founded and led by executives recruited from the private technology sector", "kind": "empirical",
+     "use": "Basis of the 'corporatization of leadership' finding and the start-up ethos",
+     "verdict": "fits", "note": "e.g. USDS led by ex-Google SRE Dickerson; consistent with interview data",
+     "sources": [{"url": "https://www.engadget.com/2014/08/12/us-digital-service-team/", "title": "Engadget: US Digital Service team", "date": "2014-08", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Digital service teams spread across countries by mimicry, copying GDS-style practices", "kind": "causal",
+     "use": "Supports the isomorphism lens and Proposition 2 on duplication of practices",
+     "verdict": "fits", "note": "GDS itself reported in 2015 that USDS and 18F were copying its approach and Australia was building a similar unit",
+     "sources": [{"url": "https://gds.blog.gov.uk/2015/07/29/same-but-different-a-common-international-approach-to-digital-government/", "title": "GDS blog: Same but different, a common international approach to digital government", "date": "2015-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Dunleavy, Margetts, Bastow & Tinkler, New Public Management is dead: long live digital-era governance (JPART)", "url": "https://researchonline.lse.ac.uk/id/eprint/14849", "date": "2006", "relation": "Predicted reintegration of IT capacity after NPM outsourcing; Mergel documents one organisational form of it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Nesta (Puttick, Baeck & Colligan), i-teams: the teams and funds making innovation happen in governments around the world", "url": "", "date": "2014", "relation": "Comparative study of government innovation units positioned outside line structures; DSTs are a digital subtype", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Weill & Ross, IT Governance (centralised, decentralised and federated archetypes)", "url": "", "date": "2004", "relation": "Supplies the centralised vs decentralised framing that the 'third space' claim positions against", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Clarke, Digital government units: origins, orthodoxy and critical considerations (Int. Public Management Journal)", "url": "https://thelivinglib.org/digital-government-units-origins-orthodoxy-and-critical-considerations-for-public-management-theory-and-practice/", "date": "2019", "relation": "contemporaneous: same phenomenon (shared orthodoxy, diverse powers), more critical stance", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Digital service teams as a 'third space' of IT governance", "description": "Small, centrally placed, politically backed units with own budgets and outside hires that sit between centralised CIO offices and decentralised agency IT to drive agile, user-centred digital transformation", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "UK Government Digital Service (GDS, 2011-)", "kind": "institution", "apt": true, "note": "Template unit, created after outsourced IT failures"},
+    {"id": "A2", "name": "US Digital Service and 18F (2014-)", "kind": "institution", "apt": true, "note": "Created after HealthCare.gov; ex-Google leadership"},
+    {"id": "A3", "name": "Italy Team Digitale, Canada CDS, Finland D9, Denmark Digital Agency, Estonia CIO office", "kind": "case", "apt": true, "note": "Comparative cases with different triggers"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Evidence on digital service teams is self-reported and does not show they outperform conventional CIO offices", "resolved": false, "raised_by_paper": true, "how": "Named as a limitation; propositions left for future testing"},
+    {"id": "O2", "text": "Findings drawn from Western professional bureaucracies may not transfer to other administrative systems", "resolved": false, "raised_by_paper": true, "how": "Named as a limitation only"},
+    {"id": "O3", "text": "Third-space digital units depend on political sponsors and may be cut or absorbed when that air cover goes", "resolved": false, "raised_by_paper": true, "how": "Sustainability posed as a research question"},
+    {"id": "O4", "text": "Elite parallel digital units create friction and a two-tier capability with line agencies, limiting scale-up", "resolved": false, "raised_by_paper": false, "how": "Not discussed; e.g. 18F cost-recovery problems are not engaged"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "third space", "where": "Introduction"},
+    {"id": "Q2", "text": "like a start-up", "where": "Findings, corporatization of leadership"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "A new framing (DSTs as a 'third space' of IT governance, read through public-management context theory) of a unit type already anticipated by digital-era governance and documented by Nesta's i-teams work.", "refs": ["K1", "P1", "P2", "P3"]},
+    "anchoring":  {"score": 4, "reason": "Grounded in eight real teams across seven countries with apt, interview-backed comparisons; no comparison group of non-DST governments.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Identifies the levers (high placement, own budget, spending authority, outside hiring, agile procurement) and states testable propositions, but not how they produce better outcomes.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Limitations are named honestly but none is resolved, and the friction/two-tier and fragility critiques are not engaged.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conventional public-administration article: framework, method, tabulated cases, numbered propositions; no AI-typical habits."}
+}

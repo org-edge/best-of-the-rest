@@ -1,0 +1,218 @@
+{
+ "source_id": "EI58",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2008",
+ "first_public_basis": "Brookings Institution Press edited volume Election Fraud: Detecting and Deterring Electoral Manipulation (2008), introduction",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "There is no widely accepted definition of election fraud; what counts depends on country, culture and law",
+   "kind": "empirical",
+   "use": "the premise that fraud must be studied with explicit, comparative measures rather than assumed",
+   "verdict": "fits",
+   "note": "Lehoucq's review defines fraud as clandestine illegal efforts but notes it spans procedural violations to violence, with legality varying by electoral law",
+   "sources": [
+    {
+     "url": "https://read-me.org/more-philosophy/2024/8/14/electoral-fraud-causes-types-and-consequences",
+     "title": "Lehoucq, Electoral Fraud: Causes, Types, and Consequences (Annual Review of Political Science), abstract",
+     "date": "2003",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Political competition is correlated with election fraud, along with incumbency, partisanship and urbanisation, with exceptions",
+   "kind": "causal",
+   "use": "guides where detection effort should focus",
+   "verdict": "fits",
+   "note": "Lehoucq's review finds competitiveness shapes the rhythm and type of fraud and that fraud matters most in close races",
+   "sources": [
+    {
+     "url": "https://read-me.org/more-philosophy/2024/8/14/electoral-fraud-causes-types-and-consequences",
+     "title": "Lehoucq, Electoral Fraud: Causes, Types, and Consequences, abstract",
+     "date": "2003",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Statistical outlier methods on election returns, such as Benford's Law digit tests, can detect fraud",
+   "kind": "empirical",
+   "use": "one of the scientific detection tools the agenda rests on",
+   "verdict": "superseded",
+   "note": "A reasonable reading of Mebane's work in 2008; Deckert, Myagkov and Ordeshook later showed Benford tests perform about as well as a coin toss",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/a/cup/polals/v19y2011i03p245-268_01.html",
+     "title": "Deckert, Myagkov and Ordeshook, Benford's Law and the Detection of Election Fraud (Political Analysis)",
+     "date": "2011-02",
+     "stance": "contradicts",
+     "read": true
+    }
+   ],
+   "current_verdict": "overstated"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Lehoucq, Electoral Fraud: Causes, Types, and Consequences (Annual Review of Political Science)",
+   "url": "https://doi.org/10.1146/annurev.polisci.6.121901.085655",
+   "date": "2003",
+   "relation": "already reviews definitions, types and causes of fraud; EI58 adds a measurement agenda",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Schedler, The Menu of Manipulation (Journal of Democracy)",
+   "url": "https://doi.org/10.1353/jod.2002.0031",
+   "date": "2002-04",
+   "relation": "typology of electoral manipulation across the electoral chain, under 'electoral authoritarianism' vocabulary",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Elklit and Svensson, What Makes Elections Free and Fair? (Journal of Democracy)",
+   "url": "https://doi.org/10.1353/jod.1997.0041",
+   "date": "1997-07",
+   "relation": "continuum view of election quality used by observers; EI58 relies on the same continuum idea via Bjornlund",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Bjornlund, Beyond Free and Fair: Monitoring Elections and Building Democracy",
+   "url": "",
+   "date": "2004",
+   "relation": "election monitoring and its limits; cited by EI58",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Norris, Why Electoral Integrity Matters",
+   "url": "https://doi.org/10.1017/CBO9781107280861",
+   "date": "2014",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0392",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Election fraud as a measurable social-science object",
+   "description": "Treat fraud claims neither as true nor as sore-loser noise but as hypotheses tested with surveys, litigation and incident records, statistical forensics and randomised observation, enabled by transparent precinct-level data",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Philippines 1986, Mexico 2006 and Florida 2000 disputed elections",
+   "kind": "case",
+   "apt": true,
+   "note": "Illustrate retail versus wholesale fraud and contested definitions"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0738",
+   "kind": "institution",
+   "apt": true,
+   "note": "International observers and Hyde's randomised observer assignment"
+  },
+  {
+   "id": "A3",
+   "name": "Costa Rica electoral fraud petitions under different electoral rules (Lehoucq and Molina)",
+   "kind": "case",
+   "apt": true,
+   "note": "Historical evidence that institutions shape fraud"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Fraud allegations are mostly partisan sore-loser claims",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes testing allegations with systematic evidence rather than accepting or dismissing them"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0859",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes anomalies may reflect administrative error, but offers no way to separate them"
+  },
+  {
+   "id": "O3",
+   "text": "Prevention may displace fraud to other methods rather than eliminate it",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Raised only"
+  },
+  {
+   "id": "O4",
+   "text": "The secret ballot limits how far individual votes can be audited",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Raised only"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "There is still no widely accepted definition of election fraud",
+   "where": "p.1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Lehoucq and Schedler had mapped fraud's types and causes; EI58's contribution is a synthesis that turns fraud into a multi-method measurement agenda with a data-transparency demand.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Draws on several apt real cases across countries and on working observation institutions.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete asks (neutral observer access, real-time precinct data in a common format, research funding) but no design for how detection would feed adjudication or deterrence.",
+   "refs": [
+    "K2",
+    "C3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names the main problems (error vs fraud, displacement, ballot secrecy) but resolves only the sore-loser objection; false positives of forensic tools are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Edited-volume introduction: even, measured academic prose that previews chapters; little rhetoric."
+ }
+}

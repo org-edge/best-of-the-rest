@@ -1,0 +1,197 @@
+{
+ "source_id": "DG75",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-06-25",
+ "first_public_basis": "FAS publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1383",
+   "use": "evidence base for the recommendations"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1382",
+   "use": "context showing team-based digital capacity is fragile"
+  },
+  {
+   "id": "C3",
+   "text": "IRS Direct File succeeded as a separate team with a single accountable owner reporting to the top of the agency, staffed jointly by IRS and USDS",
+   "kind": "empirical",
+   "use": "main exemplar of the service team model",
+   "verdict": "fits",
+   "note": "TIGTA: team of 32 IRS staff plus 29 USDS reports directly to the IRS Commissioner; the 'isolated service-oriented organization' quote itself was not located",
+   "sources": [
+    {
+     "url": "https://www.tigta.gov/sites/default/files/reports/2025-08/2024408031fr.pdf",
+     "title": "TIGTA, Interim Results of the Direct File Pilot",
+     "date": "2024-06-25",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "UK GDS enforces a service standard through assessments before services go live",
+   "kind": "precedent",
+   "use": "model for a US Department of Digital with enforceable standards",
+   "verdict": "fits",
+   "note": "All new or redesigned services had to pass the standard before live from 2014",
+   "sources": [
+    {
+     "url": "https://gds.blog.gov.uk/2014/01/15/going-live-with-the-service-standard/",
+     "title": "GDS blog: Going live with the service standard",
+     "date": "2014-01-15",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Greenway, Terrett, Bracken, Loosemore, Digital Transformation at Scale: Why the Strategy Is Delivery",
+   "url": "https://www.infoq.com/articles/book-review-digital-transformation-scale/",
+   "date": "2018",
+   "relation": "Already set out the GDS service-team, standards and central-platform model; FAS adds a US Department of Digital, a state/local middle layer and an AI section",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0749",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0199",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "US Department of Digital plus a state/local middle layer",
+   "description": "A federal digital department with enforceable pre-launch standards and shared platforms, paired with opt-in open-source 'public options' and a technical assistance office for states and localities",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0601",
+   "kind": "institution",
+   "apt": true,
+   "note": "Origin of service standard and central platforms"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0886",
+   "kind": "case",
+   "apt": true,
+   "note": "Single-owner service team"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0035",
+   "kind": "institution",
+   "apt": true,
+   "note": "Existing shared platform"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0033",
+   "kind": "institution",
+   "apt": true,
+   "note": "National digital service platform"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1910",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Proposes institutionalisation but does not explain how a department would survive the turnover that ended 18F"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0799",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Evidence is retrospective interviews; no outcome data"
+  },
+  {
+   "id": "O3",
+   "text": "States are reluctant to share data or platforms with each other or federal government",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Opt-in public options and a technical assistance office rather than mandates"
+  },
+  {
+   "id": "O4",
+   "text": "Rigid civil service hiring makes technologist recruitment depend on exceptions",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for parity with lawyer hiring without a specific route"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Direct File worked – and yet it didn't change the IRS.",
+   "where": "Service team model"
+  },
+  {
+   "id": "Q2",
+   "text": "The best way should be the default way, not the workaround.",
+   "where": "Scaling change"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Service teams, standards and platforms follow the GDS playbook; the Department of Digital plus state middle layer and the team typology are a new US synthesis.",
+   "refs": [
+    "P1",
+    "K1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt working precedents: GDS, Direct File, Login.gov, Diia.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Clear components (department, standards, platforms, service teams) but no legislative, funding or staffing path.",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Names turnover, hiring and federalism; resolves only state reluctance via opt-in design.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner policy guide: numbered recommendations, bullet lists, short punchy lines."
+ }
+}

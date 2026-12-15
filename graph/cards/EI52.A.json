@@ -1,0 +1,213 @@
+{
+ "source_id": "EI52",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-10-03",
+ "first_public_basis": "Verified Voting blog post date (later republished by US Vote Foundation)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1609",
+   "use": "Central argument: the main threats (device malware, authentication, DoS, no paper record) arise before ballots reach the chain"
+  },
+  {
+   "id": "C2",
+   "text": "In 2010 Halderman's team remotely took control of Washington DC's internet voting system during a public test",
+   "kind": "precedent",
+   "use": "Shows server penetration of internet voting is practical",
+   "verdict": "fits",
+   "note": "Princeton CITP account: shell-injection gave near-full control, changed cast ballots and left the Michigan fight song",
+   "sources": [
+    {
+     "url": "https://blog.citp.princeton.edu/2010/10/05/hacking-dc-internet-voting-pilot/",
+     "title": "Halderman: Hacking the D.C. Internet Voting Pilot",
+     "date": "2010-10-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The National Academies' 2018 report says secure internet voting would need substantial scientific advances and should not be used now",
+   "kind": "empirical",
+   "use": "Expert authority that no internet voting, blockchain included, is secure today",
+   "verdict": "fits",
+   "note": "Securing the Vote: 'Internet voting should not be used at the present time'; no technology guarantees secrecy, security and verifiability",
+   "sources": [
+    {
+     "url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report",
+     "title": "NASEM: Securing the Vote (news release)",
+     "date": "2018-09-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Federal law requires absentee ballots to reach military and overseas voters 45 days before federal elections, reducing the need for internet return",
+   "kind": "empirical",
+   "use": "Answers the overseas-voter case for internet voting",
+   "verdict": "fits",
+   "note": "MOVE Act (2009) sets the 45-day transmission rule; express return options vary by state",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/archives/opa/blog/move-act",
+     "title": "DOJ: The MOVE Act",
+     "date": "2010-10-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "National Academies: Securing the Vote: Protecting American Democracy",
+   "url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report",
+   "date": "2018-09-06",
+   "relation": "Already concluded internet voting (and blockchain) cannot be secured now and recommended paper ballots and audits; EI52 popularises this and adds the single- vs multi-owner chain analysis",
+   "source_ref": "EI16",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Jefferson, Rubin, Simons, Wagner: A Security Analysis of the Secure Electronic Registration and Voting Experiment (SERVE)",
+   "url": "",
+   "date": "2004-01",
+   "relation": "Earlier analysis of the same internet-voting threats (malware, DoS, authentication) for overseas voters; EI52 applies it to blockchain",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Park, Specter, Narula, Rivest: Going from Bad to Worse: From Internet Voting to Blockchain Voting",
+   "url": "https://dci.mit.edu/voting-on-the-blockchain",
+   "date": "2020-11",
+   "relation": "echoes",
+   "source_ref": "EI04"
+  },
+  {
+   "id": "P4",
+   "title": "Schneier: On Blockchain Voting",
+   "url": "",
+   "date": "2020-11-16",
+   "relation": "echoes",
+   "source_ref": "EI43"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0086",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0399",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Ownership-model analysis of blockchain ballot boxes",
+   "description": "A single-owner chain is just a central database with no independent check; a multi-owner chain moves ballot custody away from the election authority and lets a majority of co-owners (or attackers in their servers) collude",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0618",
+   "apt": true,
+   "note": "Server takeover of a real internet voting pilot"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0088",
+   "apt": true,
+   "note": "Denial-of-service against national systems"
+  },
+  {
+   "id": "A3",
+   "name": "Dyn DDoS attack (2016)",
+   "kind": "case",
+   "apt": true,
+   "note": "Botnet flooding that would block ballot return"
+  },
+  {
+   "id": "A4",
+   "name": "OPM, Equifax, Yahoo data breaches",
+   "kind": "case",
+   "apt": true,
+   "note": "Leaked personal data defeats knowledge-based remote voter authentication"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0831",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "45-day ballot transmission, electronic blank-ballot delivery and postage-paid express return meet the need without internet return"
+  },
+  {
+   "id": "O2",
+   "text": "Blockchain immutability and distributed consensus make tampering with recorded ballots detectable, so blockchain voting is secure",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows the main attacks happen on devices and servers before ballots reach the chain, and multi-owner chains add collusion risk"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0833",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Voters with disabilities are not discussed"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the established internet-voting critique to blockchain; the owner-model analysis is a useful new framing, but the NAS report had just made the core point.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt, concrete cases of penetration, DoS and credential breaches tied to each threat.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Recommends paper ballots, routine audits and better mail voting, an established and testable package, though not specified in detail here.",
+   "refs": [
+    "K2",
+    "C4"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers the overseas-voter and immutability arguments; disability access left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Expert explainer with threat-by-threat sections, technical but plain; firm tone, few rhetorical flourishes."
+ }
+}

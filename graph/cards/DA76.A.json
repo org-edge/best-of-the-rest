@@ -1,0 +1,52 @@
+{
+ "source_id": "DA76", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-04-02", "first_public_basis": "LessWrong post date",
+ "claims": [
+  {"id": "C1", "text": "Cheap AI lets records, recordings and camera feeds be analysed at scale for pennies, collapsing the cost that kept bulk surveillance limited",
+   "kind": "causal", "use": "the central mechanism by which intelligence dissolves privacy",
+   "verdict": "fits", "note": "Schneier argued the same in 2023: generative AI removes the human labour that limited spying on bulk communications; no precise cost figure is given in the post.",
+   "sources": [{"url": "https://www.schneier.com/blog/archives/2023/12/ai-and-mass-spying.html", "title": "Schneier, AI and Mass Spying", "date": "2023-12-05", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "A neural network trained on dating photos inferred sexual orientation with about 80% accuracy against about 60% for humans",
+   "kind": "statistic", "use": "example that biological traits may become impossible to hide",
+   "verdict": "fits", "note": "Wang and Kosinski report 81% (men) and 74% (women) against human 61% and 54%; the post itself notes the balanced-sample and styling caveats.",
+   "sources": [{"url": "https://gsb.stanford.edu/faculty-research/publications/deep-neural-networks-are-more-accurate-humans-detecting-sexual", "title": "Wang and Kosinski, Deep neural networks are more accurate than humans at detecting sexual orientation", "date": "2018-02", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Anthropic's refusal to allow domestic bulk surveillance angered the Department of War",
+   "kind": "empirical", "use": "motivating case showing the question is live",
+   "verdict": "fits", "note": "NPR reports Anthropic's red line on domestic mass surveillance and Pentagon threats to cancel its contract in February 2026.",
+   "sources": [{"url": "https://www.npr.org/2026/02/26/nx-s1-5727847/anthropic-defense-hegseth-ai-weapons-surveillance", "title": "NPR, Deadline looms as Anthropic rejects Pentagon demands it remove AI safeguards", "date": "2026-02-26", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Brin, The Transparent Society", "url": "", "date": "1998", "relation": "Argued surveillance is inevitable and the answer is reciprocal transparency (watching the watchers); the post adds AI inference and a three-way typology of responses", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Schneier, AI and Mass Spying", "url": "https://www.schneier.com/blog/archives/2023/12/ai-and-mass-spying.html", "date": "2023-12-05", "relation": "Same cost-collapse argument for AI-enabled bulk analysis", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Contextual integrity (graph concept K-0412)", "url": "", "date": "2004", "relation": "Rival account in which privacy norms are judged by context, not by what is technically observable", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0382", "relation": "extends"},
+  {"id": "K2", "ref": "K-0412", "relation": "describes"},
+  {"id": "K3", "name": "Three responses to newly visible information (acceptance, purging, pretended ignorance)", "description": "When cheap inference exposes traits, societies either accept them, exclude those who have them, or institutionalise not looking (as in anti-discrimination law or Don't Ask, Don't Tell)", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Telephone-call privacy norms changing with technology", "kind": "analogy", "apt": true, "note": "Expectations follow options"},
+  {"id": "A2", "name": "Don't Ask, Don't Tell as institutionalised ignorance", "kind": "case", "apt": true, "note": "Example of the pretend-ignorance response"},
+  {"id": "A3", "name": "Anti-discrimination law and proxy checks in data science", "kind": "institution", "apt": true, "note": "Working form of deliberate ignorance"},
+  {"id": "A4", "name": "Speed limits out of line with actual driving", "kind": "analogy", "apt": true, "note": "Why criminal law should match behaviour once enforcement is cheap"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The argument is inevitabilist: legal limits such as facial-recognition bans and data-use rules can restrain surveillance even when it is cheap", "resolved": false, "raised_by_paper": true, "how": "Claims high-priority uses will drive adoption, without engaging existing bans"},
+  {"id": "O2", "ref": "OB-0017", "resolved": false, "raised_by_paper": true, "how": "Proposes watchers of the watchers but no design"},
+  {"id": "O3", "text": "Deliberate ignorance (anti-discrimination rules, EU-style limits) may be the most workable response, not the weakest", "resolved": false, "raised_by_paper": true, "how": "Author states his bias against it and concedes its role"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "The future is going to be different from the present. Let's think about how.", "where": "opening"},
+  {"id": "Q2", "text": "it might help you to start behaving as if you're being watched", "where": "close"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Cost-collapse argument restates Schneier and Brin, but the three-response typology applied to AI inference is a useful new framing.", "refs": ["P1", "P2", "K3"]},
+  "anchoring": {"score": 3, "reason": "Several apt everyday parallels (phone norms, DADT, anti-discrimination, speed limits), but no worked case of a society adjusting to cheap inference.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 2, "reason": "Proposals (acceptable immigration rules, watching the watchers, decriminalising benign deviance) are goals without design or path.", "refs": ["O2", "Q2"]},
+  "resilience": {"score": 2, "reason": "Names inevitabilism, state abuse and the case for deliberate ignorance, but resolves none.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Conversational forum essay; footnotes, hedged first-person asides, rhetorical openers."}
+}

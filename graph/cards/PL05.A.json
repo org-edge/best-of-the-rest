@@ -1,0 +1,49 @@
+{
+  "source_id": "PL05", "scorer": "A", "read_depth": "full",
+  "first_public": "2017-03", "first_public_basis": "SSRN 2937985 posted 21 Mar 2017 (revised Apr 2018; Harvard Law Review 131, 2018)",
+  "claims": [
+    {"id": "C1", "text": "In 2016 Facebook removed the 'Napalm Girl' photo, including the Norwegian prime minister's post, then reversed itself after public outcry and Aftenposten's open letter", "kind": "empirical",
+     "use": "key case showing rules are revised under media and elite pressure, and unequal access for the powerful", "verdict": "fits",
+     "note": "CBS: removal under nudity rules, PM Solberg's post deleted, editor's open letter, reversal on 9 Sep 2016 as an 'iconic image of historical importance'",
+     "sources": [{"url": "https://www.cbsnews.com/news/facebook-censors-iconic-vietnam-war-photo-reverses-ban/", "title": "CBS News, Facebook reverses its ban on iconic Vietnam War photo", "date": "2016-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Facebook users flag over a million items a day, so ex post moderation runs as a large reactive review system", "kind": "statistic",
+     "use": "establishes the scale that drove the shift from standards to detailed rules and tiered reviewers", "verdict": "fits",
+     "note": "Monika Bickert (Facebook policy head) at SXSW, March 2016: over a million violation reports a day; the article's added point that most flags are not violations was not confirmed in this source",
+     "sources": [{"url": "https://sfist.com/2016/03/17/facebook_users_report_million_violations_per_day", "title": "SFist, Facebook users report a million violations per day", "date": "2016-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Balkin, Old-School/New-School Speech Regulation (Harvard Law Review 127)", "url": "https://harvardlawreview.org/2014/06/old-schoolnew-school-speech-regulation/", "date": "2014-06", "relation": "private infrastructure owners as the locus of speech regulation through collateral censorship and public/private cooperation; Klonick adds an inside account of platforms' own rules, staff and adjudication", "found_by": "snowball"},
+    {"id": "P2", "title": "MacKinnon, Consent of the Networked", "url": "https://www.internetgovernance.org/2012/04/25/mackinnons-consent-of-the-networked-a-call-for-political-innovation/", "date": "2012", "relation": "platforms as unaccountable 'new sovereigns' over speech needing consent of the governed; Klonick supplies the empirical governance model MacKinnon lacked", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Platforms as New Governors of online speech", "description": "Large platforms run private systems of governance (detailed rules, trained adjudicators, escalation and appeals, responsiveness to outside pressure) that fit none of the state-actor, broadcaster or editor analogies", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0073", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0344", "kind": "institution", "apt": true, "note": "legal basis for voluntary moderation"},
+    {"id": "A2", "name": "Marsh v. Alabama company-town and Packingham public-forum doctrine", "kind": "case", "apt": true, "note": "analysed and correctly distinguished"},
+    {"id": "A3", "name": "Broadcaster (Red Lion) and newspaper editor (Tornillo) analogies", "kind": "analogy", "apt": true, "note": "analysed and rejected with reasons"},
+    {"id": "A4", "name": "Freeman's interest-representation model of administrative law and Dahl's pluralism", "kind": "analogy", "apt": true, "note": "frames outside influence on platform rule-making"},
+    {"id": "A5", "name": "Napalm Girl takedown and reversal (2016)", "kind": "case", "apt": true, "note": "rule change under pressure"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Platforms should be treated as state actors bound by the First Amendment", "resolved": true, "raised_by_paper": true, "how": "fails the exclusive public function test and would end removal of harmful content, against s230's purpose"},
+    {"id": "O2", "text": "Platforms are simply editors with full editorial rights", "resolved": true, "raised_by_paper": true, "how": "they neither solicit content nor judge truth; the model is closer to a factory than a newsroom"},
+    {"id": "O3", "text": "Changing s230 or imposing regulation could reduce moderation incentives and quality", "resolved": false, "raised_by_paper": true, "how": "accepts the risk and calls for regulation informed by actual practice, without a design"},
+    {"id": "O4", "text": "Platforms give unequal access to the powerful and have no direct accountability to users", "resolved": false, "raised_by_paper": true, "how": "named as the main threats; remedies (public benefit status, technological due process) are voluntary and the paper admits weak incentives"},
+    {"id": "O5", "text": "An account built on interviews with platform policy staff may reflect the companies' self-presentation and miss outsourced moderators' practice", "resolved": false, "raised_by_paper": false, "how": "not discussed beyond noting leaked rulebooks"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "more like a government than a traditional company", "where": "Part I/II"},
+    {"id": "Q2", "text": "the New Governors are the architects of the governance structure", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Platform power over speech was flagged (P2) and private infrastructure regulation theorised (P1); the detailed internal-governance model with new interview evidence (K1) is a substantive advance on both.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Carefully weighs several legal analogies and grounds the model in administrative-law and pluralist theory plus documented cases.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Mainly descriptive; the remedies (public benefit status, technological due process, agency oversight) are listed briefly without design or a path to test.", "refs": ["K1", "O4"]},
+    "resilience": {"score": 2, "reason": "Defeats the state-actor and editor analogies, but its own central problems, accountability and equal access, and the source-bias concern are left open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long law-review article mixing doctrine with interview-based narrative; heavy footnoting; vivid case vignettes; measured tone."}
+}

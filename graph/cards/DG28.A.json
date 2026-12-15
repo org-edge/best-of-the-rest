@@ -1,0 +1,251 @@
+{
+ "source_id": "DG28",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-06-12",
+ "first_public_basis": "Statecraft Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0189",
+   "use": "Estonia does nearly all bureaucratic processes online; the benchmark the interview builds on"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0061",
+   "use": "near-universal digital ID underpins the case for mandatory digital identity"
+  },
+  {
+   "id": "C3",
+   "text": "Estonia built its e-ID with a consortium of local banks (and telecoms) rather than large foreign vendors",
+   "kind": "precedent",
+   "use": "evidence for domestic public-private partnership as a lesson",
+   "verdict": "fits",
+   "note": "The Certification Centre (SK) was founded in Feb 2001 by Hansapank, Eesti Uhispank, Eesti Telefon and EMT and won the ID-card certification contract.",
+   "sources": [
+    {
+     "url": "https://www.skidsolutions.eu/news/year-2001-at-sk-id-solutions/",
+     "title": "SK ID Solutions, Year 2001 at SK ID Solutions",
+     "date": "2001",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Estonia has the lowest government debt-to-GDP ratio in Europe",
+   "kind": "statistic",
+   "use": "evidence that hard early reforms (shock therapy) paid off",
+   "verdict": "fits",
+   "note": "Eurostat: Estonia lowest in the EU at end-2023 (20.2%) and end-2024 (23.6%).",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-22042025-bp",
+     "title": "Eurostat, Government debt at 87.4% of GDP in euro area",
+     "date": "2025-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "US federal hiring takes 6 to 12 months",
+   "kind": "statistic",
+   "use": "supports the proposal to make hiring and firing easier",
+   "verdict": "overstated",
+   "note": "OPM data put average time-to-hire at about 101 days in FY2023; some hires take far longer, but 6-12 months is not typical.",
+   "sources": [
+    {
+     "url": "https://www.fedmanager.com/news/dashboard-gives-insight-into-federal-government-hiring-timelines",
+     "title": "FedManager, Dashboard gives insight into federal hiring timelines",
+     "date": "2024-08",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Heller, Estonia, the Digital Republic (The New Yorker)",
+   "url": "https://www.newyorker.com/magazine/2017/12/18/estonia-the-digital-republic",
+   "date": "2017-12",
+   "relation": "Popular account of Estonia's digital state and its preconditions; the interview adds US-facing lessons. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Kattel and Mergel, Estonia's digital transformation: mission mystique and the hiding hand",
+   "url": "",
+   "date": "2018",
+   "relation": "Explains Estonia's success through timing, small elite networks and early choices, the same 'don't copy' caveat. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Margetts and Naumann, Government as a platform: what can Estonia show the world?",
+   "url": "",
+   "date": "2017",
+   "relation": "Transferable principles from Estonia (once-only, X-Road, ID). Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Pahlka, Recoding America",
+   "url": "",
+   "date": "2023-06",
+   "relation": "US hiring, procurement and outcome-vs-rule problems in digital delivery; the interview's US proposals overlap. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Burke, Rebooting a Nation",
+   "url": "",
+   "date": "2024",
+   "relation": "Guest's own book; the interview summarises it.",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0037",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Mandatory digital ID bundled with services",
+   "description": "Making national digital identity compulsory and tying it to useful bundled services so take-up is universal, instead of an opt-in ID",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0011",
+   "apt": true,
+   "note": "Data exchange behind once-only."
+  },
+  {
+   "id": "A2",
+   "name": "Ukraine Prozorro open e-procurement",
+   "kind": "institution",
+   "apt": true,
+   "note": "Cited as anti-corruption procurement model."
+  },
+  {
+   "id": "A3",
+   "name": "Estonian e-ID Certification Centre founded by banks and telecoms (2001)",
+   "kind": "case",
+   "apt": true,
+   "note": "Public-private build of ID."
+  },
+  {
+   "id": "A4",
+   "name": "US REAL ID rollout (2005-2025)",
+   "kind": "case",
+   "apt": true,
+   "note": "Contrast showing slow US identity reform."
+  },
+  {
+   "id": "A5",
+   "name": "Mart Laar's 1990s Estonian shock therapy reforms",
+   "kind": "case",
+   "apt": true,
+   "note": "Unpopular reform with long payoff."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Estonia is small, homogeneous and had a post-Soviet clean slate, so its model cannot be copied by large federal states",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Burke agrees and limits the lessons to principles (long-term investment, consensus, incentives) rather than the technology."
+  },
+  {
+   "id": "O2",
+   "text": "Centralised government data creates surveillance and privacy risks without strong rule of law",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; says privacy arguments cut both ways, no safeguards proposed for the US."
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0060",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for cross-party consensus but gives no way to secure it in US politics."
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0012",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O5",
+   "ref": "OB-1273",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "You can make privacy arguments in both directions",
+   "where": "privacy discussion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Lessons largely restate the Estonia literature and US delivery critiques (Kattel and Mergel, Margetts and Naumann, Pahlka); mandatory bundled ID is the sharpest point.",
+   "refs": [
+    "P2",
+    "P3",
+    "P4",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents (X-Road, bank-built e-ID, Prozorro, REAL ID contrast, Laar reforms), used with caveats on transfer.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A list of principles (mandatory ID, outcome goals, hiring reform, procurement incentives) without a sequence, owner or pilot path for the US.",
+   "refs": [
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles the 'can't copy Estonia' objection well but leaves privacy, political durability, exclusion from mandatory ID and politicised firing open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Edited interview transcript; conversational, anecdotes (Dallas on Finnish TV, Macy's), interviewer framing questions, light hedging."
+ }
+}

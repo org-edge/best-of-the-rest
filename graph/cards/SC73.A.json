@@ -1,0 +1,180 @@
+{
+ "source_id": "SC73",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-06-07",
+ "first_public_basis": "EconLog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1483",
+   "use": "the survey's definition Caplan argues against"
+  },
+  {
+   "id": "C2",
+   "text": "The state capacity literature commonly proxies capacity by per-capita tax revenue, which correlates with GDP per capita (Besley and Persson)",
+   "kind": "empirical",
+   "use": "basis for the charge that capacity collapses into 'big government' and reverse causation",
+   "verdict": "fits",
+   "note": "Bardhan's survey confirms tax ratios are the standard fiscal-capacity proxy and calls them crude; correlation is standard in Besley-Persson",
+   "sources": [
+    {
+     "url": "https://www.law.berkeley.edu/wp-content/uploads/archive/2016/01/The-State-and-Economic-Development.pdf",
+     "title": "Bardhan, State and Development: The Need for a Reappraisal (JEL forthcoming)",
+     "date": "2016",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Later historical work undermines North and Weingast's claim that 1688 created a strong but limited state that enabled industrialisation",
+   "kind": "empirical",
+   "use": "main historical case against the 'capable but limited state' story",
+   "verdict": "fits",
+   "note": "Bardhan reports Epstein, Clark and Allen doubting it, and even defenders finding little change in capital costs",
+   "sources": [
+    {
+     "url": "https://www.law.berkeley.edu/wp-content/uploads/archive/2016/01/The-State-and-Economic-Development.pdf",
+     "title": "Bardhan, State and Development",
+     "date": "2016",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Qing China's taxes were low, and recent work explains this by principal-agent problems in a large empire rather than incapacity alone",
+   "kind": "empirical",
+   "use": "supports the claim that low taxes need not mean low capacity",
+   "verdict": "fits",
+   "note": "Sng and Moriguchi find Qing per-capita revenue below Tokugawa Japan's and tie it to agency costs in a large domain",
+   "sources": [
+    {
+     "url": "https://www.cirje.e.u-tokyo.ac.jp/research/workshops/micro/micropaper12/micro1002.pdf",
+     "title": "Sng and Moriguchi, Taxation and Public Goods Provision in China and Japan before 1850",
+     "date": "2012-09-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Bardhan, State and Development: The Need for a Reappraisal of the Current Literature",
+   "url": "https://www.law.berkeley.edu/wp-content/uploads/archive/2016/01/The-State-and-Economic-Development.pdf",
+   "date": "2016",
+   "relation": "Already criticised tax ratios as a crude capacity measure and doubted North-Weingast; Caplan adds the 'big government' reductio and the Japan point",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Johnson and Koyama, States and economic growth: Capacity and constraints",
+   "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:64:y:2017:i:c:p:1-20",
+   "date": "2017",
+   "relation": "The survey under review",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0420",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0391",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "England's Glorious Revolution (1688) and the North-Weingast thesis",
+   "kind": "case",
+   "apt": true,
+   "note": "Central test case of the capable-but-limited state"
+  },
+  {
+   "id": "A2",
+   "name": "Qing China versus Tokugawa/Meiji Japan fiscal capacity",
+   "kind": "case",
+   "apt": true,
+   "note": "Comparative test of whether low taxes reflect incapacity or choice"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1565",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1566",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged; critique targets tax proxy only"
+  },
+  {
+   "id": "O3",
+   "text": "Japan's rapid Meiji fiscal centralisation under threat shows China's failure reflected weaker capacity, not unused capacity",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Dismissed as 'sleight of hand' with an assertion, not evidence"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Organizations fail to do all sorts of things of which they are capable.",
+   "where": "Japan vs China"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Bardhan had already made the tax-proxy and North-Weingast critiques; Caplan's addition is the reductio that capacity-as-taxes becomes 'big government is good'.",
+   "refs": [
+    "P1",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Two apt historical cases, both drawn from the survey itself.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A critique; only an implicit method (test capacity apart from taxes and prosperity) is offered.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Ignores quasi-experimental identification and non-tax capacity measures; the Japan rebuttal is an assertion.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short blog review built on block quotes with terse rejoinders ('Sleight of hand, again')."
+ }
+}

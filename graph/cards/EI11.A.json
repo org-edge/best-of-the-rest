@@ -1,0 +1,52 @@
+{
+ "source_id": "EI11", "scorer": "A", "read_depth": "full",
+ "first_public": "2023-09", "first_public_basis": "arXiv 2309.09081 v1 (16 September 2023), E-Vote-ID 2023",
+ "claims": [
+  {"id": "C1", "text": "Using card-style data with consistent sampling cuts Orange County's estimated RLA workload for all contests by more than 99% (2020) and 97% (2022) versus uniform sampling, which would need a near-full hand count", "kind": "statistic",
+   "use": "main evidence that auditing every contest is practical",
+   "verdict": "fits",
+   "note": "Retrospective simulation, not a live audit; consistent with the authors' 2020 analysis that CSD cuts draws 75-95%+ and up to orders of magnitude. Paper states its assumptions (local treatment of statewide contests, CVR error rates).",
+   "sources": [{"url": "https://arxiv.org/abs/2012.03371v1", "title": "Glazer, Spertus and Stark, More style, less work: card-style data decrease risk-limiting audit sample sizes (arXiv v1)", "date": "2020-12", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "California's statutory 1% manual tally does not provide evidence that reported outcomes are correct", "kind": "empirical",
+   "use": "comparison showing the RLA would examine a similar or smaller number of cards while giving real assurance",
+   "verdict": "fits",
+   "note": "The California Secretary of State says the 1% tally 'does not provide statistical evidence' that the machine count found the true winner.",
+   "sources": [{"url": "https://www.sos.ca.gov/elections/post-election-audits/risk-limiting-audits", "title": "California Secretary of State, Risk-Limiting Audits", "date": "2022", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-0801", "use": "the statistical guarantee the method preserves even when card-style data are inferred from possibly erroneous CVRs"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Glazer, Spertus and Stark, More style, less work: card-style data decrease risk-limiting audit sample sizes", "url": "https://arxiv.org/abs/2012.03371v1", "date": "2020-12", "relation": "Introduced card-style data for RLAs; EI11 adds consistent multi-contest sampling, open software and a county-scale case study", "found_by": "snowball"},
+  {"id": "P2", "title": "Rivest, Consistent Sampling with Replacement", "url": "", "date": "2018", "relation": "Source of the consistent sampling EI11 combines with CSD", "found_by": "snowball"},
+  {"id": "P3", "title": "Stark, Sets of Half-Average Nulls Generate Risk-Limiting Audits: SHANGRLA", "url": "", "date": "2020", "relation": "Assertion framework the implementation runs on", "found_by": "snowball"},
+  {"id": "P4", "title": "National Academies, Securing the Vote: Protecting American Democracy", "url": "", "date": "2018", "relation": "Recommended RLAs for all federal and state contests; EI11 shows a way to make that feasible", "found_by": "institution"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0385", "relation": "extends"},
+  {"id": "K2", "name": "Card-style sampling for all-contest audits", "description": "Sample each contest only from ballot cards that contain it (card-style data inferred from CVRs, with phantoms for gaps) and reuse drawn cards across contests via consistent sampling, so every contest on a ballot can get a risk-limiting audit at modest cost", "relation": "proposes"},
+  {"id": "K3", "ref": "K-0399", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Orange County, California 2020 and 2022 general elections (CVR and manifest data)", "kind": "case", "apt": true, "note": "real data used for workload estimates"},
+  {"id": "A2", "name": "California 1% statutory manual tally", "kind": "institution", "apt": true, "note": "existing audit compared on workload and assurance"},
+  {"id": "A3", "ref": "PR-0650", "apt": true, "note": "statewide RLA practice that the multi-contest approach builds on"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0846", "resolved": true, "raised_by_paper": true, "how": "CSD is inferred from CVRs with phantoms so errors cannot weaken the risk limit; ONEAudit allows use without card-level CVR links."},
+  {"id": "O2", "text": "Card-level comparison needs a one-to-one link between each physical card and its CVR, which vote centres may not preserve", "resolved": true, "raised_by_paper": true, "how": "Offers re-scanning, homogeneous batches, Non(c)esuch or ONEAudit at some sample-size cost."},
+  {"id": "O3", "ref": "OB-0878", "resolved": false, "raised_by_paper": true, "how": "Statewide and multi-county contests are treated as local; real cross-jurisdiction coordination is not worked out."},
+  {"id": "O4", "text": "The upper bound on cards per contest may come from the voting system being audited", "resolved": true, "raised_by_paper": true, "how": "Requires bounds from independent ballot accounting."},
+  {"id": "O5", "ref": "OB-0844", "resolved": false, "raised_by_paper": false, "how": "Missed: card-level linking and per-card data raise ballot-secrecy issues."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "says nothing about whether any other reported outcome", "where": "Introduction"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Combines the authors' card-style data, Rivest's consistent sampling and SHANGRLA into a working all-contest audit; an application of prior methods rather than a new one.", "refs": ["P1", "P2", "P3", "K2"]},
+  "anchoring": {"score": 4, "reason": "Anchored in two real county elections, the state's statutory tally and existing RLA practice.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 5, "reason": "Step-by-step algorithm with open-source code that reads real vendor CVRs and manifests: ready to pilot.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 4, "reason": "Resolves CVR error, card-linkage and upper-bound objections; multi-jurisdiction coordination and ballot secrecy remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Terse technical statistics paper with an algorithm listing and tables; a couple of minor numeric typos."}
+}

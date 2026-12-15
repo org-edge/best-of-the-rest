@@ -46,6 +46,8 @@
 
 ### New gap label: needs grounding
 A piece is labelled **needs grounding** when it misses two or more works from its topic's canon or protagonists that are directly on its argument. That includes works it cites but never engages. The label is informational: it names what to read. It adds no penalty beyond what novelty already reflects.
+- **How lists.py applies it (mechanical proxy):** a canon work counts as missed by a gem when the gem's scorecard doesn't reference it, it predates the gem's first_public year, and it is on the gem's argument: for a scanned work, it shares two or more concepts with the gem; for an unscanned work, at least two other pieces that cite it each share two or more concepts with the gem. A first, looser rule (one shared concept) flagged over half the gems, mostly on weak links, so it was tightened. "Cited but not engaged" is not yet detected mechanically; it remains a scorer note.
+- **Canon input from expert lists:** works on two or more independent expert reading lists (syllabi, handbooks, review articles) are listed first in a topic's canon, from `expert_canon.json` in the graph folder.
 
 ### Publishing
 - **Repository:** a GitHub repository under the OrgEdge organisation.

@@ -1,0 +1,55 @@
+{
+  "source_id": "PL18", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-12-01", "first_public_basis": "OECD Secretariat background note DAF/COMP(2021)15 dated 1 December 2021",
+  "claims": [
+    {"id": "C1", "ref": "CL-1039", "use": "DMA penalty ceiling compared with other proposals"},
+    {"id": "C2", "text": "Ex post competition cases against large platforms are slow and late, e.g. the EU Google Shopping self-preferencing decision came in 2017 for conduct dating from 2008", "kind": "precedent",
+     "use": "Core rationale for supplementing competition law with ex ante rules",
+     "verdict": "fits", "note": "Commission decision of 27 June 2017 fined Google EUR 2.42bn for conduct from 2008, after Statements of Objections in 2015 and 2016",
+     "sources": [{"url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_17_1784/IP_17_1784_EN.pdf", "title": "Commission fines Google EUR 2.42 billion for abusing dominance as search engine (IP/17/1784)", "date": "2017-06-27", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Germany's Section 19a GWB (in force January 2021) lets the Bundeskartellamt designate firms of paramount significance for competition across markets and prohibit conduct such as self-preferencing and interoperability restrictions", "kind": "precedent",
+     "use": "One of the working ex ante models the note compares",
+     "verdict": "fits", "note": "WilmerHale confirms entry into force 19 January 2021 and the listed conduct categories",
+     "sources": [{"url": "https://www.wilmerhale.com/en/insights/client-alerts/20210122-german-antitrust-law-amendment-entered-into-force-digitalization-act-establishes-new-antitrust-rules-for-the-digital-economy", "title": "German antitrust law amendment entered into force (WilmerHale)", "date": "2021-01-22", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Japan's Act on Improving Transparency and Fairness of Digital Platforms, in force from February 2021, designates platforms by sales thresholds and imposes transparency duties", "kind": "precedent",
+     "use": "Shows a lighter, transparency-based ex ante model in force",
+     "verdict": "fits", "note": "In force 1 February 2021; JPY 300bn and 200bn thresholds; six providers designated April 2021",
+     "sources": [{"url": "https://www.cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2021/08/japan-s-digital-platform-regulations.html", "title": "Japan's digital platform regulations (Clifford Chance)", "date": "2021-08", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Furman et al., Unlocking Digital Competition (UK Digital Competition Expert Panel)", "url": "", "date": "2019-03", "relation": "Proposed the ex ante code of conduct and digital markets unit model the note compares; cited", "found_by": "snowball"},
+    {"id": "P2", "title": "Cremer, de Montjoye and Schweitzer, Competition Policy for the Digital Era (European Commission)", "url": "", "date": "2019-04", "relation": "Earlier diagnosis of tipping, data and the limits of case-by-case enforcement; cited", "found_by": "snowball"},
+    {"id": "P3", "title": "Stigler Committee on Digital Platforms, Final Report", "url": "", "date": "2019-09", "relation": "Proposed a US digital authority with ex ante powers; cited", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0517", "relation": "describes"},
+    {"id": "K2", "name": "Ex ante gatekeeper regulation as a complement to ex post competition law", "description": "Designating large digital platforms by thresholds or qualitative tests and imposing standing conduct obligations (self-preferencing, MFN, data, interoperability, merger notice) rather than waiting for case-by-case abuse findings", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0762", "kind": "institution", "apt": true, "note": "DMA obligations and gatekeeper thresholds"},
+    {"id": "A2", "name": "German Section 19a GWB", "kind": "institution", "apt": true, "note": "In-force designation-plus-prohibition model"},
+    {"id": "A3", "name": "Japan Transparency and Fairness of Digital Platforms Act", "kind": "institution", "apt": true, "note": "In-force transparency model"},
+    {"id": "A4", "name": "Australian News Media Bargaining Code", "kind": "institution", "apt": true, "note": "Sector-specific ex ante code in force 2021"},
+    {"id": "A5", "name": "EU Google Shopping case (AT.39740)", "kind": "case", "apt": true, "note": "Illustrates slow ex post enforcement against self-preferencing"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1251", "resolved": false, "raised_by_paper": true, "how": "Canada's 'enforcement first, regulation last' view and the 'big is bad' fallacy reported, not answered"},
+    {"id": "O2", "ref": "OB-0879", "resolved": false, "raised_by_paper": true, "how": "Risk that standardised interoperability and broad duties stifle innovation and entrench incumbents noted as open"},
+    {"id": "O3", "text": "Divergent national ex ante regimes fragment rules, raise compliance costs and create legal uncertainty", "resolved": true, "raised_by_paper": true, "how": "Proposes international co-ordination and a common framework allowing national variation"},
+    {"id": "O4", "text": "Overlap between ex ante rules and competition law risks double jeopardy and conflicting decisions", "resolved": false, "raised_by_paper": true, "how": "Listed as an open question"},
+    {"id": "O5", "ref": "OB-0933", "resolved": false, "raised_by_paper": false, "how": "Missed: regulatory capture of designated-firm regulators is not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "there has been a lack of coordination across jurisdictions", "where": "Introduction"},
+    {"id": "Q2", "text": "direct regulation the last resort", "where": "Rationale, citing Canada"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Its ideas come from the Furman, Cremer and Stigler reports; the side-by-side comparison of eight jurisdictions' designs is a useful new synthesis, not a new mechanism.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt comparisons across several working or legislated regimes (DMA, Section 19a, Japan's Act, the Australian code) and the Google Shopping case.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Lays out design options in detail (designation, obligations, fines, structural remedies, institutions) but recommends no design and gives no test path beyond calls for co-ordination.", "refs": ["K1", "Q1", "O3"]},
+    "resilience": {"score": 2, "reason": "Lists the main objections fairly (sufficiency of competition law, innovation, double jeopardy) but resolves only fragmentation, and ignores capture.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "OECD Secretariat background note: comparative tables and boxes, neutral and descriptive, heavy footnoting."}
+}

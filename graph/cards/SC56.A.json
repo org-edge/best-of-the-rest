@@ -1,0 +1,42 @@
+{
+  "source_id": "SC56", "scorer": "A", "read_depth": "full", "first_public": "2013-06", "first_public_basis": "Working paper dated June 2013 (DFID R4D copy); published Economic Journal 2018",
+  "claims": [
+    {"id": "C1", "ref": "CL-0810", "use": "Central finding: project completion varies across civil service organisations with management practices (autonomy positive, incentives and monitoring negative)"},
+    {"id": "C2", "text": "Project completion and quality were measured by independent OPEN monitoring teams of engineers and civil society, not by the civil servants who delivered the projects", "kind": "empirical", "use": "Validity of the outcome measure that the whole analysis rests on",
+     "verdict": "fits", "note": "Government M&E design paper describes OPEN field monitoring by private consultants and civil society teams independent of executing ministries, while noting concerns about contracted civil society's independence",
+     "sources": [{"url": "https://www.homepages.ucl.ac.uk/%7Euctpdro/files/Paper_OPEN_M&E.pdf", "title": "OSSAP-MDGs, Monitoring and Evaluation for Accountability: The Case of Nigeria's Virtual Poverty Fund", "date": "2006-12", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Performance-based incentive and monitoring practices for bureaucrats may be counterproductive for public service delivery as currently designed", "kind": "causal", "use": "Main policy implication drawn from the negative association of CS-performance with completion",
+     "verdict": "overstated", "note": "Holds as an association in this setting, but randomised evidence available before 2013 shows well-designed performance pay raising public-sector outputs (Andhra Pradesh teachers), so the generalisation is stretched",
+     "sources": [{"url": "https://nber.org/papers/w15323", "title": "Muralidharan and Sundararaman, Teacher Performance Pay: Experimental Evidence from India", "date": "2009-09", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bloom and Van Reenen, Measuring and Explaining Management Practices Across Firms and Countries", "url": "", "date": "2007", "relation": "Management-practice survey method for firms; SC56 adapts it to civil service organisations and to public outputs", "found_by": "snowball"},
+    {"id": "P2", "title": "Bloom, Propper, Seiler and Van Reenen, The Impact of Competition on Management Quality: Evidence from Public Hospitals", "url": "", "date": "2010", "relation": "Management practices measured in public hospitals; SC56 moves to core bureaucracy and splits autonomy from incentives", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Holmstrom and Milgrom, Multitask Principal-Agent Analyses", "url": "", "date": "1991", "relation": "Theory that explicit incentives distort effort across tasks; SC56 offers field evidence consistent with it", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Dixit, Incentives and Organizations in the Public Sector", "url": "", "date": "2002", "relation": "Argues weak incentives suit multi-principal public agencies; SC56 tests related predictions", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Beyond State Capacity: Bureaucratic Performance, Policy Implementation, and Reform (Williams)", "url": "", "date": "2020-09", "relation": "echoes", "source_ref": "SC02", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Autonomy versus performance-incentive management of bureaucrats", "description": "Civil service management practices split into autonomy (discretion, flexibility, staffing) and performance (targets, monitoring, incentives), which can push public service delivery in opposite directions; measured by adapting the Bloom-Van Reenen survey to public organisations", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0477", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Bloom-Van Reenen World Management Survey of firms", "kind": "institution", "apt": true, "note": "Validated private-sector management measurement adapted to the public sector"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Better bureaucrats sort into well-managed organisations, or easier projects are assigned to them, so the association reflects selection", "resolved": true, "raised_by_paper": true, "how": "88% report no say over posting; project assignment via parliamentary budget unrelated to practices; bureaucrat traits uncorrelated with practices"},
+    {"id": "O2", "text": "Management practices measured in 2010 may not reflect those in force when 2006-07 projects were implemented, and past performance may shape practices", "resolved": false, "raised_by_paper": true, "how": "Shows past completion does not predict practices, but stability of practices over the gap is assumed"},
+    {"id": "O3", "text": "Omitted organisational characteristics correlated with management practices drive completion", "resolved": true, "raised_by_paper": true, "how": "Bounds on omitted-variable bias, decomposition into components, sector fixed effects"},
+    {"id": "O4", "text": "Randomised evidence shows well-designed performance pay raises public-sector output, so the negative incentive result may reflect poor scheme design rather than incentives as such", "resolved": false, "raised_by_paper": false, "how": "Paper hedges 'as currently designed' but does not engage the experimental literature"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 4, "reason": "First to measure management practices across core civil service organisations and link them to independently verified outputs, finding autonomy and incentives pull in opposite directions; builds on firm and hospital management surveys", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in a validated private-sector measurement tool and multitask theory, but few public-sector working precedents of autonomy-led reform", "refs": ["A1", "P3"]},
+    "mechanism":  {"score": 3, "reason": "Multitasking, intrinsic motivation and corruption channels are explored in heterogeneity tests; the policy prescription (more autonomy) is not turned into a testable reform design", "refs": ["K1", "C3"]},
+    "resilience": {"score": 3, "reason": "Selection and omitted-variable objections are well handled; timing of the management survey and contrary experimental evidence on incentives remain open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Dense applied-econometrics prose, long robustness sections, cautious hedged conclusions"}
+}

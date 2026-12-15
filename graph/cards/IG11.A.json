@@ -1,0 +1,54 @@
+{
+ "source_id": "IG11", "scorer": "A", "read_depth": "full",
+ "first_public": "2025-09-13", "first_public_basis": "Substack post date (last modified 2026-02-05)",
+ "claims": [
+  {"id": "C1", "ref": "CL-0802", "use": "the post's thesis that the internet is splintering through state sovereignty and security policies"},
+  {"id": "C2", "ref": "CL-0836", "use": "China and Russia presented as trendsetters for state-centred internet governance"},
+  {"id": "C3", "text": "Russia's data localisation law requires Russian citizens' personal data to be stored and processed on servers in Russia", "kind": "empirical",
+   "use": "example of legal borders imposed on the network",
+   "verdict": "fits",
+   "note": "Federal Law 242-FZ, in force 1 September 2015, requires recording and storage of citizens' personal data in Russian databases.",
+   "sources": [{"url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/2015/01/02/deadline-for-compliance-with-russian-localization-law-set-for-september-1-2015/", "title": "Hunton, Deadline for compliance with Russian localization law set for September 1, 2015", "date": "2015-01", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "The Russia-sponsored UN Convention against Cybercrime leaves human rights safeguards weak and to domestic law, which could fuel further splintering", "kind": "empirical",
+   "use": "evidence that new global rules may entrench fragmentation",
+   "verdict": "fits",
+   "note": "HRW calls the safeguards limited, often optional and unenforceable; the negotiation was Russia-sponsored (proposal from 2017, process launched 2019).",
+   "sources": [{"url": "https://www.hrw.org/news/2024/12/30/new-un-cybercrime-treaty-primed-abuse", "title": "HRW, New UN Cybercrime Treaty Primed for Abuse", "date": "2024-12", "stance": "supports", "read": true}]},
+  {"id": "C5", "text": "Nepal's 2025 protests were partly triggered by the nationwide blocking of about two dozen unregistered social media platforms", "kind": "empirical",
+   "use": "case study of a platform ban with violent consequences",
+   "verdict": "fits",
+   "note": "26 platforms blocked after missing a registration deadline; at least 19 killed and the ban reversed on 8 September 2025.",
+   "sources": [{"url": "https://techcrunch.com/2025/09/08/nepal-reverses-social-media-ban-as-protests-turn-deadly", "title": "TechCrunch, Nepal reverses social media ban as protests turn deadly", "date": "2025-09", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Lemley, The Splinternet (Duke Law Journal)", "url": "", "date": "2021", "relation": "Same thesis of national borders reasserting themselves online; cited by the post, which adds 2025 examples but no new argument", "found_by": "snowball"},
+  {"id": "P2", "title": "Malcomson, Splinternet: How Geopolitics and Commerce Are Fragmenting the World Wide Web", "url": "", "date": "2016", "relation": "Book-length account of fragmentation drivers the post summarises", "found_by": "terms"},
+  {"id": "P3", "title": "Mueller, Will the Internet Fragment? Sovereignty, Globalization and Cyberspace", "url": "", "date": "2017", "relation": "Frames fragmentation as alignment of cyberspace with state sovereignty; more rigorous on the same idea", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Hoffmann, Lazanski and Taylor, Standardising the splinternet (Chatham House/AEI)", "url": "", "date": "2020", "relation": "Fragmentation through standards bodies and Chinese governance positions; cited by the post", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0388", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "China's blocking of Western services and domestic substitutes (Baidu)", "kind": "case", "apt": true, "note": "standard example of national internet borders"},
+  {"id": "A2", "name": "Russia's RuNet sovereign-internet disconnection tests", "kind": "case", "apt": true, "note": "shown as images of news reports"},
+  {"id": "A3", "name": "Nepal 2025 social media ban and protests", "kind": "case", "apt": true, "note": "recent shutdown case"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0892", "resolved": false, "raised_by_paper": true, "how": "Acknowledges security and data-sovereignty concerns; ends by saying they must be reconciled with free expression, without saying how."},
+  {"id": "O2", "text": "Platforms' failure to curb misinformation and incitement gives governments a legitimate reason to block them", "resolved": false, "raised_by_paper": true, "how": "Noted, not answered."},
+  {"id": "O3", "text": "Calls to collaborate for an open internet and to use VPNs and encryption do nothing to change the incentives of states that are fragmenting the network", "resolved": false, "raised_by_paper": false, "how": "Missed."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "a collection of digital islands shaped by borders", "where": "quoting Shaikh (2025)"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 1, "reason": "Restates the established splinternet thesis of Lemley, Malcomson and Mueller with current examples.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Reasonable, apt cases (China, Russia, Nepal) but described rather than analysed as working precedents.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 1, "reason": "Proposals are wishes: stakeholders should collaborate, users should be careful with VPNs, encryption should be promoted.", "refs": ["Q1"]},
+  "resilience": {"score": 2, "reason": "Names state security and misinformation arguments but resolves none.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Student-essay register with academic citations, stock opener and closing quotation; short even paragraphs."}
+}

@@ -1,0 +1,199 @@
+{
+ "source_id": "DL51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016-08-11",
+ "first_public_basis": "Civicist original post date (repost 2016-09-15)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "vTaiwan's first consultation, on closely-held companies (from February 2015), produced a consensus that the legislature passed into law within months",
+   "kind": "empirical",
+   "use": "Main evidence that the process yields binding outcomes",
+   "verdict": "fits",
+   "note": "Executive Yuan livestreamed consultation in March 2015; the Company Act amendment passed third reading on 15 June 2015 (the post's 1 May date is off)",
+   "sources": [
+    {
+     "url": "https://www.bnext.com.tw/article/35639/BN-ARTICLE-35639",
+     "title": "Executive Yuan 'low-degree management' virtual-world consultation: closely-held companies",
+     "date": "2015-03-12",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://tiplo.com.tw/en/tn/1441/45729",
+     "title": "Amendment to Taiwan Company Act establishes Closely-Held Company section",
+     "date": "2015",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0906",
+   "use": "Uber case shows Polis consensus reaching regulation"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1372",
+   "use": "Online alcohol sales case"
+  },
+  {
+   "id": "C4",
+   "text": "Moving from a Discourse forum to pol.is scaled participation about a hundredfold",
+   "kind": "statistic",
+   "use": "Claims the AI-assisted survey solves the reach problem of earlier forums",
+   "verdict": "unverifiable",
+   "note": "Attributed to participants; no participation counts per case published to compare"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Wiki Government (Beth Noveck)",
+   "url": "",
+   "date": "2009",
+   "relation": "Collaborative, expertise-based online participation in rulemaking; vTaiwan adds opinion clustering and a duty to respond",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Iceland's crowdsourced constitution process",
+   "url": "",
+   "date": "2011",
+   "relation": "Earlier national crowdsourcing that failed when parliament did not act; cited by the post as contrast",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Regulation Room (Cornell eRulemaking Initiative)",
+   "url": "",
+   "date": "2010",
+   "relation": "Facilitated online comment on draft rules; vTaiwan borrows its methodology",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0430",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0087",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0163",
+   "apt": true,
+   "note": "The g0v community and vTaiwan itself"
+  },
+  {
+   "id": "A2",
+   "name": "Iceland crowdsourced constitution (2011-2013)",
+   "kind": "case",
+   "apt": true,
+   "note": "Contrast case: legislature ignored the output"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0080",
+   "apt": true,
+   "note": "Liquid democracy attempts cited as parallels"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0668",
+   "apt": true,
+   "note": "Participatory budgeting as an older participation institution"
+  },
+  {
+   "id": "A5",
+   "name": "US We the People petition platform",
+   "kind": "institution",
+   "apt": true,
+   "note": "Contrast: petitions without a duty to act"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0001",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Government commits to adopt consensus points or explain in writing why not, with ministries replying within seven days"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0167",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes the need to reach people without internet access; no answer on representativeness"
+  },
+  {
+   "id": "O3",
+   "text": "The model depends on Taiwan's conditions (homogeneity, Sunflower legitimacy, a civic-tech minister) and may not transfer",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Raised as an open question"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "all substantial national issues should go through a vTaiwan-like process",
+   "where": "Premier, 26 July 2016"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "An early English account of a process designed by g0v and the government; the idea extends crowdlaw and eRulemaking work, and the post adds reporting rather than new design.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt parallels and contrast cases (Iceland, We the People, liquid democracy, participatory budgeting), all used to explain why vTaiwan's commitment step matters.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A four-stage process with tools, facilitation roles and a government duty to respond, already run on real cases.",
+   "refs": [
+    "C1",
+    "K1",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the 'authorities ignore it' objection with a binding response rule, but leaves representativeness and transfer open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Enthusiastic field report: long, anecdote-rich, many named people and tools, futurist asides on VR."
+ }
+}

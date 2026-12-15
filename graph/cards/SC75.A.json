@@ -1,0 +1,51 @@
+{
+ "source_id": "SC75", "scorer": "A", "read_depth": "full",
+ "first_public": "2018", "first_public_basis": "Originally on SamoBurja.com as a book-draft excerpt; LessWrong cross-post 2018-07-17",
+ "claims": [
+  {"id": "C1", "text": "Bureaucracies without an owner able to reshape them quickly become ineffective as reality changes",
+   "kind": "causal", "use": "core of the owned/abandoned distinction and the advice to dismantle or reclaim",
+   "verdict": "unverifiable", "note": "Plausible and echoed in older theory of bureau conservatism, but the post gives no cases or data and none test the owner condition directly.",
+   "sources": [{"url": "https://www.rand.org/pubs/research_memoranda/RM4646-1.html", "title": "Downs, Bureaucratic Structure and Decisionmaking (RAND RM-4646-1)", "date": "1966", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "Bureaucrats turn borrowed power into owned power by controlling the information and options presented to their principal",
+   "kind": "causal", "use": "explains loss of control and why owners must dismantle bureaucracies",
+   "verdict": "fits", "note": "Consistent with long-standing accounts of self-interested officials and costly information (Downs) and principal-agent theory; the post does not cite them.",
+   "sources": [{"url": "https://www.rand.org/pubs/research_memoranda/RM4646-1.html", "title": "Downs, Bureaucratic Structure and Decisionmaking (RAND RM-4646-1)", "date": "1966", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "The Praetorian Guard shows how an instrument of power, left in place, becomes an independent power that must be dismantled",
+   "kind": "precedent", "use": "main historical example for dismantling bureaucracies after use",
+   "verdict": "fits", "note": "The Guard murdered emperors, sold the throne to Didius Julianus in 193, and was disbanded by Constantine in 312.",
+   "sources": [{"url": "https://www.worldhistory.org/Praetorian_Guard/", "title": "World History Encyclopedia, Praetorian Guard", "date": "2018", "stance": "supports", "read": true}]},
+  {"id": "C4", "ref": "CL-1490", "use": "contrary view: agencies guard autonomy rather than accumulate power"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Downs, Inside Bureaucracy / Bureaucratic Structure and Decisionmaking", "url": "https://www.rand.org/pubs/research_memoranda/RM4646-1.html", "date": "1966", "relation": "Self-interested officials, information distortion and bureau conservatism; Burja adds the owner/abandoned framing", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Selznick, Leadership in Administration", "url": "", "date": "1957", "relation": "Institutions need leaders who define and adapt mission or drift; close to the 'owned' condition", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Weber's ideal-type bureaucracy", "url": "", "date": "1922", "relation": "Bureaucracy as a tool of rule and its tendency to escape its master", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Owned versus abandoned bureaucracy", "description": "A bureaucracy is an automated system of people extending one person's power; it stays effective only while an owner who understands it can reshape its procedures, and decays or is captured once abandoned", "relation": "proposes"},
+  {"id": "K2", "name": "Delegate, bureaucratise, do it yourself or drop it", "description": "Preference order for getting things done: delegate to a competent aligned person; build a bureaucracy only for proceduralisable tasks; otherwise do it yourself or not at all", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Praetorian Guard as an instrument turned independent power", "kind": "case", "apt": true, "note": "Guard made and unmade emperors until abolished"},
+  {"id": "A2", "name": "Secret police forces outliving their founders' purposes", "kind": "analogy", "apt": true, "note": "Named, not developed"},
+  {"id": "A3", "name": "Factories using unskilled labour at scale (bureaucracy as factory)", "kind": "analogy", "apt": true, "note": "Explains the economies bureaucracy offers"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The post ignores the large literature on bureaucracy (Wilson, Niskanen, Simon, Perrow) that already models these dynamics", "resolved": false, "raised_by_paper": false, "how": ""},
+  {"id": "O2", "text": "Owned/abandoned and effective/ineffective are degrees, not binaries, and many bureaucracies have several competing owners", "resolved": false, "raised_by_paper": false, "how": ""},
+  {"id": "O3", "text": "Rule-bound bureaucracy has its own value (predictability, equal treatment, protection from cronyism), which owner-driven reshaping can destroy", "resolved": false, "raised_by_paper": false, "how": "Post values bureaucracy only for scale economies"},
+  {"id": "O4", "text": "Agencies tend to defend autonomy and mission rather than accumulate power, so loss of control may not run as described", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "a mech suit composed of people", "where": "definition"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "The owned/abandoned framing and the delegation-first ordering are a fresh synthesis, but rest on well-worn ideas about bureau drift, information control and leadership.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+  "anchoring": {"score": 2, "reason": "Only a few historical cases named in passing (Praetorian Guard, secret police) and a hypothetical assistant; no modern organisational evidence.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 3, "reason": "A clear decision rule and diagnostic questions for people and organisations, but no way to identify an owner or test the decay claim.", "refs": ["K2", "C1"]},
+  "resilience": {"score": 2, "reason": "Raises no objections itself; literature, gradation and value-of-rules objections stay open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Essayistic, aphoristic definitions and coined terms, confident tone, structured headings, few examples."}
+}

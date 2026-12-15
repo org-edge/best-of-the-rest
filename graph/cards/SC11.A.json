@@ -1,0 +1,52 @@
+{
+ "source_id": "SC11", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-01-13", "first_public_basis": "Institute for Government publication date of Whitehall Monitor 2026",
+ "claims": [
+  {"id": "C1", "text": "The civil service grew 35% (136,190 FTE) from its Q2 2016 low to Q3 2025 and the Brexit and Covid expansion has not been unwound", "kind": "statistic",
+   "use": "core evidence that the government lacks control of workforce size",
+   "verdict": "fits",
+   "note": "ONS-based series: 384,230 FTE in June 2016; about 520,000 FTE in Q3 2025; headcount 554,000 in September 2025 and still rising.",
+   "sources": [{"url": "https://www.instituteforgovernment.org.uk/explainer/civil-service-staff-numbers", "title": "IfG explainer, Civil service staff numbers (ONS data)", "date": "2026-09", "stance": "supports", "read": true},
+               {"url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/publicsectoremployment/september2025", "title": "ONS, Public sector employment, UK: September 2025", "date": "2025-12", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "By early August 2025 departments had applied for only 30 people to leave through the mutually agreed exits pilot (NAO)", "kind": "statistic",
+   "use": "evidence that leaving routes are not working, motivating exit-data and performance-removal recommendations",
+   "verdict": "fits",
+   "note": "NAO guidance: nine departments and ALBs applied for 30 employees, costing GBP 1.32-1.64 million.",
+   "sources": [{"url": "https://www.nao.org.uk/wp-content/uploads/2025/09/government-exits-and-redundancies-1.pdf", "title": "NAO, Government exits and redundancies (guidance)", "date": "2025-09", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Ministers leading state reform (including Peter Kyle and Darren Jones) were reshuffled in September 2025, showing reform is vulnerable to personnel churn", "kind": "empirical",
+   "use": "support for the call for a guiding mind and joint accountability",
+   "verdict": "fits",
+   "note": "Kyle moved from DSIT to Business and Trade; Jones became chief secretary to the PM and CDL; Gould's move not confirmed in the source read.",
+   "sources": [{"url": "https://www.globalgovernmentforum.com/wide-ranging-uk-government-reshuffle-signals-big-change-at-the-centre/", "title": "Global Government Forum, Wide-ranging UK government reshuffle signals big change at the centre", "date": "2025-09", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Institute for Government, Whitehall Monitor 2025", "url": "https://www.instituteforgovernment.org.uk/publication/whitehall-monitor-2025/part-2-state-civil-service", "date": "2025-01", "relation": "Same annual series and largely the same workforce diagnosis; 2026 updates data and adds two tests for 2026", "found_by": "institution"},
+  {"id": "P2", "title": "Institute for Government, Commission on the Centre of Government final report", "url": "", "date": "2024", "relation": "Proposed a Department of the Prime Minister and Cabinet and clearer centre accountability, repeated here", "found_by": "institution"},
+  {"id": "P3", "title": "Maude, Independent Review of Governance and Accountability in the Civil Service", "url": "", "date": "2023-11", "relation": "Proposed restructuring the centre and civil service accountability; overlaps with the reform-ownership recommendations", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Two tests for state reform (defined vision, guiding mind)", "description": "Judging a government's civil service reform by whether it has a defined end-state with milestones and levers, and a single accountable owner to deliver it", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0426", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Australian Department of the Prime Minister and Cabinet as a model for the UK centre", "kind": "institution", "apt": true, "note": "implied model for the proposed department"},
+  {"id": "A2", "name": "UK Places for Growth target of 50% of senior civil servants outside London by 2030", "kind": "institution", "apt": true, "note": "existing target used to test delivery"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Civil service growth was a necessary response to Brexit and Covid", "resolved": true, "raised_by_paper": true, "how": "Accepts the growth was partly explicable; the problem is that temporary functions ended and numbers did not fall."},
+  {"id": "O2", "text": "AI will deliver the efficiency savings without structural reform", "resolved": true, "raised_by_paper": true, "how": "Argues AI first needs fixed data and legacy IT, so it is a tool not a productivity panacea."},
+  {"id": "O3", "ref": "OB-0887", "resolved": false, "raised_by_paper": false, "how": "Missed: headcount cuts and 'pounds not people' targets can shift work to costlier contractors and consultants or lose skills."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "cottage industry of checkers and blockers", "where": "quoting Starmer, March 2025"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "An annual monitoring update whose recommendations largely restate the IfG's earlier Whitehall Monitor and centre-of-government work.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 3, "reason": "Grounded in official data and existing UK targets, with a reasonable centre-of-government model.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 3, "reason": "Recommendations name owners and levers (joint accountability, workforce plan, exit data) but are a list rather than a linked plan.", "refs": ["K1", "Q1"]},
+  "resilience": {"score": 3, "reason": "Handles the Brexit/Covid and AI objections; ignores the risk that cuts shift spending to contractors.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Clear think-tank summary prose with a priority table and quoted political rhetoric; measured tone."}
+}

@@ -1,0 +1,200 @@
+{
+ "source_id": "DL44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-12-14",
+ "first_public_basis": "Medium (Participo) post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In the 2021 OECD Trust Survey only about one third of people think government would adopt opinions expressed in a public consultation",
+   "kind": "statistic",
+   "use": "Evidence for the paradox that mature CivicTech tools yield low perceived impact",
+   "verdict": "fits",
+   "note": "OECD reports 32.9% (2021 data)",
+   "sources": [
+    {
+     "url": "https://t4.oecd.org/governance/trust-in-government/oecd-trust-survey-main-findings-en.pdf",
+     "title": "OECD Trust Survey main findings",
+     "date": "2022-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Brasil Participativo is linked to the federal gov.br digital identity, an example of institutionalising CivicTech beyond the pilot phase",
+   "kind": "precedent",
+   "use": "Key example for the institutionalisation condition",
+   "verdict": "fits",
+   "note": "Launched 11 May 2023 for the PPA; requires a gov.br account",
+   "sources": [
+    {
+     "url": "https://www.mobiletime.com.br/noticias/12/05/2023/governo-lanca-plataforma-digital-de-participacao-popular-para-o-ppp/",
+     "title": "Governo lanca plataforma digital de participacao popular para o PPA",
+     "date": "2023-05-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Many CivicTech tools have had little impact on government decisions; impact depends on institutional responsiveness rather than the technology",
+   "kind": "empirical",
+   "use": "Core premise that expectations were too high and conditions matter",
+   "verdict": "fits",
+   "note": "Peixoto and Fox (2016): over half of 23 ICT voice platforms met low institutional responsiveness",
+   "sources": [
+    {
+     "url": "https://www.opengovpartnership.org/stories/peixoto-and-foxs-when-does-ict-enabled-citizen-voice-lead-to-government-responsiveness/",
+     "title": "Peixoto and Fox's When does ICT-enabled citizen voice lead to government responsiveness?",
+     "date": "2016-07-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "When Does ICT-Enabled Citizen Voice Lead to Government Responsiveness? (Peixoto and Fox, WDR 2016 background paper)",
+   "url": "https://openknowledge.worldbank.org/handle/10986/23650",
+   "date": "2016",
+   "relation": "Already showed civic-tech voice platforms rarely move government without institutional responsiveness and multiple reinforcing pathways; the post restates this as event takeaways without citing it",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave (OECD)",
+   "url": "https://www.oecd.org/gov/innovative-citizen-participation-and-new-democratic-institutions-339306da-en.htm",
+   "date": "2020-06",
+   "relation": "OECD's own earlier case for institutionalising participation; the post applies the same institutionalisation logic to digital tools",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0003",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0559",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0029",
+   "apt": true,
+   "note": "Decidim cited as a working deliberative platform in Spain and the EU"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0123",
+   "apt": true,
+   "note": "Reykjavik's open-source platform integrated into city processes"
+  },
+  {
+   "id": "A3",
+   "name": "Brasil Participativo federal participation platform (2023)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Linked to gov.br identity and used for the federal multi-year plan"
+  },
+  {
+   "id": "A4",
+   "name": "Rahvaalgatus citizen-initiative platform (Estonia)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Legislative participation example"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0047",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Reframes CivicTech as a complement to institutions, not a technical fix, and asks for matching success measures"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0407",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Names political will as a condition but gives no mechanism to secure it"
+  },
+  {
+   "id": "O3",
+   "text": "Open-source civic tech stagnates without sustainable funding and interoperability (tragedy of the digital commons)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for public funding without saying who pays or how"
+  },
+  {
+   "id": "O4",
+   "text": "Civil servants and administrations resist adopting and acting on CivicTech outputs",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Names cultural change as needed, no route to it"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Setting expectations and conditions for impact",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "An event digest restating known conditions for civic-tech impact (institutional responsiveness, institutionalisation, funding) already set out by Peixoto and Fox and the OECD's own 2020 work.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Names several real platforms (Decidim, Reykjavik, Brasil Participativo, Rahvaalgatus) aptly, but lists rather than analyses them.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A list of conditions (political will, institutionalisation, funding, inclusion) with no design tying them together or test of which matter.",
+   "refs": [
+    "Q1",
+    "O2",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Only the overhype objection is answered; funding, political will and administrative resistance are named and left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conference write-up: attributed speaker points in even bullet-like paragraphs, neutral institutional tone, little drama."
+ }
+}

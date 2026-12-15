@@ -1,0 +1,41 @@
+{
+ "source_id": "SC30", "scorer": "A", "read_depth": "full", "first_public": "2018-06-24", "first_public_basis": "Medium byline date (page metadata also shows a 2021 timestamp, likely an edit)",
+ "claims": [
+  {"id": "C1", "text": "The June 2018 White House reform plan proposes merging Education and Labor, consolidating food safety, preparing the Postal Service for privatisation, selling transmission assets and moving background investigations to Defense", "kind": "empirical",
+   "use": "The plan the post evaluates", "verdict": "fits",
+   "note": "CRS Insight IN10920 lists these proposals and notes most cross-department moves need legislation",
+   "sources": [{"url": "https://www.everycrsreport.com/reports/IN10920.html", "title": "The Trump Administration's Reform Plan and Reorganization Recommendations (CRS)", "date": "2018-06-26", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The 2017 Department of Energy transition was badly handled, so implementation of the plan may not match its intent", "kind": "case",
+   "use": "Main reason for doubting execution", "verdict": "fits",
+   "note": "Lewis reported a severe shortage of experienced appointees and briefings not taken; DOE disputed one detail (the IG resignation request), not the overall account",
+   "sources": [{"url": "https://govexec.com/federal-news/2017/09/trumps-rocky-transition-provides-fodder-best-selling-author/140741", "title": "Best-Selling Author Takes on Trump's Rocky Transition", "date": "2017-09-05", "stance": "supports", "read": true},
+               {"url": "https://www.energy.gov/sites/prod/files/2017/07/f35/MEDIA%20RELEASE%20-%20Vanity%20Fair%20Article%20July%202017_0.pdf", "title": "DOE OIG media release on Vanity Fair article", "date": "2017-07-28", "stance": "context", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "OMB, Delivering Government Solutions in the 21st Century: Reform Plan and Reorganization Recommendations", "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/06/Government-Reform-and-Reorg-Plan.pdf", "date": "2018-06-21", "relation": "The post is a review of this plan; every proposal comes from it", "found_by": "terms"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Federal reorganisation by consolidation and divestiture", "description": "Restructuring the executive branch by merging overlapping agencies, transferring functions and privatising or selling commercial-type operations", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "2017 Department of Energy presidential transition", "kind": "case", "apt": true, "note": "Evidence on execution capacity"},
+  {"id": "A2", "name": "Split federal food safety oversight (FDA cheese pizza vs USDA pepperoni, eggs)", "kind": "case", "apt": true, "note": "The author notes the examples were picked to look absurd"},
+  {"id": "A3", "name": "Conway's Law", "kind": "analogy", "apt": true, "note": "Organisation structure shapes the systems it produces"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The plan's intent may not match its implementation by this executive", "resolved": false, "raised_by_paper": true, "how": "Raised via the DOE transition; no remedy beyond caution"},
+  {"id": "O2", "ref": "OB-1287", "resolved": false, "raised_by_paper": true, "how": "Calls for safeguards against erosion of legislated mandates without saying what they are"},
+  {"id": "O3", "text": "Selling federal transmission assets could hinder interstate transmission for wind power", "resolved": false, "raised_by_paper": true, "how": "Raised with an admission of limited expertise"},
+  {"id": "O4", "text": "Most cross-department moves need legislation Congress is unlikely to pass", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 1, "reason": "A review of the OMB plan; the proposals are the plan's, with the author's endorsement and caveats.", "refs": ["P1", "K1"]},
+  "anchoring": {"score": 3, "reason": "Reasonable anchors in the DOE transition, the food safety split and Conway's Law.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 1, "reason": "No mechanism of its own: safeguards against executive overreach are called for but not specified.", "refs": ["O2"]},
+  "resilience": {"score": 2, "reason": "Names several objections candidly but resolves none, and misses the legislative feasibility problem.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Long personal-blog review; first-person, discursive, frequent self-deprecating asides and links to the author's earlier posts."}
+}

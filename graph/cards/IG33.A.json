@@ -1,0 +1,57 @@
+{
+  "source_id": "IG33", "scorer": "A", "read_depth": "full", "first_public": "2016-05-24", "first_public_basis": "Senate Commerce Committee hearing date (written statement)",
+  "claims": [
+    {"id": "C1", "text": "The community's IANA transition and accountability proposal meets NTIA's four conditions and does not replace NTIA's role with a government-led solution", "kind": "empirical", "use": "The central conclusion: the transition should proceed on schedule",
+     "verdict": "fits", "note": "The CCWG's February 2016 report documents how each NTIA requirement is met; NTIA's own June 2016 assessment later agreed (see CL-1445, whose opposite claim was contradicted)",
+     "sources": [{"url": "https://community.icann.org/download/attachments/58723723/Main%20Report%20-%20FINAL.pdf?api=v2", "title": "CCWG-Accountability Supplemental Final Proposal on Work Stream 1 Recommendations", "date": "2016-02-19", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Governments' net influence over ICANN does not grow, because the GAC carve-out excludes it from challenging Board actions based on its own advice and the Board rejection threshold is set at 60%", "kind": "causal", "use": "Answers the main congressional objection that the plan empowers foreign governments",
+     "verdict": "overstated", "note": "Carve-out and 60% threshold are as described, but the threshold rose from a simple majority and the GAC became a decisional participant, which critics at the same hearing read as more government influence",
+     "sources": [{"url": "https://community.icann.org/download/attachments/58723723/Main%20Report%20-%20FINAL.pdf?api=v2", "title": "CCWG-Accountability Supplemental Final Proposal (Recommendation 11, GAC carve-out)", "date": "2016-02-19", "stance": "supports", "read": true},
+                 {"url": "https://www.commerce.senate.gov/public/_cache/files/16026065-3e2a-4353-b81a-40ee06b9e73c/333F40E78CF95DE8494E608B68F1ED99.brett-schaefer-testimony.pdf", "title": "Brett Schaefer, testimony to the Senate Commerce Committee", "date": "2016-05-24", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "The Empowered Community gains enforceable powers: veto budgets, plans and bylaw changes, approve fundamental bylaws, remove directors, recall the whole Board and invoke binding independent review", "kind": "empirical", "use": "The mechanism that replaces US oversight as ICANN's accountability backstop",
+     "verdict": "fits", "note": "CCWG final proposal lists these seven community powers plus inspection rights",
+     "sources": [{"url": "https://community.icann.org/download/attachments/58723723/Main%20Report%20-%20FINAL.pdf?api=v2", "title": "CCWG-Accountability Supplemental Final Proposal on Work Stream 1 Recommendations", "date": "2016-02-19", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "State censorship such as China's works at the network edge inside national networks, so control of IANA functions cannot extend it", "kind": "causal", "use": "Rebuts the claim that the transition hands authoritarian states a censorship tool",
+     "verdict": "fits", "note": "Great Firewall DNS censorship operates by in-path injection at Chinese ISP boundaries, not via the root zone",
+     "sources": [{"url": "https://www.dnssec-deployment.org/2012/07/the-collateral-damage-of-internet-censorship-by-dns-injection/", "title": "The Collateral Damage of Internet Censorship by DNS Injection", "date": "2012-07-25", "stance": "supports", "read": true},
+                 {"url": "https://icann.org/iana-stewardship-questions", "title": "ICANN, Answering some of your questions on the stewardship transition", "date": "2016-09", "stance": "context", "read": true}]},
+    {"id": "C5", "ref": "CL-1456", "use": "NTIA tied the transition to accountability reform, which the testimony says the plan delivers"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "CCWG-Accountability Supplemental Final Proposal on Work Stream 1 Recommendations", "url": "https://community.icann.org/download/attachments/58723723/Main%20Report%20-%20FINAL.pdf?api=v2", "date": "2016-02-19", "relation": "The plan the testimony presents; the testimony adds rebuttals of congressional objections", "found_by": "snowball"},
+    {"id": "P2", "title": "Milton Mueller, Networks and States: The Global Politics of Internet Governance", "url": "https://mitpress.mit.edu/9780262518574/networks-and-states/", "date": "2010", "relation": "Earlier case for ending US unilateral oversight in favour of non-state governance of the DNS", "found_by": "vocabulary"},
+    {"id": "P3", "title": "NTIA announcement of intent to transition key Internet domain name functions", "url": "https://www.ntia.gov/press-release/2014/ntia-announces-intent-transition-key-internet-domain-name-functions", "date": "2014-03-14", "relation": "Set the four conditions the testimony tests the plan against", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0605", "relation": "extends"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1173", "apt": true, "note": "The conditions the plan is measured against"},
+    {"id": "A2", "ref": "PR-1174", "apt": true, "note": "Congress's earlier review mechanism for the transition"},
+    {"id": "A3", "ref": "PR-0056", "apt": true, "note": "The multistakeholder model the plan builds on"},
+    {"id": "A4", "name": "ICANN Affirmation of Commitments reviews (2009-2016)", "kind": "institution", "apt": true, "note": "Working accountability reviews moved into the bylaws"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The proposal increases foreign governments' power over ICANN", "resolved": false, "raised_by_paper": true, "how": "Cites the carve-out and 60% threshold, but does not answer that the threshold rose and the GAC gained decisional status"},
+    {"id": "O2", "ref": "OB-1215", "resolved": true, "raised_by_paper": true, "how": "Human rights bylaw text limited to ICANN's mission and applicable law"},
+    {"id": "O3", "text": "ICANN could move its headquarters out of US jurisdiction after the transition", "resolved": true, "raised_by_paper": true, "how": "Los Angeles headquarters written into bylaws; changing articles needs 75% of the Empowered Community"},
+    {"id": "O4", "text": "Without US oversight the ICANN Board would be unaccountable", "resolved": true, "raised_by_paper": true, "how": "Community powers to veto, remove directors and recall the Board"},
+    {"id": "O5", "text": "Work Stream 2 reforms are unfinished, so the transition is premature", "resolved": true, "raised_by_paper": true, "how": "Work Stream 1 powers are enough to force later reforms; delay adds risk"},
+    {"id": "O6", "text": "The transition would let China or other states extend censorship through ICANN", "resolved": true, "raised_by_paper": true, "how": "Censorship works at the network edge; new bylaws bar ICANN from regulating content"},
+    {"id": "O7", "ref": "OB-1540", "resolved": false, "raised_by_paper": false, "how": "Capture of the Empowered Community by SO/AC leaderships not discussed"},
+    {"id": "O8", "text": "Protection of .mil and .gov under US control is not formally secured", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "works only at the edge of the Internet", "where": "China and censorship section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Presents and defends the CCWG's own plan against NTIA's conditions; the contribution is rebuttal for Congress rather than a new institution.", "refs": ["P1", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt institutional anchors (NTIA conditions, DOTCOM Act, Affirmation reviews), but all from ICANN's own history, with no outside parallels.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "A detailed, enforceable mechanism (community powers, thresholds, binding review, bylaw entrenchment) with a dated implementation path; Work Stream 2 left open.", "refs": ["C3", "O3", "O5"]},
+    "resilience": {"score": 3, "reason": "Answers most congressional objections directly, but the government-influence answer is overstated and capture of the community itself is not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7", "O8"]}
+  },
+  "style": {"description": "Formal written testimony, numbered objections and replies, dense with bylaw detail and footnotes; advocacy in measured register"}
+}

@@ -1,0 +1,45 @@
+{
+  "source_id": "SC31", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-08", "first_public_basis": "LessWrong cross-post dated 19 Aug 2024; the Substack original is undated in the fetched page and assumed from the same period",
+  "claims": [
+    {"id": "C1", "text": "Per Wilson, bureaucracies do not seek to accumulate power; they guard autonomy and their existing mission and culture, and may refuse new tasks or money that conflict with it", "kind": "causal",
+     "use": "Core thesis of the review and the basis for the proposal to create new agencies for new missions",
+     "verdict": "fits", "note": "Standard reading of Wilson (1989): executives guard turf and autonomy, operators define culture; it is a contested counterpoint to Niskanen's budget-maximising model, which the post mentions only as 'the common view'",
+     "sources": [{"url": "https://www.theregreview.org/2012/07/12/kettl-wilson-breakdown/", "title": "Kettl, Bureaucratic Breakdown (The Regulatory Review)", "date": "2012-07-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Adding adversarial disability and SSI eligibility work to the Social Security Administration damaged its performance, morale and relations with Congress", "kind": "empirical",
+     "use": "Main worked example that a new task at odds with an agency's culture degrades it",
+     "verdict": "fits", "note": "Derthick documents SSA being 'unequal to the task' with SSI from 1974 and the 1980s disability reviews ending in mass appeals and court defeats",
+     "sources": [{"url": "https://www.brookings.edu/books/agency-under-stress", "title": "Derthick, Agency Under Stress: The Social Security Administration in American Government (Brookings)", "date": "1990-06-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Wilson, Bureaucracy: What Government Agencies Do and Why They Do It", "url": "", "date": "1989", "relation": "The reviewed book; the post summarises it and adds only the takeaway that new missions need new agencies", "found_by": "terms"},
+    {"id": "P2", "title": "Downs, Inside Bureaucracy", "url": "", "date": "1967", "relation": "Already argues that bureaus resist functions outside their established ways and that new functions are often given to new bureaus", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Dunleavy, Democracy, Bureaucracy and Public Choice (bureau-shaping model)", "url": "", "date": "1991", "relation": "Rival-to-Niskanen account that senior officials prefer congenial, mission-shaped work over budget growth", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Niskanen, Bureaucracy and Representative Government", "url": "", "date": "1971", "relation": "The budget-maximising view the post argues against without engaging", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Mission-culture fit in assigning public tasks", "description": "Give a new government mission to a new organisation whose culture wants it, rather than bolting it onto an existing agency whose identity will resist or be damaged by it", "relation": "extends"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "SOE and OSS as purpose-built WWII agencies", "kind": "institution", "apt": true, "note": "New agencies created for missions existing services resisted; cited without evidence on how well they worked"},
+    {"id": "A2", "ref": "PR-0373", "kind": "institution", "apt": true, "note": "SSA's experience with disability and SSI as the cautionary case"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "There is no route to getting Congress to create and fund new mission agencies", "resolved": false, "raised_by_paper": true, "how": "Conceded as unanswered"},
+    {"id": "O2", "text": "Wilson's account is descriptive and anecdotal, with weak predictive power, and does not explain how to make an organisation want its mission", "resolved": false, "raised_by_paper": true, "how": "Acknowledged, not answered"},
+    {"id": "O3", "ref": "OB-0189", "resolved": false, "raised_by_paper": false, "how": "Proliferating new agencies for each threat risks fragmentation, start-up delay and duplication; not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Bureaucracies don't actually want to accumulate power.", "where": "Opening section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A faithful review of Wilson; the 'new mission, new agency' takeaway is already in Downs and implicit in Wilson, with bureau-shaping theory covering the anti-power-maximising point.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable precedents (SSA, SOE and OSS), but they are named, not examined, and no counter-cases of new agencies failing are considered.", "refs": ["A1", "A2", "C2"]},
+    "mechanism": {"score": 2, "reason": "The proposal is a direction (create new agencies for new threats) with no design for founding culture, staffing or authorisation.", "refs": ["K1", "O1"]},
+    "resilience": {"score": 1, "reason": "The author concedes the two main gaps and does not consider fragmentation or start-up costs, so obvious holes stay open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Chatty first-person forum review; asides, footnotes, informal phrasing ('kinda useless'), enthusiastic framing, no sets-of-three patterning."}
+}

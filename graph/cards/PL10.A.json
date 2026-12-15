@@ -1,0 +1,54 @@
+{
+  "source_id": "PL10", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-02", "first_public_basis": "Stanford Technology Law Review vol. 27 PDF posted February 2024 (Fall 2023 issue)",
+  "claims": [
+    {"id": "C1", "text": "Apple and Google together hold about 99% of mobile operating systems and, by extension, app distribution", "kind": "statistic",
+     "use": "basis for treating app stores as a duopoly bottleneck",
+     "verdict": "fits", "note": "Statcounter figures put Android plus iOS above 99% of worldwide mobile OS use (Dec 2023: 70.5% and 28.8%).",
+     "sources": [{"url": "https://www.techrepublic.com/es/article/ios-vs-android-market-share/", "title": "TechRepublic: iOS vs Android market share (Statcounter data)", "date": "2024-07-25", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "After the GDPR took effect Google gained market share, showing privacy rules without antitrust enforcement entrench incumbents", "kind": "causal",
+     "use": "argument that privacy harms must be handled inside antitrust, not by privacy law alone",
+     "verdict": "fits", "note": "Johnson et al. find vendor concentration rose about 17% and Google's relative share rose after GDPR, though Google's absolute reach fell and the effect faded by end-2018.",
+     "sources": [{"url": "https://www.ftc.gov/system/files/documents/public_events/1548288/privacycon-2020-garrett_johnson.pdf", "title": "Johnson, Shriver, Goldberg: Privacy and market concentration, intended and unintended consequences of the GDPR (PrivacyCon 2020)", "date": "2020-03-20", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "When firms own consumer data they use more of it than is socially optimal, while consumer ownership comes close to the optimum (Jones and Tonetti)", "kind": "causal",
+     "use": "economic basis for the data-as-currency and ownership prong of the proposed test",
+     "verdict": "fits", "note": "Jones and Tonetti find firms under-protect privacy and hoard data, and consumer property rights give near-optimal allocations.",
+     "sources": [{"url": "https://www.nber.org/papers/w26260", "title": "Jones and Tonetti: Nonrivalry and the Economics of Data (NBER w26260)", "date": "2019", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0889", "use": "Google's search dominance as evidence of market power under a price-only standard"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Newman, Antitrust in Zero-Price Markets: Foundations", "url": "", "date": "2015", "relation": "Already argues zero-price products are paid for in attention and information and should be analysed as such; the article restates this with a four-part data test", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Stucke and Grunes, Big Data and Competition Policy", "url": "", "date": "2016", "relation": "Treats data-driven network effects and privacy degradation as quality harms under antitrust", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Khan, Amazon's Antitrust Paradox", "url": "", "date": "2017", "relation": "Critique of price-focused consumer welfare standard for platforms; the article borrows the framing but stays within the standard", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data as currency in antitrust analysis", "description": "Treat personal data consumers hand over for 'free' services as the price paid, so data extraction and privacy degradation count as consumer-welfare harms in market-power and merger analysis", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0418", "relation": "describes"},
+    {"id": "K3", "ref": "K-0267", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0710", "apt": true, "note": "Used for courts recognising non-price exclusionary harm"},
+    {"id": "A2", "name": "Ohio v. American Express (2018) two-sided market analysis", "kind": "case", "apt": false, "note": "Read against its holding to leave room for one-sided analysis; strained"},
+    {"id": "A3", "name": "Google/DoubleClick and Facebook/Instagram/WhatsApp merger clearances", "kind": "case", "apt": true, "note": "Examples of mergers assessed without weighing data gained"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0929", "resolved": true, "raised_by_paper": true, "how": "Zero money price hides a data price, so lower nominal prices do not show no harm"},
+    {"id": "O2", "text": "Privacy harms belong to privacy law, not antitrust", "resolved": true, "raised_by_paper": true, "how": "GDPR evidence that privacy rules alone entrench incumbents"},
+    {"id": "O3", "text": "Amex requires both sides of a platform market to be analysed together, which defeats a consumer-side data harm", "resolved": false, "raised_by_paper": true, "how": "Offers a contestable rereading of the majority's newspaper example"},
+    {"id": "O4", "text": "Data has no reliable price, so courts cannot measure a data 'price increase' or quality loss", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as hard; no measurement method given"},
+    {"id": "O5", "text": "Consumers reveal low valuations of privacy, so more data extraction may not register as welfare loss", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "consumers engage in a de facto quid pro quo by tendering personal data", "where": "Abstract"},
+    {"id": "Q2", "text": "reconceptualization of data as a currency", "where": "Abstract"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Data-as-price for zero-price markets was argued by Newman and Stucke and Grunes years earlier; the article repackages it with a borrowed four-part test.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable merger and Microsoft precedents, but the Amex reading is strained.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "A four-part test (relevant data, product or input, ownership, uniqueness) is named but there is no way to measure a data price or quality harm in court.", "refs": ["Q2", "O4"]},
+    "resilience": {"score": 2, "reason": "Answers the zero-price and privacy-law objections but leaves Amex, measurement and revealed-preference problems open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long law-review advocacy piece; extended doctrinal history, heavy footnoting, some reliance on trade press and commentary for statistics."}
+}

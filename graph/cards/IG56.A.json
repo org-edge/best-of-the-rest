@@ -1,0 +1,47 @@
+{
+  "source_id": "IG56", "scorer": "A", "read_depth": "full", "first_public": "2002-08", "first_public_basis": "ACM SIGCOMM 2002 conference paper, Pittsburgh, 19-23 August 2002",
+  "claims": [
+    {"id": "C1", "text": "IP QoS and multicast failed to deploy widely because there was no mechanism for value transfer between providers and users had no choice of routing", "kind": "causal", "use": "Key example showing that ignoring economic tussle blocks deployment of technically sound features",
+     "verdict": "fits", "note": "Diot et al. (2000) attribute slow multicast deployment to absent billing and pricing, inter-domain control problems and lack of ISP incentives",
+     "sources": [{"url": "https://www.inet.haw-hamburg.de/teaching/ws-2010-11/technik-und-technologie-i/diot-multicast.pdf", "title": "Diot et al., Deployment issues for the IP multicast service and architecture", "date": "2000-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Firewalls, NAT and other middleboxes, introduced by parties with conflicting interests, have eroded the Internet's end-to-end transparency", "kind": "empirical", "use": "Evidence that stakeholder conflict is already reshaping the architecture, motivating design for tussle",
+     "verdict": "fits", "note": "Blumenthal and Clark (2001) document firewalls, NAT, caches and third-party interposition as breaking end-to-end assumptions",
+     "sources": [{"url": "https://www.cs.princeton.edu/courses/archive/spr17/cos598D/NewEnd2End01.pdf", "title": "Blumenthal and Clark, Rethinking the design of the Internet: the end-to-end arguments vs. the brave new world", "date": "2001-08", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Blumenthal and Clark, Rethinking the design of the Internet: the end-to-end arguments vs. the brave new world", "url": "https://www.cs.princeton.edu/courses/archive/spr17/cos598D/NewEnd2End01.pdf", "date": "2001-08", "relation": "Already names stakeholders' conflicting interests and a 'continuing tussle'; IG56 turns this into design principles (modularise along tussle boundaries, design for choice)", "found_by": "snowball"},
+    {"id": "P2", "title": "Saltzer, Reed and Clark, End-to-End Arguments in System Design", "url": "", "date": "1984", "relation": "Design principle IG56 revisits and qualifies", "found_by": "snowball"},
+    {"id": "P3", "title": "Lessig, Code and Other Laws of Cyberspace", "url": "", "date": "1999", "relation": "Argues architecture regulates and embeds values; IG56 draws the engineering consequence that value-neutral design is impossible", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Diot et al., Deployment issues for the IP multicast service and architecture", "url": "", "date": "2000-01", "relation": "Documents economic deployment barriers that IG56 generalises", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Design for tussle", "description": "Network architecture should accommodate ongoing conflict among stakeholders rather than fix an outcome: modularise along tussle boundaries so one conflict does not spill into others, and design for choice so each party can express preferences", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0514", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0515", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Telephone long-distance equal access (carrier choice)", "kind": "institution", "apt": true, "note": "Working model of user provider choice that the Internet lacks"},
+    {"id": "A2", "name": "Airline Saturday-night-stay value pricing", "kind": "analogy", "apt": true, "note": "Parallels ISP bans on home servers as price discrimination"},
+    {"id": "A3", "name": "DNS trademark disputes from names serving as both identifiers and brands", "kind": "case", "apt": true, "note": "Shows the cost of not separating tussle-laden functions"},
+    {"id": "A4", "name": "Failure to deploy IP QoS and multicast", "kind": "case", "apt": true, "note": "Shows technical features stall without value-transfer and choice mechanisms"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Isolating functions along tussle boundaries costs technical efficiency", "resolved": true, "raised_by_paper": true, "how": "Accepted as a deliberate trade-off for long-term evolvability"},
+    {"id": "O2", "text": "More choice adds complexity that naive users cannot manage", "resolved": true, "raised_by_paper": true, "how": "Third-party raters and selectable mediators can carry choice for users"},
+    {"id": "O3", "text": "In authoritarian settings state policy will override any architectural choice", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; technology cannot settle it"},
+    {"id": "O4", "text": "Providers have no incentive to deploy choice-enabling mechanisms such as user-selected routes, so the principles may never be adopted", "resolved": false, "raised_by_paper": false, "how": "The paper's own QoS example shows this risk but no adoption path is given"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Do not design so as to dictate the outcome.", "where": "Design principles"},
+    {"id": "Q2", "text": "You are designing a playing field, not the outcome.", "where": "Design principles"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 4, "reason": "The tussle itself was named a year earlier by Blumenthal and Clark; turning it into architectural principles (tussle isolation, design for choice) is a new contribution beyond that and Lessig", "refs": ["P1", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt parallels across telephony, airline pricing, DNS and failed QoS deployment", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 3, "reason": "Principles plus specific mechanisms (provider-level source routing, address separation, trust-aware firewalls, value transfer) as a research agenda; none is specified or tested", "refs": ["K1", "Q1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Efficiency and complexity objections are answered; adoption incentives and state override remain open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Essayistic engineering prose with memorable maxims, many examples, little formalism"}
+}

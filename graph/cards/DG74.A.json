@@ -1,0 +1,173 @@
+{
+ "source_id": "DG74",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-05-30",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1328",
+   "use": "Lead case of implementation failure (California EDD backlog)"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1723",
+   "use": "Shows adding staff slowed a legacy process"
+  },
+  {
+   "id": "C3",
+   "text": "Exact-match identity rules in pandemic unemployment systems let fraudsters with stolen records through while blocking honest claimants, in all fifty states",
+   "kind": "causal",
+   "use": "Example of rules and legacy process defeating policy aims",
+   "verdict": "overstated",
+   "note": "Reporting confirms matching checks flagged many legitimate claimants (about 40% in California) and caught few fraudsters; the all-fifty-states claim and the mechanism of fraudsters passing are not shown",
+   "sources": [
+    {
+     "url": "https://www.wabe.org/so-hard-to-prove-you-exist-flawed-fraud-protections-deny-unemployment-to-million/",
+     "title": "NPR/WABE: 'So hard to prove you exist': flawed fraud protections deny unemployment to millions",
+     "date": "2020-10-14",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0024",
+   "use": "Sifry's own addition: elite capture of policy explains why implementation reform is neglected"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Lessig, Republic, Lost",
+   "url": "https://en.wikipedia.org/wiki/Republic,_Lost",
+   "date": "2011",
+   "relation": "Argued that money-driven dependence corruption is the 'gateway problem' that blocks other reforms; Sifry applies the same logic to government delivery",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Gilens and Page, Testing Theories of American Politics",
+   "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/testing-theories-of-american-politics-elites-interest-groups-and-average-citizens/62327F513959D0A304D4893B382B992B",
+   "date": "2014",
+   "relation": "Source of the capture claim the post relies on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Pahlka, Recoding America (the reviewed book; reviewed from an advance copy)",
+   "url": "https://www.recodingamerica.us/",
+   "date": "2023-06-13",
+   "relation": "The review restates the book's cases and causes; the post's addition is the politics critique",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0527",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0027",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Fix-politics-to-fix-government",
+   "description": "Government implementation failures persist because politically weak groups (the unemployed, the formerly incarcerated) lack influence, so delivery reform needs democratic and campaign-finance reform alongside it",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "California EDD pandemic unemployment backlog (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Legacy COBOL system and process failure"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0635",
+   "apt": true,
+   "note": "Classic implementation failure"
+  },
+  {
+   "id": "A3",
+   "name": "Expungement reforms producing almost no expungements",
+   "kind": "case",
+   "apt": true,
+   "note": "Shows policy without delivery for a politically weak group"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Implementation reform can proceed through administrative and procurement change without first reforming electoral politics",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Pahlka's implicit position; the post asserts both are needed without showing the dependency"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0097",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Neglect of implementation may reflect bureaucratic incentives and other causes rather than capture"
+  },
+  {
+   "id": "O3",
+   "text": "Gilens and Page's elite-domination finding is contested (measurement, preference overlap)",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not engaged"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The cases are Pahlka's; the politics-first addition restates Lessig's 'gateway problem' and the Gilens-Page capture thesis.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt, well-documented implementation failures (EDD, HealthCare.gov, expungement).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "No mechanism links political reform to delivery improvement; the remedy is a call to fix both.",
+   "refs": [
+    "K3",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Rests on a contested capture finding and does not answer the view that delivery can be fixed administratively.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Newsletter book review with personal asides about the author's friendship with Pahlka; long summary then short critique, plus an odds-and-ends links section."
+ }
+}

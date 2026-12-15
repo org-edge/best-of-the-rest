@@ -1,0 +1,53 @@
+{
+  "source_id": "DA65", "scorer": "A", "read_depth": "full",
+  "first_public": "2007-07-12", "first_public_basis": "SSRN posting (abstract 998565); published San Diego Law Review 44 (2007)",
+  "claims": [
+    {"id": "C1", "text": "The NSA built a database of Americans' domestic phone call records with help from major carriers, alongside warrantless wiretapping", "kind": "empirical",
+     "use": "The live programmes the 'nothing to hide' argument was being used to defend",
+     "verdict": "fits", "note": "Widely reported in May 2006 (USA Today, via NPR): AT&T, Verizon and BellSouth supplied call records",
+     "sources": [{"url": "https://www.npr.org/2006/05/11/5398622/report-nsa-building-database-of-u-s-phone-calls", "title": "Report: NSA Building Database of U.S. Phone Calls (NPR)", "date": "2006-05-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Under the third-party doctrine (Miller, Smith v. Maryland) records held by third parties get little or no Fourth Amendment protection, so government data collection faces few constitutional limits", "kind": "empirical",
+     "use": "Explains why the privacy problems must be argued as policy, not left to the Constitution",
+     "verdict": "fits", "note": "Smith v. Maryland (1979) held a pen register is not a search because numbers are voluntarily conveyed to the phone company, relying on Miller (1976)",
+     "sources": [{"url": "https://www.law.cornell.edu/supremecourt/text/442/735", "title": "Smith v. Maryland, 442 U.S. 735 (Cornell LII)", "date": "1979", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Courts and regulators reject privacy claims without visceral or actual harm even when privacy promises are broken, as in the Northwest Airlines data transfer to NASA", "kind": "precedent",
+     "use": "Shows that the narrow harm conception behind 'nothing to hide' also shapes law, so structural harms go unremedied",
+     "verdict": "fits", "note": "The DOT found 'no evidence of actual or likely harm' and the class action was dismissed in 2004",
+     "sources": [{"url": "https://www.pinsentmasons.com/out-law/news/airline-data-sharing-complaint-dismissed", "title": "Airline data sharing complaint dismissed (Out-Law)", "date": "2004-09-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "A Taxonomy of Privacy (Solove)", "url": "", "date": "2005-02", "relation": "The author's own taxonomy, here applied to one popular argument", "source_ref": "DA02", "found_by": "graph"},
+    {"id": "P2", "title": "Information-Age Privacy Concerns Are More Kafkaesque Than Orwellian (Solove)", "url": "", "date": "2004-12", "relation": "Same Kafka-vs-Orwell metaphor, reused", "source_ref": "DA49", "found_by": "graph"},
+    {"id": "P3", "title": "The Eternal Value of Privacy (Schneier, Wired)", "url": "", "date": "2006-05", "relation": "Earlier rebuttal of 'nothing to hide', which Solove cites as attacking the premise", "found_by": "terms"},
+    {"id": "P4", "title": "Privacy as Contextual Integrity (Nissenbaum, Washington Law Review)", "url": "", "date": "2004", "relation": "Rival pluralist account that privacy is about appropriate flows, not secrecy", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Privacy, surveillance and data-mining criticism around Total Information Awareness (e.g. Taipale)", "url": "", "date": "2003", "relation": "Earlier legal debate on aggregation and data mining under oversight", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0381", "relation": "extends"},
+    {"id": "K2", "ref": "K-0382", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0686", "relation": "extends"},
+    {"id": "K4", "name": "Balancing surveillance at the margin of oversight", "description": "Weigh the security value of a surveillance programme only against the marginal loss from subjecting it to oversight (warrants, judicial supervision, minimisation), not against its total value, and treat privacy harms as social and structural", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1368", "apt": true, "note": "Bureaucratic opacity and exclusion in data processing"},
+    {"id": "A2", "name": "NSA call-records database and warrantless wiretapping (2001-06)", "kind": "case", "apt": true, "note": "The programmes under debate"},
+    {"id": "A3", "name": "Warrant and FISA court supervision with minimisation rules", "kind": "institution", "apt": true, "note": "Oversight model that marginal balancing assumes"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Law-abiding people have nothing to hide, so surveillance harms only wrongdoers", "resolved": true, "raised_by_paper": true, "how": "Shows the argument assumes privacy is secrecy and ignores aggregation, exclusion, secondary use, distortion and chilling"},
+    {"id": "O2", "text": "Machine sifting of records is not a meaningful intrusion", "resolved": true, "raised_by_paper": true, "how": "Harms arise from processing (aggregation, prediction, exclusion), not from a human reading"},
+    {"id": "O3", "text": "Without visceral, concrete injury there is no privacy harm to weigh", "resolved": true, "raised_by_paper": true, "how": "Treats harms as structural, like environmental harms, and to trust and power balance"},
+    {"id": "O4", "ref": "OB-0837", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "text": "Claimed chilling effects of surveillance are asserted without empirical evidence", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "has nothing to say", "where": "Conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the author's earlier taxonomy and Kafka metaphor to a popular argument, adding the oversight-margin balancing point; Schneier had attacked the premise.", "refs": ["P1", "P2", "P3", "K4"]},
+    "anchoring": {"score": 3, "reason": "Apt cases and analogies (NSA programmes, Kafka, Northwest, third-party cases) but the oversight institutions he relies on are only named.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Gives a clear analytic method (name the specific harm, balance at the oversight margin) but no rules for how oversight bodies would weigh the harms.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 3, "reason": "Resolves the main forms of the argument, but the lack of a weighting test and of evidence for chilling effects stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Accessible law review essay: conversational opening with blog quotes, clear signposting, literary references."}
+}

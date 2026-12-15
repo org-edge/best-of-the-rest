@@ -1,0 +1,58 @@
+{
+ "source_id": "DG11", "scorer": "A", "read_depth": "full",
+ "first_public": "2024-09", "first_public_basis": "Preliminary concept paper dated September 2024 (Georgetown Tech Institute; PDF posted 2025-05)",
+ "claims": [
+  {"id": "C1", "text": "An architecture mandate forced GPS ground-system vendors onto an outdated enterprise service bus, slowing the work so satellites launched without planned software", "kind": "causal",
+   "use": "lead example of a 'compliance doom loop' that a documented override would have fixed",
+   "verdict": "overstated",
+   "note": "GPS III did launch with only interim ground control while OCX slipped years, but GAO and DoD root-cause reviews blame schedule, cybersecurity and systems engineering, not an ESB mandate.",
+   "sources": [{"url": "https://gao.gov/assets/gao-19-250.pdf", "title": "GAO-19-250, GPS: Better Planning and Coordination Needed (OCX)", "date": "2019-05", "stance": "contradicts", "read": true}]},
+  {"id": "C2", "ref": "CL-0239", "use": "login.gov case: standards and oversight pulled against the in-house team's equity-based design choice"},
+  {"id": "C3", "text": "GAO found USDS and 18F overlapped on IT acquisition guidance without coordination, risking duplicative or conflicting guidance", "kind": "empirical",
+   "use": "evidence for the coordination dysfunction and the case for a central hub",
+   "verdict": "fits",
+   "note": "GAO (Dec 2021) found both issued similar guidance (e.g. agile acquisition) with no documented coordination approach.",
+   "sources": [{"url": "https://www.nextgov.com/cio-briefing/2021/12/better-collaboration-needed-between-18f-usds-reduce-overlap-gao-says/359749", "title": "Nextgov, Better collaboration needed between 18F, USDS to reduce overlap, GAO says", "date": "2021-12", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Federal policy has long preferred buying from the private sector, through OMB Circular A-76 and its inherently-governmental-function test", "kind": "empirical",
+   "use": "root cause of hollowed in-house capacity; basis for the 'inherent public values' make-or-buy test",
+   "verdict": "fits",
+   "note": "The 2003 A-76 revision makes competition the default for commercial activities and drops the old rule that government should not compete with citizens; the private-sector default persists.",
+   "sources": [{"url": "https://obamawhitehouse.archives.gov/sites/default/files/omb/fedreg/rev_a76_052903.html", "title": "OMB, Revised Circular A-76 (Federal Register notice)", "date": "2003-05", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Pahlka, Recoding America: Why Government Is Failing in the Digital Age", "url": "", "date": "2023-06", "relation": "Same diagnosis of waterfall procurement, checklist oversight and lost in-house capacity; DG11 adds a make-or-buy legal test, vendor-history database and institutional redesign", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Mulligan and Bamberger, Procurement as Policy: Administrative Process for Machine Learning", "url": "", "date": "2019", "relation": "Argues procurement of algorithmic systems embeds policy and needs administrative-law process and in-house expertise; DG11 extends to all govtech", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Dunleavy, Margetts, Bastow and Tinkler, Digital Era Governance", "url": "", "date": "2006", "relation": "Documents how outsourcing IT hollowed state capacity and calls for reintegration; DG11 is a US legal-institutional version", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Mazzucato and Collington, The Big Con", "url": "", "date": "2023-02", "relation": "Contractor dependence infantilises government capacity; DG11 gives concrete procurement and standards fixes", "found_by": "institution"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Inherent public values make-or-buy test", "description": "Replace the 'inherently governmental function' outsourcing test for government technology with a test of inherent public values or interests, preceded by lifecycle planning, so linchpin components stay in-house and modular", "relation": "proposes"},
+  {"id": "K2", "name": "Documented override of obsolete compliance requirements", "description": "Government technology teams may depart from standards or oversight requirements they judge obsolete if they document why, and the record feeds revision of central guidance, to break compliance doom loops", "relation": "proposes"},
+  {"id": "K3", "ref": "K-0371", "relation": "extends"},
+  {"id": "K4", "ref": "K-0395", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0035", "apt": true, "note": "login.gov as an in-house build caught between NIST standards and equity concerns"},
+  {"id": "A2", "name": "GPS OCX ground-system delays as compliance doom loop", "kind": "case", "apt": true, "note": "real delay case, though the causal attribution to an architecture mandate is overstated (C1)"},
+  {"id": "A3", "name": "FINRA BrokerCheck as a model for a public vendor-history database", "kind": "analogy", "apt": true, "note": "public, searchable record of past conduct"},
+  {"id": "A4", "name": "Swiss federal open-source software requirement", "kind": "institution", "apt": true, "note": "statutory default to open code in government"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Buying from the market is cheaper and better for commodity goods", "resolved": true, "raised_by_paper": true, "how": "Conceded for furniture and PCs; the new test targets linchpin govtech only."},
+  {"id": "O2", "ref": "OB-0023", "resolved": false, "raised_by_paper": true, "how": "Admits in-house builds still depend on cloud providers; offers modularity but no answer to platform lock-in."},
+  {"id": "O3", "text": "Agile reformers and accountability advocates want opposite things (free rein versus layered oversight)", "resolved": true, "raised_by_paper": true, "how": "Documented override plus lifecycle impact assessment gives both flexibility and a record."},
+  {"id": "O4", "ref": "OB-0958", "resolved": false, "raised_by_paper": false, "how": "Missed: in-house capacity and a central hub can be defunded or dismantled by a hostile administration; costs and current-law challenges are set aside."}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "not as fundamentally opposed", "where": "Part 3, on agile versus accountability"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Diagnosis echoes Pahlka, Mulligan-Bamberger and digital-era-governance work; the public-values make-or-buy test and documented-override rule are new framings.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+  "anchoring": {"score": 4, "reason": "Several apt real cases and analogies (login.gov, GPS OCX, BrokerCheck, Swiss open-source law), though one case's causal story is stretched.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 4, "reason": "Ties policy tests, lifecycle process, override rule, hub, CTO roles and oversight changes together; costs and legal path left for later.", "refs": ["K1", "K2", "Q1"]},
+  "resilience": {"score": 3, "reason": "Resolves the commodity-buying and agile-versus-oversight objections; lock-in via cloud and political dismantling remain open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Structured legal-policy concept paper, plain and enumerative, with hedged preliminary tone."}
+}

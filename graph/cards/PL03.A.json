@@ -1,0 +1,258 @@
+{
+ "source_id": "PL03",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020",
+ "first_public_basis": "SSRN working paper 2020 (Penn Law); published Yale Law Journal 130, 2021",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Google holds about 90% of search despite easy multi-homing, plausibly because of exclusionary practices such as paying Apple and Android partners for default placement",
+   "kind": "causal",
+   "use": "Key evidence that platform dominance rests on exclusionary conduct, not natural monopoly, so antitrust can reach it",
+   "verdict": "fits",
+   "note": "DOJ's October 2020 complaint alleges almost 90% of US queries and default and exclusivity agreements with Apple and others; hedged as 'plausible' in the article",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/opa/pr/justice-department-sues-monopolist-google-violating-antitrust-laws",
+     "title": "DOJ: Justice Department Sues Monopolist Google",
+     "date": "2020-10-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Facebook holds a dominant (about 60%) share of US personal social networking",
+   "kind": "statistic",
+   "use": "Example of a dominant firm with a competitive fringe rather than a natural monopoly",
+   "verdict": "fits",
+   "note": "FTC amended complaint presents statistics showing dominant shares in US personal social networking; exact 60% figure not on the press page",
+   "sources": [
+    {
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2021/08/ftc-alleges-facebook-resorted-illegal-buy-or-bury-scheme-crush-competition-after-string-failed",
+     "title": "FTC alleges Facebook resorted to illegal buy-or-bury scheme",
+     "date": "2021-08-19",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In Terminal Railroad the Supreme Court refused dissolution and ordered nondiscriminatory access and joint ownership on equal terms",
+   "kind": "precedent",
+   "use": "Legal basis for access and governance remedies in place of breakups",
+   "verdict": "fits",
+   "note": "Court remanded for a reorganization plan admitting railroads on a plane of equality rather than dissolving the association",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/United_States_v._Terminal_Railroad_Association",
+     "title": "United States v. Terminal Railroad Association",
+     "date": "1912",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Cremer, de Montjoye & Schweitzer, Competition Policy for the Digital Era (European Commission)",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/21dc175c-7b76-11e9-9f05-01aa75ed71a1",
+   "date": "2019-04",
+   "relation": "Already proposed data access, pooling and interoperability duties for dominant platforms and scrutiny of nascent-rival acquisitions",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Stigler Committee on Digital Platforms, Final Report",
+   "url": "https://www.chicagobooth.edu/research/stigler/news-and-media/committee-on-digital-platforms-final-report",
+   "date": "2019-09",
+   "relation": "Interoperability, data portability and merger-review reforms for platforms",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Khan, Amazon's Antitrust Paradox (Yale Law Journal)",
+   "url": "https://www.yalelawjournal.org/note/amazons-antitrust-paradox",
+   "date": "2017-01",
+   "relation": "Structural separation view the article argues against",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Unlocking digital competition (Furman Review, UK)",
+   "url": "https://www.gov.uk/government/publications/unlocking-digital-competition-report-of-the-digital-competition-expert-panel",
+   "date": "2019-03",
+   "relation": "Open standards, data mobility and acquisition scrutiny through a regulator rather than antitrust",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Platform governance restructuring as an antitrust remedy",
+   "description": "Restructure a dominant platform so a board of active participants makes key decisions, bringing its conduct under Sherman Act section 1 and keeping scale while restoring internal competition, in place of a breakup",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Interoperability and information pooling remedies for platform monopoly",
+   "description": "Compelled interoperability and data pooling or sharing to widen networks without breaking up scale economies",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Terminal Railroad Association (1912) access remedy",
+   "kind": "case",
+   "apt": true,
+   "note": "Shared facility opened on equal terms instead of dissolution"
+  },
+  {
+   "id": "A2",
+   "name": "Associated Press v. United States (1945) membership rules",
+   "kind": "case",
+   "apt": true,
+   "note": "Joint-venture governance enjoined from excluding rivals"
+  },
+  {
+   "id": "A3",
+   "name": "AT&T 1982 consent decree and interconnection",
+   "kind": "case",
+   "apt": true,
+   "note": "Breakup paired with interoperability where competition was workable"
+  },
+  {
+   "id": "A4",
+   "name": "United States v. Microsoft (D.C. Cir. 2001) vacating breakup",
+   "kind": "case",
+   "apt": true,
+   "note": "Court rejected structural break of an integrated firm"
+  },
+  {
+   "id": "A5",
+   "name": "NCAA v. Board of Regents (1984)",
+   "kind": "case",
+   "apt": true,
+   "note": "Member-controlled body's output restriction struck, raising output"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Platforms are natural winner-take-all monopolies, so only regulation or breakup can work",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows multi-homing, differentiation and history of dominant firms losing position; requires exclusionary conduct"
+  },
+  {
+   "id": "O2",
+   "text": "Breaking up platforms (neo-Brandeisian structural separation) is the best remedy",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues breakups destroy scale and network economies and often fail to split production of each product"
+  },
+  {
+   "id": "O3",
+   "text": "Platforms are a special category needing their own rules, as Amex suggests",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues for fact-specific market analysis rather than platform exceptionalism"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Investment and security effects of compelled interoperability and pooling are not analysed beyond user opt-outs"
+  },
+  {
+   "id": "O5",
+   "text": "A participant board running a platform may itself collude or be captured by large members, and courts lack capacity to supervise it",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Relies on section 1 to police the board but does not show courts can supervise it"
+  },
+  {
+   "id": "O6",
+   "text": "Case-by-case antitrust is too slow and costly for fast-moving digital markets, so ex ante platform regulation is preferable",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conclusion concedes antitrust is costly and slow; argues error costs dwarf fact-finding costs and litigation is less capture-prone than rules, but concedes interest-group bias and offers no evidence on speed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Divestiture is also a blunt instrument.",
+   "where": "Part II.C"
+  },
+  {
+   "id": "Q2",
+   "text": "Rather than treating them like mergers, we should treat them more like cartels.",
+   "where": "Part III, killer acquisitions"
+  },
+  {
+   "id": "Q3",
+   "text": "antienforcement bias",
+   "where": "Conclusion, proposing lighter prima facie burden for plaintiffs"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Interoperability, pooling and acquisition scrutiny were already in the 2019 expert reports, but restructuring platform governance to bring it under section 1, and treating killer acquisitions as cartels, are distinctive.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Each remedy is tied to apt working precedents: Terminal Railroad, Associated Press, AT&T, Microsoft and NCAA.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Remedies have legal hooks (sections 1, 2 and 7, consent decrees, a proposed lighter plaintiff prima facie burden) and examples; the governance-restructuring design is sketched without board composition or decision rules.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q1",
+    "Q2",
+    "Q3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves the winner-take-all, breakup and exceptionalism objections; leaves interoperability's investment and security costs, board capture and the speed case for ex ante regulation open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long law-review analysis, case-heavy footnotes, occasional sharp phrasing; human-typical."
+ }
+}

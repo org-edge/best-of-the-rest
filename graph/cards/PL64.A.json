@@ -1,0 +1,53 @@
+{
+  "source_id": "PL64", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-06-28", "first_public_basis": "University of Chicago Law Review Online post date (updated 21 Mar 2023)",
+  "claims": [
+    {"id": "C1", "text": "Much widely condemned online speech, including hate speech, is lawful in the US because the First Amendment, not Section 230, protects it", "kind": "empirical",
+     "use": "Defines the 'lawful but awful' category the essay is about and corrects a common misreading",
+     "verdict": "fits", "note": "NYT 2019 correction states the First Amendment, not Section 230, protects hate speech; consistent with Matal v. Tam (2017)",
+     "sources": [{"url": "https://www.imediaethics.org/corrections-hate-speech-shooting-manifesto-skin-cancer/", "title": "Corrections: Hate Speech, Shooting Manifesto, & Skin Cancer (iMediaEthics)", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The Texas and Florida platform 'common carriage' laws are content-based, with carve-outs for favoured speakers, and were blocked by federal courts", "kind": "empirical",
+     "use": "Main evidence that government-set rules for legal speech are unworkable or dangerous",
+     "verdict": "fits", "note": "CRS (1 June 2022): Florida's moderation provisions enjoined (11th Cir., 23 May 2022), with candidate and journalistic-enterprise privileges; Texas HB 20 injunction restored by the Supreme Court on 31 May 2022",
+     "sources": [{"url": "https://www.everycrsreport.com/files/2022-06-01_LSB10748_a79b3e566344d32a6bfead3a996118d5c21f5039.html", "title": "CRS Legal Sidebar LSB10748 (1 June 2022 version)", "date": "2022-06-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Section 230 contains an immunity for providing others the technical means to restrict access to content, an early statutory basis for user-controlled filtering", "kind": "precedent",
+     "use": "Roots the middleware option in existing law",
+     "verdict": "fits", "note": "47 U.S.C. 230(c)(2)(B) protects enabling others to restrict access to material",
+     "sources": [{"url": "https://www.law.cornell.edu/uscode/text/47/230", "title": "47 U.S. Code 230 (Cornell LII)", "date": "1996", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Report of the Working Group on Platform Scale (Fukuyama, Richman, Goel et al., Stanford)", "url": "https://fsi.stanford.edu/node/29114", "date": "2020-11", "relation": "Proposed middleware to dilute platform control over discourse; Keller places it in a three-way comparison for legal speech", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Protocols, Not Platforms (Masnick, Knight First Amendment Institute)", "url": "", "date": "2019-08", "relation": "Already argued for moving moderation to users and third parties via open protocols", "found_by": "graph"},
+    {"id": "P3", "title": "The Future of Platform Power: Making Middleware Work (Keller, Journal of Democracy)", "url": "", "date": "2021-07", "relation": "Author's own earlier analysis of middleware's privacy, business and curation problems", "found_by": "snowball"},
+    {"id": "P4", "title": "Must-carry proposals for platforms (Volokh)", "url": "", "date": "2021", "relation": "Rival government-decides model that the essay critiques", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0479", "relation": "extends"},
+    {"id": "K2", "ref": "K-0566", "relation": "describes"},
+    {"id": "K3", "name": "Lawful-but-awful speech governance choice (platforms, governments or users)", "description": "Frames governance of legal but harmful online speech as a choice among three rule-setters, platform discretion, state-imposed rules or user-chosen filtering, and compares them on concentration of power and constitutionality", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0344", "apt": true, "note": "Current platforms-decide regime"},
+    {"id": "A2", "ref": "PR-0704", "apt": true, "note": "Broadcast must-carry and content cases used to show why that model did not transfer to the internet"},
+    {"id": "A3", "name": "Texas HB 20 and Florida SB 7072 platform laws (2021-22)", "kind": "case", "apt": true, "note": "Live examples of government rules for legal speech"},
+    {"id": "A4", "ref": "PR-1239", "apt": true, "note": "Project Bluesky cited as an emerging middleware path"},
+    {"id": "A5", "ref": "PR-1240", "apt": true, "note": "Federation as another user-choice model"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1132", "resolved": false, "raised_by_paper": true, "how": "Named as a hurdle, referred to earlier work"},
+    {"id": "O2", "text": "Users choosing their own filters will build echo chambers of hate speech or disinformation", "resolved": false, "raised_by_paper": true, "how": "Accepted as a trade-off against concentrated platform power"},
+    {"id": "O3", "ref": "OB-1615", "resolved": true, "raised_by_paper": true, "how": "Interoperability mandates and adversarial interoperability (limits on CFAA suits) as routes"},
+    {"id": "O4", "text": "Platforms' First Amendment editorial rights limit any mandate to carry or host speech", "resolved": true, "raised_by_paper": true, "how": "Middleware leaves platforms' own rules intact, so it intrudes on editorial rights far less than must-carry"},
+    {"id": "O5", "ref": "OB-1130", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "about as content-based as it gets", "where": "Governments decide section (quoting a district court)"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Middleware comes from the Stanford working group and Masnick; the essay's contribution is framing legal-but-harmful speech as a three-way choice of rule-setter and testing each.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Apt legal and institutional precedents on each option: Section 230, broadcast regulation, the Texas and Florida laws, Bluesky and federation.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Routes to middleware are named (interoperability mandates, adversarial interoperability, market change), but funding, privacy design and who certifies providers are left out.", "refs": ["K1", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers the platform-access and editorial-rights objections; privacy, echo chambers and middleware's business model stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Law review online essay: clear, lightly ironic, long paragraphs with case citations, personal asides."}
+}

@@ -1,0 +1,56 @@
+{
+  "source_id": "DA77", "scorer": "A", "read_depth": "full", "first_public": "2023-09-05", "first_public_basis": "Internet Policy Review 12(3) publication date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0911", "use": "individual consent cannot govern data uses people cannot foresee"},
+    {"id": "C2", "text": "Data shared by others lets firms infer facts about a person, so individual opt-outs do not protect them (data externalities)", "kind": "causal",
+     "use": "why data protection must be collective rather than individual",
+     "verdict": "fits", "note": "Acemoglu et al. model exactly this externality from users revealing information about others.",
+     "sources": [{"url": "https://www.nber.org/papers/w26296", "title": "Acemoglu, Makhdoumi, Malekian, Ozdaglar, Too Much Data: Prices and Inefficiencies in Data Markets", "date": "2019-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The EU Data Governance Act imposes a fiduciary-type burden on data intermediation services", "kind": "empirical",
+     "use": "shows EU law already gives a legal hook for collective intermediaries",
+     "verdict": "fits", "note": "DGA Art 12(m) requires providers serving data subjects to act in their best interest, with separate-legal-person and non-discrimination duties; narrower than a full fiduciary duty.",
+     "sources": [{"url": "https://prighter.com/resources/laws/data-governance-act/articles/article-12", "title": "Data Governance Act Article 12", "date": "2022-05-30", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-1311", "use": "cautionary example for civic data trusts"},
+    {"id": "C5", "ref": "CL-1676", "use": "shows data cooperatives can operate"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Micheli, Ponti, Craglia, Berti Suman, Emerging models of data governance in the age of datafication", "url": "", "date": "2020", "relation": "Earlier typology of alternative data governance models including cooperatives and trusts; cited and quoted. The source adds DAOs and data unions and the cross-ideology argument", "source_ref": "DA56", "found_by": "graph"},
+    {"id": "P2", "title": "Ada Lovelace Institute, Exploring legal mechanisms for data stewardship", "url": "", "date": "2021", "relation": "Compares trusts, cooperatives and corporate structures as legal routes; not engaged in the argument", "source_ref": "DA55", "found_by": "graph"},
+    {"id": "P3", "title": "Delacroix and Lawrence, Bottom-up data trusts", "url": "", "date": "2019", "relation": "Proposes pooling data rights with fiduciary trustees; cited", "source_ref": "DA06", "found_by": "graph"},
+    {"id": "P4", "title": "Viljoen, A Relational Theory of Data Governance", "url": "", "date": "2021", "relation": "Grounds the collective, relational nature of data that the source relies on", "source_ref": "DA05", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0561", "relation": "extends"},
+    {"id": "K2", "ref": "K-0376", "relation": "describes"},
+    {"id": "K3", "ref": "K-0267", "relation": "describes"},
+    {"id": "K4", "name": "Collective data intermediaries as a cross-ideological basis for legal recognition", "description": "Data trusts, DAOs, cooperatives and unions treated as one class that builds on individual rights; support for them across market, academic and crypto camps is offered as grounds for legislators to recognise them", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0599", "apt": true, "note": "failed civic data trust"},
+    {"id": "A2", "ref": "PR-1326", "apt": true, "note": "working data cooperatives"},
+    {"id": "A3", "ref": "PR-1055", "apt": true, "note": "gig-worker data cooperative"},
+    {"id": "A4", "ref": "PR-0610", "apt": true, "note": "legal basis for data trusts"},
+    {"id": "A5", "name": "Labour unions and collective bargaining as model for data unions", "kind": "analogy", "apt": true, "note": "data unions not yet recognised as representatives"},
+    {"id": "A6", "name": "Token-governed data DAOs (Swash, Data Union DAO)", "kind": "case", "apt": true, "note": "fee-funded data brokerage with token voting"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0819", "resolved": false, "raised_by_paper": true, "how": "Notes GDPR and DGA bar delegating rights to fiduciaries; offers no legal path"},
+    {"id": "O2", "ref": "OB-0374", "resolved": false, "raised_by_paper": true, "how": "Doubts sustained participation; DAO theft and manipulation risks noted"},
+    {"id": "O3", "ref": "OB-2102", "resolved": false, "raised_by_paper": true, "how": "Suggests civic trusts governed by shared purpose, without showing it works"},
+    {"id": "O4", "ref": "OB-1353", "resolved": false, "raised_by_paper": true, "how": "Notes unions lack recognised representative status"},
+    {"id": "O5", "ref": "OB-1354", "resolved": false, "raised_by_paper": false, "how": "Low per-person data value and the funding of intermediaries not analysed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "data intermediaries like the four proposals discussed above may offer a potent remedy", "where": "p. 16, conclusion"},
+    {"id": "Q2", "text": "are largely advocacy organisations, not yet recognised as the legitimate representatives", "where": "p. 14, data unions"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Largely a review: the typology of trusts and cooperatives predates it (Micheli 2020, Ada 2021); adding DAOs and unions and a cross-ideology argument is modest.", "refs": ["P1", "P2", "P3", "K1", "K4"]},
+    "anchoring":  {"score": 4, "reason": "Many apt working or failed precedents across law, labour and co-ops.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism":  {"score": 2, "reason": "Describes four models but gives no legal route into data protection law, no funding model and no design for recognition.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names many limits candidly but resolves none, and misses the low-value funding problem.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Standard journal article: literature-heavy, hedged, sectioned by model, with a candid limitations section."}
+}

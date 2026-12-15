@@ -1,0 +1,44 @@
+{
+  "source_id": "DL56", "scorer": "A", "read_depth": "full", "first_public": "2021-07-27", "first_public_basis": "APSR first published online 27 July 2021 (received August 2020)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0027", "use": "Main result: partisans converged on 22 of 26 highly polarised proposals and warmed to the other party"},
+    {"id": "C2", "ref": "CL-0765", "use": "Design rationale: Deliberative Poll small groups do not show group polarisation"},
+    {"id": "C3", "text": "Intergroup contact under equal status, common goals, cooperation and institutional support reduces prejudice toward the outgroup", "kind": "causal", "use": "Theoretical basis for expecting reduced affective polarisation (H3, H4)",
+     "verdict": "fits", "note": "Meta-analysis of 515 studies finds contact reduces prejudice (mean r about .21), more so under Allport's conditions, which facilitate rather than being required",
+     "sources": [{"url": "https://courses.washington.edu/pbafhall/563/Readings/pettigrew.pdf", "title": "Pettigrew and Tropp, How does intergroup contact reduce prejudice? Meta-analytic tests of three mediators", "date": "2008-03-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Experimenting with a Democratic Ideal: Deliberative Polling and Public Opinion (Fishkin and Luskin)", "url": "", "date": "2005", "relation": "Established Deliberative Polling and its non-polarising small groups; DL56 applies it to partisan and affective polarisation", "source_ref": "DL04", "found_by": "graph"},
+    {"id": "P2", "title": "Pettigrew and Tropp, A Meta-Analytic Test of Intergroup Contact Theory", "url": "", "date": "2006", "relation": "Contact theory; DL56 argues the DP design meets its conditions for cross-party contact", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Wojcieszak and Warner, Can Interparty Contact Reduce Affective Polarization? A Systematic Test of Different Forms of Intergroup Contact", "url": "", "date": "2020", "relation": "Tests interparty contact against affective polarisation; DL56 adds a full deliberative design and policy depolarisation", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Strategies of Public Consultation (Deliberation Day proposals)", "url": "", "date": "2006", "relation": "Deliberation Day as a scaling route, reused by DL56", "source_ref": "DL05", "found_by": "graph"},
+    {"id": "P5", "title": "Scaling Dialogue for Democracy: Can Automated Deliberation Create More Deliberative Voters?", "url": "", "date": "2025-01-03", "relation": "echoes", "source_ref": "DL07", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0369", "relation": "extends"},
+    {"id": "K2", "name": "Structured cross-party deliberation as a depolarisation intervention", "description": "Random-sample deliberation designed for accuracy-motivated reasoning (balanced briefing, neutral moderators, competing experts, private final ballots) and for positive intergroup contact reduces both issue and affective partisan polarisation", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0373", "relation": "describes"},
+    {"id": "K4", "ref": "K-0438", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0028", "apt": true, "note": "The event analysed, with a randomly assigned-like control group"},
+    {"id": "A2", "ref": "PR-0023", "apt": true, "note": "Earlier Deliberative Polls with no systematic group polarisation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0011", "resolved": true, "raised_by_paper": true, "how": "Balanced materials, moderators and private ballots blunt group polarisation; results show two-sided convergence"},
+    {"id": "O2", "text": "Directional motivated reasoning means new information backfires or hardens partisan positions", "resolved": true, "raised_by_paper": true, "how": "Design aims at accuracy-based reasoning; observed convergence among the most extreme contradicts backfire"},
+    {"id": "O3", "text": "Deliberation effects decay after the event, so depolarisation may be short-lived", "resolved": false, "raised_by_paper": true, "how": "Notes some effects dissipate while some, such as voting intentions, persist; no systematic durability test"},
+    {"id": "O4", "ref": "OB-0806", "resolved": false, "raised_by_paper": false, "how": "Control group got no event, so attention and demand effects are not separated from deliberation"},
+    {"id": "O5", "ref": "OB-0807", "resolved": false, "raised_by_paper": true, "how": "Online video deliberation proposed as a cheaper route but unproven at the time"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Applies established Deliberative Polling to partisan and affective polarisation and ties it to contact theory; contact-based depolarisation had been tested shortly before", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Anchored in decades of Deliberative Polls and contact research, but its precedents are mostly the authors' own method", "refs": ["A1", "A2", "C3"]},
+    "mechanism":  {"score": 4, "reason": "Links specific design features to the psychological mechanisms they counter and proposes online and Deliberation Day routes to scale", "refs": ["K2", "K3", "K4"]},
+    "resilience": {"score": 3, "reason": "Group polarisation and motivated-reasoning objections are answered with design and data; durability, attention effects and cost of scale remain open", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Formal political science prose, hypothesis-driven, many percentage figures, measured tone"}
+}

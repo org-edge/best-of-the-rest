@@ -1,0 +1,50 @@
+{
+  "source_id": "PL67", "scorer": "A", "read_depth": "full", "first_public": "2023-03-24", "first_public_basis": "arXiv v1",
+  "claims": [
+    {"id": "C1", "ref": "CL-1294", "use": "Regulatory premise: DMA Article 7 requires interoperable messaging while keeping end-to-end encryption"},
+    {"id": "C2", "ref": "CL-1297", "use": "Rules out server-side bridging and frames client-side bridges"},
+    {"id": "C3", "ref": "CL-1214", "use": "Core thesis that secure interoperability is hard beyond the message protocol"},
+    {"id": "C4", "text": "The IETF formed the MIMI working group in February 2023 to standardise messaging interoperability", "kind": "empirical", "use": "Shows the standard-protocol route is under way but immature",
+     "verdict": "fits", "note": "MIMI charter approved and group active 7 February 2023",
+     "sources": [{"url": "https://datatracker.ietf.org/wg/mimi/history/", "title": "MIMI working group history (IETF Datatracker)", "date": "2023-02-07", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Key transparency systems such as CONIKS let users detect, but not prevent, a provider substituting keys", "kind": "empirical", "use": "Shows key distribution trust problem remains under interoperability",
+     "verdict": "fits", "note": "CONIKS abstract offers auditing for non-equivocation (detection), not prevention",
+     "sources": [{"url": "https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/melara", "title": "CONIKS: Bringing key transparency to end users (USENIX Security 15)", "date": "2015-08-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Technical components of interoperability as a tool for competition regulation (Ian Brown)", "url": "https://cyberbrics.info/wp-content/uploads/2020/09/Technical-components-of-interoperability.pdf", "date": "2020-09", "relation": "Already set out messaging interoperability options, including E2EE and identity, for competition policy", "found_by": "vocabulary"},
+    {"id": "P2", "title": "EU Digital Markets Act's interoperability rule addresses an important need, but raises difficult security problems (EFF)", "url": "https://www.eff.org/deeplinks/2022/04/eu-digital-markets-acts-interoperability-rule-addresses-important-need-raises", "date": "2022-04", "relation": "Flagged the DMA's E2EE, spam and key-management problems; the source systematises them", "found_by": "terms"},
+    {"id": "P3", "title": "Educated Guesswork posts on DMA messaging interoperability (Rescorla)", "url": "https://educatedguesswork.org/posts/dma-interop/", "date": "2022", "relation": "Cited; earlier analysis of discovery, identity and E2EE in DMA interop", "found_by": "snowball"},
+    {"id": "P4", "title": "Interoperability in end-to-end encrypted messaging (Len, Ghosh, Grubbs, Rosler; ePrint 2023/386)", "url": "https://eprint.iacr.org/2023/386", "date": "2023-03", "relation": "contemporaneous; cryptographic treatment of the same problem", "found_by": "snowball"},
+    {"id": "P5", "title": "Adversarial interoperability (Doctorow, EFF)", "url": "", "date": "2019", "relation": "Competition case for interop; source examines its security costs", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Interoperable messaging as attack-surface expansion", "description": "Mandated interoperability between E2EE messengers is achievable but needs new cryptographic and human processes for identity, key distribution, user discovery, abuse handling and interface warnings, and trade-offs should be judged by how much the attack surface grows", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0507", "kind": "analogy", "apt": true, "note": "Open federated email shows how cross-provider spam arises"},
+    {"id": "A2", "ref": "PR-0921", "kind": "analogy", "apt": true, "note": "Cooperative interoperability standards as a working model"},
+    {"id": "A3", "name": "iMessage blue versus green bubbles shaping user behaviour", "kind": "case", "apt": true, "note": "Shows interface cues drive security perceptions"},
+    {"id": "A4", "name": "Browser SSL warning research (Akhawe and Felt; Felt et al.)", "kind": "analogy", "apt": true, "note": "Evidence base for designing cross-service warnings"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Security half is the paper's subject; it maps the risks but does not show they can be contained"},
+    {"id": "O2", "text": "A single standard protocol slows innovation because centralised protocols evolve faster", "resolved": true, "raised_by_paper": true, "how": "Favours client-side APIs in the short term"},
+    {"id": "O3", "text": "Users need not be told when interoperability changes their messaging security", "resolved": true, "raised_by_paper": true, "how": "Rejected; argues for clear warnings and visible gateways"},
+    {"id": "O4", "text": "Disappearing messages are already unreliable, so interoperability adds no new risk", "resolved": true, "raised_by_paper": true, "how": "Interoperability adds a new attack vector"},
+    {"id": "O5", "ref": "OB-1907", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "opens up a Pandora's box of security and privacy challenges", "where": "Introduction"},
+    {"id": "Q2", "text": "there is simply no getting around the fact that interoperability represents a dramatic expansion", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Systematises security problems that Brown, EFF and Rescorla had already raised about DMA messaging interop, adding interface and abuse-handling analysis.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt parallels from email federation and spam, iMessage interface cues, browser warning research and key transparency systems.", "refs": ["A1", "A2", "A3", "A4", "C5"]},
+    "mechanism": {"score": 3, "reason": "Lays out implementation routes and the processes each needs (revocable keys, discovery, reporting, warnings), but specifies none in testable form.", "refs": ["K1", "C2", "C4"]},
+    "resilience": {"score": 3, "reason": "Answers innovation and user-notice objections; does not address gatekeepers using security as a pretext to resist interop, nor show risks can be contained.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Workshop paper, clear technical prose, some wry asides and a punchy title question; human-typical."}
+}

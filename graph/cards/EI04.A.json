@@ -1,0 +1,59 @@
+{
+  "source_id": "EI04", "scorer": "A", "read_depth": "full", "first_public": "2020-11", "first_public_basis": "Author draft dated 6 Nov 2020 on Rivest's MIT page; journal version (J. Cybersecurity) Feb 2021",
+  "claims": [
+    {"id": "C1", "text": "The Voatz blockchain voting app, used in West Virginia's 2018 election, had vulnerabilities letting attackers alter, block or expose votes", "kind": "empirical",
+     "use": "Main real-world evidence that deployed blockchain voting fails in practice",
+     "verdict": "fits", "note": "MIT security analysis (Feb 2020) found exactly these flaws; Voatz used in WV, Denver, Oregon, Utah",
+     "sources": [{"url": "https://news.mit.edu/2020/voting-voatz-app-hack-issues-0213", "title": "MIT News: MIT researchers identify security vulnerabilities in voting app", "date": "2020-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Moscow's 2019 blockchain-based internet voting system had serious encryption flaws found by outside researchers before the election", "kind": "empirical",
+     "use": "Second deployed case showing new cryptographic systems fail under scrutiny",
+     "verdict": "fits", "note": "Gaudry broke sub-256-bit keys in minutes, then found a one-bit leak after the fix; paper's 'largely ignored' remark is loose, as a second patch shipped two days before the vote",
+     "sources": [{"url": "https://arxiv.org/pdf/1908.05127", "title": "Gaudry & Golovnev, Breaking the encryption scheme of the Moscow Internet voting system", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Internet voting does not reliably raise turnout (no effect in Switzerland)", "kind": "empirical",
+     "use": "Removes the main benefit claimed to outweigh security risk",
+     "verdict": "fits", "note": "Difference-in-differences finds no turnout increase in Geneva and Zurich",
+     "sources": [{"url": "https://researchportal.bath.ac.uk/en/publications/internet-voting-and-turnout-evidence-from-switzerland/", "title": "Germann & Serdült, Internet voting and turnout: Evidence from Switzerland (Electoral Studies)", "date": "2017-03", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "No known remote electronic voting technology meets secrecy, software independence and verifiability together, so paper ballots with audits should be used", "kind": "causal",
+     "use": "The core conclusion and recommendation",
+     "verdict": "fits", "note": "Matches the 2018 National Academies consensus: no internet ballot return now; paper ballots and risk-limiting audits",
+     "sources": [{"url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report", "title": "National Academies, Securing the Vote (news release)", "date": "2018-09", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "National Academies, Securing the Vote: Protecting American Democracy", "url": "https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report", "date": "2018-09", "relation": "Already concluded internet ballot return should not be used and called for paper and RLAs; EI04 adds blockchain-specific analysis and evaluation questions", "found_by": "institution"},
+    {"id": "P2", "title": "Jefferson, Rubin, Simons & Wagner, A Security Analysis of the Secure Electronic Registration and Voting Experiment (SERVE)", "url": "", "date": "2004-01", "relation": "Early expert case that remote internet voting is insecure because of client and network attacks", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Rivest & Wack, On the notion of 'software independence' in voting systems", "url": "", "date": "2006", "relation": "Source of a core requirement the paper applies", "found_by": "snowball"},
+    {"id": "P4", "title": "Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)", "url": "", "date": "2012", "relation": "Framework of elections that produce convincing evidence of outcomes; EI04's minimal requirements extend it", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Specter, Koppel & Weitzner, The Ballot is Busted Before the Blockchain (USENIX Security)", "url": "https://news.mit.edu/2020/voting-voatz-app-hack-issues-0213", "date": "2020-02", "relation": "Co-author's Voatz analysis supplies the main blockchain case", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0086", "relation": "critiques"},
+    {"id": "K2", "name": "Minimal requirements for evidence-based elections", "description": "Ballot secrecy, software independence, voter-verifiable ballots, contestability and auditing as the joint test any voting technology must pass", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0155", "apt": true, "note": "Used as a failure case, with an independent security analysis"},
+    {"id": "A2", "name": "Moscow blockchain internet voting (2019)", "kind": "case", "apt": true, "note": "Encryption broken twice before election"},
+    {"id": "A3", "name": "Washington DC internet voting pilot (2010)", "kind": "case", "apt": true, "note": "Researchers compromised the server in a public test"},
+    {"id": "A4", "name": "Swiss and Estonian internet voting", "kind": "case", "apt": true, "note": "Turnout evidence and published vulnerability analyses"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Online voting is more convenient and convenience justifies modest security risk", "resolved": true, "raised_by_paper": true, "how": "Argues undetectable nation-scale failure outweighs convenience; scalability of attacks"},
+    {"id": "O2", "text": "Online voting raises turnout", "resolved": true, "raised_by_paper": true, "how": "Turnout evidence from Switzerland, Belgium, Canada shows little or no effect"},
+    {"id": "O3", "text": "Overseas and military voters need an electronic option", "resolved": true, "raised_by_paper": true, "how": "Mail ballots with electronic delivery but paper return; physical attacks do not scale"},
+    {"id": "O4", "text": "End-to-end verifiable cryptographic protocols solve remote voting security", "resolved": true, "raised_by_paper": true, "how": "They still depend on uncompromised voter devices and enable vote-selling proofs"},
+    {"id": "O5", "text": "Voters with disabilities need accessible remote electronic voting", "resolved": false, "raised_by_paper": true, "how": "Declared out of scope while supporting equivalent access"},
+    {"id": "O6", "text": "Mail-in ballots, the recommended alternative, also lose supervised secrecy and allow coercion", "resolved": false, "raised_by_paper": false, "how": "Coercion is raised against online voting but not weighed for mail ballots"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Systems attacks are incredibly scalable and cost-effective.", "where": "Section 2.1"},
+    {"id": "Q2", "text": "Blockchain-based voting methods fail to live up to their apparent promise.", "where": "Section 6"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The anti-internet-voting conclusion restates SERVE and the 2018 National Academies report; the systematic blockchain-specific analysis and evaluation questions are a new synthesis.", "refs": ["P1", "P2", "P4", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Anchored in several deployed systems with independent security analyses (Voatz, Moscow, DC, Switzerland, Estonia), all apt.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 4, "reason": "A clear threat-model mechanism (scalable, undetectable attacks; device and key compromise) and an operational alternative (paper, audits, mail return) plus a test checklist.", "refs": ["Q1", "K2", "O3"]},
+    "resilience": {"score": 4, "reason": "Answers convenience, turnout, overseas voters and E2E-V objections; accessibility is set aside and mail-ballot coercion is not weighed.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Clear technical-policy prose, headed sections and question lists, occasional punchy lines ('fatal flaw'); no AI-typical habits."}
+}

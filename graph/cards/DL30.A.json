@@ -1,0 +1,50 @@
+{
+ "source_id": "DL30", "scorer": "A", "read_depth": "full", "first_public": "2026-10-07", "first_public_basis": "Substack post date (Kettering Foundation, Speaking of Democracy)",
+ "claims": [
+  {"id": "C1", "text": "St. Louis used a collective dialogue platform to gather input on spending over $250 million from the Rams settlement, with more than 16,000 residents taking part", "kind": "empirical",
+   "use": "Main example of AI-era participation tools working at city scale", "verdict": "fits",
+   "note": "City reports 16,000 registered users on its engagement platform and 12,442 responses in the voting window; 'took part' slightly generous but within range",
+   "sources": [{"url": "https://www.stlouis-mo.gov/government/departments/aldermen/president/news/voting-period-results.cfm", "title": "St. Louis: Residents prioritize ideas for Rams settlement funds", "date": "2024-02-08", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "An AI-powered advocacy platform (CiviClick) sent at least 20,000 emails opposing a Southern California gas-appliance air rule, which then failed 7-5, and some named senders did not know", "kind": "empirical",
+   "use": "Main example of the peril: AI astroturfing distorting public input", "verdict": "fits",
+   "note": "GovTech (Feb 2026), reporting the LA Times: 20,000+ CiviClick comments, South Coast AQMD board rejected rules 1111/1121 7-5 in June 2025, three of five contacted said they had no knowledge",
+   "sources": [{"url": "https://www.govtech.com/artificial-intelligence/ai-generated-comments-swayed-california-air-decision", "title": "GovTech: AI-generated comments swayed California air decision", "date": "2026-02-24", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Taiwan used Pol.is to gather public input on regulating online alcohol sales", "kind": "precedent",
+   "use": "Precedent for opinion-mapping tools feeding policy", "verdict": "fits",
+   "note": "MIT Technology Review: vTaiwan process on online alcohol sales ran from March 2016 (post says 2015) and produced a draft bill, later withdrawn by the new administration",
+   "sources": [{"url": "https://www.technologyreview.com/s/611816/the-simple-but-ingenious-system-taiwan-uses-to-crowdsource-its-laws", "title": "MIT Technology Review: Taiwan crowdsources its laws", "date": "2018-08", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Kreps and Kriner, field experiment with AI-written letters to state legislators (New Media and Society)", "url": "https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/c/8659/files/2023/03/KK_NMS_2023.pdf", "date": "2023-03", "relation": "Showed legislators could barely tell AI from human constituent mail, anticipating the astroturf peril", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Summerfield et al., How Will Advanced AI Systems Impact Democracy? (arXiv 2409.06729)", "url": "https://arxiv.org/abs/2409.06729", "date": "2024-09", "relation": "Cited; sets out the same promise-and-peril frame including bridging algorithms", "found_by": "snowball"},
+  {"id": "P3", "title": "Tessler et al., AI can help humans find common ground in democratic deliberation (Habermas Machine, Science)", "url": "", "date": "2024-10", "relation": "Experimental AI mediation of deliberation; not mentioned", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Landemore, Can AI bring deliberative democracy to the masses?", "url": "", "date": "2022", "relation": "Earlier argument that AI can scale deliberation if it augments rather than replaces humans", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0437", "relation": "describes"},
+  {"id": "K2", "ref": "K-0007", "relation": "describes"},
+  {"id": "K3", "name": "Democratic friction against AI-scaled participation", "description": "Keep intermediaries (advocacy groups, media, deliberate procedures) and slower, human-controlled processes as a defence against cheap AI-generated participation and astroturfing", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "St. Louis Rams settlement public engagement (2023-24)", "kind": "case", "apt": true, "note": "City-scale online input on allocating settlement money"},
+  {"id": "A2", "ref": "PR-0163", "apt": true, "note": "Taiwan's Pol.is use"},
+  {"id": "A3", "name": "CiviClick comment campaign against South Coast AQMD gas-appliance rules (2025)", "kind": "case", "apt": true, "note": "AI-assisted astroturf on a regulatory vote"},
+  {"id": "A4", "name": "OpenAI Democratic Inputs to AI grants (2023)", "kind": "case", "apt": true, "note": "Grantees built Pol.is-like tools"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-0967", "resolved": false, "raised_by_paper": true, "how": "CiviClick case raised; the remedy offered is friction and gatekeepers, with no verification design"},
+  {"id": "O2", "text": "Generative AI will make direct democracy cheaper and more frequent but less legitimate and more volatile", "resolved": false, "raised_by_paper": true, "how": "Altman's warning cited; answered only by insisting on human control"},
+  {"id": "O3", "text": "Relying on gatekeepers such as advocacy groups and media excludes marginalised voices", "resolved": false, "raised_by_paper": true, "how": "Acknowledged in passing"},
+  {"id": "O4", "text": "Effects of AI on democratic processes are broad and hard to measure in real time, so neither promise nor peril can be judged reliably", "resolved": false, "raised_by_paper": true, "how": "Stated as a lesson"}
+ ],
+ "quotes": [{"id": "Q1", "text": "AI can enhance it, but it must not replace it.", "where": "conclusion"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The promise-and-peril frame and the augment-not-replace principle are already set out in Landemore and the cited Summerfield et al.; the paired St. Louis and CiviClick cases are a fresh illustration.", "refs": ["P1", "P2", "P4", "K3"]},
+  "anchoring": {"score": 4, "reason": "Several apt, documented cases on both sides: St. Louis, Taiwan, OpenAI grants and the CiviClick campaign.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 2, "reason": "Three lessons (human control, patient public servants, friction) with no design for verifying participants or embedding tools in a process.", "refs": ["Q1", "K3"]},
+  "resilience": {"score": 2, "reason": "Names the main risks honestly but resolves none; the exclusion cost of gatekeepers is left open.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Foundation blog essay; balanced, case-led, three numbered lessons, measured tone."}
+}

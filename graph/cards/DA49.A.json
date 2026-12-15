@@ -1,0 +1,50 @@
+{
+  "source_id": "DA49", "scorer": "A", "read_depth": "full", "first_public": "2004-12-10", "first_public_basis": "Chronicle Review publication date (adapted from The Digital Person, 2004)",
+  "claims": [
+    {"id": "C1", "text": "A few data compilers hold dossiers covering nearly every US household", "kind": "empirical", "use": "Establishes the database dossiers the Kafka metaphor describes",
+     "verdict": "fits", "note": "Acxiom's FY2004 10-K says its InfoBase covers over 95% of US households",
+     "sources": [{"url": "https://www.sec.gov/Archives/edgar/data/733269/000073326904000010/f10k.htm", "title": "Acxiom FY2004 Form 10-K", "date": "2004-06", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "An FTC survey found almost 10 million identity theft victims in the prior year", "kind": "statistic", "use": "Shows the scale of harm from insecure, uncontrolled data use",
+     "verdict": "fits", "note": "FTC September 2003 survey: about 9.9 million victims in the past year",
+     "sources": [{"url": "https://www.pinsentmasons.com/out-law/news/id-theft-hit-99-million-americans-last-year-says-ftc", "title": "ID theft hit 9.9 million Americans last year, says FTC", "date": "2003-09-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Gartner estimates fewer than one in 700 identity theft cases leads to a conviction", "kind": "statistic", "use": "Shows victims cannot rely on enforcement, so data handling must be regulated",
+     "verdict": "fits", "note": "Gartner put the chance of exposure or arrest at one in 700, so conviction is rarer still",
+     "sources": [{"url": "https://informationweek.com/it-leadership/the-name-of-the-game-identity-theft", "title": "The Name Of The Game? Identity Theft (InformationWeek)", "date": "2003-08-02", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Amazon changed its privacy policy in 2000 to treat customer data as a transferable asset without customer consent", "kind": "empirical", "use": "Example of individuals lacking control over how their data is used",
+     "verdict": "fits", "note": "September 2000 policy made customer information a transferred asset in sales or acquisitions and removed an opt-out route",
+     "sources": [{"url": "https://www.ecommercetimes.com/story/amazon-announces-controversial-privacy-policy-4180.html", "title": "Amazon Announces Controversial Privacy Policy", "date": "2000-09-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Privacy and Power: Computer Databases and Metaphors for Information Privacy (Solove), 53 Stan. L. Rev. 1393", "url": "https://scholarship.law.gwu.edu/faculty_publications/924", "date": "2001", "relation": "Same author's earlier article making the same Kafka-over-Orwell argument; this piece is a condensed popular version", "found_by": "snowball"},
+    {"id": "P2", "title": "The Assault on Privacy: Computers, Data Banks, and Dossiers (Arthur Miller)", "url": "", "date": "1971", "relation": "Earlier account of computerised dossiers and loss of individual control over records", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Records, Computers and the Rights of Citizens (US HEW advisory committee, Fair Information Practices)", "url": "", "date": "1973-07", "relation": "Earlier use-and-participation rules for record systems, close to the source's proposals", "found_by": "institution"},
+    {"id": "P4", "title": "Information Fiduciaries and the First Amendment (Balkin)", "url": "", "date": "2016", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Kafkaesque model of information privacy harm", "description": "Information privacy harm framed as powerlessness and lack of participation before bureaucratic dossiers (Kafka's The Trial), rather than surveillance and exposure (Orwell's Big Brother), so law should regulate data use and the relationships around it rather than collection alone", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0377", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Kafka's The Trial as model of bureaucratic powerlessness", "kind": "analogy", "apt": true, "note": "Core metaphor"},
+    {"id": "A2", "name": "Weber's account of bureaucracy excluding the public", "kind": "analogy", "apt": true, "note": "Grounds the bureaucratic indifference claim"},
+    {"id": "A3", "name": "Professional confidentiality duties of doctors and lawyers", "kind": "institution", "apt": true, "note": "Model for duties on data collectors"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Privacy is already lost in the information age, so regulation is futile", "resolved": true, "raised_by_paper": true, "how": "Argues the problem stems from architecture and law that can be redesigned"},
+    {"id": "O2", "text": "Data collection brings benefits such as recommendations, so limiting it is counterproductive", "resolved": true, "raised_by_paper": true, "how": "Targets use and relationships rather than collection"},
+    {"id": "O3", "text": "The Big Brother metaphor already captures the problem", "resolved": true, "raised_by_paper": true, "how": "Shows businesses are not centralised and do not intimidate, so the metaphor fits only in part"},
+    {"id": "O4", "text": "Restricting the dissemination and resale of personal data, including public records, burdens commercial speech under the First Amendment", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Identity theft plunges people into a bureaucratic nightmare.", "where": "identity theft section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "Restates the author's own 2001 Stanford Law Review argument; proposals track Fair Information Practices.", "refs": ["P1", "P3", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Mostly literary and theoretical analogies; one apt institutional model (professional confidentiality).", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Concrete proposals (confidentiality duties, security minimums, banning SSNs as passwords, limits on public-record resale) but no enforcement path.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the main objections it raises but misses the First Amendment challenge to restricting data flows.", "refs": ["O1", "O2", "O4"]}
+  },
+  "style": {"description": "Accessible essay built on a literary contrast, with many concrete industry examples and marketing quotations."}
+}

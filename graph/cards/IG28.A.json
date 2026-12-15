@@ -1,0 +1,55 @@
+{
+ "source_id": "IG28", "scorer": "A", "read_depth": "full",
+ "first_public": "2020-01", "first_public_basis": "Notes de l'Ifri, January 2020 (full PDF read via WITA mirror; Ifri print page is a summary)",
+ "claims": [
+  {"id": "C1", "text": "Chinese nationals have taken top posts in the main standards bodies: ITU Secretary-General from 2015, ISO President from 2015 and IEC President from 2020",
+   "kind": "empirical", "use": "evidence of China's growing institutional presence on the multilateral track",
+   "verdict": "fits", "note": "Zhao Houlin led ITU from Jan 2015 (re-elected 2018); Shu Yinbiao elected IEC president for 2020-22 in Oct 2018. ISO post not separately checked.",
+   "sources": [
+    {"url": "https://www.uscc.gov/sites/default/files/2020-04/PRC_Representation_in_International_Organizations_April2020.pdf", "title": "USCC, PRC Representation in International Organizations", "date": "2020-04", "stance": "supports", "read": true},
+    {"url": "https://yicaiglobal.com/news/china-state-grid-chair-awarded-international-electrotechnical-commission-presidency", "title": "Yicai, China State Grid chair awarded IEC presidency", "date": "2018-10-26", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "By 2019 China had signed about 85 standardisation cooperation agreements with 49 countries and regions, many under the Belt and Road Initiative",
+   "kind": "statistic", "use": "evidence of the bilateral track of the dual-track strategy",
+   "verdict": "fits", "note": "China Daily (Sept 2019) reports standardisation agreements with 52 countries and regions, consistent in scale.",
+   "sources": [{"url": "https://www.chinadaily.com.cn/a/201909/11/WS5d78ee06a310cf3e3556b120.html", "title": "China Daily, China signs standardization agreements with 52 countries and regions", "date": "2019-09-11", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-1233", "use": "WAPI and TD-SCDMA failures show the limits of pushing home-grown standards abroad"},
+  {"id": "C4", "text": "Huawei has spent more than $60 billion (about 15% of annual revenue) on 5G standards-related R&D",
+   "kind": "statistic", "use": "evidence of the industrial capacity behind China's 5G standards influence",
+   "verdict": "overstated", "note": "Huawei's total R&D over 2009-2018 was over CNY 480 billion (about $70 billion) across all products; the figure is not 5G-specific.",
+   "sources": [{"url": "https://www.chinadaily.com.cn/a/201904/09/WS5cac0859a3104842260b5265.html", "title": "China Daily, Huawei's R&D investment in 2018 exceeds $15 billion", "date": "2019-04-09", "stance": "contradicts", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Ernst, Indigenous Innovation and Globalization: The Challenge for China's Standardization Strategy (East-West Center)", "url": "", "date": "2011-06", "relation": "Detailed account of China's state-led standards strategy and its tension with international bodies; Seaman adds the BRI bilateral track and post-2015 reforms.", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Kennedy, Suttmeier and Su, Standards, Stakeholders, and Innovation: China's Evolving Role in the Global Knowledge Economy (NBR)", "url": "", "date": "2008-09", "relation": "China's standards policy as industrial policy and its WAPI/TD-SCDMA episodes.", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Breznitz and Murphree, The rise of China in technology standards (ETLA Brief)", "url": "", "date": "2013", "relation": "Source of the tiers saying; argues China's standards push is a strategic upgrade. Cited.", "found_by": "snowball"},
+  {"id": "P4", "title": "Ruhlig, Technical standardisation, China and the future international order (Heinrich Boll Stiftung)", "url": "", "date": "2020-03", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Dual-track Chinese standardisation strategy", "description": "China combines deeper participation and leadership in ISO, IEC, ITU and industry forums with bilateral mutual-recognition agreements (notably along the Belt and Road), which could lead either to convergence or to fragmented standards regimes", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0447", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0983", "apt": true, "note": "Used to show limits of national standards abroad."},
+  {"id": "A2", "name": "GSM versus CDMA and WiFi standards competition", "kind": "case", "apt": true, "note": "Standards contests with market lock-in."},
+  {"id": "A3", "name": "Railway gauge and telegraph standardisation history", "kind": "analogy", "apt": true, "note": "Earlier geopolitics of technical standards."}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1030", "resolved": true, "raised_by_paper": true, "how": "Agrees China does not dominate; frames standards as a gauge of direction rather than a takeover."},
+  {"id": "O2", "ref": "OB-1033", "resolved": true, "raised_by_paper": true, "how": "Traces China's 5G position to industrial capability after TD-SCDMA's failure, not to posts alone."},
+  {"id": "O3", "text": "The content and enforcement of Belt and Road standards agreements are unknown, so they may not spread Chinese standards at all", "resolved": false, "raised_by_paper": true, "how": "Notes the scant literature; leaves it open."},
+  {"id": "O4", "ref": "OB-1325", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "China by no means dominates these organizations", "where": "dual-track section"},
+  {"id": "Q2", "text": "first-tier companies make standards", "where": "introduction"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Builds on earlier work on China's standards strategy (Ernst, Kennedy et al.) and adds the dual-track BRI framing and convergence-or-fragmentation question.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 4, "reason": "Apt historical and recent standards contests (WAPI, TD-SCDMA, GSM/WiFi, railway gauges) used accurately.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 3, "reason": "Explains how influence is built (leadership posts, secretariats, 3GPP contributions, bilateral recognition) but offers no test or policy path.", "refs": ["K1", "C1", "C2"]},
+  "resilience": {"score": 3, "reason": "Pre-empts 'China dominates' and 'posts without technology' objections; BRI effects and the private-firm-driven nature of most standards work stay open.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Think-tank policy paper; measured, sourced, long paragraphs, questions rather than recommendations in the conclusion."}
+}

@@ -1,0 +1,39 @@
+{
+ "source_id": "EI31", "scorer": "A", "read_depth": "full", "first_public": "2024-03-21", "first_public_basis": "Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Web3 voting schemes that encrypt votes until the poll closes and then decrypt them give no real ballot privacy, because how each address voted becomes public", "kind": "empirical",
+   "use": "Grounds the rejection of 'partial privacy' as a privacy guarantee", "verdict": "fits",
+   "note": "Snapshot's shielded voting (Shutter threshold encryption) hides votes only while open; when voting ends all votes are revealed, including who voted for what",
+   "sources": [{"url": "https://decrypt.co/105201/snapshot-adds-shielded-voting-daos-help-solve-voter-apathy", "title": "Snapshot Adds 'Shielded Voting' for DAOs", "date": "2022-07-18", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Coercion is possibly the most important unsolved problem in online voting, and online voting makes it easier", "kind": "causal",
+   "use": "Justifies the two-part coercion test as the decisive criterion", "verdict": "fits",
+   "note": "Coercion resistance has been a named open problem since Juels-Catalano-Jakobsson; later work shows revoting defences need deniability to work, so 'unsolved' in deployed systems is fair",
+   "sources": [{"url": "https://eprint.iacr.org/2002/165", "title": "Coercion-Resistant Electronic Elections (Juels, Catalano, Jakobsson)", "date": "2002-11", "stance": "context", "read": true},
+               {"url": "https://usenix.org/jets/issues/0302/achenbach", "title": "Improved Coercion-Resistant Electronic Elections through Deniable Re-Voting", "date": "2015-08-11", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Juels, Catalano and Jakobsson, Coercion-Resistant Electronic Elections", "url": "https://eprint.iacr.org/2002/165", "date": "2002-11", "relation": "Formal definition of coercion resistance (adversary cannot tell whether a coerced voter complied); the post's test restates the requirement informally", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Achenbach et al., Deniable Re-Voting", "url": "https://usenix.org/jets/issues/0302/achenbach", "date": "2015-08-11", "relation": "Revoting to override a coerced vote, with the deniability condition the post's Part II omits", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0086", "relation": "extends"},
+  {"id": "K2", "name": "Two-part coercion test for online voting", "description": "A scheme fit for general elections must withstand a candidate who can pressure the election administrator (university setting) and must let a coerced voter later cancel or correct the vote", "relation": "proposes"}
+ ],
+ "precedents": [],
+ "objections": [
+  {"id": "O1", "text": "Encrypting votes until the poll closes ('partial privacy') is adequate ballot privacy", "resolved": true, "raised_by_paper": true, "how": "Shows final publication reveals each voter's choice"},
+  {"id": "O2", "text": "Vendors' assurances that their scheme is secure should be accepted", "resolved": true, "raised_by_paper": true, "how": "Replaces assurance with the two-part test"},
+  {"id": "O3", "text": "A coercer who watches the voter until polls close, takes their credentials or can detect a revote defeats a correct-your-vote defence", "resolved": false, "raised_by_paper": false, "how": ""},
+  {"id": "O4", "ref": "OB-0165", "resolved": false, "raised_by_paper": false, "how": "The post asserts online voting can be done well without showing any scheme that passes its test"}
+ ],
+ "quotes": [{"id": "Q1", "text": "Yes (but it's tricky!)", "where": "opening answer"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The test restates coercion resistance and revoting, both in the e-voting literature since 2002 and 2015.", "refs": ["P1", "P2", "K2"]},
+  "anchoring": {"score": 1, "reason": "No real systems, elections or studies are cited; only hypothetical scenarios.", "refs": ["C1"]},
+  "mechanism": {"score": 2, "reason": "Offers an evaluation criterion, not a scheme, and does not say how revoting would stay undetectable to a coercer.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 2, "reason": "Dismisses partial privacy and vendor claims, but the main attacks on its own test (supervision to close, credential theft, detectable revotes) are not considered.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Very short, conversational explainer; rhetorical question and answer, parenthetical asides, no references."}
+}

@@ -1,0 +1,50 @@
+{
+  "source_id": "PL58", "scorer": "A", "read_depth": "full", "first_public": "2020-07-01", "first_public_basis": "CMA final report publication date (interim report 18 December 2019)",
+  "claims": [
+    {"id": "C1", "text": "Google and Facebook together take about 80% of the roughly GBP 14bn UK digital advertising spend in 2019, with Google over 90% of search advertising and Facebook over half of display", "kind": "statistic", "use": "establishes the market power on which the regime rests",
+     "verdict": "fits", "note": "Independent estimates confirm a dominant joint share (eMarketer: 68.5% of UK digital ad market in 2019); CMA's higher figure uses party revenue data and a narrower market definition",
+     "sources": [{"url": "https://www.emarketer.com/content/facebook-and-google-maintain-grip-in-uk-digital-ad-market", "title": "Facebook and Google Maintain Grip in UK Digital Ad Market (eMarketer)", "date": "2019-10-21", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Google paid around GBP 1.2bn in 2019 for default search positions in the UK, most of it to Apple", "kind": "statistic", "use": "shows defaults are a paid barrier to entry, motivating choice-screen and default remedies",
+     "verdict": "fits", "note": "Consistent with public analyst estimates of about USD 12bn paid globally to Apple in 2019",
+     "sources": [{"url": "https://marketingdive.com/news/goldman-apple-will-charge-google-12b-to-be-default-search-engine-in-2019/538469", "title": "Goldman: Apple will charge Google $12B to be default search engine in 2019 (Marketing Dive)", "date": "2018-10-01", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Google and Facebook earn returns on capital well above their cost of capital (over 40% and around 50% against about 9%)", "kind": "statistic", "use": "profitability evidence that competition is weak",
+     "verdict": "unverifiable", "note": "Rests on CMA's own analysis of party data; no independent ROCE estimate found", "sources": []},
+    {"id": "C4", "text": "Google's search advertising prices are about 30-40% higher than Bing's for like-for-like queries", "kind": "statistic", "use": "evidence of harm passed to advertisers and consumers (about GBP 500 per household)",
+     "verdict": "unverifiable", "note": "Based on CMA comparison of matched keywords from party data; not independently replicable", "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Furman et al., Unlocking Digital Competition: Report of the Digital Competition Expert Panel", "url": "https://www.gov.uk/government/publications/unlocking-digital-competition-report-of-the-digital-competition-expert-panel", "date": "2019-03", "relation": "proposed the digital markets unit, strategic market status and code of conduct; PL58 supplies market evidence and specific interventions", "found_by": "snowball"},
+    {"id": "P2", "title": "Stigler Committee on Digital Platforms, Final Report", "url": "", "date": "2019-09", "relation": "proposed a specialist digital authority with ex ante powers in the US", "found_by": "snowball"},
+    {"id": "P3", "title": "ACCC Digital Platforms Inquiry Final Report", "url": "", "date": "2019-07", "relation": "Australian market study of Google and Facebook in advertising, with a proposed specialist branch and choice-screen remedy", "found_by": "institution"},
+    {"id": "P4", "title": "Cremer, de Montjoye and Schweitzer, Competition Policy for the Digital Era (European Commission)", "url": "", "date": "2019-04", "relation": "data access, interoperability and burden-shifting for dominant platforms", "found_by": "vocabulary"},
+    {"id": "P5", "title": "EU Digital Markets Act proposal", "url": "", "date": "2020-12", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0517", "relation": "extends"},
+    {"id": "K2", "ref": "K-0520", "relation": "extends"},
+    {"id": "K3", "name": "Fairness by Design duty with a choice requirement for personalised ads", "description": "Require designated platforms to design choice architecture that supports informed consumer choices and to offer the core service without personalised advertising", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1360", "kind": "case", "apt": true, "note": "Basis for search choice screens and default restrictions"},
+    {"id": "A2", "ref": "PR-1156", "kind": "case", "apt": true, "note": "Earlier choice-screen remedy and its limits"},
+    {"id": "A3", "name": "UK Open Banking remedy from the CMA retail banking market investigation", "kind": "institution", "apt": true, "note": "Working model of mandated data access and an implementation entity"},
+    {"id": "A4", "name": "Sector regulators with ex ante codes (Ofcom telecoms, utilities)", "kind": "analogy", "apt": true, "note": "Precedent for standing conduct rules and a dedicated unit"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1251", "resolved": true, "raised_by_paper": true, "how": "Shows persistent high shares, high returns and entry barriers (data, defaults, network effects) that markets have not corrected"},
+    {"id": "O2", "text": "The CMA should open a market investigation now rather than wait for legislation", "resolved": true, "raised_by_paper": true, "how": "Regime covers multiple markets, government accepted Furman, investigation would cut across legislation; option kept open"},
+    {"id": "O3", "ref": "OB-0040", "resolved": true, "raised_by_paper": true, "how": "Data-sharing and interoperability remedies designed with privacy safeguards and ICO engagement; investment effects weighed"},
+    {"id": "O4", "text": "Google's self-preferencing in ad intermediation has efficiency justifications", "resolved": false, "raised_by_paper": true, "how": "Could not verify Google's claims for lack of auction transparency; left to the DMU"},
+    {"id": "O5", "ref": "OB-1759", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "Fairness by Design", "where": "consumer control chapter"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The regime (DMU, SMS, code) is Furman's; PL58 adds market evidence and new specific interventions such as click-and-query data sharing, Facebook interoperability and a Fairness by Design choice requirement.", "refs": ["P1", "P2", "P3", "K1", "K3"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents: Android and Microsoft choice screens, Open Banking, sector regulation.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 4, "reason": "A worked design: designation test, code objectives, named interventions per firm and an enforcement body; depends on legislation not yet passed.", "refs": ["K1", "K3", "Q1"]},
+    "resilience": {"score": 4, "reason": "Meets self-correction, timing and privacy objections with evidence; efficiency defences of intermediation and the weak record of choice screens are not settled.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Regulatory report: structured, numbered paragraphs, heavy evidence citation, neutral register, British spelling."}
+}

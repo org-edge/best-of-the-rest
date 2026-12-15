@@ -1,0 +1,57 @@
+{
+ "source_id": "IG29", "scorer": "A", "read_depth": "full", "first_public": "2019-08-21", "first_public_basis": "Knight First Amendment Institute publication date",
+ "claims": [
+  {"id": "C1", "text": "When Heartbleed was found in 2014, OpenSSL received about $2,000 a year in donations and had one full-time developer", "kind": "statistic",
+   "use": "Shows open protocols and their software are chronically underfunded, motivating new business models", "verdict": "fits",
+   "note": "NPR (2014): $2,000 for upkeep in 2013; only one person worked solely on the software",
+   "sources": [{"url": "https://npr.org/sections/alltechconsidered/2014/04/21/304143259/who-should-pay-to-keep-the-internets-locks-secure", "title": "NPR: Who should pay to keep the internet's locks secure?", "date": "2014-04-21", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Usenet was hard to monetise and its main web front end, Deja News, ended up acquired by Google in 2001", "kind": "precedent",
+   "use": "Historical case of an open protocol losing to centralised services", "verdict": "fits",
+   "note": "Google acquired Deja.com's Usenet discussion service and archive on 12 February 2001",
+   "sources": [{"url": "https://googlepress.blogspot.com/2001/02/google-acquires-usenet-discussion.html", "title": "Google acquires Usenet discussion service from Deja.com", "date": "2001-02-12", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Content moderation at platform scale inevitably produces many false positives and false negatives because context and satire are hard to judge", "kind": "causal",
+   "use": "Core premise that centralised moderation cannot be fixed, so control should move to the edges", "verdict": "fits",
+   "note": "EFF (April 2019) documents systematic context errors and calls mistakes inevitable at scale",
+   "sources": [{"url": "https://www.eff.org/deeplinks/2019/04/content-moderation-broken-let-us-count-ways", "title": "EFF: Content moderation is broken", "date": "2019-04-29", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "Cryptocurrency tokens whose value rises with network use could fund protocol maintenance and reward interface developers", "kind": "causal",
+   "use": "The business model that is meant to solve protocols' funding problem", "verdict": "unverifiable",
+   "note": "A forecast; in 2019 no token-funded social protocol had shown sustained funding, and the author calls it speculative",
+   "sources": []}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Who filters your news? Why we built gobo.social (Zuckerman, MIT Center for Civic Media)", "url": "https://ethanzuckerman.com/2017/11/16/who-filters-your-news-why-we-built-gobo-social/", "date": "2017-11-16", "relation": "User-chosen third-party filters over existing feeds, with plans for Mastodon and decentralised servers; Masnick adds protocols, data stores and funding", "found_by": "vocabulary"},
+  {"id": "P2", "title": "ActivityPub W3C Recommendation / federated social web (Mastodon 2016, Diaspora 2010)", "url": "https://www.w3.org/TR/activitypub/", "date": "2018-01-23", "relation": "Working open protocol for decentralised social networking; Masnick does not engage it closely", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Solid (Berners-Lee) personal data stores", "url": "https://solidproject.org/", "date": "2016", "relation": "User-controlled data stores, which Masnick cites and folds in", "found_by": "terms"},
+  {"id": "P4", "title": "Bluesky announced by Twitter (Dorsey), citing this essay", "url": "", "date": "2019-12", "relation": "echoes"},
+  {"id": "P5", "title": "Fukuyama et al., middleware for platform content curation", "url": "", "date": "2020-10", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Protocols, not platforms", "description": "Rebuild social media on open protocols so many competing clients, filters and user-held data stores sit on top, moving moderation and control from one firm to users and third parties", "relation": "proposes"},
+  {"id": "K2", "ref": "K-0443", "relation": "extends"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0921", "apt": true, "note": "Email: open SMTP/IMAP with competing clients and easy switching"},
+  {"id": "A2", "name": "Usenet and kill files (1980s-2000s)", "kind": "case", "apt": true, "note": "Decentralised forum with user-side filtering; also shows the funding and spam failure mode"},
+  {"id": "A3", "name": "OpenSSL underfunding before Heartbleed (2014)", "kind": "case", "apt": true, "note": "Shows the protocol funding problem"},
+  {"id": "A4", "name": "Bitcoin, IPFS and Filecoin token models", "kind": "analogy", "apt": true, "note": "Speculative funding analogy, clearly labelled as such"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Users do not want to manage many apps, settings and filters, so protocol systems will lose on usability", "resolved": false, "raised_by_paper": true, "how": "Argues competition will improve onboarding; asserted, not shown"},
+  {"id": "O2", "text": "Entrenched platforms have no reason to give up control to open protocols", "resolved": false, "raised_by_paper": true, "how": "Suggests they may adopt protocols to shed moderation costs; speculative"},
+  {"id": "O3", "text": "Letting users pick filters creates filter bubbles and extremist enclaves", "resolved": false, "raised_by_paper": true, "how": "Concedes risk; argues isolated fringes recruit less"},
+  {"id": "O4", "text": "Illegal content such as child abuse material would escape moderation on open protocols", "resolved": true, "raised_by_paper": true, "how": "Handled by law enforcement as now, with transparency aiding monitoring"},
+  {"id": "O5", "ref": "OB-0685", "resolved": false, "raised_by_paper": false, "how": "Token funding model not tested against recentralisation around token holders"},
+  {"id": "O6", "text": "Most people will not run their own servers and protocols evolve more slowly than platforms, so usage recentralises on a few providers", "resolved": false, "raised_by_paper": false, "how": "Usenet slowness noted, but recentralisation of email and federation not addressed"}
+ ],
+ "quotes": [{"id": "Q1", "text": "build protocols, not platforms", "where": "introduction"},
+            {"id": "Q2", "text": "push the power and decision making out to the ends of the network", "where": "proposal"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Combines existing pieces (federated social web, user-chosen filters as in Gobo, Solid data stores) into one coherent agenda framed around speech and moderation; the components predate it.", "refs": ["P1", "P2", "P3", "K1"]},
+  "anchoring": {"score": 4, "reason": "Email and Usenet are apt, well-described precedents, including Usenet's failure modes; the token analogy is flagged as speculative.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Architecture (protocol, competing interfaces, filters, user data stores) is clear, but governance of the protocol, who builds it and the funding model are sketched only.", "refs": ["Q1", "Q2", "C4"]},
+  "resilience": {"score": 2, "reason": "Names the main objections openly but resolves only the illegal-content one; incumbent adoption, usability and recentralisation remain open.", "refs": ["O1", "O2", "O3", "O4", "O6"]}
+ },
+ "style": {"description": "Long-form essay, candid and discursive; history then proposal then objections; Techdirt voice with hedges ('speculative')."}
+}

@@ -1,0 +1,202 @@
+{
+ "first_public": "2020-04-22",
+ "first_public_basis": "CBPP report publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "About 4 in 5 states require an account to apply online for SNAP and Medicaid",
+   "kind": "statistic",
+   "use": "Establishes the scale of the account barrier",
+   "verdict": "unverifiable",
+   "note": "Code for America's 50-state page confirms required registration in several states but the 4-in-5 tally could not be seen",
+   "sources": [
+    {
+     "url": "https://codeforamerica.org/50states",
+     "title": "Bringing Social Safety Net Benefits Online (Code for America)",
+     "date": "2019-08",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "State agencies cannot require an email address for SNAP applications",
+   "kind": "empirical",
+   "use": "Grounds the advice not to rely on email for account set-up and resets",
+   "verdict": "fits",
+   "note": "FNS guidance: a mandatory email address would be an extra eligibility condition, which SNAP law prohibits",
+   "sources": [
+    {
+     "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.snap-bestPracticesOnlineApplications.pdf",
+     "title": "Best Practices for Online SNAP Applications (USDA FNS)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Frequent forced password expiry (often every 90 days) causes lockouts and weak workarounds, so resets should be needed no more than yearly",
+   "kind": "causal",
+   "use": "Basis for the password-expiry recommendation",
+   "verdict": "fits",
+   "note": "NIST SP 800-63B (2017) dropped mandatory periodic password changes; the report does not cite it and stops short of it",
+   "sources": [
+    {
+     "url": "https://isc.sans.edu/diary/22428",
+     "title": "Wait What? We don't have to change passwords every 90 days? (SANS ISC)",
+     "date": "2017-05-17",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "In some states fewer than 5 percent of tasks are completed through public websites",
+   "kind": "statistic",
+   "use": "Shows low online uptake and the cost shift to phones and offices",
+   "verdict": "unverifiable",
+   "note": "No source given in the report and none found"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Administrative Burden: Policymaking by Other Means (Herd and Moynihan)",
+   "url": "https://muse.jhu.edu/book/62771",
+   "date": "2018",
+   "relation": "Frames learning and compliance costs in benefits access; the report applies the idea to login design",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "NIST SP 800-63B Digital Identity Guidelines: Authentication",
+   "url": "",
+   "date": "2017-06",
+   "relation": "Already advises against periodic password expiry and complex rules; not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Bringing Social Safety Net Benefits Online (Code for America)",
+   "url": "https://codeforamerica.org/50states",
+   "date": "2019-08",
+   "relation": "Source survey of account requirements; the report turns it into design guidance",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Best Practices for Online SNAP Applications (USDA FNS)",
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.snap-bestPracticesOnlineApplications.pdf",
+   "date": "2015",
+   "relation": "Already says no account or email should be required to apply",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0427",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Optional low-friction accounts for benefits portals",
+   "description": "Account creation optional for benefit applications, completable in about two minutes, with self-service non-email resets, password expiry aligned with renewal cycles, and funnel metrics monitored after launch",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Community organisations' shared password formulas for benefits clients",
+   "kind": "case",
+   "apt": true,
+   "note": "Observed workaround showing harsh reset rules weaken security"
+  },
+  {
+   "id": "A2",
+   "name": "USDA FNS bar on mandatory email for SNAP applications",
+   "kind": "institution",
+   "apt": true,
+   "note": "Federal rule constraining state account design"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Easier accounts and password resets weaken security of benefits portals",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Hard-to-reset passwords drive predictable password formulas that weaken security more"
+  },
+  {
+   "id": "O2",
+   "text": "Optional accounts lose saved progress and case-management benefits",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Keep accounts available and reuse the same credentials for case management"
+  },
+  {
+   "id": "O3",
+   "text": "Text-message resets are exposed to SIM-swap and recycled numbers, and low-income clients change phone numbers often",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "shouldn't be required",
+   "where": "account creation recommendation"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Applies existing burden-reduction thinking, FNS guidance and NIST password advice to benefits login; little beyond them.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "No named state examples or pilots; anchoring rests on one observed workaround and a federal rule.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Concrete design specs (two-minute set-up, reset channels, expiry) with metrics to monitor after launch give a testable path.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "The security trade-off is answered, but SMS-reset risks and fraud from easier accounts are not.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain practitioner guidance; short headed sections and bullet recommendations, no drama; neutral."
+ },
+ "source_id": "DG22",
+ "scorer": "A",
+ "read_depth": "full"
+}

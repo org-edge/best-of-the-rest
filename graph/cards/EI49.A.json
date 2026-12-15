@@ -1,0 +1,45 @@
+{
+  "source_id": "EI49", "scorer": "A", "read_depth": "full", "first_public": "2021-02-05", "first_public_basis": "Blog post date in URL",
+  "claims": [
+    {"id": "C1", "text": "The viral claim that Dominion machines added 5.6% to Biden's county vote share disappears once 2016 results are controlled for", "kind": "statistic", "use": "Example that a claimed anomaly is not a fact",
+     "verdict": "fits", "note": "Grimmer's guide (Feb 3, 2021) reports the effect vanishes with 2016 controls; the later PNAS version confirms near-zero estimates",
+     "sources": [{"url": "https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election", "title": "No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election (Hoover)", "date": "2021-02-03", "stance": "supports", "read": true},
+                 {"url": "https://knowledge.uchicago.edu/record/9634/files/eggers-et-al-2021-no-evidence-for-systematic-voter-fraud-a-guide-to-statistical-claims-about-the-2020-election.pdf", "title": "No evidence for systematic voter fraud (PNAS)", "date": "2021-11-02", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Biden losing almost all bellwether counties is not suspicious because those counties had swung to Trump in 2016 and are poor predictors", "kind": "causal", "use": "Example that a true fact is not anomalous",
+     "verdict": "fits", "note": "Grimmer shows 2016 margins predict Biden winning one or two bellwethers, as he did",
+     "sources": [{"url": "https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election", "title": "No Evidence For Voter Fraud (Hoover)", "date": "2021-02-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Cicchetti's 'one-in-a-quadrillion' estimate in the Texas lawsuit rests on flawed tests that flag ordinary vote changes", "kind": "statistic", "use": "Example of a high-profile claim that fails on method",
+     "verdict": "fits", "note": "Grimmer finds such 'near impossible' changes occurred in about 6% of past elections; PNAS later shows the test rejects in 99% of state-years",
+     "sources": [{"url": "https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election", "title": "No Evidence For Voter Fraud (Hoover)", "date": "2021-02-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election (Grimmer, with Eggers and Garro)", "url": "https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election", "date": "2021-02-03", "relation": "The post restates and signposts this work, adding brief commentary", "found_by": "snowball"},
+    {"id": "P2", "title": "Election forensics literature (e.g. Mebane)", "url": "", "date": "2006", "relation": "Earlier statistical methods for detecting fraud from results and their false-positive problems", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Two-failure test for statistical fraud claims", "description": "A statistical fraud claim says a feature of the result would be unlikely in a fair election; check first whether the feature is a fact, then whether it is anomalous against a proper null distribution", "relation": "describes"},
+    {"id": "K2", "ref": "K-0637", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1128", "apt": true, "note": "Texas v. Pennsylvania lawsuit used the Cicchetti report"},
+    {"id": "A2", "name": "1970s scientific debunking of Bermuda Triangle and Bigfoot claims", "kind": "analogy", "apt": true, "note": "Necessary but thankless debunking work"},
+    {"id": "A3", "name": "Debunked claim that beautiful parents have more daughters", "kind": "analogy", "apt": true, "note": "Gelman's own example of a statistically baseless finding"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Whether a fact is 'surprising' is subjective", "resolved": true, "raised_by_paper": true, "how": "Gelman raises it and Grimmer accepts 'anomalous' against a null distribution as the precise test"},
+    {"id": "O2", "ref": "OB-0862", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-1717", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "none of them is even remotely convincing", "where": "quoting the Grimmer, Eggers and Garro paper"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 1, "reason": "Signposts and restates Grimmer, Eggers and Garro's guide published two days earlier; Gelman's additions are brief commentary.", "refs": ["P1", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Rests on the real Texas lawsuit and the cited analyses; the debunking analogies are apt but light.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "Conveys a two-step test for fraud claims but no procedure or institution for applying it.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Handles the subjectivity of 'surprising' but not false negatives from statistical screens or the one-sided selection of claims to debunk.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, wry academic blog post, mostly quotation with personal asides and jokes."}
+}

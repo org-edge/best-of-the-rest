@@ -1,0 +1,42 @@
+{
+  "source_id": "EI19", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-02-28", "first_public_basis": "report date on MIT Election Lab final report (revised version posted May 2024)",
+  "claims": [
+    {"id": "C1", "text": "Election officials' explicit trust-building messages ('safe', 'secure', 'trusted') increase statewide voter confidence that votes are counted as intended", "kind": "causal",
+     "use": "the finding behind the report's recommendation that officials prioritise explicit trust messaging",
+     "verdict": "fits", "note": "The report's own evidence is a cross-state association, but survey experiments (Gaudette et al., working paper Jan 2023) find official messages raise trust in own-state elections",
+     "sources": [{"url": "https://escholarship.org/uc/item/4j93d4vh", "title": "Gaudette, Hill, Kousser, Lockhart and Romero, Can official messaging on trust in elections break through partisan polarization?", "date": "2025", "stance": "supports", "read": true},
+                 {"url": "https://electionlab.mit.edu/sites/default/files/2023-01/Gaudette-Hill-Kousser-Lockhart-Romero.pdf", "title": "Gaudette et al. working paper (MIT Election Lab)", "date": "2023-01", "stance": "supports", "read": false}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Gaudette, Hill, Kousser, Lockhart and Romero, Can official messaging on trust in elections break through partisan polarization? (working paper)", "url": "https://electionlab.mit.edu/sites/default/files/2023-01/Gaudette-Hill-Kousser-Lockhart-Romero.pdf", "date": "2023-01", "relation": "experimental evidence that official messages raise trust; EI19 adds a large observational map of what officials actually posted in 2022; not cited", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Suttmann-Lea and Merivaki, voter education and voter confidence (Election Law Journal)", "url": "", "date": "2023", "relation": "the authors' own earlier work on voter education and confidence that this report extends to social media", "found_by": "snowball"},
+    {"id": "P3", "title": "NASS #TrustedInfo2020 campaign directing voters to election officials", "url": "", "date": "2019-11", "relation": "the campaign whose 2022 iteration the report measures", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Election officials as trusted messengers against misinformation", "description": "State and local election officials use routine voter-education communication (myth/fact posts, process explainers, 'friends and neighbours' local framing) to pre-empt misinformation and build confidence", "relation": "describes"},
+    {"id": "K2", "ref": "K-0401", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "North Carolina #YourVoteCountsNC weekly myth/fact campaign (2022)", "kind": "case", "apt": true, "note": "the strongest observed campaign, offered as a model"},
+    {"id": "A2", "name": "NASS #TrustedInfo campaign (2020, 2022)", "kind": "institution", "apt": true, "note": "national coordination of official election information"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Jurisdictions differ in capacity and digital expertise, so their communications cannot fairly be ranked good or bad", "resolved": true, "raised_by_paper": true, "how": "avoids a good-versus-bad typology and offers best practices instead"},
+    {"id": "O2", "text": "Cross-state associations cannot show that messaging causes confidence, which is driven largely by partisanship and winner-loser effects", "resolved": false, "raised_by_paper": false, "how": "the report states a causal conclusion from observational data and does not discuss confounders"},
+    {"id": "O3", "text": "A six-week coding window and resource-limited local data collection limit generalisation and sustainability", "resolved": false, "raised_by_paper": true, "how": "noted, with no plan to sustain the database"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Elections are run by communities.", "where": "local messaging findings"},
+    {"id": "Q2", "text": "prioritizing explicit trust-building messages increase statewide voter confidence", "where": "findings"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The trusted-messenger idea predates it (NASS campaign, Gaudette et al. experiments); what is new is a systematic map of about 50,000 official posts.", "refs": ["P1", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Grounded in real campaigns (NC, NASS) that it observes directly, but few comparisons outside US election administration.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Best-practice guidance (consistent messages, clear messenger, accessible content, keep partisan roles separate) plus a coding taxonomy that could be reused, but no test design.", "refs": ["K1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Handles the capacity-variation objection but not confounding by partisanship, which goes to the core claim.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Applied research report; descriptive, figure-heavy, plain prose with practitioner-facing recommendations."}
+}

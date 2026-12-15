@@ -1,0 +1,47 @@
+{
+  "source_id": "DG32", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-03-04", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "18F was a cost-recoverable GSA unit for 11 years whose cost to government was negligible", "kind": "empirical",
+     "use": "Rebuts the efficiency case for the cut: closing 18F saved nothing",
+     "verdict": "overstated", "note": "18F did bill agencies, but GSA's Inspector General found a $31.66m cumulative net loss through mid-FY2016 and no viable cost-recovery plan; later break-even was not checked and the post does not mention the IG record",
+     "sources": [{"url": "https://gsaig.gov/news/gsa-oig-issues-new-report-gsas-management-18f", "title": "GSA OIG issues new report on GSA's management of 18F", "date": "2016-10-24", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "A four-person 18F team saved the Department of Defense $500 million in a single three-day project", "kind": "statistic",
+     "use": "Headline illustration of 18F's value for money",
+     "verdict": "unverifiable", "note": "Only Jaquith's own account; a review of 18F's procurement legacy notes post-closure anecdotes of large savings without figures",
+     "sources": [{"url": "https://sboots.ca/2025/05/30/18fs-profound-legacy-of-procurement-reform/", "title": "18F's profound legacy of procurement reform (Sean Boots)", "date": "2025-05-30", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-1382", "use": "The event the post mourns: 18F was dismantled under DOGE"},
+    {"id": "C4", "text": "The cut was driven at least partly by right-wing framing of 18F as radical, including its LGBTQ-inclusive culture, rather than by its performance", "kind": "causal",
+     "use": "The post's explanation of why a well-performing unit was eliminated",
+     "verdict": "overstated", "note": "Musk's 'far left' repost and 'deleted' claim and the administration's anti-'gender ideology' directives are documented before the post; the specific LGBTQ motive was not established at the time, and the post itself hedges",
+     "sources": [{"url": "https://www.nextgov.com/digital-government/2025/02/musk-takes-aim-gsa-tech-shop/402720/?oref=ng-next-story", "title": "Musk takes aim at GSA tech shop (Nextgov)", "date": "2025-02-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Free Software Foundation Europe, Public Money? Public Code!", "url": "", "date": "2017-09", "relation": "The principle the post quotes as 18F's ethos, already a campaign", "found_by": "vocabulary"},
+    {"id": "P2", "title": "GSA OIG Evaluation of 18F", "url": "https://gsaig.gov/news/gsa-oig-issues-new-report-gsas-management-18f", "date": "2016-10-24", "relation": "Prior official assessment of 18F's finances the post does not engage", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0371", "relation": "describes"},
+    {"id": "K2", "name": "Public money, public code", "description": "Software paid for by government should be released as open source for public inspection and reuse", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0602", "kind": "institution", "apt": true, "note": "18F itself, presented as the model of effective digital government"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "18F was an ideologically radical, rule-breaking unit, so cutting it was legitimate", "resolved": false, "raised_by_paper": true, "how": "Answers that the work was the point and concedes early rule-breaking, without evidence on later conduct"},
+    {"id": "O2", "ref": "OB-0799", "resolved": false, "raised_by_paper": false, "how": "Value claims rest on insiders' anecdotes; no independent evaluation is cited"},
+    {"id": "O3", "text": "18F ran large losses and lacked a cost-recovery plan (GSA IG 2016), so it was not costless", "resolved": false, "raised_by_paper": false, "how": "Not mentioned"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Public money should produce public software, for public inspection.", "where": "Jaquith section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "A commentary and tribute; its principles (open source public software, in-house digital teams) are long established.", "refs": ["P1", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Anchored in 18F's own record, which is apt, but relies on insider anecdotes rather than several comparable precedents.", "refs": ["A1", "C2"]},
+    "mechanism": {"score": 2, "reason": "The only forward step is for states and a nonprofit to hire former 18F staff; no design beyond that.", "refs": ["K1"]},
+    "resilience": {"score": 1, "reason": "Leaves the IG's cost findings, the anecdotal evidence and the political-motive objection open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Elegiac Substack column built around a long quoted guest account; moral framing, short punchy closing lines, mild partisanship."}
+}

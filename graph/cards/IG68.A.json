@@ -1,0 +1,48 @@
+{
+  "source_id": "IG68", "scorer": "A", "read_depth": "full", "first_public": "2013", "first_public_basis": "International Journal of Media & Cultural Politics 9(3), 2013",
+  "claims": [
+    {"id": "C1", "text": "The IAB's RFC 1087 (1989) set out internet ethics, defining five kinds of unethical behaviour", "kind": "empirical", "use": "Evidence that designers defined duties of network citizens",
+     "verdict": "fits", "note": "RFC 1087, January 1989, lists five unethical activities (a)-(e), endorsing an NSF panel view",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc1087", "title": "RFC 1087: Ethics and the Internet", "date": "1989-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "RFC 2635 (1999) treats unsolicited bulk email as 'theft of service' in the eyes of responsible Internet citizens", "kind": "empirical", "use": "Shows network-political norms framed in citizenship terms",
+     "verdict": "fits", "note": "Section 3 of RFC 2635 says responsible Internet citizens regard spam as theft of service",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc2635.txt", "title": "RFC 2635: DON'T SPEW", "date": "1999-06", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "RFC 1383 (1992), by a French researcher, defined the 'good network citizen'", "kind": "empirical", "use": "Origin point for network citizenship in the RFC record",
+     "verdict": "fits", "note": "Huitema's RFC 1383 (Dec 1992) uses 'good network citizen' for users who accept some cost to ease the network's burden; 'first' not independently checked",
+     "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc1383.txt", "title": "RFC 1383: An Experiment in DNS Based IP Routing", "date": "1992-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Netizens: On the History and Impact of Usenet and the Internet (Hauben and Hauben)", "url": "", "date": "1997", "relation": "Network citizenship ('netizen') of users; source shifts focus to designers and machine agents in the RFC record", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Code and Other Laws of Cyberspace (Lessig)", "url": "", "date": "1999", "relation": "Architecture as regulation; the source contrasts it with IETF's code-is-not-law stance", "found_by": "snowball"},
+    {"id": "P3", "title": "Law and Borders: The Rise of Law in Cyberspace (Johnson and Post)", "url": "", "date": "1996", "relation": "Cyberspace as a separate jurisdiction; geopolitical versus network authority", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Protocol Politics (DeNardis)", "url": "https://law.yale.edu/isp/publications/protocol-politics-globalization-internet-governance", "date": "2009", "relation": "Protocols as political; source adds citizenship framing", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Networks and States (Mueller)", "url": "", "date": "2010", "relation": "Networked governance versus the nation-state", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Network political citizenship (versus geopolitical citizenship)", "description": "Citizenship oriented to the network rather than the state, as articulated by internet designers in the RFCs (good network citizenship, duties to share resources and comply with protocols, software agents as 'daemon' citizens), which complements or conflicts with state citizenship", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0514", "relation": "describes"},
+    {"id": "K3", "ref": "K-0680", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "RFC series as a record of designers' governance norms (1969-2009)", "kind": "institution", "apt": true, "note": "Primary evidence base"},
+    {"id": "A2", "name": "Constitutional postal-service argument for a national public network (Kapor, RFC 1259)", "kind": "analogy", "apt": true, "note": "Designers themselves drew the analogy"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Geopolitical threats outweigh network threats, so the two citizenships are not comparable", "resolved": true, "raised_by_paper": true, "how": "Cyberspace is integrated with core infrastructure, so network threats are geopolitical in effect"},
+    {"id": "O2", "text": "Network citizenship is merely a metaphor", "resolved": true, "raised_by_paper": true, "how": "Shows it shapes standards and expected behaviour"},
+    {"id": "O3", "text": "The IETF holds that code is not law and designers should not decide social and legal questions", "resolved": false, "raised_by_paper": true, "how": "Discussed as a limit, not answered"},
+    {"id": "O4", "text": "RFC statements are aspirations of a narrow technical elite and show rhetoric, not practised or legitimate citizenship", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "good network citizen", "where": "Discussion of RFC 1383"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Recasts netizen and code-as-law ideas as a designers' network-political citizenship read from the RFCs; a fresh framing of existing strands rather than a new institution.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Well grounded in RFC texts and the designers' own analogies, but no working precedents outside that record.", "refs": ["A1", "A2", "C1", "C2"]},
+    "mechanism": {"score": 2, "reason": "Points to where network citizenship operates (protocol compliance, security handbooks) but proposes only a research agenda, no institution or test.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the comparability and metaphor objections; leaves the IETF's own code-is-not-law limit and the elite-rhetoric objection open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Dense theoretical prose with long literature reviews and RFC citations; even paragraphs, little drama; human-typical."}
+}

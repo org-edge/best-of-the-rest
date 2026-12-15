@@ -1,0 +1,175 @@
+{
+ "source_id": "DA29",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021",
+ "first_public_basis": "No page date; study introduction states fieldwork Nov 2020-Jan 2021, so first public version taken as 2021 (candidates file lists 2023)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Palantir's inclusion in the EU's GAIA-X project shows sovereignty and stewardship language being co-opted as a buzzword",
+   "kind": "precedent",
+   "use": "main example of the risk of language co-option the study warns about",
+   "verdict": "fits",
+   "note": "Palantir joined GAIA-X in Dec 2020 and was criticised as diluting its sovereignty aim.",
+   "sources": [
+    {
+     "url": "https://www.lemondeinformatique.fr/actualites/lire-palantir-rejoint-gaia-x-enieme-entorse-au-reve-de-cloud-souverain-europeen-81430.html",
+     "title": "Le Monde Informatique, Palantir rejoint Gaia-X",
+     "date": "2020-12-22",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "A majority of data stewardship builders depend on venture capital or philanthropy",
+   "kind": "empirical",
+   "use": "basis for the concern about sustainable business models",
+   "verdict": "unverifiable",
+   "note": "Drawn from about 20 interviews; no counts given and no outside data found."
+  },
+  {
+   "id": "C3",
+   "text": "Most funders of the supporting ecosystem are not specifically focused on data stewardship",
+   "kind": "empirical",
+   "use": "explains fragmentation of support and definitions",
+   "verdict": "unverifiable",
+   "note": "Based on the authors' library of 110+ entities, which is not published with the page beyond a pathway sheet."
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Mozilla Insights, Shifting Power Through Data Governance",
+   "url": "",
+   "date": "2020-09",
+   "relation": "Same team's typology of alternative data governance models; this study maps the funders and supporters around them.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Open Data Institute, Data trusts: lessons from three pilots",
+   "url": "",
+   "date": "2019-04",
+   "relation": "Early empirical work on data trusts and their supporters. Not cited.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Ada Lovelace Institute and AI Council, Exploring legal mechanisms for data stewardship",
+   "url": "",
+   "date": "2021-03",
+   "relation": "contemporaneous; legal definitions of stewardship models, named on the page.",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Learning pathways into data stewardship",
+   "description": "Builders arrive at data stewardship from different movements (open data, decentralised tech, social justice, medical research), and that pathway shapes their language, goals and funding sources",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0561",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Palantir joining GAIA-X (2020)",
+   "kind": "case",
+   "apt": true,
+   "note": "Co-option of sovereignty language."
+  },
+  {
+   "id": "A2",
+   "name": "Local Contexts Traditional Knowledge labels",
+   "kind": "institution",
+   "apt": true,
+   "note": "Indigenous data sovereignty tool."
+  },
+  {
+   "id": "A3",
+   "name": "Streamr and Swash pay-for-data tools",
+   "kind": "case",
+   "apt": true,
+   "note": "Data monetisation models among builders."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Personal-data framing of stewardship is Western and individualist and may not fit collective or Global South contexts",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Listed as an open question."
+  },
+  {
+   "id": "O2",
+   "text": "Data stewardship models that pay people for data commodify personal data rather than protect it",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Raised as an open question; not answered."
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1412",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The goal of most data stewardship projects is to XXX",
+   "where": "unfinished placeholder in Part 1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Maps the support ecosystem and adds the learning-pathways framing beyond the earlier Mozilla and ODI typologies of models.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable named examples (GAIA-X, Local Contexts, Streamr/Swash), used descriptively.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No mechanism: an unfinished descriptive draft whose recommendations sit elsewhere.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "Raises framing and commodification questions but answers none; the leverage problem is not raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Report draft in web pages; 'we' voice, bulleted takeaways, visible placeholders and editor notes."
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "source_id": "IG78", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-06-07", "first_public_basis": "IGP blog post date (keynote text delivered at GigaArts, The Hague, 4 June 2024)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1746", "use": "historical basis: the I* institutions were founded as private, non-state governance, not as 'multistakeholder' bodies"},
+    {"id": "C2", "ref": "CL-1060", "use": "WSIS definition privileged states, so 'multistakeholder' was a defensive compromise that weakened community autonomy"},
+    {"id": "C3", "text": "In 2002 ICANN President Stuart Lynn declared the private experiment a failure and sought rescue by governments", "kind": "precedent",
+     "use": "shows non-state governance was fragile and nearly reverted to states",
+     "verdict": "fits", "note": "Lynn's Feb 2002 reform report called the purely private model unworkable and proposed government-nominated trustees",
+     "sources": [{"url": "https://archive.icann.org/en/general/lynn-reform-proposal-24feb02.htm", "title": "President's Report: ICANN - The Case for Reform (Lynn)", "date": "2002-02-24", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "EU NIS 2 attempts to regulate root servers, registries and registrars, and the FCC is moving to regulate ISP BGP routing", "kind": "empirical",
+     "use": "evidence that states are now encroaching on core Internet self-governance",
+     "verdict": "overstated", "note": "NIS2 covers TLD registries and registration services but explicitly excludes root name server operators; the FCC BGP move was a proposed rule",
+     "sources": [{"url": "https://circleid.com/%20posts/20231221-article-28-of-the-nis2-directive-and-the-dns-industry", "title": "Article 28 of the NIS2 Directive and the DNS industry (CircleID)", "date": "2023-12-21", "stance": "contradicts", "read": true},
+                 {"url": "https://www.dwt.com/blogs/broadband-advisor/2024/06/fcc-proposes-secure-routing-plans-for-providers", "title": "FCC proposes secure routing plans for providers (DWT)", "date": "2024-06", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-1127", "use": "the IANA transition as the high point of non-state authority"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Multistakeholderism: anatomy of an inchoate global institution (Raymond and DeNardis, International Theory)", "url": "https://www.doi.org/10.1017/S1752971915000081", "date": "2015", "relation": "already argued the label covers very different arrangements and needs disaggregation by who holds authority; IG78 goes further, dropping the label for non-state authority", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Networks and States: The Global Politics of Internet Governance (Mueller)", "url": "", "date": "2010", "relation": "author's own earlier argument for transnational non-state, popular-sovereignty governance of the Internet; IG78 restates it as a rhetorical programme", "found_by": "snowball"},
+    {"id": "P3", "title": "Multi-stakeholderism in Internet governance: putting a fiction into practice (Hofmann, Journal of Cyber Policy)", "url": "", "date": "2016", "relation": "treats multistakeholderism as a productive fiction; IG78 treats it as an empty one to be abandoned", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0680", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"},
+    {"id": "K3", "ref": "K-0387", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0056", "apt": true, "note": "ICANN as the model of authority delegated to a non-state body"},
+    {"id": "A2", "ref": "PR-0665", "apt": true, "note": "IETF and RIRs as working non-state governance"},
+    {"id": "A3", "ref": "PR-0841", "apt": true, "note": "NETmundial 2014 as 'peak multistakeholderism' and NM+10 as its decline"},
+    {"id": "A4", "ref": "PR-0895", "apt": true, "note": "WSIS/Tunis as the state-led origin of the label"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1749", "resolved": true, "raised_by_paper": true, "how": "says dropping the term clears the way for clearer defence of the I* institutions"},
+    {"id": "O2", "text": "'Multistakeholder' simply means pluralism, and broader participation is good in itself", "resolved": true, "raised_by_paper": true, "how": "participation does not settle who decides; conflicts of interest and expertise matter"},
+    {"id": "O3", "ref": "OB-1190", "resolved": false, "raised_by_paper": true, "how": "admits ICANN's ugly aspects but only says alternatives are worse"},
+    {"id": "O4", "text": "Non-state Internet self-governance lacks democratic accountability to the users and publics it affects", "resolved": false, "raised_by_paper": false, "how": "not addressed; 'ourselves' is never defined beyond the technical community"},
+    {"id": "O5", "ref": "OB-1214", "resolved": false, "raised_by_paper": false, "how": "state legitimacy claims are treated as incursions rather than answered"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Multistakeholder does not describe a governance model. It never has.", "where": "thesis"},
+    {"id": "Q2", "text": "ICANN bylaws prohibit it from regulating content.", "where": "ICANN section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Disaggregating or debunking 'multistakeholder' and favouring non-state authority were argued by Raymond and DeNardis, Hofmann and the author's own Networks and States; the keynote repackages them as a call to drop the term.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Well anchored in apt institutional history: ICANN, IETF/RIRs, WSIS and NETmundial.", "refs": ["A1", "A2", "A3", "A4", "C3"]},
+    "mechanism": {"score": 2, "reason": "Mostly a reframing plus stances (defend the I*, ask 'who decides', don't expand mandates); no mechanism for constraining state incursions or building new non-state institutions.", "refs": ["Q1", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the pluralism and 'attack on institutions' objections but leaves ICANN's accountability failures and the democratic-legitimacy objection open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Spoken keynote: first person, conversational asides, short punchy declaratives ('It never has.'), historical narrative, little citation."}
+}

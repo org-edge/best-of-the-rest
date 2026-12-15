@@ -1,0 +1,212 @@
+{
+ "source_id": "EI15",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2007-11-09",
+ "first_public_basis": "Brennan Center report page publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Most of the ~4,400 alleged double voters in New Jersey's 2004 election came from flawed matches on name and birth date",
+   "kind": "empirical",
+   "use": "Key example that headline fraud counts reflect matching error",
+   "verdict": "fits",
+   "note": "Analysis of the 2005 report finds ignored middle initials, duplicate records, default 1880 birthdates and birthday-problem coincidences; 80% were labelled less likely to be illegal",
+   "sources": [
+    {
+     "url": "https://www.brennancenter.org/sites/default/files/analysis/Analysis of the 9-15-05 Voter Fraud Report.pdf",
+     "title": "Brennan Center and McDonald, Analysis of the 9-15-05 Voter Fraud Report",
+     "date": "2005-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Substantiated knowing fraud by voters is extraordinarily rare, around 0.0002% to 0.0025% of ballots in reviewed elections",
+   "kind": "statistic",
+   "use": "The central finding of the report",
+   "verdict": "fits",
+   "note": "Independent reviews also find few cases: Wisconsin's audit found 105 potentially improper votes in six municipalities; Demos found fraud very rare across 12 states; counts depend on the knowing-intent definition",
+   "sources": [
+    {
+     "url": "https://legis.wisconsin.gov/LAB/media/1983/05-12highlights_m.pdf",
+     "title": "Wisconsin Legislative Audit Bureau Report 05-12 highlights",
+     "date": "2005-09",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.demos.org/sites/default/files/publications/EDR_-_Securing_the_Vote.pdf",
+     "title": "Minnite and Callahan, Securing the Vote (Demos)",
+     "date": "2003-04",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://docs.legis.wisconsin.gov/misc/lc/study/2004/special_committee_on_election_law_review/080_august_4_2005_meeting/milwreport",
+     "title": "Milwaukee task force report on the 2004 election",
+     "date": "2005-06",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Photo ID requirements would not stop the fraud actually alleged and would burden eligible voters who lack ID",
+   "kind": "causal",
+   "use": "Policy conclusion drawn from the evidence",
+   "verdict": "fits",
+   "note": "Impersonation is not the alleged mode in the cases reviewed; contemporaneous survey evidence found millions lack photo ID, disproportionately poor, elderly and minority citizens",
+   "sources": [
+    {
+     "url": "https://www.brennancenter.org/our-work/research-reports/citizens-without-proof",
+     "title": "Brennan Center, Citizens Without Proof",
+     "date": "2006-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Securing the Vote: An Analysis of Election Fraud (Minnite and Callahan, Demos)",
+   "url": "https://www.demos.org/sites/default/files/publications/EDR_-_Securing_the_Vote.pdf",
+   "date": "2003-04",
+   "relation": "Already found voter fraud very rare across 12 states and separated fraud from irregularities; Levitt adds per-ballot rates and a typology of false-positive causes",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Analysis of the 9-15-05 Voter Fraud Report (Brennan Center and McDonald)",
+   "url": "https://www.brennancenter.org/sites/default/files/analysis/Analysis of the 9-15-05 Voter Fraud Report.pdf",
+   "date": "2005-12",
+   "relation": "Earlier matching-error analysis reused as the New Jersey case",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Seeing Double Voting: An Extension of the Birthday Problem (McDonald and Levitt, Election Law Journal)",
+   "url": "https://doi.org/10.1089/elj.2008.7202",
+   "date": "2008",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Voter fraud as knowing ineligible voting, measured as a substantiated rate",
+   "description": "Restricting 'voter fraud' to ballots cast knowingly by ineligible people, separating it from clerical, matching and official errors, and expressing substantiated cases as a share of ballots",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0106",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Washington 2004 gubernatorial election contest",
+   "kind": "case",
+   "apt": true,
+   "note": "Votes by people with convictions found, but no knowing fraud shown"
+  },
+  {
+   "id": "A2",
+   "name": "New Jersey 2005 double-voter allegations",
+   "kind": "case",
+   "apt": true,
+   "note": "Matching error case"
+  },
+  {
+   "id": "A3",
+   "name": "Missouri 2000 and Wisconsin 2004 fraud allegations",
+   "kind": "case",
+   "apt": true,
+   "note": "Substantiated counts set against allegations"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Voter fraud is widespread, so photo ID and roll purges are needed",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "State-by-state substantiated rates and explanations for false positives; ID does not target the alleged modes"
+  },
+  {
+   "id": "O2",
+   "text": "Low substantiated counts reflect poor detection and prosecution of impersonation, not rarity",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Maximum rates if all allegations were true are given, but undetected fraud is not modelled"
+  },
+  {
+   "id": "O3",
+   "text": "Defining fraud narrowly as voter fraud ignores absentee, vote-buying and official misconduct",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Treats these as real, separate problems that ID laws would not address"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "'Voter fraud' is fraud by voters.",
+   "where": "Section II"
+  },
+  {
+   "id": "Q2",
+   "text": "But by any measure, voter fraud is extraordinarily rare.",
+   "where": "Section V"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Demos had already shown fraud to be rare and separated it from irregularities; Levitt adds per-ballot rates and a clear typology of false positives.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in several apt state election cases, but no parallels outside US elections.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Diagnostic report; remedies (statewide databases, training, rights-restoration clarity) are listed rather than designed.",
+   "refs": [
+    "Q1",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the widespread-fraud and narrow-definition objections; leaves the undetected-fraud objection open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy-research register, crisp definitional sentences, case appendices, little rhetorical drama"
+ }
+}

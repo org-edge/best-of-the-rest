@@ -1,0 +1,146 @@
+{
+ "source_id": "DG62",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-11-05",
+ "first_public_basis": "GOV.UK page history: page first published 7 Nov 2016, rewritten 5 Nov 2018 to set out what a good service looks like; version read was updated 22 Oct 2024",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Services designed around users' goals and whole end-to-end journeys, hiding government's internal structure, serve people better than services organised around how government is structured",
+   "kind": "causal",
+   "use": "The unstated premise behind all 13 characteristics; the page offers no evidence for it",
+   "verdict": "unverifiable",
+   "note": "No evaluation tests the principle directly; the NAO found GDS's 25 exemplars had only mixed success and front-end redesign often left back-end systems unchanged",
+   "sources": [
+    {
+     "url": "https://www.nao.org.uk/wp-content/uploads/2017/03/Digital-transformation-in-government-Summary.pdf",
+     "title": "NAO, Digital transformation in government (HC 1059)",
+     "date": "2017-03-30",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Lou Downe, 15 principles of good service design",
+   "url": "https://threadreaderapp.com/thread/1007209381585354752.html",
+   "date": "2018-06-14",
+   "relation": "The page's characteristics are a lightly edited, crowdsourced version of these principles by GDS's then design director",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "GDS Government Design Principles and Digital Service Standard",
+   "url": "",
+   "date": "2012",
+   "relation": "Earlier GDS codification of user needs first, doing the hard work to make it simple, and consistency",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "US Digital Services Playbook",
+   "url": "",
+   "date": "2014",
+   "relation": "Parallel government codification of understanding user needs and end-to-end service design",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Characteristics of a good government service",
+   "description": "A checklist of service qualities (built around user goals, end to end, findable, no dead ends, minimal steps, consistent across channels, inclusive, transparent and contestable decisions, easy access to a person) used to design and assess public services",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Common online conventions (confirmation emails, email-address logins, postcode address lookup)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Familiar patterns cited as illustrations of minimal steps and familiarity"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0685",
+   "apt": true,
+   "note": "The page is GDS's own guidance for GOV.UK services"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Hiding internal structure and completing tasks end to end need back-end and cross-department integration that front-end teams cannot deliver",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O2",
+   "text": "Minimising identity checks and data collection can conflict with fraud prevention and eligibility verification",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "A checklist of desirable qualities gives no way to trade them off when they conflict (speed vs transparency, consistency vs local needs)",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Designing good government services",
+   "where": "title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Codifies Downe's June 2018 principles and earlier GDS design principles and service standard into official guidance; little beyond them.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Illustrated only with brief examples and everyday conventions; no working services or evaluations are cited as precedents.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Links each quality to methods (user research, agile, multidisciplinary teams, measuring success) within the service manual, but the page itself gives no process for applying or assessing them.",
+   "refs": [
+    "K1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Engages no objections; integration limits, fraud trade-offs and conflicting characteristics are unaddressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain-English government guidance; short sentences, numbered list, second person, no rhetoric."
+ }
+}

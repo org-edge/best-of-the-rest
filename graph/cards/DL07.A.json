@@ -1,0 +1,56 @@
+{
+  "source_id": "DL07", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-01-03", "first_public_basis": "Perspectives on Politics, first published online (Cambridge Core)",
+  "claims": [
+    {"id": "C1", "text": "The automated Stanford Online Deliberation Platform gets participant ratings as high as or higher than human-moderated deliberations", "kind": "empirical",
+     "use": "Makes scaling feasible: without moderator parity the cost case for mass deliberation fails",
+     "verdict": "fits", "note": "Gelauff et al. report the platform performs on par with an earlier in-person moderated Deliberative Poll; evidence comes from the same research group",
+     "sources": [
+       {"url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003215929-15/achieving-parity-human-moderators-lodewijk-gelauff-liubov-nikolenko-sukolsak-sakshuwong-james-fishkin-ashish-goel-kamesh-munagala-alice-siu", "title": "Gelauff et al., Achieving parity with human moderators", "date": "2023", "stance": "supports", "read": true},
+       {"url": "https://hai.stanford.edu/news/moderator-chatbot-civic-discourse", "title": "Stanford HAI: A moderator chatbot for civic discourse", "date": "2020-02", "stance": "context", "read": true}
+     ]},
+    {"id": "C2", "ref": "CL-0027", "use": "Prior evidence that deliberation moves partisans to common ground, which the climate experiment extends to an automated online format"},
+    {"id": "C3", "ref": "CL-0764", "use": "Knowledge gains drive opinion change, the mechanism behind the mediation analysis"},
+    {"id": "C4", "text": "Participation made people 'more deliberative voters': a year later deliberators gave climate more weight in their vote and, where climate was most important, were more supportive of Democratic control of Congress", "kind": "causal",
+     "use": "The headline claim that scaled deliberation carries through to electoral behaviour",
+     "verdict": "overstated", "note": "The vote effect is self-reported intention, not votes; the 10-point difference conditions on naming climate most important, itself affected by treatment; mediation to party control appears for only some scales",
+     "sources": [
+       {"url": "https://www.cambridge.org/core/product/969F1ECDAE76F682F1E61550DEDD891D/core-reader", "title": "Fishkin et al., Scaling Dialogue for Democracy (results and mediation sections)", "date": "2025-01", "stance": "context", "read": true}
+     ]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Ackerman and Fishkin, Deliberation Day", "url": "", "date": "2004", "relation": "Proposed mass pre-election deliberation by all voters; DL07 tests an automated online route to it", "source_ref": "", "found_by": "graph"},
+    {"id": "P2", "title": "Neblo, Esterling and Lazer, Politics with the People (online deliberative town halls)", "url": "", "date": "2018", "relation": "Earlier online deliberation with random constituents and follow-up effects on engagement", "found_by": "graph"},
+    {"id": "P3", "title": "Gelauff et al., Achieving parity with human moderators", "url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003215929-15/achieving-parity-human-moderators-lodewijk-gelauff-liubov-nikolenko-sukolsak-sakshuwong-james-fishkin-ashish-goel-kamesh-munagala-alice-siu", "date": "2023", "relation": "Same group's earlier validation of the automated platform; DL07 adds the year-long electoral follow-up", "found_by": "snowball"},
+    {"id": "P4", "title": "Fishkin et al., Is deliberation an antidote to extreme partisan polarization? (America in One Room)", "url": "", "date": "2021", "relation": "Depolarisation evidence from an in-person national DP; DL07 replicates online on climate", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0369", "relation": "extends"},
+    {"id": "K2", "ref": "K-0373", "relation": "extends"},
+    {"id": "K3", "name": "Automated online deliberation at scale (deliberative voters)", "description": "Software-moderated small-group video deliberation (speaking queue, nudges, incivility checks, self-polling on agenda) used to extend deliberative polling beyond mini-publics to mass publics before elections", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0023", "apt": true, "note": "The design being scaled"},
+    {"id": "A2", "ref": "PR-0028", "apt": true, "note": "Earlier national depolarisation result"},
+    {"id": "A3", "ref": "PR-0616", "apt": true, "note": "Earlier online deliberation with representative recruits"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0807", "resolved": true, "raised_by_paper": true, "how": "Automated moderation removes the need to train thousands of moderators, cutting the main variable cost"},
+    {"id": "O2", "ref": "OB-0805", "resolved": false, "raised_by_paper": true, "how": "Positions mass deliberation as the answer, but the study itself is still a sample of about 1,000"},
+    {"id": "O3", "text": "Treatment effects may reflect demand effects, briefing-material framing or differential attrition between treated and control panels rather than deliberation", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-0003", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "text": "Realists argue voting reflects group loyalties, so deliberation cannot reshape vote choice", "resolved": true, "raised_by_paper": true, "how": "Engages Achen and Bartels and offers the placebo-controlled follow-up as evidence that issue salience shifted"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "pipe dream hardly worthy of the attention of a serious person", "where": "critics section, quoting Posner"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Deliberation Day and online deliberative polling predate it; new is the automated platform tested with a year-long electoral follow-up and control group", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Builds directly on a long run of working Deliberative Polls and online town halls", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 4, "reason": "A working platform tested at national-sample scale with a measured causal chain (knowledge and belief to salience); missing is how millions would be recruited and paid", "refs": ["C1", "K3", "O2"]},
+    "resilience": {"score": 3, "reason": "Cost and realist objections are answered; demand effects, attrition, framing by organisers and the counterfactual-authority problem remain open", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Standard quantitative political-science article; hypotheses, tables, measured tone, long literature framing"}
+}

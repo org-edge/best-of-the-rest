@@ -1,0 +1,262 @@
+{
+ "first_public": "2012",
+ "first_public_basis": "RLA Working Group white paper; version read is v1.1 dated October 2012, earlier v1.0 date not found",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0801",
+   "use": "Core definition of the risk limit"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0800",
+   "use": "Prerequisite: a voter-verified paper trail"
+  },
+  {
+   "id": "C3",
+   "text": "A ballot-level comparison audit at a 10% risk limit needs about 96 ballots for a 5% margin, whatever the contest size",
+   "kind": "statistic",
+   "use": "Shows RLAs can be cheap for statewide contests",
+   "verdict": "fits",
+   "note": "Matches the 4.8/margin rule in Lindeman and Stark's gentle introduction",
+   "sources": [
+    {
+     "url": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf",
+     "title": "A Gentle Introduction to Risk-Limiting Audits (Lindeman and Stark)",
+     "date": "2012-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Alameda County audited four contests at a 10% risk limit by examining 17 ballots",
+   "kind": "empirical",
+   "use": "Practical proof that comparison audits can be very small",
+   "verdict": "fits",
+   "note": "EAC pilot report: four City of Alameda contests, 1,374 ballots cast, 17 ballots examined in about 25 minutes (Dec 2011)",
+   "sources": [
+    {
+     "url": "https://helpamericavote.gov/sites/default/files/eac_assets/1/28/AUDIT PILOT FINAL REPORT TO EAC FINAL.pdf",
+     "title": "California RLA pilot final report to the EAC",
+     "date": "2014",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Reported post-election audit costs range from about 3 to 51 cents per vote",
+   "kind": "statistic",
+   "use": "Answers the cost objection",
+   "verdict": "fits",
+   "note": "Minnesota's 2006 audit cost about 9-10 cents per hand-counted vote, inside the range; full range not separately confirmed",
+   "sources": [
+    {
+     "url": "https://www.eac.gov/sites/default/files/eac_assets/1/28/VerifiedVoting-Post-Election-Audits.pdf",
+     "title": "Post-Election Audits (Verified Voting, via EAC)",
+     "date": "2012",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Conservative statistical post-election audits (Stark, Annals of Applied Statistics)",
+   "url": "https://arxiv.org/abs/0807.4005",
+   "date": "2008",
+   "relation": "Introduces the risk-limiting audit method; the white paper turns it into practice guidance",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Implementing Risk-Limiting Post-Election Audits in California (Hall et al.)",
+   "url": "https://arxiv.org/pdf/0905.4691",
+   "date": "2009-05",
+   "relation": "Earlier field implementation and procedures",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "A Gentle Introduction to Risk-Limiting Audits (Lindeman and Stark)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf",
+   "date": "2012-03",
+   "relation": "Contemporaneous explainer by the same editors",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Post-Election Audits: Restoring Trust (Brennan Center and Samuelson Clinic)",
+   "url": "",
+   "date": "2007",
+   "relation": "Earlier policy case for statistically sound post-election audits",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0385",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0399",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0626",
+   "apt": true,
+   "note": "Transitive audit pilot"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0627",
+   "apt": true,
+   "note": "Sample-size illustration from real results"
+  },
+  {
+   "id": "A3",
+   "name": "California AB 2023 risk-limiting audit pilot programme (2011-2013)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Multi-county pilots"
+  },
+  {
+   "id": "A4",
+   "name": "Boulder County, Colorado audits with open-source ElectionAudits software (2008, 2010)",
+   "kind": "case",
+   "apt": true,
+   "note": "Batch audits in practice"
+  },
+  {
+   "id": "A5",
+   "name": "Cuyahoga County, Ohio risk-limiting audit pilot (2011)",
+   "kind": "case",
+   "apt": true,
+   "note": "Pilot under a state directive allowing alternatives"
+  },
+  {
+   "id": "A6",
+   "name": "Fixed-percentage audit laws (e.g. New York 3% machine sample)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Contrast case showing arbitrary sample sizes"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Publishing cast vote records for ballot-level audits threatens ballot secrecy through pattern voting",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Transitive audits, cryptographic commitments and SOBA"
+  },
+  {
+   "id": "O2",
+   "text": "Many certified voting systems cannot link cast vote records to physical ballots, blocking efficient ballot-level audits",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Rescan with a secondary system (transitive audit), batch-level fallback, phased roll-out"
+  },
+  {
+   "id": "O3",
+   "text": "Certification deadlines leave too little time for escalating audits",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Finish the first stage before certification and adjust recount and contest timelines"
+  },
+  {
+   "id": "O4",
+   "text": "Ballot-level audits cost more per vote and small contests may need full hand counts",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Far fewer ballots needed; pilot cost data; local contests can take higher risk limits"
+  },
+  {
+   "id": "O5",
+   "text": "Statistical audit logic is hard for officials and the public to understand, so a stopped audit may not build confidence",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged (e.g. SOBA hard to explain) but not answered"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "If a system can be audited at all, a risk-limiting audit is feasible.",
+   "where": "introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "Elections belong to the public.",
+   "where": "observation section"
+  },
+  {
+   "id": "Q3",
+   "text": "Setting any risk limit for any contest would be a large step forward.",
+   "where": "choosing risk limits"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The method and early implementation predate it; the paper's contribution is a practical synthesis adding prerequisites, compliance checks and legal timing.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Several working pilots and real data from multiple states, all apt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 5,
+   "reason": "Step-by-step procedures, sample-size formulas and a pilot path tie the parts together.",
+   "refs": [
+    "Q1",
+    "C3",
+    "A3"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Privacy, equipment, timing and cost objections are answered; public comprehensibility is left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Practitioner white paper; numbered sections, worked examples, occasional wry asides; human-typical."
+ },
+ "source_id": "EI22",
+ "scorer": "A",
+ "read_depth": "full"
+}

@@ -1,0 +1,52 @@
+{
+  "source_id": "DA33", "scorer": "A", "read_depth": "full", "first_public": "2018-09-26", "first_public_basis": "OECD publication date (OECD iLibrary metadata)",
+  "claims": [
+    {"id": "C1", "text": "Countries that place open data coordination close to the centre of government, with a chief data officer, achieve better open data results", "kind": "causal", "use": "Basis for the central governance recommendation",
+     "verdict": "overstated", "note": "Rests on a cross-sectional association among a few top OURdata performers, which may reflect wealth or digital maturity; the Open Data Barometer stresses integration across departments rather than central championing",
+     "sources": [{"url": "https://webfoundation.org/research/open-data-barometer-fourth-edition/", "title": "Web Foundation, Open Data Barometer 4th Edition", "date": "2017-05-23", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Open data policies have concentrated on publishing data rather than on reuse and impact, which remain weak and rarely measured", "kind": "empirical", "use": "Motivates the shift to 'publish with purpose' and impact measurement",
+     "verdict": "fits", "note": "Open Data Barometer 2017: under 10% of datasets fully open, 71% of countries score zero on inclusion impact",
+     "sources": [{"url": "https://webfoundation.org/research/open-data-barometer-fourth-edition/", "title": "Web Foundation, Open Data Barometer 4th Edition", "date": "2017-05-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Releasing core public registers free of charge can be justified by a business case, as Denmark's basic data approach showed, despite agencies' loss of fee revenue", "kind": "precedent", "use": "Supports recommending financial incentives over legal compulsion for free release",
+     "verdict": "fits", "note": "Danish free address data yielded about EUR 62m in direct benefits against about EUR 2m in costs (2005-2009)",
+     "sources": [{"url": "https://bancomundial.org/content/dam/sites/data/odk/documents/value-assessment-danish-address-data-uk-2010-07-07b.pdf", "title": "DECA / COWI, The value of Danish address data", "date": "2010-07-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Barbara Ubaldi, Open Government Data: Towards Empirical Analysis of Open Government Data Initiatives (OECD Working Paper 22)", "url": "https://www.oecd.org/en/publications/open-government-data_5k46bj4f03s7-en.html", "date": "2013", "relation": "Earlier OECD framework on open data value creation and the basis of the OURdata Index", "found_by": "institution"},
+    {"id": "P2", "title": "Janssen, Charalabidis and Zuiderwijk, Benefits, Adoption Barriers and Myths of Open Data and Open Government", "url": "https://doi.org/10.1080/10580530.2012.716740", "date": "2012", "relation": "Already argued publication alone does not create value and that use and institutional conditions matter", "found_by": "vocabulary"},
+    {"id": "P3", "title": "International Open Data Charter", "url": "https://opendatacharter.org/principles/", "date": "2015", "relation": "Principles (open by default, usable, for improved governance and innovation) the report's framework aligns with", "found_by": "institution"},
+    {"id": "P4", "title": "Web Foundation, Open Data Barometer 4th Edition", "url": "https://webfoundation.org/research/open-data-barometer-fourth-edition/", "date": "2017-05-23", "relation": "Parallel global benchmark finding the same publication-without-impact gap", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Open data policy maturity ('publish with purpose')", "description": "Move open government data from volume-driven publication to demand-led release with legal mandates, central coordination, chief data officers, stable funding, user engagement and impact measurement", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0021", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "France's Etalab and national chief data officer", "kind": "institution", "apt": true, "note": "Working centre-of-government open data body"},
+    {"id": "A2", "name": "Korea's Open Data Law and NIA mandate", "kind": "institution", "apt": true, "note": "Dedicated legal basis outlasting executive decrees"},
+    {"id": "A3", "name": "Denmark Basic Data Programme", "kind": "institution", "apt": true, "note": "Business-case route to free core data"},
+    {"id": "A4", "name": "Mexico open data response to the 2017 earthquake", "kind": "case", "apt": true, "note": "Demand-led reuse in a crisis"},
+    {"id": "A5", "name": "Ireland's Open Data Governance Board", "kind": "institution", "apt": true, "note": "Steering body including non-government members"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Agencies that fund themselves through data fees lose revenue if data is released free", "resolved": true, "raised_by_paper": true, "how": "Recommends legal and financial incentives and cites Denmark's business-case approach"},
+    {"id": "O2", "ref": "OB-1580", "resolved": true, "raised_by_paper": true, "how": "Recommends stable, cycle-proof funding models (e.g. Portugal's AMA, dual funding)"},
+    {"id": "O3", "text": "Publishing government data risks re-identification and privacy harm", "resolved": true, "raised_by_paper": true, "how": "Notes near-universal anonymisation requirements and the UK Data Ethics Framework"},
+    {"id": "O4", "text": "The economic and social impact of open data is unproven, so the business case is weak", "resolved": false, "raised_by_paper": true, "how": "Calls for impact measurement but offers little outcome evidence"},
+    {"id": "O5", "ref": "OB-0038", "resolved": false, "raised_by_paper": false, "how": "The OURdata Index rests on government self-reported survey responses; validation not discussed"},
+    {"id": "O6", "ref": "OB-1265", "resolved": false, "raised_by_paper": false, "how": "Discretion to choose 'purposeful' datasets could be used to withhold politically sensitive data; not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "publish with purpose", "where": "executive summary"},
+    {"id": "Q2", "text": "No real impact can be achieved if a silo-based approach prevails", "where": "executive summary"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Benchmarks and packages known ideas (publication is not value; governance and use matter) from earlier OECD work and the open data literature into a maturity framing.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Many apt, working national precedents (Etalab, Korea's law, Denmark, Mexico, Ireland) tied to each recommendation.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "Coherent governance package (legal mandate, central coordination, CDOs, funding, user consultation, portals) with an index to monitor progress, though causal links to impact are untested.", "refs": ["K1", "C1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Addresses fees, funding and privacy, but leaves the impact case, self-reported data and political discretion over release open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Institutional survey report, tables and country boxes, cautious hedged prose; no rhetorical devices"}
+}

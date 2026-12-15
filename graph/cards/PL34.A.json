@@ -1,0 +1,48 @@
+{
+  "source_id": "PL34", "scorer": "A", "read_depth": "full", "first_public": "2025-07-01", "first_public_basis": "Persuasion (Substack) post date",
+  "claims": [
+    {"id": "C1", "text": "Bluesky, built on an open protocol with alternative feeds and labelers, has well over 30 million users", "kind": "statistic", "use": "Shows middleware-style choice working at scale",
+     "verdict": "fits", "note": "Bluesky reported 30 million users at end of January 2025, before the post",
+     "sources": [{"url": "https://www.niemanlab.org/reading/bluesky-now-has-30-million-users/", "title": "Nieman Lab, Bluesky now has 30 million users", "date": "2025-01-30", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Meta changed its moderation policies after Trump's reelection", "kind": "empirical", "use": "Evidence that platform governance shifts with political power",
+     "verdict": "fits", "note": "January 2025: ended third-party fact-checking, loosened topic rules, Zuckerberg cited the election",
+     "sources": [{"url": "https://www.npr.org/2025/01/07/nx-s1-5251151/meta-fact-checking-mark-zuckerberg-trump", "title": "NPR, Meta says it will end fact-checking as Silicon Valley prepares for Trump", "date": "2025-01-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Meta and X paid settlements to Trump over his account suspensions, with Meta's money largely going to his presidential library", "kind": "empirical", "use": "Evidence of platform entanglement with power",
+     "verdict": "fits", "note": "Meta $25 million, much toward the library; X about $10 million",
+     "sources": [{"url": "https://www.engadget.com/social-media/x-will-pay-about-10-million-to-settle-lawsuit-over-donald-trumps-twitter-suspension-234757817.html", "title": "Engadget, X will pay about $10 million to settle lawsuit over Trump's Twitter suspension", "date": "2025-02-12", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The proposed ACCESS Act would require the largest platforms to offer data portability, interoperability and delegation to third-party custodial services", "kind": "empirical", "use": "The main policy lever proposed",
+     "verdict": "fits", "note": "Reintroduced May 2025 for platforms over 100 million US monthly users",
+     "sources": [{"url": "https://www.warner.senate.gov/public/index.cfm/2025/5/as-big-tech-fights-antitrust-enforcement-in-the-courts-warner-colleagues-reintroduce-bipartisan-legislation-to-encourage-competition-in-social-media", "title": "Sen. Warner, reintroduction of the ACCESS Act", "date": "2025-05-07", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Platforms have used the CFAA and DMCA to suppress competing third-party services", "kind": "empirical", "use": "Justifies the call for DMCA and CFAA reform",
+     "verdict": "fits", "note": "Facebook v. Power Ventures is the leading CFAA example",
+     "sources": [{"url": "https://www.eff.org/deeplinks/2014/03/facebooks-ongoing-legal-saga-power-ventures-dangerous-innovators-and-consumers", "title": "EFF, Facebook's ongoing legal saga with Power Ventures", "date": "2014-03-11", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Stanford Working Group on Platform Scale (Fukuyama et al.), Report on middleware", "url": "https://fsi.stanford.edu/node/29114", "date": "2020", "relation": "Originates the middleware proposal; the post updates it with Bluesky, protocol foundations and an app-store business frame, and is cited", "found_by": "snowball"},
+    {"id": "P2", "title": "ACCESS Act (first introduced by Sen. Warner)", "url": "https://www.warner.senate.gov/public/index.cfm/2019/10/senators-introduce-bipartisan-bill-to-encourage-competition-in-social-media", "date": "2019-10", "relation": "Earlier legislative form of portability, interoperability and delegatability that the post endorses", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0479", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0825", "kind": "institution", "apt": true, "note": "Reasonable model of a marketplace for third-party services on a platform"},
+    {"id": "A2", "name": "Bluesky AT Protocol custom feeds and independent labelers", "kind": "institution", "apt": true, "note": "Working example of user-chosen ranking and moderation services"},
+    {"id": "A3", "name": "Mastodon and ActivityPub federation", "kind": "institution", "apt": true, "note": "Working open-protocol social network"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1130", "resolved": false, "raised_by_paper": true, "how": "Sketches branded feeds and an app-store model but not who pays or how revenue is shared"},
+    {"id": "O2", "ref": "OB-1132", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-1429", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Dominant platforms will not open their interfaces to middleware voluntarily", "resolved": true, "raised_by_paper": true, "how": "Proposes ACCESS Act mandates, DMCA and CFAA reform, and open-protocol alternatives stewarded by foundations"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A popular restatement of the 2020 middleware proposal and the ACCESS Act, updated with Bluesky and #FreeOurFeeds.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working parallels: Bluesky feeds and labelers, Mastodon, the App Store model.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Names legal levers and a live testbed, but the business model and data-access design are missing.", "refs": ["C4", "C5", "O1"]},
+    "resilience": {"score": 2, "reason": "Answers platform refusal with mandates, but leaves business model, privacy and filter-bubble objections open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Op-ed for a general audience; current-events opener, light humour (cat-picture feeds), sponsor note; clear sections and policy close."}
+}

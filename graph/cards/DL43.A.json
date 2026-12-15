@@ -1,0 +1,53 @@
+{
+  "source_id": "DL43", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-07-09", "first_public_basis": "RSA Journal Medium post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1100", "use": "Paris commits 5% of its investment budget, about half a billion euros over the term"},
+    {"id": "C2", "text": "Paris's participatory budget (about EUR 100M a year, EUR 0.5bn over 2014-2020) is the largest participatory budget in the world", "kind": "statistic",
+     "use": "Headline claim of scale that frames Paris as the model", "verdict": "overstated",
+     "note": "By annual sum Madrid matched it in 2018 (EUR 100M for its third edition); Nesta in 2016 called Paris 'one of the world's largest'; Paris is largest only on some measures (e.g. total over a mandate)",
+     "sources": [{"url": "https://esmartcity.es/2018/01/26/decide-madrid-se-abre-proyectos-ciudadania-financiarse-100-millones-presupuestos-participativos", "title": "Decide Madrid opens projects to be funded from EUR 100M participatory budget", "date": "2018-01-26", "stance": "contradicts", "read": true},
+                 {"url": "https://www.nesta.org.uk/blog/felicitations-madame-mayor-participatory-budgeting-in-paris-hits-new-highs/", "title": "Felicitations Madame Mayor: participatory budgeting in Paris hits new highs (Nesta)", "date": "2016-10-17", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "About 7% of Parisians vote in the participatory budget, and a third of it (about EUR 30M a year) is reserved for projects in working-class neighbourhoods", "kind": "statistic",
+     "use": "Evidence of reach and redistributive design", "verdict": "fits",
+     "note": "2017 round: about 168,000 voters (about 7.6% of 2.2M residents) and EUR 33M of EUR 92M for quartiers populaires",
+     "sources": [{"url": "https://www.paris.fr/actualites/budget-participatif-2016-tous-les-resultats-4116", "title": "Budget Participatif 2017: tous les resultats (Ville de Paris)", "date": "2017-10-05", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Giving citizens control over part of the local budget rebuilds trust in democratic institutions and counters rising abstention", "kind": "causal",
+     "use": "The article's core justification for the scheme", "verdict": "overstated",
+     "note": "Pre-2018 evidence (Swaner 2017, interviews with NYC PB participants) shows participants feel more voice and see officials more positively, but nothing shows city-wide trust or turnout effects, and the article offers no Paris data",
+     "sources": [{"url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_1868006193/Details", "title": "Trust Matters: Enhancing Government Legitimacy through Participatory Budgeting (Swaner, New Political Science)", "date": "2017-01", "stance": "context", "read": true},
+                 {"url": "https://publications.iadb.org/publications/english/document/Research-Insights-Does-Citizen-Participation-in-Budget-Allocation-Increase-Trust-in-Government.pdf", "title": "Does Citizen Participation in Budget Allocation Increase Trust in Government? (IDB, Buenos Aires experiment; later evidence, context only)", "date": "2023", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Participatory Budgeting in Europe: Potentials and Challenges (Sintomer, Herzberg, Roecke, IJURR)", "url": "https://ideas.repec.org/a/bla/ijurrs/v32y2008i1p164-178.html", "date": "2008", "relation": "Mapped the transfer of Porto Alegre-style PB to European cities and its democratic-renewal rationale; Paris applies that model at larger scale with e-voting and a school strand", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Felicitations Madame Mayor: participatory budgeting in Paris hits new highs (Nesta)", "url": "https://www.nesta.org.uk/blog/felicitations-madame-mayor-participatory-budgeting-in-paris-hits-new-highs/", "date": "2016-10-17", "relation": "Already described the Paris scheme, its scale and its online/offline voting", "found_by": "terms"},
+    {"id": "P3", "title": "Trust Matters: Enhancing Government Legitimacy through Participatory Budgeting (Swaner)", "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_1868006193/Details", "date": "2017-01", "relation": "Prior argument and evidence that PB builds trust and legitimacy", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0536", "relation": "describes"},
+    {"id": "K2", "ref": "K-0559", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "apt": true, "note": "Cited as the model for reserving funds for deprived areas (democratic redistribution)"},
+    {"id": "A2", "ref": "PR-0875", "apt": true, "note": "The Paris scheme itself, in operation since 2014"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0364", "resolved": false, "raised_by_paper": true, "how": "Acknowledges 7% take-up and representativeness as a challenge; only aims to raise participation"},
+    {"id": "O2", "ref": "OB-0167", "resolved": true, "raised_by_paper": true, "how": "Pairs the online platform with offline voting, workshops and neighbourhood non-profit partners"},
+    {"id": "O3", "ref": "OB-1418", "resolved": false, "raised_by_paper": false, "how": "Not addressed: 5% of investment (about 1% of the total budget) is a small stake for a trust-renewal claim"},
+    {"id": "O4", "ref": "OB-0407", "resolved": false, "raised_by_paper": false, "how": "Not addressed: no evidence offered that votes change outcomes beyond the ring-fenced pot"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "giving control over a local budget can help rejuvenate democracy", "where": "introduction"},
+    {"id": "Q2", "text": "It is a huge challenge for a public administration and political staff", "where": "process"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A practitioner description of a Porto Alegre-derived institution already analysed for Europe (Sintomer 2008) and already reported for Paris (Nesta 2016); the school strand is a minor addition.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Anchored on Porto Alegre and on Paris's own running scheme, both apt, but no comparison with other cities' results.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "The process (proposal, vetting, vote, workshops, reserved pot) is clear and already running, but the link from it to restored trust is asserted, not traced or measured.", "refs": ["Q1", "C4"]},
+    "resilience": {"score": 2, "reason": "Answers the digital-divide worry with offline voting and outreach, but leaves low take-up, small stakes and participation-washing open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short official-voice piece in first-person plural; plain, upbeat, few figures, no links; human-typical with promotional tone."}
+}

@@ -1,0 +1,47 @@
+{
+  "source_id": "DL34", "scorer": "A", "read_depth": "full", "first_public": "2021-12-01", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Santa Monica's council approved Hines' 400-plus-home Bergamot mixed-use project in February 2014, then rescinded it months later after a referendum drive", "kind": "precedent", "use": "Lead example of unrepresentative input blocking housing",
+     "verdict": "fits", "note": "Approved 4-3 in February 2014 with 427 units; rescinded 4-1 on 13 May 2014 after a successful referendum petition",
+     "sources": [{"url": "https://la.streetsblog.org/2014/05/14/santa-monica-city-council-scuttles-plans-for-bergamot-transit-village", "title": "Streetsblog LA, Santa Monica City Council scuttles plans for Bergamot Transit Village", "date": "2014-05-14", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Lafayette, California's Terraces apartment project has been fought for about a decade through repeated hearings", "kind": "precedent", "use": "Second example of process-driven obstruction",
+     "verdict": "fits", "note": "Proposed 2011, about 20 public hearings, cut to 44 houses in 2015, revived by 2020",
+     "sources": [{"url": "https://www.planetizen.com/news/2020/03/108756-controversial-315-unit-housing-plan-again-moving-forward-lafayette", "title": "Planetizen, Controversial 315-unit housing plan again moving forward in Lafayette", "date": "2020-03-17", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "People who speak at local land-use meetings are unrepresentative (older, more often homeowners) and mostly oppose new housing", "kind": "empirical", "use": "The core evidence for the sampling-bias thesis",
+     "verdict": "fits", "note": "Einstein, Palmer and Glick found 63% of comments opposed, commenters older and fewer renters than residents",
+     "sources": [{"url": "https://route-fifty.com/management/2018/08/housing-zoning-public-comment-affordable-housing/150757", "title": "Route Fifty, 'Troubling' findings on who speaks up about housing development", "date": "2018-08-22", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "A majority of Americans favour building more housing in their own neighbourhood", "kind": "statistic", "use": "Shows the hearing sample diverges from the population",
+     "verdict": "fits", "note": "Cato/YouGov 2019: 59% favour, 39% oppose",
+     "sources": [{"url": "https://cato.org/blog/poll-59-americans-favor-building-more-housing-their-neighborhood", "title": "Cato, Most Americans favor building more housing in their neighborhoods", "date": "2019-10-01", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Sampling bias in local public-input processes is what created America's housing crisis", "kind": "causal", "use": "The headline conclusion",
+     "verdict": "overstated", "note": "Evidence shows input is skewed and can block projects, but not that it is the main cause; zoning codes, homeowner interests and costs are not weighed",
+     "sources": [{"url": "https://route-fifty.com/management/2018/08/housing-zoning-public-comment-affordable-housing/150757", "title": "Route Fifty, 'Troubling' findings on who speaks up about housing development", "date": "2018-08-22", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Einstein, Glick and Palmer, Neighborhood Defenders", "url": "https://assets.cambridge.org/97811084/77277/excerpt/9781108477277_excerpt.pdf", "date": "2019", "relation": "Already shows unrepresentative participants dominate land-use input and block housing; the post recasts this as a sampling problem and adds California cases", "found_by": "snowball"},
+    {"id": "P2", "title": "Fischel, The Homevoter Hypothesis", "url": "https://papers.ssrn.com/abstract=294711", "date": "2001", "relation": "Explains local anti-development politics by homeowner interests rather than unrepresentative participation; the post does not engage it", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0372", "relation": "extends"},
+    {"id": "K2", "name": "Public input as a convenience sample", "description": "Treating who shows up at public hearings as a self-selected convenience sample whose adverse selection toward intense, status-quo opponents biases local land-use decisions", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Santa Monica Bergamot Transit Village reversal (2014)", "kind": "case", "apt": true, "note": "Clear case of a referendum drive reversing an approved housing project"},
+    {"id": "A2", "name": "Terraces of Lafayette housing fight (2011-)", "kind": "case", "apt": true, "note": "Long-running process obstruction of a large apartment project"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Even a representative sample of residents may oppose local supply if most are homeowners protecting home values", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "text": "Zoning codes and state law, not who speaks at hearings, set the main limits on housing supply", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "text": "Abstract poll support for more housing may not survive specific nearby projects", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Restates Neighborhood Defenders' finding with a statistical-sampling label; the reframing is light and no new mechanism follows from it.", "refs": ["P1", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Two apt, verified local cases plus survey evidence, but no precedent for a better input process.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 1, "reason": "No remedy proposed beyond scrutinising sampling; the planning-jury idea appears only in a reader comment.", "refs": ["K2"]},
+    "resilience": {"score": 1, "reason": "Homeowner-interest and zoning-code explanations are obvious and unaddressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Explainer blog post linking to earlier posts; hooks on 'original sin', short anecdotes, statistics-teacher framing; human-typical voice."}
+}

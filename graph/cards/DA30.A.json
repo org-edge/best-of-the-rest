@@ -1,0 +1,55 @@
+{
+ "source_id": "DA30", "scorer": "A", "read_depth": "full", "first_public": "2025-03", "first_public_basis": "Kommerskollegium report publication (March 2025)",
+ "claims": [
+  {"id": "C1", "text": "After the GDPR, profit margins of data-intensive EU firms rose about 1.7 to 3.4 percentage points less than those of US counterparts, with SMEs hit hardest", "kind": "statistic",
+   "use": "Evidence of compliance costs hurting EU competitiveness", "verdict": "fits",
+   "note": "Koski and Valmari (ETLA WP 77, 2020) report exactly this; short-term, first-year effect; no significant gap for very large firms",
+   "sources": [{"url": "https://www.etla.fi/en/publications/short-term-impacts-of-the-gdpr-on-firm-performance/", "title": "Koski and Valmari: Short-term impacts of the GDPR on firm performance", "date": "2020-02-25", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The GDPR reduced EU users' recorded website page views and website revenue", "kind": "causal",
+   "use": "Evidence of harm to digital activity", "verdict": "fits",
+   "note": "Goldberg, Johnson and Shriver (AEJ: Policy 2024) find about a 12% fall in both, partly from changes in data recording rather than real outcomes",
+   "sources": [{"url": "https://www.aeaweb.org/doi/10.1257/pol.20210309", "title": "Goldberg, Johnson and Shriver: Regulating Privacy Online", "date": "2024", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "EU adequacy decisions raise digital trade with the receiving country by roughly 8-18%, driven mostly by the US decisions", "kind": "statistic",
+   "use": "Shows that easing transfers raises trade, supporting more and faster adequacy", "verdict": "fits",
+   "note": "Ferracane et al. (CITP WP 6, 2023 version) estimate 6-14% with the US decisions driving it; the 2025 version cited gives the higher range; same direction and driver",
+   "sources": [{"url": "https://citp.ac.uk/publications/digital-trade-data-protection-and-eu-adequacy-decisions", "title": "Ferracane et al.: Digital trade, data protection and EU adequacy decisions", "date": "2023-10-11", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "The EU could miss about EUR 2 trillion in growth and EUR 280 billion in exports by 2030 if data flows are restricted (DigitalEurope)", "kind": "statistic",
+   "use": "Headline size of the economic stakes", "verdict": "overstated",
+   "note": "The EUR 2tn is the gap between an industry-commissioned pessimistic scenario (about EUR 1.3tn lost) and an optimistic one (about EUR 720bn gained), not a loss from current rules",
+   "sources": [{"url": "https://www.digitaleurope.org/news/new-study-the-eu-can-be-e2-trillion-better-off-by-2030-if-we-secure-cross-border-data-transfers/", "title": "DIGITALEUROPE / Frontier Economics: data flows study", "date": "2021-06-17", "stance": "contradicts", "read": true}]},
+  {"id": "C5", "ref": "CL-1032", "use": "Schrems II as the source of legal uncertainty for transfers"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Kommerskollegium, No Transfer, No Trade: the importance of cross-border data transfers for companies based in Sweden", "url": "", "date": "2014", "relation": "Same agency's earlier case that data transfer limits are trade barriers; this report updates it for the GDPR era", "found_by": "institution"},
+  {"id": "P2", "title": "Ferracane and van der Marel, Regulating personal data: data models and digital services trade (World Bank)", "url": "", "date": "2021-03", "relation": "Finds conditional (EU) data models reduce digital services trade; the report's core evidence", "found_by": "snowball"},
+  {"id": "P3", "title": "Chander and Le, Data Nationalism (Emory Law Journal)", "url": "", "date": "2015", "relation": "Earlier argument that data localisation and transfer limits harm trade and growth", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Bradford, The Brussels Effect", "url": "", "date": "2020", "relation": "The report's 'Brussels effect has a defect' critique builds on it", "found_by": "graph"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0473", "relation": "critiques"},
+  {"id": "K2", "name": "Data-flow trade test in GDPR reviews", "description": "Require the Commission's periodic GDPR evaluations to assess effects on cross-border data flows and trade, alongside harmonised risk-based enforcement and tiered adequacy", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0818", "apt": true, "note": "Adequacy as the main tool whose speed and scope the report wants widened"},
+  {"id": "A2", "ref": "PR-0819", "apt": true, "note": "Shows adequacy can be struck down"},
+  {"id": "A3", "name": "APEC Cross-Border Privacy Rules", "kind": "institution", "apt": true, "note": "Interoperable certification model to align with"},
+  {"id": "A4", "name": "Data Free Flow with Trust (DFFT, G20 Osaka 2019)", "kind": "institution", "apt": true, "note": "Plurilateral route to agreed standards"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Evidence on the GDPR's economic effects is mixed and partly produced by industry groups with a stake", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; conclusions still lean on industry estimates"},
+  {"id": "O2", "ref": "OB-1163", "resolved": false, "raised_by_paper": true, "how": "Schrems rulings noted as a source of uncertainty, but the proposals do not explain how faster or tiered adequacy would survive CJEU Charter review"},
+  {"id": "O3", "text": "Easing transfer rules weakens the fundamental-rights protection that the GDPR exists to secure", "resolved": false, "raised_by_paper": true, "how": "Asserts a risk-based approach keeps protection, without showing it"},
+  {"id": "O4", "text": "Unilateral adequacy decisions are slow, few and reversible", "resolved": true, "raised_by_paper": true, "how": "Proposes tiered adequacy plus plurilateral alignment via DFFT and CBPR"}
+ ],
+ "quotes": [{"id": "Q1", "text": "the GDPR's Brussels effect has a defect", "where": "conclusion"},
+            {"id": "Q2", "text": "data transfer fatigue", "where": "industry evidence"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "A literature synthesis restating the data-flows-as-trade argument made by the same agency in 2014 and by Ferracane and van der Marel; the trade test in GDPR reviews is a modest addition.", "refs": ["P1", "P2", "P3", "K2"]},
+  "anchoring": {"score": 4, "reason": "Apt, working precedents: adequacy decisions, the Schrems rulings, APEC CBPR and DFFT.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 3, "reason": "Concrete levers (data flow test, tiered adequacy, harmonised risk-based enforcement, timing with the digital package) but none specified in legal or institutional detail.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 2, "reason": "Openly flags mixed and interested evidence but does not resolve the CJEU constraint or the rights trade-off; only the slowness of adequacy is answered.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Government agency desk study; measured, heavily referenced, executive summary plus numbered recommendations."}
+}

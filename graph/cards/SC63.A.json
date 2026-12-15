@@ -1,0 +1,52 @@
+{
+  "source_id": "SC63", "scorer": "A", "read_depth": "full", "first_public": "2022-03-02", "first_public_basis": "Harvard CID Faculty Working Paper 409, dated 2 March 2022",
+  "claims": [
+    {"id": "C1", "ref": "CL-1537", "use": "The paper's central empirical premise that Route Y management outperforms compliance management on many tasks"},
+    {"id": "C2", "text": "In a Punjab procurement experiment, giving officials autonomy cut prices paid by about 9% while performance pay had no clear effect", "kind": "statistic",
+     "use": "Strongest experimental evidence that autonomy beats incentives for hard-to-monitor tasks",
+     "verdict": "fits", "note": "Bandiera et al. report a 9% price cut without loss of quality; performance pay effects muted except with non-delaying monitors",
+     "sources": [{"url": "https://www.nber.org/papers/w26733", "title": "Bandiera, Best, Khan and Prat, The Allocation of Authority in Organizations (NBER WP 26733)", "date": "2020", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "In Pakistan, a mission-motivation programme for community health workers outperformed a pay-for-performance arm on child health outcomes, although the financial arm raised visits most", "kind": "empirical",
+     "use": "Direct test of mission motivation against financial incentives",
+     "verdict": "overstated", "note": "Mission arm did better on vaccination, but the gap on the composite health index (0.205 vs 0.121 SD) is not statistically significant (p=0.127)",
+     "sources": [{"url": "https://extranet.sioe.org/uploads/sioe2021/khan.pdf", "title": "Khan, Mission Motivation and Public Sector Performance: Experimental Evidence from Pakistan (SIOE draft)", "date": "2021-04-09", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Honig, Navigating by Judgment: Why and When Top-Down Management of Foreign Aid Doesn't Work", "url": "", "date": "2018", "relation": "Same author's earlier argument that autonomy beats top-down control where tasks are hard to monitor; this paper applies it to education and public management generally", "found_by": "snowball"},
+    {"id": "P2", "title": "McGregor, The Human Side of Enterprise (Theory X and Theory Y)", "url": "", "date": "1960", "relation": "The control versus motivation dichotomy the paper adopts", "found_by": "snowball"},
+    {"id": "P3", "title": "Le Grand, Motivation, Agency, and Public Policy: Of Knights and Knaves", "url": "", "date": "2003", "relation": "Public policy design for motivated versus self-interested agents and crowding out", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Rasul and Rogger, Management of Bureaucrats and Public Service Delivery: Evidence from the Nigerian Civil Service", "url": "", "date": "2018", "relation": "Evidence on autonomy versus incentive management that the paper relies on", "found_by": "graph"},
+    {"id": "P5", "title": "Besley and Ghatak, Competition and Incentives with Motivated Agents", "url": "", "date": "2005", "relation": "Economic model of mission matching and weak incentives for motivated agents", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0633", "relation": "extends"},
+    {"id": "K2", "ref": "K-0737", "relation": "describes"},
+    {"id": "K3", "name": "Local-maximum trap in public service reform", "description": "Control-based reforms (attendance incentives, monitoring) can raise measured outcomes while moving a system to a local maximum further from its potential than motivation-based routes, so reforms should be judged by whether they open paths to further gains", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0697", "apt": true, "note": "Autonomy positively, incentives negatively associated with project completion"},
+    {"id": "A2", "ref": "PR-0696", "apt": true, "note": "Tendler's account of mission-motivated health agents"},
+    {"id": "A3", "name": "Punjab procurement officer autonomy experiment (Bandiera et al.)", "kind": "case", "apt": true, "note": "Experimental evidence for autonomy"},
+    {"id": "A4", "name": "Detroit child protective services attrition of mission-motivated recruits", "kind": "case", "apt": true, "note": "Selection effect of compliance-heavy management"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1890", "resolved": true, "raised_by_paper": true, "how": "Concedes Route X works when tasks are easy to monitor (Rwanda) and scopes Route Y to hard-to-monitor tasks"},
+    {"id": "O2", "ref": "OB-1125", "resolved": true, "raised_by_paper": true, "how": "Argues the question is net benefit and optimal discretion is neither maximal nor minimal"},
+    {"id": "O3", "text": "Low-quality or unmotivated staff will shirk if given autonomy", "resolved": true, "raised_by_paper": true, "how": "Motivation can be built by management; Route X stays useful where staff are not mission-motivated"},
+    {"id": "O4", "text": "Route Y reforms pay off slowly and are hard to evaluate, so politicians facing short cycles and accountability demands will not adopt them", "resolved": false, "raised_by_paper": true, "how": "Acknowledges longer horizons without an adoption strategy"},
+    {"id": "O5", "text": "Much of the evidence is correlational survey data and selected cases, and the main RCT comparing mission and money gives mixed results", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "simply that Route X is overused and Route Y underused.", "where": "Section 1"},
+    {"id": "Q2", "text": "Route Y is by no means a universal prescription for all ailments.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the author's own Navigation by Judgment and long-standing Theory X/Y and knights-and-knaves ideas to education reform, adding the local-maximum framing.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Several apt cases and experiments across countries and sectors.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Clear causal channels (treatment, selection, monitoring distortion) and evaluation questions, with example reforms, but no concrete pilot or transition design.", "refs": ["K1", "K3", "Q2"]},
+    "resilience": {"score": 3, "reason": "Scopes the claim and answers the performance-pay, discretion and shirking objections, but not the political-adoption problem or the thinness of causal evidence.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Accessible working-paper prose with named routes (X and Y), first-person asides and frequent hedges."}
+}

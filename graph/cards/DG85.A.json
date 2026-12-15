@@ -1,0 +1,52 @@
+{
+  "source_id": "DG85", "scorer": "A", "read_depth": "full", "first_public": "2023-09-15", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "San Francisco Unified spent about $40m on a payroll system plus large further sums on contractors to fix it, and LA's school payroll software cost $95m", "kind": "statistic", "use": "Opening evidence that government IT procurement routinely buys costly failures",
+     "verdict": "unverifiable", "note": "Could not find the cited August 2023 article; SF Standard in March 2023 reported about $16.5m paid to Infosys, a proposed $5.1m increase and $8.8m to a consultant, so the story holds but the exact figures are unconfirmed",
+     "sources": [{"url": "https://sfstandard.com/2023/03/13/sf-school-district-staff-went-unpaid-their-payroll-company-may-get-millions-more", "title": "SF Standard: SF school district staff went unpaid; their payroll company may get millions more", "date": "2023-03-13", "stance": "context", "read": true}]},
+    {"id": "C2", "ref": "CL-1006", "use": "Establishes the US infrastructure cost gap the procurement model is meant to explain"},
+    {"id": "C3", "text": "Cross-country evidence (Glaeser and coauthors) shows more effective procurement systems have fewer rules; Progressive-Era rule-making curbed corruption but removed the discretion needed to control costs", "kind": "empirical", "use": "Key evidence for cutting rules and requirements rather than adding oversight",
+     "verdict": "overstated", "note": "Bosio, Djankov, Glaeser and Shleifer find regulation improves outcomes in low-capacity countries and hurts only in high-capacity ones; the post drops the condition, which matters since it also argues US agencies lack capacity",
+     "sources": [{"url": "https://www.piie.com/publications/working-papers/2020/public-procurement-law-and-practice", "title": "Bosio, Djankov, Glaeser and Shleifer, Public Procurement in Law and Practice (PIIE WP 20-14)", "date": "2020-08", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "ref": "CL-0976", "use": "Links loss of in-house staff and consultant substitution to higher costs and change orders"},
+    {"id": "C5", "text": "NASA's COTS programme, with partner cost-sharing, fixed-price milestone payments and evaluation of results rather than methods, enabled SpaceX's cargo capability at far lower cost than traditional contracting", "kind": "precedent", "use": "The main positive model for the proposed reforms",
+     "verdict": "fits", "note": "NASA's own analysis: milestone-paid Space Act Agreements, $454m SpaceX investment, Falcon 9 development about $390m against $1.7-4.0bn traditional estimates",
+     "sources": [{"url": "https://ntrs.nasa.gov/api/citations/20170008895/downloads/20170008895.pdf", "title": "Zapata, An Assessment of Cost Improvements in the NASA COTS/CRS Program", "date": "2017", "stance": "supports", "read": true},
+                 {"url": "https://www.scientificamerican.com/blog/observations/nasa-figures-show-that-commercial-spaceflight-costs-half-as-much-as-government-run-effort-would/", "title": "Scientific American: NASA figures show commercial rocket costs less than half", "date": "2011", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Kelman, Procurement and Public Management: The Fear of Discretion and the Quality of Government Performance", "url": "", "date": "1990", "relation": "Argued rule-bound procurement sacrifices performance and that buyers need discretion and past-performance judgement; the post's core diagnosis without its six-step monopoly-rent sequence", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Bosio, Djankov, Glaeser and Shleifer, Public Procurement in Law and Practice", "url": "https://www.piie.com/publications/working-papers/2020/public-procurement-law-and-practice", "date": "2020-08", "relation": "Rules versus discretion conditional on capacity; the post draws on it", "found_by": "snowball"},
+    {"id": "P3", "title": "Kagan, Adversarial Legalism: The American Way of Law", "url": "", "date": "2001", "relation": "Source of the veto-point explanation the post uses for infrastructure costs", "found_by": "snowball"},
+    {"id": "P4", "title": "Liscow, Nober and Slattery, Procurement and Infrastructure Costs (state DOT survey)", "url": "", "date": "2023", "relation": "Capacity loss, consultants and change orders; the post reuses its findings", "found_by": "snowball"},
+    {"id": "P5", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "Same diagnosis for government software: bespoke requirements, few vendors, hollowed capacity; contemporaneous and uncited", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0446", "relation": "describes"},
+    {"id": "K2", "ref": "K-0511", "relation": "describes"},
+    {"id": "K3", "name": "Commercial-first, outcome-paid procurement with bidder recruitment", "description": "Strip bespoke requirements and buy commercial products where possible; for specialised needs recruit new bidders with transparent criteria, share development cost and pay fixed prices on milestones judged by results, monitored by capable in-house staff", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "NASA Commercial Orbital Transportation Services (COTS) and SpaceX", "kind": "case", "apt": true, "note": "Working model of milestone-paid, outcome-judged, cost-shared procurement"},
+    {"id": "A2", "name": "Transit Costs Project international construction cost comparisons", "kind": "case", "apt": true, "note": "Shows peers with high-capacity states build cheaper"},
+    {"id": "A3", "ref": "PR-0901", "apt": true, "note": "Rules built to curb corruption that later limited discretion"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Many cost drivers are not specific to procurement, and the reforms are politically hard", "resolved": false, "raised_by_paper": true, "how": "Conceded"},
+    {"id": "O2", "ref": "OB-0957", "resolved": false, "raised_by_paper": true, "how": "Acknowledges Progressive-Era rules curbed corruption but does not show how fewer rules avoid it"},
+    {"id": "O3", "text": "Fixed-price milestone contracts shift risk to vendors and can fail where requirements are novel or uncertain, so COTS may not generalise", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O4", "text": "Outcome monitoring and bidder recruitment need the very in-house capacity the post says has been hollowed out", "resolved": false, "raised_by_paper": false, "how": "Says capacity must be rebuilt first but gives no route"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Rethinking Public Procurement: The Hidden Drivers of High Costs", "where": "title"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The rules-versus-discretion diagnosis goes back to Kelman (1990) and recent work by Bosio et al., Liscow et al. and Pahlka; the post's contribution is a compact six-step failure sequence linking bespoke requirements to monopoly rents.", "refs": ["P1", "P2", "P4", "K3"]},
+    "anchoring":  {"score": 4, "reason": "Anchored in a strong working precedent (NASA COTS) plus international cost comparisons and the history of Progressive-Era rules.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Three concrete levers with a tested model (COTS), but no path for local agencies, no transition plan for capacity, and no account of who enforces requirement-cutting.", "refs": ["K3", "C5", "O4"]},
+    "resilience": {"score": 2, "reason": "Concedes its scope limits; does not answer corruption risk from more discretion, the limits of fixed-price contracts, or the capacity circularity.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Economist's Substack post: link-dense, chart-led, bulleted model, informal asides (admits a precedent lacks sources), plus a trailing link roundup; human-typical."}
+}

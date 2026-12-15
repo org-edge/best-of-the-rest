@@ -1,0 +1,177 @@
+{
+ "source_id": "PL55",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-08-19",
+ "first_public_basis": "EA Forum linkpost date (Verfassungsblog 'Longtermism and the Law' symposium)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "EU competition cases take years, so with fast AI progress harms may become irreversible before enforcement concludes",
+   "kind": "empirical",
+   "use": "basis for the finding that speed weakens enforceability",
+   "verdict": "fits",
+   "note": "Google Shopping: statement of objections 2015, decision 2017, General Court ruling 2021",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/2021/11/11/eu-alphabet-antitrust-timeline",
+     "title": "EU-Alphabet antitrust timeline (Euronews)",
+     "date": "2021-11-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Private AI developers, including those based outside the EU, are generally within reach of EU competition law",
+   "kind": "empirical",
+   "use": "jurisdiction leg of effective enforceability",
+   "verdict": "fits",
+   "note": "CJEU in Intel (2017) confirmed the qualified effects test for conduct outside the EU",
+   "sources": [
+    {
+     "url": "https://twobirds.com/en/insights/2017/global/cjeu-mandates-effects-based-assessment-of-loyalty-rebates-under-article-102-tfeu",
+     "title": "CJEU mandates effects-based assessment of loyalty rebates (Bird & Bird)",
+     "date": "2017-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "State-linked AI developers may escape EU competition law because it applies to undertakings in economic activity, not exercises of public power",
+   "kind": "empirical",
+   "use": "nature-of-actor variable",
+   "verdict": "fits",
+   "note": "the functional notion of undertaking excludes exercise of public powers",
+   "sources": [
+    {
+     "url": "https://cjel.law.columbia.edu/print/2016/knowing-when-to-see-it-state-activities-economic-activities-and-the-concept-of-undertaking",
+     "title": "Knowing when to see it: state activities, economic activities and the concept of undertaking (CJEL)",
+     "date": "2016-04-19",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Compute is easier to measure and transfer than algorithms or data, so enforcement is stronger if compute is the key input",
+   "kind": "causal",
+   "use": "key-inputs variable",
+   "verdict": "unverifiable",
+   "note": "plausible but asserted; no evidence as of 2022 found either way on remedy transferability"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "AI and Antitrust: Reconciling Tensions Between Competition Law and Cooperative AI Development (Hua and Belfield, Yale JOLT)",
+   "url": "",
+   "date": "2021",
+   "relation": "the authors' longer paper; the post condenses its enforceability framework",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Virtual Competition (Ezrachi and Stucke)",
+   "url": "",
+   "date": "2016",
+   "relation": "algorithms that conceal collusion and weaken enforcement",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Reframing Superintelligence: Comprehensive AI Services as General Intelligence (Drexler)",
+   "url": "",
+   "date": "2019-01",
+   "relation": "source of the distributed-services architecture the post treats as easier to police",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Effective enforceability of competition law across AI development scenarios",
+   "description": "Judge whether competition law can bite on transformative AI by jurisdiction, correct application, regulator capacity and remedy, across scenarios that vary capability, speed, key inputs, architecture, number and nature of actors",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "EU Google Shopping case (2010-2021)",
+   "kind": "case",
+   "apt": true,
+   "note": "illustrates enforcement timelines (from the checker, not cited in the post)"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Ex post competition enforcement is too slow for fast-moving AI markets",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named as weakening enforceability; no remedy such as interim measures or ex ante rules"
+  },
+  {
+   "id": "O2",
+   "text": "Advanced AI could help firms conceal collusion or market power from regulators",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "named only"
+  },
+  {
+   "id": "O3",
+   "text": "The scenario variables are speculative and the framework yields no testable predictions",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A new structured framing (four enforceability tests across six scenario variables) built on the authors' 2021 paper and algorithmic-collusion work.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Cites almost no cases or precedents; the legal points are correct but unanchored in the post.",
+   "refs": [
+    "C2",
+    "C3",
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "An analytic lens, not a proposal; no recommended changes to enforcement.",
+   "refs": [
+    "K1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names the speed and concealment problems but resolves none.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Compact legal-analytic summary with numbered variables; neutral, hedged, academic."
+ }
+}

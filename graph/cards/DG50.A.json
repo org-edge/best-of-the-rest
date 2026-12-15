@@ -1,0 +1,53 @@
+{
+  "source_id": "DG50", "scorer": "A", "read_depth": "full",
+  "first_public": "2013-01-06", "first_public_basis": "Date on Bracken's blog post (PDF copy)",
+  "claims": [
+    {"id": "C1", "text": "In 2009, 19,436 civil servants worked in 'policy delivery' and each department produced about 171 policy or strategy documents a year (Institute for Government)", "kind": "statistic",
+     "use": "Evidence that Whitehall over-produces policy relative to delivery",
+     "verdict": "fits", "note": "Both figures appear in IfG's Policy Making in the Real World (2011): 19,436 from the 2009 Civil Service employment survey; 171 from a 2010 vendor estimate (Objective Corporation), a weaker source",
+     "sources": [
+       {"url": "https://mail.civilservant.org.uk/library/2011_IfG-policy_making_in_the_real_world.pdf", "title": "Institute for Government, Policy Making in the Real World", "date": "2011-04", "stance": "supports", "read": true}
+     ]},
+    {"id": "C2", "ref": "CL-0776", "use": "GOV.UK alpha built in 12 weeks is the proof that rapid delivery works in government"},
+    {"id": "C3", "text": "In GOV.UK's first 10 days the team made over 100 changes from user feedback at negligible cost", "kind": "statistic",
+     "use": "Shows iteration after launch is cheap, unlike changes under long supplier contracts",
+     "verdict": "unverifiable", "note": "GDS launch-week posts describe many fixes but give no count or cost; no independent source found",
+     "sources": [
+       {"url": "https://gds.blog.gov.uk/2012/10/18/gov-uk-one-day-in/", "title": "GOV.UK: one day in (GDS blog)", "date": "2012-10-18", "stance": "context", "read": true},
+       {"url": "https://gds.blog.gov.uk/story-2012", "title": "A GDS story: 2012", "date": "2012", "stance": "context", "read": true}
+     ]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Elmore, Backward Mapping: Implementation Research and Policy Decisions (Political Science Quarterly)", "url": "", "date": "1979", "relation": "Start policy design from the point of delivery and work back; Bracken turns this into a live loop of shipped services, user data and policy revision", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Institute for Government, System Error: Fixing the flaws in government IT", "url": "", "date": "2011-03", "relation": "Already urged agile, iterative government IT; Bracken extends iteration from IT projects to the policy cycle", "found_by": "institution"},
+    {"id": "P3", "title": "Martha Lane Fox, Directgov 2010 and Beyond: Revolution not Evolution", "url": "", "date": "2010-11", "relation": "Recommended a central digital team with power over the web estate; Bracken supplies the delivery-first operating doctrine", "found_by": "snowball"},
+    {"id": "P4", "title": "Delivery-Driven Policy", "url": "", "date": "2019-11", "relation": "echoes", "source_ref": "DG17", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0495", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0685", "kind": "institution", "apt": true, "note": "GDS and GOV.UK as the working example"},
+    {"id": "A2", "name": "Consumer web services iterating on user need (Amazon, Apple, Zipcar)", "kind": "analogy", "apt": true, "note": "Continuous user-led change; fair for service delivery, weaker for policy with value trade-offs"},
+    {"id": "A3", "name": "Earlier UK e-envoys and government CIOs whose reforms stalled", "kind": "case", "apt": true, "note": "Contrast case for why delivery power matters"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1462", "resolved": false, "raised_by_paper": true, "how": "Names procurement and supplier interests as obstacles and urges avoiding lock-in, without a procurement design"},
+    {"id": "O2", "ref": "OB-1141", "resolved": false, "raised_by_paper": false, "how": "Not addressed; agile at scale on complex transactional systems is untested in the piece"},
+    {"id": "O3", "text": "Policy settles value and distributional trade-offs that user-needs data cannot decide, so delivery cannot simply lead policy", "resolved": false, "raised_by_paper": true, "how": "Says policy is not rejected outright, but gives no rule for when delivery should and should not lead"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The strategy was to be disarmingly simple: to deliver.", "where": "opening"},
+    {"id": "Q2", "text": "in a digital world delivery informs policy", "where": "process section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Backward mapping and agile government IT predate it; the new step is making live, iterated services the engine that revises policy, an early statement later echoed by delivery-driven policy work.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "GOV.UK is a real, apt working case and consumer web firms a fair analogy for services, but the base of precedents for policy-making itself is thin.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 4, "reason": "A concrete reversed loop (user needs, alpha, beta, live data, policy check) with a working example and a 2013 rollout plan; procurement and governance pieces are left open.", "refs": ["Q2", "K1", "A1"]},
+    "resilience": {"score": 2, "reason": "Procurement resistance, agile at scale and the limits of user data for value choices are left unresolved.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Practitioner blog; first person, plain and confident, short declarative lines, a timeline list, insider asides."}
+}

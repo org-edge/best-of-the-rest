@@ -1,0 +1,228 @@
+{
+ "source_id": "DA51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-06-04",
+ "first_public_basis": "EPIC blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "By May 2025 GDPR enforcement had produced over 2,600 recorded fines totalling about EUR 6.2 billion (Enforcement Tracker)",
+   "kind": "statistic",
+   "use": "Shows the GDPR's reach and the scale of enforcement to date",
+   "verdict": "fits",
+   "note": "CMS tracker at 1 March 2025: 2,560 fines (incl. incomplete records), EUR 5.65bn; later large fines bring it near EUR 6.2bn by May",
+   "sources": [
+    {
+     "url": "https://cms.law/en/int/publication/gdpr-enforcement-tracker-report-2025/numbers-and-figures",
+     "title": "CMS GDPR Enforcement Tracker Report 2025: Numbers and Figures",
+     "date": "2025-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Only about 1.3% of cases before EU data protection authorities end in a fine (noyb)",
+   "kind": "statistic",
+   "use": "Core evidence that GDPR enforcement is weak",
+   "verdict": "fits",
+   "note": "noyb analysis of EDPB 2018-2023 statistics; advocacy source but drawn from EDPB data",
+   "sources": [
+    {
+     "url": "https://noyb.eu/node/1520",
+     "title": "Data Protection Day: Only 1.3% of cases before EU DPAs result in a fine",
+     "date": "2025-01-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The Irish DPC is the bottleneck of cross-border GDPR enforcement, closing about 86% of concluded cross-border complaints by amicable resolution rather than decisions",
+   "kind": "empirical",
+   "use": "Locates the enforcement failure in the one-stop-shop lead authority",
+   "verdict": "fits",
+   "note": "DPC's own March 2022 report: 544 of 634 concluded complaints (86%) amicably resolved; ICCL 2021 found 98% of major cases unresolved",
+   "sources": [
+    {
+     "url": "https://dataprotection.ie/en/news-media/press-releases/dpc-publishes-statistical-report-handling-cross-border-complaints-under-gdprs-one-stop-shop-oss",
+     "title": "DPC statistical report on OSS cross-border complaints",
+     "date": "2022-03-15",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://iccl.ie/?p=9253",
+     "title": "Europe's enforcement paralysis: ICCL's 2021 GDPR report",
+     "date": "2021-09-13",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "US claims that GDPR enforcement discriminates against American firms are baseless; the largest fines reflect repeated violations, not nationality",
+   "kind": "causal",
+   "use": "Rebuts the US pressure campaign the post warns against",
+   "verdict": "fits",
+   "note": "Top fines fall on US (and Chinese) Big Tech, but most fines by count (e.g. Spain's 932) hit domestic firms; the US memo offered no data on nationality of fined firms",
+   "sources": [
+    {
+     "url": "https://cms.law/en/int/publication/gdpr-enforcement-tracker-report-2025/numbers-and-figures",
+     "title": "CMS GDPR Enforcement Tracker Report 2025",
+     "date": "2025-04",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://fortune.com/2025/02/25/europe-refuses-back-down-regulating-us-big-tech-trump-threats-economic-machismo",
+     "title": "Europe refuses to back down on regulating US Big Tech (Fortune)",
+     "date": "2025-02-25",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Europe's enforcement paralysis: ICCL's 2021 report on the enforcement capacity of data protection authorities",
+   "url": "https://iccl.ie/?p=9253",
+   "date": "2021-09-13",
+   "relation": "Same diagnosis of the Irish bottleneck and weak enforcement; DA51 updates the numbers",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Access Now: The GDPR at five (anniversary report)",
+   "url": "https://www.accessnow.org/",
+   "date": "2023-05",
+   "relation": "Anniversary retrospective on enforcement weakness; DA51 is the seven-year version, cited by it",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "noyb: Only 1.3% of cases before EU DPAs result in a fine",
+   "url": "https://noyb.eu/node/1520",
+   "date": "2025-01-28",
+   "relation": "Source of DA51's key statistic and argument on enforcement weakness",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0488",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0473",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0312",
+   "apt": true,
+   "note": "One-stop-shop and EDPB dispute resolution as the cause of slow cross-border enforcement"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0858",
+   "apt": true,
+   "note": "Irish DPC Meta fines including EUR 1.2bn transfer fine"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0819",
+   "apt": true,
+   "note": "Privacy Shield invalidation behind the largest fine"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0240",
+   "apt": true,
+   "note": "GDPR copied abroad (Brazil LGPD) as evidence of its influence"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0879",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Dismissed as baseless; no evidence on compliance costs or market effects offered"
+  },
+  {
+   "id": "O2",
+   "text": "EU data protection enforcement deliberately targets American companies",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Points to repeated violations by the fined firms; tracker data show most fines by number hit EU firms"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1454",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: evidence that the GDPR raised costs and concentrated markets (profit, page-view and Google share studies) is not engaged"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "These baseless claims are a shameful pressure campaign",
+   "where": "Uncertain future section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "An anniversary update of the enforcement-weakness diagnosis already made by ICCL, Access Now and noyb; the new element is placing it against the 2025 US pressure and EU simplification push.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Uses apt, real enforcement cases and institutions (Irish DPC fines, one-stop-shop, Schrems, LGPD) but only to describe, not to anchor a proposal.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No proposal beyond urging EU institutions and civil society to defend the GDPR during simplification.",
+   "refs": [
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Rebuts the US-targeting charge but waves away the innovation-cost objection and ignores the evidence on economic effects.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Lawyerly advocacy explainer: long history, fine tables, then a polemical close with loaded adjectives."
+ }
+}

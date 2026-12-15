@@ -1,0 +1,54 @@
+{
+  "source_id": "DA27", "scorer": "A", "read_depth": "full", "first_public": "2020-09-16", "first_public_basis": "Mozilla Foundation web report publication date",
+  "claims": [
+    {"id": "C1", "text": "Data trusts are a nascent approach with sparse working examples; pilots have not yet produced operating trusts", "kind": "empirical", "use": "Frames the field as early and experimental, justifying a landscape scan rather than recommendations",
+     "verdict": "fits", "note": "ODI's 2018-19 pilots ended with design recommendations and calls for more pilots; no trust was set up",
+     "sources": [{"url": "https://theodi.org/article/huge-appetite-for-data-trusts-according-to-new-odi-research/", "title": "Huge appetite for data trusts, according to new ODI research", "date": "2019-04-14", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Sidewalk Labs' proposed urban data trust in Toronto was abandoned", "kind": "precedent", "use": "Cautionary example of a corporate-led data trust failing",
+     "verdict": "fits", "note": "Waterfront Toronto took over digital governance in Oct 2019 and the project ended in May 2020",
+     "sources": [{"url": "https://www.engadget.com/2019-10-31-sidewalk-labs-waterfront-toronto-threshold-issues.html", "title": "Toronto is reining in Sidewalk Labs' smart city dream", "date": "2019-10-31", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "There is a pronounced geographic imbalance in where alternative data governance models originate and are known", "kind": "empirical", "use": "Key finding of the landscape scan, motivating attention to Global South initiatives",
+     "verdict": "unverifiable", "note": "Rests on Mozilla's own non-exhaustive database of 110+ initiatives; I could not open the scan page and found no independent count", "sources": []},
+    {"id": "C4", "text": "The GovLab database lists about 200 data collaboratives", "kind": "statistic", "use": "Shows data collaboratives are the most widespread model",
+     "verdict": "unverifiable", "note": "GovLab counted 145 in Nov 2018 and growing; I found no 2020 figure confirming 200",
+     "sources": [{"url": "https://blog.thegovlab.org/post/the-emergence-of-data-collaboratives-in-numbers", "title": "The Emergence of Data Collaboratives in Numbers", "date": "2018-11-08", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Data Trusts: A new tool for data governance (Element AI and Nesta)", "url": "https://www.intgovforum.org/sites/default/files/webform/element_ai_white_paper_data_trusts.pdf", "date": "2019", "relation": "Earlier comparison of data trusts with other stewardship models; Mozilla widens the typology and adds a global database", "source_ref": "DA28", "found_by": "graph"},
+    {"id": "P2", "title": "Bottom-up data trusts: disturbing the 'one size fits all' approach to data governance (Delacroix and Lawrence)", "url": "https://doi.org/10.1093/idpl/ipz014", "date": "2019-10", "relation": "Develops the trust model Mozilla describes", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Leveraging Private Data for Public Good: A Descriptive Analysis and Typology of Existing Practices (Verhulst, Young et al., GovLab)", "url": "https://datacollaboratives.org", "date": "2017", "relation": "Prior typology and catalogue of data collaboratives", "found_by": "institution"},
+    {"id": "P4", "title": "Emerging models of data governance in the age of datafication (Micheli, Ponti, Craglia, Berti Suman, Big Data and Society)", "url": "https://doi.org/10.1177/2053951720948087", "date": "2020", "relation": "Contemporaneous typology (data sharing pools, cooperatives, public data trusts, personal data sovereignty) framed around power; order unknown", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Exploring legal mechanisms for data stewardship (Ada Lovelace Institute and AI Council)", "url": "https://www.adalovelaceinstitute.org/report/legal-mechanisms-data-stewardship/", "date": "2021-03", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0376", "relation": "describes"},
+    {"id": "K2", "ref": "K-0377", "relation": "describes"},
+    {"id": "K3", "name": "Alternative data stewardship models (typology)", "description": "Cooperatives, commons, collaboratives, trusts, fiduciaries, Indigenous data sovereignty and marketplaces treated as a family of institutional responses to the power gap between data holders and data subjects", "relation": "describes"},
+    {"id": "K4", "name": "Indigenous data sovereignty", "description": "Indigenous peoples' right to govern data about their people, lands and knowledge, expressed in CARE and OCAP principles and tools such as TK Labels", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0599", "kind": "case", "apt": true, "note": "Failed corporate-led data trust, used correctly as a warning"},
+    {"id": "A2", "ref": "PR-0043", "kind": "institution", "apt": true, "note": "Account Aggregator as a working consent-manager fiduciary"},
+    {"id": "A3", "name": "OpenStreetMap and Wikidata as data commons", "kind": "institution", "apt": true, "note": "Working community-governed data commons"},
+    {"id": "A4", "name": "Driver's Seat Cooperative", "kind": "institution", "apt": true, "note": "Worker-owned gig driver data cooperative"},
+    {"id": "A5", "name": "OpenCorporates as a data trust", "kind": "case", "apt": false, "note": "OpenCorporates' trust protects the company's mission via a share structure; it is not a trustee holding data rights for beneficiaries"},
+    {"id": "A6", "ref": "PR-0598", "kind": "institution", "apt": true, "note": "DECODE city pilots as data commons"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0820", "resolved": false, "raised_by_paper": true, "how": "Notes trust law exists only in some jurisdictions; no workaround offered"},
+    {"id": "O2", "text": "Fiduciary intermediaries may be a business opportunity rather than a route to structural change", "resolved": false, "raised_by_paper": true, "how": "Reports the critique without answering it"},
+    {"id": "O3", "text": "Personal data marketplaces encourage more collection and commodify personal data", "resolved": false, "raised_by_paper": true, "how": "Demotes marketplaces to an honourable mention but does not argue the point"},
+    {"id": "O4", "text": "Voluntary stewardship bodies have no leverage over dominant data holders unless regulation compels access or portability, so they may not shift power at all", "resolved": false, "raised_by_paper": false, "how": "Missed: the strongest objection to the report's power-shifting premise"}
+  ],
+  "quotes": [{"id": "Q1", "text": "still at the beginning of figuring out what works", "where": "introduction"},
+             {"id": "Q2", "text": "a general overview accompanied by a few examples", "where": "scope note"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "A landscape synthesis of models already typed by the Element AI/Nesta paper, Delacroix and Lawrence and GovLab; the database and the Indigenous data sovereignty strand broaden but do not add a new institution.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+    "anchoring":  {"score": 3, "reason": "Many real, apt cases (Account Aggregator, OSM, Driver's Seat, DECODE, Sidewalk's failure), but OpenCorporates is a strained example of a data trust, which caps anchoring.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism":  {"score": 2, "reason": "Describes each model's governance devices but makes no recommendations and gives no path from these models to a shift in power.", "refs": ["Q2", "K3"]},
+    "resilience": {"score": 2, "reason": "Honestly lists limits (trust law, fiduciary critique, commodification) but resolves none and misses the leverage problem.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Even, catalogue-style report prose with bulleted model profiles; neutral, few rhetorical devices."}
+}

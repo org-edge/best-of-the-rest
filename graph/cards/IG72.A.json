@@ -1,0 +1,53 @@
+{
+  "source_id": "IG72", "scorer": "A", "read_depth": "full",
+  "first_public": "2015", "first_public_basis": "I/S journal vol. 12(1), 2015; no earlier version found",
+  "claims": [
+    {"id": "C1", "text": "A 2014 CIGI-Ipsos survey of about 23,000 internet users in 24 countries found two-thirds more concerned about online privacy than a year before", "kind": "statistic",
+     "use": "Evidence for the first trend, loss of trust",
+     "verdict": "fits", "note": "23,376 users, 24 countries, 64% more concerned than a year earlier",
+     "sources": [{"url": "https://www.ipsos.com/sites/default/files/news_and_polls/2014-11/6683.pdf", "title": "CIGI-Ipsos Global Survey on Internet Security and Trust", "date": "2014-11-24", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A Pew survey found 25% of Americans aware of government surveillance programs had changed their online behaviour", "kind": "statistic",
+     "use": "Evidence that surveillance changes behaviour, eroding trust",
+     "verdict": "fits", "note": "Pew, March 2015: 25% of those who had heard of the programs changed technology use",
+     "sources": [{"url": "https://www.pewresearch.org/internet/2015/03/16/americans-privacy-strategies-post-snowden/", "title": "Pew: Americans' Privacy Strategies Post-Snowden", "date": "2015-03-16", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The US Office of Personnel Management breach exposed records of about 22 million current and former federal employees and applicants", "kind": "statistic",
+     "use": "Shows governments are no safer stewards of data than firms",
+     "verdict": "fits", "note": "21.5 million in the background-investigation breach, plus a related personnel breach largely overlapping",
+     "sources": [{"url": "https://federalnewsnetwork.com/workforce/2015/07/opm-says-21-5-million-affected-by-second-cyber-breach/", "title": "Federal News Network: OPM says 21.5 million affected by second cyber breach", "date": "2015-07", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0998", "use": "Evidence for the fourth trend, overlaying national borders"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "DeNardis, The Global War for Internet Governance (Yale UP)", "url": "https://yalebooks.yale.edu/book/9780300181357/the-global-war-for-internet-governance/", "date": "2014-01", "relation": "The author's own book covers the same control points, DNS politics, zero-rating precursors and the trend toward state control; the article condenses and updates it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Internet Society, Internet Invariants: What Really Matters", "url": "https://www.internetsociety.org/internet-invariants-what-really-matters/", "date": "2012-02", "relation": "Source of the invariants the article uses as its yardstick", "found_by": "snowball"},
+    {"id": "P3", "title": "Mueller, Networks and States: The Global Politics of Internet Governance", "url": "https://mitpress.mit.edu/9780262014595/networks-and-states/", "date": "2010", "relation": "Earlier account of states reasserting control and of DNS and IP enforcement as governance levers", "found_by": "institution"},
+    {"id": "P4", "title": "Drake, Cerf and Kleinwachter, Internet Fragmentation: An Overview (WEF)", "url": "https://www3.weforum.org/docs/WEF_FII_Internet_Fragmentation_An_Overview_2016.pdf", "date": "2016-01", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0388", "relation": "extends"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"},
+    {"id": "K3", "name": "Technical stability as an actively governed condition", "description": "Internet stability and its invariants (global reach, interoperability, permissionless innovation) are not background conditions but depend on governance choices at control points (DNS, interconnection, standards), which current trends put at risk", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1173", "apt": true, "note": "Trend three, uncertainty over the US transition"},
+    {"id": "A2", "ref": "PR-1506", "apt": true, "note": "Zero-rating as a proprietary gatekeeping trend"},
+    {"id": "A3", "name": "Egypt's 2011 internet and phone shutdown", "kind": "case", "apt": true, "note": "Infrastructure used for state control"},
+    {"id": "A4", "name": "US ICE domain name seizures", "kind": "case", "apt": true, "note": "DNS used for content enforcement"},
+    {"id": "A5", "name": "OPM data breach (2015)", "kind": "case", "apt": true, "note": "Government breach undermining trust"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Zero-rating expands access to education and health and builds demand for infrastructure", "resolved": false, "raised_by_paper": true, "how": "Acknowledges the benefits, asserts gatekeeping costs without weighing them"},
+    {"id": "O2", "text": "Governments are more reliable stewards of personal data than private firms, so localisation and state control protect users", "resolved": true, "raised_by_paper": true, "how": "Government breaches (OPM, classified data) rebut it"},
+    {"id": "O3", "text": "Internet governance is just a technical administration issue", "resolved": true, "raised_by_paper": true, "how": "Shows control points carry political consequences"},
+    {"id": "O4", "ref": "OB-0892", "resolved": false, "raised_by_paper": false, "how": "Developing states' legitimate sovereignty interests are not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "a control network", "where": "on the shift to the Internet of things"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely condenses the author's 2014 book and Mueller's earlier work into five trends; the 'stability is governed, not given' framing is a modest addition.", "refs": ["P1", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Many apt, well-documented cases for each trend (IANA transition, Egypt, ICE seizures, Free Basics, OPM).", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Proposals (default encryption, collaborative security, internationalisation, accountability) are goals without a path to adoption.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Engages several counterarguments and answers two, but leaves zero-rating benefits and legitimate sovereignty claims unweighed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Structured law-review article, numbered trends, dense footnoted evidence, measured academic register with occasional warnings."}
+}

@@ -1,0 +1,56 @@
+{
+  "source_id": "SC37", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-08-20", "first_public_basis": "Current Affairs publication date",
+  "claims": [
+    {"id": "C1", "text": "The federal workforce was smaller in January 2025 (by about 143,000) than at the end of Reagan's presidency, and its share of employment has fallen steeply over decades", "kind": "statistic",
+     "use": "core evidence that the US is under-serviced by its bureaucracy", "verdict": "fits",
+     "note": "St. Louis Fed: federal employment peaked in the 1980s, then fell; share of labour force about 2.5% in 1989 vs 1.8% in 2024. Exact 143,000 figure not independently recomputed.",
+     "sources": [{"url": "https://www.stlouisfed.org/on-the-economy/2025/apr/historical-geographical-look-federal-employment-levels", "title": "A Historical and Geographical Look at Federal Employment Levels", "date": "2025-04-17", "stance": "supports", "read": true},
+                 {"url": "https://www.pewresearch.org/short-reads/2025/01/07/what-the-data-says-", "title": "What the data says about federal workers (Pew)", "date": "2025-01-07", "stance": "context", "read": true}]},
+    {"id": "C2", "ref": "CL-0947", "use": "DiIulio's point that federal staff now manage proxies and contractors rather than deliver"},
+    {"id": "C3", "text": "US infrastructure costs more and takes longer than in peer countries that keep in-house engineering expertise rather than relying on consultants", "kind": "causal",
+     "use": "argument that hollowed-out bureaucracy raises the cost of public goods", "verdict": "fits",
+     "note": "Transit Costs Project findings (2023) tie high US costs to consultant reliance and weak in-house capacity; its comparators are mainly Italy, France, Sweden and Turkey rather than the Netherlands or Japan.",
+     "sources": [{"url": "https://www.planetizen.com/news/2023/02/121877-how-consultants-drive-transit-construction-costs", "title": "How Consultants Drive Up Transit Construction Costs", "date": "2023-02-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "In the July 2025 Texas floods a communication failure contributed to deaths: Kerr County did not send emergency alerts to enough people", "kind": "empirical",
+     "use": "example of what weak public capacity costs", "verdict": "fits",
+     "note": "Kerr County used opt-in CodeRED but not the IPAWS wireless alert that reaches all phones.",
+     "sources": [{"url": "https://www.yahoo.com/news/texas-officials-did-not-technology-015725752.html", "title": "Texas officials did not use technology that would have sent lifesaving messages", "date": "2025-07-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "DiIulio, Bring Back the Bureaucrats", "url": "", "date": "2014", "relation": "same thesis of a hollowed, proxy-managed federal state needing more civil servants; the article cites it", "found_by": "snowball"},
+    {"id": "P2", "title": "Light, The True Size of Government", "url": "", "date": "1999", "relation": "documents the shadow workforce of contractors and grantees behind a flat federal headcount", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Klein and Thompson, Abundance", "url": "", "date": "2025-03", "relation": "contemporaneous case for a state that builds, focused on process rather than headcount", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Kettl, Sharing Power: Public Governance and Private Markets", "url": "", "date": "1993", "relation": "early analysis of government by proxy and its capacity costs", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0403", "relation": "extends"},
+    {"id": "K2", "ref": "K-0466", "relation": "describes"},
+    {"id": "K3", "name": "Policy you can touch (visible quick wins paired with long-term programmes)", "description": "Pair long-horizon public investment with fast, tangible local services and jobs so citizens see what government does and trust is rebuilt", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0423", "kind": "institution", "apt": true, "note": "model for a modern public works programme"},
+    {"id": "A2", "ref": "PR-0769", "kind": "institution", "apt": true, "note": "historic record of bureaucracy delivering public goods"},
+    {"id": "A3", "name": "USDA 'schools of philosophy' for farmers in the New Deal", "kind": "case", "apt": true, "note": "two-way citizen-expert education"},
+    {"id": "A4", "name": "Mamdani's proposed municipal grocery stores and baby baskets", "kind": "case", "apt": false, "note": "untested campaign proposals, not working precedents"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0887", "resolved": true, "raised_by_paper": true, "how": "counters DOGE efficiency claims with workforce and cost evidence and in-house expertise comparisons"},
+    {"id": "O2", "text": "New Deal programmes excluded Black, farm and domestic workers and worked closely with corporations", "resolved": false, "raised_by_paper": true, "how": "acknowledged without saying how a revival avoids it"},
+    {"id": "O3", "text": "Federalism lets states bottleneck federal programmes", "resolved": false, "raised_by_paper": true, "how": "noted via California solar example, no remedy"},
+    {"id": "O4", "ref": "OB-0958", "resolved": false, "raised_by_paper": false, "how": "no path to rebuilding under the current administration"},
+    {"id": "O5", "text": "Visible delivery of public goods does not reliably translate into trust or votes (IRA investments did not move opinion)", "resolved": false, "raised_by_paper": false, "how": "treats the IRA case as a messaging failure without engaging evidence on deliverism"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "policy you can touch", "where": "proposals"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Largely restates the hollow-state and bring-back-the-bureaucrats case (P1, P2, P4) with a populist political framing.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Rich historical precedents (New Deal agencies, USDA education), though the municipal examples are untested.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A list of programmes and slogans; no account of funding, sequencing or how trust would follow delivery.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the efficiency objection; exclusion, federalism, political reversal and deliverism doubts are left open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Left-populist magazine essay; long, quotation-heavy, campaign-trail anecdotes, moderate rhetorical drama."}
+}

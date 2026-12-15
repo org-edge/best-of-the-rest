@@ -1,0 +1,53 @@
+{
+  "source_id": "DG24", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-10-19", "first_public_basis": "New America collection page date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1144", "use": "Ko: fewer than 15% of large government IT projects succeed, the case for small modular buys"},
+    {"id": "C2", "text": "Fewer than 4% of federal procurement dollars go to Black- or Latino-owned businesses", "kind": "statistic",
+     "use": "Bruce's evidence that procurement favours large incumbents and excludes diverse firms",
+     "verdict": "fits", "note": "Third Way, using FY2020 SBA data, finds 1.7% to Black-owned and 1.8% to Hispanic-owned firms",
+     "sources": [{"url": "https://thirdway.org/report/shut-out-the-dearth-of-opportunity-for-minority-contracting", "title": "Third Way: Shut Out: The Dearth of Opportunity for Minority Contracting", "date": "2022-06-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The VA's HealtheVet modernization was cancelled in 2010 after about $600 million", "kind": "statistic",
+     "use": "Dickerson's lead example that large multi-year modernizations rarely succeed",
+     "verdict": "fits", "note": "Nextgov reports about $600 million spent on HealtheVet, begun 2001 and cancelled 2010; GAO separately documents the failed scheduling component",
+     "sources": [{"url": "https://www.nextgov.com/it-modernization/2018/01/veterans-affairs-wasted-almost-2-billion-failed-it-projects/145626/", "title": "Nextgov: Veterans Affairs Wasted Closer to $2 Billion On Failed IT Projects", "date": "2018-01-31", "stance": "supports", "read": true},
+                 {"url": "https://www.gao.gov/products/gao-10-579", "title": "GAO-10-579: VA scheduling replacement project", "date": "2010-05", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "USDS/18F, TechFAR Handbook and Digital Services Playbook", "url": "https://techfarhub.usds.gov/", "date": "2014-08", "relation": "Already set out agile, modular, iterative buying within the FAR; several essays restate it for states", "found_by": "institution"},
+    {"id": "P2", "title": "Clinger-Cohen Act modular contracting provisions (FAR 39.103)", "url": "https://www.acquisition.gov/far/39.103", "date": "1996", "relation": "Statutory basis for splitting IT buys into small modules", "found_by": "vocabulary"},
+    {"id": "P3", "title": "18F, De-risking Government Technology: Federal Field Guide / state software budgeting handbook", "url": "https://derisking-guide.18f.gov/", "date": "2019", "relation": "Advice to states on small modular contracts, in-house product ownership and avoiding lock-in", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0511", "relation": "extends"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"},
+    {"id": "K3", "name": "Independent philanthropic procurement support for states", "description": "A philanthropy-funded independent body that gives states expert help to buy benefits technology, offsetting their information, pay and continuity disadvantage against a few large vendors, starting with states dependent on two or fewer vendors", "relation": "proposes"},
+    {"id": "K4", "name": "Outcome- and KPI-tied benefits technology contracts", "description": "Tie procurements to measurable outcomes for benefit claimants (KPIs) with frequent performance data in contract management, and ban vague 'modernization' scopes", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "New Jersey agile development services procurement for unemployment insurance (2021)", "kind": "case", "apt": true, "note": "Working state example of the proposed approach"},
+    {"id": "A2", "name": "NYC PASSPort procurement portal and Government x Design master contract", "kind": "case", "apt": true, "note": "City-scale reforms with measured time savings"},
+    {"id": "A3", "ref": "PR-0909", "apt": true, "note": "Legal basis for modular buys"},
+    {"id": "A4", "name": "HealthCare.gov launch failure and rescue (2013)", "kind": "case", "apt": true, "note": "Canonical failure of big-bang procurement and success of small expert teams"},
+    {"id": "A5", "name": "Houston/New Orleans BlightStat-style data-driven performance management", "kind": "institution", "apt": true, "note": "Model for using performance data in contract management"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Procurement law and risk-averse lawyers and officials prevent agile, iterative buying", "resolved": true, "raised_by_paper": true, "how": "New Jersey and TechFAR show it fits existing rules; Karanicolas proposes reorienting lawyers' duties"},
+    {"id": "O2", "text": "Legal and privacy barriers block cross-program data sharing for enrolment", "resolved": true, "raised_by_paper": true, "how": "MOUs and interconnection security agreements as tested routes"},
+    {"id": "O3", "ref": "OB-1141", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Small modular contracts shift integration and management load to governments that lack in-house technical and procurement staff", "resolved": false, "raised_by_paper": true, "how": "Calls for building internal talent, without a funding or hiring path"},
+    {"id": "O5", "ref": "OB-0048", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "invest in procurement expertise as a core part of a digital service delivery team", "where": "Switzer essay"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Most proposals restate TechFAR/18F modular agile buying and Clinger-Cohen, but the collection applies them to state benefits delivery and adds a philanthropic procurement-support body and outcome-KPI contracts.", "refs": ["P1", "P2", "P3", "K1", "K3", "K4"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents from practitioners: New Jersey UI, NYC PASSPort, HealthCare.gov, BlightStat and the modular contracting statute.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Many concrete practices with a tested path (shorter RFPs, modular contracts, reuse of RFPs, pro bono support), but fourteen separate essays with no integrated design, funding or sequencing.", "refs": ["K3", "K4", "A1", "O4"]},
+    "resilience": {"score": 3, "reason": "Answers legal-risk and data-sharing objections with cases, but not agile failure at scale, gaming of outcome metrics, or the capacity load modular buying puts on states.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Practitioner essay collection: varied voices and lengths, first-person war stories, memorable labels ('Harry Potter approach', 'minimum viable procurement')."}
+}

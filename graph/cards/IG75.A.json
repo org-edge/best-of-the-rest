@@ -1,0 +1,49 @@
+{
+ "source_id": "IG75", "scorer": "A", "read_depth": "full",
+ "first_public": "2007-06-19", "first_public_basis": "Internet Governance Project blog post date",
+ "claims": [
+  {"id": "C1", "text": "TCP/IP spread through research and private communities, often against official US policy, as the Commerce Department backed OSI",
+   "kind": "precedent", "use": "main counterexample to the claim that great-power agreement drove Internet standards",
+   "verdict": "fits", "note": "GOSIP (FIPS 146, 1988-90) made OSI a federal procurement requirement for new networks while TCP/IP won adoption anyway.",
+   "sources": [{"url": "https://www.rfc-editor.org/rfc/rfc1169.html", "title": "Cerf and Mills, RFC 1169: Explaining the role of GOSIP", "date": "1990-08", "stance": "supports", "read": true}]},
+  {"id": "C2", "ref": "CL-1747", "use": "ICANN as a private body created by US policy rather than a US-EU agreement"},
+  {"id": "C3", "ref": "CL-1197", "use": "US kept root control at WSIS despite objections, showing a unilateral US regime"},
+  {"id": "C4", "text": "The EU criticised US control of ICANN and the root at WSIS, showing ICANN was not a US-EU great-power bargain",
+   "kind": "empirical", "use": "evidence that the US and EU diverged, yet no rival root followed as the model predicts",
+   "verdict": "fits", "note": "At PrepCom-3 (Sept 2005) the EU proposed a new cooperation model covering root zone changes, breaking with the US status-quo position.",
+   "sources": [{"url": "https://www.itu.int/net/wsis/newsroom/2/pc3/highlights/28sep.html", "title": "ITU WSIS PrepCom-3 highlights, 28 September 2005", "date": "2005-09-28", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Drezner, All Politics Is Global (Internet chapter)", "url": "", "date": "2007", "relation": "The great-power model the post critiques", "found_by": "terms"},
+  {"id": "P2", "title": "Mueller, Ruling the Root: Internet Governance and the Taming of Cyberspace", "url": "", "date": "2002", "relation": "The author's own earlier account of ICANN's unilateral US origin and DNS path dependence; the post applies it against Drezner", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Cutler, Haufler and Porter, Private Authority and International Affairs", "url": "", "date": "1999", "relation": "Prior argument that private actors exercise authority in global governance beyond states", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0491", "relation": "extends"},
+  {"id": "K2", "ref": "K-0402", "relation": "describes"},
+  {"id": "K3", "name": "Great-power model of global regulation (Drezner)", "description": "Global regulatory outcomes follow US and EU preferences: agreement gives harmonised standards, opposition gives club standards, divergence gives sham standards", "relation": "critiques"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-1402", "kind": "case", "apt": true, "note": "OSI lost despite state backing"},
+  {"id": "A2", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "Private, multi-stakeholder regime outside intergovernmental control"},
+  {"id": "A3", "ref": "PR-0895", "kind": "institution", "apt": true, "note": "US-EU split at WSIS produced no rival root"},
+  {"id": "A4", "name": "European Union as a supranational break from Westphalian states", "kind": "analogy", "apt": true, "note": "Shows institutions beyond nation states shape voice"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "The US retained unilateral contractual oversight of the root, so the ICANN regime is still great-power control in another form", "resolved": true, "raised_by_paper": true, "how": "Argues US authority is constrained by institutions it created and by the cost of fragmenting the Internet"},
+  {"id": "O2", "text": "Drezner's model fits most cases, so the Internet is an exception rather than a refutation", "resolved": false, "raised_by_paper": true, "how": "Concedes the model fits 75-80% of cases and does not say what bounds it"},
+  {"id": "O3", "text": "TCP/IP's growth was itself funded and promoted by US agencies (DARPA, NSF), so state power did shape the outcome", "resolved": false, "raised_by_paper": false, "how": "Post stresses Commerce's OSI support but not US research funding for TCP/IP"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "Drezner muffs Internet governance", "where": "title"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Applies the author's own earlier account of ICANN and TCP/IP history and the private-authority literature to rebut one book; little that was not already argued.", "refs": ["P2", "P3", "K3"]},
+  "anchoring": {"score": 4, "reason": "Rests on several apt, well-documented cases: OSI versus TCP/IP, ICANN's creation, and the WSIS split.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 2, "reason": "Offers path dependence and institutional constraint as the explanation but only sketches how it limits states; no proposal or test.", "refs": ["K1"]},
+  "resilience": {"score": 3, "reason": "Answers the US-oversight objection, but leaves open why the great-power model fails here and the role of US research funding.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Combative blog rebuttal; numbered-feeling sequence of corrections, dry asides, insider vocabulary."}
+}

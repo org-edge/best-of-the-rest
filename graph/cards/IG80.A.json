@@ -1,0 +1,202 @@
+{
+ "source_id": "IG80",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-07",
+ "first_public_basis": "Internet-Draft -00 (July 2026); -01 read, 20 August 2026",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1278",
+   "use": "RFC 2418's thresholds language is the text the draft replaces"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1489",
+   "use": "Grounds the rejection of voting in favour of objection-based consensus"
+  },
+  {
+   "id": "C3",
+   "text": "The ISO/IEC definition of consensus (general agreement, absence of sustained opposition to substantial issues, not unanimity) is also used in European standardisation law",
+   "kind": "precedent",
+   "use": "Appendix A benchmark showing the draft's rules sit close to external standards-law norms",
+   "verdict": "fits",
+   "note": "Regulation 1025/2012 Annex II 3(b) uses this definition; WTO link not checked",
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/eur/2012/1025/annex/II/data.pdf",
+     "title": "Regulation (EU) No 1025/2012, Annex II",
+     "date": "2012-10-25",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "RFC 7282: On Consensus and Humming in the IETF (Resnick)",
+   "url": "https://iana.org/go/rfc7282",
+   "date": "2014-06",
+   "relation": "Source of objections addressed versus accommodated and hums as gauges; the draft turns this informational guidance into BCP procedure, cited and engaged",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "RFC 2418: IETF Working Group Guidelines and Procedures",
+   "url": "https://www.rfc-editor.org/rfc/rfc2418",
+   "date": "1998-09",
+   "relation": "The section 3.3 text being updated",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "ANSI Essential Requirements: Due process requirements for American National Standards",
+   "url": "",
+   "date": "2004",
+   "relation": "Due-process consensus with written disposition of objections and appeals; a parallel procedural model, not cited",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "ISO/IEC Guide 2 definition of consensus",
+   "url": "",
+   "date": "2004",
+   "relation": "Compared in Appendix A; the draft departs on overriding well-founded objections and on not measuring support against defined interests",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0553",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0697",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Weakest-objection trade-off rule for consensus calls",
+   "description": "When options conflict, the chair prefers the option giving every in-scope use case a useful result and carrying the weakest objections, not the widest support, and must record the trade-off and reasoning",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0665",
+   "apt": true,
+   "note": "Codifies existing IETF working-group practice"
+  },
+  {
+   "id": "A2",
+   "name": "ISO/IEC and EU standardisation-law consensus definition",
+   "kind": "institution",
+   "apt": true,
+   "note": "External benchmark in Appendix A"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0691",
+   "apt": true,
+   "note": "BCP 188 as a settled IETF-wide decision local consensus cannot override"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1381",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Rejects counting but requires stated reasoning, records and appeal for any objection the caller overrules"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1383",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Conflict-of-interest rule for callers, written reasoning, and every judgement appealable under RFC 2026"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1382",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Support is only a threshold and is not counted; objections are judged on merit, so packing gains little"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1797",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Trivial, repeated or already-answered objections can be set aside; editorial feedback is not an objection; no consensus by attrition"
+  },
+  {
+   "id": "O5",
+   "text": "Participation is unrepresentative and dominated by large-firm engineers, so expertise-based legitimacy may not justify decisions that bind non-participants",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges non-representativeness and rests legitimacy on expertise and output, without a safeguard for absent interests beyond end-user priority (RFC 8890)"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We do not weigh the person.",
+   "where": "Section 1.1"
+  },
+  {
+   "id": "Q2",
+   "text": "it is not a vote",
+   "where": "Section 1, on 51%/99%"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Explicitly codifies existing practice, mostly RFC 7282's objection-based rough consensus; the trade-off rule and non-consensus decision class are incremental additions.",
+   "refs": [
+    "P1",
+    "K1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in long-running IETF practice, settled BCPs and an explicit comparison with ISO and EU-law consensus definitions.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A full procedure: who calls consensus, conflicts, recording, reconsideration, objection disposition, trade-offs and appeals, with a clear adoption path as a BCP; core judgements still rest on chair discretion.",
+   "refs": [
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Answers chair-discretion, room-packing and filibuster objections with concrete rules; the legitimacy of unrepresentative participation is acknowledged but not resolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Formal RFC register with BCP 14 keywords, numbered sections, terse normative sentences and an occasional memorable line."
+ }
+}

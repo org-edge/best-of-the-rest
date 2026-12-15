@@ -1,0 +1,49 @@
+{
+  "source_id": "SC59", "scorer": "A", "read_depth": "full",
+  "first_public": "2007-04", "first_public_basis": "NBER Working Paper 13028 (April 2007); read in the AER pre-publication author copy",
+  "claims": [
+    {"id": "C1", "text": "Major income taxes were introduced to finance wars (Britain 1799, the US in the Civil War, Sweden)",
+     "kind": "precedent", "use": "Historical motivation for war as a driver of fiscal capacity investment",
+     "verdict": "fits", "note": "Pitt's income tax (announced in the 1798 budget, in force January 1799) paid for the war with revolutionary France",
+     "sources": [{"url": "https://www.historyhit.com/1799-income-tax-first-introduced-help-fight-french/", "title": "History Hit, 1799: income tax first introduced to help fight the French", "date": "", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Across countries, a history of external war predicts greater fiscal capacity (higher income tax share, less reliance on trade taxes)",
+     "kind": "empirical", "use": "Main empirical support for the model's prediction that common-interest public goods raise capacity investment",
+     "verdict": "fits", "note": "Fits the bellicist literature and Thies's finding that rivalry built Latin American states, but Centeno shows war did not build states in 19th-century Latin America; the authors' own results weaken within regions",
+     "sources": [{"url": "https://ideas.repec.org/a/wly/amposc/v49y2005i3p451-465.html", "title": "Thies, War, Rivalry, and State Building in Latin America (AJPS)", "date": "2005", "stance": "supports", "read": true},
+                 {"url": "https://collaborate.princeton.edu/en/publications/blood-and-debt-war-and-taxation-in-nineteenth-century-latin-ameri/", "title": "Centeno, Blood and Debt: War and Taxation in Nineteenth-Century Latin America (AJS)", "date": "1997-05", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Parliamentary democracies have larger public sectors and stronger state capacity than presidential ones",
+     "kind": "empirical", "use": "Supports the model's prediction that more representative, cohesive political institutions raise capacity investment",
+     "verdict": "fits", "note": "Persson and Tabellini (2003) found presidential regimes associated with smaller public sectors",
+     "sources": [{"url": "https://ifo.de/en/publications/2003/monograph-authorship/economic-effects-constitutions", "title": "Persson and Tabellini, The Economic Effects of Constitutions", "date": "2003", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Coercion, Capital, and European States (Tilly)", "url": "", "date": "1990", "relation": "War-making drives state-making and taxation; Besley and Persson formalise the link as forward-looking investment and add legal capacity", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Politics and economics in weak and strong states (Acemoglu, Journal of Monetary Economics)", "url": "", "date": "2005", "relation": "Closest formal model of endogenous state strength and taxation; it lacks the separate legal and fiscal capacity stocks and their complementarity", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Of Rule and Revenue (Levi)", "url": "", "date": "1988", "relation": "Rulers' revenue extraction shaped by bargaining power, transaction costs and discount rates (political stability); an informal precursor to the political-stability result", "found_by": "vocabulary"},
+    {"id": "P4", "title": "The Sinews of Power: War, Money and the English State (Brewer)", "url": "", "date": "1989", "relation": "Historical account of the British fiscal-military state that the paper uses as motivation", "found_by": "snowball"},
+    {"id": "P5", "title": "Pillars of Prosperity (Besley and Persson)", "url": "", "date": "2011", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0391", "relation": "extends"},
+    {"id": "K2", "name": "Complementary investment in legal and fiscal capacity", "description": "State capacity modelled as forward-looking investments by the incumbent group in legal capacity (property-rights enforcement supporting markets) and fiscal capacity (tax collection), which are complements and rise with common-interest public goods such as war, political stability and representative institutions", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0714", "apt": true, "note": "War-driven state building as motivation"},
+    {"id": "A2", "name": "British fiscal-military state after 1688 and the 1799 war income tax", "kind": "case", "apt": true, "note": "Tax take rising with war and parliamentary control"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0939", "resolved": false, "raised_by_paper": true, "how": "States that nothing causal can be read into the correlations"},
+    {"id": "O2", "text": "War does not reliably build state capacity outside Europe (e.g. 19th-century Latin America)", "resolved": false, "raised_by_paper": true, "how": "Notes the war effect weakens within regions but does not engage the Latin American evidence"},
+    {"id": "O3", "text": "Treating conflict and political institutions as exogenous ignores that capacity also shapes war and regime type", "resolved": false, "raised_by_paper": true, "how": "Listed as a limitation of the two-period model"}
+  ],
+  "quotes": [{"id": "Q1", "text": "legal and fiscal capacity are typically complements", "where": "Results"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Tilly and Levi gave the informal account and Acemoglu modelled state strength, but treating legal and fiscal capacity as separate, complementary investment stocks driven by common interests and stability is a new formal mechanism.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Anchored in apt historical cases (British fiscal state, war income taxes) and cross-country data.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 4, "reason": "A formal model that ties political incentives, public-goods demand and stability to both capacities, with testable predictions taken to the data.", "refs": ["K2", "Q1", "C2", "C3"]},
+    "resilience": {"score": 2, "reason": "Is candid about correlation, exogeneity and regional weakness, but resolves none and does not engage the Latin American counter-evidence.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Formal economics prose: propositions, proofs and regression tables, with short historical vignettes as motivation."}
+}

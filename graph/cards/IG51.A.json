@@ -1,0 +1,254 @@
+{
+ "source_id": "IG51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-02-25",
+ "first_public_basis": "berjon.com post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Private control of infrastructure lets its operator or home state coerce dependants, as in US threats to cut Ukraine's Starlink access during minerals talks",
+   "kind": "precedent",
+   "use": "Concrete case that infrastructural dependence is a sovereignty risk",
+   "verdict": "fits",
+   "note": "Reuters (three sources) reported the threat on 21 Feb 2025; Musk denied it, so the specific threat is reported rather than proven",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/us-threatens-to-shut-off-starlink-if-ukraine-wont-sign-minerals-deal-sources-tell-reuters",
+     "title": "US threatens to shut off Starlink if Ukraine won't sign minerals deal (Kyiv Independent, citing Reuters)",
+     "date": "2025-02-22",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Private intermediaries such as app stores and adtech levy 'privatised taxes' often higher than public taxes",
+   "kind": "empirical",
+   "use": "Shows the quasi-sovereign power of infrastructure operators",
+   "verdict": "fits",
+   "note": "Programmatic intermediaries took about 49% of UK advertiser spend (ISBA/PwC 2020); app stores charge up to 30%",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/2020/05/07/ad_tech_fees_sucked/",
+     "title": "ISBA/PwC programmatic supply chain study (The Register)",
+     "date": "2020-05-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Key digital infrastructure markets stopped being open and competitive over a decade ago",
+   "kind": "empirical",
+   "use": "Grounds the claim that market forces will not restore sovereignty",
+   "verdict": "fits",
+   "note": "US v. Google (Aug 2024) found Google held about 90% of general search with entry barriers, maintained through default deals",
+   "sources": [
+    {
+     "url": "https://www.cov.com/en/news-and-insights/insights/2024/08/dc-district-court-finds-google-monopolized-markets-for-online-search-and-search-text-advertising",
+     "title": "D.C. District Court finds Google monopolized search markets (Covington)",
+     "date": "2024-08-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-1334",
+   "use": "App store commissions as evidence of infrastructural market power"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Rahman: The New Utilities: Private Power, Social Infrastructure, and the Revival of the Public Utility Concept",
+   "url": "",
+   "date": "2018",
+   "relation": "Defines infrastructural power by scale, downstream dependence and vulnerability; IG51's infrastructure test closely follows it and adds a sovereignty programme",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Pohle and Thiel: Digital sovereignty (Internet Policy Review)",
+   "url": "https://policyreview.info/concepts/digital-sovereignty",
+   "date": "2020-12",
+   "relation": "Maps the digital sovereignty discourse; IG51 narrows it to structural power over infrastructure",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Frischmann: Infrastructure: The Social Value of Shared Resources",
+   "url": "",
+   "date": "2012",
+   "relation": "Demand-side definition of infrastructure (shared means to many ends) that IG51 builds on",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "EuroStack report (Bria et al.)",
+   "url": "",
+   "date": "2025-01",
+   "relation": "European stack-building programme; IG51 shares the aim but stresses governance and adoption over building",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "The Sovereigns Without Mandate",
+   "url": "",
+   "date": "2026-05-07",
+   "relation": "echoes",
+   "source_ref": "IG05",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0010",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0019",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0388",
+   "relation": "critiques"
+  },
+  {
+   "id": "K4",
+   "name": "Infrastructure-first digital sovereignty",
+   "description": "Digital sovereignty as democratic structural power over digital infrastructure, identified by a test (hard to replace, many downstream uses, creates user vulnerability) and pursued by unbundling into governable components, open transaction networks, targeted infrastructure funding, fiduciary user agents and post-voluntary standards governance, rather than localisation or national champions",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Germany's Sovereign Tech Agency (formerly Sovereign Tech Fund)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Model for targeted public funding of open infrastructure"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1239",
+   "apt": true,
+   "note": "AT Protocol as a model of unbundled, governable components"
+  },
+  {
+   "id": "A3",
+   "name": "Beckn Protocol open transaction networks (incl. DEG energy network)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Open n-sided marketplace infrastructure"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0211",
+   "apt": true,
+   "note": "Roads and utilities analogy for infrastructural power"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0120",
+   "apt": true,
+   "note": "Related European stack initiative"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Digital sovereignty is protectionism that fragments the Internet",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues for polycentric interconnection and frames the problem as unaccountable power, not foreignness"
+  },
+  {
+   "id": "O2",
+   "text": "Regulation alone can govern digital infrastructure without the state building or funding it",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Regulators cannot match implementation detail and enforcement is underfunded"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0023",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Rejects localisation: Big Tech can run 'sovereign' facilities, so control of governance matters, not location"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0057",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: no account of whether public or consortium governance will outperform incumbents (state capacity, capture, funding)"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "whoever governs the system governs its users",
+   "where": "Infrastructure section"
+  },
+  {
+   "id": "Q2",
+   "text": "Open sourcing the sewage system won't flush the toilet.",
+   "where": "Strategies section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The infrastructure test closely tracks Rahman's 'new utilities' and Frischmann; the new part is joining it to a specific sovereignty programme (unbundling, open transaction networks, fiduciary user agents, post-voluntary standards).",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents (Sovereign Tech Agency, AT Protocol, Beckn networks, utility regulation) tied to specific strategies.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A list of concrete strategies with some vehicles (STA model, adtech tax, DFA for user agents), but no sequencing, budget or governance design that ties them together.",
+   "refs": [
+    "K4",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the protectionism, regulation-is-enough and localisation objections, but not whether public or consortium governance will do better than incumbents.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Essayistic and combative: aphorisms, analogies, a long objection-by-objection section and a rallying close."
+ }
+}

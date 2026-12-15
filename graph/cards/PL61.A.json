@@ -1,0 +1,51 @@
+{
+  "source_id": "PL61", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-02-11", "first_public_basis": "Knight First Amendment Institute essay publication date (Paper 20-04)",
+  "claims": [
+    {"id": "C1", "text": "After Christchurch, GIFCT members added over 800 hashes to their shared database, with no outside way to verify them", "kind": "empirical",
+     "use": "Central example of a content cartel acting fast but unaccountably",
+     "verdict": "fits", "note": "GIFCT reported fingerprints of 800+ visually distinct videos; civil-society review in 2019 notes the database has no external oversight",
+     "sources": [{"url": "https://gifct.org/2019/03/18/industry-cooperation/", "title": "GIFCT: Industry Cooperation", "date": "2019-03-18", "stance": "supports", "read": true},
+                 {"url": "https://www.eff.org/ur/wp/caught-net-impact-extremist-speech-regulations-human-rights-content", "title": "Caught in the Net (EFF, Syrian Archive, Witness)", "date": "2019-05-30", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Automated removal of extremist content took down over a hundred thousand Syrian Archive videos documenting abuses from YouTube", "kind": "statistic",
+     "use": "Shows collateral damage that shared, unaudited removal systems can multiply",
+     "verdict": "fits", "note": "Syrian Archive counted 206,077 rights-documentation videos made unavailable on YouTube between 2011 and May 2019",
+     "sources": [{"url": "https://www.eff.org/ur/wp/caught-net-impact-extremist-speech-regulations-human-rights-content", "title": "Caught in the Net (EFF, Syrian Archive, Witness)", "date": "2019-05-30", "stance": "supports", "read": true},
+                 {"url": "https://www.eff.org/tossedout/documentation-war-crimes-disappeared-automated-tools", "title": "Documentation of War Crimes Disappeared by Automated Tools", "date": "2019-05-20", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Extremist Speech, Compelled Conformity, and Censorship Creep (Citron)", "url": "https://ndlawreview.org/extremist-speech-compelled-conformity-and-censorship-creep/", "date": "2018", "relation": "Traces EU pressure on platforms and the shared hash database spreading removal globally ('censorship creep'); Douek generalises to a cartel institution with distinct harms and remedies", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Old-School/New-School Speech Regulation (Balkin)", "url": "", "date": "2014", "relation": "Collateral censorship and public-private cooperation in speech control; no analysis of inter-platform collusion", "found_by": "vocabulary"},
+    {"id": "P3", "title": "The New Governors (Klonick)", "url": "", "date": "2017", "relation": "Platforms as private speech governors, studied one platform at a time", "found_by": "graph"},
+    {"id": "P4", "title": "Caught in the Net: The Impact of Extremist Speech Regulations on Human Rights Content", "url": "https://www.eff.org/ur/wp/caught-net-impact-extremist-speech-regulations-human-rights-content", "date": "2019-05", "relation": "Already flags that GIFCT errors multiply across members without oversight; advocacy report without the general theory", "found_by": "snowball"},
+    {"id": "P5", "title": "The platform governance triangle (Gorwa)", "url": "", "date": "2019", "relation": "Maps industry self-regulatory arrangements including GIFCT; descriptive rather than a critique of collusion", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Content cartels", "description": "Arrangements between platforms to remove content or actors jointly without adequate oversight, which compound accountability gaps, create false consensus and concentrate standard-setting in large firms and governments", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "PhotoDNA hash-sharing for child sexual abuse material", "kind": "institution", "apt": true, "note": "The original and least contested model of cross-platform removal"},
+    {"id": "A2", "name": "GIFCT shared terrorist-content hash database", "kind": "institution", "apt": true, "note": "Main case of cooperation spreading to contested categories"},
+    {"id": "A3", "name": "Internet Watch Foundation blocking of the Scorpions 'Virgin Killer' page (2008)", "kind": "case", "apt": true, "note": "Shows over-blocking from a shared list"},
+    {"id": "A4", "ref": "PR-0244", "apt": true, "note": "Facebook Oversight Board cited as a model of independent review"},
+    {"id": "A5", "name": "Article 19 Social Media Councils proposal", "kind": "institution", "apt": true, "note": "Multistakeholder oversight model the essay points to"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Breaking up or decentralising platforms would prevent content cartels", "resolved": true, "raised_by_paper": true, "how": "Argues decentralisation creates a harder coordination problem, so antitrust is not a full answer"},
+    {"id": "O2", "text": "Refusing cross-platform cooperation lets harmful content migrate between platforms", "resolved": true, "raised_by_paper": true, "how": "Accepts cooperation for clearly illegal, definable content under oversight; keeps platform-specific rules for contestable content"},
+    {"id": "O3", "text": "Independent oversight of an industry consortium will itself be weak or captured by its largest members and by governments", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "work together to remove content or actors from their services", "where": "definition"},
+    {"id": "Q2", "text": "a harder coordination problem", "where": "competition section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Citron and civil-society reports had flagged censorship creep and multiplied errors; the cartel concept, with its account of compounded unaccountability and false consensus, is a new institutional lens not found in the prior work searched.", "refs": ["P1", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (PhotoDNA, GIFCT, IWF) and oversight models, used analytically.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Remedies (independent oversight, audits, auditable metrics, shared remediation, a spectrum by content type) are sketched, but who mandates them and how they would be tested is left open.", "refs": ["Q1", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the antitrust and do-nothing objections; does not face the risk that the proposed overseers are themselves captured.", "refs": ["O1", "O2", "O3", "Q2"]}
+  },
+  "style": {"description": "Long law-review-style essay; measured, heavily footnoted, occasional coined phrases ('transparency theater'), varied sentence length."}
+}

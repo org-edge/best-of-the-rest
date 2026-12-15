@@ -1,0 +1,54 @@
+{
+  "source_id": "DG10", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-02-21", "first_public_basis": "Yale Law Journal Forum publication date",
+  "claims": [
+    {"id": "C1", "text": "In Holmes v. Knodell a federal court granted summary judgment on all claims, enforcing SNAP Act timeliness provisions through section 1983 and due process against Missouri's call-center interview system", "kind": "precedent",
+     "use": "the essay's proof that litigation against technology-driven access failures is viable",
+     "verdict": "superseded", "note": "Accurate in February 2025; in August 2026 the Eighth Circuit held the SNAP Act provisions not enforceable under section 1983 and vacated the injunction, affirming only the due process and one ADA claim.",
+     "sources": [{"url": "https://missouriindependent.com/2024/05/09/federal-court-rules-missourians-were-illegally-denied-food-aid-by-the-state/", "title": "Missouri Independent: Federal court rules Missourians were illegally denied food aid", "date": "2024-05-09", "stance": "supports", "read": true},
+                 {"url": "https://ecf.ca8.uscourts.gov/opndir/26/08/251987P.pdf", "title": "Holmes v. Bax, No. 25-1987 (8th Cir.)", "date": "2026-08-19", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Over half of Missouri SNAP denials were for failure to complete an interview, not ineligibility", "kind": "statistic",
+     "use": "shows the technology-mediated interview process, not eligibility, drove denials",
+     "verdict": "fits", "note": "Litigation data reported by the Missouri Independent: about half of denials were for missed interviews.",
+     "sources": [{"url": "https://missouriindependent.com/2024/05/09/federal-court-rules-missourians-were-illegally-denied-food-aid-by-the-state/", "title": "Missouri Independent: Federal court rules Missourians were illegally denied food aid", "date": "2024-05-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "New York had over 50,000 overdue benefits fair hearings under its remote-hearing system", "kind": "statistic",
+     "use": "evidence that remote hearings have not delivered timely due process",
+     "verdict": "fits", "note": "About 53,000 delayed hearings as of May 2024, nearly 16,000 over a year; press reports the cause as pandemic backlog and hard to pinpoint, so the link to remote hearings is the essay's inference.",
+     "sources": [{"url": "https://nysfocus.com/2024/08/19/new-york-state-is-illegally-stalling-on-food-and-cash-aid-decisions-lawsuit-charges", "title": "NYS Focus: New York State is illegally stalling on food and cash aid decisions", "date": "2024-08-19", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Citron, Technological Due Process", "url": "", "date": "2008", "relation": "Argues automated benefits systems erode notice and hearing rights and need new due process safeguards; the essay applies the same rights to call centers and remote hearings through litigation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Herd and Moynihan, Administrative Burden: Policymaking by Other Means", "url": "", "date": "2018", "relation": "Frames process frictions as policy that excludes eligible people; the essay adds a legal-enforcement route", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Brodkin and Majmundar, Administrative Exclusion", "url": "", "date": "2010", "relation": "Shows procedural denials remove eligible welfare claimants; the essay updates this to digital procedures", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Litigating benefits-access technology under existing entitlement and due process rights", "description": "Using statutory timeliness duties and Goldberg-style due process to challenge call-center, on-demand interview and remote-hearing systems that deny eligible applicants", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0427", "relation": "extends"},
+    {"id": "K3", "name": "Federal performance standards for benefits access channels", "description": "Federal agency sets enforceable maxima for hold times, bars automatic denial when access fails and requires data reporting for state benefit channels", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Goldberg v. Kelly (1970)", "kind": "case", "apt": true, "note": "Foundation of pre-termination hearing rights for welfare benefits"},
+    {"id": "A2", "name": "Holmes v. Knodell (W.D. Mo. 2024)", "kind": "case", "apt": true, "note": "Directly on point at publication; later narrowed on appeal"},
+    {"id": "A3", "name": "Reynolds v. Giuliani expedited SNAP injunction and monitoring", "kind": "case", "apt": true, "note": "Long-running injunction with data monitoring as a remedy model"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Technology and remote processes save money and make agencies more efficient", "resolved": true, "raised_by_paper": true, "how": "Shows savings have not improved timeliness or experience for claimants"},
+    {"id": "O2", "text": "No federal rule sets call-center wait standards, so states have no duty to meet one", "resolved": true, "raised_by_paper": true, "how": "The duty is timely benefits to eligible applicants, whatever the channel"},
+    {"id": "O3", "text": "Federal regulators raised no concerns, so state practices are lawful", "resolved": true, "raised_by_paper": true, "how": "Federal inaction let the problems persist and does not define legality"},
+    {"id": "O4", "text": "Legal-services funding limits and class-action bans make impact litigation scarce", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; relies on non-LSC organisations"},
+    {"id": "O5", "text": "Courts may find benefit-statute provisions not privately enforceable under section 1983 and reject systemic injunctions", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the Eighth Circuit later reversed Holmes on exactly this ground"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "technology is not necessarily a solution to resource constraints at benefits agencies", "where": "Introduction"},
+    {"id": "Q2", "text": "Holmes proved that litigation to challenge these problems is viable.", "where": "Part II"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies technological due process and administrative-burden ideas to a newer layer (call centers, remote hearings) with a litigation lens; a useful application rather than a new concept.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in apt, specific cases with records and data: Goldberg, Holmes and Reynolds.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Concrete legal theories plus proposed FNS standards (hold-time maxima, no automatic denial, reporting), but how FNS would enforce them and fund staffing is left open.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers the state's efficiency and no-duty arguments, but misses the enforceability risk under section 1983 that later undid the statutory win.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Practitioner law-review essay; narrative opening with a named claimant, then case-by-case doctrinal analysis; plain and restrained."}
+}

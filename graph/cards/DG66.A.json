@@ -1,0 +1,48 @@
+{
+  "source_id": "DG66", "scorer": "A", "read_depth": "full",
+  "first_public": "2017-05-01", "first_public_basis": "Nextgov/FCW The Lectern blog post date",
+  "claims": [
+    {"id": "C1", "text": "Around 2002 Bezos mandated that all Amazon teams expose data and functions only through service interfaces, which let Amazon scale as a platform", "kind": "precedent",
+     "use": "The one working example offered for designing systems as platforms from the start",
+     "verdict": "fits", "note": "Matches Yegge's 2011 account (secondhand, 'plus or minus a year'); Yegge also lists the operational costs, which the post skips",
+     "sources": [{"url": "https://courses.cs.washington.edu/courses/cse452/22wi/papers/yegge-platform-rant.html", "title": "Steve Yegge's Google Platforms Rant", "date": "2011-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Since the 2000s web standards and APIs let systems share data without custom integration, so systems integrators are a symptom of poor architecture and designing for sharing upfront would cut government IT spending", "kind": "causal",
+     "use": "Central thesis and the claimed savings",
+     "verdict": "overstated", "note": "APIs lower integration cost, but enterprise service-oriented architecture often failed to deliver promised savings by 2009 for organisational, not technical, reasons; data meaning and governance still need integration work",
+     "sources": [{"url": "https://www.infoq.com/news/2009/01/is-soa-dead", "title": "Is SOA Dead? (InfoQ, on Manes' 'SOA is dead')", "date": "2009-01-07", "stance": "contradicts", "read": true},
+                 {"url": "https://courses.cs.washington.edu/courses/cse452/22wi/papers/yegge-platform-rant.html", "title": "Steve Yegge's Google Platforms Rant", "date": "2011-10", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Government runs thousands, more likely tens of thousands, of legacy systems that will still need integrators", "kind": "statistic",
+     "use": "Concession that bounds the proposal to new systems",
+     "verdict": "fits", "note": "GAO (2016): about 7,000 US federal IT investments, 5,233 spending only on operations and maintenance, some components 50+ years old",
+     "sources": [{"url": "https://gao.gov/products/gao-16-468", "title": "GAO-16-468: Federal Agencies Need to Address Aging Legacy Systems", "date": "2016-05-25", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Government as a Platform (Tim O'Reilly, Innovations)", "url": "", "date": "2011", "relation": "Already argues government should build open platforms with APIs that others build on", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Stevey's Google Platforms Rant (Yegge)", "url": "https://courses.cs.washington.edu/courses/cse452/22wi/papers/yegge-platform-rant.html", "date": "2011-10", "relation": "The post's sole source; Eaves applies it to government procurement", "found_by": "snowball"},
+    {"id": "P3", "title": "Service-oriented architecture literature and the 'SOA is dead' debate (Manes)", "url": "https://www.infoq.com/news/2009/01/is-soa-dead", "date": "2009-01", "relation": "Enterprise IT had promoted services-by-default to end point-to-point integration for a decade, and recorded its failures", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Estonia X-Road data exchange layer", "url": "", "date": "2001", "relation": "A working government interoperability layer that already replaced bespoke integrations", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0021", "relation": "extends"},
+    {"id": "K2", "name": "Interface-first rule for new government systems", "description": "Every new government IT system must expose its data and functions through standard service interfaces from the start, so that no integrator is needed to connect it later", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Amazon's service-interface mandate (c. 2002)", "kind": "case", "apt": true, "note": "Real architectural mandate in a large organisation; a private firm with a single executive able to fire non-compliers, which governments lack"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Designing systems for data sharing adds upfront cost", "resolved": false, "raised_by_paper": true, "how": "Asserts long-term flexibility outweighs it, with no numbers"},
+    {"id": "O2", "text": "Existing legacy systems will still need integrators", "resolved": false, "raised_by_paper": true, "how": "Conceded; proposal limited to new systems"},
+    {"id": "O3", "text": "Service-oriented architecture often failed in large organisations for governance and organisational reasons, so a technical rule alone will not remove integration work", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Government lacks a single authority able to enforce an Amazon-style mandate across autonomous agencies and their contractors", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "thousands (and more likely tens of thousands)", "where": "Closing paragraphs"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates services-by-default ideas from O'Reilly's government-as-a-platform, the SOA literature and Yegge's account, applied to the integrator market.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 2, "reason": "One apt but unadapted private-firm precedent; existing government interoperability layers such as X-Road go unmentioned.", "refs": ["A1", "P4"]},
+    "mechanism": {"score": 2, "reason": "A clear rule for new systems, but no standards body, procurement clause or enforcement path to make it happen.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Cost and legacy objections are named and set aside, not answered; SOA's track record and the enforcement gap are missed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short conversational blog post: first person, plain, one extended anecdote, no data beyond one estimate."}
+}

@@ -1,0 +1,54 @@
+{
+  "source_id": "PL07", "scorer": "A", "read_depth": "full",
+  "first_public": "2023", "first_public_basis": "Harvard JOLT vol. 36(2), Spring 2023 student Note; no earlier draft found",
+  "claims": [
+    {"id": "C1", "text": "Fewer than 30% of surveyed GDPR data subjects had heard of the Article 20 portability right", "kind": "statistic",
+     "use": "Evidence that users do not use portability enough to discipline incumbents",
+     "verdict": "fits", "note": "Kuebler-Wachendorff et al. (2021): less than a third of 246 participants; the least-known GDPR right",
+     "sources": [{"url": "https://epub.ub.uni-muenchen.de/90996/1/Kuebler-Wachendorff2021_Article_TheRightToDataPortabilityConce.pdf", "title": "Kuebler-Wachendorff et al., The Right to Data Portability: conception, status quo, and future directions", "date": "2021-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Incumbents are the most generous exporters of data, so portability does not hurt them competitively", "kind": "empirical",
+     "use": "Supports the paradox: what is ported does not threaten lock-in",
+     "verdict": "fits", "note": "Syrmoudis et al. (2021): higher-ranked, mostly established services offered larger export scope and more import options; direct transfers were virtually absent",
+     "sources": [{"url": "https://petsymposium.org/popets/2021/popets-2021-0051.php", "title": "Syrmoudis et al., Data Portability between Online Services (PoPETs 2021)", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Empirical work finds the competitive value of more data is smaller than assumed (no strong data feedback loop)", "kind": "empirical",
+     "use": "Undercuts the case that porting more data would restore competition",
+     "verdict": "fits", "note": "Bajari et al.: forecast gains from more products are flat and from longer histories diminishing; overall gains came from better models",
+     "sources": [{"url": "https://www.nber.org/papers/w24334", "title": "Bajari et al., The Impact of Big Data on Firm Performance (NBER w24334)", "date": "2018", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Portability falls short for competition because it lacks import infrastructure and continuous transfer, and users rarely use it", "kind": "causal",
+     "use": "Shared premise with the pro-portability literature that the Note reinterprets as structural",
+     "verdict": "fits", "note": "CERRE (2020) agrees uptake is low but attributes it to fixable barriers (no APIs, no continuous portability), a reading the Note sets aside by excluding interoperability",
+     "sources": [{"url": "https://cerre.eu/publications/report-making-data-portability-more-effective-digital-economy/", "title": "Kramer, Senellart and de Streel, Making data portability more effective for the digital economy (CERRE)", "date": "2020-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kramer, Senellart and de Streel, Making data portability more effective for the digital economy (CERRE)", "url": "https://cerre.eu/publications/report-making-data-portability-more-effective-digital-economy/", "date": "2020-06", "relation": "Already argued one-off GDPR portability is too weak for competition and proposed continuous portability and observed-data scope; the Note reaches a narrower conclusion via a switching-cost typology", "found_by": "institution"},
+    {"id": "P2", "title": "Swire and Lagos, Why the Right to Data Portability Likely Reduces Consumer Welfare", "url": "", "date": "2013", "relation": "Earlier antitrust critique of portability as a competition tool", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Cremer, de Montjoye and Schweitzer, Competition policy for the digital era (EU report)", "url": "", "date": "2019-04", "relation": "Distinguished portability from interoperability and data pooling as remedies for data-driven lock-in", "found_by": "institution"},
+    {"id": "P4", "title": "Farrell and Klemperer, Coordination and lock-in: competition with switching costs and network effects", "url": "", "date": "2007", "relation": "Economics of switching costs underlying the artificial vs market-inherent split", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Switching-cost decomposition for scoping data portability", "description": "Separate lock-in from non-data features, market-inherent switching costs (network effects, personalisation) and artificially raised switching costs (stored passwords, settings); one-off portability only removes the last, so secondary data should go to interoperability or pooling", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0108", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Telephone number portability (47 CFR 52.23)", "kind": "institution", "apt": true, "note": "Classic removal of an artificially raised switching cost"},
+    {"id": "A2", "name": "Web browser market (Chrome, Safari, Firefox, Edge) as running example", "kind": "case", "apt": true, "note": "Concrete market where ported bookmarks and passwords lower but do not remove lock-in"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Broader DMA-style scope covering observed and inferred data would make portability a real competition tool", "resolved": true, "raised_by_paper": true, "how": "Users lack incentives to port inferred data and network effects, not data, drive switching"},
+    {"id": "O2", "text": "Big data creates durable entry barriers via a data feedback loop", "resolved": true, "raised_by_paper": true, "how": "Cites empirical work showing diminishing returns to data"},
+    {"id": "O3", "text": "Continuous, API-based portability and interoperability change user incentives and the competitive effect, which one-off export analysis cannot capture", "resolved": false, "raised_by_paper": false, "how": "Explicitly excluded from scope"},
+    {"id": "O4", "text": "Intermediaries (PIMS, entrant-led switching services) could port data on users' behalf, removing the user-incentive problem", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the market functions of data portability have been overestimated", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Limits of portability for competition were argued by CERRE, Swire and Lagos and the EU experts' report; the switching-cost decomposition used to scope it is a useful new framing", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt use of number portability and a worked browser-market example, plus empirical studies of portability practice", "refs": ["A1", "A2", "C1", "C2"]},
+    "mechanism": {"score": 3, "reason": "Clear analytical allocation of data types to portability vs interoperability or pooling, but the alternative regimes are only named, not designed", "refs": ["K1"]},
+    "resilience": {"score": 3, "reason": "Answers the scope-broadening and data-feedback arguments, but sets aside continuous portability and intermediaries, the strongest counter-case", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Legal-academic student Note; structured parts, heavy footnoting, careful hedging"}
+}

@@ -1,0 +1,52 @@
+{
+  "source_id": "PL84", "scorer": "A", "read_depth": "full", "first_public": "2020-11", "first_public_basis": "OpenForum Academy report, November 2020",
+  "claims": [
+    {"id": "C1", "text": "Digital platform markets are highly concentrated: UK competition reviews found shares near 100% in some markets, such as Google in search advertising", "kind": "statistic", "use": "Establishes the market power that ex ante interoperability duties are meant to counter",
+     "verdict": "fits", "note": "CMA final report (July 2020): Google over 90% of UK search advertising, Facebook over 50% of display, together about 80% of UK digital ad spend; 'near 100%' is at the high end but in line with search shares",
+     "sources": [{"url": "https://www.gov.uk/government/news/new-regime-needed-to-take-on-tech-giants", "title": "CMA press release: New regime needed to take on tech giants", "date": "2020-07-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0969", "use": "Core economic case: network effects and costly multi-homing produce tipping that only interoperability can counter"},
+    {"id": "C3", "ref": "CL-0968", "use": "Platforms have withdrawn API access to hobble rivals, so voluntary interoperability is unreliable"},
+    {"id": "C4", "text": "The EECC lets regulators impose interoperability on number-independent messaging services only where end-to-end connectivity is endangered, and only after Commission findings and implementing measures", "kind": "empirical", "use": "Shows existing telecom powers are too narrow, so new ex ante duties (e.g. in the DMA) are needed",
+     "verdict": "fits", "note": "Article 61(2)(c) of Directive 2018/1972 sets exactly these conditions",
+     "sources": [{"url": "https://www.legislation.gov.uk/eudr/2018/1972/article/61", "title": "Directive (EU) 2018/1972 (EECC), Article 61", "date": "2018-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Furman et al., Unlocking digital competition", "url": "https://Gov.uk/government/publications/unlocking-digital-competition-report-of-the-digital-competition-expert-panel", "date": "2019-03", "relation": "Proposed a digital markets unit with open-standards and interoperability duties for strategic-market-status firms; the report builds on it for the EU", "source_ref": "PL16", "found_by": "institution"},
+    {"id": "P2", "title": "Stigler Committee on Digital Platforms: Final Report", "url": "https://www.chicagobooth.edu/research/stigler/news-and-media/committee-on-digital-platforms-final-report", "date": "2019-09", "relation": "Recommended interoperability and portability remedies via a digital authority", "source_ref": "PL17", "found_by": "institution"},
+    {"id": "P3", "title": "Doctorow, Adversarial Interoperability", "url": "https://www.eff.org/deeplinks/2019/10/adversarial-interoperability", "date": "2019-10", "relation": "Interoperability as anti-concentration tool, from the unauthorised side", "source_ref": "PL40", "found_by": "graph"},
+    {"id": "P4", "title": "Kerber and Schweitzer, Interoperability in the Digital Economy (JIPITEC)", "url": "", "date": "2017", "relation": "Earlier legal-economic analysis of interoperability types and remedies, which Brown engages", "found_by": "snowball"},
+    {"id": "P5", "title": "Kades and Scott Morton, Interoperability as a competition remedy for digital networks", "url": "https://equitablegrowth.org/working-papers/interoperability-as-a-competition-remedy-for-digital-networks/", "date": "2020", "relation": "Contemporaneous US proposal for interoperability remedies", "source_ref": "PL56", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0520", "relation": "extends"},
+    {"id": "K2", "ref": "K-0423", "relation": "extends"},
+    {"id": "K3", "name": "Scenario menu mapping interoperability types to regulatory mechanisms", "description": "Classify interoperability as protocol, full-protocol, data or semantic, horizontal or vertical, and pair each scenario (cross-platform messaging, continuous data portability, third-party feed clients) with a regulator, standards route and ease of implementation for gatekeeper duties", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0969", "apt": true, "note": "EU telecom interconnection powers for communications services"},
+    {"id": "A2", "ref": "PR-0064", "apt": true, "note": "PSD2 open-standard interoperability in payments"},
+    {"id": "A3", "ref": "PR-1156", "apt": true, "note": "Commission-imposed Microsoft browser choice and workgroup interoperability remedies"},
+    {"id": "A4", "ref": "PR-0921", "apt": true, "note": "Email and SMS federation as working interoperable services"},
+    {"id": "A5", "name": "Mastodon and the W3C ActivityPub standard", "kind": "institution", "apt": true, "note": "Working federated social network on an open standard"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0133", "resolved": true, "raised_by_paper": true, "how": "Prefers high-level capability requirements over mandated detailed standards"},
+    {"id": "O2", "ref": "OB-1046", "resolved": true, "raised_by_paper": true, "how": "Relies on GDPR and EDPB guidance so interoperability does not reduce data protection or security"},
+    {"id": "O3", "ref": "OB-0201", "resolved": false, "raised_by_paper": true, "how": "Notes coordination between rivals could enable collusion; no safeguard specified"},
+    {"id": "O4", "ref": "OB-1435", "resolved": false, "raised_by_paper": true, "how": "Notes dominant firms might adopt compliant but poor standards; no anti-circumvention design"},
+    {"id": "O5", "text": "Broad platform interoperability duties are unjustified where users already multi-home cheaply (Kerber and Schweitzer)", "resolved": false, "raised_by_paper": true, "how": "Engaged and countered with tipping arguments, but not settled"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Interoperability would facilitate ongoing competition on the merits of the user experience", "where": "Introduction"},
+    {"id": "Q2", "text": "Competition policy in the digital age must achieve speedy and decisive resolution", "where": "Digital sovereignty, quoting an interviewee"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The case for interoperability duties on gatekeepers was already in Furman, Stigler and Kerber and Schweitzer; the report's contribution is a synthesis that maps interoperability types to scenarios and EU regulatory mechanisms, plus social impacts.", "refs": ["P1", "P2", "P4", "K3"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents: telecom interconnection, PSD2, the Microsoft remedies, email and SMS federation, Mastodon.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism":  {"score": 3, "reason": "Pairs scenarios with regulators, standardisation routes and thresholds, but stops short of a recommended design, timelines or enforcement process.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 3, "reason": "Handles standards-lock-in and privacy objections; collusion, poor-faith compliance and the multi-homing critique are named but left open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Policy report: long, structured, interview-quoted, cautious academic-policy register with British spelling; human-typical."}
+}

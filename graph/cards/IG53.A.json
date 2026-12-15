@@ -1,0 +1,62 @@
+{
+ "source_id": "IG53", "scorer": "A", "read_depth": "full",
+ "first_public": "2015-04-21", "first_public_basis": "A List Apart publication date",
+ "claims": [
+  {"id": "C1", "text": "WHATWG largely dismissed the developer-built picture element from the Responsive Images Community Group in favour of a quickly written alternative (srcset), before picture was eventually accepted", "kind": "precedent",
+   "use": "main case showing developer-led standards being overridden by a standards body, and the frustration this causes",
+   "verdict": "fits",
+   "note": "srcset entered the HTML draft after only days of discussion while RICG's proposal looked abandoned; picture returned via a 2012 compromise and shipped by 2014.",
+   "sources": [
+    {"url": "https://thehistoryoftheweb.com/responsive-design-picture-element/", "title": "The History of the Web: Responsive design and the picture element", "date": "2018-08-20", "stance": "supports", "read": true}
+   ]},
+  {"id": "C2", "text": "The American Engineering Standards Committee was formed in 1918 as an organisation of engineering societies and later became ANSI", "kind": "precedent",
+   "use": "historical anchor for the claim that web standards governance repeats older tensions",
+   "verdict": "fits",
+   "note": "Founded by AIEE, ASME, ASCE, AIME and ASTM with federal departments; renamed ASA (1928), USASI (1966), ANSI (1969).",
+   "sources": [
+    {"url": "https://ansi.org/about/history", "title": "ANSI: History", "date": "2014", "stance": "supports", "read": true}
+   ]},
+  {"id": "C3", "text": "The OSI networking standards effort was undermined by stakeholder power struggles and lost to TCP/IP", "kind": "causal",
+   "use": "evidence that open, equal-participation standardisation fails on the human element",
+   "verdict": "fits",
+   "note": "Russell documents committee politics, incumbent manipulation and unresolved splits; TCP/IP also won on free implementations and ARPA mandates, which the post does not mention but which do not contradict it.",
+   "sources": [
+    {"url": "https://spectrum.ieee.org/computing/networks/osi-the-internet-that-wasnt", "title": "Russell: OSI, the Internet that wasn't (IEEE Spectrum)", "date": "2013-07-29", "stance": "supports", "read": true}
+   ]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Andrew L. Russell: Open Standards and the Digital Age", "url": "https://www.cambridge.org/core/books/open-standards-and-the-digital-age/", "date": "2014", "relation": "History of standards bodies and the politics of 'open'; IG53 is largely an application of it to web developers", "found_by": "snowball"},
+  {"id": "P2", "title": "Simcoe: Standard setting committees, consensus governance for shared technology platforms (AER)", "url": "https://www.aeaweb.org/articles?id=10.1257/aer.102.1.305", "date": "2012", "relation": "Economics of consensus delay and conflict in standards committees; IG53 does not engage it", "found_by": "vocabulary"},
+  {"id": "P3", "title": "The Extensible Web Manifesto", "url": "https://extensiblewebmanifesto.org/", "date": "2013-06", "relation": "Already argued for developer-driven iteration feeding standards bodies", "found_by": "snowball"},
+  {"id": "P4", "title": "Eric S. Raymond: The Cathedral and the Bazaar", "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/", "date": "1997", "relation": "Source of the bazaar-versus-cathedral framing", "found_by": "snowball"}
+ ],
+ "concepts": [
+  {"id": "K1", "name": "Creative-destruction cycle in standards governance", "description": "Consensus standards are periodically challenged by new parties with unmet use cases; the body must rework or face rejection, and dissenters fork into rival standards, so standardisation fails more on the human than the technical element", "relation": "proposes"},
+  {"id": "K2", "name": "Developer-to-standard pipeline", "description": "A developer proposes a solution, peers iterate in public channels, broad community consensus hands the spec to a standards body, and implementation proceeds while the body formalises it", "relation": "extends"},
+  {"id": "K3", "ref": "K-0387", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "American Engineering Standards Committee (1918) to ANSI", "kind": "institution", "apt": true, "note": "Organisation-of-organisations governance and shop-versus-school tensions"},
+  {"id": "A2", "name": "OSI versus TCP/IP standards contest", "kind": "case", "apt": true, "note": "Open committee process captured by power struggles"},
+  {"id": "A3", "name": "Responsive Images Community Group and the picture element (2012-14)", "kind": "case", "apt": true, "note": "Developer standard overridden then accepted"},
+  {"id": "A4", "ref": "PR-0665", "apt": true, "note": "W3C and Ecma as consortia with structures like older bodies"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Formal standardisation is political and stifles the creativity of bazaar-style development", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; only 'balance' is recommended"},
+  {"id": "O2", "text": "Disagreement leads to forks and rival standards that fragment the web", "resolved": false, "raised_by_paper": true, "how": "Described as part of the cycle, no remedy offered"},
+  {"id": "O3", "text": "Equal participation is rarely achieved; well-resourced vendors dominate standards bodies whatever the process", "resolved": false, "raised_by_paper": true, "how": "Noted via Bachmann; no mechanism to rebalance power"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "complex systems fail 100% of the time", "where": "conclusion"},
+  {"id": "Q2", "text": "a process that makes agreements about technology", "where": "definitions"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Applies Russell's history of open standards and Raymond's framing to the web; the developer-to-standard path was already in the Extensible Web Manifesto, and the economics of committee conflict is not engaged.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+  "anchoring": {"score": 4, "reason": "Several apt, well-documented precedents (AESC/ANSI, OSI, the picture element) tied directly to the argument about governance.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 2, "reason": "A four-step pipeline is sketched, but the governance proposals ('learn from older bodies', 'treat governance with rigour') name no rules, roles or tests.", "refs": ["K2", "Q2"]},
+  "resilience": {"score": 2, "reason": "Names creativity loss, forking and unequal power, but resolves none of them.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Essayistic practitioner piece with historical detours and a quotable ending; even, explanatory tone."}
+}

@@ -1,0 +1,189 @@
+{
+ "source_id": "EI09",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-09",
+ "first_public_basis": "APSA 2022 Annual Meeting paper (meeting held September 2022); posted to Reed EVIC December 2022",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Local election officials' workload and work-life pressures grew from 2018 to 2022 while overall job satisfaction stayed high",
+   "kind": "empirical",
+   "use": "Core descriptive finding behind the 'many storms' framing",
+   "verdict": "fits",
+   "note": "Democracy Fund's separate write-up of the 2022 survey reports the same rise in work-life strain with high satisfaction.",
+   "sources": [
+    {
+     "url": "https://democracyfund.org/idea/the-state-of-election-administration-in-2022/",
+     "title": "The State of Election Administration in 2022 (Democracy Fund)",
+     "date": "2022-11",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "LEO confidence in state-level election accuracy fell in 2022, with much lower confidence among Republican and non-identifying officials",
+   "kind": "empirical",
+   "use": "Finding that partisan stress reached administrators themselves",
+   "verdict": "fits",
+   "note": "A later multiyear review of the same survey confirms the post-2020 drop and its partisan pattern.",
+   "sources": [
+    {
+     "url": "https://evic.reed.edu/wp-content/uploads/2025/02/2025SPSA_MultiyearReview-final.pdf",
+     "title": "Multiyear review of the LEO survey (SPSA 2025)",
+     "date": "2025-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Departures of experienced local election officials would erode tacit knowledge that election administration depends on",
+   "kind": "causal",
+   "use": "Gives the stakes of the working-conditions findings",
+   "verdict": "unverifiable",
+   "note": "The paper reports no turnover or knowledge-loss data; intent-to-leave figures exist elsewhere but the knowledge-loss link is not measured.",
+   "sources": [
+    {
+     "url": "https://democracyfund.org/idea/the-state-of-election-administration-in-2022/",
+     "title": "The State of Election Administration in 2022 (Democracy Fund)",
+     "date": "2022-11",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Street-Level Bureaucracy (Lipsky)",
+   "url": "",
+   "date": "1980",
+   "relation": "General theory of discretionary front-line officials; the paper's 'discretionary stewards' framing applies it to election officials",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "The Street-Level Bureaucrats of Elections: Selection Methods for Local Election Officials (Kimball & Kropf)",
+   "url": "",
+   "date": "2006",
+   "relation": "Earlier application of street-level framing to LEOs",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "The Administrators of Democracy: A Research Note on Local Election Officials (Moynihan & Silva)",
+   "url": "",
+   "date": "2008",
+   "relation": "Earlier national survey of LEO attitudes; the new paper adds a four-wave panel of repeated cross-sections",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "The State of Election Administration in 2022 (Democracy Fund)",
+   "url": "https://democracyfund.org/idea/the-state-of-election-administration-in-2022/",
+   "date": "2022-11",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Local election officials as discretionary stewards of democracy",
+   "description": "Treat local election officials as discretionary actors whose prudential judgement, tacit knowledge and working conditions shape election outcomes, and track their attitudes over time with repeated national surveys",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "2014 Presidential Commission on Election Administration",
+   "kind": "institution",
+   "apt": true,
+   "note": "Earlier national attention to local administration capacity"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Year-to-year comparisons are confounded by changes in survey mode, question scales, odd-year elections and the 2020 shift to universal vote by mail",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Flags each confound and limits interpretation accordingly"
+  },
+  {
+   "id": "O2",
+   "text": "Confidence intervals without significance tests cannot establish that changes are real",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as an approximation; no tests run"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0881",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "text": "Response rates are not reported, so nonresponse bias (e.g. stressed or departing officials not answering) cannot be assessed",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "stewards of democracy",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A descriptive update of LEO survey work (P3) using a street-level framing already applied to election officials (P1, P2); the multi-wave span is the main addition.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Few precedents beyond prior LEO studies and one national commission.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "No mechanism or proposal beyond better survey methods; the paper describes rather than proposes.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles design confounds carefully but leaves significance, self-report and nonresponse questions open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain conference-paper prose, cautious and hedged, figure-driven; human-typical."
+ }
+}

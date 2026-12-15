@@ -1,0 +1,34 @@
+{
+  "source_id": "DG86", "scorer": "A", "read_depth": "full", "first_public": "2020-10-21", "first_public_basis": "Belfer Center blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1144", "use": "Headline evidence that large government tech projects fail by default"},
+    {"id": "C2", "ref": "CL-1328", "use": "Pandemic unemployment insurance collapse as a current failure example"},
+    {"id": "C3", "ref": "CL-0811", "use": "HealthCare.gov as the canonical failure"},
+    {"id": "C4", "text": "Federal governance structures (procurement rules, budget processes, investment and architecture reviews, reporting, PRA and ATO approvals) push teams toward waterfall delivery", "kind": "causal", "use": "The core thesis: failure is structural, so the fix is to change the governance network",
+     "verdict": "fits", "note": "GAO (2012) found procurement practices, compliance reviews and federal reporting do not align with agile delivery",
+     "sources": [{"url": "https://www.gao.gov/products/GAO-12-681", "title": "GAO-12-681 Software Development: Effective Practices and Federal Challenges in Applying Agile Methods", "date": "2012-07-27", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "GAO-12-681, Effective Practices and Federal Challenges in Applying Agile Methods", "url": "https://www.gao.gov/products/GAO-12-681", "date": "2012-07", "relation": "Already listed procurement, compliance review and reporting as structural barriers to agile in federal IT", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kwak, Bad Government Software (The Baseline Scenario)", "url": "https://baselinescenario.com/2013/10/18/bad-government-software/", "date": "2013-10-18", "relation": "Earlier argument that procurement structure, not individuals, makes government software fail", "source_ref": "DG87", "found_by": "graph"},
+    {"id": "P3", "title": "18F / TechFAR Hub de-risking guidance for government technology", "url": "", "date": "2014", "relation": "Practitioner guidance on the same procurement and oversight barriers, which the post links to", "found_by": "snowball"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0460", "relation": "describes"}, {"id": "K2", "ref": "K-0511", "relation": "describes"}],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1139", "kind": "institution", "apt": true, "note": "18F guidance linked as a source of better practice"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1236", "resolved": false, "raised_by_paper": false, "how": "Oversight bodies' legitimate need for milestone reporting is not addressed"},
+    {"id": "O2", "ref": "OB-1141", "resolved": false, "raised_by_paper": false, "how": "Agile's own failures at scale are not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "the path of least resistance is the path towards failure.", "where": "body"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The structural diagnosis (procurement, reporting and compliance push toward waterfall) restates GAO's 2012 findings and earlier commentary; the 'network of incentives' framing is the only addition.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Failure examples are apt but positive precedents are only linked (18F, TechFAR), not examined.", "refs": ["A1"]},
+    "mechanism": {"score": 1, "reason": "An agenda-setting post: it maps the nodes to examine and defers all proposals to later posts.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "No objections raised or answered; the oversight-need and agile-at-scale objections are untouched.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Short, plain explanatory blog post opening a series; list-heavy, one-line punchy thesis."}
+}

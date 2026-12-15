@@ -1,0 +1,239 @@
+{
+ "source_id": "SC51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-01-27",
+ "first_public_basis": "New Statesman publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Right to Buy sold council homes while councils were barred from reinvesting the receipts, so public housebuilding collapsed and was not replaced",
+   "kind": "causal",
+   "use": "Main example of the state keeping blocking power but ceasing to build",
+   "verdict": "fits",
+   "note": "Rules from 1980 and 1989 limited use of receipts (75% to debt); social housebuilding in England fell below 30,000 a year by 1987 and private building did not offset it",
+   "sources": [
+    {
+     "url": "https://www.common-wealth.org/publications/wrong-to-sell",
+     "title": "Wrong to Sell: How Right To Buy Gave Away Billions in Public Wealth (Common Wealth)",
+     "date": "2025-08-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Whitehall depends on recurring consultancy contracts for basic tasks, which wears down its own capability",
+   "kind": "causal",
+   "use": "Central to the case for insourcing",
+   "verdict": "fits",
+   "note": "NAO 2016 found GBP 1-1.3bn a year on consultants and temps, persistent skills gaps, no workforce plans and little reduction in dependence; the causal erosion link rests on correlational evidence",
+   "sources": [
+    {
+     "url": "https://www.nao.org.uk/wp-content/uploads/2016/01/Use-of-consultants-and-temporary-labour-Summary.pdf",
+     "title": "NAO: Use of consultants and temporary staff",
+     "date": "2016-01-13",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Haldane built lasting state institutions (the Secret Service Bureau that became MI5 and MI6, the Royal Flying Corps, Imperial College, the LSE)",
+   "kind": "precedent",
+   "use": "Historical proof that the state can build when it trusts itself",
+   "verdict": "fits",
+   "note": "His CID subcommittee created the Secret Service Bureau; he created the RFC (forerunner of the RAF), co-founded LSE and was instrumental in Imperial College",
+   "sources": [
+    {
+     "url": "https://www.quarterly-review.org/architect-of-final-victory/",
+     "title": "Architect of final victory (Quarterly Review)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Mazzucato and Collington: The Big Con: How the Consulting Industry Weakens our Businesses, Infantilizes our Governments and Warps our Economies",
+   "url": "",
+   "date": "2023-02",
+   "relation": "Same thesis that consultancy dependence erodes state capacity; SC51 cites it and adds British historical framing",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Rhodes: The hollowing out of the state",
+   "url": "",
+   "date": "1994",
+   "relation": "Names the loss of state functions to agencies, contractors and markets that SC51 describes as business-is-better orthodoxy",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Dunleavy, Margetts, Bastow and Tinkler: New Public Management is dead: long live digital-era governance",
+   "url": "",
+   "date": "2006",
+   "relation": "Earlier critique of NPM outsourcing and its capacity costs",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Tinline: Power Failure: A new theory of power (Future Governance Forum)",
+   "url": "https://www.futuregovernanceforum.co.uk/resource/power-failure-a-new-theory-of-power/",
+   "date": "2026-01",
+   "relation": "The author's own report that the article draws on",
+   "found_by": "terms"
+  },
+  {
+   "id": "P5",
+   "title": "Why Building New Institutions Cannot Save Whitehall Alone",
+   "url": "",
+   "date": "2026-01-31",
+   "relation": "echoes",
+   "source_ref": "SC25",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Hollowing out of the state",
+   "description": "Loss of state capability as functions move to arm's-length agencies, private contractors, consultancies and regulated markets, leaving the centre able to block or regulate but not to deliver",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0633",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0459",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Haldane machinery-of-government committee (1918) and Haldane's institution building",
+   "kind": "case",
+   "apt": true,
+   "note": "State building institutions itself, focused on people not structures"
+  },
+  {
+   "id": "A2",
+   "name": "Woolton's wartime rationing run in-house",
+   "kind": "case",
+   "apt": true,
+   "note": "Large delivery without outsourcing"
+  },
+  {
+   "id": "A3",
+   "name": "Heath government's businessman minister John Davies (1970s)",
+   "kind": "case",
+   "apt": true,
+   "note": "Business-led government that failed"
+  },
+  {
+   "id": "A4",
+   "name": "Right to Buy and council housebuilding decline (1980-)",
+   "kind": "case",
+   "apt": true,
+   "note": "Retreat from state building"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0829",
+   "apt": true,
+   "note": "NPM reforms as the orthodoxy criticised"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1086",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues the state cannot pursue a single measurable goal, so business methods misfit, and cites contract-monitoring failures"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0179",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Concedes risk but argues the status quo is not safe either"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1088",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Missed: evidence that consultancy use causes capability loss is correlational"
+  },
+  {
+   "id": "O4",
+   "text": "Insourcing needs civil service skills the state cannot recruit while public pay trails private pay",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes graduates earn more elsewhere but offers no pay or recruitment plan"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We are here to govern.",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "The thesis (outsourcing and consultancy hollow the state) restates Rhodes, NPM critiques and The Big Con; the Haldane and national-efficiency lineage is a fresh historical framing but adds no new institution.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt historical precedents (Haldane, Woolton, Heath's businessman minister, Right to Buy) used to argue both what failed and what worked.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Concrete moves (housing task force, insourcing, redirecting consultancy budgets, procurement tests) but no sequencing, costing or test.",
+   "refs": [
+    "K2",
+    "C2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the efficiency and risk objections, but leaves the causal evidence on consultancy and the recruitment problem open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long-form magazine essay: historical narrative, named figures, partisan close aimed at Labour versus Reform."
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "source_id": "EI60", "scorer": "A", "read_depth": "full",
+  "first_public": "2012-03-16", "first_public_basis": "HKS Faculty Research Working Paper RWP12-010, Draft 1.0 dated 16 March 2012",
+  "claims": [
+    {"id": "C1", "text": "Universal standards of electoral integrity are codified in international instruments such as UDHR Article 21(3) and ICCPR Article 25 (genuine periodic elections, universal and equal suffrage, secret ballot)", "kind": "precedent",
+     "use": "Grounds the claim that electoral norms are global rather than Western, answering the relativism objection",
+     "verdict": "fits", "note": "ICCPR Art. 25(b) sets genuine periodic elections by universal, equal suffrage and secret ballot, as the paper states",
+     "sources": [{"url": "https://humanrights.gov.au/our-work/rights-and-freedoms/right-take-part-public-affairs-voting-rights-and-access-public-service", "title": "Right to take part in public affairs, voting rights and access to public service (AHRC)", "date": "1966", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Public perceptions of electoral integrity (WVS wave 6) broadly agree with expert indices of election quality, supporting shared universal norms", "kind": "empirical",
+     "use": "The core empirical test: agreement between mass and expert judgements is taken as evidence that the norms are universal",
+     "verdict": "overstated", "note": "Rests on eight countries with fieldwork incomplete; only one of the reported correlations (integrity scale vs QED, r=.72) reached significance and the malpractice scale showed none; prior work shows public confidence also tracks institutional design",
+     "sources": [{"url": "https://core.ac.uk/download/28939403.pdf", "title": "Norris, RWP12-010 (the source's own tables)", "date": "2012-03", "stance": "context", "read": true},
+                 {"url": "https://repository.essex.ac.uk/3418/", "title": "Birch, Electoral institutions and popular confidence in electoral processes (Electoral Studies 27(2))", "date": "2008-06", "stance": "context", "read": true},
+                 {"url": "https://dukespace.lib.duke.edu/items/e789770d-f0b1-401f-a741-e6deff23eff9", "title": "Kelley, Election observers and their biases (Journal of Democracy)", "date": "2010-07", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Birch, Electoral institutions and popular confidence in electoral processes: a cross-national analysis", "url": "https://repository.essex.ac.uk/3418/", "date": "2008-06", "relation": "Already used mass survey data on confidence in elections cross-nationally; Norris adds the direct comparison with expert indices and the universal-norms framing", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kelley, Election observers and their biases", "url": "https://dukespace.lib.duke.edu/items/e789770d-f0b1-401f-a741-e6deff23eff9", "date": "2010-07", "relation": "Questions the reliability of observer verdicts on which expert indices rest; Norris proposes public surveys partly as a check on this", "found_by": "institution"},
+    {"id": "P3", "title": "Perceptions of Electoral Integrity expert survey (Electoral Integrity Project)", "url": "", "date": "2014", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Universal electoral integrity norms tested by public-expert agreement", "description": "Treat international conventions (UDHR, ICCPR) as the yardstick of electoral integrity and test their universality by whether mass perceptions in diverse countries agree with expert indices", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0738", "apt": true, "note": "Observer missions and their handbooks supply the operational standards the paper relies on"},
+    {"id": "A2", "ref": "PR-0737", "apt": true, "note": "Freedom House and similar expert indices are the comparison measures"},
+    {"id": "A3", "name": "UDHR Article 21(3) and ICCPR Article 25 electoral standards", "kind": "institution", "apt": true, "note": "Treaty-based standards used as the normative yardstick"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Electoral integrity standards reflect Western values rather than universal norms", "resolved": true, "raised_by_paper": true, "how": "Grounds standards in UN conventions ratified across regions and tests for public agreement"},
+    {"id": "O2", "text": "An eight-country comparison is too small to establish agreement between public and expert judgements", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; deferred to completion of WVS wave 6"},
+    {"id": "O3", "text": "Survey answers in autocracies are distorted by self-censorship and partisan cues", "resolved": false, "raised_by_paper": true, "how": "Acknowledged only"},
+    {"id": "O4", "text": "Expert indices share US State Department and observer sources, so their agreement may be a hall of mirrors", "resolved": false, "raised_by_paper": true, "how": "Acknowledged only"},
+    {"id": "O5", "text": "Public perceptions of election quality track winner-loser status and institutional features, so agreement with experts may not reflect shared norms", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "global norms and universal standards of electoral integrity", "where": "title"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Comparing mass perceptions with expert indices to test the universality of electoral norms is a new framing over Birch's cross-national confidence work and the observer-bias debate, not a new institution.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in treaty standards, observer missions and established expert indices, all apt.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Proposes representative mass surveys as a supplement to observer monitoring, with a measurement design, but no account of how results would feed into observation or assistance.", "refs": ["K1", "C2"]},
+    "resilience": {"score": 3, "reason": "Names the main objections (sample size, self-censorship, shared sources) but resolves only the relativism objection; winner-loser effects are not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long academic working paper; even, formal register with many qualifications, tables and endnotes."}
+}

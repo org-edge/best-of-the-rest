@@ -1,0 +1,65 @@
+{
+ "source_id": "SC41", "scorer": "A", "read_depth": "full",
+ "first_public": "2025-03", "first_public_basis": "SSRN 5188510 working paper and Niskanen essay of 24 March 2025",
+ "claims": [
+  {"id": "C1", "text": "State and local governments deliver most US public services and employ far more people than the federal government",
+   "kind": "statistic", "use": "grounds the shift of the state capacity debate from Washington to states and localities",
+   "verdict": "fits", "note": "Census ASPEP: 19.6 million state and local employees in March 2023, against roughly 3 million federal civilian staff.",
+   "sources": [
+    {"url": "https://www.census.gov/content/dam/Census/library/publications/2024/econ/2023_summary_brief.pdf", "title": "Census, 2023 Annual Survey of Public Employment and Payroll summary brief", "date": "2024-05-16", "stance": "supports", "read": true},
+    {"url": "https://pewresearch.org/short-reads/2025/01/07/what-the-data-says-about-federal-workers/", "title": "Pew, What the data says about federal workers", "date": "2025-01-07", "stance": "context", "read": false}]},
+  {"id": "C2", "text": "Voters know little about state and local officials and vote in those races on national partisan lines, so poor performance goes unpunished",
+   "kind": "causal", "use": "first of the three causes of weak subnational capacity (electoral accountability)",
+   "verdict": "fits", "note": "Rogers: 11% of Tennessee voters could name their state representative; state legislators' fates track the White House, not the statehouse.",
+   "sources": [
+    {"url": "https://www.route-fifty.com/management/2023/10/are-elections-enough-keep-state-legislators-check/390955/", "title": "Route Fifty, Are elections enough to keep state legislators in check? (on Rogers, Accountability in State Legislatures)", "date": "2023-10-05", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "State administrative law is as strict as or stricter than federal law, with heavy participation requirements and intense judicial review that narrow interests exploit",
+   "kind": "empirical", "use": "second cause (administrative process); basis for the capture argument",
+   "verdict": "overstated", "note": "State procedures vary widely; only five states mandate de novo judicial review, so a general 'stricter than federal' claim is not shown across states.",
+   "sources": [
+    {"url": "https://www.mercatus.org/research/working-papers/50-state-review-regulatory-procedures", "title": "Mercatus, A 50-state review of regulatory procedures", "date": "2022-04-25", "stance": "context", "read": true},
+    {"url": "https://ballotpedia.org/Judicial_deference:_A_50-state_survey", "title": "Ballotpedia, Judicial deference: a 50-state survey", "date": "2020-11", "stance": "contradicts", "read": true}]},
+  {"id": "C4", "text": "Around 1900 US cities had public infrastructure that outshone Britain's and Germany's",
+   "kind": "precedent", "use": "rebuts the cultural explanation: the problem is institutional",
+   "verdict": "fits", "note": "Teaford: by 1900 US cities had the world's most abundant water, brightest street lights, largest libraries and most efficient transport.",
+   "sources": [
+    {"url": "https://press.jhu.edu/books/title/8127/unheralded-triumph", "title": "Teaford, The Unheralded Triumph: City Government in America, 1870-1900", "date": "1984", "stance": "supports", "read": true}]},
+  {"id": "C5", "ref": "CL-1156", "use": "local news decline weakens electoral accountability for state and local officials"}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "Locates delivery failure largely in state agencies (unemployment insurance) and procedural accretion; the paper adds elections and fiscal rules as causes", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Hopkins, The Increasingly United States", "url": "", "date": "2018", "relation": "Documents the nationalisation of state and local voting the paper uses as its first cause", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Fukuyama, Political Order and Political Decay (vetocracy)", "url": "", "date": "2014", "relation": "Procedural vetoes and interest-group capture as the source of US state decay, framed federally", "found_by": "vocabulary"},
+  {"id": "P4", "title": "Poterba, State Responses to Fiscal Crises: the effects of budgetary institutions and politics (JPE)", "url": "", "date": "1994", "relation": "Balanced-budget rules force procyclical state tax rises and cuts; the paper's third cause", "found_by": "vocabulary"},
+  {"id": "P5", "title": "Bagley, The Procedure Fetish (Michigan Law Review)", "url": "", "date": "2019", "relation": "Author's own critique of administrative procedure as a drag on capacity, applied mainly to federal law", "found_by": "snowball"},
+  {"id": "P6", "title": "Klein and Thompson, Abundance", "url": "", "date": "2025-03", "relation": "contemporaneous: procedure-driven failure to build, with many state and local examples", "found_by": "vocabulary"},
+  {"id": "P7", "title": "Henderson, Better Government Starts Close to Home (The Regulatory Review)", "url": "https://www.theregreview.org/2026/04/15/henderson-better-government-starts-close-to-home/", "date": "2026-04", "relation": "echoes"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0391", "relation": "extends"},
+  {"id": "K2", "ref": "K-0446", "relation": "extends"},
+  {"id": "K3", "name": "Subnational state capacity crisis (nationalised elections, strict state procedure, fiscal limits)", "description": "US state capacity failure located mainly in state and local government, explained by three institutional causes: voters judge subnational officials on national partisan lines, state administrative process lets narrow interests block action, and balanced-budget and borrowing limits force procyclical cuts and deter investment", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "US city services around 1900 (Teaford, The Unheralded Triumph)", "kind": "case", "apt": true, "note": "shows Americans built strong local government before, so culture is not the barrier"},
+  {"id": "A2", "name": "New York subway's stalled expansion and costly capital programmes", "kind": "case", "apt": true, "note": "illustrates local delivery failure"},
+  {"id": "A3", "name": "Poorer liberal democracies delivering better public services than US states", "kind": "analogy", "apt": true, "note": "unnamed comparators, but the general point is widely documented"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "American distrust of government is cultural, so institutional reform will not restore state capacity", "resolved": true, "raised_by_paper": true, "how": "points to strong US city government around 1900 and better services in poorer democracies"},
+  {"id": "O2", "text": "Federal obstacles (filibuster, NEPA, Congress) are the main source of US state capacity failure", "resolved": true, "raised_by_paper": true, "how": "shows the federal government mainly funds and regulates while states and localities deliver and employ most staff"},
+  {"id": "O3", "text": "Loosening state balanced-budget and borrowing limits risks debt crises and moral hazard; the rules followed nineteenth-century state defaults", "resolved": false, "raised_by_paper": false, "how": "fiscal loosening is proposed without addressing why the limits exist"},
+  {"id": "O4", "text": "US states share the same three constraints yet differ widely in performance, so the causes cannot explain the variation", "resolved": false, "raised_by_paper": false, "how": "no comparison across states"},
+  {"id": "O5", "ref": "OB-1218", "resolved": false, "raised_by_paper": false, "how": "treats judicial review only as a veto point, not as a rule-of-law safeguard"}
+ ],
+ "quotes": [{"id": "Q1", "text": "The problem is institutional, not cultural.", "where": "counterarguments"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Its parts are known (P2 nationalisation, P3 vetocracy, P4 procyclical budget rules, P1 state delivery failure); the new step is assembling them into a diagnosis that relocates the state capacity debate to subnational government (K3).", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+  "anchoring": {"score": 3, "reason": "Apt historical and current cases (A1, A2) and a general comparison (A3), but few worked precedents of states that fixed these constraints.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "A clear causal diagnosis, but the remedies are directions (stronger accountability, less capture, looser fiscal limits) with no specific institutions or pilot path.", "refs": ["K3", "Q1"]},
+  "resilience": {"score": 2, "reason": "Answers the cultural and federal-focus objections (O1, O2) but leaves the risks of fiscal loosening, cross-state variation and the value of judicial review open (O3-O5).", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+ },
+ "style": {"description": "Measured op-ed register; vivid opening images (self-driving taxi past potholes), plain argument in three numbered causes, little rhetorical drama."}
+}

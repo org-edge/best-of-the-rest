@@ -1,0 +1,40 @@
+{
+  "source_id": "DG35", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-12-05", "first_public_basis": "Substack post date (launch post of Transform Government)",
+  "claims": [
+    {"id": "C1", "text": "Successive hyped technologies (big data, blockchain, 3D printing, drones, autonomous vehicles) each failed to live up to the hype in government", "kind": "empirical",
+     "use": "Motivates the claim that technologists and government talk past each other",
+     "verdict": "overstated", "note": "Fits blockchain (OECD 2020: minimal public-sector impact, few projects beyond pilots) but is asserted for all five without evidence; big data and drones have mainstream government uses",
+     "sources": [{"url": "https://www.oecd.org/en/publications/the-uncertain-promise-of-blockchain-for-government_d031cd67-en.html", "title": "The uncertain promise of blockchain for government (OECD)", "date": "2020-11-16", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Many government technology efforts fail because technologists and government IT staff disagree on why technology should be adopted", "kind": "causal",
+     "use": "Core diagnosis of the post",
+     "verdict": "overstated", "note": "GAO attributes federal IT failures mainly to weak requirements and management, big-bang delivery and limited CIO oversight; vague goals overlap partly with the post's diagnosis, but no evidence is offered",
+     "sources": [{"url": "https://www.gao.gov/blog/2015/02/17/a-closer-look-at-a-new-high-risk-area-management-of-federal-information-technology-projects", "title": "A closer look at a new high-risk area: management of federal IT projects (GAO)", "date": "2015-02-17", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better (Pahlka)", "url": "", "date": "2023-06", "relation": "Extended treatment of the culture and language gap between technologists and government; the post restates the gap without that depth", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Digital Era Governance (Dunleavy, Margetts, Bastow, Tinkler)", "url": "", "date": "2006", "relation": "Earlier account of why government IT reform fails and how to reintegrate services around needs", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Shared vocabulary and mental models between technologists and public servants", "description": "Bridge the gap between tech and government by building common language, conceptual models and imagery about why to adopt technology, aiming at step-changes in resident access rather than one-off 'smart' purchases", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Technology hype cycles (big data, blockchain, drones, autonomous vehicles)", "kind": "analogy", "apt": true, "note": "Loosely apt as context for disappointment, but not tied to specific government cases"},
+    {"id": "A2", "name": "Bronze Age tax collection and industrial-era sanitation as urban governance innovations", "kind": "analogy", "apt": false, "note": "Historical flourish with no link to the mechanism proposed"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Government IT managers have been burned by cost overruns, under-delivery and retraining, so they rationally resist new technology", "resolved": false, "raised_by_paper": true, "how": "Named but not answered"},
+    {"id": "O2", "text": "Government tech failures stem from procurement, funding and management structures, which better shared language alone cannot fix", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "The goal isn't merely incremental improvement", "where": "Proposals"}, {"id": "Q2", "text": "This isn't polished research.", "where": "Closing"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "The technologist-government gap and the call for shared understanding restate well-developed earlier work such as Pahlka's Recoding America and digital-era governance.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Precedents are generic hype cycles and a loose historical analogy rather than working cases of bridging the gap.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "A launch post stating goals (shared vocabulary, step-changes); no mechanism for how either would be built or tested.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 1, "reason": "Names the IT managers' rational resistance but does not answer it, and misses structural causes of failure.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Personal newsletter launch; first-person, series signposting, self-deprecating asides."}
+}

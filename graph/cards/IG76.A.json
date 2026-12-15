@@ -1,0 +1,46 @@
+{
+ "source_id": "IG76", "scorer": "A", "read_depth": "full",
+ "first_public": "2026-03-02", "first_public_basis": "First published on CircleID 2026-03-02; Substack repost 2026-03-03",
+ "claims": [
+  {"id": "C1", "text": "Civil society was included from the start of Internet governance, unlike AI governance",
+   "kind": "empirical", "use": "the main lesson the post says AI governance should take",
+   "verdict": "fits", "note": "ICANN recognised a non-commercial domain name holders constituency within its first year (1999); how much influence it had is disputed.",
+   "sources": [{"url": "https://archive.icann.org/historical-resolution-tracking-feature/1999-05-27-domain-name-supporting-organization-constituency-recognition.html", "title": "ICANN Board resolution on DNSO constituency recognition, 27 May 1999", "date": "1999-05-27", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "The AI summit series (UK, Korea, France, India) has become a government showcase for investment deals rather than governance",
+   "kind": "empirical", "use": "evidence that AI governance lacks a real multistakeholder process",
+   "verdict": "fits", "note": "The New Delhi summit closed with over $200 billion in investment pledges and a nonbinding declaration; observers called it a trade fair, continuing a shift that began in Paris.",
+   "sources": [{"url": "https://fortune.com/2026/02/23/indias-ai-impact-summit-closes-with-the-new-delhi-declaration-and-a-200-billion-boost/", "title": "Fortune, India's AI Impact Summit closes with the New Delhi Declaration and a $200 billion boost", "date": "2026-02-23", "stance": "supports", "read": true}]},
+  {"id": "C3", "ref": "CL-1747", "use": "the US spun off key Internet resources to a private body, a condition AI lacks"},
+  {"id": "C4", "ref": "CL-0412", "use": "the US 'all in' stance prioritises innovation over safeguards"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "McElroy, 21 questions on aligning Internet and AI governance (CircleID)", "url": "", "date": "2026", "relation": "The piece it answers", "found_by": "terms"},
+  {"id": "P2", "title": "Mueller, It's just distributed computing: rethinking AI governance", "url": "", "date": "2024", "relation": "Earlier argument that AI governance should be seen through Internet and computing governance; Mok instead stresses the differences", "found_by": "vocabulary"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0402", "relation": "describes"},
+  {"id": "K2", "ref": "K-0387", "relation": "describes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0056", "kind": "institution", "apt": true, "note": "Bottom-up power-sharing as the lesson, not ICANN as the model"},
+  {"id": "A2", "ref": "PR-0326", "kind": "case", "apt": true, "note": "Start of the government-led AI summit series"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "AI has no scarce, centrally allocated resource like the DNS root or domain fees, so ICANN-style multistakeholderism cannot transfer", "resolved": true, "raised_by_paper": true, "how": "Agrees: proposes learning the bottom-up principle, not copying ICANN"},
+  {"id": "O2", "ref": "OB-0849", "resolved": false, "raised_by_paper": true, "how": "Replies in comments that 'decorative' is relative, without evidence"},
+  {"id": "O3", "ref": "OB-1137", "resolved": false, "raised_by_paper": false, "how": "Corporate capture of AI multistakeholder processes is not discussed"}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "AI is not like the Internet.", "where": "opening argument"},
+  {"id": "Q2", "text": "bottom-up decision-making and the sharing of power", "where": "on the multistakeholder model"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "Restates the familiar case that multistakeholder power-sharing is the transferable lesson, already debated in Internet-to-AI governance writing.", "refs": ["P1", "P2", "K1"]},
+  "anchoring": {"score": 3, "reason": "Reasonable precedents (ICANN, the AI summit series) used carefully, but not developed.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 1, "reason": "Calls for bottom-up power-sharing via 'new methods' without saying what they are.", "refs": ["Q2"]},
+  "resilience": {"score": 2, "reason": "Handles the non-transferability point but leaves performativity and corporate-capture objections open.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Short reflective op-ed; first-person, measured, conversational asides responding to another author."}
+}

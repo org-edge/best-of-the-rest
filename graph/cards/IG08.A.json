@@ -1,0 +1,47 @@
+{
+  "source_id": "IG08", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-12", "first_public_basis": "No date shown on post; inferred from references to Oct 2024 events and an 'upcoming' second Trump administration (Nov 2024 to Jan 2025 window)",
+  "claims": [
+    {"id": "C1", "text": "In September 2024 the ITU approved three 6G standards from the Chinese Academy of Sciences and China Telecom", "kind": "empirical", "use": "Headline evidence that China is winning the next-generation standards race",
+     "verdict": "overstated", "note": "Chinese bodies did secure three ITU items on IMT-2030 scenarios, but the 6G radio standards themselves are not due for approval until about 2030",
+     "sources": [{"url": "https://www.scmp.com/news/china/science/article/3278257/china-sets-some-global-standards-6g-tech-it-looks-towards-next-gen-communications", "title": "SCMP: China sets some global standards for 6G tech", "date": "2024-09-13", "stance": "supports", "read": true},
+                 {"url": "https://www.itu.int/en/mediacentre/Pages/PR-2023-12-01-IMT-2030-for-6G-mobile-technologies.aspx", "title": "ITU: Connecting the world and beyond (IMT-2030 framework)", "date": "2023-12-01", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "China's influence over 5G standards helped Huawei and ZTE dominate global 5G infrastructure", "kind": "causal", "use": "Core causal link from standards-setting to market and security power",
+     "verdict": "overstated", "note": "Analysts found China's technical lead in 5G gave it standards leverage, not mainly the reverse; 5G coordination was the exception, not the rule",
+     "sources": [{"url": "https://cset.georgetown.edu/article/will-china-set-global-tech-standards/", "title": "CSET: Will China set global tech standards?", "date": "2022-03-22", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Chinese-led standards could enable espionage, data theft and strategic dependency", "kind": "causal", "use": "The security stake that justifies a government response",
+     "verdict": "unverifiable", "note": "No mechanism or case is given for how an open published standard, as opposed to vendor equipment, enables espionage",
+     "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Seaman, China and the New Geopolitics of Technical Standardization (IFRI)", "url": "https://www.ifri.org/en/publications/notes-de-lifri/china-and-new-geopolitics-technical-standardization", "date": "2020-01", "relation": "Same thesis on China's state-led standards push and Western response", "found_by": "institution"},
+    {"id": "P2", "title": "ITIF, Mapping the International 5G Standards Landscape and How It Impacts U.S. Strategy", "url": "https://itif.org/publications/2021/11/08/mapping-international-5g-standards-landscape-and-how-it-impacts-us-strategy", "date": "2021-11-08", "relation": "Detailed US-strategy analysis of 5G standards; the post adds no new data", "found_by": "terms"},
+    {"id": "P3", "title": "CSET (Toner et al.), Will China set global tech standards?", "url": "https://cset.georgetown.edu/article/will-china-set-global-tech-standards/", "date": "2022-03-22", "relation": "Prior counter-view that fears are overstated; not engaged", "found_by": "institution"},
+    {"id": "P4", "title": "Takshashila, Navigating the Geopolitics of International Technical Standards for India", "url": "https://takshashila.org.in/content/publications/20211021-navigating-geopolitics-of-international-technical-standards-for-india.html", "date": "2021-10-21", "relation": "Same geopolitics-of-standards framing from a third-country view", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Technical standards as a front in US-China tech rivalry", "description": "Treating international standards-setting (ITU, ISO, IEC, 3GPP) as a strategic contest in which state-led Chinese coordination must be countered by allied, industry-led participation", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US industry-led standards successes (WiFi, USB) under NTTAA 1995 and OMB A-119", "kind": "institution", "apt": true, "note": "Shows the private-led model the post defends works"},
+    {"id": "A2", "name": "Blue Dot Network infrastructure certification", "kind": "institution", "apt": false, "note": "Offered as a model for competing standards, but it certifies project quality, not technical standards, and has had little uptake"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Fears of Chinese standards dominance are overstated: bodies are voluntary and consensus-based, and 5G coordination was an exception", "resolved": false, "raised_by_paper": false, "how": "Not discussed"},
+    {"id": "O2", "text": "More government coordination of standards cuts against the private-sector-led model the post wants to preserve", "resolved": false, "raised_by_paper": false, "how": "Tension noted only implicitly"},
+    {"id": "O3", "text": "Export controls deter US firms from joining standards work with listed Chinese firms", "resolved": true, "raised_by_paper": true, "how": "Cites the July 2024 BIS rule clarifying participation is allowed"},
+    {"id": "O4", "text": "Standards influence follows technical leadership, so SDO presence without a technology lead achieves little", "resolved": false, "raised_by_paper": false, "how": "R&D is recommended but not linked to this point"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the race for standards-setting is about more than just technology", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Restates the geopolitics-of-standards thesis already set out by IFRI, ITIF and others, adding no new mechanism or data.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 2, "reason": "Points to WiFi and USB as working models but leans on Blue Dot, which is not a standards precedent.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "A list of goals (more R&D, participation, allied coordination) with no design for how coordination would work or be funded.", "refs": ["Q1", "O2"]},
+    "resilience": {"score": 2, "reason": "Only the export-control friction is answered; the overstated-threat counterview and the public-private tension are not raised.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Think-tank newsletter prose, short sections and bullet recommendations; mild 'race' drama; no data."}
+}

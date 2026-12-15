@@ -1,0 +1,49 @@
+{
+  "source_id": "DG72", "scorer": "A", "read_depth": "full", "first_public": "2024-12", "first_public_basis": "Upload path 2024/12 on digitalgovernmenthub.org; library lists 2024",
+  "claims": [
+    {"id": "C1", "ref": "CL-1194", "use": "Illustrates the HealthCare.gov failure as the movement's watershed"},
+    {"id": "C2", "ref": "CL-0770", "use": "HealthCare.gov led to USDS and 18F, moving civic tech inside government"},
+    {"id": "C3", "ref": "CL-1411", "use": "Core outsider-to-insider trajectory behind the Progressive Era analogy"},
+    {"id": "C4", "text": "Civic tech organisations grew about 25% a year in the decade to 2012 (Knight Foundation)", "kind": "statistic", "use": "Shows the movement's growth before it moved inside government",
+     "verdict": "fits", "note": "Knight (2013) reports 23% annual growth in civic tech launches since 2008; close to the paper's figure",
+     "sources": [{"url": "https://knightfoundation.org/press/releases/report-more-430-million-invested-tech-organization", "title": "Knight Foundation, Report: more than $430 million invested in civic tech", "date": "2013-12-04", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Code for America received $100 million in 2022", "kind": "statistic", "use": "Shows the movement's scale and philanthropic backing",
+     "verdict": "fits", "note": "$64m from The Audacious Project plus $36m from Blue Meridian, $100m over seven years, announced April 2022",
+     "sources": [{"url": "https://codeforamerica.org/news/audacious-project-investment-to-launch-safety-net-innovation-lab/", "title": "Code for America, Audacious Project investment to launch Safety Net Innovation Lab", "date": "2022-04-12", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Pahlka, Recoding America", "url": "", "date": "2023-06", "relation": "Practitioner account of the same outsider-to-insider shift; the paper adds the Progressive Era framing and coded interviews", "found_by": "institution"},
+    {"id": "P2", "title": "Mergel, Digital service teams in government (Government Information Quarterly)", "url": "", "date": "2019", "relation": "Studied digital service teams as a new government form; the paper frames them as one wing of a wider movement", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Knight Foundation, The Emergence of Civic Tech: Investments in a Growing Field", "url": "https://knightfoundation.org/reports/emergence-of-civic-tech", "date": "2013-12", "relation": "Mapped civic tech as a field from outside government", "found_by": "snowball"},
+    {"id": "P4", "title": "Dunleavy, Margetts et al., Digital Era Governance", "url": "", "date": "2006", "relation": "Earlier account of digital change reshaping public administration, without the movement lens", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Civic tech as a new progressive reform movement", "description": "Civic technologists, like Progressive Era reformers, began as outside critics of government dysfunction and are professionalising inside it, carrying values (user-centred design, equity, transparency) that could reshape public administration", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0743", "relation": "extends"},
+    {"id": "K3", "ref": "K-0371", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0901", "apt": true, "note": "The central analogy: reformers move from outside critics to founders of a profession"},
+    {"id": "A2", "ref": "PR-0602", "apt": true, "note": "Institutional form of the movement inside government"},
+    {"id": "A3", "ref": "PR-0635", "apt": true, "note": "The triggering failure"},
+    {"id": "A4", "ref": "PR-0601", "apt": true, "note": "Used to show the UK model cannot simply be copied under US federalism"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Outsider idealists may burn out on slow change, and institutionalisation may ossify the movement", "resolved": false, "raised_by_paper": true, "how": "Named as a risk only"},
+    {"id": "O2", "ref": "OB-1029", "resolved": false, "raised_by_paper": true, "how": "Notes civic tech may be seen as partisan under polarisation; no answer"},
+    {"id": "O3", "text": "Fourteen elite interviews and an analysis of espoused values cannot show the movement's effect on how government actually works", "resolved": false, "raised_by_paper": true, "how": "The paper calls itself preliminary"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The civic tech movement is emerging largely separate from the traditional study of government.", "where": "Introduction"},
+    {"id": "Q2", "text": "Civic tech could use a rebrand.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "The Progressive Era framing is new, but the outsider-to-insider story is already told by Pahlka and the digital-service-team literature.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Several explicit, apt precedents: Progressive Era reform, USDS and 18F, HealthCare.gov and GDS.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism":  {"score": 2, "reason": "Mainly descriptive; reforms (procurement, data sharing) and a research agenda are listed, not designed.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names the main risks (ossification, partisanship, thin evidence) and resolves none.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Academic working paper with interview quotes and tables; measured and self-aware, with an occasional wry line."}
+}

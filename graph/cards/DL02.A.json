@@ -1,0 +1,46 @@
+{
+  "source_id": "DL02", "scorer": "A", "read_depth": "full", "first_public": "2006-12", "first_public_basis": "Public Administration Review 66(s1) special issue, December 2006",
+  "claims": [
+    {"id": "C1", "text": "Under Porto Alegre's participatory budgeting, running water coverage rose from about 75% to 98% of households", "kind": "statistic", "use": "Main evidence that participation with direct authority can advance justice by redirecting spending to poor neighbourhoods",
+     "verdict": "fits", "note": "World Bank case study gives water and sewer connections rising from 75% (1988) to 98% (1997); before-after figures, no counterfactual (case study undated, cites sources to 2002, so dated c. 2003)",
+     "sources": [{"url": "https://documents.albankaldawli.org/curated/ar/600841468017069677/pdf/514180WP0BR0Bu10Box342027B01PUBLIC1.pdf", "title": "World Bank, Empowerment Case Studies: Participatory Budgeting in Brazil", "date": "2003", "stance": "supports", "read": true},
+                 {"url": "https://www.wri.org/research/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change", "title": "WRI, Porto Alegre: Participatory Budgeting and the Challenge of Sustaining Transformative Change", "date": "2018", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "In Chicago community policing, residents of poorer, higher-crime beats attend beat meetings at higher rates than residents of better-off areas", "kind": "empirical", "use": "Shows open participation need not skew to the advantaged when stakes are high, supporting the justice argument",
+     "verdict": "fits", "note": "NIJ evaluation: attendance highest in low-income, high violent crime and predominantly Black beats, after controls; 12-14% of adults attended",
+     "sources": [{"url": "https://ojp.gov/txtfiles1/nij/179557.txt", "title": "Skogan et al., Public Involvement: Community Policing in Chicago (NIJ)", "date": "2000-09", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Arnstein, A Ladder of Citizen Participation", "url": "", "date": "1969", "relation": "One-dimensional scale of citizen power; Fung splits it into three dimensions and drops its normative ordering", "found_by": "terms"},
+    {"id": "P2", "title": "Rowe and Frewer, A Typology of Public Engagement Mechanisms (Science, Technology & Human Values 30(2))", "url": "https://www.sparc.bc.ca/wp-content/uploads/2020/11/a-typology-of-public-engagement-mechanisms.pdf", "date": "2005", "relation": "Classifies over 100 mechanisms by information flow, participant selection, facilitation and response mode; lacks Fung's authority dimension and the link to legitimacy, justice and effectiveness", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fung and Wright (eds.), Deepening Democracy: Institutional Innovations in Empowered Participatory Governance", "url": "", "date": "2003", "relation": "Author's earlier design principles for empowered participation; the cube generalises beyond empowered forms", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Democracy cube", "description": "Classifies participatory mechanisms on three dimensions (who participates, how they communicate and decide, how much authority they have) and matches designs to legitimacy, justice or effective governance", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0001", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0041", "apt": true, "note": "Porto Alegre participatory budgeting as direct authority serving justice"},
+    {"id": "A2", "name": "Chicago CAPS community policing beat meetings", "kind": "institution", "apt": true, "note": "Lay stakeholders deliberating and co-governing with police"},
+    {"id": "A3", "ref": "PR-0023", "apt": true, "note": "Random selection and preference development without formal authority"},
+    {"id": "A4", "name": "Chicago Local School Councils", "kind": "institution", "apt": true, "note": "Elected lay stakeholders with co-governance powers over schools"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "Prescribes selective recruitment or random selection where representativeness matters, and shows stakes can reverse the skew (CAPS)"},
+    {"id": "O2", "ref": "OB-0407", "resolved": true, "raised_by_paper": true, "how": "Advises co-governance or direct authority where participation targets entrenched injustice, since advisory forums are ignored"},
+    {"id": "O3", "text": "Effective-governance designs draw few intensive participants while justice needs breadth, so one design cannot serve both", "resolved": true, "raised_by_paper": true, "how": "Accepts the trade-off and makes it the design rule: match the mechanism to the priority value"},
+    {"id": "O4", "ref": "OB-0003", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "there is no canonical form of direct participation in modern democratic governance", "where": "Introduction"},
+    {"id": "Q2", "text": "no single participatory design is suited to serving all three values simultaneously", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 4, "reason": "Combines selection (as in Rowe and Frewer) and authority (as in Arnstein) with a communication axis and ties positions to three democratic values, a new analytic instrument rather than a restatement.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 5, "reason": "Each region of the cube is shown with working institutions: Porto Alegre, CAPS, Deliberative Polls, school councils.", "refs": ["A1", "A2", "A3", "A4", "C1", "C2"]},
+    "mechanism":  {"score": 4, "reason": "Gives a usable design rule linking choices on each dimension to the value sought, though it does not set out how to test the mapping.", "refs": ["K1", "Q2", "O3"]},
+    "resilience": {"score": 4, "reason": "Resolves the representativeness, tokenism and value trade-off objections by design prescriptions; leaves sponsor control over the design choice unaddressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain academic prose with a central figure; measured, few intensifiers, occasional memorable line."}
+}

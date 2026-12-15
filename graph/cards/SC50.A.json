@@ -1,0 +1,57 @@
+{
+  "source_id": "SC50", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-09-06", "first_public_basis": "Liberal Currents post date (chapter 6 of The Reconstruction Papers)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1576", "use": "Workforce figures (federal about 2 million vs state 5.5 million and local 14.4 million) ground the claim that states and localities, not Washington, hold administrative capacity"},
+    {"id": "C2", "text": "The US has over 12,000 local police departments and over 13,000 school districts, with wide variation in quality", "kind": "statistic",
+     "use": "Shows the local fragmentation that statewide consolidation is meant to fix",
+     "verdict": "fits", "note": "BJS counts about 12,300 local police departments (2016); the school district count matches standard NCES figures but was not separately checked here",
+     "sources": [
+       {"url": "https://bjs.ojp.gov/library/publications/local-police-departments-2016-personnel", "title": "Local Police Departments, 2016: Personnel (BJS)", "date": "2019", "stance": "supports", "read": true}
+     ]},
+    {"id": "C3", "text": "A 2023 Brennan Center analysis found North Carolina's congressional map could let Democrats win a majority of votes but under 30% of seats", "kind": "statistic",
+     "use": "Evidence that states can entrench minority rule, justifying a federal democratic guarantee",
+     "verdict": "fits", "note": "Brennan Center (27 Oct 2023): solid Democratic vote majority could yield at most 4 of 14 seats",
+     "sources": [
+       {"url": "https://www.brennancenter.org/our-work/analysis-opinion/anatomy-north-carolina-gerrymander", "title": "Anatomy of a North Carolina Gerrymander (Brennan Center)", "date": "2023-10-27", "stance": "supports", "read": true}
+     ]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Grumbach, Laboratories Against Democracy", "url": "", "date": "2022", "relation": "Shows states as sites of democratic backsliding and argues for federal democracy protections; SC50 turns this into a statutory Guarantee Clause package plus state consolidation and fiscal floors", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Chemerinsky, Cases Under the Guarantee Clause Should Be Justiciable (University of Colorado Law Review)", "url": "", "date": "1994", "relation": "Argues the Guarantee Clause can be enforced; SC50 proposes enforcement by statute rather than courts", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Gerken, Federalism All the Way Down (Harvard Law Review)", "url": "", "date": "2010", "relation": "Defends local and sub-state power as a site of minority voice; SC50 argues the opposite and does not engage it", "found_by": "vocabulary"},
+    {"id": "P4", "title": "McCabe (Niskanen Center) on Canadian equalization as a model for US fiscal federalism", "url": "", "date": "2021", "relation": "Source of the unconditional block grant model SC50 adopts", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0612", "relation": "extends"},
+    {"id": "K2", "name": "Statutory enforcement of the Guarantee Clause", "description": "Congress uses Article IV section 4 to require democratic design of state governments by statute: low voting barriers, at least one proportionally elected chamber, runoffs for single-seat offices, and a list of permitted state structures with preclearance", "relation": "proposes"},
+    {"id": "K3", "name": "State absorption of local administration", "description": "States fold local land use, policing and schools into state administrative bodies that can set professional floors and replace officials, while localities keep elected councils with delegated, revocable powers", "relation": "proposes"},
+    {"id": "K4", "name": "Federal per-resident floor for state budgets", "description": "A federal guarantee of minimum per-resident state funding through largely unconditional equalization grants, with states free to tax above it and required to raise floors for poorer localities", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Canadian equalization payments (unconditional transfers)", "kind": "institution", "apt": true, "note": "Working model for the fiscal floor"},
+    {"id": "A2", "name": "Japan's national zoning system", "kind": "institution", "apt": true, "note": "Working centralised land use; the piece notes it also spreads bad policy"},
+    {"id": "A3", "name": "Voting Rights Act preclearance", "kind": "institution", "apt": true, "note": "Federal oversight of state election structures"},
+    {"id": "A4", "name": "Unitary administration in France, the UK and South Korea", "kind": "institution", "apt": true, "note": "Working models of central control of local services"},
+    {"id": "A5", "name": "Hungary's competitive authoritarianism as a comparison for North Carolina and Wisconsin maps", "kind": "analogy", "apt": false, "note": "Gerrymandering is serious, but the comparison with a regime controlling courts, media and elections is strained"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A federal government that has itself abused power cannot be trusted with unitary control", "resolved": true, "raised_by_paper": true, "how": "Targets consolidation at the state level and limits the federal role to democratic and fiscal floors"},
+    {"id": "O2", "text": "Conservatives will resist liberal centralisation that strips local self-government", "resolved": true, "raised_by_paper": true, "how": "Keeps elected local councils with delegated ordinance power"},
+    {"id": "O3", "text": "Federal rules on state government design face Guarantee Clause non-justiciability and a hostile Supreme Court", "resolved": false, "raised_by_paper": true, "how": "Relies on Court expansion or Wyden's approach, which is not a credible near-term path"},
+    {"id": "O4", "ref": "OB-1014", "resolved": false, "raised_by_paper": false, "how": "Not addressed: a future partisan Congress could use the same permitted-structures list and preclearance against democracy"},
+    {"id": "O5", "ref": "OB-1084", "resolved": true, "raised_by_paper": true, "how": "Keeps local councils and ordinance power and allows urban-rural differences in spending"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "strengthen states at the expense of localities", "where": "statement of principles"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on Grumbach's case for federal democracy floors, Guarantee Clause scholarship and the Niskanen equalization idea; the new part is combining statutory state-design rules, state absorption of local administration and a per-resident fiscal floor.", "refs": ["P1", "P2", "P3", "P4", "K2", "K3", "K4"]},
+    "anchoring": {"score": 3, "reason": "Several apt working precedents (Canadian equalization, Japanese zoning, VRA preclearance, unitary states), capped because the Hungary comparison is strained.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Detailed statutory contents and a state-level starting point (California housing), but enactment depends on Court expansion and a Senate supermajority the piece itself doubts.", "refs": ["K2", "K3", "K4", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers federal-overreach, conservative and local-knowledge objections, but leaves the constitutional path and partisan reuse of its tools open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long-form programmatic essay; numbered principles, footnoted data, historical analogies, an appendix of permitted structures, measured but urgent tone."}
+}

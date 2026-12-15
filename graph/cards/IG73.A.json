@@ -1,0 +1,55 @@
+{
+  "source_id": "IG73", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-11", "first_public_basis": "Columbia SIPA Tech & Policy Initiative working paper, November 2016 (presented 30 Nov 2016)",
+  "claims": [
+    {"id": "C1", "ref": "CL-1127", "use": "The IANA transition as a short-term win for multistakeholder governance"},
+    {"id": "C2", "ref": "CL-0835", "use": "WCIT-12 as evidence of a geopolitical split over internet governance"},
+    {"id": "C3", "ref": "CL-0836", "use": "Russia and China as proponents of state-led governance"},
+    {"id": "C4", "text": "In June 2016 China and Russia issued a joint statement backing UN-centred governance of cyberspace and respect for internet sovereignty", "kind": "empirical",
+     "use": "Current evidence of the cyber-sovereignty coalition",
+     "verdict": "fits", "note": "25 June 2016 joint statement calls for respect for countries' internet sovereignty and a code of conduct within the UN framework",
+     "sources": [{"url": "https://www.xinhuanet.com/english/2016-06/26/c_135466187.htm", "title": "Xinhua: China, Russia joint statement on cyberspace", "date": "2016-06-26", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "The Internet contributes more than $4 trillion to the global economy", "kind": "statistic",
+     "use": "Stakes of the contest",
+     "verdict": "fits", "note": "Consistent with BCG's projection of a $4.2 trillion G20 internet economy by 2016; a projection, not a measured figure",
+     "sources": [{"url": "https://www.bcg.com/publications/2012/technology-digital-technology-planning-internet-economy-g20-4-2-trillion-opportunity", "title": "BCG: The Internet Economy in the G-20", "date": "2012-03-19", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "DeNardis, Five Destabilizing Trends in Internet Governance", "url": "https://core.ac.uk/download/159571587.pdf", "date": "2015", "relation": "Same lead author's earlier paper already set out localisation, DNS politics, the US transition and proprietary models as threats to fragmentation; this paper recasts them as a sovereignty-versus-distributed contest", "source_ref": "IG72", "found_by": "graph"},
+    {"id": "P2", "title": "DeNardis, The Global War for Internet Governance", "url": "https://yalebooks.yale.edu/book/9780300181357/the-global-war-for-internet-governance/", "date": "2014-01", "relation": "Same framing of infrastructure control points as sites of geopolitical conflict", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Mueller, Networks and States", "url": "https://mitpress.mit.edu/9780262014595/networks-and-states/", "date": "2010", "relation": "Earlier analysis of states versus transnational networked governance and of the WSIS fights", "found_by": "institution"},
+    {"id": "P4", "title": "Mueller, Will the Internet Fragment? Sovereignty, Globalization and Cyberspace", "url": "https://www.wiley.com/en-us/Will+the+Internet+Fragment-p-9781509501229", "date": "2017", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0402", "relation": "extends"},
+    {"id": "K2", "ref": "K-0388", "relation": "describes"},
+    {"id": "K3", "name": "Cyber sovereignty versus distributed governance", "description": "Internet governance framed as a geopolitical contest between state-centred cyber sovereignty (borders overlaid on infrastructure, UN-centred) and distributed private-sector-led multistakeholder governance, with infrastructure co-option rather than content control as the new battleground", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0656", "apt": true, "note": "Split over extending ITRs to the internet"},
+    {"id": "A2", "ref": "PR-1173", "apt": true, "note": "Start of the transition the paper analyses"},
+    {"id": "A3", "ref": "PR-0841", "apt": true, "note": "Multistakeholder response after Snowden"},
+    {"id": "A4", "name": "Apple-FBI San Bernardino encryption dispute (2016)", "kind": "case", "apt": true, "note": "Encryption as a future choke point"},
+    {"id": "A5", "name": "China's Great Firewall", "kind": "institution", "apt": true, "note": "Working model of state-directed content control"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The IANA transition surrendered the Internet to authoritarian regimes", "resolved": true, "raised_by_paper": true, "how": "Governance is distributed and 'not a single task that can be relinquished'"},
+    {"id": "O2", "text": "Governments have legitimate national security and law-enforcement interests that justify sovereign control", "resolved": false, "raised_by_paper": true, "how": "Concedes sovereignty can trump other considerations in some areas but draws no line"},
+    {"id": "O3", "ref": "OB-0849", "resolved": false, "raised_by_paper": false, "how": "Not engaged: multistakeholder influence is concentrated in a few firms and Western actors"},
+    {"id": "O4", "ref": "OB-0892", "resolved": false, "raised_by_paper": false, "how": "Developing countries' sovereignty and development interests not addressed"},
+    {"id": "O5", "text": "Data localisation can protect privacy by keeping data under domestic law", "resolved": true, "raised_by_paper": true, "how": "Argues concentration makes data harder to protect"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "around the co-option of infrastructure rather than control of content", "where": "on future battles"},
+    {"id": "Q2", "text": "a single system over which control can be wrested", "where": "on the myth of internet governance"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Recasts the lead author's 2014 book and 2015 trends paper, and Mueller's states-versus-networks analysis, as an explicit sovereignty-versus-distributed contest.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Explicit, apt precedents: WCIT-12, the IANA transition, NETmundial, the Great Firewall, Apple-FBI.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Recommendations (preserve multistakeholderism, anticipate choke-point fights, IoT security norms) lack actors, instruments or a path.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the surrender and localisation-for-privacy objections, but leaves legitimate state interests, Global South sovereignty and concentrated multistakeholder power unanswered.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Policy working paper with background, case studies and a numbered four-problem analysis; formal, advocacy-leaning toward the US multistakeholder position."}
+}

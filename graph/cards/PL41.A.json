@@ -1,0 +1,43 @@
+{
+  "source_id": "PL41", "scorer": "A", "read_depth": "full", "first_public": "2022-03-21", "first_public_basis": "EFF Deeplinks post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1332", "use": "Premise that moderation at Big Tech scale cannot be done well (errors across 100+ countries and 1,000+ languages)"},
+    {"id": "C2", "ref": "CL-0969", "use": "Users stay on platforms they dislike because of network effects and switching costs, so exit needs interoperability"},
+    {"id": "C3", "ref": "CL-1549", "use": "The ACCESS Act is offered as a legal route to mandated interoperability"},
+    {"id": "C4", "text": "The EU Digital Markets Act would require the largest platforms, such as Facebook, to let outside services interoperate", "kind": "empirical",
+     "use": "Second legal route the remedy depends on", "verdict": "superseded",
+     "note": "Social-network interoperability was under negotiation at posting; the deal three days later kept only messaging interop and deferred social media to a review",
+     "sources": [{"url": "https://techcrunch.com/2022/03/25/how-europe-has-expanded-its-bid-to-disrupt-big-tech/", "title": "TechCrunch: How Europe has expanded its bid to disrupt Big Tech", "date": "2022-03-25", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Doctorow, Adversarial Interoperability (EFF)", "url": "https://www.eff.org/deeplinks/2019/10/adversarial-interoperability", "date": "2019-10-02", "relation": "Same author's interoperability programme; PL41 applies it to content moderation", "source_ref": "PL40", "found_by": "graph"},
+    {"id": "P2", "title": "Masnick, Protocols, Not Platforms (Knight First Amendment Institute)", "url": "https://knightcolumbia.org/content/protocols-not-platforms-a-technological-approach-to-free-speech", "date": "2019-08", "relation": "Already proposes moving moderation to users and third parties via open protocols; PL41 adds the legal-mandate route", "found_by": "graph"},
+    {"id": "P3", "title": "Fukuyama et al., Middleware for Dominant Digital Platforms (Stanford working group)", "url": "", "date": "2020-11", "relation": "Third-party moderation layers on dominant platforms; PL41 prefers exit to federated services over middleware", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0566", "relation": "extends"},
+    {"id": "K2", "ref": "K-0645", "relation": "extends"},
+    {"id": "K3", "ref": "K-0479", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0762", "apt": true, "note": "DMA interoperability duties as the legal vehicle"},
+    {"id": "A2", "ref": "PR-1240", "apt": true, "note": "Mastodon/Diaspora federation as the working alternative"},
+    {"id": "A3", "ref": "PR-0921", "apt": true, "note": "Email, browsers, phone carriers and Word/Pages files as everyday interoperability"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The better fix is to make platforms moderate better (e.g. Santa Clara Principles), not to build exits", "resolved": true, "raised_by_paper": true, "how": "Argues both: improve platforms, but users should not depend on owners changing"},
+    {"id": "O2", "ref": "OB-1132", "resolved": false, "raised_by_paper": false, "how": "Letting outside services reach friends' content on Facebook revives Cambridge Analytica-style privacy risks; not addressed"},
+    {"id": "O3", "ref": "OB-1430", "resolved": false, "raised_by_paper": false, "how": "Smaller federated servers may let illegal or abusive content escape moderation; not addressed"},
+    {"id": "O4", "ref": "OB-0040", "resolved": false, "raised_by_paper": false, "how": "Security and investment costs of mandated interoperability not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "technological self-determination", "where": "thesis"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Moving moderation closer to users through open protocols and interoperability was already proposed (P2, P3) and by the author earlier (P1); the piece is a clear application to moderation failure.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring":  {"score": 4, "reason": "Apt, working parallels: federated social software, email and carrier interoperability, and live legislation.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Names legislative vehicles and the federation model, but not who sets interface terms, how moderation decisions cross servers, or how abuse is handled.", "refs": ["C3", "C4", "Q1"]},
+    "resilience": {"score": 2, "reason": "Only the 'fix the platforms' objection is answered; privacy, illegal-content and security objections are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conversational advocacy with lists of moderation-failure anecdotes, rhetorical questions and dry asides ('the company formerly known as')."}
+}

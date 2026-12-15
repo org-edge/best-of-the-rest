@@ -1,0 +1,209 @@
+{
+ "first_public": "2023-04-19",
+ "first_public_basis": "Substack post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Federal spending is about 25% of GDP while tax revenue is about 20%",
+   "kind": "statistic",
+   "use": "Grounds the urgency of reform",
+   "verdict": "fits",
+   "note": "CBO: FY2022 outlays 25.1% and revenues 19.6% of GDP",
+   "sources": [
+    {
+     "url": "https://www.cbo.gov/system/files/2023-03/58888-Budget-Infographic.pdf",
+     "title": "CBO, The Federal Budget in Fiscal Year 2022",
+     "date": "2023-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "US federal debt has passed $31 trillion",
+   "kind": "statistic",
+   "use": "Grounds the urgency of reform",
+   "verdict": "fits",
+   "note": "Passed $31 trillion in October 2022",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/news/national-debt-at-record-31-trillion-treasury-says",
+     "title": "National debt at record $31 trillion (CBS News)",
+     "date": "2022-10-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The Hoover Commissions' recommendations were partly implemented, showing reform commissions can reshape agencies",
+   "kind": "precedent",
+   "use": "Main evidence that the commission model can work",
+   "verdict": "fits",
+   "note": "A 1955 study found 116 of 273 first-commission recommendations fully and 80 more mostly or partly implemented",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Hoover_Commission",
+     "title": "Hoover Commission (Wikipedia)",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Commission on Organization of the Executive Branch (first Hoover Commission)",
+   "url": "https://en.wikipedia.org/wiki/Hoover_Commission",
+   "date": "1947",
+   "relation": "Same device of a presidential commission to redesign agencies; cited",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Executive Order 13781, Comprehensive Plan for Reorganizing the Executive Branch",
+   "url": "https://ballotpedia.org/Trump_administration_proposed_agency_reorganization",
+   "date": "2017-03-13",
+   "relation": "OMB-led agency-by-agency review producing executive and legislative reorganisation proposals; most needing Congress were not enacted; not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "President's Private Sector Survey on Cost Control (Grace Commission)",
+   "url": "",
+   "date": "1982",
+   "relation": "Earlier agency-by-agency task forces for savings; not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "National Performance Review (Reinventing Government)",
+   "url": "",
+   "date": "1993",
+   "relation": "Cited and dismissed",
+   "found_by": "terms"
+  },
+  {
+   "id": "P5",
+   "title": "Department of Government Efficiency (DOGE)",
+   "url": "",
+   "date": "2025-01",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Agency-by-agency presidential reform commissions under a strong OMB director",
+   "description": "A new president appoints a one-year, well-staffed commission for each federal agency (reform-minded former officials, no lobbyists, bipartisan House members) to set a mission vision and list regulatory changes possible without Congress and those needing legislation",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Hoover Commissions (1947-49, 1953-55)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Partly implemented redesigns"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0828",
+   "apt": true,
+   "note": "Cited and dismissed as slogan-driven"
+  },
+  {
+   "id": "A3",
+   "name": "9/11 Commission and the Patriot Act",
+   "kind": "case",
+   "apt": false,
+   "note": "The Patriot Act (Oct 2001) predates the 9/11 Commission (2002-04), so it is not a commission result"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Reform commission reports usually gather dust without implementation",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Relies on a strong OMB director and presidential backing, with no route past Congress"
+  },
+  {
+   "id": "O2",
+   "text": "Most structural changes need Congress, which left past presidential reorganisation plans unenacted",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1029",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "A partisan secondary mission (removing DEI) invites reversal by the next administration; not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "gather dust",
+   "where": "commissions paragraph"
+  },
+  {
+   "id": "Q2",
+   "text": "Patriot Act, anyone?",
+   "where": "commissions paragraph"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the Hoover and Grace commission device and the 2017 OMB-led agency-by-agency review; the per-agency outsider commission is a small variation.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Hoover and the NPR are apt, but the 9/11 Commission example is misattributed.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "Q2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Membership, duration, tasks and leadership are sketched; how outputs become law or are enforced is missing.",
+   "refs": [
+    "K1",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "The author names the gather-dust problem but answers none of the objections, including Congress and reversal.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Opinionated first-person blog; anecdote, asides, rhetorical questions, partisan framing; human-typical."
+ },
+ "source_id": "SC22",
+ "scorer": "A",
+ "read_depth": "full"
+}

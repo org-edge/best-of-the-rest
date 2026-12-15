@@ -1,0 +1,198 @@
+{
+ "source_id": "IG25",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-12-08",
+ "first_public_basis": "draft-nottingham-avoiding-internet-centralization-00 (IETF archive); read as draft-14 / RFC 9518",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1174",
+   "use": "Shows distributed consensus systems still centralise, a key limit of decentralisation"
+  },
+  {
+   "id": "C2",
+   "text": "Federated, openly standardised services such as email have nevertheless concentrated in a few large providers",
+   "kind": "empirical",
+   "use": "Main evidence that open federated protocols do not by themselves keep functions decentralised",
+   "verdict": "fits",
+   "note": "UCSD IMC 2021 study: Google and Microsoft handled about 39% of popular domains' mail, rising since 2017",
+   "sources": [
+    {
+     "url": "https://cse.ucsd.edu/node/2426",
+     "title": "UCSD, Who's Got Your Mail? Google and Microsoft, Mostly (IMC 2021)",
+     "date": "2021-12-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Tussle in Cyberspace: Defining Tomorrow's Internet (Clark, Wroclawski, Sollins, Braden)",
+   "url": "",
+   "date": "2002",
+   "relation": "Already argues protocols should be designed for choice and to let competing interests play out; the draft turns this into specific anti-centralisation guidance for standards bodies",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "End-to-End Arguments in System Design (Saltzer, Reed, Clark)",
+   "url": "",
+   "date": "1984",
+   "relation": "Design principle keeping function at the endpoints, which the draft's limits on intermediaries echo",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Internet Society Global Internet Report: Consolidation in the Internet Economy",
+   "url": "",
+   "date": "2019",
+   "relation": "Documents consolidation across Internet layers and its drivers; the draft adds what standards bodies can and cannot do about it",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Centralisation-aware standards design (enable, not enforce, decentralisation)",
+   "description": "Standards bodies cannot prevent centralisation driven by market forces, but can design protocols that limit intermediaries' power, enable switching, standardise widely used proprietary functions, encrypt boundaries and leave enforcement to regulators",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0514",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0936",
+   "apt": true,
+   "note": "Mining-pool concentration as the case of a decentralised design centralising"
+  },
+  {
+   "id": "A2",
+   "name": "Email and XMPP federation concentrating in practice",
+   "kind": "case",
+   "apt": true,
+   "note": "Federation lowers switching costs but operators can still dominate or refuse to interoperate"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0056",
+   "apt": true,
+   "note": "Operational governance of necessary central functions, open to capture"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0762",
+   "apt": true,
+   "note": "Legal mandate as the enforcement complement to interoperability standards"
+  },
+  {
+   "id": "A5",
+   "name": "Oblivious DNS over HTTPS (splitting observation from content)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Protocol design that limits what any one intermediary can see"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Refusing to standardise a function prevents it from being centralised",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows nearly all protocols can be deployed centrally; withholding a standard only cedes the function to proprietary designs"
+  },
+  {
+   "id": "O2",
+   "text": "Open interoperable standards remove vendors' incentive to invest and participate",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues competition moves to other parts of the value chain once a protocol is commoditised"
+  },
+  {
+   "id": "O3",
+   "text": "Governance bodies set up to run necessary central functions can be captured by the interests they govern",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; advises reuse of existing bodies but offers no safeguard"
+  },
+  {
+   "id": "O4",
+   "text": "Centralisation is driven mainly by economies of scale and market forces, so standards-level measures have only marginal effect",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded as the premise; relies on regulators to do the rest"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-1045",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes participation barriers that favour large firms and calls for broader participation, without a mechanism"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "decentralized technology alone does not guarantee decentralized outcomes",
+   "where": "Section 3"
+  },
+  {
+   "id": "Q2",
+   "text": "merely withholding it cannot prevent centralization",
+   "where": "Section 4"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Builds on tussle-aware and end-to-end design ideas and consolidation reports; its distinctive step is a concrete set of anti-centralisation duties for standards bodies.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working cases: email and XMPP federation, Bitcoin pools, ICANN governance, ODoH and the DMA.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Eight design recommendations that working groups can apply, but no test of whether they change outcomes and enforcement is left to regulators.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the 'don't standardise' and incentive objections, but capture of governance bodies and of the IETF itself are named and left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Measured, numbered sections, formal IETF register with frequent hedging; human-typical, no drama."
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "source_id": "SC82", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-08", "first_public_basis": "Brookings/AEI report, August 2025",
+  "claims": [
+    {"id": "C1", "ref": "CL-1511", "use": "US infrastructure costs more than in peer countries, partly because of weak in-house capacity: the problem the list addresses"},
+    {"id": "C2", "text": "Philadelphia's I-95 reopened 12 days after its June 2023 collapse, helped by an emergency declaration that set aside normal procedures", "kind": "case",
+     "use": "proof that relief from ordinary rules plus focused capacity can deliver fast",
+     "verdict": "fits", "note": "Collapse 11 June, reopening 23 June 2023. The emergency declaration let the state skip normal bidding, and permits came in days.",
+     "sources": [{"url": "https://www.pa.gov/governor/newsroom/2023-press-releases/governor-shapiro-reopens-i-95-in-philadelphia-twelve-days-after-.html", "title": "Governor Shapiro Reopens I-95 in Philadelphia Twelve Days After Collapse", "date": "2023-06-23", "stance": "supports", "read": true},
+                 {"url": "https://www.insurancejournal.com/news/east/2023/06/29/727738.htm", "title": "'Small Miracle': How the I-95 Bridge Reopened Just 12 Days After Fiery Collapse", "date": "2023-06-29", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Build America Bonds (2009) drew investors outside the tax-exempt market, such as pension funds and foreigners, and lowered issuers' borrowing costs", "kind": "empirical",
+     "use": "the basis for offering direct-pay bonds to listed projects",
+     "verdict": "fits", "note": "Ang, Bhansali and Xing: BABs saved issuers about 54 basis points and drew investors who pay no US individual income tax",
+     "sources": [{"url": "https://www.nber.org/digest/sep10/build-america-bonds", "title": "NBER Digest: Build America Bonds (Ang, Bhansali, Xing, w16008)", "date": "2010-09-01", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Buy America procurement rules cost about $250,000 per job created", "kind": "statistic",
+     "use": "the cost case for exempting listed projects from Buy America",
+     "verdict": "fits", "note": "PIIE (Hufbauer and Jung 2020): over $250,000 a year per job 'saved', called a lowball estimate",
+     "sources": [{"url": "https://www.piie.com/blogs/trade-and-investment-policy-watch/2020/high-taxpayer-cost-saving-us-jobs-through-made-america", "title": "PIIE, The high taxpayer cost of saving US jobs through 'Made in America'", "date": "2020-08-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Building Canada Act (Bill C-5): schedule of national-interest projects with exemptions from federal laws", "url": "https://laws.justice.gc.ca/eng/acts/B-9.89/FullText.html", "date": "2025-06", "relation": "a legislated short list of designated projects with statutory exemptions, enacted two months earlier; the report does not discuss it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "FAST-41 (Fixing America's Surface Transportation Act, Title 41) covered projects", "url": "https://www.permits.performance.gov/projects/fast-41-covered", "date": "2015-12", "relation": "special permitting coordination for designated projects, but no exemptions, bonds or staff surge", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Infrastructure Australia, Infrastructure Priority List", "url": "", "date": "2016-02", "relation": "an expert-curated national priority list, without legal exemptions or a binding vote", "found_by": "institution"},
+    {"id": "P4", "title": "Liscow, State Capacity for Building Infrastructure", "url": "", "date": "2024-11", "relation": "diagnosed infrastructure cost as a state-capacity problem (personnel, procedure, tools)", "source_ref": "SC09", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Congressional priority list for infrastructure", "description": "Congress votes up or down, BRAC-style under a closed rule, on a short list of nationally important early-stage projects proposed by the Transportation Secretary against set criteria; listed projects get seconded federal engineers and planners, direct-pay bonds and case-by-case regulatory exemptions, as demonstrations for wider reform", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0466", "relation": "extends"},
+    {"id": "K3", "ref": "K-0446", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Base Realignment and Closure (BRAC) closed-list vote", "kind": "institution", "apt": true, "note": "an all-or-nothing vote that overcame parochial opposition; differs in that BRAC allocates losses while the list allocates gains"},
+    {"id": "A2", "ref": "PR-0795", "apt": true, "note": "demonstrates speed under procedural relief"},
+    {"id": "A3", "name": "Building Chips in America Act (2023) NEPA exemption for federally funded fabs", "kind": "institution", "apt": true, "note": "Congress granting targeted environmental-review exemptions"},
+    {"id": "A4", "name": "Infrastructure Australia, Infrastructure Ontario and the UK National Infrastructure Commission", "kind": "institution", "apt": true, "note": "national bodies that prioritise projects"},
+    {"id": "A5", "name": "Obama administration's 2011 expedited permitting of 14 projects", "kind": "case", "apt": true, "note": "earlier executive fast-tracking of a short list"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A priority list becomes pork-barrel logrolling", "resolved": true, "raised_by_paper": true, "how": "closed rule, criteria and a short list limit earmarking"},
+    {"id": "O2", "text": "Special treatment for a few projects reduces pressure for broad reform", "resolved": true, "raised_by_paper": true, "how": "visible successes strengthen the case for general reform"},
+    {"id": "O3", "text": "Exemptions from NEPA, Buy America and Davis-Bacon weaken environmental and labour protections", "resolved": false, "raised_by_paper": true, "how": "argues exemptions expose costs; does not show the protections' benefits are kept"},
+    {"id": "O4", "text": "A partisan Secretary could use selection to reward allied jurisdictions or punish opponents", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "text": "Exemptions invite litigation that delays listed projects anyway", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Designated-project fast tracks exist (FAST-41, Infrastructure Australia's list), and Canada's Building Canada Act legislated a scheduled list with exemptions two months earlier. New here: a BRAC-style closed vote bundled with a capacity surge and direct-pay bonds.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents: BRAC, I-95, the chip-fab NEPA exemption, and foreign infrastructure bodies. The BRAC analogy flips from losses to gains, which weakens it somewhat.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "Selection, vote, staffing, financing and exemption pieces are specified and tied together, and a list is itself a pilot. The selection criteria and exemption procedure are left open.", "refs": ["K1", "C3", "A1"]},
+    "resilience": {"score": 3, "reason": "Answers the pork and crowd-out objections but leaves the protection trade-offs, partisan selection and litigation risk open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Lucid legal-policy paper; plain prose, heavily footnoted, methodical objection-and-response structure."}
+}

@@ -1,0 +1,56 @@
+{
+  "source_id": "DL05", "scorer": "A", "read_depth": "full",
+  "first_public": "2006", "first_public_basis": "Integrated Assessment Journal 6(2), 2006; no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "In the 1999 Australian Deliberative Poll on the republic referendum, support for a republic rose from 57% to 73% after deliberation", "kind": "statistic",
+     "use": "key example that deliberation changes considered opinion on a real public decision", "verdict": "fits",
+     "note": "Stanford CDD release reports 57% to 73%; the referendum itself failed 55-45, which the paper does not dwell on",
+     "sources": [{"url": "https://deliberation.stanford.edu/news/deliberative-pollingr-referendum-make-australia-republic", "title": "Stanford CDD, Deliberative Polling on the referendum to make Australia a republic", "date": "1999-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Eight Texas utility Deliberative Polls (1996-98) raised willingness to pay more for renewables (52% to 84%) and conservation, and Texas then became a leading renewable-energy state", "kind": "causal",
+     "use": "the strongest case that deliberative consultation shapes real policy outcomes", "verdict": "fits",
+     "note": "NREL 2003: much higher share willing to pay after events; utilities put preferences into resource plans; 1,000+ MW of renewables built; NREL says polls were not the sole cause, and Fishkin does not claim sole cause",
+     "sources": [{"url": "https://www.nrel.gov/docs/fy03osti/33177.pdf", "title": "NREL, Listening to Customers: How Deliberative Polling Helped Build 1,000 MW of New Renewable Energy Projects in Texas", "date": "2003-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fishkin, deliberative opinion poll proposal (Atlantic Monthly 1988) and Democracy and Deliberation (1991)", "url": "https://participedia.net/method/147", "date": "1988-08",
+     "relation": "the Deliberative Poll and its rationale (random sample, refined opinion) are the author's own earlier work; this paper adds the who/what typology of consultation methods", "found_by": "terms"},
+    {"id": "P2", "title": "Ackerman, Deliberation Day (The American Prospect; book with Fishkin 2004)", "url": "https://prospect.org/2003/12/11/smarter-public-deliberation-day/", "date": "2003-12",
+     "relation": "Deliberation Day as a national pre-election holiday was already proposed; the paper restates it as the 'everyone, refined' cell", "found_by": "terms"},
+    {"id": "P3", "title": "Dahl, Democracy and Its Critics (minipopulus; criteria of political equality)", "url": "https://www.gsood.com/research/papers/DahlSays.pdf", "date": "1989",
+     "relation": "earlier proposal of a randomly selected deliberating body and the equality/enlightened-understanding criteria that underlie the paper's inclusiveness/thoughtfulness test", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0001", "relation": "describes"},
+    {"id": "K2", "ref": "K-0002", "relation": "describes"},
+    {"id": "K3", "name": "Who/what typology of public consultation", "description": "Classifies consultation methods by how participants are selected (self-selected, non-random, random, everyone) and whether opinion is raw or refined by deliberation, arguing only random-and-refined designs are both inclusive and thoughtful", "relation": "proposes"},
+    {"id": "K4", "name": "Deliberation Day", "description": "A national holiday before major elections on which all voters deliberate in small local groups and plenaries, paid to attend", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0023", "kind": "institution", "apt": true, "note": "the paper's own working method, run many times"},
+    {"id": "A2", "name": "Australian republic referendum Deliberative Poll (1999)", "kind": "case", "apt": true, "note": "deliberation on a live national decision"},
+    {"id": "A3", "name": "Texas utility Deliberative Polls (1996-98)", "kind": "case", "apt": true, "note": "consultation tied to regulated resource planning"},
+    {"id": "A4", "name": "Quota-sampling poll failures (US 1948, UK 1992)", "kind": "case", "apt": true, "note": "shows non-random samples distort raw opinion"},
+    {"id": "A5", "name": "Spartan shout-voting vs Athenian lot (SLOPs analogy)", "kind": "analogy", "apt": true, "note": "self-selected acclamation versus random selection"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Open, self-selected consultation is dominated by intense or organised interests", "resolved": true, "raised_by_paper": true, "how": "random sampling removes self-selection and capture"},
+    {"id": "O2", "text": "Polls record 'non-attitudes' and uninformed opinion", "resolved": true, "raised_by_paper": true, "how": "deliberation with balanced materials produces informed, measured change"},
+    {"id": "O3", "text": "Deliberative results are counterfactual: the uninvolved public does not share them, so their authority is unclear", "resolved": false, "raised_by_paper": true, "how": "acknowledged; Deliberation Day offered as the long-run answer"},
+    {"id": "O4", "text": "Panel and Hawthorne effects: participants change because they are studied and attended to, not because they learn", "resolved": false, "raised_by_paper": true, "how": "noted for online panels (attrition, sensitisation) but not tested"},
+    {"id": "O5", "text": "Deliberation Day is very costly and needs large participation incentives", "resolved": false, "raised_by_paper": true, "how": "acknowledged, not costed"},
+    {"id": "O6", "text": "Organisers control the agenda and briefing materials, so they can frame outcomes; group discussion may polarise", "resolved": false, "raised_by_paper": false, "how": "balanced materials asserted but no independent check described"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a picture of counterfactual yet more informed opinion", "where": "Deliberative Polling section"},
+    {"id": "Q2", "text": "Deliberative Polling achieves inclusiveness through a form of political equality", "where": "Typology discussion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The Deliberative Poll (P1) and Deliberation Day (P2) predate the paper; the new element is the selection-by-refinement typology (K3), a modest reframing of the author's earlier work and Dahl's criteria (P3).", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Several apt working cases (Australia, Texas, many Deliberative Polls) plus apt negative cases from polling history.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "The Deliberative Poll is a fully specified, repeatedly piloted procedure with pre/post measurement; Deliberation Day is sketched with less detail on cost and uptake.", "refs": ["A1", "K4", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers capture and non-attitude objections, names the counterfactual-authority, panel-effect and cost objections without resolving them, and misses organiser framing.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Plain academic exposition built around a 2x4 table; numerous before/after percentages; occasional classical allusion (Sparta vs Athens)."}
+}

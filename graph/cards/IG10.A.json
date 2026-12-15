@@ -1,0 +1,35 @@
+{
+  "source_id": "IG10", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-07-29", "first_public_basis": "Substack post date (modified 2023-01-23)",
+  "claims": [
+    {"id": "C1", "text": "Through contracts and policies, ICANN and VeriSign hold near-absolute power over the root zone and a multi-billion-dollar global economy, with too little transparency or accountability", "kind": "causal",
+     "use": "the post's whole thesis and the reason for the newsletter",
+     "verdict": "overstated", "note": "Verisign is root zone maintainer and .com registry and ICANN runs IANA functions, but root service is spread across 12 operators and .com pricing was then capped under the NTIA agreement; 'near-absolute' stretches a real concentration. The post's aside that the root zone file is encrypted is wrong (it is DNSSEC-signed and public) but not load-bearing.",
+     "sources": [{"url": "https://www.icann.org/resources/pages/rssac-faq-2018-03-05-en", "title": "ICANN RSSAC FAQ: root server identities, operators and root zone maintainer", "date": "2018-03", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Mueller, Ruling the Root: Internet Governance and the Taming of Cyberspace", "url": "", "date": "2002", "relation": "Full account of how control of the root created institutional power and weak accountability at ICANN; the post restates the concern without adding analysis", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Froomkin, Wrong Turn in Cyberspace: Using ICANN to Route Around the APA and the Constitution", "url": "", "date": "2000", "relation": "Legal critique of ICANN's accountability deficit", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0407", "relation": "describes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"}
+  ],
+  "precedents": [],
+  "objections": [
+    {"id": "O1", "text": "Root and .com operations are distributed and constrained by contracts, NTIA oversight and ICANN's post-2016 accountability mechanisms, so power is not near-absolute", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O2", "ref": "OB-0849", "resolved": false, "raised_by_paper": false, "how": "Implied but not argued"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "sunlight is the best of disinfectants", "where": "Body"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Restates the long-standing critique of ICANN's concentrated, weakly accountable control of the root.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 1, "reason": "No precedents or comparisons are offered.", "refs": ["K2"]},
+    "mechanism": {"score": 1, "reason": "Only a call for transparency through the newsletter itself; no mechanism.", "refs": ["Q1"]},
+    "resilience": {"score": 1, "reason": "No objections considered; the existing checks on ICANN and Verisign are ignored.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "About 250-word launch post for a newsletter; manifesto tone, sweeping adjectives, a Brandeis quote and a subscription pitch."}
+}

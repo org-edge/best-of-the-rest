@@ -1,0 +1,190 @@
+{
+ "source_id": "DX41",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-03-03",
+ "first_public_basis": "IMF Finance & Development web article date (March 2026 issue)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0156",
+   "use": "reused check: counts of ID, payment and data-exchange systems show widespread but fragmented DPI (article calls them programmes/platforms)"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0159",
+   "use": "reused check: Aadhaar e-KYC cost reduction as the economic case for DPI"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0016",
+   "use": "reused check: PPP shows the cost of lacking targeting infrastructure in a crisis"
+  },
+  {
+   "id": "C4",
+   "text": "Only about half of national ID systems are used by more than two public services",
+   "kind": "statistic",
+   "use": "core evidence that DPI is under-reused because no one coordinates investment",
+   "verdict": "unverifiable",
+   "note": "Attributed to the UCL mapping; not found in the public summary of the 2025 State of DPI report.",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Vasconcellos, Eaves, Coyle et al., The role of finance ministries in supporting DPI (CABRI session slides)",
+   "url": "https://www.cabri-sbo.org/uploads/files/Documents/Session-6-The-role-of-finance-ministries-in-supporting-DPI_2024-11-25-101932_uwci.pdf",
+   "date": "2024-11",
+   "relation": "Same authors' earlier case: MoF veto over duplicate IT, DPI as shared means to many ends, call for MoF protagonism. The article adds the evaluator/coordinator/implementer spectrum and country cases.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P2",
+   "title": "Brett Frischmann, Infrastructure: The Social Value of Shared Resources",
+   "url": "",
+   "date": "2012",
+   "relation": "Demand-side theory of infrastructure the article applies to software.",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Eaves et al., Digital public infrastructure: framework, conceptualisation and measurement (UCL IIPP)",
+   "url": "https://www.ucl.ac.uk/bartlett/publications/2025/jan/digital-public-infrastructure-framework-conceptualisation-and-measurement",
+   "date": "2025-01",
+   "relation": "The authors' measurement framework behind the mapping figures.",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0010",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Finance ministry as DPI steward",
+   "description": "Finance ministries use budget, appraisal and procurement powers along a spectrum (evaluator, coordinator/enforcer, implementer) to turn siloed IT spending into shared digital infrastructure",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Uganda programmatic IT budgeting with national IT regulator clearance of procurement",
+   "kind": "institution",
+   "apt": true,
+   "note": "Direct example of the coordinator/enforcer role."
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0114",
+   "apt": true,
+   "note": "Incremental growth from one use case."
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0017",
+   "apt": true,
+   "note": "Shared service subject to appraisal and financing debate."
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Economic case for DPI."
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0013",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "One line: treat DPI as a public asset and guard against surveillance."
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O3",
+   "text": "DPI returns are indirect and long-delayed, so they cannot be justified under standard investment appraisal",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for appraisal beyond cost-benefit analysis and early visible wins, without a method."
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We're goalkeepers, not strikers.",
+   "where": "barriers (official quoted)"
+  },
+  {
+   "id": "Q2",
+   "text": "a graveyard of pilot projects too fragmented and expensive to sustain",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Largely restates the authors' 2024 finance-ministry case and Frischmann's infrastructure theory; the three-role spectrum is the main addition.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt working examples of each role: Uganda's budget and procurement gate, CamDX, GOV.UK shared services, Aadhaar.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Names concrete levers (public investment management, programmatic budgets, procurement clearance, multiyear maintenance funding) but not how a ministry acquires the authority or how appraisal would work.",
+   "refs": [
+    "K3",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Surveillance and appraisal problems are mentioned without answers; thin causal evidence and state capture are not addressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Magazine policy prose; crisp, quotable official lines, even paragraphs, lists of roles and recommendations."
+ }
+}

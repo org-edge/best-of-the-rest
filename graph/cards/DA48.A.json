@@ -1,0 +1,44 @@
+{
+  "source_id": "DA48", "scorer": "A", "read_depth": "full", "first_public": "2015-01-29", "first_public_basis": "Common Crawl blog post date",
+  "claims": [
+    {"id": "C1", "text": "In May 2013 the White House issued an Open Data Policy making federal data open and machine-readable by default, backed by Project Open Data", "kind": "empirical", "use": "Evidence of federal momentum that local and state policy should follow",
+     "verdict": "fits", "note": "Executive Order 13642 and OMB M-13-13 issued 9 May 2013, referencing Project Open Data best practice",
+     "sources": [{"url": "https://creativecommons.org/2013/05/10/obama-issues-executive-order-in-support-of-open-data/", "title": "Creative Commons: Obama issues executive order in support of open data", "date": "2013-05-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Only about nine US states have formal open data policies, while about two dozen have informal policies or portals", "kind": "statistic", "use": "The gap that motivates the call for formal policies",
+     "verdict": "fits", "note": "Center for Data Innovation (Aug 2014) counted ten states with policies by order or law and 24 with portals; consistent with the cited 2015 figure",
+     "sources": [{"url": "https://datainnovation.org/2014/08/state-open-data-policies-and-portals/", "title": "Center for Data Innovation: State Open Data Policies and Portals", "date": "2014-08-18", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Open government data shifts government culture toward collaboration, innovation and transparency", "kind": "causal", "use": "The 'why it matters' case for releasing data",
+     "verdict": "overstated", "note": "Asserted without evidence; by 2012 Yu and Robinson showed reusable data publication can occur without added transparency or accountability",
+     "sources": [{"url": "https://blog.citp.princeton.edu/2012/02/29/new-ambiguity-open-government", "title": "Yu and Robinson, The New Ambiguity of 'Open Government' (CITP blog)", "date": "2012-02-29", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Sunlight Foundation, Guidelines for Open Data Policies (v1)", "url": "https://sunlightfoundation.com/opendataguidelines/1-0/", "date": "2012-06-29", "relation": "Already set out policy provisions specifying datasets, machine-readable formats and timely release; the post restates this call", "found_by": "institution"},
+    {"id": "P2", "title": "Yu and Robinson, The New Ambiguity of 'Open Government'", "url": "https://blog.citp.princeton.edu/2012/02/29/new-ambiguity-open-government", "date": "2012-02-29", "relation": "Prior critique separating open data from accountability; not engaged", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Pairing government open data with web crawl corpora", "description": "Combining released government datasets with open web crawl data (e.g. Common Crawl) for teaching, research and civic or commercial projects", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0640", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US Open Data Policy (EO 13642, OMB M-13-13) and Project Open Data (2013)", "kind": "institution", "apt": true, "note": "Federal model for formal release policy"},
+    {"id": "A2", "name": "City chief data officers in San Francisco and Los Angeles", "kind": "institution", "apt": true, "note": "Local leadership roles institutionalising open data"},
+    {"id": "A3", "ref": "PR-1280", "apt": true, "note": "The early open data movement the post celebrates"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1641", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: impact is asserted, not shown"},
+    {"id": "O2", "ref": "OB-1580", "resolved": false, "raised_by_paper": false, "how": "Funding for formal policies not discussed"},
+    {"id": "O3", "text": "Publishing reusable data does not by itself make government more transparent or accountable", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "There is not much that a data analyst can do with a PDF.", "where": "Data-format section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The call for formal policies on type, format and frequency restates the Sunlight Foundation guidelines; pairing with Common Crawl is a small new application.", "refs": ["P1", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable, apt US federal and city precedents, used as illustration.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "A list of goals: adopt policies soon and combine datasets, with no design for how.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 1, "reason": "Raises no objections; impact, funding and the open-data-versus-accountability critique are all left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, upbeat advocacy blog with hyperlink-heavy paragraphs and conversational touches; promotional of the host organisation."}
+}

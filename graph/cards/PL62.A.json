@@ -1,0 +1,48 @@
+{
+  "source_id": "PL62", "scorer": "A", "read_depth": "full",
+  "first_public": "2025", "first_public_basis": "Stanford Law & Policy Review vol. 36 (2025); no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "Amazon has about 40% of US e-commerce but only about 4% of US retail commerce", "kind": "statistic",
+     "use": "Opening evidence that an 'e-commerce' market definition inflates platform power",
+     "verdict": "fits", "note": "eMarketer/Insider Intelligence (citing Marketplace Pulse) gives about 40% of US e-commerce and 4% of US retail sales in 2023",
+     "sources": [{"url": "https://contentstorage-na1.emarketer.com/ef4e170920a6e5945fb5a19749b6c3b4/Amazon_accounted_for_40_of_ecommerce_sales_4_of_retail_sales_in_2023_eMarketer.pdf", "title": "Amazon accounted for 40% of ecommerce sales, 4% of retail sales in 2023 (eMarketer)", "date": "2024-04-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Amazon has been the lowest-priced retailer for seven years, and Walmart matched its prices on identical items 70% of the time", "kind": "statistic",
+     "use": "Evidence that online markets are as competitive as offline ones",
+     "verdict": "fits", "note": "Profitero's 2023 Price Wars study reports both figures; low prices alone do not settle seller-side power",
+     "sources": [{"url": "https://www.profitero.com/press/amazon-and-walmart-solidify-their-price-leadership-heading-into-the-holidays", "title": "Amazon and Walmart Solidify Their Price Leadership Heading Into the Holidays (Profitero)", "date": "2023-11-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Antitrust and Platform Monopoly (Hovenkamp)", "url": "https://www.yalelawjournal.org/pdf/130.Hovenkamp_mawopj7e.pdf", "date": "2021", "relation": "The author's earlier treatment of platform market definition and remedies; this piece extends it to a single online-offline market", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Matchmakers: The New Economics of Multisided Platforms (Evans and Schmalensee)", "url": "", "date": "2016", "relation": "Shows platforms compete with non-platform businesses, the point made against Amex", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Amazon's Antitrust Paradox (Khan)", "url": "", "date": "2017-01", "relation": "Opposing structuralist account of Amazon's power; not cited or engaged", "found_by": "vocabulary"},
+    {"id": "P4", "title": "United States v. E. I. du Pont de Nemours (Cellophane)", "url": "", "date": "1956", "relation": "Source of the cellophane fallacy the article applies to online substitution", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Single online-offline market with product-specific market power", "description": "Treat online and offline sellers as one marketplace and assess market power product by product with the hypothetical monopolist test, rather than defining an 'e-commerce' or platform-only market", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0418", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0520", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0810", "apt": true, "note": "Criticised: the Amex dicta treats a factual question of substitution as law"},
+    {"id": "A2", "name": "Philadelphia Taxi v. Uber (3d Cir. 2018)", "kind": "case", "apt": true, "note": "Platform and non-platform rivals competing"},
+    {"id": "A3", "name": "FTC v. Amazon (W.D. Wash. 2024) market definition ruling", "kind": "case", "apt": true, "note": "Example of a court accepting an 'online superstore' market with little analysis"},
+    {"id": "A4", "ref": "PR-0271", "apt": true, "note": "Shows market power attaches to products (search), not to firms"},
+    {"id": "A5", "name": "Bricks-and-clicks convergence (Amazon-Whole Foods; Walmart and Target online)", "kind": "case", "apt": true, "note": "Evidence that online and offline retail overlap"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Product-by-product market definition is too costly and slow for enforcers", "resolved": true, "raised_by_paper": true, "how": "Only products where a high share is shown need full inquiry"},
+    {"id": "O2", "text": "A store selling many products should be treated as a cluster market", "resolved": true, "raised_by_paper": true, "how": "Cluster markets must be proven and kept narrow"},
+    {"id": "O3", "text": "Third-party sellers buy marketplace services in a distinct market where Amazon's share is high, so retail-wide shares understate its power over sellers", "resolved": false, "raised_by_paper": true, "how": "Criticises courts for accepting an online marketplace services market with little analysis but gives no evidence against it"},
+    {"id": "O4", "text": "Low consumer prices can coexist with exclusionary conduct such as anti-discounting rules and fee extraction from sellers", "resolved": false, "raised_by_paper": true, "how": "Quotes the FTC's anti-discounting allegation without answering it"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Tell the Yellow Cab drivers of Philadelphia that they do not compete with Uber.", "where": "Part I"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Extends the author's own platform-market work and standard multisided-platform economics; the single online-offline market framing is a modest reframing.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt, current case law and retail examples, used analytically.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Uses an existing, testable tool (the hypothetical monopolist test) and gives clear statutory advice, but no worked application to a disputed product.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the cost and cluster-market objections, but leaves seller-side marketplace power and price-compatible exclusion unanswered and does not engage the structuralist critique.", "refs": ["O1", "O2", "O3", "O4", "P3"]}
+  },
+  "style": {"description": "Law-review article: plain, confident, doctrinal, with pointed one-liners and many market-share figures."}
+}

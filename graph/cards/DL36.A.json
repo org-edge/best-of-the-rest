@@ -1,0 +1,206 @@
+{
+ "source_id": "DL36",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-08-21",
+ "first_public_basis": "Substack post date (running counts later updated, last modified 2026-09-02)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The 2025 notice of intent to rescind the Roadless Rule drew over 220,000 comments, about 99% or more opposed",
+   "kind": "statistic",
+   "use": "Sets the baseline of near-unanimous opposition the new comment period is compared with",
+   "verdict": "fits",
+   "note": "About 224,000 comments in the 21-day period, about 99% opposed (Center for Western Priorities analysis); the post's 99.8% is within that range",
+   "sources": [
+    {
+     "url": "https://www.deseret.com/environment/2025/09/23/public-comments-oppose-rescinding-roadless-rule",
+     "title": "Public comments oppose rescinding Roadless Rule (Deseret News)",
+     "date": "2025-09-23",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In the 2026 proposed-rule comment period, opposition never fell below 96% of classified comments, and the first day's comments were largely original rather than templates",
+   "kind": "statistic",
+   "use": "Core finding: opposition is overwhelming and not just astroturf",
+   "verdict": "unverifiable",
+   "note": "Author's own pipeline on regulations.gov data; no independent count was available by the post date",
+   "sources": []
+  },
+  {
+   "id": "C3",
+   "text": "The strongest opposing comments score 19-21 of 24 on a substance rubric mirroring NEPA and APA duties, while no supporting comment reaches half the ceiling",
+   "kind": "empirical",
+   "use": "Core claim that opposition builds a legally substantive record the agency must answer",
+   "verdict": "unverifiable",
+   "note": "Rubric scores are the author's own (possibly model-assisted) judgements; no validation, inter-rater check or published sample by the post date",
+   "sources": []
+  },
+  {
+   "id": "C4",
+   "text": "Notice-and-comment is not a vote: an agency need not follow the majority of comments but must respond to significant comments and justify a change of position",
+   "kind": "causal",
+   "use": "Explains why substance, not volume, is what binds the agency",
+   "verdict": "fits",
+   "note": "Matches the conventional view of comments as information, not votes, and the duty to respond to significant comments",
+   "sources": [
+    {
+     "url": "https://www.yalejreg.com/nc/ssa-reveals-that-comments-can-be-votes-after-all-by-michael-herz/",
+     "title": "SSA Reveals that Comments Can Be Votes After All! (Herz, Notice & Comment)",
+     "date": "2020-08-19",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "SSA Reveals that Comments Can Be Votes After All! (Herz)",
+   "url": "https://www.yalejreg.com/nc/ssa-reveals-that-comments-can-be-votes-after-all-by-michael-herz/",
+   "date": "2020-08",
+   "relation": "States the comments-are-not-votes view the post builds on; the post adds a substance score per comment",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Lost in the flood? Agency responsiveness to mass comment campaigns (Balla, Beck, Meehan, Prasad)",
+   "url": "",
+   "date": "2020",
+   "relation": "Studies mass comment campaigns and agency response; the post applies a similar volume-vs-substance split to one rule",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "ACUS Recommendation 2021-1, Managing Mass, Computer-Generated, and Falsified Comments",
+   "url": "https://www.acus.gov/recommendation/managing-mass-computer-generated-and-falsified-comments",
+   "date": "2021-06",
+   "relation": "Recommends de-duplication and software sorting of mass comments, the pipeline steps the post uses",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Center for Western Priorities analysis of Roadless Rule notice-of-intent comments",
+   "url": "https://www.deseret.com/environment/2025/09/23/public-comments-oppose-rescinding-roadless-rule",
+   "date": "2025-09",
+   "relation": "Earlier sentiment count for the same rule; the post adds topic tagging and substance scoring",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Substance scoring of public comments against agency legal duties",
+   "description": "Score each de-duplicated public comment on dimensions mirroring what an agency must answer under NEPA and the APA (evidence, legal grounding, engagement with the analysis, gaps, alternatives, requests, local knowledge), so the record is read by substance rather than by vote count",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "2025 Roadless Rule notice-of-intent comment period",
+   "kind": "case",
+   "apt": true,
+   "note": "Direct predecessor of the same rescission"
+  },
+  {
+   "id": "A2",
+   "name": "NEPA and APA duty to respond to significant comments",
+   "kind": "institution",
+   "apt": true,
+   "note": "The legal standard the rubric is built to mirror"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Mass opposition is astroturf from organised template campaigns",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Separates templates from originals and reports the first day's comments were largely original"
+  },
+  {
+   "id": "O2",
+   "text": "Comments are not votes, so lopsided volume does not bind the agency",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Concedes the point and shifts the argument to the substance of the record"
+  },
+  {
+   "id": "O3",
+   "text": "Automated or single-rater classification and substance scores are unvalidated and may be biased toward the author's side",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Claims position-blind scoring but gives no validation, sample or inter-rater check"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0364",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Commenters are self-selected; the post reads volume as what 'the public wants'"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The volume tells the Department what the public wants.",
+   "where": "conclusion"
+  },
+  {
+   "id": "Q2",
+   "text": "The opposition is overwhelming, and the organized campaigns are on the same side.",
+   "where": "findings"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Comment de-duplication, template detection and sentiment counts follow ACUS practice and an earlier count on the same rule; the substance rubric tied to NEPA/APA duties is a modest addition to the comments-are-not-votes view.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Grounded in the prior comment period on the same rule and the legal duty to respond, both apt, but no comparison with other rulemakings.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Describes a working pipeline (de-dup, template detection, labelling, eight-dimension rubric) that could be tested, but gives no validation and no route from scores to agency response.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the astroturf and not-a-vote objections, but leaves scorer bias and commenter self-selection open while reading volume as public will.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "Q1"
+   ]
+  }
+ },
+ "style": {
+  "description": "Running data-journalism log with struck-through counts, plain sentences and a personal aside ('sad to say')."
+ }
+}

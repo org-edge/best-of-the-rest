@@ -1,0 +1,50 @@
+{
+  "source_id": "DL58", "scorer": "A", "read_depth": "full", "first_public": "2013", "first_public_basis": "Comparative Political Studies online-first (article copyright 2013; print 2014 vol 47(10))",
+  "claims": [
+    {"id": "C1", "text": "Brazilian municipalities adopting participatory budgeting spend about 6% more per capita on health and sanitation, rising with years of PB (about 23% after eight years)", "kind": "statistic", "use": "first link of the chain from PB to well-being",
+     "verdict": "fits", "note": "Independent 1990-2004 panel (Goncalves) and Boulding and Wampler both find a pro-social spending shift, though smaller in tighter designs",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/id/eprint/133350/1/U615346.pdf", "title": "Goncalves, Information and Accountability: Evidence from Brazil (LSE PhD thesis, ch.1)", "date": "2010-07", "stance": "supports", "read": true},
+                 {"url": "https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html", "title": "Boulding and Wampler, Voice, Votes, and Resources (World Development)", "date": "2010-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Participatory budgeting in Brazil's larger municipalities is associated with about 11% lower infant mortality, more with longer PB duration", "kind": "causal", "use": "the headline well-being outcome",
+     "verdict": "fits", "note": "Goncalves independently found 1-4 per 1,000 lower infant mortality; Boulding and Wampler's earlier null on well-being is engaged via a longer panel",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/id/eprint/133350/1/U615346.pdf", "title": "Goncalves, LSE PhD thesis ch.1", "date": "2010-07", "stance": "supports", "read": true},
+                 {"url": "https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html", "title": "Boulding and Wampler, Voice, Votes, and Resources", "date": "2010-01", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "PB improves spending, civil society and infant mortality independently of Workers' Party (PT) government and of selection into PB", "kind": "causal", "use": "turns the associations into a claim that the institution itself causes the gains",
+     "verdict": "overstated", "note": "Matching is on observables only and the largest effects sit in PB-under-PT; in Goncalves's data estimates shrink sharply in adopters-only designs (3.4 to 1.2 points), showing selection inflates naive estimates",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/id/eprint/133350/1/U615346.pdf", "title": "Goncalves, LSE PhD thesis ch.1", "date": "2010-07", "stance": "contradicts", "read": true},
+                 {"url": "https://revistas.usp.br/ecoa/pt_BR/article/view/216901", "title": "Orcamento participativo e gastos municipais: pareamento para inferencia causal (Economia Aplicada)", "date": "2025-12", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "PB adoption is associated with about 8% more civil society organisations", "kind": "statistic", "use": "evidence for the civil-society (school of democracy) pathway",
+     "verdict": "unverifiable", "note": "Rests on two years of CSO counts (2002, 2005) in the authors' own data; no independent source found either way", "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Boulding and Wampler, Voice, Votes, and Resources: Evaluating the Effect of Participatory Democracy on Well-Being", "url": "https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html", "date": "2010-01", "relation": "same question, 220 cities, found spending shift but little well-being effect; DL58 extends the panel and finds effects", "found_by": "snowball"},
+    {"id": "P2", "title": "Goncalves, The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil (thesis chapter)", "url": "https://researchonline.lse.ac.uk/id/eprint/133350/1/U615346.pdf", "date": "2010-07", "relation": "already reports PB raising health/sanitation share and lowering infant mortality; DL58 adds CSOs, duration and PT interaction; not cited in DL58 as far as read", "source_ref": "DL59", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Bjorkman and Svensson, Power to the People: community-based monitoring of health providers in Uganda (QJE)", "url": "https://doi.org/10.1162/qjec.2009.124.2.735", "date": "2009-05", "relation": "citizen participation and monitoring lowering child mortality; experimental, in health services rather than budgets", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Ross, Is Democracy Good for the Poor? (AJPS)", "url": "https://doi.org/10.1111/j.1540-5907.2006.00222.x", "date": "2006-10", "relation": "democracy shows little effect on infant/child mortality; DL58 argues participatory institutions succeed where elections did not", "found_by": "snowball"},
+    {"id": "P5", "title": "Touchton and Wampler, Public engagement for public health (Development in Practice)", "url": "https://ideas.repec.org/a/taf/cdipxx/v30y2020i5p681-686.html", "date": "2020", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0711", "relation": "extends"},
+    {"id": "K2", "ref": "K-0409", "relation": "extends"},
+    {"id": "K3", "ref": "K-0534", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "kind": "institution", "apt": true, "note": "Porto Alegre and its successors are the population studied, not an analogy"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1311", "resolved": false, "raised_by_paper": true, "how": "Propensity matching on size, wealth, politics and region plus a reverse-causation test for CSOs; unobserved mayoral commitment remains"},
+    {"id": "O2", "text": "Gains attributed to PB reflect Workers' Party mayors and their federal ties rather than the institution", "resolved": true, "raised_by_paper": true, "how": "Controls for PT and interacts it; PB remains significant in non-PT municipalities"},
+    {"id": "O3", "text": "Earlier national studies found PB shifted spending but did not change well-being", "resolved": true, "raised_by_paper": true, "how": "Longer 1989-2008 panel shows effects accrue with years of PB"},
+    {"id": "O4", "ref": "OB-1473", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "PB alters inputs, processes, and outcomes independently of the PT.", "where": "results, PT interaction"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The core finding (PB shifts spending to health and sanitation and lowers infant mortality) was already reported by Goncalves in 2010; Boulding and Wampler had posed the same question. DL58 adds duration effects, CSOs and the PT interaction.", "refs": ["P1", "P2", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Grounded in a 253-municipality panel of real PB cases, but anchors to no parallels outside Brazilian PB.", "refs": ["A1"]},
+    "mechanism":  {"score": 3, "reason": "Three plausible pathways (new governance, pro-poor allocation rules, civic empowerment) are named, but the authors say they cannot tell which operates; the policy step (agencies should promote PB) has no design.", "refs": ["K2", "C4"]},
+    "resilience": {"score": 3, "reason": "Handles the PT confound and the earlier null result; selection on unobservables is only partly met and the small-budget objection is not raised.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Conventional quantitative political science: dense tables, hedged prose, long sentences, no drama."}
+}

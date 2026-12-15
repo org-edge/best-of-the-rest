@@ -2,22 +2,32 @@
 
 Delivering public services digitally: service design, platforms, procurement and capability.
 
-*Part of Digital state. 11 pieces scored. Refresh: semiannual.*
+*Part of Digital state. 95 pieces scored. Refresh: semiannual.*
 
 ## Start here: the canon
 
-The works this field's own writing builds on most, plus widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
+Works on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
 
-- **[Investigation into Verify](https://www.nao.org.uk/wp-content/uploads/2019/03/Investigation-into-verify.pdf)** (National Audit Office (UK), 2019). cited as prior work by 2 pieces — idea 2, how 2.5, evidence 5.
-- **[Managing digital identity: an NAO lessons learned report](https://www.nao.org.uk/wp-content/uploads/2026/09/Managing-digital-identity.pdf)** (National Audit Office (UK), 2026). cited as prior work by 1 pieces — idea 3, how 2, evidence 4.
-- **[Finland National Architecture for Digital Services (KaPA) programme, 2014-2017](https://vm.fi/en/-/kapa-ohjelman-palvelut-ovat-valmistuneet-aikataulussa-ja-alle-budjetin)** (Ministry of Finance, Finland, 2014). cited as prior work by 1 pieces.
-- **[NIST SP 800-207, Zero Trust Architecture (2020)](https://csrc.nist.gov/pubs/sp/800/207/final)** (Scott Rose, Oliver Borchert, Stu Mitchell et al., 2019). cited as prior work by 1 pieces.
-- **[O'Reilly, Government as a Platform (Innovations, 2011)](https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html)** (Tim O'Reilly, 2011). cited as prior work by 1 pieces.
-- **[Infrastructure and Projects Authority review recommending termination of GOV.UK Verify (July 2018, reported Feb 2019)](https://www.computerweekly.com/news/252448116/Government-projects-watchdog-recommends-terminating-Govuk-Verify-identity-project)** (Infrastructure and Projects Authority (UK), 2018). cited as prior work by 1 pieces.
-- **[Austria sector-specific identifiers (ssPIN) design](https://www.digitalaustria.gv.at/eng/insights/E-Gov-A-Z_EN/Key-technologies/Sector-specific-personal-identifier-ssPIN.html)** (Digital Austria (Austrian Federal Government), 2004). cited as prior work by 1 pieces.
-- **[DHS S&T Biometric Technology Rally (2018 onward)](https://www.dhs.gov/science-and-technology/biometric-tech-rally)** (US Department of Homeland Security Science and Technology Directorate, 2018). cited as prior work by 1 pieces.
-- **[GSA OIG, GSA Misled Customers on Login.gov's Compliance with Digital Identity Standards (JE23-003, 2023)](https://gsaig.gov/content/gsa-misled-customers-logingovs-compliance-digital-identity-standards)** (GSA Office of Inspector General, 2023). cited as prior work by 1 pieces.
-- **[ANAO Auditor-General Report No. 5 2022-23: Digital Transformation Agency's Procurement of ICT-Related Services](https://www.anao.gov.au/sites/default/files/2022-10/Auditor-General_Report_2022-23_5.pdf)** (Australian National Audit Office, 2022). cited as prior work by 1 pieces.
+- **[Digital government units: what are they, and what do they mean for digital era public management renewal?](https://informahealthcare.com/doi/abs/10.1080/10967494.2019.1686447)** (Amanda Clarke, 2020). on two or more independent expert reading lists; cited as prior work by 1 pieces — idea 3.5, how 2, evidence 5.
+- **[Digital Service Teams: Challenges and Recommendations for Government](https://kops.uni-konstanz.de/server/api/core/bitstreams/3e0bfe7e-475d-4c33-9974-cd3ff0bb3ebb/content)** (Ines Mergel, 2017). on two or more independent expert reading lists; cited as prior work by 2 pieces — idea 3.5, how 3, evidence 3.
+- **[Designing good government services: an introduction](https://www.gov.uk/service-manual/design/introduction-designing-government-services)** (Government Digital Service, 2024). on two or more independent expert reading lists — idea 2, how 2.5, evidence 3.
+- **[Agile and government services: an introduction](https://www.gov.uk/service-manual/agile)** (Government Digital Service, 2022). on two or more independent expert reading lists — idea 2, how 2, evidence 3.
+- **[Digital service teams in government](https://kops.uni-konstanz.de/bitstreams/881f43db-65cc-4c31-80b9-7aea25e06ece/download)** (Ines Mergel, Noella Edelmann, Nathalie Haug, 2019). on two or more independent expert reading lists; cited as prior work by 7 pieces — idea 3.5, how 2.5, evidence 4.
+- **[Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better](https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story)** (Jennifer Pahlka, 2023). cited as prior work by 17 pieces.
+- **[Dunleavy, Margetts, Bastow & Tinkler, New Public Management is dead: long live digital-era governance (JPART)](https://researchonline.lse.ac.uk/id/eprint/14849)** (Patrick Dunleavy, Helen Margetts, Simon Bastow et al., 2006). cited as prior work by 14 pieces.
+- **[Government as a Platform (O'Reilly, Innovations 6(1); first in Open Government, 2010)](https://doi.org/10.1162/INOV_a_00056)** (Tim O'Reilly, 2010). cited as prior work by 11 pieces.
+- **[O'Reilly, Government as a Platform (Innovations, 2011)](https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html)** (Tim O'Reilly, 2011). cited as prior work by 10 pieces.
+- **[Herd & Moynihan, Administrative Burden: Policymaking by Other Means](https://www.russellsage.org/publications/administrative-burden)** (Pamela Herd, Donald Moynihan, 2018). cited as prior work by 8 pieces.
+- **[Appraising the impact and role of platform models and Government as a Platform (GaaP) in UK Government public service reform: towards a Platform Assessment Framework (PAF)](https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf)** (Alan Brown, Jerry Fishenden, Mark Thompson et al., 2017). cited as prior work by 5 pieces — idea 3.5, how 2.5, evidence 3.
+- **[Greenway, Terrett, Bracken and Loosemore, Digital Transformation at Scale: Why the Strategy Is Delivery](https://www.civilserviceworld.com/news/article/book-review-digital-transformation-at-scale-the-gds-manual)** (Andrew Greenway, Ben Terrett, Mike Bracken et al., 2018). cited as prior work by 6 pieces.
+- **[Government as a Platform: What Can Estonia Show the World?](https://www.politics.ox.ac.uk/sites/default/files/2022-03/201702-CTGA-Margetts%20H-Naumann%20A-governmentasaplatform.pdf)** (Helen Margetts, Andre Naumann, 2017). cited as prior work by 3 pieces — idea 3.5, how 2.5, evidence 5.
+- **[Government as a platform, orchestration, and public value creation: The Italian case](https://eprints.lse.ac.uk/102368/1/Cordella_Paletti_GIQ2019.pdf)** (Antonio Cordella, Andrea Paletti, 2019). cited as prior work by 1 pieces — idea 3.5, how 2.5, evidence 3.
+- **[Playbook: Government as a Platform](https://ash.harvard.edu/files/ash/files/293091_hvd_ash_gvmnt_as_platform_v2.pdf)** (Richard Pope, 2019). cited as prior work by 3 pieces — idea 3.5, how 4, evidence 4.
+- **[Digital government evolution: From transformation to contextualization](https://courses.edx.org/asset-v1:DelftX+OG101x+1T2016+type@asset+block/Paper_Tomasz_-_pre_publication_version.pdf)** (Tomasz Janowski, 2015). cited as prior work by 1 pieces — idea 3, how 2, evidence 3.
+- **Margetts and Dunleavy, The second wave of digital-era governance** (Helen Margetts, Patrick Dunleavy, 2013). cited as prior work by 3 pieces.
+- **[Janssen and Estevez, Lean government and platform-based governance (GIQ 30)](https://collections.unu.edu/view/UNU:2956)** (Marijn Janssen, Elsa Estevez, 2013). cited as prior work by 3 pieces.
+- **[System Error: Fixing the flaws in government IT (Institute for Government)](https://www.instituteforgovernment.org.uk/publications/system-error)** (Justine Stephen, James Page, Jerrett Myers et al., 2011). cited as prior work by 3 pieces.
+- **US Digital Services Playbook (USDS)** (US Digital Service, 2014). cited as prior work by 3 pieces.
 
 ## Hidden gems, by what each needs next
 
@@ -31,31 +41,48 @@ Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, c
 
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
 
-- **Karthik Muralidharan**: cited by 1 pieces. Key works: [Muralidharan, Niehaus and Sukhtankar (2016), Building State Capacity: Evidence from Biometric Smartcards in India](https://www.nber.org/papers/w19999).
-- **Paul Niehaus**: cited by 1 pieces. Key works: [Muralidharan, Niehaus and Sukhtankar (2016), Building State Capacity: Evidence from Biometric Smartcards in India](https://www.nber.org/papers/w19999).
-- **Sandip Sukhtankar**: cited by 1 pieces. Key works: [Muralidharan, Niehaus and Sukhtankar (2016), Building State Capacity: Evidence from Biometric Smartcards in India](https://www.nber.org/papers/w19999).
-- **Oliver Borchert**: cited by 1 pieces. Key works: [NIST SP 800-207, Zero Trust Architecture (2020)](https://csrc.nist.gov/pubs/sp/800/207/final).
-- **Scott Rose**: cited by 1 pieces. Key works: [NIST SP 800-207, Zero Trust Architecture (2020)](https://csrc.nist.gov/pubs/sp/800/207/final).
-- **Sean Connelly**: cited by 1 pieces. Key works: [NIST SP 800-207, Zero Trust Architecture (2020)](https://csrc.nist.gov/pubs/sp/800/207/final).
-- **Stu Mitchell**: cited by 1 pieces. Key works: [NIST SP 800-207, Zero Trust Architecture (2020)](https://csrc.nist.gov/pubs/sp/800/207/final).
-- **Tim O'Reilly**: cited by 1 pieces. Key works: [O'Reilly, Government as a Platform (Innovations, 2011)](https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html).
+- **Tim O'Reilly**: cited by 21 pieces. Key works: [Government as a Platform (O'Reilly, Innovations 6(1); first in Open Government, 2010)](https://doi.org/10.1162/INOV_a_00056); [O'Reilly, Government as a Platform (Innovations, 2011)](https://ideas.repec.org/a/tpr/inntgg/v6y2011i1p13-40.html).
+- **Jennifer Pahlka**: cited by 20 pieces. Key works: [Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better](https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story); [Culture eats policy](https://niskanencenter.org/culture-eats-policy); [Pahlka, Coding a better government (TED talk)](https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government).
+- **Helen Margetts**: cited by 18 pieces. Key works: [Dunleavy, Margetts, Bastow & Tinkler, New Public Management is dead: long live digital-era governance (JPART)](https://researchonline.lse.ac.uk/id/eprint/14849); Margetts and Dunleavy, The second wave of digital-era governance; [Government as a Platform: What Can Estonia Show the World?](https://www.politics.ox.ac.uk/sites/default/files/2022-03/201702-CTGA-Margetts%20H-Naumann%20A-governmentasaplatform.pdf).
+- **Patrick Dunleavy**: cited by 15 pieces. Key works: [Dunleavy, Margetts, Bastow & Tinkler, New Public Management is dead: long live digital-era governance (JPART)](https://researchonline.lse.ac.uk/id/eprint/14849); Margetts and Dunleavy, The second wave of digital-era governance; [Dunleavy, Margetts, Bastow and Tinkler, New Public Management Is Dead: Long Live Digital-Era Governance (JPART)](https://doi.org/10.1093/jopart/mui057).
+- **Jane Tinkler**: cited by 15 pieces. Key works: [Dunleavy, Margetts, Bastow & Tinkler, New Public Management is dead: long live digital-era governance (JPART)](https://researchonline.lse.ac.uk/id/eprint/14849); [Dunleavy, Margetts, Bastow and Tinkler, New Public Management Is Dead: Long Live Digital-Era Governance (JPART)](https://doi.org/10.1093/jopart/mui057).
+- **Simon Bastow**: cited by 15 pieces. Key works: [Dunleavy, Margetts, Bastow & Tinkler, New Public Management is dead: long live digital-era governance (JPART)](https://researchonline.lse.ac.uk/id/eprint/14849); [Dunleavy, Margetts, Bastow and Tinkler, New Public Management Is Dead: Long Live Digital-Era Governance (JPART)](https://doi.org/10.1093/jopart/mui057).
+- **Donald Moynihan**: cited by 10 pieces. Key works: [Herd & Moynihan, Administrative Burden: Policymaking by Other Means](https://www.russellsage.org/publications/administrative-burden); [Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions (Moynihan, Herd and Harvey, JPART)](https://academic.oup.com/jpart/article/25/1/43/885897); [Requiem for 18F](https://donmoynihan.substack.com/p/requiem-for-18f).
+- **Ines Mergel**: cited by 10 pieces. Key works: [Digital service teams in government](https://kops.uni-konstanz.de/bitstreams/881f43db-65cc-4c31-80b9-7aea25e06ece/download); [Digital Service Teams: Challenges and Recommendations for Government](https://kops.uni-konstanz.de/server/api/core/bitstreams/3e0bfe7e-475d-4c33-9974-cd3ff0bb3ebb/content); Kattel and Mergel, Estonia's digital transformation: mission mystique and the hiding hand.
+- **Mark Thompson**: cited by 9 pieces. Key works: [Appraising the impact and role of platform models and Government as a Platform (GaaP) in UK Government public service reform: towards a Platform Assessment Framework (PAF)](https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf); [Brown, Fishenden and Thompson, Digitizing Government](https://www.springer.com/book/9781137443649); [Fishenden and Thompson, Digital government, open architecture, and innovation (JPART)](https://researchonline.lse.ac.uk/id/eprint/54106).
+- **Jerry Fishenden**: cited by 9 pieces. Key works: [Appraising the impact and role of platform models and Government as a Platform (GaaP) in UK Government public service reform: towards a Platform Assessment Framework (PAF)](https://researchonline.lse.ac.uk/id/eprint/73864/1/Venters_Appraising%20the%20impact_2017.pdf); [Brown, Fishenden and Thompson, Digitizing Government](https://www.springer.com/book/9781137443649); [Fishenden and Thompson, Digital government, open architecture, and innovation (JPART)](https://researchonline.lse.ac.uk/id/eprint/54106).
+- **Pamela Herd**: cited by 9 pieces. Key works: [Herd & Moynihan, Administrative Burden: Policymaking by Other Means](https://www.russellsage.org/publications/administrative-burden); [Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions (Moynihan, Herd and Harvey, JPART)](https://academic.oup.com/jpart/article/25/1/43/885897).
+- **Tom Loosemore**: cited by 7 pieces. Key works: [Greenway, Terrett, Bracken and Loosemore, Digital Transformation at Scale: Why the Strategy Is Delivery](https://www.civilserviceworld.com/news/article/book-review-digital-transformation-at-scale-the-gds-manual); UK Government Digital Service practice of joining policy and delivery (Loosemore).
 
-**Institutions most cited:** National Audit Office (UK) (3); Australian National Audit Office (1); Digital Austria (Austrian Federal Government) (1); GSA Office of Inspector General (1); Infrastructure and Projects Authority (UK) (1); MIT Press (Innovations) (1); Ministry of Finance, Finland (1); NBER (1).
+**Institutions most cited:** Journal of Public Administration Research and Theory (Oxford University Press) (17); Metropolitan Books (17); O'Reilly Media (11); MIT Press (10); Government Information Quarterly (Elsevier) (9); Russell Sage Foundation (8); Government Digital Service (UK) (7); Public Digital (Wiley) (6).
 
 ## Field map
 
-**Main ideas:** Digital public infrastructure (DPI) (5); Digital identity as an interdependent ecosystem needing an end-to-end roadmap (2); Government as a platform (2).
+**Main ideas:** Government as a platform (23); Digital service teams as a 'third space' of IT governance (22); Agile modular procurement for government software (10); Administrative burden reduction (9); Digital public infrastructure (DPI) (8); New digital government orthodoxy (7); Cascade of rigidity (5); Lifecycle funding and ownership of public digital services (5); Delivery-driven policy (5); Senior end-to-end service ownership (4).
+
+**Claims the field repeats:**
+
+- Under the second Trump administration USDS became DOGE and 18F was dismantled — made by 6 pieces; checked: fits.
+- Verify's shortfall stemmed from poor verification performance, optimism bias and departments not being required to adopt it, so key departments kept their own systems — made by 6 pieces; checked: fits.
+- During COVID California's unemployment agency had a backlog of over a million claims, driven by manual identity checks and legacy process rather than mainly COBOL — made by 4 pieces; checked: fits.
+- The 2024 Direct File pilot had 140,803 accepted returns, 90% rated it excellent or above average, 86% said it raised trust in the IRS, at an IRS cost of $24.6m plus about $7.2m for USDS — made by 4 pieces; checked: fits.
+- Only 13% of large government software projects (over $6M) succeed, against 57% of projects under $1M (Standish CHAOS) — made by 4 pieces; checked: overstated.
+- About 90% of competitive federal job announcements rely only on HR resume review and self-assessment, and about half of hiring actions fail to produce a hire — made by 3 pieces; checked: fits.
+- The UK Government Digital Service claimed GBP 1.7 billion of savings to 2015 — made by 3 pieces; checked: fits.
+- The 2015 spending review gave GDS about £450m over the review period, a large rise from its earlier budget — made by 3 pieces; checked: fits.
+- GDS built the GOV.UK alpha in 12 weeks for £261,000, replacing costly legacy sites — made by 3 pieces; checked: fits.
+- Digital service teams spread across countries by mimicry, copying GDS-style practices — made by 3 pieces; checked: fits.
 
 **Objections left unanswered:**
 
-- Mandatory digital ID and biometric authentication exclude people who cannot enrol or authenticate (4)
-- Linked ID, payment and data rails enable surveillance and function creep (2)
-- Findings from one state's food subsidy may not generalise to other programmes or states (1)
-- More probity paperwork (declarations, assurance steps) adds process burden without improving value for money (1)
-- A sample of four procurements worth $2.1 million is too small to judge an agency's procurement practice (1)
-- One-to-one facial matching raises demographic accuracy and biometric privacy concerns that a compliance audit should weigh (1)
-- Lab tests before purchase may not predict field performance or ensure compliance with identity assurance standards (1)
-- The hardest barriers to joined-up services are legal, organisational and political, not technical (1)
+- Agile methods clash with fixed deadlines and assurance requirements and have failed at scale (6)
+- Linked ID, payment and data rails enable surveillance and function creep (6)
+- Evidence on digital service teams is self-reported and does not show they outperform conventional CIO offices (5)
+- Mandatory digital ID and biometric authentication exclude people who cannot enrol or authenticate (5)
+- Digital government units are vulnerable to political turnover, budget cuts and lobbying by IT vendors that lose contracts (4)
+- Procurement law and risk-averse lawyers and officials prevent agile, iterative buying (4)
+- Without mandates or incentives, departments keep their own systems and shared platforms miss adoption and benefit targets, as GOV.UK Verify did (4)
+- GDS savings figures (up to £3.56bn) are self-reported and contested (4)
 
 ## Overlaps
 

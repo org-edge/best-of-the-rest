@@ -1,0 +1,41 @@
+{
+  "source_id": "DG34", "scorer": "A", "read_depth": "full", "first_public": "2021-07-23", "first_public_basis": "Substack post byline date",
+  "claims": [
+    {"id": "C1", "text": "Code for America automated clearance of eligible Prop 64 marijuana convictions by running eligibility rules over conviction records", "kind": "precedent", "use": "Shows what implementation-aware policy can achieve",
+     "verdict": "fits", "note": "San Francisco pilot from 2018, then LA and San Joaquin; tens of thousands of convictions reviewed or cleared",
+     "sources": [{"url": "https://law.com/legaltechnews/2019/04/10/california-push-to-automate-cannabis-clearances-portends-future-of-conviction-relief", "title": "Legaltech News, California push to automate cannabis clearances", "date": "2019-04-10", "stance": "supports", "read": true},
+                 {"url": "https://www.npr.org/2020/02/23/808575012/algorithm-targets-marijuana-convictions-eligible-to-be-cleared", "title": "NPR, Algorithm targets marijuana convictions eligible to be cleared", "date": "2020-02-23", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Prop 47 relief could not be automated the same way because conviction databases do not record the value of stolen property", "kind": "causal", "use": "Key example that laws written without implementation knowledge cannot be delivered",
+     "verdict": "unverifiable", "note": "Sources confirm Code for America aimed to automate Prop 47 relief but none found states the missing-field barrier either way",
+     "sources": [{"url": "https://law.com/legaltechnews/2019/04/10/california-push-to-automate-cannabis-clearances-portends-future-of-conviction-relief", "title": "Legaltech News, California push to automate cannabis clearances", "date": "2019-04-10", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "California's 2021 vaccine rollout was limited mainly by vaccine supply, not by delivery failures", "kind": "causal", "use": "Supports her argument that public judgement of government delivery is miscalibrated",
+     "verdict": "overstated", "note": "Supply was the binding national constraint into spring 2021, but California also lagged on dose tracking and coordination",
+     "sources": [{"url": "https://kffhealthnews.org/news/article/the-state-of-vaccine-supply-opaque-unpredictable-hard-to-pin-down/", "title": "KFF Health News, The state of vaccine supply: opaque, unpredictable, hard to pin down", "date": "2021-02-05", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Code for America, Closing the Delivery Gap", "url": "https://oecd-opsi.org/wp-content/uploads/2018/09/Closing-the-Delivery-Gap.pdf", "date": "2018-09", "relation": "Same organisation's earlier statement of the delivery-gap and implementation-first argument; the interview restates it with new anecdotes", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0495", "relation": "describes"},
+    {"id": "K2", "ref": "K-0492", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Code for America Clear My Record (automated Prop 64 relief)", "kind": "case", "apt": true, "note": "Verified working example of delivery informing policy"},
+    {"id": "A2", "ref": "PR-0602", "kind": "institution", "apt": true, "note": "USDS as an in-government delivery team that survived a change of administration"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Bad-faith incumbents (such as commercial tax preparers) block better delivery regardless of implementation know-how", "resolved": false, "raised_by_paper": true, "how": "Pahlka says to call it out but not dwell on it; no remedy offered"},
+    {"id": "O2", "text": "Consulting implementers before legislation slows lawmaking and shifts power to administrators", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-1171", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "An interview restating Code for America's earlier delivery-gap argument and the delivery-driven policy idea already in the graph.", "refs": ["P1", "K1", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Two apt working examples (Clear My Record, USDS), one key example unverifiable.", "refs": ["A1", "A2", "C2"]},
+    "mechanism":  {"score": 2, "reason": "Names levers (involve implementers before drafting, hiring reform such as SME-QA) but says nothing about how they would be built into legislative process.", "refs": ["K2"]},
+    "resilience": {"score": 2, "reason": "Names bad-faith opposition but resolves no objection.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Q&A newsletter interview; conversational, anecdotal, wide-ranging with personal asides (workouts, billionaires in space)."}
+}

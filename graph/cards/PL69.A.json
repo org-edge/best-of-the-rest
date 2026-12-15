@@ -1,0 +1,54 @@
+{
+  "source_id": "PL69", "scorer": "A", "read_depth": "full", "first_public": "2020-03-30", "first_public_basis": "Knight First Amendment Institute essay publication date",
+  "claims": [
+    {"id": "C1", "text": "Newspaper print ad revenue fell from about $60bn to $20bn a year (2000-2015) and newspaper employment from about 411,800 (2001) to under 174,000 (2016)", "kind": "statistic",
+     "use": "Shows the local news crisis that breakup would not fix, motivating subsidies",
+     "verdict": "fits", "note": "BLS reports 411,800 jobs in Jan 2001 and 173,709 in Sep 2016; ad revenue figure consistent with industry data but not separately checked",
+     "sources": [{"url": "https://www.bls.gov/opub/ted/2017/newspaper-publishers-lose-over-half-their-employment-from-january-2001-to-september-2016.htm", "title": "BLS TED, Newspaper publishers lose over half their employment, 2001-2016", "date": "2017", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The main harms of the platform public sphere (surveillance, disinformation, harassment) are not ultimately caused by economic concentration, so breakup would only modestly help", "kind": "causal",
+     "use": "Core premise of the essay's case against antimonopoly as the solution",
+     "verdict": "overstated", "note": "Plausible for harassment and disinformation, but pre-2020 work argued Facebook's surveillance expanded only after competitors exited",
+     "sources": [{"url": "https://boingboing.net/2019/04/18/bork-bork-bork.html", "title": "Summary of Srinivasan, The Antitrust Case Against Facebook", "date": "2019-04-18", "stance": "contradicts", "read": true},
+                 {"url": "https://lawcat.berkeley.edu/record/1128876", "title": "Srinivasan, The Antitrust Case Against Facebook (Berkeley Business Law Journal record)", "date": "2019-02", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Viewpoint-neutral privacy regulation of platforms' data practices would face little First Amendment resistance, reading Sorrell v. IMS Health narrowly", "kind": "empirical",
+     "use": "Makes privacy regulation a viable alternative remedy",
+     "verdict": "fits", "note": "Matches Richards' established reading of Sorrell, though the question was contested by industry and some scholars",
+     "sources": [{"url": "https://law-journals-books.vlex.com/vid/data-privacy-law-mostly-constitutional-636688005", "title": "Richards, Why data privacy law is (mostly) constitutional", "date": "2015-03-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Rahman, The New Utilities: Private Power, Social Infrastructure, and the Revival of the Public Utility Concept (Cardozo Law Review)", "url": "https://cardozolawreview.com/the-new-utilities-private-power-social-infrastructure-and-the-revival-of-the-public-utility-concept/", "date": "2018", "relation": "Argues for utility-style regulation of platforms alongside antitrust; PL69 argues the First Amendment limits it", "found_by": "snowball"},
+    {"id": "P2", "title": "Wu, The Curse of Bigness", "url": "https://en.wikipedia.org/wiki/The_Curse_of_Bigness", "date": "2018", "relation": "Neo-Brandeisian case that concentration harms democracy; PL69 disputes how far breakup reaches speech harms", "found_by": "vocabulary"},
+    {"id": "P3", "title": "McChesney and Nichols, The Death and Life of American Journalism", "url": "https://en.wikipedia.org/wiki/The_Death_and_Life_of_American_Journalism", "date": "2010", "relation": "Earlier case for large public subsidies to journalism citing postal subsidies; PL69 repositions it as an alternative to antitrust", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Srinivasan, The Antitrust Case Against Facebook", "url": "https://lawcat.berkeley.edu/record/1128876", "date": "2019-02", "relation": "Argues monopoly enabled surveillance; PL69 does not engage it directly", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Non-antitrust remedies for the platform public sphere", "description": "Address platform speech harms with viewpoint-neutral news subsidies, privacy regulation of data practices and narrow speech rules, rather than breakup or public-utility carriage duties that clash with the First Amendment", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0418", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0389", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0709", "kind": "case", "apt": true, "note": "AT&T divestiture as a rare breakup precedent; apt"},
+    {"id": "A2", "name": "Nineteenth-century US postal subsidies for newspapers", "kind": "institution", "apt": true, "note": "Apt precedent for viewpoint-neutral press subsidy"},
+    {"id": "A3", "ref": "PR-1286", "kind": "case", "apt": true, "note": "Must-carry upheld for cable monopolies; apt contrast for platforms"},
+    {"id": "A4", "ref": "PR-0704", "kind": "analogy", "apt": true, "note": "Tornillo used for editorial rights against right-of-reply"},
+    {"id": "A5", "ref": "PR-0869", "kind": "case", "apt": true, "note": "Example of narrow Section 230 carve-out"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0949", "resolved": true, "raised_by_paper": true, "how": "Core argument: concentration is not the cause of most harms and successor firms stay large"},
+    {"id": "O2", "ref": "OB-2042", "resolved": true, "raised_by_paper": true, "how": "Accepts editorial rights and avoids carriage mandates in its proposals"},
+    {"id": "O3", "ref": "OB-1619", "resolved": true, "raised_by_paper": true, "how": "Reads Sorrell narrowly: content-neutral privacy rules survive"},
+    {"id": "O4", "text": "Targeted speech regulation of harassing or threatening content is blunt and will chill legitimate and politically unpopular speech", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; calls for narrowness without a test"},
+    {"id": "O5", "text": "Large government subsidies to news risk political capture or dependence of the press on the state", "resolved": false, "raised_by_paper": false, "how": "Not addressed beyond viewpoint neutrality"}
+  ],
+  "quotes": [{"id": "Q1", "text": "not ultimately the consequence of economic concentration", "where": "Section on divestiture"},
+             {"id": "Q2", "text": "engage in pervasive editorial regulation of the speech that flows through their networks", "where": "Public utility section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Synthesises the antitrust and free-speech debates into a clear limits argument; its remedies (news subsidies, privacy law) were already proposed elsewhere.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Well anchored in apt legal and institutional precedents: AT&T breakup, postal subsidies, Turner, Tornillo, FOSTA.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Three alternative remedies are named with constitutional reasoning, but subsidy size, allocation and governance are unspecified.", "refs": ["K1", "C3"]},
+    "resilience": {"score": 3, "reason": "Resolves the main constitutional and pro-breakup objections, but leaves chilling effects and subsidy capture open and does not engage the monopoly-surveillance argument.", "refs": ["O1", "O2", "O3", "O4", "O5", "C2"]}
+  },
+  "style": {"description": "Measured legal essay: long paragraphs, careful hedging, doctrinal citations; human-typical academic voice."}
+}

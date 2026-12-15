@@ -1,0 +1,45 @@
+{
+  "source_id": "IG58", "scorer": "A", "read_depth": "full", "first_public": "2014-04-24", "first_public_basis": "Statement adopted at close of NETmundial, Sao Paulo, 24 April 2014 (CGI.br trilingual edition later in 2014)",
+  "claims": [
+    {"id": "C1", "text": "The statement is the non-binding consensus outcome of an open multistakeholder process (188 contributions from 46 countries, 1,370 comments, 1,480 participants)", "kind": "empirical", "use": "its legitimacy, and its claim to model multistakeholder decision-making, rest on the process reaching consensus",
+     "verdict": "overstated", "note": "The process was broad, but Russia, Cuba, India and the civil society group did not agree the final text, and a high-level committee drafted it; 'less than rough consensus'",
+     "sources": [{"url": "https://www.ip-watch.org/2014/04/25/netmundial-internet-governance-meeting-closes-with-less-than-rough-consensus/", "title": "NETmundial closes with less than rough consensus (IP-Watch)", "date": "2014-04-25", "stance": "contradicts", "read": true},
+                 {"url": "https://www.ietf.org/blog/netmundial-summary/", "title": "NETmundial summary (IETF blog)", "date": "2014-05-02", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The US government has announced its intention to transition stewardship of the IANA functions", "kind": "precedent", "use": "the roadmap's IANA section and its 2015 target build on this announcement",
+     "verdict": "fits", "note": "NTIA announced the intent on 14 March 2014",
+     "sources": [{"url": "https://atlarge-lists.icann.org/pipermail/alac/2014-March/002438.html", "title": "[ALAC] NTIA Announces Intent to Transition Key Internet Domain Name Functions", "date": "2014-03-14", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "CGI.br Principles for the Governance and Use of the Internet in Brazil (Resolution 2009/003)", "url": "", "date": "2009", "relation": "ten national principles (freedom, privacy, human rights, democratic multistakeholder governance, neutrality, unfragmented architecture) that NETmundial largely globalises", "found_by": "institution"},
+    {"id": "P2", "title": "WSIS Tunis Agenda for the Information Society and WGIG definition of Internet governance", "url": "", "date": "2005-11", "relation": "established multistakeholder Internet governance, the IGF and enhanced cooperation that the roadmap revisits", "found_by": "snowball"},
+    {"id": "P3", "title": "OECD Council Recommendation on Principles for Internet Policy Making", "url": "", "date": "2011-12", "relation": "intergovernmental principles on open, unfragmented Internet, multistakeholder processes, limited intermediary liability", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Council of Europe Declaration by the Committee of Ministers on Internet governance principles", "url": "", "date": "2011-09", "relation": "ten principles incl. human rights, multistakeholder governance, network neutrality, open architecture", "found_by": "institution"},
+    {"id": "P5", "title": "NETmundial+10 Sao Paulo Multistakeholder Guidelines", "url": "", "date": "2024", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Global multistakeholder Internet governance principles and roadmap (NETmundial)", "description": "A single non-binding set of human-rights, architecture and process principles plus a roadmap (IGF strengthening, IANA transition, ICANN globalisation), agreed in an open multistakeholder meeting rather than by states", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"},
+    {"id": "K3", "ref": "K-0505", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1173", "kind": "institution", "apt": true, "note": "IANA stewardship transition announcement"},
+    {"id": "A2", "name": "Brazil's CGI.br multistakeholder steering committee", "kind": "institution", "apt": true, "note": "National multistakeholder body that co-organised the meeting and whose model the roadmap encourages"},
+    {"id": "A3", "name": "Universal Declaration of Human Rights as the basis for online rights", "kind": "institution", "apt": true, "note": "Rights offline apply online"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Net neutrality should be an explicit principle", "resolved": false, "raised_by_paper": true, "how": "Divergent views recorded; deferred to points for further discussion"},
+    {"id": "O2", "ref": "OB-0849", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O3", "ref": "OB-0285", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "A text compiled by a high-level committee breaches the transparency and inclusiveness it promotes, and leaves out intergovernmental (UN/ITU) options", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Its principles largely restate CGI.br's 2009 principles, the Council of Europe and OECD 2011 principles and the Tunis Agenda; the new element is agreeing them in a global multistakeholder setting.", "refs": ["P1", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Rests on real institutions (UDHR, CGI.br, the NTIA announcement, the IGF), but these are asserted as foundations rather than used to show the principles work.", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 2, "reason": "A non-binding list of principles and goals; the roadmap names targets (IGF mandate, IANA transition by September 2015) but no body responsible for delivering most items.", "refs": ["K1", "C2"]},
+    "resilience": {"score": 2, "reason": "Records the net-neutrality split but answers none of the main objections, including dissent over its own drafting process and lack of enforcement.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Diplomatic consensus text: bulleted principles, long enumerations of adjectives, no argument or evidence."}
+}

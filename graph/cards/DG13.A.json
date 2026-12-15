@@ -1,0 +1,49 @@
+{
+  "source_id": "DG13", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-03-10", "first_public_basis": "NAO report HC 1171 publication date (signed by the C&AG 3 March 2023)",
+  "claims": [
+    {"id": "C1", "text": "Nearly half of UK central government technology spending in 2019 went on keeping legacy systems running", "kind": "statistic", "use": "Grounds legacy IT as a root barrier and the case to stop building on legacy foundations",
+     "verdict": "fits", "note": "Digital Economy Council report: about £2.3bn of £4.7bn of 2019 IT spend on legacy, a government estimate",
+     "sources": [{"url": "https://www.gov.uk/government/publications/organising-for-digital-delivery/organising-for-digital-delivery", "title": "Organising for Digital Delivery (Digital Economy Council)", "date": "2021-07-22", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Only about 4% of UK civil servants are digital professionals, against an industry average of 8-12%", "kind": "statistic", "use": "Main evidence of the skills gap that the NAO says threatens the Roadmap",
+     "verdict": "fits", "note": "The Civil Service COO accepted the figure (about 4.5% against 8-12%) before the Public Accounts Committee",
+     "sources": [{"url": "https://committees.parliament.uk/oralevidence/13195/html", "title": "Public Accounts Committee oral evidence: Digital transformation in government", "date": "2023-05-22", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Only 15 of the 25 services in the 2013-2015 digital exemplar programme were completed", "kind": "precedent", "use": "Shows past transformation programmes fell short, so the new Roadmap risks the same",
+     "verdict": "fits", "note": "GDS's own March 2015 review: 20 of 25 publicly accessible, 15 fully live, the rest in beta",
+     "sources": [{"url": "https://gds.blog.gov.uk/2015/03/27/looking-back-at-the-exemplars", "title": "GDS blog: Looking back at the exemplars", "date": "2015-03-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0221", "use": "Verify used as a precedent of cross-government digital services failing to work for intended users"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "NAO, The challenges in implementing digital change", "url": "https://www.nao.org.uk/wp-content/uploads/2021/07/The-challenges-in-implementing-digital-change.pdf", "date": "2021-07", "relation": "Same body already set out legacy systems, skills, leadership understanding and funding as root causes; this report applies them to CDDO's Roadmap", "found_by": "institution"},
+    {"id": "P2", "title": "Digital Economy Council, Organising for Digital Delivery", "url": "https://www.gov.uk/government/publications/organising-for-digital-delivery/organising-for-digital-delivery", "date": "2021-07-22", "relation": "Already recommended central digital leadership, senior leaders' technical fluency and departmental accountability; source of the legacy-spend figure", "found_by": "snowball"},
+    {"id": "P3", "title": "Institute for Government, Making a success of digital government", "url": "https://www.instituteforgovernment.org.uk/publication/report/making-success-digital-government", "date": "2016-10", "relation": "Already diagnosed legacy IT, skills, leadership and spending-control barriers to UK digital transformation", "found_by": "institution"},
+    {"id": "P4", "title": "GDS Digital Service Standard (service manager accountable end to end)", "url": "https://www.gov.uk/service-manual/service-standard", "date": "2014", "relation": "Already placed a single empowered owner over each service; the NAO extends this to the back office", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0408", "relation": "describes"},
+    {"id": "K2", "name": "Senior end-to-end service ownership", "description": "Each major public service has one senior owner accountable from the online front end through to back-office processing and legacy systems, rather than split digital and operational ownership", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0601", "apt": true, "note": "GDS's loss of direction after its early years used as a caution for CDDO"},
+    {"id": "A2", "ref": "PR-0062", "apt": true, "note": "Cross-government service that did not work for all intended users"},
+    {"id": "A3", "name": "UK digital exemplar programme (2013-2015)", "kind": "case", "apt": true, "note": "Earlier programme that completed only 15 of 25 services, several with costs above benefits"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The 2022-25 Roadmap will fade as the previous ten cross-government digital strategies did", "resolved": false, "raised_by_paper": true, "how": "Names the risk and says it is too early to judge; recommendations target leadership support but give no evidence they will hold"},
+    {"id": "O2", "text": "Competing departmental priorities and inflation will crowd out digital investment and legacy remediation", "resolved": false, "raised_by_paper": true, "how": "Recommends work with HM Treasury on capital/resource balance without showing how funding would change"},
+    {"id": "O3", "text": "Adding digital non-executives, board seats and service owners creates roles without changing the incentives, spending controls and budget rules that drive the barriers", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the Roadmap will peter out as its predecessors have done", "where": "Summary, risks"},
+    {"id": "Q2", "text": "too early to say if the aims of the Roadmap can be achieved", "where": "Conclusion on value for money"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "The barriers and most remedies were already set out by the NAO's 2021 report, the Digital Economy Council and the IfG; extending service ownership into the back office is a modest addition", "refs": ["P1", "P2", "P3", "P4", "K2"]},
+    "anchoring":  {"score": 3, "reason": "Draws on apt UK precedents (GDS, Verify, the exemplars), but no comparison with other governments that solved the same barriers", "refs": ["A1", "A2", "A3"]},
+    "mechanism":  {"score": 3, "reason": "Concrete recommendations (end-to-end owners, digital non-executives, funding reform) but no account of how they interlock or change incentives, and no test", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 2, "reason": "Names the fade-out and funding risks but resolves none, and misses the objection that new roles leave spending controls untouched", "refs": ["O1", "O2", "O3", "Q1"]}
+  },
+  "style": {"description": "Standard NAO audit register: numbered paragraphs, figures with sources, hedged findings and formal recommendations; no drama"}
+}

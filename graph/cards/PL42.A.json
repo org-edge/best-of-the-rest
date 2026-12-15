@@ -1,0 +1,199 @@
+{
+ "source_id": "PL42",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-10-30",
+ "first_public_basis": "Knight First Amendment Institute essay series introduction date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Facebook's content moderation has no independent adjudicators, no binding precedent and no published reasoned decisions",
+   "kind": "empirical",
+   "use": "the reason the common-law analogy fails and authoritarian constitutionalism fits better",
+   "verdict": "superseded",
+   "note": "True in October 2018: appeals launched in April 2018 were internal and decisions unpublished; the Oversight Board, announced weeks later and deciding cases from 2020, now publishes reasoned decisions.",
+   "sources": [
+    {
+     "url": "https://about.fb.com/news/2018/04/comprehensive-community-standards",
+     "title": "Facebook, Publishing our internal enforcement guidelines and expanding our appeals process",
+     "date": "2018-04-24",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://knightcolumbia.org/content/facebook-v-sullivan",
+     "title": "Klonick, Facebook v. Sullivan",
+     "date": "2018-10-01",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.npr.org/2021/01/28/961391277/facebook-supreme-court-orders-social-network-to-restore-4-posts-in-first-rulings",
+     "title": "NPR, Facebook 'Supreme Court' orders social network to restore 4 posts in first rulings",
+     "date": "2021-01-28",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Facebook removed a Boston Marathon bombing photo as graphically violent, then executives reinstated it on newsworthiness grounds",
+   "kind": "precedent",
+   "use": "the case showing unchecked executive discretion over speech rules",
+   "verdict": "fits",
+   "note": "Klonick reports policy executives disagreed with the graphic-violence rule and reinstated such posts as newsworthy.",
+   "sources": [
+    {
+     "url": "https://knightcolumbia.org/content/facebook-v-sullivan",
+     "title": "Klonick, Facebook v. Sullivan",
+     "date": "2018-10-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Klonick, The New Governors: The People, Rules, and Processes Governing Online Speech (Harvard Law Review; SSRN 2017)",
+   "url": "",
+   "date": "2017-03",
+   "relation": "Platforms as private governance systems with common-law-like rule development; the essay critiques the common-law reading",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Suzor, Digital Constitutionalism: using the rule of law to evaluate the legitimacy of governance by platforms (Social Media + Society)",
+   "url": "",
+   "date": "2018-07",
+   "relation": "Judges platform governance by rule-of-law standards and finds it lacking; closest prior framing, not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "MacKinnon, Consent of the Networked ('Facebookistan', sovereigns of cyberspace)",
+   "url": "",
+   "date": "2012",
+   "relation": "Treats Facebook as an unaccountable sovereign; not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Tushnet, Authoritarian Constitutionalism (Cornell Law Review)",
+   "url": "",
+   "date": "2015",
+   "relation": "Source of the state-level concept the essay transposes to Facebook; cited",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0421",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Authoritarian constitutionalism as a model of platform governance",
+   "description": "Reading a dominant platform's speech rules as constitutional forms without democracy or independent checks: rules and civil-liberties commitments exist but are contingent and instrumental, so reform should target the platform's structural power rather than refine its rules",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Authoritarian and absolutist constitutionalism in states (Somek, Tushnet)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "constitutional forms without democratic or independent checks"
+  },
+  {
+   "id": "A2",
+   "name": "Common-law adjudication (rejected analogy)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "used correctly as a foil: lacks independence, precedent and published reasons at Facebook"
+  },
+  {
+   "id": "A3",
+   "name": "Facebook Boston Marathon photo reinstatement",
+   "kind": "case",
+   "apt": true,
+   "note": "illustrates discretionary executive override"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Facebook's evolving moderation rules work like a common-law system",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "shows the absence of independent judges, precedent and published decisions"
+  },
+  {
+   "id": "O2",
+   "text": "Platforms can build independent adjudication and published precedent (e.g. an oversight board), so the authoritarian label describes a stage, not a structure",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not considered, though such a body was announced weeks later"
+  },
+  {
+   "id": "O3",
+   "text": "A platform lacks a state's coercive power and users can leave, so constitutional analogies overstate its sovereignty",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "contingent, instrumental, fragile",
+   "where": "authoritarian constitutionalism section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A sharp new label transposing authoritarian constitutionalism (P4) to Facebook, but close to digital constitutionalism and platform-as-sovereign framings already published (P2, P3).",
+   "refs": [
+    "P2",
+    "P3",
+    "P4",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt state-level analogies (A1, A2) and one well-documented case (A3); a short piece with few precedents.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "The remedy is a direction, resisting Facebook's structural hold on digital media, with no mechanism.",
+   "refs": [
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the common-law reading (O1) but not the prospect of independent adjudication or the exit and coercion disanalogy (O2, O3).",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Concise academic introduction to an essay series; measured, allusive, light irony ('Facebookland'), no drama."
+ }
+}

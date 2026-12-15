@@ -1,0 +1,185 @@
+{
+ "source_id": "SC80",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-03-14",
+ "first_public_basis": "NBER conference preliminary draft dated 14 March 2022",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0948",
+   "use": "Motivating fact: incumbents run down existing capacity (IRS enforcement), which standard models cannot produce"
+  },
+  {
+   "id": "C2",
+   "text": "Leading state-capacity models (Besley and Persson) treat capacity as a non-depreciating stock built by non-negative investment, so capacity is never relinquished",
+   "kind": "empirical",
+   "use": "Defines the gap the paper fills: capacity that can be idled or degraded by incumbents",
+   "verdict": "fits",
+   "note": "Besley and Persson (2009) assume no depreciation and non-negative investment in legal and fiscal capacity",
+   "sources": [
+    {
+     "url": "https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf",
+     "title": "The Origins of State Capacity: Property Rights, Taxation and Politics (Besley and Persson)",
+     "date": "2009",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Origins of State Capacity (Besley and Persson)",
+   "url": "https://nber.org/papers/w13028",
+   "date": "2007-04",
+   "relation": "Capacity as forward-looking investment shaped by political turnover; the paper adds organisational structure and the option to idle capacity",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Hierarchies and the Organization of Knowledge in Production (Garicano)",
+   "url": "https://doi.org/10.1086/317604",
+   "date": "2000",
+   "relation": "The knowledge-hierarchy model the paper imports into politics",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "The Politics of Bureaucratic Structure (Moe), in Can the Government Govern? (Brookings)",
+   "url": "",
+   "date": "1989",
+   "relation": "Politicians design agencies, including deliberately weak ones, anticipating loss of power; the paper formalises a related turnover logic",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Emergence and Persistence of Inefficient States (Acemoglu, Ticchi, Vindigni)",
+   "url": "https://doi.org/10.1111/j.1542-4774.2010.01009.x",
+   "date": "2011",
+   "relation": "Elites keep bureaucracy inefficient for political reasons; differs in modelling capacity as complexity-handling layers",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "State capacity as a knowledge hierarchy with idleable layers",
+   "description": "Capacity defined as the hardest administrative problem a layered bureaucracy can solve; incumbents facing electoral risk idle top layers, and founders distort design (top- or bottom-heavy) anticipating opponents' choices",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0765",
+   "relation": "critiques"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0391",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "IRS enforcement budget cuts (2010-2017)",
+   "kind": "case",
+   "apt": true,
+   "note": "Incumbent-driven idling of high-skill capacity"
+  },
+  {
+   "id": "A2",
+   "name": "British versus French fiscal state-building (Brewer, Sinews of Power)",
+   "kind": "case",
+   "apt": true,
+   "note": "Contrasting bureaucratic designs and extraction capacity"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Assuming away principal-agent problems inside the bureaucracy omits the main source of capacity loss studied elsewhere",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Stated as a deliberate simplification and future work"
+  },
+  {
+   "id": "O2",
+   "text": "If idle layers stop costing wages, incentives to idle change",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Footnote 2 argues the propositions mostly still hold"
+  },
+  {
+   "id": "O3",
+   "text": "Costless reactivation is unrealistic: idled expertise decays and is hard to rebuild, as IRS rehiring shows",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Model treats idling and reactivating as free"
+  },
+  {
+   "id": "O4",
+   "text": "The predictions on output, partisanship and competitiveness are untested against data",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Listed as future empirical work"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "We conceive of the state as a knowledge hierarchy",
+   "where": "Introduction"
+  },
+  {
+   "id": "Q2",
+   "text": "Activating or idling layers is costless.",
+   "where": "Model"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Brings Garicano's knowledge hierarchy into state-capacity theory and models capacity that incumbents idle rather than only accumulate, beyond Besley-Persson investment models and Moe's design logic.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Two apt motivating cases (IRS cuts, British vs French state-building), used as illustrations rather than systematic tests.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A fully specified formal model with propositions linking turnover, partisanship and design to capacity; testable implications named but not taken to data.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Main limits named honestly; only the wage-cost assumption is answered, while agency problems, costless reactivation and testing stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "Q2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Formal political-economy working paper: definitions, propositions and proofs, plain prose, preliminary draft caveats."
+ }
+}

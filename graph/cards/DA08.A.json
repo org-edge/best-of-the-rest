@@ -1,0 +1,52 @@
+{
+  "source_id": "DA08", "scorer": "A", "read_depth": "full",
+  "first_public": "2013-06", "first_public_basis": "Early version presented at Privacy Law Scholars Conference 2013 (stated in chapter); book chapter 2015",
+  "claims": [
+    {"id": "C1", "text": "The 2012 White House Consumer Privacy Bill of Rights includes Respect for Context, a principle that personal data use should be consistent with the context of collection, alongside six FIPPs-like principles", "kind": "empirical", "use": "Sets up the policy hook the whole chapter interprets",
+     "verdict": "fits", "note": "The seven rights include Respect for Context, defined as use consistent with the context in which data was provided",
+     "sources": [{"url": "https://fpf.org/blog/white-house-announces-new-privacy-framework-including-consumer-privacy-bill-of-rights/", "title": "FPF: White House announces new privacy framework including Consumer Privacy Bill of Rights", "date": "2012-02-24", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "FIPPs such as purpose specification and use limitation are procedural and give no substantive protection unless legitimate purposes are constrained", "kind": "causal", "use": "Explains why context must carry substantive weight, motivating the social-domain reading",
+     "verdict": "fits", "note": "Cate (2006) argued FIPPs were reduced to notice and choice procedures, substituting consumer choice for protecting privacy",
+     "sources": [{"url": "https://www.ftc.gov/sites/default/files/documents/public_comments/privacy-roundtables-comment-project-no.p095416-544506-00057/544506-00057.pdf", "title": "Cate, The Failure of Fair Information Practice Principles (2006), submitted to FTC", "date": "2006", "stance": "supports", "read": true},
+                 {"url": "https://scholarship.law.bu.edu/faculty_scholarship/3047", "title": "Hartzog, The Inadequate, Invaluable Fair Information Practices", "date": "2017", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Industry commenters (Google, Intel, TRUSTe and others) interpret context as whatever a business model and its terms of service establish", "kind": "empirical", "use": "Shows the business-model reading is live and would hollow out the principle",
+     "verdict": "unverifiable", "note": "Intel's 2012 NTIA comment calls privacy highly contextual but does not define context; other comments were not reached",
+     "sources": [{"url": "https://www.ntia.gov/files/ntia/intel_corp_submission.pdf", "title": "Intel Corporation submission to NTIA", "date": "2012-04-02", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Nissenbaum, Privacy as Contextual Integrity (Washington Law Review)", "url": "https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/", "date": "2004", "relation": "Source of the contextual integrity theory; the chapter applies it to read a policy principle", "found_by": "graph"},
+    {"id": "P2", "title": "Nissenbaum, Privacy in Context: Technology, Policy, and the Integrity of Social Life", "url": "https://www.sup.org/books/law/privacy-context", "date": "2009-11", "relation": "Full statement of CI incl. the multi-layer normative assessment reused here", "found_by": "snowball"},
+    {"id": "P3", "title": "Cate, The Failure of Fair Information Practice Principles", "url": "https://www.ftc.gov/sites/default/files/documents/public_comments/privacy-roundtables-comment-project-no.p095416-544506-00057/544506-00057.pdf", "date": "2006", "relation": "Critique that procedural FIPPs lack substantive limits; the chapter builds its case on it", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Nissenbaum, Respecting Context to Protect Privacy: Why Meaning Matters", "url": "https://cps-vo.org/sites/cps-vo.org/files/cpsvo_file_nodes/Respecting_Context_to_Protect_Privacy_Why_Meaning_Matters.pdf", "date": "2015", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0412", "relation": "extends"},
+    {"id": "K2", "name": "Respect for context read as social domain", "description": "Of four readings of 'context' in privacy policy (technology platform, business model, sector, social domain), only the social-domain reading, tied to contextual integrity, gives the principle substantive force", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US sectoral privacy laws (HIPAA, FCRA, Gramm-Leach-Bliley)", "kind": "institution", "apt": true, "note": "Used to show context-specific norms already exist in US law, and their capture risk"},
+    {"id": "A2", "ref": "PR-0679", "apt": true, "note": "Olmstead to Katz telephone history shows technology does not define legitimate expectations"},
+    {"id": "A3", "name": "Wiretap Act provider exception limited to service quality and property protection (18 USC 2511(2)(a)(i))", "kind": "institution", "apt": true, "note": "Example of a context-specific purpose limit on a communications provider"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Context should be defined by the technology platform, since its affordances shape what users expect", "resolved": true, "raised_by_paper": true, "how": "Technology shapes but cannot define legitimate expectations; Katz history shows norms survive technical change"},
+    {"id": "O2", "text": "Context should be defined by the business model as disclosed in terms of service", "resolved": true, "raised_by_paper": true, "how": "Shows this gives firms a blank check and collapses into notice and consent"},
+    {"id": "O3", "text": "Sector-based context will be captured by the industries that dominate each sector", "resolved": true, "raised_by_paper": true, "how": "Moves from sector to social domain whose ends and values are not set by industry"},
+    {"id": "O4", "ref": "OB-0912", "resolved": true, "raised_by_paper": true, "how": "Novel flows judged against context ends and values can be welcomed, so CI separates good from harmful disruption"},
+    {"id": "O5", "ref": "OB-0915", "resolved": false, "raised_by_paper": false, "how": "Who settles the norms of overlapping or new online social domains is left open"},
+    {"id": "O6", "text": "An interpretive reading of a non-binding White House principle has no force unless enacted and enforced", "resolved": false, "raised_by_paper": false, "how": "Enforcement path (codes of conduct, FTC, legislation) not worked through"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "context understood as social domain is the most viable basis for progress", "where": "Introduction"},
+    {"id": "Q2", "text": "respect for context amounts to respect for contextual integrity", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the author's own contextual integrity theory to a new policy principle; the four-way typology of 'context' is a useful new framing but the substantive idea is in P1 and P2.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt anchors in US sectoral law, wiretap provider limits and the Katz line show context-specific norms already work in law.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Offers a wording change and CI's layered assessment as the test, but not who applies it to new domains or how it binds firms.", "refs": ["Q1", "K2", "O6"]},
+    "resilience": {"score": 3, "reason": "Answers the rival readings and the conservatism charge well, but leaves indeterminacy of new online norms and enforceability open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Measured academic prose, long paragraphs, signposted sections; few rhetorical devices, occasional vivid phrase ('blank check', 'fox guarding the henhouse')."}
+}

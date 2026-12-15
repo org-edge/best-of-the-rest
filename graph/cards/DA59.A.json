@@ -1,0 +1,44 @@
+{
+  "source_id": "DA59", "scorer": "A", "read_depth": "full", "first_public": "2022", "first_public_basis": "Patterns 3(3), published online 2022 (article copyright 2021; issue date 11 March 2022)",
+  "claims": [
+    {"id": "C1", "text": "Discussions of justice in data, AI and algorithms tend to reduce justice to fairness (non-discrimination and bias)", "kind": "empirical", "use": "the gap the paper sets out to fill",
+     "verdict": "fits", "note": "Jobin et al.: justice and fairness appears in 68 of 84 AI ethics guidelines, framed mostly as fairness and bias mitigation, though broader themes (redress, inclusion) also appear",
+     "sources": [{"url": "https://arxiv.org/pdf/1906.11668", "title": "Jobin, Ienca and Vayena, The global landscape of AI ethics guidelines", "date": "2019-06", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "COVID-19 disproportionately affected Black and Indigenous communities in North America", "kind": "empirical", "use": "illustrates data-facilitated injustice that fairness framing misses",
+     "verdict": "fits", "note": "US death rates for Black people over twice White rates; hospitalisation about 5 times for Black and AIAN people (2020 data)",
+     "sources": [{"url": "https://www.kff.org/racial-equity-and-health-policy/issue-brief/racial-disparities-covid-19-key-findings-available-data-analysis/", "title": "KFF, Racial Disparities in COVID-19: Key Findings", "date": "2020-08-17", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Taylor, What is data justice? The case for connecting digital rights and freedoms globally (Big Data & Society)", "url": "https://doi.org/10.1177/2053951717736335", "date": "2017-11", "relation": "the three-pillar data justice framework the paper adopts; DA59 adds recognition and solidarity", "found_by": "snowball"},
+    {"id": "P2", "title": "Prainsack and Buyx, Solidarity in Biomedicine and Beyond", "url": "https://doi.org/10.1017/9781139696593", "date": "2017", "relation": "practice-based account of solidarity, including in data sharing; DA59 ties it to data justice", "found_by": "snowball"},
+    {"id": "P3", "title": "Dencik, Hintz and Cable, Towards data justice? The ambiguity of anti-surveillance resistance (Big Data & Society)", "url": "https://doi.org/10.1177/2053951716679678", "date": "2016-11", "relation": "data justice as linking datafication to social justice movements and collective action", "found_by": "terms"},
+    {"id": "P4", "title": "Viljoen, A Relational Theory of Data Governance (SSRN; Yale LJ 2021)", "url": "", "date": "2020-11", "relation": "legal framing of data harms as relational and population-level, calling for democratic collective governance, without 'solidarity' vocabulary", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Prainsack et al., Data solidarity: a blueprint for governing health futures (Lancet Digital Health)", "url": "", "date": "2022-10", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data solidarity as the practical arm of data justice", "description": "Shared practices to remedy data-facilitated injustice, oriented to justice standards and prioritising the least considered groups, which turn data justice from a fairness criterion into responsive action", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0521", "relation": "describes"},
+    {"id": "K3", "ref": "K-0024", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "COVID-19 contact-tracing apps and fears of police access after the 2020 protests", "kind": "case", "apt": true, "note": "Example of solidaristic data sharing creating risk for vulnerable users"},
+    {"id": "A2", "name": "Ebola 2014 mobile data sharing double standards (McDonald)", "kind": "case", "apt": true, "note": "Example of unequal data treatment across high- and low-income settings"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Solidarity can itself aggravate injustice, e.g. by excluding outsiders", "resolved": true, "raised_by_paper": true, "how": "Solidarity must be oriented by justice standards"},
+    {"id": "O2", "text": "Subjective experiences of injustice may be mistaken", "resolved": true, "raised_by_paper": true, "how": "They give a prima facie reason to hear concerns, neither necessary nor sufficient"},
+    {"id": "O3", "text": "Fairness-focused work is adequate and the broader frame adds nothing actionable", "resolved": false, "raised_by_paper": true, "how": "Fairness kept as necessary but incomplete; no operational test of what the broader frame adds"},
+    {"id": "O4", "ref": "OB-1263", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "text": "Without a decision rule for who counts as 'least considered' and who acts, data solidarity can be captured by organised or loud groups", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "remedy data-facilitated experiences of injustice", "where": "definition of data solidarity"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 3, "reason": "Joins two existing strands (Taylor's data justice, Prainsack and Buyx's solidarity) and argues solidarity is the catalytic practice; relational data governance in law makes a similar collective turn.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring":  {"score": 2, "reason": "Cases illustrate injustice, but no working institution of data solidarity is offered as a precedent for the proposal.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 2, "reason": "Calls for procedures, responsible agents, redress and prioritising the least considered, but does not specify who, how or with what powers.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers internal theoretical objections, but not enforceability, operationalisation or capture.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Philosophical perspective piece: abstract, citation-dense, long sentences, few examples, no drama."}
+}

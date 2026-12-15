@@ -1,0 +1,210 @@
+{
+ "first_public": "2026-09-10",
+ "first_public_basis": "Privacy International long read publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "DMA Article 7 requires gatekeepers to preserve the level of security, including end-to-end encryption, across interoperable messaging services and to publish a reference offer",
+   "kind": "empirical",
+   "use": "Legal baseline for the messaging analysis",
+   "verdict": "fits",
+   "note": "Article 7(3) and 7(4) say this",
+   "sources": [
+    {
+     "url": "https://www.springlex.eu/en/packages/dma/dma-regulation/article-7/",
+     "title": "DMA Article 7 (consolidated text)",
+     "date": "2022-10-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Apple said in December 2024 that Meta had made more than a dozen deep-access interoperability requests",
+   "kind": "empirical",
+   "use": "Illustrates the privacy-pretext dispute",
+   "verdict": "fits",
+   "note": "Apple's document cites 15 requests 'and counting'; presented by the article as Apple's claim",
+   "sources": [
+    {
+     "url": "https://developer.apple.com/support/downloads/DMA-Interoperability-Dec-2024.pdf",
+     "title": "Apple, DMA Interoperability (Dec 2024)",
+     "date": "2024-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "BEREC (2025) raised concerns that Meta's messaging interoperability reference offers may favour the incumbent over entrants",
+   "kind": "empirical",
+   "use": "Evidence that incumbents shape standards in their favour",
+   "verdict": "fits",
+   "note": "BEREC flags device caps, missing features, weak quality-of-service terms and broad audit and suspension rights; it welcomes the encryption options",
+   "sources": [
+    {
+     "url": "https://www.berec.europa.eu/system/files/2025-03/BoR%20(25)%2021%20BEREC%20Opinion%20on%20Meta's%20reference%20offers.pdf",
+     "title": "BEREC Opinion on Meta's reference offers BoR (25) 21",
+     "date": "2025-03-03",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Server-side bridges between messaging services break end-to-end encryption, while device-side bridges keep it at the cost of extra installs",
+   "kind": "causal",
+   "use": "Core of the 'how matters' argument",
+   "verdict": "fits",
+   "note": "Consistent with EFF's analysis that interop must not break E2EE; follows from where decryption happens",
+   "sources": [
+    {
+     "url": "https://www.eff.org/deeplinks/2022/04/eu-digital-markets-acts-interoperability-rule-addresses-important-need-raises",
+     "title": "EU DMA interoperability rule addresses important need, raises difficult security problems (EFF)",
+     "date": "2022-05-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "EU Digital Markets Act's interoperability rule addresses important need, raises difficult security problems (EFF)",
+   "url": "https://www.eff.org/deeplinks/2022/04/eu-digital-markets-acts-interoperability-rule-addresses-important-need-raises",
+   "date": "2022-05-02",
+   "relation": "Same privacy and E2EE trade-offs of DMA messaging interop, with concrete safeguards",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Privacy Without Monopoly: Data Protection and Interoperability (Cyphers and Doctorow, EFF)",
+   "url": "",
+   "date": "2021-02",
+   "relation": "Argues interop and privacy can coexist with guardrails on data flows; the article repeats this",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0506",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0464",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0822",
+   "apt": true,
+   "note": "EU-only alternative app stores"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0825",
+   "apt": true,
+   "note": "Curation as security and as lock-in"
+  },
+  {
+   "id": "A3",
+   "name": "Signal Sealed Sender metadata protection",
+   "kind": "institution",
+   "apt": true,
+   "note": "Shows metadata can be minimised"
+  },
+  {
+   "id": "A4",
+   "name": "Android sideloading of third-party apps",
+   "kind": "institution",
+   "apt": true,
+   "note": "Long-running open distribution with vetting trade-offs"
+  },
+  {
+   "id": "A5",
+   "name": "ActivityPub federated social networking",
+   "kind": "institution",
+   "apt": true,
+   "note": "Cross-platform interop in practice"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0040",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for rules that keep firms investing in security but gives no design"
+  },
+  {
+   "id": "O2",
+   "text": "Bridging to metadata-heavy platforms exposes users of privacy-focused messaging services",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named, not answered"
+  },
+  {
+   "id": "O3",
+   "text": "Open, auditable protocols do not settle who vets interoperating third parties or bears liability when one is compromised",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "EFF had already set out the E2EE and privacy trade-offs of DMA interop and the case for guarded interop; the article restates them with newer examples.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable, apt current precedents, but no worked case of mandated interop outcomes.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Recommendations are principles (open auditable protocols, scrutiny of incumbents' standards) without who acts or how.",
+   "refs": [
+    "K2",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "The security, metadata and vetting objections are named but none is resolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Explanatory NGO long read; balanced two-sided structure, expert quotes, moderate sentences; neutral."
+ },
+ "source_id": "PL22",
+ "scorer": "A",
+ "read_depth": "full"
+}

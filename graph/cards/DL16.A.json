@@ -1,0 +1,52 @@
+{
+  "source_id": "DL16", "scorer": "A", "read_depth": "full",
+  "first_public": "2017", "first_public_basis": "University of Washington PhD dissertation, 2017 (ResearchWorks deposit)",
+  "claims": [
+    {"id": "C1", "text": "Participatory budgeting in New York City council districts raised voter turnout by a small positive amount (about one point)", "kind": "causal",
+     "use": "Main quantitative test of the mobilisation expectation",
+     "verdict": "overstated", "note": "The preferred GMM estimate is significant only at p<0.1, linear fixed-effects estimates are null and one full-sample specification is negative; later individual-level voter-file work by the same research programme found larger effects for participants",
+     "sources": [{"url": "https://researchers.kean.edu/en/publications/testing-the-participation-hypothesis-evidence-from-participatory-/", "title": "Testing the Participation Hypothesis: Evidence from Participatory Budgeting (Political Behavior)", "date": "2023-03", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "After Vallejo adopted citywide PB, local political news coverage became more mobilising relative to a comparison city (Stockton)", "kind": "empirical",
+     "use": "The clearest community-level effect reported, supporting the discourse expectation",
+     "verdict": "unverifiable", "note": "Rests on the author's own text classification with moderate coder reliability; PB's start coincides with Vallejo's bankruptcy exit, which the author concedes; no independent study found",
+     "sources": []},
+    {"id": "C3", "text": "US PB processes drew participants across race and income, including many who had never engaged in local politics", "kind": "empirical",
+     "use": "Supports the claim that PB reaches beyond the usual suspects, a precondition for new networks",
+     "verdict": "fits", "note": "NYC PB research found low-income residents heavily over-represented among PB voters relative to council voters and half of 2014 PB voters had never worked on a community issue",
+     "sources": [{"url": "https://metropolitiques.eu/Participatory-Budgeting-in-New.html", "title": "Celina Su, Participatory budgeting in New York City (Metropolitiques)", "date": "2014-12-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Gianpaolo Baiocchi, Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre", "url": "https://www.sup.org/books/sociology/militants-and-citizens", "date": "2005", "relation": "Earlier account of PB reshaping civil society ties and civic capacity in Brazil; DL16 tests a network mechanism in US and UK cases with comparison areas", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Archon Fung and Erik Olin Wright, Deepening Democracy: Institutional Innovations in Empowered Participatory Governance", "url": "https://www.versobooks.com/products/1958-deepening-democracy", "date": "2003", "relation": "Institutional design conditions for participatory governance; DL16 derives similar defining features and adds network-level outcome measures", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Brian Wampler, Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability", "url": "https://www.psupress.org/books/titles/978-0-271-03252-8.html", "date": "2007", "relation": "Explains variation in PB outcomes by mayoral commitment and civil society; DL16 applies a similar 'it depends' logic to Global North cases", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "PB as a network-reshaping institution", "description": "Participatory budgeting matters beyond the money it allocates when credible commitment, open participation, deliberation and bottom-up agenda setting create new resident-resident and resident-official ties and information flows, which later support mobilisation and collaboration", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0409", "relation": "extends"},
+    {"id": "K3", "ref": "K-0496", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0875", "kind": "institution", "apt": true, "note": "NYC PB is a primary case"},
+    {"id": "A2", "name": "Vallejo citywide participatory budgeting (Measure B, 2012-)", "kind": "institution", "apt": true, "note": "First US citywide PB, statute-backed"},
+    {"id": "A3", "name": "Leith Decides! community grants PB (Edinburgh, 2010-)", "kind": "institution", "apt": true, "note": "Medium-density UK case"},
+    {"id": "A4", "name": "Tower Hamlets You Decide! and ward forums (London, 2009-2014)", "kind": "case", "apt": true, "note": "Low-density case showing tokenistic or poorly implemented PB"},
+    {"id": "A5", "ref": "PR-0668", "kind": "institution", "apt": true, "note": "Origin case whose civic effects the theory generalises"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "PB controls too small a share of budgets to change democratic practice", "resolved": true, "raised_by_paper": true, "how": "Gives a network mechanism that does not depend on budget size and shows relationship and information changes in fully implemented cases"},
+    {"id": "O2", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "Participant data show diversity across race and income, with education the main skew"},
+    {"id": "O3", "ref": "OB-0803", "resolved": false, "raised_by_paper": true, "how": "Multi-project ballots are said to limit domination, but PTA bundling in NYC shows the risk persists"},
+    {"id": "O4", "text": "Places that adopt PB already have dense civic networks, so observed effects reflect selection rather than PB", "resolved": false, "raised_by_paper": true, "how": "Matching and comparison cities, but not randomisation; acknowledged"},
+    {"id": "O5", "ref": "OB-1181", "resolved": false, "raised_by_paper": true, "how": "Tower Hamlets shows tokenism; the remedy (credible commitment, agenda control) is stated but not shown to be enforceable"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Civic-network effects of PB were argued for Porto Alegre and design conditions set out by Fung and Wright; the network theory and its mixed-methods test in US and UK cases is a new framing and application.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Four apt PB cases across implementation densities plus Porto Alegre, with matched comparison areas.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "A clear causal chain (design features, incentives, new ties and information, later mobilisation) with stated empirical expectations and tests; design lessons for practitioners are general.", "refs": ["K1", "C1", "C2"]},
+    "resilience": {"score": 3, "reason": "Tests and answers the small-budget and usual-suspects objections, but capture by organised groups, selection into PB and tokenism remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Academic dissertation; long, careful hedged prose, tables and regression appendices, US spelling, explicit limitations."}
+}

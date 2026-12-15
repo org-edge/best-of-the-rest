@@ -1,0 +1,43 @@
+{
+  "source_id": "DA87", "scorer": "A", "read_depth": "full", "first_public": "2021-04", "first_public_basis": "Minnesota Law Review Headnotes 105:332 (2021); PDF uploaded April 2021",
+  "claims": [
+    {"id": "C1", "ref": "CL-0781", "use": "Legal premise: specific datasets or data rights can be trust property, so the obstacles are practical"},
+    {"id": "C2", "ref": "CL-2191", "use": "Grounds the critique that a community data trust cannot confine effects to its beneficiaries"},
+    {"id": "C3", "ref": "CL-0782", "use": "Evidence that 'data trust' is used loosely (UK AI review) without coherent law"},
+    {"id": "C4", "text": "The Structural Genomics Consortium uses a legal trust to share research reagents, with recipients as trustees obliged to keep downstream use open", "kind": "precedent", "use": "Main working precedent for trusts that trace and govern derivatives",
+     "verdict": "fits", "note": "University of Toronto (2017) describes recipients as trustees obliged to treat materials as public goods, published in Science Translational Medicine",
+     "sources": [{"url": "https://temertymedicine.utoronto.ca/news/sharing-law-open-science-takes-legal-approach", "title": "Sharing the law: open science takes legal approach", "date": "2017-07-05", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-2055", "use": "FTC Everalbum order shows model deletion as a remedy, supporting tracing of derivatives"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Delacroix and Lawrence, Bottom-up data trusts", "url": "", "date": "2019", "relation": "Data trusts as collective representation of data subjects; the post shifts to asset-management uses and critiques community claims", "found_by": "snowball"},
+    {"id": "P2", "title": "ODI / BIICL and Pinsent Masons, legal analysis of data trusts", "url": "", "date": "2019-04", "relation": "Earlier legal analysis of whether and how data can sit in a trust", "found_by": "institution"},
+    {"id": "P3", "title": "Ada Lovelace Institute and AI Council, Exploring legal mechanisms for data stewardship", "url": "", "date": "2021-03", "relation": "Contemporaneous survey of trusts, cooperatives and corporate stewardship; focuses on stewardship of personal data, not continuity or derivative tracing", "found_by": "institution"},
+    {"id": "P4", "title": "Edwards et al., trust-based reagent sharing (Science Translational Medicine)", "url": "", "date": "2017", "relation": "The precedent the essay generalises from reagents to data and models", "found_by": "snowball"},
+    {"id": "P5", "title": "Software source-code escrow and open-source fiscal sponsors (e.g. Software in the Public Interest)", "url": "", "date": "1997", "relation": "Existing continuity mechanisms for software that the 'living will' and archive uses resemble", "found_by": "vocabulary"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0814", "relation": "critiques"}, {"id": "K2", "ref": "K-0376", "relation": "critiques"}, {"id": "K3", "name": "Trusts as asset-management tools for digital continuity and derivative tracing", "description": "Use ordinary trust law to give digital projects a 'living will' (successor stewardship on shutdown), escrow-style archives, value allocation in multi-party data collaborations, and equitable tracing of derivatives such as models, rather than to represent data subjects", "relation": "proposes"}],
+  "precedents": [
+    {"id": "A1", "name": "Structural Genomics Consortium reagent trust", "kind": "institution", "apt": true, "note": "Working trust that keeps downstream research open and lets the settlor claim IP; value mainly norm-setting"},
+    {"id": "A2", "ref": "PR-0272", "kind": "case", "apt": true, "note": "Model deletion as a remedy, parallel to tracing derivatives"},
+    {"id": "A3", "ref": "PR-0599", "kind": "case", "apt": true, "note": "Cited as an example of loose 'data trust' usage"},
+    {"id": "A4", "name": "2017 volunteer rescue of US government climate data", "kind": "case", "apt": true, "note": "Illustrates the continuity problem a trust could address"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0817", "resolved": true, "raised_by_paper": true, "how": "Argues the property question need not be settled: ascertainable datasets or query rights can be trust property"},
+    {"id": "O2", "ref": "OB-1789", "resolved": true, "raised_by_paper": true, "how": "The essay is itself the argument against using the label without fiduciary substance"},
+    {"id": "O3", "text": "A trust cannot stop parallel access to duplicable data or good-faith acquisition by third parties", "resolved": false, "raised_by_paper": true, "how": "Conceded as a limit; trusts suit cases where the settlor holds something scarce"},
+    {"id": "O4", "ref": "OB-0820", "resolved": false, "raised_by_paper": false, "how": "Strongest missed: civil-law jurisdictions do not recognise trusts, limiting the model's reach"},
+    {"id": "O5", "text": "Trustee enforcement is costly and no one funds or monitors trustees of small digital projects", "resolved": false, "raised_by_paper": false, "how": "Only gestures at a future 'digital chancery' and an access-to-justice gap"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Impermanence is the hidden motif of the digital age.", "where": "Part II"}, {"id": "Q2", "text": "To build trust, use a trust.", "where": "conclusion"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Moves the data-trust debate from representing data subjects to trust law's asset-management functions (successor stewardship, escrow archives, derivative tracing), uses not found in the earlier data-trust literature searched, though software escrow and the SGC trust are partial antecedents.", "refs": ["P1", "P2", "P3", "P4", "P5", "K3"]},
+    "anchoring": {"score": 4, "reason": "Apt, working parallels: the SGC reagent trust, FTC model-deletion orders, and documented continuity failures.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Maps settlor, trustee, beneficiary and equitable remedies onto each use case, but leaves funding, trustee selection, monitoring and enforcement costs open.", "refs": ["K3", "Q2", "O5"]},
+    "resilience": {"score": 3, "reason": "Resolves the property and label-misuse objections and candidly concedes limits, but does not address jurisdictions without trusts or the cost of enforcement.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short law review essay, aphoristic lines, practitioner tone, heavy footnoting."}
+}

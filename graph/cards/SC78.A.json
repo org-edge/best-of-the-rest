@@ -1,0 +1,52 @@
+{
+  "source_id": "SC78", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-03-05", "first_public_basis": "World Bank Governance for Development blog post date (summarises a World Bank policy research working paper)",
+  "claims": [
+    {"id": "C1", "text": "Management practices such as recruitment methods vary widely across public institutions within the same country, so national averages of state capacity hide large differences", "kind": "empirical",
+     "use": "core empirical premise for moving the unit of analysis from the state to the institution",
+     "verdict": "fits", "note": "GSPS shows e.g. written-exam recruitment 21-73% across Albanian organisations and cites within-country variation often exceeding cross-country differences",
+     "sources": [{"url": "https://discovery.ucl.ac.uk/10166484/2/Schuster_Public%20Administration%20Review%20-%202023%20-%20Schuster%20-%20The%20Global%20Survey%20of%20Public%20Servants%20%20Evidence%20from%201%20300%20000%20Public.pdf", "title": "The Global Survey of Public Servants: evidence from 1,300,000 public servants (Schuster et al., PAR)", "date": "2023", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Accountability arrangements of sector regulators differ across regulators within the same country (OECD sector regulator indicators)", "kind": "empirical",
+     "use": "second illustration that governance dimensions vary by institution",
+     "verdict": "fits", "note": "OECD 2023 indicators (149 regulators, 42 countries) report differences across regulators and sectors; within-country breakdown taken from the blog's figure",
+     "sources": [{"url": "https://www.oecd.org/en/publications/the-2023-indicators-on-the-governance-of-sector-regulators_dc22e402-en.html", "title": "The 2023 Indicators on the Governance of Sector Regulators (OECD)", "date": "2025-03-25", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Effective public organisations ('pockets of effectiveness') can exist inside weak or poorly governed states", "kind": "empirical",
+     "use": "shows institution-level capacity is a meaningful, separable unit",
+     "verdict": "fits", "note": "Roll's comparative case studies (Brazil BNDES, Nigerian agencies and others) document such pockets",
+     "sources": [{"url": "https://frompoverty.oxfam.org.uk/?p=30710", "title": "Review of Roll, The Politics of Public Sector Performance (Duncan Green)", "date": "2020-01-22", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Beyond state capacity: bureaucratic performance, policy implementation and reform (Williams, Journal of Institutional Economics)", "url": "", "date": "2021", "relation": "already argued for replacing aggregate state capacity with the performance of particular bureaucracies implementing particular policies", "found_by": "graph"},
+    {"id": "P2", "title": "Building State Capability: Evidence, Analysis, Action (Andrews, Pritchett, Woolcock)", "url": "", "date": "2017", "relation": "capability as task- and organisation-specific; cited by the post", "found_by": "snowball"},
+    {"id": "P3", "title": "The Government Analytics Handbook (Rogger and Schuster, eds., World Bank)", "url": "", "date": "2023", "relation": "same bank's toolkit for measuring personnel, management, budget and IT at the organisation level", "found_by": "institution"},
+    {"id": "P4", "title": "The Politics of Public Sector Performance: Pockets of Effectiveness in Developing Countries (Roll, ed.)", "url": "", "date": "2014", "relation": "organisation-level variation in capacity within weak states", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Institution-level capacity diagnostic (organisational x governance dimensions)", "description": "Diagnose implementation failures at the level of a ministry, agency, regulator or SOE by crossing four organisational dimensions (personnel, finance, information systems, management) with three governance dimensions (accountability, independence, transparency)", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0390", "relation": "extends"},
+    {"id": "K3", "ref": "K-0391", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Global Survey of Public Servants", "kind": "institution", "apt": true, "note": "institution-level personnel and management data"},
+    {"id": "A2", "name": "OECD Indicators on the Governance of Sector Regulators", "kind": "institution", "apt": true, "note": "institution-level accountability and independence data"},
+    {"id": "A3", "name": "Pockets of effectiveness in weak states (BNDES and others)", "kind": "case", "apt": true, "note": "strong institutions in weak environments"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The listed factors may be only the tip of the iceberg of deeper causes of implementation failure", "resolved": false, "raised_by_paper": true, "how": "says the framework only categorises their roots"},
+    {"id": "O2", "text": "Diagnostic checklists of organisational best practice invite isomorphic mimicry: reforms that change form, not function", "resolved": false, "raised_by_paper": false, "how": "not addressed despite citing Andrews, Pritchett and Woolcock"},
+    {"id": "O3", "ref": "OB-2005", "resolved": false, "raised_by_paper": false, "how": "no way to weight or trade off dimensions"},
+    {"id": "O4", "text": "Institution-level weaknesses often stem from cross-cutting political and central-agency constraints (budget, civil-service law), so institution-by-institution diagnosis can misplace the cause", "resolved": false, "raised_by_paper": false, "how": "not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "may simply be the tip of the iceberg", "where": "diagnostic example"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Disaggregating state capacity to the performance of particular agencies is already argued by Williams (2021), APW (2017) and the Bank's own Government Analytics Handbook; the contribution is a tidy 4x3 grid.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Grounded in apt institution-level datasets (GSPS, OECD regulators) and the pockets-of-effectiveness literature.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "A usable diagnostic grid with worked examples and data sources, but no method to weight dimensions or link a diagnosis to a reform path.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Only the 'tip of the iceberg' limit is noted; mimicry, trade-off and cross-cutting political-constraint objections go unanswered.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Institutional blog: plain, even paragraphs, two figures, hedged policy language, signposting to the underlying working paper."}
+}

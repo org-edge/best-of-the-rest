@@ -1,0 +1,52 @@
+{
+  "source_id": "IG07", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-11-03", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0830", "use": "China/Huawei 'New IP' as the alternative a reset would invite, embedding state control"},
+    {"id": "C2", "text": "Veilid, offered as an alternative to TCP/IP, itself runs over UDP and TCP, so it is built on the Internet", "kind": "empirical",
+     "use": "Rebuts the podcast's main example of abandoning the Internet",
+     "verdict": "fits", "note": "Veilid documentation lists UDP, TCP and WebSockets as transports",
+     "sources": [{"url": "https://veilid.com/docs/networking/", "title": "Veilid documentation: Networking", "date": "2023", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Most people will not run their own servers, and protocols move more slowly than platforms (Marlinspike 2022)", "kind": "empirical",
+     "use": "Supports the claim that decentralisation by user effort will not displace platforms",
+     "verdict": "fits", "note": "Marlinspike's post says exactly this; it is an argued observation, not measured",
+     "sources": [{"url": "https://moxie.org/2022/01/07/web3-first-impressions.html", "title": "Marlinspike, My first impressions of web3", "date": "2022-01", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The Binance hack, allegedly by North Korea, shows the risk of centralised platforms", "kind": "precedent",
+     "use": "Illustrates that the harms sit in centralised platforms, not the network",
+     "verdict": "fits", "note": "About $6.3bn moved from Binance wallets on 29 Oct 2026; TRM and Chainalysis attribute it to North Korea's TraderTraitor, unconfirmed by Binance; the post presents it as alleged",
+     "sources": [{"url": "https://courthousenews.com/blockchain-intelligence-firms-link-north-korea-to-6-3b-hack-on-binance/", "title": "Courthouse News (AP): Blockchain intelligence firms link North Korea to $6.3B hack on Binance", "date": "2026-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Masnick, Protocols, Not Platforms: A Technological Approach to Free Speech", "url": "https://knightcolumbia.org/content/protocols-not-platforms-a-technological-approach-to-free-speech", "date": "2019-08", "relation": "Already located the problem in platforms rather than open protocols and argued for protocol-based decentralisation, with fuller mechanism", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Marlinspike, My first impressions of web3", "url": "https://moxie.org/2022/01/07/web3-first-impressions.html", "date": "2022-01", "relation": "Cited; supplies the argument that users will not self-host", "found_by": "snowball"},
+    {"id": "P3", "title": "Doctorow, The Internet Con: How to Seize the Means of Computation", "url": "", "date": "2023-09", "relation": "Book-length case that platform harms are fixed by interoperability and regulation, not by abandoning the network", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Komaitis, Evict the Landlords, Not the Internet", "url": "", "date": "2026", "relation": "Cited in comments; same 'blame platforms not the Internet' framing, order unknown", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0388", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0402", "relation": "describes"},
+    {"id": "K3", "name": "Protocol layer versus platform layer in attributing Internet harms", "description": "Harms attributed to 'the Internet' arise from platforms and apps carried over open protocols, so remedies target platforms (regulation, decentralised apps, standards participation) rather than the network", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0281", "apt": true, "note": "Open, unowned protocol layer is the core of the argument"},
+    {"id": "A2", "name": "China/Huawei New IP proposal at the ITU (2019-)", "kind": "case", "apt": true, "note": "Shows what a state-led redesign of the network would bring"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "New networks such as Veilid can replace TCP/IP", "resolved": true, "raised_by_paper": true, "how": "Veilid runs over UDP/TCP, so it is an overlay on the Internet, not a replacement"},
+    {"id": "O2", "text": "People want agency, so a fresh start with user-run infrastructure would work", "resolved": true, "raised_by_paper": true, "how": "Most people will not invest effort to run infrastructure (Marlinspike)"},
+    {"id": "O3", "text": "The protocol/platform split is too clean: network-level concentration (cloud, CDNs, app stores, mobile OS) now shapes the 'neutral' layer, so defending the Internet does not escape platform power", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "Multistakeholder governance has not curbed platform harms in thirty years, so 'take part in governance' is not a sufficient remedy", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Killing the Internet is like shooting the messenger.", "where": "main argument"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The 'blame platforms, not protocols' framing and its remedies restate Masnick (2019) and Doctorow (2023)", "refs": ["P1", "P3", "K3"]},
+    "anchoring": {"score": 3, "reason": "Apt use of TCP/IP's open governance and the New IP case, but no worked precedents for the remedies proposed", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Remedies are a list of goals (participate in standards, support decentralised apps, better regulation) with no design", "refs": ["K3"]},
+    "resilience": {"score": 3, "reason": "Rebuts the two specific abandonment arguments, but leaves infrastructure-level concentration and the record of multistakeholderism open", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Personal, conversational newsletter; first person, rhetorical analogies, short punchy lines mixed with longer explanation"}
+}

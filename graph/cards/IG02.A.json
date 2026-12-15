@@ -1,0 +1,49 @@
+{
+  "source_id": "IG02", "scorer": "A", "read_depth": "full", "first_public": "2026-04-13", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The Internet is fragmenting as states use sovereignty and security framings to impose data localisation, sovereign routing, platform restrictions and competing standards", "kind": "empirical", "use": "Establishes that openness must now be negotiated, the premise of the essay",
+     "verdict": "fits", "note": "ITIF counted data-localisation measures rising from 67 in 35 countries (2017) to 144 in 62 countries (2021)",
+     "sources": [{"url": "https://itif.org/publications/2021/07/19/how-barriers-cross-border-data-flows-are-spreading-globally-what-they-cost/", "title": "ITIF, How Barriers to Cross-Border Data Flows Are Spreading Globally", "date": "2021-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Cost, geography, language and technical complexity exclude many actors, especially from the Global South, from multistakeholder Internet governance", "kind": "empirical", "use": "Grounds the participation challenge and the reform proposals",
+     "verdict": "fits", "note": "Research ICT Africa finds least-developed-country participants about 5% of IGF attendees since 2015, rising when hosted nearby; barriers themselves not measured",
+     "sources": [{"url": "https://africaportal.org/wp-content/uploads/2023/06/2020-IGF-participation_final-format.pdf", "title": "van der Spuy and Aguera Reneses, Beyond Multistakeholder Tokenism (Research ICT Africa)", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The Sao Paulo Multistakeholder Guidelines support moving participation from consultation towards co-decision with clearer rules and accountability", "kind": "precedent", "use": "The one concrete instrument offered for the main reform",
+     "verdict": "fits", "note": "Guidelines call for empowering stakeholders, capacity building, collaborative decision-making, transparent handling of inputs and accountability",
+     "sources": [{"url": "https://www.itu.int/net4/wsis/forum/2025/Files/View/DOC/5089ed16e862f01188b8005056a84dbd/saopaulo_multistakeholder_guidelines.pdf", "title": "NETmundial+10 Sao Paulo Multistakeholder Guidelines", "date": "2024-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Raymond and DeNardis, Multistakeholderism: anatomy of an inchoate global institution (International Theory)", "url": "https://www.doi.org/10.1017/S1752971915000081", "date": "2015", "relation": "Already treats multistakeholderism as contested, unsettled and varying in who holds authority; the essay adds the label structured contestation", "found_by": "terms"},
+    {"id": "P2", "title": "Mueller, Will the Internet Fragment? Sovereignty, Globalization and Cyberspace", "url": "", "date": "2017", "relation": "Frames fragmentation as states aligning the Internet with sovereignty, the same diagnosis as the essay", "found_by": "terms"},
+    {"id": "P3", "title": "Mouffe, The Democratic Paradox (agonistic pluralism)", "url": "", "date": "2000", "relation": "Concept-first match: legitimate order as permanent contestation among adversaries rather than consensus", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Drake, Cerf and Kleinwachter, Internet Fragmentation: An Overview (WEF)", "url": "", "date": "2016", "relation": "Maps technical, governmental and commercial fragmentation and argues it is not inevitable", "found_by": "institution"},
+    {"id": "P5", "title": "NETmundial+10 Multistakeholder Statement and Sao Paulo Guidelines", "url": "https://www.itu.int/net4/wsis/forum/2025/Files/View/DOC/5089ed16e862f01188b8005056a84dbd/saopaulo_multistakeholder_guidelines.pdf", "date": "2024-05", "relation": "Already sets out meaningful participation, capacity building and collaborative decisions; the essay endorses it", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Multistakeholderism as structured contestation", "description": "Multistakeholder Internet governance understood as permanent, rule-bound negotiation among actors with distinct kinds of authority, rather than consensus or a transitional phase", "relation": "proposes"},
+    {"id": "K2", "name": "Internet fragmentation (splinternet) as a governance project", "description": "Fragmentation of the Internet treated as the deliberate product of sovereignty, security and resilience policies rather than a technical drift", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "NETmundial+10 Sao Paulo Multistakeholder Guidelines (2024)", "kind": "institution", "apt": true, "note": "Cited as the model for moving to co-decision"},
+    {"id": "A2", "name": "Early Internet as liberation technology", "kind": "analogy", "apt": true, "note": "Historical contrast for the lost optimism; framing only"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Multistakeholder processes look performative when real influence is narrow", "resolved": false, "raised_by_paper": true, "how": "Calls for co-decision but gives no mechanism"},
+    {"id": "O2", "text": "State-centric, techno-nationalist models offer speed and clarity the multistakeholder model lacks", "resolved": false, "raised_by_paper": true, "how": "Says the model must show comparable effectiveness, without showing how"},
+    {"id": "O3", "text": "Costs, language and complexity keep Global South actors out", "resolved": false, "raised_by_paper": true, "how": "Proposes funding, training and regional ecosystems without saying who pays"},
+    {"id": "O4", "ref": "OB-0285", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "It is a model of structured contestation.", "where": "Multistakeholder model"},
+    {"id": "Q2", "text": "This is its defining feature: not consensus, but negotiation.", "where": "Multistakeholder model"},
+    {"id": "Q3", "text": "There is no return to the early optimism of the Internet age.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Reframing multistakeholderism as permanent contestation restates Raymond and DeNardis and Mouffe's agonism; the fragmentation diagnosis follows Mueller and the WEF overview.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 2, "reason": "One concrete instrument (the Sao Paulo guidelines) and a historical contrast; no working cases of structured contestation are examined.", "refs": ["A1", "A2"]},
+    "mechanism":  {"score": 2, "reason": "Reforms are goals (co-decision, funding, regional ecosystems, interdisciplinary spaces) with no rules, actors or path to test.", "refs": ["O1", "O3", "Q2"]},
+    "resilience": {"score": 2, "reason": "Names credibility, geopolitics and participation challenges but resolves none, and does not face the enforcement gap of soft governance.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Essay register with paired contrasts (not consensus but negotiation), abstract nouns, even paragraphs; no data or links beyond one."}
+}

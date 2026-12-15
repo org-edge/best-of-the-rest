@@ -1,0 +1,54 @@
+{
+  "source_id": "PL31", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-10", "first_public_basis": "CORE/LIDAM discussion paper 3342 and CPI Antitrust Chronicle article (October 2025); the Substack post of 2026-06-13 is a shortened version",
+  "claims": [
+    {"id": "C1", "text": "Doctorow's enshittification thesis holds that platforms are first good to users, then abuse users for business customers, then claw back all value for themselves before dying", "kind": "empirical",
+     "use": "The thesis the piece sets out to test; misstating it would make the critique a straw man",
+     "verdict": "fits", "note": "Doctorow's January 2023 formulation, as widely quoted, matches the three stages the piece describes",
+     "sources": [{"url": "https://kottke.org/23/01/the-enshittification-lifecycle-of-online-platforms", "title": "The enshittification lifecycle of online platforms (quoting Doctorow)", "date": "2023-01-26", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "China's food-delivery war among Meituan, Ele.me and JD.com used billions in subsidies that pleased consumers but squeezed merchants and riders and eroded platform profits", "kind": "empirical",
+     "use": "Main evidence that platform decay can come from cutthroat competition, not only monopoly",
+     "verdict": "fits", "note": "Subsidy programmes of 10-50 billion yuan, Q2 2025 profit collapses at Meituan and JD, and SAMR summoning the platforms over merchants and riders are documented; direct data on merchant and rider harm is thinner",
+     "sources": [{"url": "https://www.nbcdfw.com/news/business/money-report/chinas-instant-commerce-price-war-sees-0-30-drinks-and-billions-in-subsidies-doled-out/3883306/", "title": "China's instant commerce price war sees $0.30 drinks and billions in subsidies (CNBC)", "date": "2025-07-11", "stance": "supports", "read": true},
+                 {"url": "https://www.caixinglobal.com/2025-09-10/chinas-regulator-ramps-up-push-to-curb-food-delivery-subsidy-war-102360883.html", "title": "China's regulator ramps up push to curb food delivery subsidy war (Caixin)", "date": "2025-09-10", "stance": "supports", "read": true},
+                 {"url": "https://www.scmp.com/tech/big-tech/article/3318843/chinas-top-market-regulator-summons-alibaba-meituan-jdcom-over-delivery-price-war", "title": "China's top market regulator summons Alibaba, Meituan, JD.com over delivery price war (SCMP)", "date": "2025-07-19", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-0969", "use": "Monopoly route to decay: network effects and switching costs entrench dominant platforms, so decline shows as lower quality rather than exit"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Klemperer, Competition when consumers have switching costs (bargains-then-ripoffs pricing)", "url": "", "date": "1995", "relation": "Already predicts generous introductory terms followed by extraction once users are locked in; the piece applies this to two-sided platforms and adds the trajectory test", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Farrell and Klemperer, Coordination and Lock-In: Competition with Switching Costs and Network Effects", "url": "https://www.nuffield.ox.ac.uk/economics/Papers/2006/w6/New%20Palgrave.pdf", "date": "2006", "relation": "Synthesises switching-cost and network-effect lock-in, the core of the piece's monopoly mechanism", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Rochet and Tirole, Platform Competition in Two-Sided Markets", "url": "", "date": "2003", "relation": "Source of the divide-and-conquer, subsidy-side and money-side pricing logic the piece uses for stage one", "found_by": "snowball"},
+    {"id": "P4", "title": "Doctorow, TikTok's enshittification", "url": "", "date": "2023-01", "relation": "The thesis examined; the piece adds an economic test and a competition-driven route to decay", "found_by": "terms"},
+    {"id": "P5", "title": "Hirschman, Exit, Voice, and Loyalty", "url": "", "date": "1970", "relation": "Quality decline when exit is costly; the piece's point that exit limits extraction echoes it", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0537", "relation": "extends"},
+    {"id": "K2", "ref": "K-0520", "relation": "describes"},
+    {"id": "K3", "ref": "K-0445", "relation": "describes"},
+    {"id": "K4", "name": "Competition-driven platform decay", "description": "Platform quality and side-welfare can decline through cutthroat subsidy competition among rivals, with network effects spreading harm across both sides, not only through monopoly extraction", "relation": "proposes"},
+    {"id": "K5", "name": "Trajectory test for platform exploitation", "description": "Judge platform monetisation by the path of terms: generous early terms followed by tougher monetisation is benign while network value holds; exploitation risk arises when weak early terms are followed by strong extraction", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "China food-delivery subsidy war (Meituan, Ele.me, JD.com, 2025)", "kind": "case", "apt": true, "note": "Directly illustrates competition-driven decay"},
+    {"id": "A2", "ref": "PR-0762", "kind": "institution", "apt": true, "note": "DMA ex ante gatekeeper duties used as the policy template"},
+    {"id": "A3", "name": "Ride-hailing apps shifting subsidies from drivers to riders once supply is built", "kind": "case", "apt": true, "note": "Illustrates stage-one subsidy reversal; asserted, not documented"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Platforms cannot claw back all value, because exploited users leave and shrink the network that creates value", "resolved": true, "raised_by_paper": true, "how": "Built into the model: value co-creation limits extraction, so decay is not a mechanical law"},
+    {"id": "O2", "text": "Dominant platforms rarely collapse, so the 'then they die' stage does not follow", "resolved": true, "raised_by_paper": true, "how": "Argues dominant platforms degrade without dying, revising the thesis"},
+    {"id": "O3", "ref": "OB-0040", "resolved": false, "raised_by_paper": true, "how": "Notes guardrails should not block efficiency or innovation, but does not show how DMA duties avoid this"},
+    {"id": "O4", "text": "Without measures of quality over time, benign monetisation cannot be told apart from decay, so the trajectory test is hard to apply", "resolved": false, "raised_by_paper": false, "how": "No metric or data offered"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the money side that pays the bills", "where": "A correct start ... but a questionable sequel"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Tests Doctorow's thesis with standard two-sided and switching-cost economics (Rochet-Tirole, Klemperer, Farrell-Klemperer); the competition-driven decay route and trajectory test are a useful new framing rather than a new mechanism.", "refs": ["P1", "P2", "P3", "P4", "K4", "K5"]},
+    "anchoring": {"score": 4, "reason": "Apt cases across the argument: the China delivery war, ride-hailing subsidy reversal and the DMA, plus a correctly stated target thesis.", "refs": ["A1", "A2", "A3", "C1", "C2"]},
+    "mechanism": {"score": 3, "reason": "The explanatory mechanism (subsidy side, money side, exit limits, monopoly versus cutthroat routes) is coherent, but the policy response is a pointer to the DMA and general guardrails with no test or design.", "refs": ["K4", "K5", "A2"]},
+    "resilience": {"score": 3, "reason": "Resolves the main objections to its own revision of the thesis, but not the costs of regulation or how to measure decay.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain, explanatory economics blog prose; signposted sections, a summary table, light humour on the term; no data."}
+}

@@ -1,0 +1,50 @@
+{
+  "source_id": "PL54", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-10-30", "first_public_basis": "EA Forum post date",
+  "claims": [
+    {"id": "C1", "text": "US AI startup funding peaked in 2018 (about 500 new AI startups) and fell to about 300 by 2021, a sign big-tech acquisitions deter investment", "kind": "statistic",
+     "use": "main empirical evidence that kill zones are already suppressing AI investment",
+     "verdict": "misused", "note": "The count of newly funded US AI companies did fall (299 in 2021), but private AI investment more than doubled to a record $93.5bn globally ($52.9bn US) in 2021; a falling count amid record funding does not show investment being deterred.",
+     "sources": [{"url": "https://hai.stanford.edu/assets/files/2022-ai-index-report_chapter-4.pdf", "title": "Stanford AI Index 2022, Chapter 4: The Economy and Education", "date": "2022-03", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "ref": "CL-1155", "use": "kill-zone mechanism the post relies on (Kamepalli, Rajan and Zingales; Bower)"},
+    {"id": "C3", "text": "Big tech holds partnerships and minority stakes in the leading AI labs (Microsoft-OpenAI, Amazon and Google in Anthropic, Google owning DeepMind), forming a quasi-oligopoly", "kind": "empirical",
+     "use": "shows concentration runs through investments as well as acquisitions",
+     "verdict": "fits", "note": "By October 2023 Amazon had committed up to $4bn for a minority stake in Anthropic with AWS as primary cloud, Google was also an investor, and Microsoft had put up to $11bn into OpenAI.",
+     "sources": [{"url": "https://techcrunch.com/2023/09/25/amazon-to-invest-up-to-4-billion-in-ai-startup-anthropic", "title": "TechCrunch, Amazon to invest up to $4 billion in AI startup Anthropic", "date": "2023-09-25", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Regulators stopped Nvidia's purchase of Arm on national security grounds", "kind": "precedent",
+     "use": "precedent for strategic and foreign-ownership scrutiny of chip deals",
+     "verdict": "overstated", "note": "Nvidia abandoned the deal in February 2022 during a CMA in-depth review driven mainly by competition concerns (rivals' access to Arm IP); UK national security was cited alongside, and the FTC had sued on competition grounds.",
+     "sources": [{"url": "https://www.gov.uk/government/news/nvidia-abandons-takeover-of-arm-during-cma-investigation", "title": "CMA, NVIDIA abandons takeover of Arm during CMA investigation", "date": "2022-02-08", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Kamepalli, Rajan and Zingales, Kill Zone (NBER WP 27146)", "url": "https://faculty.chicagobooth.edu/-/media/faculty/raghuram-rajan/research/papers/kill-zone_nov.pdf", "date": "2020-05", "relation": "Source of the kill-zone mechanism; the post applies it to AI without new evidence", "found_by": "snowball"},
+    {"id": "P2", "title": "Cunningham, Ederer and Ma, Killer Acquisitions", "url": "", "date": "2018", "relation": "Acquisitions that shut down nascent rivals' innovation; the same harm theory", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Furman et al., Unlocking digital competition (UK Digital Competition Expert Panel)", "url": "", "date": "2019-03", "relation": "Already proposed balance-of-harms merger tests and tougher scrutiny of big-tech acquisitions of nascent rivals, close to the post's burden shift", "found_by": "graph"},
+    {"id": "P4", "title": "UK CMA, AI Foundation Models: initial report", "url": "", "date": "2023-09-18", "relation": "Flagged big-tech partnerships and investments in foundation-model developers as a competition risk six weeks earlier", "found_by": "institution"},
+    {"id": "P5", "title": "FTC 6(b) inquiry into generative AI investments and partnerships", "url": "", "date": "2024-01", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0518", "relation": "extends"},
+    {"id": "K2", "ref": "K-0170", "relation": "describes"},
+    {"id": "K3", "name": "Competition scrutiny of big-tech AI partnerships and minority stakes", "description": "Treat big-tech minority stakes, cloud-credit partnerships and acqui-hires in AI labs as merger-like transactions whose long-run effect on competition regulators must assess, with the burden on the firms", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Abandoned Nvidia-Arm acquisition (2022)", "kind": "case", "apt": true, "note": "real regulator-blocked chip deal, though the post misstates the main grounds"},
+    {"id": "A2", "name": "Microsoft-OpenAI partnership and investments", "kind": "case", "apt": true, "note": "example of influence through stakes rather than outright acquisition"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1256", "resolved": false, "raised_by_paper": false, "how": "the exit-incentive objection to tougher merger control is not addressed"},
+    {"id": "O2", "text": "Common ownership of AI firms may raise R&D through spillovers rather than dampen competition", "resolved": false, "raised_by_paper": true, "how": "acknowledged in passing without weighing it"},
+    {"id": "O3", "text": "Frontier AI needs compute and capital that only big-tech partnerships can supply, so blocking them may reduce the number of viable labs", "resolved": false, "raised_by_paper": false, "how": "not considered"}
+  ],
+  "quotes": [{"id": "Q1", "text": "stopped Nvidia from buying the chip manufacturer Arm on national security grounds", "where": "chips section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies the kill-zone and killer-acquisition literature and Furman-style merger reform (P1-P3) to AI, after the CMA had already flagged AI partnerships (P4).", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 2, "reason": "Two apt cases (A1, A2), but the Nvidia-Arm grounds are stretched (C4) and no working precedent for the burden shift is offered.", "refs": ["A1", "A2", "C4"]},
+    "mechanism": {"score": 2, "reason": "Three proposals (long-run assessment, reverse burden, foreign-ownership review) are named without tests, thresholds or an enforcing body.", "refs": ["K1", "K3"]},
+    "resilience": {"score": 1, "reason": "No objection resolved; the exit-incentive and compute-capital objections (O1, O3) are not engaged and the R&D counterpoint is only mentioned (O2).", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Dense, footnote-heavy note in bullet-like paragraphs; informal, clipped phrasing and company-by-company asides."}
+}

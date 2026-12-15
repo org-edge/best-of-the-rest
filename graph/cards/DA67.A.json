@@ -1,0 +1,49 @@
+{
+ "source_id": "DA67", "scorer": "A", "read_depth": "full",
+ "first_public": "2018-02", "first_public_basis": "GDI Development Informatics working paper 74 (RePEc date 2018-02-02); blog post 2019-07-08",
+ "claims": [
+  {"id": "C1", "text": "Pro-equity data initiatives in Chennai, Nairobi, Pune and Surakarta reduced the injustice of slum dwellers being invisible to planners",
+   "kind": "empirical", "use": "the positive half of the verdict that the initiatives are justified",
+   "verdict": "fits", "note": "Rests on the authors' own qualitative fieldwork in four cities; the working paper abstract reports real incremental gains; no independent check available.",
+   "sources": [{"url": "https://www.gdi.manchester.ac.uk/research/publications/di/di-wp74/", "title": "Heeks and Shekhar, DI working paper 74 (abstract)", "date": "2018-02", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "New data flows from these initiatives benefit external actors and the better-off more than slum communities, increasing relative inequality",
+   "kind": "causal", "use": "the core finding the framework is built to reveal",
+   "verdict": "fits", "note": "Qualitative and uncalibrated, as the author admits, but consistent with earlier evidence that digitised Bangalore land records were exploited by better-off users.",
+   "sources": [{"url": "https://www.gdi.manchester.ac.uk/research/publications/di/di-wp74/", "title": "Heeks and Shekhar, DI working paper 74 (abstract)", "date": "2018-02", "stance": "supports", "read": true},
+               {"url": "https://lists-archive.okfn.org/pipermail/open-government/2010-September/004221.html", "title": "Gurstein, Open data: empowering the empowered or effective data use for everyone?", "date": "2010-09", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "The data justice field lacks a systematic, comprehensive framework for analysing development impact",
+   "kind": "empirical", "use": "the gap the framework claims to fill",
+   "verdict": "overstated", "note": "Taylor (2017) had already proposed a three-pillar international data justice framework; what was missing was an applied, multi-dimensional one, a narrower gap.",
+   "sources": [{"url": "https://doaj.org/article/6a613ca2fbc1487ca2f3f0d92535f5a4", "title": "Taylor, What is data justice? Big Data & Society", "date": "2017-10", "stance": "contradicts", "read": true}]}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Gurstein, Open data: empowering the empowered or effective data use for everyone?", "url": "https://lists-archive.okfn.org/pipermail/open-government/2010-September/004221.html", "date": "2010-09", "relation": "Already argued that new data access benefits those with resources to use it; Heeks adds a multi-dimensional justice lens and four-city fieldwork", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Taylor, What is data justice? The case for connecting digital rights and freedoms globally", "url": "https://doaj.org/article/6a613ca2fbc1487ca2f3f0d92535f5a4", "date": "2017-10", "relation": "Prior data-justice framework centred on (in)visibility; Heeks recasts it with procedural, instrumental, rights, structural and distributive dimensions drawn from justice theory and applies it", "found_by": "terms"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0783", "relation": "extends"},
+  {"id": "K2", "name": "Applied data justice framework (five dimensions)", "description": "Assess a data initiative's development impact on procedural, instrumental, rights-based and structural justice, with distributive justice cutting across each, used piecemeal or holistically", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "Pro-equity slum data initiatives in Chennai, Nairobi, Pune and Surakarta", "kind": "case", "apt": true, "note": "The four cases the framework is applied to"},
+  {"id": "A2", "name": "Procedural and distributive justice dimensions from justice theory", "kind": "analogy", "apt": true, "note": "Framework borrows established justice categories"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Qualitative case evidence cannot calibrate how far relative inequality rises, so the net judgement is uncertain", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limit, not addressed"},
+  {"id": "O2", "text": "Making marginalised communities visible in data can expose them to eviction, surveillance or control, so visibility is not simply a gain", "resolved": false, "raised_by_paper": false, "how": "Post treats invisibility as the injustice without weighing the risks of visibility"},
+  {"id": "O3", "text": "The five dimensions overlap and give no rule for weighing them against each other, so holistic judgements may be arbitrary", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [
+  {"id": "Q1", "text": "they disproportionately serve those with the motivation and power to use that data", "where": "findings"},
+  {"id": "Q2", "text": "more empowered to access, use and control the new data", "where": "findings"}
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 3, "reason": "Organises known justice dimensions into an applied data-justice frame; the core finding (data empowers the empowered) was already argued by Gurstein, and Taylor had a data-justice framework.", "refs": ["P1", "P2", "K2"]},
+  "anchoring": {"score": 3, "reason": "Anchored in four real city cases and in established justice theory, but with no comparison to other assessment frameworks in practice.", "refs": ["A1", "A2"]},
+  "mechanism": {"score": 2, "reason": "An analytic lens rather than a mechanism; the post defers its recommendations to the paper and offers no way to act on the inequality it finds.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 2, "reason": "Names the calibration limit but resolves no objection, and misses the risk that visibility itself harms the communities.", "refs": ["O1", "O2", "O3"]}
+ },
+ "style": {"description": "Short academic blog summary; plain, even sentences, a bulleted list of dimensions, no drama."}
+}

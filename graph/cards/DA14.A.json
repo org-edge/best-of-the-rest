@@ -1,0 +1,56 @@
+{
+  "source_id": "DA14", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-09-30", "first_public_basis": "Internet Policy Review 10(3) publication date (received Nov 2020)",
+  "claims": [
+    {"id": "C1", "text": "By end-2020 about 145 countries had data privacy laws, most following the European omnibus model and increasingly influenced by the GDPR", "kind": "statistic",
+     "use": "Shows the GDPR's global influence the paper attributes to power-based diffusion",
+     "verdict": "fits", "note": "Greenleaf's 2021 count is 145 laws; recent updates almost always GDPR-influenced; omnibus share not confirmed on the open page",
+     "sources": [{"url": "https://www.privacylaws.com/reports-gateway/articles/int169/int169dplaws2021/", "title": "Global data privacy laws 2021: Despite Covid delays, 145 laws show GDPR dominance", "date": "2021-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In Google v CNIL (C-507/17, 2019) the CJEU declined to require worldwide de-referencing and left discretion to member-state authorities", "kind": "empirical",
+     "use": "Key case for the claim that the EU avoids firm extraterritorial positions and leaves a strategic vacuum",
+     "verdict": "fits", "note": "Court held no current EU-law duty of global delisting but national authorities may order it",
+     "sources": [{"url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/cjeu-rules-right-to-be-forgotten-on-google-limited-to-the-eu-in-landmark-case", "title": "CJEU rules right to be forgotten on Google limited to the EU in landmark case", "date": "2019-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Schrems II (2020) invalidated the EU-US Privacy Shield, on which more than 5,300 companies relied", "kind": "empirical",
+     "use": "Illustrates fragility of the adequacy route and the costs of power-based transfer rules",
+     "verdict": "fits", "note": "CJEU struck down Privacy Shield on 16 July 2020; over 5,300 companies covered",
+     "sources": [{"url": "https://www.npr.org/2020/07/16/891894757/europes-top-court-strikes-down-key-rules-of-u-s-eu-data-transfer", "title": "Europe's Top Court Strikes Down Key Rules Of U.S.-EU Data Transfer", "date": "2020-07-16", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "GDPR rules aimed at non-EU controllers (Art. 3(2)) are hard to enforce in practice, so extraterritorial reach raises expectations it cannot meet", "kind": "causal",
+     "use": "Core support for the thesis that extraterritoriality creates false expectations about enforceability",
+     "verdict": "fits", "note": "EDPB-commissioned study finds enforcement against uncooperative non-EEA controllers difficult if not impossible in reasonable time",
+     "sources": [{"url": "https://www.edpb.europa.eu:443/system/files/2023-04/call_9_final_report_04112021_en_0.pdf", "title": "Study on the enforcement of GDPR obligations against entities established outside the EEA (EDPB)", "date": "2021-11", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "The Brussels Effect (Bradford, Northwestern Univ. Law Review)", "url": "https://scholarlycommons.law.northwestern.edu/nulr/vol107/iss1/1/", "date": "2012", "relation": "Unilateral regulatory globalisation through market power; the paper adopts it and recasts it as power-based rather than value-based", "found_by": "vocabulary"},
+    {"id": "P2", "title": "The Internet and the global reach of EU law (Kuner)", "url": "https://researchonline.lse.ac.uk/id/eprint/83850/1/businessreview-2017-07-18-the-internet-and-the-global-reach-of-eu.pdf", "date": "2017", "relation": "Already frames EU data-law reach as power with legitimacy and responsibility problems and reciprocity risks; paper adds the value-versus-power dichotomy and a multilateral alternative", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Extraterritoriality and Territorial Extension in EU Law (Scott)", "url": "https://www.scilit.net/publications/339683ed183f3b33578fb19a8fdd7db4", "date": "2014", "relation": "Earlier analysis of the EU's use of territorial extension to project norms; paper applies the debate to GDPR Art. 3 and adequacy", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Brussels effect (unilateral regulatory globalisation)", "description": "The EU's ability to set global rules unilaterally through market size, regulatory capacity and non-divisible compliance, as with the GDPR", "relation": "critiques"},
+    {"id": "K2", "name": "Value-based harmonisation of data protection", "description": "Spreading data protection standards through multilateral consensus (e.g. Convention 108+) and credible domestic enforcement rather than extraterritorial application of EU law", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0240", "apt": true, "note": "Used as the paradigm of power-based norm export"},
+    {"id": "A2", "name": "Council of Europe Convention 108+ (modernised 2018)", "kind": "institution", "apt": true, "note": "Working multilateral treaty proposed as the value-based route, though ratification is slow (13 by Sept 2021)"},
+    {"id": "A3", "name": "EU adequacy decisions (e.g. Japan 2019)", "kind": "institution", "apt": true, "note": "Shows how the adequacy regime exports standards bilaterally"},
+    {"id": "A4", "name": "Schrems I and II invalidation of Safe Harbour and Privacy Shield", "kind": "case", "apt": true, "note": "Shows instability of power-based transfer arrangements"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Power-based extraterritoriality delivers real protection and spreads dignity-based data protection faster than multilateral consensus could", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a benefit; paper argues it is unsustainable but gives no evidence the value-based route would be faster or as protective"},
+    {"id": "O2", "text": "Multilateral fora can be dominated by powerful states, diluting standards", "resolved": false, "raised_by_paper": true, "how": "Noted; answered only by keeping high domestic standards"},
+    {"id": "O3", "text": "Extraterritorial reach disrespects the sovereignty of target states", "resolved": true, "raised_by_paper": true, "how": "The paper adopts this as part of its own case for restraint and proposes territorial-limit tests (centre of gravity, layered approach)"},
+    {"id": "O4", "text": "Convention 108+ ratification is slow and excludes key jurisdictions such as the US and China, so the multilateral route may not deliver within a useful timeframe", "resolved": false, "raised_by_paper": false, "how": "Paper reports low ratification but does not address the consequence for its proposal"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "extraterritorial application of European data protection law is not a preferable strategy", "where": "abstract/conclusion"},
+    {"id": "Q2", "text": "emphasise value-driven harmonisation more strongly", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Recasts the Brussels effect as power-based and contrasts it with a value-based route; Kuner had already raised legitimacy and reciprocity concerns, so this is a new framing rather than a new mechanism.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Grounded in apt working precedents: adequacy decisions, the Schrems cases, Google v CNIL and Convention 108+.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Proposals (value-based harmonisation, Convention 108+, clearer provisions, consistent adequacy) are directions rather than a worked mechanism with a test path.", "refs": ["Q2", "K2"]},
+    "resilience": {"score": 2, "reason": "Main objections named; only the sovereignty one is answered, and the practical weakness of the multilateral alternative is left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Academic legal-political prose with philosophical detours (Kant, Sartre); long sentences, measured tone, little drama."}
+}

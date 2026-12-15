@@ -1,0 +1,51 @@
+{
+  "source_id": "IG61", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-01", "first_public_basis": "World Economic Forum white paper, January 2016",
+  "claims": [
+    {"id": "C1", "text": "Only about 4% of the Internet used IPv6, while IPv4 addresses were nearly exhausted", "kind": "statistic",
+     "use": "Supports IPv4/IPv6 incompatibility as a live source of technical fragmentation",
+     "verdict": "overstated", "note": "The slow-adoption point holds, but Google's measure had passed 10% by 31 Dec 2015 (5.8% a year earlier), so the 4% figure was stale",
+     "sources": [{"url": "https://www.internetsociety.org/blog/2016/01/ipv6-usage-hits-10/", "title": "IPv6 usage hits 10% (Internet Society)", "date": "2016-01-04", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "ref": "CL-0998", "use": "Example of governmental fragmentation through data localisation"},
+    {"id": "C3", "text": "The 2013 Snowden revelations were the main catalyst for the push to localise data", "kind": "causal",
+     "use": "Explains why governmental fragmentation accelerated",
+     "verdict": "fits", "note": "Chander and Le document localisation drives in France, Russia, Germany and others gaining traction after the NSA disclosures",
+     "sources": [{"url": "https://www.acslaw.org/wp-content/uploads/old-uploads/originals/documents/ChanderAnupamBreakingtheWebDataLocalizationvstheGlobalInternet.pdf", "title": "Breaking the Web: Data Localization vs. the Global Internet (Chander and Le)", "date": "2014-03", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Electronic Communities: Global Village or Cyberbalkans? (Van Alstyne and Brynjolfsson)", "url": "", "date": "1996", "relation": "Models balkanisation of online communities at the content level; no infrastructure or policy taxonomy", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Who Controls the Internet? Illusions of a Borderless World (Goldsmith and Wu)", "url": "", "date": "2006", "relation": "Argues governments re-border the Internet through intermediaries and geo-identification; the paper systematises such cases", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Internet Invariants: What Really Matters (Internet Society)", "url": "", "date": "2012", "relation": "The openness baseline the paper adopts", "found_by": "snowball"},
+    {"id": "P4", "title": "Breaking the Web: Data Localization vs. the Global Internet (Chander and Le)", "url": "https://www.acslaw.org/wp-content/uploads/old-uploads/originals/documents/ChanderAnupamBreakingtheWebDataLocalizationvstheGlobalInternet.pdf", "date": "2014-03", "relation": "Treats data localisation as Internet fragmentation; one of the paper's ten governmental kinds", "found_by": "snowball"},
+    {"id": "P5", "title": "Will the Internet Fragment? (Mueller)", "url": "", "date": "2017", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Three-way taxonomy of Internet fragmentation", "description": "Fragmentation sorted into technical, governmental and commercial kinds (28 examples) and rated on occurrence, intentionality, impact and character, so that benign and harmful fragmentation can be told apart", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0388", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1434", "apt": true, "note": "IPv4 to IPv6 transition as technical fragmentation"},
+    {"id": "A2", "ref": "PR-1299", "apt": true, "note": "DNS blocking for IP enforcement as commercial fragmentation; its defeat shows limits"},
+    {"id": "A3", "name": "Russia's 2015 personal data localisation law", "kind": "case", "apt": true, "note": "Governmental fragmentation through local storage"},
+    {"id": "A4", "name": "Facebook Free Basics zero-rating", "kind": "case", "apt": true, "note": "Walled-garden access as commercial fragmentation"},
+    {"id": "A5", "ref": "PR-0656", "apt": true, "note": "WCIT-12 and the 'sending party pays' proposal as a threat to interconnection"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Fragmentation is not inherently bad; a federated Internet bridged by services could be better (Noam)", "resolved": true, "raised_by_paper": true, "how": "The 'character' dimension treats some fragmentation (firewalls, encryption, privacy tools) as benign"},
+    {"id": "O2", "ref": "OB-1833", "resolved": false, "raised_by_paper": true, "how": "Notes the dispute ('where you stand depends on where you sit') without settling it"},
+    {"id": "O3", "text": "Counting NAT, hotel Wi-Fi and firewalls as fragmentation stretches the concept until it loses analytic use", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The growth of these concerns does not indicate a pending cataclysm.", "where": "Executive summary"},
+    {"id": "Q2", "text": "would be the mother of all fragmentations", "where": "Section 2, alternate roots"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Balkanisation and re-bordering of the Internet were argued before; the paper's contribution is a systematic three-way taxonomy with rating dimensions.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Dense with apt working cases across all three kinds of fragmentation.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 1, "reason": "Explicitly offers no recommendations beyond a watch-list and a call for multistakeholder dialogue.", "refs": ["Q1", "K1"]},
+    "resilience": {"score": 3, "reason": "Names the main counter-views (Noam, protectionism disputes) and absorbs the 'not always bad' one, but leaves the over-breadth of its own concept unaddressed.", "refs": ["O1", "O2", "O3", "Q2"]}
+  },
+  "style": {"description": "Policy white paper: neutral, list-heavy, long numbered taxonomies and boxes, occasional wry aside."}
+}

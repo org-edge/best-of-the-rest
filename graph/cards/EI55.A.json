@@ -1,0 +1,209 @@
+{
+ "source_id": "EI55",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2026-02",
+ "first_public_basis": "forum posts undated; earliest dated link in the thread (Crooks and Liars, 2026/02)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1478",
+   "use": "impersonation fraud is vanishingly rare, so the bill answers a non-problem"
+  },
+  {
+   "id": "C2",
+   "text": "News21 reviewed 2,068 election-fraud allegations since 2000 and found only 10 cases of in-person voter impersonation",
+   "kind": "statistic",
+   "use": "core evidence that the claimed crisis is exaggerated",
+   "verdict": "fits",
+   "note": "matches the News21 investigation",
+   "sources": [
+    {
+     "url": "https://publicintegrity.org/politics/election-fraud-not-as-common-as-recent-voter-id-laws-suggest/",
+     "title": "Election fraud not as common as recent voter ID laws suggest (News21/Center for Public Integrity)",
+     "date": "2012-08-13",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Claims of widespread noncitizen voting came from survey misclassification in CCES data, as reanalysis by Ansolabehere and colleagues showed",
+   "kind": "empirical",
+   "use": "answers the noncitizen-voting rationale for proof of citizenship",
+   "verdict": "fits",
+   "note": "reanalysis attributes the apparent noncitizen votes to measurement error; likely true rate near zero",
+   "sources": [
+    {
+     "url": "https://cces.gov.harvard.edu/news/perils-cherry-picking-low-frequency-events-large-sample-surveys",
+     "title": "The Perils of Cherry Picking Low Frequency Events in Large Sample Surveys",
+     "date": "2014-11-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Married women whose names differ from their birth certificates could be blocked; NOW estimates 34% of female voters could be turned away",
+   "kind": "statistic",
+   "use": "main burden argument in the thread",
+   "verdict": "overstated",
+   "note": "name-change barriers are a real concern, but the only sourced figure is 69 million women who changed names; no basis found for 34% turned away, and the bill has a fallback process",
+   "sources": [
+    {
+     "url": "https://www.factcheck.org/2025/02/will-save-act-prevent-married-women-from-registering-to-vote/?gad_source=1",
+     "title": "Will SAVE Act prevent married women from registering to vote? (FactCheck.org)",
+     "date": "2025-02-28",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "ref": "CL-1508",
+   "use": "describes what the bill requires"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The Myth of Voter Fraud (Lorraine Minnite)",
+   "url": "",
+   "date": "2010",
+   "relation": "the essay's argument that fraud claims relabel clerical error restates Minnite, whom it cites",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "The Truth About Voter Fraud (Justin Levitt, Brennan Center)",
+   "url": "",
+   "date": "2007",
+   "relation": "same finding that impersonation is rarer than lightning strikes",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "The Voting Wars (Richard Hasen)",
+   "url": "",
+   "date": "2012",
+   "relation": "framing of voter-ID fights as partisan power allocation",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0563",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0509",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Voter ID rulings: Frank v. Walker, Veasey v. Abbott, NC NAACP v. McCrory (2016)",
+   "kind": "case",
+   "apt": true,
+   "note": "courts found little impersonation and real burdens"
+  },
+  {
+   "id": "A2",
+   "name": "Hood and Gillespie Georgia ballot audit (about 2.1 million ballots)",
+   "kind": "case",
+   "apt": true,
+   "note": "no systematic fraud found"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1614",
+   "resolved": true,
+   "raised_by_paper": false,
+   "how": "the essay also cites noncitizen-specific evidence (CCES reanalysis)"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1585",
+   "resolved": true,
+   "raised_by_paper": false,
+   "how": "audits and court records, not just prosecutions, find little fraud"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1567",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "registration-roll accuracy is not addressed separately from voting"
+  },
+  {
+   "id": "O4",
+   "text": "The SAVE Act's fallback process for name and document mismatches may limit the burden on married women",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "posters mention the attestation process but call it little known; not answered"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "There is no good-faith debate left to have",
+   "where": "Rational League essay, conclusion"
+  },
+  {
+   "id": "Q2",
+   "text": "with almost surgical precision",
+   "where": "essay quoting the Fourth Circuit"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates the established case that voter-ID and proof-of-citizenship rules answer a near-absent fraud problem while burdening eligible voters.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt court findings and audits anchor the main argument.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "An argument against a bill; beyond 'fix counting errors first' and 'get a passport' it proposes nothing.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the detection and noncitizen objections with audits and survey reanalysis, but not roll accuracy or the bill's fallback process.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Forum thread: a pasted, citation-heavy essay amid short partisan posts, sarcasm and some insults; the essay's references do not fully match its text."
+ }
+}

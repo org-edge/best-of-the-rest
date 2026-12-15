@@ -1,0 +1,54 @@
+{
+  "source_id": "DL40", "scorer": "A", "read_depth": "full", "first_public": "2026-04-01", "first_public_basis": "Substack post date (The Conversation Detroit)",
+  "claims": [
+    {"id": "C1", "text": "NYC participatory budgeting voters were 8.4 points more likely to vote in regular elections, with larger effects for low-income and Black voters", "kind": "statistic",
+     "use": "Core argument that PB raises turnout in a low-turnout city",
+     "verdict": "fits", "note": "Matches Johnson, Carlson and Reynolds (Political Behavior 2023); individual-level matched estimate on registered voters, not overall turnout; a district-level study finds a much smaller effect (CL-1215)",
+     "sources": [
+       {"url": "https://researchers.kean.edu/en/publications/testing-the-participation-hypothesis-evidence-from-participatory-/", "title": "Testing the Participation Hypothesis: Evidence from Participatory Budgeting", "date": "2023-03", "stance": "supports", "read": true},
+       {"url": "https://signalcleveland.org/issue-38-debaters-used-the-same-study-to-prove-points-about-voter-engagement-who-was-right/", "title": "Issue 38 debaters used the same study (Signal Cleveland)", "date": "2023-10-04", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Brazilian cities with participatory budgeting collected more tax revenue (the article says 16% more)", "kind": "statistic",
+     "use": "Shows PB builds fiscal legitimacy, relevant to Detroit's distrust",
+     "verdict": "fits", "note": "Direction confirmed by Touchton, Wampler and Peixoto; the 16% magnitude did not appear in the abstracts read",
+     "sources": [
+       {"url": "https://scholarworks.boisestate.edu/polsci_facpubs/240/", "title": "Of Democratic Governance and Revenue: Participatory Institutions and Tax Generation in Brazil", "date": "2021-10", "stance": "supports", "read": true},
+       {"url": "https://ideas.repec.org/p/wbk/wbrwps/8797.html", "title": "Of Governance and Revenue (World Bank WP 8797)", "date": "2019-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Participatory budgeting in Brazil is associated with lower infant mortality through health spending", "kind": "causal",
+     "use": "Evidence that PB shifts spending to welfare outcomes",
+     "verdict": "fits", "note": "Touchton and Wampler find PB linked to lower infant mortality, stronger the longer PB lasts",
+     "sources": [{"url": "https://scholarworks.boisestate.edu/polsci_facpubs/146/", "title": "Improving Social Well-Being Through New Democratic Institutions", "date": "2014-09", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Detroit's most recent municipal election drew about 22% of voters", "kind": "statistic",
+     "use": "Sets up the turnout problem PB is meant to address",
+     "verdict": "fits", "note": "Detroit Elections Department figure of 22% for November 2025",
+     "sources": [{"url": "https://www.bridgedetroit.com/detroit-2025-election-five-takeaways/", "title": "Detroit 2025 election: five takeaways (BridgeDetroit)", "date": "2025-11", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Engaging Democracy: An Institutional Theory of Participatory Budgeting", "url": "", "date": "2017", "relation": "Theory of PB's civic and turnout effects; the article applies such findings to Detroit", "source_ref": "DL16", "found_by": "graph"},
+    {"id": "P2", "title": "Engaging Citizens: Participatory Budgeting and the Inclusive Governance Movement within the United States", "url": "", "date": "2016-01", "relation": "Frames US PB as an inclusion movement; same framing", "source_ref": "DL23", "found_by": "graph"},
+    {"id": "P3", "title": "Testing the Participation Hypothesis (Johnson, Carlson, Reynolds)", "url": "https://researchers.kean.edu/en/publications/testing-the-participation-hypothesis-evidence-from-participatory-/", "date": "2023-03", "relation": "Source of the turnout effect the article rests on; cited", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0534", "relation": "describes"},
+    {"id": "K2", "ref": "K-0496", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1049", "apt": true, "note": "Detailed four-stage process, funding scale and participation data"},
+    {"id": "A2", "ref": "PR-0668", "apt": true, "note": "Origin case with tax and health findings"},
+    {"id": "A3", "name": "Boston Better Budget Alliance linking unfunded PB projects to the operating budget", "kind": "institution", "apt": true, "note": "Shows PB tied to the main budget rather than a side pot"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1473", "resolved": false, "raised_by_paper": true, "how": "Says PB works best with significant funds and should grow to day care and housing, but NYC's PB is $30M of $116B and no Detroit scale is proposed"},
+    {"id": "O2", "ref": "OB-1181", "resolved": false, "raised_by_paper": false, "how": "Not addressed; Sheffield's budget omits PB despite her support"},
+    {"id": "O3", "text": "PB turnout gains may reflect self-selection of already-engaged residents rather than a causal effect", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection to C1"}
+  ],
+  "quotes": [{"id": "Q1", "text": "have a direct say in how their tax dollars are spent", "where": "giving residents a say (Sheffield, quoted)"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Advocates adopting an established institution in Detroit using known findings (P1, P2, P3); the link to people's budgets is a modest extension.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring":  {"score": 4, "reason": "Several apt working precedents (NYC, Porto Alegre, Boston) backed by checked evidence.", "refs": ["A1", "A2", "A3", "C1", "C2", "C3"]},
+    "mechanism":  {"score": 3, "reason": "Describes NYC's process and the supporting reforms that make PB work, but gives Detroit no scale, legal basis or funding design.", "refs": ["A1", "A3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names the funding-scale limit but resolves none; legitimation and self-selection critiques are not met, and Brazil's retreat from PB is not mentioned.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Op-ed in The Conversation house style: news hook, author credentials, short paragraphs, linked statistics, upbeat close."}
+}

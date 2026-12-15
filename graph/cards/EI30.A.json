@@ -1,0 +1,55 @@
+{
+ "source_id": "EI30", "scorer": "A", "read_depth": "full", "first_public": "2024-10-23", "first_public_basis": "Substack post date",
+ "claims": [
+  {"id": "C1", "text": "Double voting in US presidential elections runs at about 1 in 4,000 votes", "kind": "statistic",
+   "use": "Main evidence that fraud is too rare to change outcomes", "verdict": "fits",
+   "note": "Goel et al. (APSR 2020) estimate about one in 4,000 voters cast two ballots in 2012, possibly lower after audit",
+   "sources": [{"url": "https://ideas.repec.org/a/cup/apsrev/v114y2020i2p456-469_11.html", "title": "One Person, One Vote: Estimating the Prevalence of Double Voting in U.S. Presidential Elections", "date": "2020", "stance": "supports", "read": true}]},
+  {"id": "C2", "text": "Voter ID laws do not reduce turnout", "kind": "empirical",
+   "use": "Rebuts the suppression claim and underpins the strong-ID proposal", "verdict": "fits",
+   "note": "Cantoni and Pons find no negative effect of strict ID laws on registration or turnout 2008-2018 (point estimate -0.1pp)",
+   "sources": [{"url": "https://www.nber.org/papers/w25522", "title": "Strict ID Laws Don't Stop Voters: Evidence from a U.S. Nationwide Panel, 2008-2018", "date": "2019-02", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Voters in Black neighbourhoods wait about 29% longer and are 74% more likely to wait over 30 minutes, but the gap is not explained by partisanship", "kind": "statistic",
+   "use": "Concedes a real access problem while denying partisan intent", "verdict": "fits",
+   "note": "NBER summary of Chen et al. (2016 smartphone data): 74% more likely to wait over 30 minutes; no association with party control",
+   "sources": [{"url": "https://www.nber.org/index%2Ephp/digest/mar20/blacks-waited-longer-vote-2016-not-due-partisanship", "title": "Blacks Waited Longer to Vote in 2016, but Not Due to Partisanship", "date": "2020-03", "stance": "supports", "read": true}]},
+  {"id": "C4", "text": "An estimated 2-8% of non-citizens vote in US elections, though too few to affect outcomes", "kind": "statistic",
+   "use": "Motivates the SSN-linked national voter list", "verdict": "overstated",
+   "note": "Richman et al. (2014) estimate was rebutted in 2014 by the survey's own PIs as measurement error, with a likely rate near zero; the post presents it without the rebuttal",
+   "sources": [{"url": "https://cces.gov.harvard.edu/news/perils-cherry-picking-low-frequency-events-large-sample-surveys", "title": "The Perils of Cherry Picking Low Frequency Events in Large Sample Surveys", "date": "2014-11-05", "stance": "contradicts", "read": true}]},
+  {"id": "C5", "text": "A 2018 North Carolina congressional race was thrown out over absentee ballot collection fraud", "kind": "precedent",
+   "use": "Grounds the proposed national ban on ballot collection", "verdict": "fits",
+   "note": "The state board ordered a new NC-9 election in February 2019 after an operative's ballot collection; third-party collection was already illegal in North Carolina",
+   "sources": [{"url": "https://time.com/5535292/north-carolina-election-fraud", "title": "North Carolina orders new election in 9th district (Time)", "date": "2019-02-21", "stance": "supports", "read": true}]}
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {"id": "P1", "title": "Commission on Federal Election Reform (Carter-Baker), Building Confidence in U.S. Elections", "url": "https://en.wikipedia.org/wiki/Commission_on_Federal_Election_Reform", "date": "2005-09", "relation": "Proposed uniform photo ID with easier access to ID, state-run universal registration, and flagged absentee ballots as the main fraud risk; the post's package largely restates it", "found_by": "vocabulary"},
+  {"id": "P2", "title": "Cantoni and Pons, Strict ID Laws Don't Stop Voters", "url": "https://www.nber.org/papers/w25522", "date": "2019-02", "relation": "Evidence base the post summarises", "found_by": "terms"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0509", "relation": "extends"},
+  {"id": "K2", "ref": "K-0504", "relation": "describes"},
+  {"id": "K3", "name": "National voter list keyed to Social Security numbers", "description": "A single national voter registry matched to SSNs to block double and non-citizen voting, paired with same-day registration", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "name": "North Carolina 9th district 2018 absentee ballot fraud and rerun", "kind": "case", "apt": true, "note": "Real ballot-collection fraud, though it happened under an existing state ban"},
+  {"id": "A2", "name": "Florida 2012 non-citizen voter roll purge", "kind": "case", "apt": true, "note": "Used to show purges did not lower turnout"},
+  {"id": "A3", "name": "2020 election fraud litigation and Barr statement", "kind": "case", "apt": true, "note": "Courts and officials rejected fraud claims"}
+ ],
+ "objections": [
+  {"id": "O1", "ref": "OB-1211", "resolved": true, "raised_by_paper": true, "how": "Cites double-voting, dead-voter and non-citizen studies showing fraud far below outcome-changing levels"},
+  {"id": "O2", "text": "Strict voter ID burdens eligible voters who lack ID", "resolved": true, "raised_by_paper": true, "how": "Turnout studies find no net effect, and the proposal pairs ID with help to obtain it"},
+  {"id": "O3", "ref": "OB-0013", "resolved": false, "raised_by_paper": false, "how": "A national SSN-linked voter list raises surveillance, federalism and false-match concerns that the post does not discuss"},
+  {"id": "O4", "text": "A national ban on ballot collection burdens disabled, rural and tribal voters, and NC-9 fraud occurred despite an existing ban", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The diagnosis (both suppression and fraud claims overstated) and the remedy package (ID with help, universal registration, curbs on absentee abuse) closely follow Carter-Baker 2005.", "refs": ["P1", "K3"]},
+  "anchoring": {"score": 3, "reason": "Several apt real cases (NC-9, Florida purge, 2020 litigation), but no precedent for how a national SSN-linked list would operate.", "refs": ["A1", "A2", "A3"]},
+  "mechanism": {"score": 2, "reason": "Four proposals are named without design: who runs the national list, how matching errors are corrected, how the ban is enforced.", "refs": ["K3", "C5"]},
+  "resilience": {"score": 2, "reason": "Diagnostic objections are answered well, but the main objections to its own proposals (privacy and matching errors, access costs of a collection ban) are not raised.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Long, evidence-dense guest post with many study links; even-handed framing, little rhetorical drama."}
+}

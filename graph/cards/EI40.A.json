@@ -1,0 +1,47 @@
+{
+  "source_id": "EI40", "scorer": "A", "read_depth": "full", "first_public": "2026-06-25", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "RAND's 'firehose of falsehood' model: high-volume, multichannel, repetitive messaging with no commitment to truth persuades because repetition, multiple sources and first impressions raise belief", "kind": "causal",
+     "use": "First of three mechanisms explaining why the stolen-election claim persists",
+     "verdict": "fits", "note": "Accurately summarises Paul and Matthews, who ground it in illusory-truth and source-multiplicity research; the model was built for Russian state propaganda",
+     "sources": [{"url": "https://www.rand.org/pubs/perspectives/PE198.html.", "title": "The Russian 'Firehose of Falsehood' Propaganda Model (RAND)", "date": "2016-07-11", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The anonymous 32-page swing-state 'Summary of Election Fraud' Trump promoted recycles previously debunked claims", "kind": "empirical",
+     "use": "Example of the Gish gallop and of flooding",
+     "verdict": "fits", "note": "PolitiFact describes it as anonymous and unsigned with allegations overlapping earlier debunked falsehoods; the Liz Harrington attribution was not confirmed on the page read",
+     "sources": [{"url": "https://www.politifact.com/factchecks/2024/jan/05/donald-trump/trumps-new-evidence-that-biden-lost-in-2020-is-rid", "title": "Trump's new 'evidence' that Biden lost in 2020 is ridiculously wrong (PolitiFact)", "date": "2024-01-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The 263-page EOG report behind the January 2026 FBI search in Fulton County offers no credible evidence of fraud, per a States United review by Grimmer, Richer and Germany", "kind": "empirical",
+     "use": "Shows how long, flawed reports drive official action and need expensive rebuttal",
+     "verdict": "fits", "note": "The April 2026 review found the report the core of the warrant affidavit and below credible post-election analysis standards",
+     "sources": [{"url": "https://www.democracydocket.com/news-alerts/conservatives-shred-core-report-used-as-basis-for-fbi-fulton-county-raid/", "title": "Report used as basis for Fulton County raid had 'extensive flaws' (Democracy Docket)", "date": "2026-04-11", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Because only Republicans searched for election cheating, the evidence gathered reflects only one side's conduct and distorts conclusions", "kind": "causal",
+     "use": "The 'missing data' mechanism, the post's second explanation",
+     "verdict": "unverifiable", "note": "Asserted by analogy to Wald with no data on who investigated what", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The Russian 'Firehose of Falsehood' Propaganda Model (Paul and Matthews, RAND)", "url": "https://www.rand.org/pubs/perspectives/PE198.html.", "date": "2016-07", "relation": "Cited; the post applies it to domestic election denial", "found_by": "terms"},
+    {"id": "P2", "title": "Misinformation and Its Correction: Continued Influence and Successful Debiasing (Lewandowsky et al.)", "url": "", "date": "2012", "relation": "Explains why misinformation persists after correction; covers the post's refutation-asymmetry point more rigorously; not cited", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Frequency and the conference of referential validity (Hasher, Goldstein, Toppino: illusory truth effect)", "url": "", "date": "1977", "relation": "Underlying repetition effect", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Research note: Examining false beliefs about voter fraud in the wake of the 2020 Presidential Election (Pennycook and Rand)", "url": "", "date": "2021-01", "relation": "Studies 2020 fraud beliefs directly, finding partisan and reasoning drivers; not cited", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Compounding persistence of election falsehoods", "description": "Durable belief in a stolen-election claim explained as the joint effect of high-volume repetition in partisan information silos, evidence searched for on only one side, and the far higher cost of refuting than producing claims", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Russian 'firehose of falsehood' propaganda model", "kind": "analogy", "apt": true, "note": "Mechanisms transfer to domestic partisan flooding"},
+    {"id": "A2", "name": "Wald's WWII aircraft armour analysis (survivorship bias)", "kind": "analogy", "apt": true, "note": "Missing-data lesson transfers, though one-sided search is selection rather than survivorship"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Persistent belief that 2020 was stolen reflects partisan identity and elite cues more than information volume or evidence asymmetry", "resolved": false, "raised_by_paper": false, "how": "Strongest missed alternative explanation"},
+    {"id": "O2", "text": "Debunkers and fact-checkers also search mainly for one side's errors, so the missing-data critique cuts both ways", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "flooding the zone with shit", "where": "information silos (Bannon, quoted)"}],
+  "flags": [],
+  "scores": {
+    "novelty":    {"score": 2, "reason": "Combines well-known mechanisms (P1, P2, P3) already applied to 2020 fraud beliefs (P4); the 'corollary' adds little.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring":  {"score": 3, "reason": "Two apt analogies (A1, A2) and checked current examples (C2, C3), but no comparative cases of falsehoods that did or did not persist.", "refs": ["A1", "A2", "C2", "C3"]},
+    "mechanism":  {"score": 2, "reason": "Explains persistence through three interacting mechanisms but offers no remedy and no test of their relative weight.", "refs": ["K1", "C4", "Q1"]},
+    "resilience": {"score": 1, "reason": "No objections raised; the identity-driven explanation and the symmetry critique go unanswered.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Serial advocacy post: headed sections, named 'laws', partisan asides and whataboutism, links to fact-checks; informal and combative."}
+}

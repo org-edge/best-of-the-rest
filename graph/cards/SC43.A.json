@@ -1,0 +1,51 @@
+{
+  "source_id": "SC43", "scorer": "A", "read_depth": "full",
+  "first_public": "2025-07-16", "first_public_basis": "IfG comment publication date",
+  "claims": [
+    {"id": "C1", "text": "Abolishing Whitehall departments is no more radical than their creation at the end of the 19th century", "kind": "empirical",
+     "use": "Historical argument that departments are contingent, so replacing them is thinkable", "verdict": "overstated",
+     "note": "Some departments date from then (Board of Education 1899), but that Board replaced an Education Department of 1856, and core departments such as the Home and Foreign Offices are older; the general point about contingency holds",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Board_of_Education_Act_1899", "title": "Board of Education Act 1899", "date": "1899", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Old departmental habits reasserted themselves in the 2025 spending review, which should have been the main lever for mission-led change", "kind": "empirical",
+     "use": "Evidence that the current reform approach is failing, motivating structural options", "verdict": "fits",
+     "note": "IfG analysis found little cross-departmental working and a siloed process that reinforced departmental boundaries",
+     "sources": [{"url": "https://www.instituteforgovernment.org.uk/comment/spending-review-2025-no-rewiring", "title": "Spending review 2025: no rewiring (IfG, Paxton)", "date": "2025-06-16", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "New guidance restricting officials from engaging publicly with charities, trade bodies, academics and civil society has set back external collaboration", "kind": "empirical",
+     "use": "Second sign that culture is moving the wrong way", "verdict": "fits",
+     "note": "June 2025 guidance barred mid-ranking and senior officials from events with Q&A or media and added central clearance; IfG and former permanent secretaries criticised it as closing government",
+     "sources": [{"url": "https://www.civilserviceworld.com/professions/article/ifg-warns-of-chilling-effect-of-new-guidance-on-officials-speaking-in-public", "title": "New rules on officials speaking in public will have 'chilling effect' - IfG (Civil Service World)", "date": "2025-06-26", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Report of the Machinery of Government Committee (Haldane Report)", "url": "", "date": "1918", "relation": "Classic case for organising departments by function and for a strategic cabinet; the debate over replacing departments with groups and systems revisits it", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Power with purpose: final report of the Commission on the Centre of Government (IfG)", "url": "https://www.instituteforgovernment.org.uk/publication/power-with-purpose-centre-commission", "date": "2024-03", "relation": "Thomas's own recommendations (smaller, stronger centre; strategic cabinet group) restate this report", "found_by": "snowball"},
+    {"id": "P3", "title": "Makeham guest paper on rewiring the state (IfG)", "url": "", "date": "2025-07-16", "relation": "The paper the comment responds to; contemporaneous", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0485", "relation": "describes"},
+    {"id": "K2", "ref": "K-0548", "relation": "describes"},
+    {"id": "K3", "ref": "K-0482", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Creation of Whitehall departments in the late 19th century and post-war state expansion", "kind": "case", "apt": true, "note": "Shows departmental structure is historically contingent, though the dating is loose"},
+    {"id": "A2", "name": "UK Plan for Change and mission-led government (2024-25)", "kind": "case", "apt": true, "note": "Current attempt at cross-cutting missions, judged weak"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Structural reorganisation does not by itself change the cultural settings that block collaboration across government", "resolved": false, "raised_by_paper": true, "how": "Raised as Thomas's main caveat; he says change could open a window but gives no means"},
+    {"id": "O2", "text": "A separate department for delivery could not credibly oversee operations across the full range of government activity", "resolved": false, "raised_by_paper": true, "how": "Raised against Makeham and left open"},
+    {"id": "O3", "ref": "OB-1365", "resolved": false, "raised_by_paper": true, "how": "Notes ideas may not survive contact with Whitehall"},
+    {"id": "O4", "ref": "OB-0162", "resolved": false, "raised_by_paper": false, "how": "Not addressed: disruption costs of large machinery-of-government changes"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "no more radical than their creation in the first place", "where": "on ending departments"},
+    {"id": "Q2", "text": "a smaller but more powerful centre to set direction", "where": "IfG recommendations"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A commentary that summarises Makeham's paper and restates the IfG's 2024 centre-of-government recommendations; the core debate (functional reorganisation, strategic cabinet) goes back to Haldane.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Two loose anchors (the history of departments and the current mission programme); no comparable foreign reorganisations are cited.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Points to a smaller centre and a strategic cabinet group and to incentives for cross-silo work, without saying how they would be set up or enforced.", "refs": ["Q2", "P2"]},
+    "resilience": {"score": 2, "reason": "Raises the right doubts (culture, delivery department, political cost) but answers none of them.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short think-tank comment, measured and hedged, with internal links to the institute's own work; human-typical."}
+}

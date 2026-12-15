@@ -1,0 +1,50 @@
+{
+ "source_id": "DA31", "scorer": "A", "read_depth": "full", "first_public": "2026-01-26", "first_public_basis": "ITIF publication date",
+ "claims": [
+  {"id": "C1", "text": "The EU has granted 16 adequacy decisions, of which only Argentina and Uruguay are Global South countries", "kind": "statistic",
+   "use": "Shows Global South countries copy EU rules without gaining the promised data-transfer benefit", "verdict": "superseded",
+   "note": "Fitted at publication (15 earlier decisions plus the EPO in July 2025); the Commission adopted Brazil's adequacy decision the next day, 27 January 2026",
+   "sources": [{"url": "https://www.cnil.fr/fr/le-bresil-beneficie-dune-decision-dadequation-de-la-commission-europeenne", "title": "Le Brésil bénéficie d'une décision d'adéquation de la Commission européenne (CNIL)", "date": "2026-01-27", "stance": "context", "read": true}]},
+  {"id": "C2", "text": "After the GDPR, EU firms stored 26% less data and processed 15% less than US firms, and paid about 20% more for data", "kind": "statistic",
+   "use": "Main evidence that GDPR-style rules impose real costs on firms", "verdict": "fits",
+   "note": "Demirer et al. (NBER 2024) report these figures (22% cost of data); the same paper finds overall production costs rise only 0.1-0.6%",
+   "sources": [{"url": "https://www.nber.org/papers/w32146", "title": "Data, Privacy Laws and Firm Production: Evidence from the GDPR", "date": "2024-02", "stance": "supports", "read": true}]},
+  {"id": "C3", "text": "Per the Draghi report, no EU company with a market capitalisation above EUR 1 billion has been created in 50 years", "kind": "statistic",
+   "use": "Shows EU-style regulation stifles innovation, so exporting it spreads the harm", "verdict": "misused",
+   "note": "Draghi's threshold is EUR 100 billion; at EUR 1 billion the claim is false and inflates the point",
+   "sources": [{"url": "https://www.euronews.com/business/2024/09/09/draghis-report-on-eu-competitiveness-five-key-takeaways", "title": "Draghi's report on EU competitiveness: five key takeaways", "date": "2024-09-09", "stance": "contradicts", "read": true}]},
+  {"id": "C4", "ref": "CL-1077", "use": "The spread of GDPR-style laws the report calls the Brussels effect"}
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {"id": "P1", "title": "Gstrein and Zwitter, Extraterritorial application of the GDPR: promoting European values or power?", "url": "https://policyreview.info/pdf/policyreview-2021-3-1576.pdf", "date": "2021-09-30", "relation": "Already framed GDPR export as power rather than values", "source_ref": "DA14", "found_by": "graph"},
+  {"id": "P2", "title": "Çapar, Global regulatory competition on digital rights and data protection: a novel and contractive form of Eurocentrism?", "url": "https://www.cambridge.org/core/product/D612BB0F054203CA138B0BAA46560F7A/core-reader", "date": "2022-03-22", "relation": "Argues EU data rules are imposed with disregard for outsiders and favours mutual recognition over harmonisation", "found_by": "vocabulary"},
+  {"id": "P3", "title": "Berggren, The GDPR and International Trade (Kommerskollegium)", "url": "https://kommerskollegium.se/globalassets/publikationer/rapporter/2025/gdpr-and-international-trade.pdf", "date": "2025-03", "relation": "Prior evidence on GDPR costs for third-country trade", "source_ref": "DA30", "found_by": "graph"},
+  {"id": "P4", "title": "Bhatti, Europe Writes the Rules and the World Pays the Price (ITIF)", "url": "https://itif.org/publications/2025/12/05/europe-writes-the-rules-and-the-world-pays-the-price/", "date": "2025-12-05", "relation": "Same author's earlier short version of the argument", "found_by": "terms"}
+ ],
+ "concepts": [
+  {"id": "K1", "ref": "K-0473", "relation": "critiques"},
+  {"id": "K2", "name": "Interoperable, regionally grounded data governance for the Global South", "description": "Rejecting wholesale adoption of EU digital rules in favour of flexible, interoperable regimes (APEC CBPR, OECD guidelines, ASEAN model clauses) and regional cooperation", "relation": "proposes"}
+ ],
+ "precedents": [
+  {"id": "A1", "ref": "PR-0240", "apt": true, "note": "The core case of EU rule export"},
+  {"id": "A2", "name": "APEC Cross-Border Privacy Rules system", "kind": "institution", "apt": true, "note": "Working model of a certified, interoperable alternative"},
+  {"id": "A3", "name": "Kenya open data platform going offline after its Data Protection Act", "kind": "case", "apt": false, "note": "The cited action plan blames a missing legal framework and resources; the link to the GDPR-style law is speculative"},
+  {"id": "A4", "name": "Malaysia rejecting data centre applications over water and power strain", "kind": "case", "apt": false, "note": "A resource constraint unrelated to EU-style rules, used as evidence of regulatory capacity limits"}
+ ],
+ "objections": [
+  {"id": "O1", "text": "Countries adopt EU-style rules voluntarily because they share its values", "resolved": true, "raised_by_paper": true, "how": "Argues adequacy and market-access pressure make adoption coercive in practice"},
+  {"id": "O2", "text": "Adopting GDPR-style law gains adequacy and digital trade benefits (up to 14%)", "resolved": true, "raised_by_paper": true, "how": "Shows almost no Global South adopters have received adequacy"},
+  {"id": "O3", "ref": "OB-1109", "resolved": false, "raised_by_paper": false, "how": "Concedes only that 'people may debate' privacy gains; protection benefits are not weighed"},
+  {"id": "O4", "text": "Weaker data rules leave Global South users exposed to extraction by foreign platforms, the very firms the report credits with local benefits", "resolved": false, "raised_by_paper": false, "how": ""}
+ ],
+ "quotes": [{"id": "Q1", "text": "power-based coercion", "where": "Brussels effect section"}],
+ "flags": [],
+ "scores": {
+  "novelty": {"score": 2, "reason": "The power-not-values critique of GDPR export and the cost evidence predate it; the Global South innovation framing is the author's own earlier argument at greater length.", "refs": ["P1", "P2", "P3", "P4"]},
+  "anchoring": {"score": 3, "reason": "Apt anchors in GDPR export and APEC CBPR, but some cases (Kenya open data, Malaysia data centres) do not show what they are used for.", "refs": ["A1", "A2", "A3", "A4"]},
+  "mechanism": {"score": 2, "reason": "Recommendations point to existing alternatives but give no path from a country's current GDPR-style law to them, or how firms would comply with both.", "refs": ["K2", "Q1"]},
+  "resilience": {"score": 2, "reason": "Answers the voluntary-adoption and adequacy objections, but does not weigh privacy-protection benefits or exposure to foreign platforms.", "refs": ["O1", "O2", "O3", "O4"]}
+ },
+ "style": {"description": "Think-tank policy report; dense with statistics and endnotes, assertive framing ('regulatory imperialism'), one-directional evidence."}
+}

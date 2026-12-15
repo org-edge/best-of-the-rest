@@ -2,67 +2,91 @@
 
 Rules and institutions for collecting, sharing and protecting data.
 
-*Part of Digital state. 17 pieces scored. Refresh: semiannual.*
+*Part of Digital state. 102 pieces scored. Refresh: semiannual.*
 
 ## Start here: the canon
 
-The works this field's own writing builds on most, plus widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
+Works on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
 
+- **['I've Got Nothing to Hide' and Other Misunderstandings of Privacy](https://crysp.uwaterloo.ca/courses/pet/F09/cache/solove.pdf)** (Daniel Solove, 2007). on two or more independent expert reading lists; cited as prior work by 1 pieces — idea 3, how 3, evidence 5.
+- **[The Right to Privacy](https://gutenberg.org/files/37368/37368-h/37368-h.htm)** (Samuel Warren, Louis Brandeis, 1890). on two or more independent expert reading lists — idea 4.5, how 4, evidence 5.
+- **[The Failure of Fair Information Practice Principles](https://www.ftc.gov/sites/default/files/documents/public_comments/privacy-roundtables-comment-project-no.p095416-544506-00057/544506-00057.pdf)** (Fred Cate, 2006). on two or more independent expert reading lists; cited as prior work by 2 pieces — idea 3.5, how 2.5, evidence 4.
+- **[Bottom-up data Trusts: disturbing the 'one size fits all' approach to data governance](https://core.ac.uk/download/286714119.pdf)** (Sylvie Delacroix, Neil Lawrence, 2019). cited as prior work by 12 pieces — idea 4, how 3.5, evidence 5.
+- **[Privacy as Contextual Integrity](https://nissenbaum.tech.cornell.edu/papers/H.%20Nissenbaum,%20_Privacy%20as%20Contextual%20Integrity.pdf)** (Helen Nissenbaum, 2004). cited as prior work by 7 pieces — idea 4, how 3, evidence 5.
+- **[Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003)** (Imanol Arrieta-Ibarra, Leonard Goff, Diego Jimenez-Hernandez et al., 2018). cited as prior work by 8 pieces.
+- **[The Information Fiduciary (Balkin)](https://lawreview.law.ucdavis.edu/issues/49/4/Lecture/49-4_Balkin.pdf)** (Jack Balkin, 2016). cited as prior work by 8 pieces.
+- **[Hall and Pesenti, Growing the AI industry in the UK](https://www.gov.uk/government/publications/growing-the-artificial-intelligence-industry-in-the-uk)** (Wendy Hall, Jérôme Pesenti, 2017). cited as prior work by 7 pieces.
+- **[Introduction: Privacy Self-Management and the Consent Dilemma](https://harvardlawreview.org/print/vol-126/introduction-privacy-self-management-and-the-consent-dilemma/)** (Daniel Solove, 2013). cited as prior work by 6 pieces.
+- **[A Relational Theory of Data Governance](https://www.yalelawjournal.org/pdf/131.2_Viljoen_1n12myx5.pdf)** (Salomé Viljoen, 2021). cited as prior work by 4 pieces — idea 4, how 2.5, evidence 5.
+- **[Taylor, What is data justice? (Big Data & Society)](https://journals.sagepub.com/doi/10.1177/2053951717736335)** (Linnet Taylor, 2017). cited as prior work by 6 pieces.
+- **[Towards data justice? The ambiguity of anti-surveillance resistance in political activism](https://cronfa.swansea.ac.uk/Record/cronfa61061/Download/61061__25486__9a79a317464b43ed80553ce87f213c13.pdf)** (Lina Dencik, Arne Hintz, Jonathan Cable, 2016). cited as prior work by 3 pieces — idea 3, how 1.5, evidence 5.
+- **[A Taxonomy of Privacy](https://zoo.cs.yale.edu/classes/cs457/fall13/SoloveTaxonomy.pdf)** (Daniel Solove, 2006). cited as prior work by 2 pieces — idea 4.5, how 2.5, evidence 5.
+- **[Exploring legal mechanisms for data stewardship](https://www.adalovelaceinstitute.org/wp-content/uploads/2021/03/Legal-mechanisms-for-data-stewardship_report_Ada_AI-Council-2.pdf)** (Ada Lovelace Institute, 2021). cited as prior work by 4 pieces — idea 3.5, how 3.5, evidence 5.
+- **[Emerging models of data governance in the age of datafication](https://ccn.unistra.fr/websites/ccn/documentation/Recherche-Data/2053951720948087.pdf)** (Marina Micheli, Marisa Ponti, Max Craglia et al., 2020). cited as prior work by 2 pieces — idea 3.5, how 2, evidence 4.
 - **[World Bank ID4D: Principles on Identification for Sustainable Development (2017)](https://id4d.worldbank.org/guide/1-principles)** (World Bank, 2017). cited as prior work by 4 pieces.
-- **[National Digital Identity Programmes: What's next?](https://www.accessnow.org/wp-content/uploads/2018/06/Digital-Identity-Paper-2018-05.pdf)** (Naman Aggarwal, Wafa Ben-Hassine, Raman Jit Singh Chima, 2018). cited as prior work by 2 pieces — idea 3.5, how 3, evidence 5.
-- **[Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003)** (Imanol Arrieta-Ibarra, Leonard Goff, Diego Jimenez-Hernandez et al., 2018). cited as prior work by 2 pieces.
-- **[Justice K.S. Puttaswamy v Union of India (Aadhaar, 2018)](https://globalfreedomofexpression.columbia.edu/cases/puttaswamy-v-union-of-india-ii)** (Supreme Court of India, 2018). cited as prior work by 2 pieces.
-- **[Estonia Offers Recommendations in the Light of eID Vulnerability](https://ria.ee/en/news/estonia-offers-recommendations-light-eid-vulnerability)** (Information System Authority (RIA), Estonia, 2018). cited as prior work by 1 pieces — idea 2, how 2, evidence 3.
-- **[Building a fairer digital future starts with trusted data: a governance assessment framework for DPI](https://www.undp.org/digital-innovation/blog/building-fairer-digital-future-starts-trusted-data-governance-assessment-framework-digital-public-infrastructure/)** (Alena Klatte, Navya Alam, Mazen Gharzeddine et al., 2025). cited as prior work by 1 pieces — idea 2.5, how 1.5, evidence 4.
-- **[Digital public infrastructure and public value: what is 'public' about DPI?](https://discovery.ucl.ac.uk/10196645/1/Eaves_iipp_wp_2024-05.pdf)** (David Eaves, Mariana Mazzucato, Beatriz Vasconcellos, 2024). cited as prior work by 1 pieces — idea 3.5, how 3, evidence 5.
-- **[Digital Public Infrastructure at a Turning Point: from definitions to motivations](https://cyberbrics.info/wp-content/uploads/2025/02/SAMDUB_DIGITAL-PUBLIC.pdf)** (Mila Samdub, 2025). cited as prior work by 1 pieces — idea 4, how 2.5, evidence 3.
-- **[Tim Hinchliffe, The Sociable, articles on DPI and social credit (cited in the post)](https://sociable.co)** (Tim Hinchliffe, 2023). cited as prior work by 1 pieces.
-- **[Human Rights Watch, India: Top court OKs biometric ID program (2018)](https://www.hrw.org/news/2018/09/27/india-top-court-oks-biometric-id-program)** (Human Rights Watch, 2018). cited as prior work by 1 pieces.
+- **[Acemoglu, Makhdoumi, Malekian and Ozdaglar, Too Much Data: Prices and Inefficiencies in Data Markets (NBER w26296)](https://nber.org/papers/w26296)** (Daron Acemoglu, Ali Makhdoumi, Azarakhsh Malekian et al., 2019). cited as prior work by 4 pieces.
+- **Helen Nissenbaum, Privacy in Context (book)** (Helen Nissenbaum, 2010). cited as prior work by 4 pieces.
+- **[ODI, Data trusts: lessons from three pilots](https://theodi.org/article/huge-appetite-for-data-trusts-according-to-new-odi-research/)** (Open Data Institute, 2019). cited as prior work by 4 pieces.
+- **[Broken Promises of Privacy: Responding to the Surprising Failure of Anonymization](https://epic.org/wp-content/uploads/privacy/reidentification/ohm_article.pdf)** (Paul Ohm, 2009). cited as prior work by 1 pieces — idea 4, how 3, evidence 5.
 
 ## Hidden gems, by what each needs next
 
 Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, claps or citations.
 
-None found in this scan yet.
+### Complete: idea, how and evidence
+
+- **[Consent as Friction](https://am.aals.org/app/uploads/sites/4/2024/12/consent_as_friction_guggenberger_draft_20241220.pdf)** (Nikolas Guggenberger, 2024). Idea 4, how 3.5, evidence 5. *Next:* unanswered: Near-universal acceptance under pay-or-okay shows consent imposes little real friction on tracking; unanswered: Friction mandates on data use may face First Amendment challenge in the US
+
+### Needs how: a sound idea, without a worked mechanism
+
+- **[In Trust, Data](https://libpubsdss.lib.umn.edu/minnesotalawreviewprod/wp-content/uploads/2021/04/Porcaro_Final-1.pdf)** (Keith Porcaro, 2021). Idea 4, how 3, evidence 5. *Next:* unanswered: A trust cannot stop parallel access to duplicable data or good-faith acquisition by third parties; unanswered: Civil-law jurisdictions do not recognise domestic trusts, limiting the model outside common-law countries
 
 ## Protagonists
 
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
 
-- **Jaron Lanier**: cited by 2 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); Lanier (2013) Who Owns the Future?.
-- **Diego Jimenez-Hernandez**: cited by 2 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003).
-- **Glen Weyl**: cited by 2 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003).
-- **Imanol Arrieta-Ibarra**: cited by 2 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003).
-- **Leonard Goff**: cited by 2 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003).
-- **Naman Aggarwal**: cited by 2 pieces. Key works: [National Digital Identity Programmes: What's next?](https://www.accessnow.org/wp-content/uploads/2018/06/Digital-Identity-Paper-2018-05.pdf).
-- **Raman Jit Singh Chima**: cited by 2 pieces. Key works: [National Digital Identity Programmes: What's next?](https://www.accessnow.org/wp-content/uploads/2018/06/Digital-Identity-Paper-2018-05.pdf).
-- **Wafa Ben-Hassine**: cited by 2 pieces. Key works: [National Digital Identity Programmes: What's next?](https://www.accessnow.org/wp-content/uploads/2018/06/Digital-Identity-Paper-2018-05.pdf).
-- **Alena Klatte**: cited by 1 pieces. Key works: [Building a fairer digital future starts with trusted data: a governance assessment framework for DPI](https://www.undp.org/digital-innovation/blog/building-fairer-digital-future-starts-trusted-data-governance-assessment-framework-digital-public-infrastructure/).
-- **Beatriz Vasconcellos**: cited by 1 pieces. Key works: [Digital public infrastructure and public value: what is 'public' about DPI?](https://discovery.ucl.ac.uk/10196645/1/Eaves_iipp_wp_2024-05.pdf).
-- **David Eaves**: cited by 1 pieces. Key works: [Digital public infrastructure and public value: what is 'public' about DPI?](https://discovery.ucl.ac.uk/10196645/1/Eaves_iipp_wp_2024-05.pdf).
-- **David Turner**: cited by 1 pieces. Key works: [Kantara Consent Receipt Specification v1.1 (2018)](https://kantara.atlassian.net/wiki/spaces/archive/pages/3508790/Consent+Receipt+Specification).
+- **Helen Nissenbaum**: cited by 15 pieces. Key works: [Privacy as Contextual Integrity](https://nissenbaum.tech.cornell.edu/papers/H.%20Nissenbaum,%20_Privacy%20as%20Contextual%20Integrity.pdf); Helen Nissenbaum, Privacy in Context (book); Barocas and Nissenbaum, Big Data's End Run around Anonymity and Consent.
+- **Neil Lawrence**: cited by 14 pieces. Key works: [Bottom-up data Trusts: disturbing the 'one size fits all' approach to data governance](https://core.ac.uk/download/286714119.pdf); [Data trusts could allay our privacy fears (Neil Lawrence, The Guardian)](https://www.theguardian.com/media-network/2016/jun/03/data-trusts-privacy-fears-feudalism-democracy); [Delacroix and Lawrence: Bottom-up data trusts](https://papers.ssrn.com/abstract=3265315).
+- **Daniel Solove**: cited by 13 pieces. Key works: [Introduction: Privacy Self-Management and the Consent Dilemma](https://harvardlawreview.org/print/vol-126/introduction-privacy-self-management-and-the-consent-dilemma/); [A Taxonomy of Privacy](https://zoo.cs.yale.edu/classes/cs457/fall13/SoloveTaxonomy.pdf); Murky Consent (Solove).
+- **Sylvie Delacroix**: cited by 13 pieces. Key works: [Bottom-up data Trusts: disturbing the 'one size fits all' approach to data governance](https://core.ac.uk/download/286714119.pdf); [Delacroix and Lawrence: Bottom-up data trusts](https://papers.ssrn.com/abstract=3265315).
+- **Glen Weyl**: cited by 10 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); Radical Markets (Posner and Weyl); [Lanier and Weyl, A Blueprint for a Better Digital Society (HBR) - mediators of individual data as collective bargaining bodies](https://hbr.org/2018/09/a-blueprint-for-a-better-digital-society).
+- **Jaron Lanier**: cited by 9 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); [Lanier and Weyl, A Blueprint for a Better Digital Society (HBR) - mediators of individual data as collective bargaining bodies](https://hbr.org/2018/09/a-blueprint-for-a-better-digital-society); Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should we treat data as labor? (data unions).
+- **Diego Jiménez-Hernández**: cited by 9 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should we treat data as labor? (data unions).
+- **Eric Posner**: cited by 9 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); Radical Markets (Posner and Weyl).
+- **Imanol Arrieta-Ibarra**: cited by 9 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should we treat data as labor? (data unions).
+- **Leonard Goff**: cited by 9 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003); Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should we treat data as labor? (data unions).
+- **Linnet Taylor**: cited by 8 pieces. Key works: [Taylor, What is data justice? (Big Data & Society)](https://journals.sagepub.com/doi/10.1177/2053951717736335); [Taylor, Floridi and van der Sloot (eds), Group Privacy: New Challenges of Data Technologies](https://www.springer.com/9783319466064); Taylor, Floridi and van der Sloot (eds), Group Privacy: New Challenges of Data Technologies.
+- **Diego Jimenez-Hernandez**: cited by 8 pieces. Key works: [Arrieta-Ibarra, Goff, Jimenez-Hernandez, Lanier and Weyl, Should We Treat Data as Labor? (AEA P&P, 2018)](https://www.aeaweb.org/doi/10.1257/pandp.20181003).
 
-**Institutions most cited:** World Bank (4); Access Now (2); American Economic Association (2); Supreme Court of India (2); Estonian Information System Authority (RIA) (1); High Court of Kenya (1); Human Rights Watch (1); Information System Authority (RIA), Estonia (1).
+**Institutions most cited:** Oxford University Press (17); Princeton University Press (12); Cambridge University Press (9); Open Data Institute (9); UC Davis Law Review (8); Harvard Law Review (7); SAGE (7); UK Government (DCMS and BEIS) (7).
 
 ## Field map
 
-**Main ideas:** Digital public infrastructure (DPI) (9); DPI as surveillance and control infrastructure (6); Rights-first sequencing for biometric ID (legal framework and independent regulator before rollout) (5); Collective data stewardship for DPI (3); Three-pillar governance assessment of data exchange systems (2); Public-value / common-good governance of DPI (2).
+**Main ideas:** Bottom-up data trusts (14); Contextual integrity (11); Collective data stewardship for DPI (10); Alternative data stewardship models (typology) (9); Information fiduciaries (9); Data as labour (payment for data contributions) (9); Digital public infrastructure (DPI) (9); Brussels effect (unilateral regulatory globalisation) (8); Data as democratic medium (relational data governance) (7); Taxonomy of privacy harms (Solove) (6).
 
 **Claims the field repeats:**
 
-- Tying India's Aadhaar ID to welfare access has caused documented exclusion of eligible beneficiaries — made by 2 pieces; checked: fits.
-- UNDP-led 50-in-5 campaign aims for interoperable DPI in 50 countries by 2028, with about a dozen first-mover countries — made by 2 pieces; checked: fits.
+- Online privacy policies are long, legalistic, rarely read and poorly understood, so notice cannot carry informed consent — made by 7 pieces; checked: fits.
+- Data subjects' rights over personal data (not the data itself) can be held on trust by an independent trustee, so data's uncertain property status does not block a legal data trust — made by 6 pieces; checked: fits.
+- The value of data and its harms come mainly from horizontal, population-level inferences: one person's data predicts things about others who share features with them — made by 5 pieces; checked: fits.
+- Member-governed data cooperatives already work: MIDATA (founded 2015) lets members control access to their health data and reinvests revenue in research, and Salus Coop (2017) does similar in Barcelona — made by 5 pieces; checked: fits.
+- Data trusts are a nascent approach with sparse working examples; pilots have not yet produced operating trusts — made by 5 pieces; checked: fits.
+- The GDPR express-consent model also fails to produce meaningful, informed and voluntary consent at scale — made by 5 pieces; checked: fits.
+- The UK Hall-Pesenti AI review (2017) used 'data trust' for repeatable data-sharing frameworks between organisations, not legal trusts with fiduciary trustees — made by 5 pieces; checked: fits.
+- ICE and CBP bought commercial phone-location data from the broker Venntel and used it to locate and arrest undocumented immigrants, sidestepping warrant requirements — made by 4 pieces; checked: fits.
+- Sidewalk Labs' proposed urban data trust in Toronto was abandoned — made by 3 pieces; checked: fits.
+- Reading the privacy policies one encounters would take about 244 hours a year, about 40 minutes a day (McDonald and Cranor) — made by 3 pieces; checked: fits.
 
 **Objections left unanswered:**
 
-- Digital ID and payments can expand inclusion for the unbanked and undocumented (4)
-- Linked ID, payment and data rails enable surveillance and function creep (3)
-- Individual notice-and-consent fails in practice: people cannot assess data uses and consent fatigue makes approvals meaningless (2)
-- Governments may disregard court orders or treat safeguards as paper compliance (cards issued after the ruling) (2)
-- Collective data rights lack a legal vehicle and a clear answer to who represents the collective (2)
-- Shared DPI creates vendor lock-in and a sovereignty illusion when built on foreign or private stacks (2)
-- Mandatory digital ID and biometric authentication exclude people who cannot enrol or authenticate (2)
-- DPI programmes include privacy and rights safeguards and voluntary adoption (2)
+- GDPR rights cannot currently be mandated to a data trustee, so the model needs legislative change (7)
+- Civil-law jurisdictions do not recognise domestic trusts, limiting the model outside common-law countries (5)
+- Commons governance structures (trusts, cooperatives, DAOs) are slow, low-participation or open to token-weighted capture (5)
+- Individual notice-and-consent fails in practice: people cannot assess data uses and consent fatigue makes approvals meaningless (5)
+- Who can be a trustee, with what expertise and liability, is unresolved (4)
+- Voluntary stewardship bodies have no leverage over dominant data holders unless regulation compels access or portability, so they may not shift power at all (4)
+- Data justice is a normative framework and cannot itself impose obligations on public bodies (4)
+- Individual data contributions have tiny, hard-to-measure marginal value, so payments would be small or arbitrary (4)
 
 ## Overlaps
 

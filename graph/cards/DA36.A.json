@@ -1,0 +1,46 @@
+{
+  "source_id": "DA36", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-10-08", "first_public_basis": "Substack post date (Data Values Digest #79)",
+  "claims": [
+    {"id": "C1", "text": "The UN improperly shared data from Rohingya refugees with the Myanmar government", "kind": "empirical",
+     "use": "Key example of under-governance causing harm",
+     "verdict": "overstated", "note": "HRW (2021) found UNHCR shared the data with Bangladesh, which then passed it to Myanmar; the UN did not share it with Myanmar directly",
+     "sources": [{"url": "https://www.hrw.org/news/2021/06/15/un-shared-rohingya-data-without-informed-consent", "title": "UN Shared Rohingya Data Without Informed Consent (Human Rights Watch)", "date": "2021-06-15", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Ministries of health in Kenya and Tanzania lack appropriately skilled staff to oversee data ethics", "kind": "empirical",
+     "use": "Main evidence that policy fails for lack of implementation capacity",
+     "verdict": "fits", "note": "MEASURE Evaluation (2019) found no dedicated, appropriately skilled data-ethics unit in either ministry",
+     "sources": [{"url": "https://www.measureevaluation.org/resources/publications/tr-17-149", "title": "Digital data ethics in low- and middle-income countries: The road ahead (MEASURE Evaluation)", "date": "2019-08", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Data governance frameworks often add duties to existing roles without building the capacity and expertise to carry them out (GovLab review)", "kind": "empirical",
+     "use": "Generalises the capacity gap beyond one study",
+     "verdict": "unverifiable", "note": "GovLab review not opened; supported only indirectly by C2", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Implementation (Pressman and Wildavsky)", "url": "", "date": "1973", "relation": "Classic account of the gap between policy adoption and implementation; the post applies it to data governance", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Digital data ethics in low- and middle-income countries: The road ahead (MEASURE Evaluation)", "url": "https://www.measureevaluation.org/resources/publications/tr-17-149", "date": "2019-08", "relation": "Already recommends capacity building and dedicated skilled units to implement data ethics; the post cites it", "found_by": "snowball"},
+    {"id": "P3", "title": "World Development Report 2021: Data for Better Lives (World Bank)", "url": "", "date": "2021-03", "relation": "Treats institutional capacity and implementation as the binding constraint on data governance in low-income countries", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Implementation support for data governance policy", "description": "Shift data governance effort from writing policy to helping organisations act on it: context-specific guidance, training and capacity building, and topic-specific peer exchange", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0056", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "World Vision Collaborative Cash Delivery data-sharing working group", "kind": "institution", "apt": true, "note": "Peer group that produced shared templates for frontline staff"},
+    {"id": "A2", "name": "Oxfam Responsible Program Data Policy", "kind": "institution", "apt": true, "note": "Example of a policy assigning duties without a capacity plan"},
+    {"id": "A3", "name": "Author's 2018 mobile-phone data project under GDPR", "kind": "case", "apt": true, "note": "First-hand case of compliance needing costly outside expertise"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Many organisations cannot afford data governance expertise", "resolved": true, "raised_by_paper": true, "how": "Argues against all-or-nothing: small, prioritised actions still reduce risk"},
+    {"id": "O2", "text": "Training and guidance do not change practice without incentives, funding or enforcement to apply them", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O3", "ref": "OB-0123", "resolved": false, "raised_by_paper": false, "how": "Post assumes capacity can be built but does not say who funds or sustains it"}
+  ],
+  "quotes": [{"id": "Q1", "text": "data is excessively protected to the extent that it cannot be used", "where": "Background, over-governance example"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The policy-implementation gap and the call for capacity building are well established, including in the study the post cites and the World Bank's 2021 WDR; the post restates them for data governance practitioners.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Reasonable working examples (World Vision peer group, Oxfam policy, the author's GDPR project), though few and illustrative.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Three areas of action are named with examples, but no design for who delivers training or peer exchange, how it is funded or how success is measured.", "refs": ["K1"]},
+    "resilience": {"score": 2, "reason": "Answers the cost objection with prioritised small steps, but leaves incentives, funding and sustained capacity open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short practitioner essay; first-person opening anecdote, three-part structure, plain tone."}
+}
