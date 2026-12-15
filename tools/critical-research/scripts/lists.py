@@ -215,6 +215,12 @@ def build(gdir, out, ann_path=None):
             else:
                 I.append(f"- {topics[t]['name']}: scan in progress")
         I.append("")
+    fund = os.path.join(out, ".github", "FUNDING.yml")
+    if os.path.exists(fund):
+        links = re.findall(r"https://[^\s\"\]]+", open(fund).read())
+        if links:
+            I.append("## Support this work\n\nThe lists are free and openly licensed. If they save you time, you can "
+                     f"[support the project]({links[0]}) with a one-off contribution of any amount.\n")
     open(f"{out}/README.md", "w").write("\n".join(I) + "\n")
     with open(f"{out}/data/works.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["work", "title", "url", "year", "authors", "publisher", "scanned"])

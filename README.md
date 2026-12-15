@@ -32,3 +32,7 @@ Reading lists for governance fields: the canon, the hidden gems and the people d
 
 - [Future of work and basic income](topics/future-of-work.md): 71 pieces scored, 2 hidden gems
 
+## Support this work
+
+The lists are free and openly licensed. If they save you time, you can [support the project](https://buy.stripe.com/eVqfZidUBcQC647dkT3F604) with a one-off contribution of any amount.
+
