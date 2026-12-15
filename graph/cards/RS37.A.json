@@ -1,0 +1,46 @@
+{
+  "source_id": "RS37", "scorer": "A", "read_depth": "full", "first_public": "2023-05-25", "first_public_basis": "Substack post date (chapter 1.3 of The Trouble With Elections)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0229", "use": "Athenian council and offices chosen by lot"},
+    {"id": "C2", "text": "The Athenian assembly drew about 6,000 attendees from 30,000-60,000 eligible male citizens", "kind": "statistic", "use": "shows mass assembly involved only a fraction of citizens, motivating lot",
+     "verdict": "fits", "note": "Hansen's estimate of Pnyx capacity and active citizens is about 6,000",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Pnyx", "title": "Pnyx (Wikipedia, citing Hansen)", "date": "2023", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "From Aristotle through Montesquieu and Rousseau, theorists held lot to be democratic and election aristocratic", "kind": "empirical", "use": "core historical-theoretical claim for treating sortition as democratic",
+     "verdict": "fits", "note": "Montesquieu states it directly; Manin (1997) documents the tradition",
+     "sources": [{"url": "https://press-pubs.uchicago.edu/founders/documents/v1ch2s3.html", "title": "Montesquieu, Spirit of the Laws bk 2 ch 2 (Founders' Constitution)", "date": "1748", "stance": "supports", "read": true},
+                 {"url": "https://www.cambridge.org/core/books/principles-of-representative-government/direct-democracy-and-representation-selection-of-officials-in-athens/3127893C23E2C5778F689EE57019834C", "title": "Manin, Principles of Representative Government, ch. 1", "date": "1997", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0193", "use": "Venice's doge elected by alternating lot and election"},
+    {"id": "C5", "ref": "CL-0025", "use": "many hundreds of citizens' assemblies formed by sortition in recent decades"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bernard Manin, The Principles of Representative Government", "url": "https://www.cambridge.org/core/books/principles-of-representative-government/direct-democracy-and-representation-selection-of-officials-in-athens/3127893C23E2C5778F689EE57019834C", "date": "1997", "relation": "same history and the lot-democratic/election-aristocratic thesis", "found_by": "vocabulary"},
+    {"id": "P2", "title": "David Van Reybrouck, Against Elections", "url": "", "date": "2013", "relation": "same popular case for sortition from Athens and Venice", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Bouricius, Democracy Through Multi-Body Sortition: Athenian Lessons for the Modern Day", "url": "", "date": "2013", "relation": "author's own earlier treatment", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0002", "relation": "describes"},
+    {"id": "K2", "ref": "K-0093", "relation": "describes"},
+    {"id": "K3", "ref": "K-0209", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "apt": true, "note": "Athenian lot for magistrates, courts and council"},
+    {"id": "A2", "ref": "PR-0130", "apt": true, "note": "Venice and Florence mixing lot and election"},
+    {"id": "A3", "ref": "PR-0027", "apt": true, "note": "jury selection as living sortition"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Mass-assembly direct democracy is unworkable at the scale of a modern state", "resolved": true, "raised_by_paper": true, "how": "lot-chosen representative bodies replace the mass assembly"},
+    {"id": "O2", "text": "Sortition can be oligarchic if only a privileged subset enters the lottery", "resolved": true, "raised_by_paper": true, "how": "democratic only when all citizens enter as equals"},
+    {"id": "O3", "ref": "OB-0029", "resolved": false, "raised_by_paper": true, "how": "excludes executives from lot; competence for legislating deferred to later chapters"},
+    {"id": "O4", "ref": "OB-0004", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [{"id": "Q1", "text": "sortition is merely a tool", "where": "body"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "A historical primer that restates Manin and Van Reybrouck; no new idea in this chapter.", "refs": ["P1", "P2", "P3"]},
+    "anchoring": {"score": 4, "reason": "Several apt, accurately described precedents: Athens, Venice and Florence, juries and modern assemblies.", "refs": ["A1", "A2", "A3", "C5"]},
+    "mechanism": {"score": 2, "reason": "Introductory chapter: states scope (legislative and judicial, not executive) but defers design to later chapters.", "refs": ["Q1", "O3"]},
+    "resilience": {"score": 3, "reason": "Resolves scale and pool-restriction objections; competence and accountability are deferred or not raised.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Clear textbook register, footnoted, measured, no rhetorical flourishes."}
+}

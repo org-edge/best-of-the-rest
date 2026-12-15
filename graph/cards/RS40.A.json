@@ -1,0 +1,47 @@
+{
+  "source_id": "RS40", "scorer": "A", "read_depth": "full", "first_public": "2024-09-19", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Under NHS England's redistribution of training posts London will lose over 100 psychiatry training posts over about six years", "kind": "statistic", "use": "the policy context the post resists",
+     "verdict": "fits", "note": "Howarth, Kennedy and Berelowitz cite NHSE: 136 London psychiatry posts lost by 2030",
+     "sources": [{"url": "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/649243BD7FA3C4DCB0A7F8F67162DDB3/S0007125024000370a.pdf/meritocracy-in-psychiatry-training-abandoning-the-common-good.pdf", "title": "Meritocracy in psychiatry training: abandoning the common good (BJPsych)", "date": "2024", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The BJPsych editorial proposes sifting out unqualified applicants for oversubscribed posts and allocating the rest by lottery, possibly weighted for diversity", "kind": "empirical", "use": "the proposal under attack",
+     "verdict": "fits", "note": "accurately reports the radical option, and its less radical proportionate-universalism alternative",
+     "sources": [{"url": "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/649243BD7FA3C4DCB0A7F8F67162DDB3/S0007125024000370a.pdf/meritocracy-in-psychiatry-training-abandoning-the-common-good.pdf", "title": "Meritocracy in psychiatry training: abandoning the common good (BJPsych)", "date": "2024", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The UK Foundation Programme now allocates posts by a computer-generated rank (Preference Informed Allocation) instead of assessed performance", "kind": "empirical", "use": "evidence that lottery allocation is already spreading",
+     "verdict": "fits", "note": "UKFP 2024 used a computer-generated rank and dropped the SJT",
+     "sources": [{"url": "https://foundationprogramme.nhs.uk/2024-foundation-programme-allocation/", "title": "2024 Foundation Programme Allocation (UKFP)", "date": "2024", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Allocating posts by lottery removes incentives to pursue research, teaching and other excellence and deters strong students from psychiatry", "kind": "causal", "use": "the main harm claimed",
+     "verdict": "unverifiable", "note": "no evidence offered; no study of effort or specialty choice under qualification-plus-lottery allocation was found",
+     "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bryan Caplan, Hess Contra Harrison Bergeron", "url": "https://www.betonit.ai/p/hess-builds-a-better-lottery", "date": "2023-08-30", "relation": "same merit-defence against qualified-pool lotteries, in admissions", "source_ref": "RS35", "found_by": "graph"},
+    {"id": "P2", "title": "Michael Young, The Rise of the Meritocracy", "url": "", "date": "1958", "relation": "the classic critique of meritocracy the post's opponents draw on", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "the threshold-lottery logic applied to grants; the post does not engage it", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "critiques"},
+    {"id": "K2", "name": "Pull-based redistribution of training posts", "description": "Attract trainees to under-served regions through regional autonomy, funding tied to trainee satisfaction, protected research or teaching time and guaranteed specialist rotations, rather than by removing posts from popular centres or allocating them by lottery", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "King's College London widening-access routes (contextual offers, extended medical degree)", "kind": "case", "apt": true, "note": "shows merit-based access can widen intake"},
+    {"id": "A2", "name": "UK Foundation Programme Preference Informed Allocation (2024)", "kind": "institution", "apt": true, "note": "live random-rank allocation in UK medical training"},
+    {"id": "A3", "name": "Regional psychiatry strengths (Cardiff genetics, Birmingham youth mental health, Dundee refractory depression)", "kind": "case", "apt": true, "note": "evidence that non-London programmes can compete on quality"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Current selection entrenches elitism and a two-tier system between London and other regions", "resolved": false, "raised_by_paper": true, "how": "proposes strengthening regions, without evidence it would close the gap"},
+    {"id": "O2", "text": "Merit-based selection is unfair to applicants from disadvantaged backgrounds", "resolved": true, "raised_by_paper": true, "how": "points to widening-access schemes that keep merit"},
+    {"id": "O3", "text": "Research and prizes may measure access to resources more than clinical excellence", "resolved": false, "raised_by_paper": false, "how": "raised by a commenter only"},
+    {"id": "O4", "ref": "OB-2322", "resolved": false, "raised_by_paper": false, "how": "the post asserts the incentive harm without evidence and does not weigh the noise in merit scores near the bar"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The merit defence against qualified-pool lotteries is familiar; the pull-based alternative for training posts is a modest local contribution.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "Uses apt UK cases (KCL access routes, Foundation allocation, regional programmes) but no evidence from places that used lotteries.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "The alternative is sketched (autonomy, satisfaction-linked funding, protected time, rotations) without costs or a test.", "refs": ["K2"]},
+    "resilience": {"score": 2, "reason": "Answers the fairness objection via widening access, but leaves the two-tier critique and the measurement critique open, and the incentive claim is unsupported.", "refs": ["O1", "O2", "O3", "O4", "C4"]}
+  },
+  "style": {"description": "Polemical clinician blog, British spelling, link-dense, rallying subtitle."}
+}

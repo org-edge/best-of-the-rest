@@ -1,0 +1,48 @@
+{
+  "source_id": "RS05", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-02", "first_public_basis": "arXiv 2102.09958 v1",
+  "claims": [
+    {"id": "C1", "text": "Inter-rater reliability of peer review is low, with kappa typically well below 0.5, so averaged scores rank proposals near the funding line poorly", "kind": "empirical",
+     "use": "premise for replacing averages with Bayesian ranks and randomising where ranks are indistinguishable",
+     "verdict": "fits", "note": "journal meta-analysis gives mean kappa 0.17 and ICC 0.34; grant panel bootstrap (Graves 2011) shows funding decisions near the line are unstable; the paper's own SNSF project panels had higher ICCs (0.82-0.85)",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001856", "title": "Bornmann, Mutz and Daniel, A reliability-generalization study of journal peer reviews (PLoS ONE)", "date": "2010-12-14", "stance": "supports", "read": true},
+                 {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181233", "title": "Graves, Barnett and Clarke, Funding grant proposals for scientific research (BMJ)", "date": "2011-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Other funders (HRC New Zealand, Volkswagen Foundation) and the SNSF itself already use random selection among proposals of similar quality", "kind": "empirical",
+     "use": "shows the lottery component is established practice, so the contribution is how to define the lottery group",
+     "verdict": "fits", "note": "Nature Index (Nov 2019) reports HRC, Volkswagen Foundation and SNSF postdoc lot-drawing",
+     "sources": [{"url": "https://www.nature.com/nature-index/news/science-funders-gamble-on-grant-lotteries", "title": "Science funders gamble on grant lotteries (Nature Index)", "date": "2019-11-25", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Goldstein and Spiegelhalter, League tables and their limitations: statistical issues in comparisons of institutional performance (JRSS A)", "url": "", "date": "1996", "relation": "Established ranking with uncertainty intervals for institutions; the paper applies rank uncertainty to define a funding lottery band", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Graves, Barnett and Clarke, Funding grant proposals for scientific research", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181233", "date": "2011-09", "relation": "Quantified score uncertainty around the funding line by bootstrap; did not turn it into an allocation rule", "found_by": "snowball"},
+    {"id": "P3", "title": "Salanti, Ades and Ioannidis, Graphical methods and numerical summaries for presenting results from multiple-treatment meta-analysis (SUCRA)", "url": "", "date": "2011", "relation": "Source of the expected-rank and SUCRA summaries reused here", "found_by": "snowball"},
+    {"id": "P4", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04-12", "relation": "Modified lottery with a payline-based pool; this paper gives a principled, data-driven rule for the pool", "source_ref": "RS01", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Bayesian ranking with an uncertainty-defined lottery band", "description": "Rank proposals by expected rank from a Bayesian hierarchical model of reviewer scores (adjusting for assessor strictness) and enter into a lottery only those whose credible intervals overlap the funding line", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0367", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0589", "apt": true, "note": "operating funding lottery"},
+    {"id": "A2", "ref": "PR-0590", "apt": true, "note": "operating funding lottery"},
+    {"id": "A3", "ref": "PR-0591", "apt": true, "note": "the institution where the method was applied"},
+    {"id": "A4", "name": "NIH percentile paylines", "kind": "institution", "apt": true, "note": "contrast case: ranking without uncertainty"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The credible-interval width that defines the lottery band is arbitrary", "resolved": false, "raised_by_paper": true, "how": "called a political choice; no principled default offered"},
+    {"id": "O2", "text": "Treating ordinal review scores as continuous misstates uncertainty", "resolved": true, "raised_by_paper": true, "how": "ordinal model variant tested in simulation; results similar"},
+    {"id": "O3", "text": "Results from one funder, with SNSF-affiliated authors, may not generalise", "resolved": false, "raised_by_paper": true, "how": "acknowledged; invites other funders to test"},
+    {"id": "O4", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "randomisation confined to proposals the data cannot separate; clear winners funded directly"},
+    {"id": "O5", "ref": "OB-0793", "resolved": false, "raised_by_paper": false, "how": "not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "a political choice", "where": "on the 50% credible interval"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Rank uncertainty (league tables, SUCRA) and score instability near the payline were known, but using a Bayesian expected-rank model to define the lottery band is a new allocation rule.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in several operating funder lotteries and in established ranking methods, applied to real SNSF calls.", "refs": ["A1", "A2", "A3", "A4", "P1"]},
+    "mechanism": {"score": 5, "reason": "Fully specified model with code, simulation against averages and application to two live SNSF calls; a clear path for other funders to test.", "refs": ["K1", "A3"]},
+    "resilience": {"score": 3, "reason": "Resolves the ordinal-score and merit objections, but leaves the band width, generalisation and cut-off gaming open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Technical statistics prose, equations and tables, restrained; human-typical."}
+}

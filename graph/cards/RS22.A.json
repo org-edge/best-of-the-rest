@@ -1,0 +1,45 @@
+{
+  "source_id": "RS22", "scorer": "A", "read_depth": "full",
+  "first_public": "2020", "first_public_basis": "Nesta Explorations Initiatives 2020 feature; date from URL and text ('this year' lottery); no date on page",
+  "claims": [
+    {"id": "C1", "text": "Australian medical researchers spent about four centuries of working time preparing grant proposals for one NHMRC funding round", "kind": "statistic",
+     "use": "Cost of competitive grant writing, motivating randomisation",
+     "verdict": "fits", "note": "Herbert, Barnett and Graves estimated 550 working years for the 2012 NHMRC project grant round, so 'four centuries' if anything understates.",
+     "sources": [{"url": "https://www.nature.com/nature/journal/v495/n7441/full/495314d.html", "title": "Herbert et al., Funding: Australia's grant system wastes time (Nature 495)", "date": "2013-03", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-2313", "use": "Evidence that peer-reviewed funding is biased against African American scientists"},
+    {"id": "C3", "ref": "CL-2330", "use": "Evidence that the current funding model marks down novel ideas"},
+    {"id": "C4", "ref": "CL-0761", "use": "New Zealand Explorer Grants as precedent"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fang and Casadevall, Research funding: the case for a modified lottery (mBio)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "Same eligibility-then-lottery idea and bias/time rationale; Nesta adds a small-grant application of its own", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Avin, Funding science by lottery", "url": "", "date": "2015", "relation": "Argues lotteries suit exploratory, unconventional research", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Greenberg, Chance and grants (The Lancet 351)", "url": "", "date": "1998", "relation": "Early proposal to fund by lot", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "describes"},
+    {"id": "K2", "ref": "K-0877", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0589", "apt": true, "note": "HRC Explorer Grants"},
+    {"id": "A2", "ref": "PR-0590", "apt": true, "note": "Volkswagen Experiment!"},
+    {"id": "A3", "ref": "PR-1783", "apt": true, "note": "Randomised grants to Nigerian entrepreneurs"},
+    {"id": "A4", "name": "Innovate UK innovation vouchers allocated by lottery (2015)", "kind": "institution", "apt": true, "note": "Lottery among eligible applicants, evaluated as an RCT (Innovation Growth Lab)"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Lotteries invite scattergun applications from people hoping to get lucky", "resolved": false, "raised_by_paper": true, "how": "Only points to a Nature Index piece"},
+    {"id": "O2", "text": "Funders need to steer money to strategic priorities, which random allocation cannot do", "resolved": true, "raised_by_paper": true, "how": "Randomisation can be applied selectively within priority pots"},
+    {"id": "O3", "text": "Large, high-stakes investments should not be left to chance", "resolved": true, "raised_by_paper": true, "how": "Recommends lotteries for small exploratory awards only"},
+    {"id": "O4", "text": "Randomisation takes funding decisions away from experts", "resolved": false, "raised_by_paper": true, "how": "Calls the concern legitimate and says design can address it, without saying how"},
+    {"id": "O5", "ref": "OB-0792", "resolved": false, "raised_by_paper": false, "how": "Claims time savings without noting HRC evidence that applicants did not spend less time"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the eligibility-then-lottery case of Greenberg, Avin and Fang and Casadevall for a general audience; its own lottery is mentioned, not analysed.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents across research, innovation and enterprise grants.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Eligibility checks then a draw for small awards; no rules, thresholds, or evaluation of Nesta's own run.", "refs": ["K1", "A4"]},
+    "resilience": {"score": 2, "reason": "Names several objections and answers two by scope limits, but leaves scattergun applications, expert displacement and the time-saving evidence open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short think-tank explainer, light and accessible; rhetorical framing, little depth."}
+}

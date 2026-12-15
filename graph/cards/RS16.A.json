@@ -1,0 +1,54 @@
+{
+  "source_id": "RS16", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-06-18", "first_public_basis": "Journal of Organization Design, published online 18 June 2021",
+  "claims": [
+    {"id": "C1", "text": "Capital One accepted applicants with good-enough credit scores at random regardless of interview scores, found interviews did not predict repayment, and rivals took at least two years to imitate it", "kind": "precedent",
+     "use": "the only real-world case offered that random selection among the qualified pays off in a firm",
+     "verdict": "unverifiable", "note": "No source found confirming the random-acceptance and interview-validity details; contemporary accounts describe Capital One's screening but not this experiment",
+     "sources": [{"url": "https://www.workforce.com/news/capital-one-is-renowned-for-innovative-recruiting-strategies", "title": "Workforce: Capital One is renowned for innovative recruiting strategies", "date": "1999-04-01", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Cognitively diverse teams outperform teams of the individually best performers on complex problems (the diversity bonus; Hong and Page)", "kind": "causal",
+     "use": "the payoff that random selection is said to capture",
+     "verdict": "overstated", "note": "Thompson (2014) showed the Hong-Page theorem is flawed as stated and its simulation shows the benefit of randomness rather than diversity; the general claim is contested",
+     "sources": [{"url": "https://users.wfu.edu/gemmerj/files/S23/FYS/Thompson.pdf", "title": "Thompson, Does diversity trump ability? (Notices of the AMS)", "date": "2014-10", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "When performance is noisy, repeated selection leaves survivors whose true merit is hard to tell apart, and extreme performers are not reliably the most able", "kind": "causal",
+     "use": "the 'paradox of merit' that makes further deliberation among the qualified low-value",
+     "verdict": "fits", "note": "Denrell and Liu (2012) show top performers need not have the highest expected ability when noise and rich-get-richer dynamics are strong",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3386112", "title": "Denrell & Liu, Top performers are not the most impressive when extreme performance indicates unreliability (PNAS)", "date": "2012-05-29", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making", "url": "", "date": "2011", "relation": "the sanitizing effect of lotteries; Liu adds the diversity and learning-trap benefits and a designer's test", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Zeitoun, Osterloh & Frey, Learning from ancient Athens: demarchy and corporate governance (Academy of Management Perspectives)", "url": "", "date": "2014", "relation": "random selection in corporate governance; Liu generalises to organisational decisions", "found_by": "snowball"},
+    {"id": "P3", "title": "Boyle, Organizations selecting people: fairer by appropriate use of lotteries", "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf", "date": "1997-07", "relation": "lottery among candidates the test cannot separate, also to counter 'cloning'; not cited by Liu", "source_ref": "RS10", "found_by": "graph"},
+    {"id": "P4", "title": "March, Exploration and exploitation in organizational learning (Organization Science)", "url": "", "date": "1991", "relation": "random turnover and exploration as escape from competency traps; Liu applies it to selection", "found_by": "snowball"},
+    {"id": "P5", "title": "Denrell & Liu, Top performers are not the most impressive when extreme performance indicates unreliability", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3386112", "date": "2012-05", "relation": "the author's own earlier work on noise and the paradox of merit", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Random selection among the qualified to capture the diversity bonus (GBU test)", "description": "After objective screening, choose at random from the qualified to avoid fruitless deliberation, sanitize biased reasoning and escape self-confirming learning traps; adopt it only if reasons are exhausted (Good), bad reasons could do harm (Bad) and the designer can defend it (Ugly)", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0885", "relation": "extends"},
+    {"id": "K3", "ref": "K-0878", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "apt": true, "note": "Athenian sortition as the classic case"},
+    {"id": "A2", "name": "Capital One random acceptance of credit-qualified applicants", "kind": "case", "apt": true, "note": "Apt as an analogy if true; details not verified (see C1)"},
+    {"id": "A3", "name": "Simulations of randomly selected legislators (Pluchino et al. 2011)", "kind": "analogy", "apt": true, "note": "Model evidence, not a working institution"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2335", "resolved": true, "raised_by_paper": true, "how": "Among survivors of noisy screening, merit differences are small, so the efficiency cost of a lottery is low"},
+    {"id": "O2", "text": "Random selection cannot guarantee finding the particular missing expertise a team needs", "resolved": false, "raised_by_paper": true, "how": "Conceded"},
+    {"id": "O3", "ref": "OB-2329", "resolved": false, "raised_by_paper": true, "how": "Identity threat and perceived illegitimacy acknowledged; the GBU 'Ugly' test asks the designer to defend it but gives no remedy"},
+    {"id": "O4", "text": "Designers may be blamed for bad outcomes that are simply bad luck", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; accountability left to the designer"},
+    {"id": "O5", "text": "Identity diversity and cognitive diversity are only loosely correlated, so random selection may not produce useful diversity", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as ambiguous"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Random selection cannot beat a decision based on good reasons.", "where": "Main argument"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Stone's sanitizing argument, March's exploration and Zeitoun et al.'s corporate demarchy precede it; tying random selection to the diversity bonus and the paradox of merit, with a designer's test, is a new synthesis.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Athens is apt but distant; the one firm case is unverified and the other is a simulation.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Screen then draw, plus the GBU flowchart, is a usable heuristic, but there is no design for sizing pools or testing it.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers the efficiency objection; names but does not resolve expertise gaps, legitimacy, blame and the diversity link.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short essay-style point-of-view article; clear signposting, a stylised figure and a flowchart; light rhetorical framing ('good, bad, ugly')."}
+}

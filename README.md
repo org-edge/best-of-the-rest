@@ -18,16 +18,17 @@ Reading lists for governance fields: the canon, the hidden gems and the people d
 
 ### Democratic innovation
 
-- [Sortition and citizens' assemblies](topics/sortition.md): early list from 24 pieces; full scan in progress
+- [Sortition and citizens' assemblies](topics/sortition.md): 63 pieces scored, 4 hidden gems
 - [Deliberation and participation](topics/deliberation.md): 89 pieces scored, 1 hidden gem
 - [Election integrity](topics/election-integrity.md): 62 pieces scored, 0 hidden gems
+- [Random selection and lotteries](topics/random-selection.md): 56 pieces scored, 8 hidden gems
 
 ### Institutions and knowledge
 
 - [State capacity and public sector reform](topics/state-capacity.md): 89 pieces scored, 1 hidden gem
-- [Research and science governance](topics/science-governance.md): 65 pieces scored, 6 hidden gems
+- [Research and science governance](topics/science-governance.md): 67 pieces scored, 6 hidden gems
 
 ### Economic and social governance
 
-- [Future of work and basic income](topics/future-of-work.md): 65 pieces scored, 2 hidden gems
+- [Future of work and basic income](topics/future-of-work.md): 71 pieces scored, 2 hidden gems
 

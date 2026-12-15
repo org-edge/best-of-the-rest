@@ -1,0 +1,49 @@
+{
+  "source_id": "RS25", "scorer": "A", "read_depth": "full", "first_public": "2025-07-23", "first_public_basis": "FAS publication date",
+  "claims": [
+    {"id": "C1", "text": "Katalin Karikó was demoted at Penn after repeated failures to win grant funding for her mRNA work", "kind": "empirical", "use": "lead example of breakthrough work overlooked by conventional funders",
+     "verdict": "fits", "note": "Grant rejections and demotion to an adjunct-type post in 1995 are well documented",
+     "sources": [{"url": "https://www.timeshighereducation.com/node/708215", "title": "THE: How academia shunned the science behind the Covid vaccine", "date": "2021-02-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Insulin research was rejected by a reviewer as extremely complex and an academic exercise", "kind": "empirical", "use": "historical example that reviewers dismiss transformative work",
+     "verdict": "unverifiable", "note": "No primary source found; NIH did not exist in its grant-making form in 1921 and the quoted review circulates as a hypothetical or parody", "sources": []},
+    {"id": "C3", "text": "Conventional peer-review funders systematically pass over unconventional or novel research", "kind": "causal", "use": "the core premise that a separate funder is needed for overlooked work",
+     "verdict": "fits", "note": "Boudreau et al. (2016) found evaluators systematically gave lower scores to highly novel proposals in a randomised grant evaluation; the source itself relies on anecdotes",
+     "sources": [{"url": "https://ideas.repec.org/a/inm/ormnsc/v62y2016i10p2765-2783.html", "title": "Boudreau et al., Looking Across and Looking Beyond the Knowledge Frontier (Management Science)", "date": "2016", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Volkswagen Foundation Experiment! (partial lottery among unconventional, high-risk proposals)", "url": "", "date": "2017", "relation": "Already runs a lottery among quality-screened high-risk proposals; Buck scales the idea to a standalone federal agency with a novelty screen", "found_by": "institution"},
+    {"id": "P2", "title": "FWF 1000 Ideas programme (anonymised HRHR scheme with partial randomisation)", "url": "https://repository.fteval.at/id/eprint/838/", "date": "2019", "relation": "Operating HRHR scheme combining plausibility screen and lottery; not cited", "found_by": "institution"},
+    {"id": "P3", "title": "Fang & Casadevall, Research Funding: the Case for a Modified Lottery (mBio)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "Lottery among qualified proposals", "found_by": "graph"},
+    {"id": "P4", "title": "Avin, Mavericks and lotteries (Studies in History and Philosophy of Science)", "url": "", "date": "2019", "relation": "Argues lotteries help fund maverick, unconventional science", "found_by": "vocabulary"},
+    {"id": "P5", "title": "NIH Director's Pioneer Award (high-risk, high-reward programme)", "url": "", "date": "2004", "relation": "Dedicated HRHR funding line inside NIH, which Buck argues is the wrong home", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "extends"},
+    {"id": "K2", "ref": "K-0368", "relation": "extends"},
+    {"id": "K3", "name": "Dedicated funder for overlooked research (the risk of being ignored)", "description": "A standalone agency, outside existing funders, that backs qualified researchers rejected elsewhere, contrarian work and seemingly irrelevant basic research, selecting partly by lottery among novel proposals and comparing lottery, officer and algorithm choices", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Nobel-winning work initially denied funding (Karikó, Greider, Mojica, Rous)", "kind": "case", "apt": true, "note": "real cases of overlooked work, though survivor anecdotes without base rates"},
+    {"id": "A2", "name": "DARPA and ARPA-H as separately housed high-risk funders", "kind": "institution", "apt": true, "note": "models of a separate agency, though Buck argues their risk focus is too narrow"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Most projects funded by a high-risk programme will fail", "resolved": true, "raised_by_paper": true, "how": "failures are the expected price of a portfolio aimed at overlooked breakthroughs"},
+    {"id": "O2", "text": "Politicians will mock funding for seemingly irrelevant projects", "resolved": false, "raised_by_paper": true, "how": "notes past breakthroughs were also mocked, which does not protect the budget"},
+    {"id": "O3", "text": "Success of a funder of overlooked research is hard to measure in the short term", "resolved": false, "raised_by_paper": true, "how": "suggests tracking honest reporting of setbacks, an untested metric"},
+    {"id": "O4", "ref": "OB-2307", "resolved": false, "raised_by_paper": true, "how": "acknowledges entrenched opposition and hopes laureates will back it"},
+    {"id": "O5", "text": "A pool of proposals rejected elsewhere is dominated by weak ones, and novelty scores are too unreliable to separate the overlooked from the merely poor", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the risk of being ignored", "where": "problem statement"},
+    {"id": "Q2", "text": "virtually no rigorous empirical evidence", "where": "metascience section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Lotteries among novel high-risk proposals already run at the Volkswagen Foundation and FWF; the standalone federal agency for work at risk of being ignored, with a built-in three-way comparison, is a new framing.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Overlooked-Nobel cases and ARPA-style agencies are reasonable, but the closest working lottery precedents go unused.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Budget range, lottery above a quality and novelty bar, and built-in metascience are sketched; how novelty is scored, staffing and governance are missing.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 2, "reason": "Accepts failure by design, but political mockery, measurement and adverse selection of rejected proposals stay open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Policy-memo voice with vivid anecdotes and a clear recommendation list; candid about missing evidence."}
+}

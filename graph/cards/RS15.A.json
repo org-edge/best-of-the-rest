@@ -1,0 +1,49 @@
+{
+  "source_id": "RS15", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-05", "first_public_basis": "arXiv 2605.20069 (v2 dated 21 May 2026; v1 in the same month)",
+  "claims": [
+    {"id": "C1", "text": "Interval-based partial lotteries such as the SNSF Bayesian-ranking procedure set selection probability by group (funded, lottery, rejected), so a small score change at a group boundary can shift a candidate's chance sharply", "kind": "causal",
+     "use": "the instability problem the smooth lottery is designed to fix",
+     "verdict": "fits", "note": "Heyard et al. describe funding outright, a lottery for proposals whose credible interval overlaps the line, and rejection, which implies jumps at the group boundaries",
+     "sources": [{"url": "https://ar5iv.labs.arxiv.org/html/2102.09958", "title": "Heyard et al., Rethinking the Funding Line at the SNSF: Bayesian Ranking and Lottery", "date": "2021-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-2331", "use": "shows partial lotteries are in real use, so their stability matters"},
+    {"id": "C3", "ref": "CL-0613", "use": "noisy reviewer scores are why randomised selection is used at all"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Dwork et al., Fairness through awareness", "url": "https://arxiv.org/abs/1104.3913", "date": "2011-04", "relation": "Lipschitz condition on randomised decisions so similar individuals get similar outcome distributions; the paper shows its smoothness notion is formally distinct and adds budgeted selection with regret bounds", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Heyard et al., Rethinking the Funding Line at the SNSF: Bayesian Ranking and Lottery", "url": "https://ar5iv.labs.arxiv.org/html/2102.09958", "date": "2021-02", "relation": "interval-based partial lottery in use; the paper critiques its instability", "found_by": "terms"},
+    {"id": "P3", "title": "Martins & Astudillo, From softmax to sparsemax", "url": "", "date": "2016", "relation": "clipped-linear projection used in ML; the paper uses the same functional form and contributes the smoothness analysis", "found_by": "snowball"},
+    {"id": "P4", "title": "Feliciani, Luo & Shankar, Funding lotteries for research grant allocation: extended taxonomy", "url": "https://cora.ucc.ie/server/api/core/bitstreams/1a854cc8-e2a3-496a-9f4e-2784b185d441/content", "date": "2024-08", "relation": "taxonomy and fairness evaluation of funder lotteries; cited only in passing", "source_ref": "RS14", "found_by": "graph"},
+    {"id": "P5", "title": "Boyle, Organizations selecting people: fairer by appropriate use of lotteries", "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf", "date": "1997-07", "relation": "graduated border-zone lottery (odds rising with score), an informal ancestor of a smooth score-to-probability map", "source_ref": "RS10", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Smooth (Lipschitz) partial lottery", "description": "Make each candidate's selection probability a Lipschitz function of review scores (e.g. a clipped linear map meeting the budget), so small score changes move probabilities only slightly, with matching upper and lower regret bounds", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0367", "relation": "extends"},
+    {"id": "K3", "ref": "K-0880", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0591", "apt": true, "note": "Real partial lottery whose design is analysed"},
+    {"id": "A2", "ref": "PR-0579", "apt": true, "note": "ICLR and NeurIPS review data used for evaluation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0793", "resolved": true, "raised_by_paper": true, "how": "Smooth marginals remove the cliff at tier boundaries, so a one-point change has bounded effect"},
+    {"id": "O2", "ref": "OB-2335", "resolved": true, "raised_by_paper": true, "how": "Tight upper and lower regret bounds show the minimum quality cost of any given smoothness"},
+    {"id": "O3", "text": "Smoothness assumes a trusted cardinal score scale, but real review scores are noisy, miscalibrated and ordinal", "resolved": false, "raised_by_paper": true, "how": "Stated as a limitation; interval methods are left for untrusted scales"},
+    {"id": "O4", "ref": "OB-2329", "resolved": false, "raised_by_paper": true, "how": "Effects on legitimacy and reviewer behaviour are declared out of scope"},
+    {"id": "O5", "text": "Smoothness can conflict with ex post validity (never funding a clearly worse proposal over a better one)", "resolved": false, "raised_by_paper": true, "how": "Appendix shows one guarantee must be relaxed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "existing lottery designs are inherently unstable", "where": "Abstract"},
+    {"id": "Q2", "text": "We propose smoothness as a design principle for partial lotteries", "where": "Abstract"},
+    {"id": "Q3", "text": "our analysis assumes an exact, globally Lipschitz utility function", "where": "Limitations"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Lipschitz fairness (Dwork et al.) and clipped-linear maps existed, but applying smoothness as a design criterion for budgeted partial lotteries, with tight regret bounds, is new against funder designs such as the SNSF procedure.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Evaluated against a working funder lottery and real conference review data; few precedents for the smooth design itself.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 5, "reason": "A specified algorithm with proofs, released empirical tests on ICLR, NeurIPS and SNSF data, ready for a funder pilot.", "refs": ["K1", "Q2", "C1"]},
+    "resilience": {"score": 3, "reason": "Resolves boundary gaming and quality cost formally; leaves score-scale trust, legitimacy and ex post validity open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Theoretical computer science paper: definitions, theorems and proofs, then experiments; terse and precise."}
+}

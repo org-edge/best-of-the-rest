@@ -1,0 +1,173 @@
+{
+ "source_id": "BS07",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2010-12-14",
+ "first_public_basis": "PLoS ONE publication date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0613",
+   "use": "Core finding: mean ICC/r about .34 and kappa about .17 across 48 studies"
+  },
+  {
+   "id": "C2",
+   "text": "Studies with more manuscripts report lower inter-rater reliability, indicating that high reported reliability reflects small, less credible studies",
+   "kind": "empirical",
+   "use": "Explains most between-study variance and supports discounting high reliability reports",
+   "verdict": "unverifiable",
+   "note": "No independent test of a small-study or publication-bias effect in peer review reliability found before 2010",
+   "sources": []
+  },
+  {
+   "id": "C3",
+   "text": "Reviewer agreement does not differ by discipline or by single versus double blinding",
+   "kind": "empirical",
+   "use": "Supports a general conclusion across fields and review formats",
+   "verdict": "overstated",
+   "note": "Null moderators rest on few studies per category; earlier cross-disciplinary work found agreement patterns differ between diffuse and focused fields",
+   "sources": [
+    {
+     "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/reliability-of-peer-review-for-manuscript-and-grant-submissions-a-crossdisciplinary-investigation/D02B8D10E8F804E15B5FF882421B011E",
+     "title": "Cicchetti, The reliability of peer review for manuscript and grant submissions: a cross-disciplinary investigation (BBS)",
+     "date": "1991-03",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Cicchetti, The reliability of peer review for manuscript and grant submissions: a cross-disciplinary investigation",
+   "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/reliability-of-peer-review-for-manuscript-and-grant-submissions-a-crossdisciplinary-investigation/D02B8D10E8F804E15B5FF882421B011E",
+   "date": "1991-03",
+   "relation": "Narrative cross-field review finding low reliability; this paper quantifies it by multilevel meta-analysis with moderators",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Marsh, Jayasinghe & Bond, Improving the peer-review process for grant applications: reliability, validity, bias, and generalizability (American Psychologist)",
+   "url": "",
+   "date": "2008-04",
+   "relation": "Multilevel analysis of grant review and source of the reader-system proposal the paper adopts",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Weller, Editorial Peer Review: Its Strengths and Weaknesses",
+   "url": "",
+   "date": "2001",
+   "relation": "Compiles reviewer-agreement studies without meta-analytic pooling",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Pier et al., Low agreement among reviewers evaluating the same NIH grant applications (PNAS)",
+   "url": "",
+   "date": "2018-03",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Reader system for peer review",
+   "description": "A small set of expert readers per subfield rates all submissions in that area, to raise reliability over ad hoc reviewer draws",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0300",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Australian Research Council grant review reader-system trial (Marsh et al.)",
+   "kind": "case",
+   "apt": true,
+   "note": "Single-rater reliability was much higher with dedicated readers"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0622",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "The paper's conclusion largely accepts it"
+  },
+  {
+   "id": "O2",
+   "text": "Low agreement may be desirable because reviewers are chosen for complementary expertise, so it need not mean low validity",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged (Bailar, Langfeldt) but validity is not measured"
+  },
+  {
+   "id": "O3",
+   "text": "Moderator categories hold few studies, so null effects for discipline and blinding may reflect low power",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  },
+  {
+   "id": "O4",
+   "text": "Reading the study-size effect as publication bias is an untested inference",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "quite limited and needs improvement",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Low reviewer agreement was long reported; the contribution is a pooled multilevel estimate with moderators, and the reader-system remedy comes from earlier grant-review work.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "One apt precedent for the proposed remedy.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "The remedy (reader system, more reviewers) is named with one supporting study and no design or test plan.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "The validity-versus-agreement objection is raised but not answered, and moderator power is not addressed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Dense meta-analytic prose with statistics and tables; restrained conclusions; human-typical."
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "source_id": "RS90", "scorer": "B", "read_depth": "full",
+  "first_public": "2026-10-25", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-2479", "use": "Hiring: ratings mostly measure the rater, so above a threshold candidates cannot be told apart"},
+    {"id": "C2", "text": "If one candidate interviewed better than another, the chance they are truly the better one is only about 56-61% (Kahneman, Sibony and Sunstein 2021)", "kind": "statistic",
+     "use": "Shows selection scores near the top are close to coin flips, so the tie-break decides",
+     "verdict": "fits", "note": "NPR summary of Noise gives exactly 56-61% when the interview is the only information; it is a concordance figure from typical interview validities",
+     "sources": [{"url": "https://www.npr.org/sections/money/2021/03/23/969022740/how-to-make-job-interviews-less-horrible", "title": "How to make job interviews less horrible (NPR Planet Money)", "date": "2021-03-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-2381", "use": "Media: visible popularity compounds small early differences, so success outruns merit"},
+    {"id": "C4", "ref": "CL-2481", "use": "Media: a single curated placement has a large causal effect, so the tie-break is where value is decided"},
+    {"id": "C5", "text": "The revenue premium from chain (brand) affiliation fell by more than half from 2000 to 2015 as online reviews spread (Hollenbeck 2018)", "kind": "empirical",
+     "use": "Retail: brands are information proxies that erode as quality information improves, leaving paid placement as the residual tie-break",
+     "verdict": "fits", "note": "Abstract states the premium declined by over 50% 2000-2015, attributed largely to online reputation; the data are US hotels, so the generalisation to retail brands is by analogy",
+     "sources": [{"url": "https://ideas.repec.org/p/pra/mprapa/91573.html", "title": "Hollenbeck, Online Reputation Mechanisms and the Decreasing Value of Chain Affiliation (MPRA 91573)", "date": "2018", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Cascio, Outtz, Zedeck and Goldstein, Statistical implications of six methods of test score use in personnel selection (test-score banding)", "url": "", "date": "1991", "relation": "Defines equivalence bands from the standard error of the difference; the source carries this from personnel testing to cultural and retail markets. Cited and engaged.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Fang and Casadevall, Research funding: the case for a modified lottery", "url": "", "date": "2016", "relation": "Threshold-then-lottery for grants; source generalises it across markets. Cited but not engaged (reference list only).", "found_by": "snowball"},
+    {"id": "P3", "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making", "url": "", "date": "2011", "relation": "Sanitizing rationale for lotteries among equal claims; source adds declared non-random tie-breaks and disclosure. Cited.", "found_by": "graph"},
+    {"id": "P4", "title": "Heyard et al., Rethinking the funding line at the Swiss National Science Foundation: Bayesian ranking and lottery", "url": "", "date": "2022", "relation": "Uncertainty-defined lottery band; source adopts the overlap-zone idea without a formula for non-grant settings. Cited.", "found_by": "graph"},
+    {"id": "P5", "title": "Burke, Lotteries are the fairest route to prejudice-free hiring (Times Higher Education)", "url": "https://www.timeshighereducation.com/node/719961", "date": "2022-01-28", "relation": "Lottery among qualified job candidates on bias grounds; source adds the measurement-noise basis, disclosure and audits, and the cross-market frame. Not cited.", "found_by": "terms"},
+    {"id": "P6", "title": "Kahneman, Sibony and Sunstein, Noise: A Flaw in Human Judgment", "url": "", "date": "2021", "relation": "Noise in hiring judgements and noise audits; source turns noise into a case for declared tie-breaks. Cited.", "found_by": "vocabulary"},
+    {"id": "P7", "title": "Salganik, Dodds and Watts, Experimental study of inequality and unpredictability in an artificial cultural market", "url": "", "date": "2006", "relation": "Cumulative advantage in cultural markets; source adds governance controls (randomised discovery slots, disclosure). Cited.", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0921", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0880", "relation": "extends"},
+    {"id": "K3", "ref": "K-0877", "relation": "extends"},
+    {"id": "K4", "ref": "K-0890", "relation": "extends"},
+    {"id": "K5", "ref": "K-0895", "relation": "describes"},
+    {"id": "K6", "ref": "K-0894", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1845", "apt": true, "note": "Working personnel practice of treating scores within an error band as equal; the direct model for the overlap zone"},
+    {"id": "A2", "ref": "PR-0591", "apt": true, "note": "SNSF randomises within an uncertainty band; working example of evidence-then-lottery"},
+    {"id": "A3", "ref": "PR-0589", "apt": true, "note": "HRC NZ lottery among fundable proposals"},
+    {"id": "A4", "ref": "PR-0590", "apt": true, "note": "Volkswagen Foundation partial randomisation"},
+    {"id": "A5", "ref": "PR-0227", "apt": true, "note": "Template for pooled outcome audits of hiring tools"},
+    {"id": "A6", "ref": "PR-0271", "apt": true, "note": "Remedies barred exclusivity but kept paid default placement, showing the undeclared paid tie-break the source targets"},
+    {"id": "A7", "name": "Spotify Discovery Mode (royalty cut for algorithmic promotion)", "kind": "case", "apt": true, "note": "Paid influence on placement without item-level disclosure; illustrates control 4"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2335", "resolved": false, "raised_by_paper": true, "how": "Partly conceded: loss from randomising inside a noisy overlap zone is small, but the paper says a worked example is still needed"},
+    {"id": "O2", "ref": "OB-2337", "resolved": true, "raised_by_paper": true, "how": "Threshold fixed in advance and independently, by people who do not make the final choice"},
+    {"id": "O3", "ref": "OB-2443", "resolved": true, "raised_by_paper": true, "how": "Pool audits across units, stratify by role and report confidence intervals instead of hard targets"},
+    {"id": "O4", "ref": "OB-2329", "resolved": false, "raised_by_paper": true, "how": "Notes lower lottery acceptance among those not selected (Liu et al.) but offers no remedy"},
+    {"id": "O5", "text": "Random tie-breaks weaken accountability for who is selected", "resolved": true, "raised_by_paper": true, "how": "A declared rule is auditable whereas undeclared discretion is not; threshold-setters are separated from selectors"},
+    {"id": "O6", "text": "Platforms, labels and retailers profit from undeclared paid placement, so declared tie-breaks will not be adopted in markets without a named enforcer, and current US law is moving against group-conscious tie-breaks and outcome audits", "resolved": false, "raised_by_paper": false, "how": "The paper lists the legal trend but names no adoption path or regulator for the market controls"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Each control has a precedent (banding, grant lotteries, Stone's sanitizing argument, noise audits); the new step is treating hiring, cultural markets and retail placement as one structure with a common declared-tie-break regime, a synthesis rather than a new mechanism.", "refs": ["P1", "P2", "P3", "P4", "P5", "K1"]},
+    "anchoring": {"score": 4, "reason": "Anchored in several working precedents across personnel testing, research funding, hiring-audit law and antitrust remedies, all apt; weaker for retail where no randomised-shelf precedent is given.", "refs": ["A1", "A2", "A3", "A5", "A6", "A7"]},
+    "mechanism": {"score": 3, "reason": "Five ordered controls tie threshold precision, pre-set thresholds, evidence-then-lottery, disclosure and audits together, with grant funders as a pilot path; but the overlap zone has no formula outside grants and the expected-value case lacks its worked example.", "refs": ["K1", "K2", "O1"]},
+    "resilience": {"score": 3, "reason": "Answers gaming, accountability and audit-power objections, but concedes the efficiency case and loser acceptance, and does not say who would make self-interested platforms and sellers adopt the controls.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Plain, structured essay with numbered controls and an explicit objections section; dense with citations, measured tone, few rhetorical flourishes."}
+}

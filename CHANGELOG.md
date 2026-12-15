@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.1.0 (unreleased)
-- All twelve governance topics scanned: 855 pieces scored in full (18 more could not be read in full and are not scored).
+- Thirteen governance topics scanned, including a new "Random selection and lotteries" topic: 946 pieces scored in full (18 more could not be read in full and are not scored).
 - Canon now starts with works found on two or more independent expert reading lists (`graph/expert_canon.json`).
 - Hidden gems carry a "needs grounding" note when they miss canon works that predate them and sit on their argument.
 - Authors and publishers recorded for cited works, so every topic has a protagonists list.

@@ -1,0 +1,58 @@
+{
+  "source_id": "RS20", "scorer": "A", "read_depth": "full",
+  "first_public": "2007-05", "first_public_basis": "Sutton Trust report, May 2007 (poll fieldwork March 2007; press coverage 25 May 2007)",
+  "claims": [
+    {"id": "C1", "text": "The Sutton Trust's 2006 analysis found that the top 200 comprehensives took just 4% of pupils eligible for free school meals, against over 14% nationally", "kind": "statistic",
+     "use": "Shows proximity and faith criteria already produce socially selective intakes, so ballots are no worse",
+     "verdict": "overstated", "note": "Direction right, figure off: the Trust's own reports give 6.0% (2005) and 5.6% (2006) for top comprehensives against 14.3% nationally; 3% was for all top-200 state schools including grammars.",
+     "sources": [{"url": "https://dera.ioe.ac.uk/id/eprint/30378/1/1RatesOfEligibilityforFreeSchoolMealsattheTopStateSchools.pdf", "title": "Sutton Trust, Rates of eligibility for free school meals at the top state schools", "date": "2005-10", "stance": "context", "read": true},
+                 {"url": "https://www.tes.com/news/poor-often-dont-apply-top-200", "title": "TES: Poor often don't apply to top 200", "date": "2005-11-04", "stance": "context", "read": true},
+                 {"url": "https://dera.ioe.ac.uk/30282/1/TOPCOMPREHENSIVES-1.pdf", "title": "Sutton Trust, Selective comprehensives (reports 2006 figure as 5.6%)", "date": "2013-06", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Admission by proximity favours better-off families, because homes near high-performing schools command a price premium", "kind": "causal",
+     "use": "Core reason why the underlying criteria, not ballots, drive unfairness",
+     "verdict": "fits", "note": "Gibbons and Machin find house prices rise with nearby primary school performance in England.",
+     "sources": [{"url": "https://researchonline.lse.ac.uk/2938", "title": "Gibbons and Machin, Valuing English primary schools (Journal of Urban Economics)", "date": "2003", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Few people rate school ballots fair in the abstract, but posed as a concrete choice more prefer a ballot to church-commitment criteria for oversubscribed faith schools (36% vs 20%)", "kind": "statistic",
+     "use": "Public acceptance argument: acceptance rises when schemes are explained in context",
+     "verdict": "fits", "note": "Contemporary press reports the Ipsos MORI figures as given; it also notes over half favoured proximity priority.",
+     "sources": [{"url": "https://www.publicfinance.co.uk/news/2007/05/public-backs-lottery-school-places", "title": "Public Finance: Public backs lottery for school places", "date": "2007-05-25", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Brighton and Hove council decided in 2007 to allocate oversubscribed secondary school places by lottery from 2008", "kind": "precedent",
+     "use": "Shows ballots are a live UK policy option",
+     "verdict": "fits", "note": "Reuters reported the decision on 28 February 2007, effective September 2008.",
+     "sources": [{"url": "https://www.oneindia.com/2007/02/28/council-to-award-school-places-by-lottery-1172716109.html", "title": "Reuters via Oneindia: Council to award school places by lottery", "date": "2007-02-28", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Elster, Solomonic Judgements: Studies in the Limitations of Rationality", "url": "", "date": "1989", "relation": "Analyses lotteries for allocating scarce goods including school places; the report applies this to English admissions with a poll and comparative review", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Goodwin, Justice by Lottery", "url": "", "date": "1992", "relation": "Normative case for lotteries in allocation; report does not cite it", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Allen, Burgess and McKenna, The early impact of Brighton and Hove's school admission reforms (CMPO wp244)", "url": "https://www.bristol.ac.uk/media-library/sites/cmpo/migrated/documents/wp244.pdf", "date": "2010", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "extends"},
+    {"id": "K2", "name": "Oversubscription ballot as tie-breaker within admission criteria", "description": "Use random allocation only among applicants who meet other admission criteria (distance, faith, test threshold), possibly weighted, rather than as a pure lottery", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1777", "apt": true, "note": "US public school choice lotteries (Milwaukee, Charlotte-Mecklenburg, Chicago) reviewed by RAND Europe"},
+    {"id": "A2", "name": "Dutch weighted lottery for medical school admission", "kind": "institution", "apt": true, "note": "Grade-weighted lottery among qualified applicants; apt for its university recommendation"},
+    {"id": "A3", "name": "Brighton and Hove secondary admissions lottery (from 2008)", "kind": "case", "apt": true, "note": "Decided 2007; untested at time of writing"},
+    {"id": "A4", "name": "New Zealand school enrolment schemes with ballots for out-of-zone places", "kind": "institution", "apt": true, "note": "Ballot used after home-zone priority"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Leaving children's school places to chance is unjust", "resolved": true, "raised_by_paper": true, "how": "Ballots are only tie-breakers among eligible children, and the alternatives (proximity, faith) are more socially selective"},
+    {"id": "O2", "text": "Ballots offend the public's sense of justice and lack acceptance", "resolved": true, "raised_by_paper": true, "how": "Poll shows preference for ballots rises when posed concretely; recommends clear communication"},
+    {"id": "O3", "text": "Ballots held within catchments or behind other criteria leave intake social mix largely unchanged", "resolved": false, "raised_by_paper": true, "how": "Says the debate should focus on who enters the ballot, but offers no design to fix catchment sorting"},
+    {"id": "O4", "text": "Universities fear adverse publicity from admitting by lot", "resolved": false, "raised_by_paper": true, "how": "Noted as the reason for resistance, not answered"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "there is no definitive solution", "where": "Commentary"},
+    {"id": "Q2", "text": "a 'one size fits all' approach to admissions is not workable", "where": "Commentary"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the established theory of allocative lotteries (Elster) to English admissions, adding a public opinion poll and a cross-national review; new framing, not a new mechanism.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 5, "reason": "Several apt working precedents across countries and levels (US school choice lotteries, Dutch medical school lottery, New Zealand zoning ballots, Brighton).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Recommends ballots as tie-breakers, weighted grammar-school ballots and university ballots, but gives no detailed rules or evaluation plan.", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers fairness and acceptance objections with evidence, but concedes catchment sorting can blunt ballots and leaves university resistance open.", "refs": ["O1", "O2", "O3", "O4", "Q1"]}
+  },
+  "style": {"description": "Think-tank report with commentary, poll tables and case summaries; measured, plain British prose."}
+}

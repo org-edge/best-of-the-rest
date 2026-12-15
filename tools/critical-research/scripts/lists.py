@@ -92,6 +92,7 @@ def build(gdir, out, ann_path=None):
         popular = [s for s in scored if tier.get(s, 0) >= 4]
         exp = [w for w in expert.get(t, []) if w in work]
         ranked = sorted(set(list(cites) + popular), key=lambda w: (-(cites[w] + (2 if w in popular else 0)), w))
+        ranked = [w for w in ranked if w in work]
         canon = exp + [w for w in ranked if (cites[w] >= 2 or w in popular) and w not in exp][:max(0, CANON_MAX - len(exp))]
         if len(canon) < CANON_MIN: canon += [w for w in ranked if w not in canon][:CANON_MIN - len(canon)]
         # ---- grounding: canon works a gem doesn't cite, that predate it and sit on its argument (shared concept)
@@ -106,6 +107,7 @@ def build(gdir, out, ann_path=None):
             out = []
             for w in canon:
                 if w == s or w in cited: continue
+                if w not in work: continue
                 y = (work[w][2] or "")[:4]
                 if not (y and fp and y < fp): continue
                 mine = conc.get(s, set())

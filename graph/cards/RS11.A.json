@@ -1,0 +1,242 @@
+{
+ "source_id": "RS11",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "1987-05-06",
+ "first_public_basis": "Tanner Lectures delivered at Brasenose College, Oxford, 6-7 May 1987",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0229",
+   "use": "Athenian councils and officials chosen by lot are the main historical precedent for political lotteries"
+  },
+  {
+   "id": "C2",
+   "text": "The US allocated military draft liability by a public lottery of birth dates from December 1969",
+   "kind": "empirical",
+   "use": "central modern example of a social lottery for allocating a burden",
+   "verdict": "fits",
+   "note": "The 1969 draft lottery took place as described; its randomness was publicly disputed from January 1970",
+   "sources": [
+    {
+     "url": "https://sites.oxy.edu/lengyel/m150/draftLottery/NYT.htm",
+     "title": "NYT: Statisticians challenge draft lottery randomness",
+     "date": "1970-01-04",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://jse.amstat.org/v5n2/datasets.starr.html",
+     "title": "Starr, Nonrandom Risk: The 1970 Draft Lottery (JSE)",
+     "date": "1997",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The best-interests standard in child custody disputes is often indeterminate, so courts cannot reliably identify the better parent",
+   "kind": "causal",
+   "use": "premise for proposing a custody lottery as a quick, low-harm alternative to protracted litigation",
+   "verdict": "fits",
+   "note": "Mnookin (1975) set out the basic indeterminacy of custody standards, which Elster draws on",
+   "sources": [
+    {
+     "url": "https://scholarship.law.duke.edu/lcp/vol39/iss3/8",
+     "title": "Mnookin, Child-Custody Adjudication: Judicial Functions in the Face of Indeterminacy",
+     "date": "1975",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Aubert, Chance in social affairs (Inquiry)",
+   "url": "",
+   "date": "1959",
+   "relation": "earlier sociological treatment of chance as an allocation device; Elster adds the indeterminacy and incommensurability rationale and the account of why lotteries are resisted",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Fienberg, Randomization and social affairs: the 1970 draft lottery (Science)",
+   "url": "",
+   "date": "1971",
+   "relation": "statistical analysis of a social lottery; Elster generalises to when lotteries are normatively warranted",
+   "found_by": "terms"
+  },
+  {
+   "id": "P3",
+   "title": "Greely, The equality of allocation by lot (Harvard CR-CL Law Review)",
+   "url": "",
+   "date": "1977",
+   "relation": "legal analysis of lot allocation and equality; Elster adds individual decision theory and the 'rituals of reason' explanation",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Mnookin, Child-custody adjudication in the face of indeterminacy",
+   "url": "https://scholarship.law.duke.edu/lcp/vol39/iss3/8",
+   "date": "1975",
+   "relation": "indeterminacy of custody standards; Elster turns it into a case for a lottery",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Elster, Solomonic Judgements",
+   "url": "",
+   "date": "1989",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Lotteries as the honest response to indeterminacy",
+   "description": "Use a lottery when reasons run out (uncertainty, indifference, incommensurability, indeterminacy); resistance to lotteries reflects a preference for the 'rituals of reason' over admitting the limits of reason",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0002",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Child custody by lottery",
+   "description": "When the best-interests standard cannot discriminate between fit parents, decide custody by lot to avoid costly, harmful litigation",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0020",
+   "apt": true,
+   "note": "Athenian selection by lot for councils and magistrates"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0027",
+   "apt": true,
+   "note": "Jury selection by lot from Athens to modern Norway and the US"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0130",
+   "apt": true,
+   "note": "Florentine electoral bags"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-1775",
+   "apt": true,
+   "note": "Lottery for allocating a burden (1969-72)"
+  },
+  {
+   "id": "A5",
+   "name": "Strategic randomisation in hunting and poker (Naskapi scapulimancy)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Randomisation as rational strategy in games against opponents"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Deciding by lot abdicates moral responsibility and the duty to give reasons",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Where reasons are indeterminate, pretending to decide on reasons is less honest; a lottery admits the limits of reason"
+  },
+  {
+   "id": "O2",
+   "text": "Random selection of office holders breaks continuity, learning and accountability, and could hand power to extremists",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named as costs of lottery voting and random elections; weighed but not resolved"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-2329",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Explained as a psychological pattern (visible chance is repulsive); no remedy offered"
+  },
+  {
+   "id": "O4",
+   "text": "Lotteries are less efficient than screening for the best candidate",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Fine-grained screening has its own costs and incentive effects; where differences are indeterminate the efficiency loss is small"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Rather than accept the limits of reason we prefer the rituals of reason.",
+   "where": "Part I"
+  },
+  {
+   "id": "Q2",
+   "text": "Lotteries are rationally allowed or permissible in cases of indeterminacy.",
+   "where": "Part III"
+  },
+  {
+   "id": "Q3",
+   "text": "Visibly arbitrary chance is often repulsive.",
+   "where": "Part III"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Aubert, Greely and Fienberg treated social lotteries piecemeal; Elster offers the first general account tying lotteries to indeterminacy and explaining their non-use, plus new proposals such as custody by lot.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Draws on many working precedents across fields: Athenian lot, juries, the draft, Florentine bags and strategic randomisation.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A clear test for when a lottery is warranted, but proposals such as custody lotteries and lottery voting are sketched without design or pilot path.",
+   "refs": [
+    "K1",
+    "K3",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the responsibility and efficiency objections; leaves accountability costs and public repugnance open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Dense analytic lecture prose, long paragraphs with many historical and philosophical examples; aphoristic summary lines."
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "source_id": "BS06",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-08",
+ "first_public_basis": "PeerJ Preprints 5:e3119v1 (August 2017); 2018 PeerJ article read",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "At least 28% of the scholarly literature (about 19 million articles) is open access, rising to about 45% of articles published in 2015",
+   "kind": "statistic",
+   "use": "Headline prevalence estimate and growth trend",
+   "verdict": "fits",
+   "note": "Consistent with earlier sampling (about 20% of 2008 articles free) given growth and the paper's conservative detection",
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890572/",
+     "title": "Bjork et al., Open Access to the Scientific Journal Literature: Situation 2009 (PLoS ONE)",
+     "date": "2010-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Bronze OA (free on the publisher site without an open licence) is the most common form of open access",
+   "kind": "statistic",
+   "use": "Basis for the new bronze category and its policy relevance",
+   "verdict": "unverifiable",
+   "note": "The category was new, so no earlier independent estimate exists to check against",
+   "sources": []
+  },
+  {
+   "id": "C3",
+   "text": "Open access articles receive about 18% more citations than average, with green and hybrid highest and gold below average",
+   "kind": "statistic",
+   "use": "The 'impact' half of the paper",
+   "verdict": "fits",
+   "note": "Holds as a correlational estimate, which is how the paper frames it; a randomised trial found no causal citation advantage, so causal readings would be misuse",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2492576",
+     "title": "Davis et al., Open access publishing, article downloads, and citations: randomised controlled trial (BMJ)",
+     "date": "2008-07",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Bjork et al., Open Access to the Scientific Journal Literature: Situation 2009",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890572/",
+   "date": "2010-06",
+   "relation": "Manual Google-search sampling of OA prevalence; this paper automates detection at much larger scale and adds bronze and hybrid",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Archambault et al., Proportion of Open Access Papers Published in Peer-Reviewed Journals at the European and World Levels (Science-Metrix for the European Commission)",
+   "url": "",
+   "date": "2014",
+   "relation": "Large-scale OA prevalence estimates with a broader definition; this paper is reproducible with open tooling",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Lawrence, Free online availability substantially increases a paper's impact (Nature)",
+   "url": "",
+   "date": "2001-05",
+   "relation": "Early OA citation-advantage finding",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Davis et al., Open access publishing, article downloads, and citations: randomised controlled trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2492576",
+   "date": "2008-07",
+   "relation": "Randomised test finding no citation advantage",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Piwowar, Priem & Orr, The Future of OA: A large-scale analysis projecting Open Access publication and readership",
+   "url": "",
+   "date": "2019-10",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0314",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Bronze open access",
+   "description": "Articles free to read on the publisher's site without an identifiable open licence, so access may be revocable and reuse rights unclear",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "name": "Open automated discovery of legal OA copies",
+   "description": "An open-source service that finds legal free copies for any DOI, making OA prevalence measurable and reproducible at scale",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0473",
+   "apt": true,
+   "note": "Repositories such as arXiv drive green OA and the high OA share in mathematics and physics"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The OA citation advantage may reflect authors self-selecting their better papers for OA rather than any effect of access",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as correlational"
+  },
+  {
+   "id": "O2",
+   "text": "DOI-based samples under-represent the humanities, some regions and older work",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged"
+  },
+  {
+   "id": "O3",
+   "text": "Bronze access has no licence and may be temporary, so counting it overstates durable open access",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Flagged as a policy question needing research"
+  },
+  {
+   "id": "O4",
+   "text": "Authors built the detection tool, a conflict of interest",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Disclosed, with open code and data and a manual accuracy check (96.6% precision)"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "free to read online, either on the publisher website or in an OA repository",
+   "where": "definitions"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "OA prevalence and citation advantage were measured before; the new parts are the bronze category and reproducible, open, large-scale detection.",
+   "refs": [
+    "P1",
+    "P2",
+    "K2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Few explicit precedents beyond repositories; the work is descriptive measurement.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "An open, validated detection service that anyone can re-run, with known precision and recall.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Main objections (self-selection, coverage, bronze durability) are named but not resolved; conflict of interest is handled.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Clear, data-led prose with plain headings and figures; light enthusiasm about the tool; human-typical."
+ }
+}

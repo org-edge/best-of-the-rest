@@ -1,0 +1,205 @@
+{
+ "source_id": "RS41",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-12-11",
+ "first_public_basis": "LSE Impact Blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Different review panels assessing the same grant proposals reach different decisions, so funding outcomes depend partly on which panel reviews them",
+   "kind": "empirical",
+   "use": "Core reason peer review is no better than chance near the cut-off",
+   "verdict": "fits",
+   "note": "Pier et al. 2018 (PNAS) found essentially no agreement among NIH reviewers scoring the same proposals once weak ones were removed",
+   "sources": [
+    {
+     "url": "https://news.wisc.edu/reviewers-of-nih-grants-cannot-distinguish-the-good-from-the-great-study-suggests/",
+     "title": "Reviewers of NIH grants cannot distinguish the good from the great (UW-Madison on Pier et al. 2018)",
+     "date": "2018-03-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "A 2010 Royal Swedish Academy of Sciences report estimated that writing about 3,500 proposals to the Swedish Research Council for 2008 wasted about sixty working years, with under one in four funded",
+   "kind": "statistic",
+   "use": "Shows the cost of competitive peer review that a lottery could cut",
+   "verdict": "unverifiable",
+   "note": "Could not locate the Academy report; a KTH note gives a Swedish Research Council success rate of about 22%, consistent with the under-one-in-four part only",
+   "sources": [
+    {
+     "url": "https://kth.se/en/om/nyheter/centrala-nyheter/mer-vr-pengar-till-farre-forskare-1.3729",
+     "title": "KTH: Swedish Research Council, more funds to fewer",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Simulation studies show a funding lottery can match or outperform grant peer review",
+   "kind": "empirical",
+   "use": "Main evidence that lotteries would be no less efficient",
+   "verdict": "fits",
+   "note": "Avin's simulations on a dynamic epistemic landscape favour adding randomness; model-dependent but fairly reported as simulation results",
+   "sources": [
+    {
+     "url": "https://www.repository.cam.ac.uk/handle/1810/254730",
+     "title": "Avin, Funding Science by Lottery",
+     "date": "2015",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-2317",
+   "use": "Working precedents: modified lotteries already run by funders (HRC New Zealand, Volkswagen Foundation)"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Greenberg, Chance and grants (The Lancet)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9500372/",
+   "date": "1998",
+   "relation": "Proposed grant lotteries among fundable proposals two decades earlier",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Gillies, Selecting applications for funding: why random choice is better than peer review",
+   "url": "https://riviste.unimi.it/index.php/roars/article/view/3834",
+   "date": "2014",
+   "relation": "Same core argument: random choice after screening beats peer review",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Avin, Funding Science by Lottery",
+   "url": "https://link.springer.com/doi/10.1007/978-3-319-23015-3_9",
+   "date": "2015",
+   "relation": "Simulation case for lotteries the post relies on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Fang and Casadevall, Research Funding: The Case for a Modified Lottery (mBio)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "date": "2016-04",
+   "relation": "Detailed modified-lottery design with re-entry; the post adds little to it",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects",
+   "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html",
+   "date": "2007",
+   "relation": "Earlier focal lottery among middle-ranked projects",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0367",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0368",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0589",
+   "apt": true,
+   "note": "Modified lottery after screening, as proposed"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0590",
+   "apt": true,
+   "note": "Screen-then-draw scheme in Germany"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0789",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues panels cannot reliably separate fundable proposals, so screening keeps the quality floor while the draw replaces arbitrary ranking"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-2307",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes the norm that expertise should guide science but only calls for trials"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0793",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Does not say who sets the screening threshold or how to stop it being gamed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a lottery could allocate grants in a more dynamic way",
+   "where": "argument"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A blog version of an argument made by Greenberg, Gillies, Avin and Fang and Casadevall; the framing in terms of rationality and dynamism adds little.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Points to two working screen-then-draw funders and to simulation and panel-inconsistency evidence.",
+   "refs": [
+    "A1",
+    "A2",
+    "C4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Screening then a draw, tested in joint trials against ordinary review; who screens, where the bar sits and how trials are scored are left open.",
+   "refs": [
+    "Q1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the quality objection but leaves the expertise-norm and threshold-gaming objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Measured academic blog prose, long sentences, closes on a quotation; no drama markers."
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "source_id": "ST28", "scorer": "A", "read_depth": "full", "first_public": "2025-10-17", "first_public_basis": "Yale ISPS blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0281", "use": "Cirone's ~6% average participation across 65 OECD-database assemblies: low uptake is the core recruitment problem"},
+    {"id": "C2", "text": "Sortition practitioners report falling response rates to assembly invitations, attributed to political disillusionment and post-COVID fatigue, and hybrid online/in-person formats lower take-up", "kind": "causal",
+     "use": "Explains why recruitment is getting harder and motivates new tools",
+     "verdict": "unverifiable", "note": "Reported practitioner experience (Sortition Foundation) with no data shown; no published trend series found", "sources": []},
+    {"id": "C3", "text": "Selection algorithms face a trade-off: tight demographic quotas improve representation but push individual selection probabilities apart, reducing fairness; the Goldilocks algorithm balances this", "kind": "empirical",
+     "use": "The technical remedy presented for self-selection bias",
+     "verdict": "fits", "note": "Baharav and Flanigan (arXiv 2406.15009) show quotas force unequal probabilities and Goldilocks bounds both min and max probabilities",
+     "sources": [{"url": "https://arxiv.org/html/2406.15009v2", "title": "Baharav and Flanigan, Fair, Manipulation-Robust, and Transparent Sortition", "date": "2024-06", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Flanigan, Goelz, Gupta, Hennig and Procaccia, Fair algorithms for selecting citizens' assemblies (Nature)", "url": "https://www.nature.com/articles/s41586-021-03788-6", "date": "2021-08", "relation": "Already set out self-selection in volunteer pools and algorithmic correction of selection probabilities", "found_by": "snowball"},
+    {"id": "P2", "title": "Baharav and Flanigan, Fair, Manipulation-Robust, and Transparent Sortition", "url": "https://arxiv.org/abs/2406.15009", "date": "2024-06", "relation": "Source of the Goldilocks algorithm the post summarises", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0080", "relation": "describes"},
+    {"id": "K2", "ref": "K-0001", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0135", "apt": true, "note": "Sortition Foundation's ~300 lotteries used as practitioner evidence"},
+    {"id": "A2", "name": "MASS LBP Canadian reference panels (55 assemblies, 500,000 invitations)", "kind": "case", "apt": true, "note": "Practitioner evidence on recruitment cost and dropouts"},
+    {"id": "A3", "name": "New England town meetings as American heritage framing", "kind": "analogy", "apt": true, "note": "Framing device for US uptake; not a sortition institution"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0036", "resolved": false, "raised_by_paper": true, "how": "Algorithms and data collection on refusals proposed, but they rebalance the volunteers rather than reach non-responders"},
+    {"id": "O2", "ref": "OB-0152", "resolved": false, "raised_by_paper": false, "how": "Not discussed; more complex optimised lotteries make verification harder"},
+    {"id": "O3", "ref": "OB-0001", "resolved": false, "raised_by_paper": true, "how": "FIDE toolkit on how much power to share is mentioned only"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "An event summary restating known recruitment and selection-fairness findings already in the Flanigan et al. line of work.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Draws on practitioner programmes with real volumes, plus a heritage framing.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Points to tools (Goldilocks, Lottery Lab, refusal data) without linking them into a recruitment design.", "refs": ["C3", "K1"]},
+    "resilience": {"score": 2, "reason": "Self-selection and influence problems named, none resolved.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Institutional news blog: speaker-by-speaker summary, neutral, no argument of its own."}
+}

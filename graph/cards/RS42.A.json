@@ -1,0 +1,211 @@
+{
+ "source_id": "RS42",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-03-09",
+ "first_public_basis": "LSE Impact Blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Judging an article as good because it appeared in a good journal is wrong in about two-thirds to three-quarters of cases, because citation distributions are skewed",
+   "kind": "statistic",
+   "use": "Shows journal prestige is a poor proxy for quality, motivating reform of acceptance",
+   "verdict": "overstated",
+   "note": "Baum (2011) says the impact factor misjudges quality about half the time or more; Waltman and Traag argue skewness alone does not invalidate journal-based judgement; the precise range is the authors' own",
+   "sources": [
+    {
+     "url": "https://papers.ssrn.com/abstract=1860279",
+     "title": "Baum, Free-riding on power laws",
+     "date": "2011-06",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://arxiv.org/abs/1703.02334",
+     "title": "Waltman and Traag, Use of the journal impact factor for assessing individual articles: statistically flawed or not?",
+     "date": "2017-03",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0613",
+   "use": "Low inter-rater reliability justifies treating split decisions as a lottery"
+  },
+  {
+   "id": "C3",
+   "text": "Reject errors stop promising new ideas: peer review tends to reject unconventional work that later proves highly valuable",
+   "kind": "empirical",
+   "use": "Asymmetry argument: diversifying reject errors yields a net gain",
+   "verdict": "fits",
+   "note": "Siler, Lee and Bero (2015) found three top medical journals rejected the 14 most-cited eventually published papers in their sample, mostly at desk",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4299220",
+     "title": "Siler, Lee and Bero, Measuring the effectiveness of scientific gatekeeping (PNAS)",
+     "date": "2015-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "In the 18th century the University of Basel filled professorial chairs by lot from a shortlist of three candidates, to weaken family networks",
+   "kind": "precedent",
+   "use": "Historical precedent for a qualify-then-lottery academic selection",
+   "verdict": "fits",
+   "note": "The University of Basel's own history site shows a lot apparatus used to elect professors from the early 18th century; the anti-nepotism motive is from secondary histories",
+   "sources": [
+    {
+     "url": "https://unigeschichte.unibas.ch/en/second-menu/aufbrueche-und-krisen/reformdiskussionen-ohne-ende-das-18-jh",
+     "title": "University of Basel history: Endless discussions about reform, the eighteenth century",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects",
+   "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html",
+   "date": "2007",
+   "relation": "Origin of focal randomisation (lottery among split-review projects); the post applies it to journal acceptance",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Osterloh and Frey, How to avoid borrowed plumes in academia (Research Policy)",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048733319301519",
+   "date": "2019",
+   "relation": "The authors' own paper; the post summarises it",
+   "found_by": "terms"
+  },
+  {
+   "id": "P3",
+   "title": "Greenberg, Chance and grants (The Lancet)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9500372/",
+   "date": "1998",
+   "relation": "Lottery among fundable grant proposals",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Siler, Lee and Bero, Measuring the effectiveness of scientific gatekeeping",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4299220",
+   "date": "2015-01",
+   "relation": "Evidence of reject errors; no lottery proposal",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Focal random selection for journal acceptance",
+   "description": "Papers unanimously judged excellent are accepted, unanimously judged worthless are rejected, and papers on which referees disagree are accepted by lottery",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0367",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "University of Basel professorial appointment by lot (from 1718)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Lot among a qualified shortlist of three, to curb dynasties"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "A journal lottery among split-review papers will publish some poor papers",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Only papers some referees rate highly enter the draw, and the value of breakthrough papers outweighs the cost of weak ones"
+  },
+  {
+   "id": "O2",
+   "text": "Knowing acceptance is partly random, authors will submit more low-quality work",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Replies only that more unorthodox high-quality work may also come in"
+  },
+  {
+   "id": "O3",
+   "text": "Random decisions are irrational",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Human decisions are already biased, and scholars still control which papers enter the lottery"
+  },
+  {
+   "id": "O4",
+   "text": "Referee disagreement often means one referee found a real flaw (errors, missed prior work), which a lottery would ignore",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed; raised by a reader comment"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Papers perceived unanimously as valueless are rejected immediately.",
+   "where": "proposal"
+  },
+  {
+   "id": "Q2",
+   "text": "Through randomisation the risks of \u201creject errors\u201d are diversified.",
+   "where": "argument"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies Brezis's focal randomisation, previously aimed at R&D funding, to journal acceptance, with an error-asymmetry argument.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "One apt historical precedent (Basel) and the reject-error evidence; no journal has tried it.",
+   "refs": [
+    "A1",
+    "C3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A clear three-way rule plus a call for field experiments; the number of referees, the definition of disagreement and the editor's role are not specified.",
+   "refs": [
+    "Q1",
+    "K1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the poor-paper and irrationality objections but not author gaming, and misses the flaw-spotting objection.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Compact, numbered proposal; economist register with Type I/II framing; little drama."
+ }
+}

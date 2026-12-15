@@ -1,0 +1,217 @@
+{
+ "source_id": "BS02",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-11",
+ "first_public_basis": "SSRN 3482150 job market paper (November 2019); January 2020 version read",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Occupations more exposed to robot and software patents saw larger falls in employment share and wages from 1980 to 2010",
+   "kind": "empirical",
+   "use": "Validates the patent-based exposure measure and supplies the coefficients used to project AI effects",
+   "verdict": "fits",
+   "note": "Consistent with causal commuting-zone evidence on robots; area-level patent-text work finds net employment gains, a different margin rather than a contradiction",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w23285",
+     "title": "Acemoglu & Restrepo, Robots and Jobs: Evidence from US Labor Markets (NBER w23285)",
+     "date": "2017-03",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://cepr.org/voxeu/columns/benign-effects-automation-new-evidence-patent-texts",
+     "title": "Mann & Puttmann, Benign effects of automation: new evidence from patent texts (VoxEU)",
+     "date": "2017",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Unlike robots and software, AI exposure is highest for high-wage, college-educated and older workers, peaking near the 90th wage percentile",
+   "kind": "empirical",
+   "use": "Headline finding that AI will hit different workers than earlier technologies",
+   "verdict": "overstated",
+   "note": "Measure-dependent: the main pre-existing task-based ML measure found almost no wage gradient (correlation about -0.14 with wage percentile)",
+   "sources": [
+    {
+     "url": "https://dspace.mit.edu/bitstream/1721.1/120302/1/pandp.20181019.pdf",
+     "title": "Brynjolfsson, Mitchell & Rock, What Can Machines Learn and What Does It Mean for Occupations and the Economy? (AEA P&P)",
+     "date": "2018-05",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "AI will reduce 90:10 wage inequality by about 4-9% while raising inequality at the very top",
+   "kind": "statistic",
+   "use": "Projected distributional impact, the paper's policy-relevant conclusion",
+   "verdict": "unverifiable",
+   "note": "A projection that rests on carrying robot and software exposure-to-demand coefficients over to AI; no evidence available at the time could test it",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Brynjolfsson, Mitchell & Rock, What Can Machines Learn (suitability for machine learning)",
+   "url": "https://dspace.mit.edu/bitstream/1721.1/120302/1/pandp.20181019.pdf",
+   "date": "2018-05",
+   "relation": "Task-level ML suitability scored by human raters; Webb replaces rater judgement with patent text",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Felten, Raj & Seamans, A Method to Link Advances in Artificial Intelligence to Occupational Abilities (AEA P&P)",
+   "url": "",
+   "date": "2018-05",
+   "relation": "Links AI benchmark progress to O*NET abilities; Webb links patent claims to task statements",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Frey & Osborne, The Future of Employment",
+   "url": "",
+   "date": "2013-09",
+   "relation": "Expert-labelled automatability by occupation; Webb's measure is objective and technology-specific",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Mann & Puttmann, Benign Effects of Automation: New Evidence from Patent Texts",
+   "url": "https://papers.ssrn.com/abstract=2959584",
+   "date": "2017-04",
+   "relation": "Classifies automation patents by text and maps them to industries and areas; Webb maps patent verb-object pairs to occupational tasks",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Autor, Levy & Murnane, The Skill Content of Recent Technological Change",
+   "url": "https://www.nber.org/papers/w8337",
+   "date": "2001-06",
+   "relation": "Task-content approach to technology exposure using DOT task measures",
+   "source_ref": "BS03",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P6",
+   "title": "Eloundou et al., GPTs are GPTs (LLM-rated task exposure)",
+   "url": "",
+   "date": "2023-03",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0218",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Patent-to-task text matching for technology exposure",
+   "description": "Measuring each occupation's exposure to a technology by how often the verb-object pairs in its task statements appear in that technology's patents",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0375",
+   "apt": true,
+   "note": "Software exposure peaks in middle-wage jobs, reproducing polarisation; used to validate the method before applying it to AI"
+  },
+  {
+   "id": "A2",
+   "name": "Industrial robots and manufacturing occupations (1980-2010)",
+   "kind": "case",
+   "apt": true,
+   "note": "Robot exposure concentrated in low-education production work and linked to employment and wage declines"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0425",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Historical validation for robots and software, but AI effects remain projected"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0427",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged that new tasks and labour-augmenting change could offset substitution"
+  },
+  {
+   "id": "O3",
+   "text": "The mapping from exposure to labour-demand change estimated for robots and software may not hold for AI",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Stated as the key assumption of the projections"
+  },
+  {
+   "id": "O4",
+   "text": "Verb-object text matching produces false positives (e.g. elevator installers scored via car-welding patents)",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Noise averages out over many tasks and the measure reproduces known robot and software patterns"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "relies on a constant mapping between exposure and changes in demand",
+   "where": "Section 6 caveats"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Earlier exposure measures used human or benchmark ratings, and earlier patent-text work stopped at industries; matching patent text directly to occupational tasks across technologies is new.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "The method is checked against robots and software, two apt historical cases with known labour-market effects.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A fully specified, replicable measurement pipeline with validation; the step from exposure to wage effects for AI rests on an untested assumption.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles measurement noise, but the main objections (potential is not impact, new tasks, unstable mapping) are named and left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Careful job-market-paper prose, long and methodical, heavy on tables and caveats; no drama; human-typical."
+ }
+}

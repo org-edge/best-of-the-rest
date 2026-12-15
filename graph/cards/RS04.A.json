@@ -1,0 +1,50 @@
+{
+  "source_id": "RS04", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-04", "first_public_basis": "arXiv 1804.03732 v1",
+  "claims": [
+    {"id": "C1", "text": "Writing grant proposals consumes a large share of investigators' time (surveys: about 116 PI hours per US proposal; about 550 working years for one NHMRC round)", "kind": "statistic",
+     "use": "empirical anchor for the model's premise that proposal effort is a large cost relative to the funds awarded",
+     "verdict": "fits", "note": "von Hippel and von Hippel (2015) and Herbert et al. (2013) give these magnitudes; the paper's own figure (8% of faculty time, Link et al. 2008) is consistent",
+     "sources": [{"url": "https://arxiv.org/pdf/1503.04201", "title": "von Hippel and von Hippel, To Apply or Not to Apply: A Survey Analysis of Grant Writing Costs and Benefits", "date": "2015-03", "stance": "supports", "read": true},
+                 {"url": "https://www.nature.com/nature/journal/v495/n7441/full/495314d.html", "title": "Herbert, Barnett and Graves, Funding: Australia's grant system wastes time (Nature correspondence)", "date": "2013-03", "stance": "supports", "read": true},
+                 {"url": "https://ideas.repec.org/a/eee/ecoedu/v27y2008i4p363-374.html", "title": "Link, Swann and Bozeman, A time allocation study of university faculty", "date": "2008", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Streamlining applications (NSF DEB/IOS preproposals, NHMRC streamlining) did not reduce applicants' overall workload", "kind": "empirical",
+     "use": "used to argue that shortening proposals will not cure the waste and that lotteries or other designs are needed",
+     "verdict": "unverifiable", "note": "the NSF Abt evaluation could not be fetched and the NHMRC sources read do not test the effect of streamlining", "sources": [
+       {"url": "https://nsf.gov/bio/pubs/reports/DEB_IOS_Review_Abt Final _report_Mar17.pdf", "title": "Abt Associates review of the DEB/IOS preproposal process", "date": "2017-03", "stance": "context", "read": false}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Tullock, Efficient rent seeking (rent dissipation in contests)", "url": "", "date": "1980", "relation": "Classic result that contestants can dissipate most of a prize's value in effort; the paper applies contest theory to grant funding and adds results on partial lotteries", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Moldovanu and Sela, The optimal allocation of prizes in contests", "url": "", "date": "2001", "relation": "Contest framework the model builds on; cited", "found_by": "snowball"},
+    {"id": "P3", "title": "von Hippel and von Hippel, To Apply or Not to Apply", "url": "https://arxiv.org/pdf/1503.04201", "date": "2015-03", "relation": "Empirical cost-benefit of grant writing; argued low funding rates make applying irrational for many; no formal contest model", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04-12", "relation": "Proposed the partial lottery the model evaluates", "source_ref": "RS01", "found_by": "graph"},
+    {"id": "P5", "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects", "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html", "date": "2007-12", "relation": "Earlier economic model of peer review plus lottery, focused on selection bias rather than applicant effort", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Rent dissipation in competitive research funding", "description": "Treating grant competitions as contests: at low paylines the effort researchers spend on proposals can approach or exceed the scientific value of the funded work, and the efficiency of a partial lottery depends on where the lottery line sits", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0367", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "NSF DEB/IOS preproposal process (2012-2017)", "kind": "case", "apt": true, "note": "a real attempt to reduce applicant burden, cited as consistent with the model"},
+    {"id": "A2", "ref": "PR-0589", "apt": true, "note": "operating partial lottery referred to via the lottery literature"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Writing proposals has scientific value of its own (sharpening ideas), so proposal effort is not pure waste", "resolved": true, "raised_by_paper": true, "how": "modelled explicitly as a recouped share k of proposal cost; waste persists for plausible k"},
+    {"id": "O2", "ref": "OB-2307", "resolved": false, "raised_by_paper": true, "how": "concedes a lottery may be politically untenable and offers fallbacks (reward completed science, decouple overhead) without testing them"},
+    {"id": "O3", "text": "Resubmission and multiple funders change effective paylines, so single-round contest results may not carry over", "resolved": false, "raised_by_paper": true, "how": "multiple funders treated as raising p; resubmission deferred"},
+    {"id": "O4", "text": "Model parameters are illustrative, not estimated, so the scale of waste is unknown", "resolved": false, "raised_by_paper": true, "how": "acknowledged; robustness runs show qualitative results hold"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "may be comparable to the total scientific value", "where": "abstract/results"},
+    {"id": "Q2", "text": "much of the effort given to writing proposals is effort taken away", "where": "model"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Rent dissipation is old (Tullock) and grant-writing costs were documented, but the formal contest model of grant funding and the result that partial-lottery efficiency turns on the lottery line rather than the payline are new.", "refs": ["P1", "P2", "P3", "P5", "K1"]},
+    "anchoring": {"score": 3, "reason": "Grounded in a standard economic framework and two real reform attempts, but the empirical anchors are anecdotal and the precedents few.", "refs": ["A1", "A2", "P2"]},
+    "mechanism": {"score": 3, "reason": "A tight causal mechanism links payline to wasted effort, but parameters are not estimated and no pilot or test design is offered; remedies beyond the lottery are only sketched.", "refs": ["K1", "O4", "Q2"]},
+    "resilience": {"score": 3, "reason": "Handles the intrinsic-value objection inside the model; leaves politics, resubmission dynamics and parameter realism open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Clear, careful academic prose with formal model and illustrative figures; human-typical."}
+}

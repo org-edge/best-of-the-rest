@@ -1,0 +1,42 @@
+{
+  "source_id": "ST15", "scorer": "A", "read_depth": "full", "first_public": "2021-05", "first_public_basis": "Author preprint PDF uploaded May 2021; NeurIPS 2021",
+  "claims": [
+    {"id": "C1", "ref": "CL-0155", "use": "Shows maximally fair (LEXIMIN) selection is already in real use, so its opacity is a practical problem worth solving"},
+    {"id": "C2", "ref": "CL-0154", "use": "Establishes the fairness benchmark the transparent lottery must preserve"},
+    {"id": "C3", "text": "Rounding a maximally fair panel distribution to a uniform lottery over 1,000 panels loses almost no fairness (minimum probability drops by at most 2.1/m) on 11 real instances", "kind": "empirical", "use": "Core evidence that transparency costs practically nothing, the paper's headline conclusion",
+     "verdict": "unverifiable", "note": "Authors' own experiments on practitioner data; no independent replication found as of 2021, though bounds are proved and consistent.",
+     "sources": [{"url": "https://proceedings.neurips.cc/paper/2021/hash/d7b431b1a0cc5f032399870ff4710743-Abstract.html", "title": "Fair Sortition Made Transparent (NeurIPS 2021 proceedings page)", "date": "2021-12", "stance": "context", "read": false}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Flanigan, Goelz, Gupta, Hennig & Procaccia, Fair algorithms for selecting citizens' assemblies (Nature)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/", "date": "2021-08", "relation": "Companion work defining LEXIMIN selection; published after this preprint, so contemporaneous lineage rather than prior work against novelty", "found_by": "terms"},
+    {"id": "P2", "title": "Lipton, Markakis & Mehta, Playing large games using simple strategies", "url": "", "date": "2003", "relation": "Shows any mixed strategy can be approximated by a uniform distribution over few pure strategies; the paper applies the same small-support idea to panel lotteries with fairness constraints", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Gandhi, Khuller, Parthasarathy & Srinivasan, Dependent rounding and its applications (pipage-style rounding)", "url": "", "date": "2006", "relation": "Rounding technique the paper adapts; it adds the quantised-lottery objective and sortition bounds", "found_by": "snowball"},
+    {"id": "P4", "title": "Beck & Fiala, 'Integer-making' theorems", "url": "", "date": "1981", "relation": "Discrepancy result underlying one rounding algorithm", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0080", "relation": "extends"},
+    {"id": "K2", "name": "Transparent uniform panel lottery", "description": "Round a maximally fair distribution over quota-compliant panels into an equal-chance lottery over m listed panels, so the final draw can be done publicly with physical lottery balls while individual selection probabilities stay near optimal", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0135", "apt": true, "note": "Real practitioner instances used for evaluation"},
+    {"id": "A2", "name": "Public physical lottery draws (numbered balls)", "kind": "analogy", "apt": true, "note": "Familiar, observer-verifiable randomisation the method reproduces"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0152", "resolved": true, "raised_by_paper": true, "how": "Final draw becomes an equal-chance physical lottery observers can watch, with near-zero fairness cost"},
+    {"id": "O2", "text": "Observers still cannot verify that the listed panels or the implied probabilities are maximally fair, so a rigged list could look legitimate", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation; transparency covers only the final stage"},
+    {"id": "O3", "ref": "OB-0150", "resolved": false, "raised_by_paper": false, "how": "Fairness is defined over the volunteer pool; self-selection before the pool is not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the cost of transparency to Maximin-fairness is practically non-existent", "where": "Experiments"},
+    {"id": "Q2", "text": "Our rounding algorithms can thus be plugged directly into the existing panel selection pipeline", "where": "Discussion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "A new mechanism for sortition (K2) built on known small-support and rounding ideas (P2, P3); the transparency framing for quota-constrained panels is new.", "refs": ["K2", "P2", "P3"]},
+    "anchoring": {"score": 3, "reason": "Tested on real practitioner instances and modelled on public physical lotteries, but few institutional precedents of verifiable selection are discussed.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 5, "reason": "Concrete algorithms with proved bounds, experiments and a stated drop-in path into the deployed pipeline.", "refs": ["K2", "Q2", "C3"]},
+    "resilience": {"score": 3, "reason": "Resolves the verifiability of the final draw but openly leaves verification of the panel list and pool self-selection unresolved.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Technical CS conference paper: definitions, theorems, plots; concise motivation, no drama."}
+}

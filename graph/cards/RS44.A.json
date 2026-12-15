@@ -1,0 +1,176 @@
+{
+ "source_id": "RS44",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2022-08-14",
+ "first_public_basis": "Medium post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2311",
+   "use": "Grant review scores do not predict productivity among funded grants, so ranking is futile and a lottery among meritorious proposals is justified"
+  },
+  {
+   "id": "C2",
+   "text": "Replacing student council elections with lotteries produces more diverse, representative student leaders",
+   "kind": "empirical",
+   "use": "Main evidence for extending lotteries to elected office",
+   "verdict": "overstated",
+   "note": "Democracy in Practice's Bolivian pilots report more representative councils, but only informally and from three schools; stated as a general law",
+   "sources": [
+    {
+     "url": "https://participedia.net/case/4196",
+     "title": "Participedia: Democracy in Practice student government lotteries, Bolivia",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Voters are poor predictors of how effective a leader will be, and elections discourage rather than encourage participation",
+   "kind": "causal",
+   "use": "Undercuts the case for elections versus lotteries",
+   "verdict": "unverifiable",
+   "note": "Asserted from a podcast with no data given; no source found that tests these claims for student or public elections",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Fang and Casadevall, Research Funding: The Case for a Modified Lottery (mBio)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "date": "2016-04",
+   "relation": "The grant-lottery design the post restates",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Gladwell, Revisionist History: The Powerball Revolution (podcast)",
+   "date": "2020",
+   "relation": "Already linked student-council lotteries and the Fang-Casadevall grant lottery; the post summarises it",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Democracy in Practice student government lotteries, Bolivia",
+   "url": "https://participedia.net/case/4196",
+   "date": "2014",
+   "relation": "The case the post draws on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Dowlen, Sortition and liberal democracy (Political Studies)",
+   "url": "https://ideas.repec.org/a/bla/polstu/v57y2009i2p298-315.html",
+   "date": "2009-06",
+   "relation": "Long-standing case for selecting officials by lot",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0367",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0002",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "name": "Lottery-selected student government",
+   "description": "School student councils chosen by random draw from volunteers or all students, on short rotating terms, instead of by election",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Democracy in Practice student government lotteries (Bolivia, 2014-)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Small-scale lot-chosen student councils"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0589",
+   "apt": true,
+   "note": "Implied by the modified-lottery grant design"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0004",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed when extending lotteries to government"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0029",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0036",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Volunteer-only draws skew the pool; not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Running for an office and running an office are two very, very different things.",
+   "where": "quoting Gladwell's first law"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Summarises Gladwell's podcast and Fang and Casadevall's design, which already joined the two cases.",
+   "refs": [
+    "P1",
+    "P2",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Two reasonable small-scale precedents (Bolivian schools, grant lotteries), weakly connected to national elections.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "The grant design is restated in three steps; the election replacement is a question with no mechanism.",
+   "refs": [
+    "Q1",
+    "C1"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No objections addressed: accountability, competence and volunteer skew are all left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short note-style Medium post built from block quotes and bullet lists; light commentary, closing rhetorical question."
+ }
+}

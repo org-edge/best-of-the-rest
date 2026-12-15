@@ -1,0 +1,51 @@
+{
+  "source_id": "ST22", "scorer": "A", "read_depth": "full",
+  "first_public": "2025", "first_public_basis": "Pressbooks chapter undated; latest works cited are from 2025 (candidates list year 2023 is approximate)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0021", "use": "US officeholders are disproportionately white, male, educated and from business or law, showing elections convert capital into office"},
+    {"id": "C2", "text": "Elected officials respond more to the preferences of affluent citizens than of the poor (Bartels 2008)", "kind": "empirical",
+     "use": "Evidence that elections fail the fair value of political liberty",
+     "verdict": "fits", "note": "Most studies find a positive income gradient in responsiveness, though Bartels's own Senate result was not robust in reanalysis and pro-rich estimates may be partly a modelling artifact",
+     "sources": [{"url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3364318C95A3D608048BA1800013C7E1/S1537592721002188a.pdf/economic_inequality_and_political_responsiveness_a_systematic_review.pdf", "title": "Elkjaer and Klitgaard, Economic Inequality and Political Responsiveness: A Systematic Review", "date": "2021", "stance": "supports", "read": true},
+                 {"url": "https://www.nber.org/papers/w16835.pdf", "title": "Brunner, Ross and Washington, Does Less Income Mean Less Representation? (NBER)", "date": "2011-02", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "ref": "CL-0022", "use": "Ferejohn on the BC assembly: lay citizens can weigh expert testimony"},
+    {"id": "C4", "ref": "CL-0181", "use": "The SILL design the paper adopts and modifies"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Alexander Guerrero, Against Elections: The Lottocratic Alternative (Philosophy & Public Affairs)", "url": "https://doi.org/10.1111/papa.12029", "date": "2014", "relation": "Source of the SILL design and the capture argument; mainly instrumental, which the paper recasts in Rawlsian terms", "found_by": "terms"},
+    {"id": "P2", "title": "John Rawls, Political Liberalism / Justice as Fairness: A Restatement", "url": "https://cup.columbia.edu/book/political-liberalism/9780231130899", "date": "1993", "relation": "Fair value of political liberties, which Rawls tied to public campaign finance, not lot", "found_by": "vocabulary"},
+    {"id": "P3", "title": "David Owen and Graham Smith, Sortition, Rotation and Mandate: Conditions for Political Equality and Deliberative Reasoning", "url": "https://doi.org/10.1177/0032329218789892", "date": "2018-09", "relation": "Political-equality defence of sortition, conditional on rotation and limited mandate", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Cristina Lafont, Democracy without Shortcuts", "url": "https://global.oup.com/academic/product/democracy-without-shortcuts-9780198848189", "date": "2020", "relation": "Authorisation objection the paper answers with confirmation and priority votes", "found_by": "snowball"},
+    {"id": "P5", "title": "Alexander Guerrero, Lottocracy: Democracy Without Elections", "url": "https://global.oup.com/academic/product/lottocracy-9780198856382", "date": "2024", "relation": "Book-length version of lottocracy with responses on accountability and agenda; closest prior", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0025", "relation": "extends"},
+    {"id": "K2", "name": "Rawlsian fair-value case for lottocracy with popular authorisation votes", "description": "Lot is justified because it secures substantively equal chances of office and influence (Rawls's fair value of political liberty) better than elections; legitimacy gaps are filled by recall and approval votes on allotted members and citizen votes ranking legislative priorities", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0021", "apt": true, "note": "Evidence of lay capacity to weigh expert input"},
+    {"id": "A2", "ref": "PR-0020", "apt": true, "note": "Historical use of lot for office"},
+    {"id": "A3", "ref": "PR-0130", "apt": true, "note": "Italian republics cited for lot against capture"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0004", "resolved": true, "raised_by_paper": true, "how": "Separates authorisation from selection: confirmation votes and citizen ranking of priorities"},
+    {"id": "O2", "ref": "OB-0031", "resolved": true, "raised_by_paper": true, "how": "Recall votes and town halls sanction allotted members"},
+    {"id": "O3", "text": "Lottery odds are negligible, so most citizens lose meaningful participation once the vote for representatives goes", "resolved": true, "raised_by_paper": true, "how": "Annual agenda referendums give every citizen an actual say"},
+    {"id": "O4", "ref": "OB-0030", "resolved": false, "raised_by_paper": true, "how": "Concedes media, expert and bureaucratic capture remain, differing only in degree"},
+    {"id": "O5", "ref": "OB-0046", "resolved": false, "raised_by_paper": false, "how": "Cross-issue budget trade-offs across SILLs not discussed"},
+    {"id": "O6", "text": "Recall, approval and agenda votes reintroduce campaigns and media capital, the very capture the argument faults elections for", "resolved": false, "raised_by_paper": false, "how": "Not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Elections hinge very clearly on capital of all kinds.", "where": "how elections fail fair value"},
+    {"id": "Q2", "text": "Public office is a good that everyone is owed equal access to", "where": "lottocracy section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Recasts Guerrero's lottocracy as a Rawlsian fair-value requirement and adds popular authorisation votes; a new framing and synthesis rather than a new institution.", "refs": ["P1", "P2", "P3", "P5", "K2"]},
+    "anchoring": {"score": 3, "reason": "Reasonable but thin precedents (BC assembly, Athens, Italian republics); none tests SILLs or recall of allotted members.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Specifies modifications to SILLs (recall, approval votes, priority ranking, annual agenda referendums), but timing, thresholds and their interaction are not worked out and no pilot path is given.", "refs": ["K2", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers accountability, authorisation and suffrage objections, but its own fixes reopen the capital-capture problem and cross-issue trade-offs are ignored.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "Q1"]}
+  },
+  "style": {"description": "Student-journal philosophy paper: signposted sections, careful hedging, standard analytic register; no drama."}
+}

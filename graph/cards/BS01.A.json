@@ -1,0 +1,249 @@
+{
+ "source_id": "BS01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-03",
+ "first_public_basis": "NBER Working Paper w25684 (March 2019)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "From 1987 to 2017 automation's displacement effect accelerated and new-task reinstatement slowed, shifting the task content of production against labour by about 10%",
+   "kind": "empirical",
+   "use": "Central explanation for slower US labour demand growth after 1987",
+   "verdict": "overstated",
+   "note": "Within-industry labour-share falls are real and correlate with automation, but task content is a residual after substitution; markups, superstar-firm reallocation and offshoring are not separately ruled out",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w23285",
+     "title": "Acemoglu & Restrepo, Robots and Jobs: Evidence from US Labor Markets (NBER w23285)",
+     "date": "2017-03",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.brookings.edu/bpea-articles/the-decline-of-the-u-s-labor-share/",
+     "title": "Elsby, Hobijn & Sahin, The Decline of the U.S. Labor Share (BPEA)",
+     "date": "2013-09",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.nber.org/papers/w23396",
+     "title": "Autor et al., The Fall of the Labor Share and the Rise of Superstar Firms (NBER w23396)",
+     "date": "2017-05",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Industries with more automation (robot penetration, routine-job share, automation technology adoption) show more negative changes in the task content of production",
+   "kind": "empirical",
+   "use": "Validates reading the residual task-content change as automation",
+   "verdict": "fits",
+   "note": "Consistent with commuting-zone evidence that robots cut employment and wages; cross-country robot evidence shows productivity gains and lower low-skill hours without total-hours falls",
+   "sources": [
+    {
+     "url": "https://www.nber.org/papers/w23285",
+     "title": "Acemoglu & Restrepo, Robots and Jobs: Evidence from US Labor Markets (NBER w23285)",
+     "date": "2017-03",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=4591",
+     "title": "Graetz & Michaels, Robots at Work (CEP DP1335)",
+     "date": "2015-03",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "US tax rules subsidise equipment and tax labour, encouraging excessive automation",
+   "kind": "causal",
+   "use": "Main incentive explanation for the shift toward automation and the basis for the policy prescription",
+   "verdict": "overstated",
+   "note": "The asymmetry in effective tax rates was documented by 2018, but the paper offers no estimate that it changed the pace of automation; quantification arrived only in 2020",
+   "sources": [
+    {
+     "url": "https://www.cbo.gov/system/files/2018-11/54678-presentation.pdf",
+     "title": "CBO, effective marginal tax rates on capital under the 2017 tax act (presentation)",
+     "date": "2018-11",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://www.brookings.edu/articles/does-the-u-s-tax-code-favor-automation/",
+     "title": "Acemoglu, Manera & Restrepo, Does the US Tax Code Favor Automation? (BPEA)",
+     "date": "2020-03",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Acemoglu & Restrepo, The Race Between Machine and Man (NBER w22252)",
+   "url": "https://www.nber.org/papers/w22252",
+   "date": "2016-05",
+   "relation": "Introduces the displacement/new-task model; this paper adds the empirical decomposition of US labour demand 1947-2017",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Autor, Levy & Murnane, The Skill Content of Recent Technological Change (NBER w8337)",
+   "url": "https://www.nber.org/papers/w8337",
+   "date": "2001-06",
+   "relation": "Task-based view of computerisation substituting routine tasks; lacks new-task reinstatement",
+   "source_ref": "BS03",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Zeira, Workers, Machines, and Economic Growth (QJE)",
+   "url": "",
+   "date": "1998-11",
+   "relation": "Earlier model of machines replacing labour in tasks with factor-share effects",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Elsby, Hobijn & Sahin, The Decline of the U.S. Labor Share",
+   "url": "https://www.brookings.edu/bpea-articles/the-decline-of-the-u-s-labor-share/",
+   "date": "2013-09",
+   "relation": "Accounts for the labour-share fall mainly by offshoring; this paper reattributes the within-industry part to task content",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Acemoglu, Manera & Restrepo, Does the US Tax Code Favor Automation?",
+   "url": "https://www.brookings.edu/articles/does-the-u-s-tax-code-favor-automation/",
+   "date": "2020-03",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Displacement and reinstatement decomposition of labour demand",
+   "description": "Splitting changes in the wage bill into productivity, composition, substitution and task-content effects, with task content split into automation-driven displacement and new-task reinstatement",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0231",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "So-so automation",
+   "description": "Automation technologies productive enough to displace labour but too weak in productivity gains to raise labour demand overall",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0372",
+   "apt": true,
+   "note": "Mechanisation of agriculture displaced farm labour but was offset by strong reinstatement in new tasks; used as the contrast case for post-1987"
+  },
+  {
+   "id": "A2",
+   "name": "US labour market 1947-1987 (displacement balanced by reinstatement)",
+   "kind": "case",
+   "apt": true,
+   "note": "Measured within the paper; a clean baseline for the later imbalance"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0457",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows reinstatement did offset displacement before 1987 but slowed after, so new work is not automatic"
+  },
+  {
+   "id": "O2",
+   "text": "Residual task-content estimates may pick up markups, monopsony or reallocation to low-labour-share superstar firms rather than automation",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a bias under non-competitive markets; not tested"
+  },
+  {
+   "id": "O3",
+   "text": "Correlations between automation proxies and task-content change across industries are not causal estimates",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; points to separate causal work on robots"
+  },
+  {
+   "id": "O4",
+   "text": "The tax-distortion explanation for excessive automation is asserted without any estimate of its size",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": ""
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Automation therefore increases the size of the pie, but labor gets a smaller slice.",
+   "where": "framework section"
+  },
+  {
+   "id": "Q2",
+   "text": "anemic productivity growth and adverse shifts in the task contents of production",
+   "where": "conclusion on post-1987 slowdown"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The displacement/reinstatement model was already in the authors' 2016 work and task substitution in Autor-Levy-Murnane; the new contribution is the long-run decomposition of US labour demand.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored on agricultural mechanisation and the measured 1947-1987 balance as working contrasts, both apt.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A worked accounting framework ties productivity, substitution and task content together and can be re-estimated; the policy side (tax rebalancing, research support) is sketched only.",
+   "refs": [
+    "K1",
+    "Q1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the 'new work always appears' objection with data, but leaves the residual-attribution and causality objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Measured academic prose with long sentences, equations and decomposition figures; few intensifiers; human-typical."
+ }
+}

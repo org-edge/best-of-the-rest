@@ -1,0 +1,58 @@
+{
+  "source_id": "RS50", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-10-17", "first_public_basis": "BSPS Short Reads post date (page shows copyright 2024; summarises a forthcoming BJPS article)",
+  "claims": [
+    {"id": "C1", "text": "A 2021 global study estimated that reviewing grant proposals took about 100 million working hours", "kind": "statistic",
+     "use": "the cost case against peer review that motivates lotteries", "verdict": "misused",
+     "note": "Aczel, Szaszi and Holcombe (2021) estimate over 100 million hours for journal peer review in 2020; they give no grant-review estimate",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591820", "title": "A billion-dollar donation: estimating the cost of researchers' time spent on peer review", "date": "2021-11", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Grant peer review is unreliable at its primary task: it struggles to tell promising proposals from far-fetched ones", "kind": "empirical",
+     "use": "the epistemic case against peer review", "verdict": "overstated",
+     "note": "Evidence shows low agreement once weak proposals are removed (Pier et al. 2018), i.e. poor ranking near the funding line, not inability to screen out weak or far-fetched ones",
+     "sources": [{"url": "https://news.wisc.edu/reviewers-of-nih-grants-cannot-distinguish-the-good-from-the-great-study-suggests/", "title": "Reviewers of NIH grants cannot distinguish the good from the great, study suggests", "date": "2018-03-05", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-0761", "use": "example of a funder already allocating grants by lottery (with Canada's NFRF)"},
+    {"id": "C4", "text": "Lee, Grant and Erosheva (2020) argue that partial lotteries come after a biased scoring and triage stage, so they do little to reduce funding disparities", "kind": "empirical",
+     "use": "the main objection the essay answers", "verdict": "fits",
+     "note": "Their correspondence locates Black-white gaps in preliminary criterion scores that decide triage before any lottery",
+     "sources": [{"url": "https://par.nsf.gov/servlets/purl/10254030", "title": "Alternative grant models might perpetuate Black-white funding gaps (Lee, Grant, Erosheva)", "date": "2020", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Implicit-bias tests and diversity training have had little measurable effect on unequal outcomes", "kind": "causal",
+     "use": "why de-biasing reviewers is not an alternative to lotteries plus affirmative action", "verdict": "fits",
+     "note": "A large field experiment found one-off diversity training shifted some attitudes but mostly not behaviour; no studies are cited in the essay",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6475398", "title": "The mixed effects of online diversity training (Chang et al., PNAS)", "date": "2019-04-01", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Research Funding: the Case for a Modified Lottery (Fang and Casadevall)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "modified (screen-then-draw) lottery that Shaw's pure and weighted variants modify", "source_ref": "RS01", "found_by": "graph"},
+    {"id": "P2", "title": "Focal randomisation: an optimal mechanism for the evaluation of R&D projects (Brezis)", "url": "https://econ.biu.ac.il/sites/econ/files/shared/staff/u46/brezis-peer-review_and_randomization-2007.pdf", "date": "2007", "relation": "earlier design for randomising among contested proposals to counter reviewer conservatism", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Mavericks and lotteries (Avin)", "url": "https://cser.ac.uk/resources/mavericks-and-lotteries", "date": "2019", "relation": "philosophy-of-science case for funding lotteries, including variants", "found_by": "snowball"},
+    {"id": "P4", "title": "Alternative grant models might perpetuate Black-white funding gaps (Lee, Grant, Erosheva)", "url": "https://par.nsf.gov/servlets/purl/10254030", "date": "2020", "relation": "the critique Shaw answers; it already calls for evaluating alternative models for disparities", "found_by": "terms"},
+    {"id": "P5", "title": "Dutch weighted lottery for medical school places", "url": "", "date": "1975", "relation": "working weighted lottery (odds by grade band), a precedent the essay does not use", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0881", "relation": "extends"},
+    {"id": "K3", "name": "Lotteries plus affirmative action in research funding", "description": "Pair pure (no-triage) or weighted grant lotteries with funds reserved for researchers usually left out, because bias also enters through funders' boundary work on what counts as in scope", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0589", "apt": true, "note": "a working partial lottery"},
+    {"id": "A2", "name": "Canada's New Frontiers in Research Fund lottery use", "kind": "institution", "apt": true, "note": "listed as a fundable-pool partial lottery user"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2330", "resolved": true, "raised_by_paper": true, "how": "Pure lotteries remove the triage stage where Lee et al. locate the bias; weighted tickets can offset it"},
+    {"id": "O2", "text": "Funders' boundary work on what counts as in scope lets bias in even before a pure lottery", "resolved": false, "raised_by_paper": true, "how": "conceded; affirmative action offered as a complement without a design"},
+    {"id": "O3", "ref": "OB-2322", "resolved": false, "raised_by_paper": false, "how": "a pure lottery with no screen funds weak or infeasible proposals; not addressed"},
+    {"id": "O4", "ref": "OB-2321", "resolved": false, "raised_by_paper": false, "how": "group-targeted funding and weighted tickets face legal limits after SFFA v Harvard (2023); not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "lotteries enter too late in the game", "where": "summary of Lee, Grant and Erosheva"},
+    {"id": "Q2", "text": "a more fruitful strategy", "where": "on affirmative action, conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Pure and weighted lotteries exist in prior work (Fang and Casadevall, Brezis, the Dutch weighted lottery); pairing them with affirmative action as the answer to boundary-work bias is a new synthesis.", "refs": ["P1", "P2", "P5", "K3"]},
+    "anchoring": {"score": 3, "reason": "Two working funder lotteries are named, but neither is used to show anything about bias, and no affirmative-action funding precedent is given.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "The proposal is a direction (complement lotteries with targeted funds), with the balance explicitly left to future research.", "refs": ["Q2", "K3"]},
+    "resilience": {"score": 2, "reason": "Engages the strongest critique and answers its triage form, but concedes boundary-work bias and ignores the quality cost of pure lotteries and the legal limits on targeting.", "refs": ["O1", "O2", "O3", "O4", "Q1"]}
+  },
+  "style": {"description": "Short academic blog summary of a journal paper; measured, hedged, plain prose with few rhetorical devices."}
+}

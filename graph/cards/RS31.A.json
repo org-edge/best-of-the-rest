@@ -1,0 +1,43 @@
+{
+  "source_id": "RS31", "scorer": "A", "read_depth": "full", "first_public": "2023-09-17", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "At elite private colleges, legacy preference, recruited athletes and non-academic ratings give wealthy applicants an admission advantage over others with the same test scores", "kind": "empirical", "use": "shows current admissions favour the rich, motivating a lottery",
+     "verdict": "fits", "note": "Chetty, Deming and Friedman (2023): top-1% applicants admitted at higher rates at Ivy-Plus colleges given equal SAT/ACT, driven by these three factors",
+     "sources": [{"url": "https://www.nber.org/papers/w31492", "title": "Chetty, Deming, Friedman, Diversifying Society's Leaders? (NBER w31492)", "date": "2023-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-2390", "use": "the working precedent for weighted odds"},
+    {"id": "C3", "text": "Attending an elite college gives graduates a lasting edge (top earnings, elite graduate schools, prestigious employers)", "kind": "causal", "use": "why admissions fairness matters",
+     "verdict": "fits", "note": "Chetty et al. estimate Ivy-Plus attendance raises the chance of reaching the top 1% by about 50% and nearly doubles elite graduate school attendance",
+     "sources": [{"url": "https://www.nber.org/papers/w31492", "title": "Chetty, Deming, Friedman, Diversifying Society's Leaders? (NBER w31492)", "date": "2023-07", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Andre, College Admissions: A Modest Proposal", "url": "https://stillwondering.substack.com/p/college-admissions-a-modest-proposal", "date": "2022-07-22", "relation": "The author's own earlier lottery proposal; this post adds socioeconomic weights after the 2023 ruling", "source_ref": "RS30", "found_by": "graph"},
+    {"id": "P2", "title": "Schwartz, Top colleges should select randomly from a pool of 'good enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "Same threshold lottery; not cited", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Sandel, The Tyranny of Merit (lottery among qualified Harvard applicants)", "url": "", "date": "2020-09", "relation": "Same proposal and humility argument; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Schindele, College Admissions Should Be Done by Lottery", "url": "https://marischindele.substack.com/p/college-admissions-should-be-done", "date": "2021-12-02", "relation": "Already gives extra tickets for hardship and obstacles", "source_ref": "RS32", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0881", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1809", "kind": "institution", "apt": true, "note": "weighted lottery among qualified applicants"},
+    {"id": "A2", "name": "MIT admissions without legacy, athletic or private-school preferences", "kind": "case", "apt": true, "note": "shows a selective college can drop wealth-linked preferences"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "only applicants judged qualified enter the draw"},
+    {"id": "O2", "text": "After the 2023 Supreme Court ruling race cannot be weighted, so a weighted lottery cannot repair racial disadvantage", "resolved": true, "raised_by_paper": true, "how": "uses lawful race-neutral proxies (first-generation, income, adversity) that correlate with racial disadvantage"},
+    {"id": "O3", "ref": "OB-0248", "resolved": false, "raised_by_paper": true, "how": "lists candidate groups (first-generation, low-income, veterans) without a rule for choosing or sizing weights"},
+    {"id": "O4", "ref": "OB-2369", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Admissions favor the wealthy.", "where": "middle"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the threshold lottery (Schwartz, Sandel, the author's own 2022 post); hardship tickets were already in Schindele; the post-ruling race-neutral framing is a small update.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "The Dutch weighted lottery and MIT's no-preference admissions are reasonable parallels, though the Dutch case is presented as current.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Names possible weights but gives no threshold rule, weight sizes or draw procedure.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers merit and the legal bar on race, but not how weights are chosen or why colleges would adopt it.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short reflective column, personal and hedged, cites one study without naming it, ends with an appeal to lower stakes."}
+}

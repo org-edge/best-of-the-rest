@@ -1,0 +1,46 @@
+{
+  "source_id": "RS32", "scorer": "A", "read_depth": "full", "first_public": "2021-12-02", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Recruited athletes get up to four times the admission rate of similar non-athletes at elite colleges", "kind": "statistic", "use": "evidence that elite admissions favour the advantaged",
+     "verdict": "fits", "note": "Arcidiacono et al. found near-certain admission for recruited athletes and about fivefold odds for legacies at Harvard, so 'up to four times' is if anything cautious",
+     "sources": [{"url": "https://www.bls.gov/opub/mlr/2020/beyond-bls/preferential-treatment-for-admission-to-harvard.htm", "title": "BLS Monthly Labor Review: Preferential treatment for admission to Harvard", "date": "2020-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Elite colleges lack economic diversity", "kind": "empirical", "use": "the problem a lottery with hardship tickets would fix",
+     "verdict": "fits", "note": "Chetty et al.'s mobility report cards show bottom-quintile students are a small share at elite colleges",
+     "sources": [{"url": "https://www.nber.org/digest/sep17/colleges-vary-widely-promoting-upward-mobility", "title": "NBER Digest: Colleges vary widely in promoting upward mobility", "date": "2017-08-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "An admissions lottery with extra tickets for hardship would raise economic diversity and reduce application stress and cost", "kind": "causal", "use": "the main promised benefit",
+     "verdict": "unverifiable", "note": "No modelling or trial of the proposed ticket schedule is offered or found; plausible but untested", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Schwartz, Top colleges should select randomly from a pool of 'good enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "Same lottery among qualified applicants; not cited", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Sandel, The Tyranny of Merit (Harvard lottery among qualified applicants)", "url": "", "date": "2020-09", "relation": "Cited and engaged; proposes a lottery above a qualification bar; the post adds a ticket schedule, application cap and minimal application", "found_by": "snowball"},
+    {"id": "P3", "title": "Soares proposal for elite-college lottery among top-10% students (reported by Inside Higher Ed)", "url": "https://www.insidehighered.com/admissions/article/2017/07/24/article-renews-discussion-about-lottery-approach-elite-college", "date": "2017-07-23", "relation": "Lottery admissions with a grade threshold; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Dutch national weighted lottery for medical school places", "url": "https://link.springer.com/article/10.1007/s10459-017-9762-5", "date": "1975", "relation": "Operating weighted lottery among qualified applicants; not cited", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0881", "relation": "extends"},
+    {"id": "K2", "name": "Application cap with published minimum scores to end the admissions arms race", "description": "Limit each student to a few selective applications (UK-style five) and publish minimum grade and test thresholds so students apply only where eligible, cutting application inflation and consultant spending", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "UK UCAS five-choice application cap and Clearing of unfilled places", "kind": "institution", "apt": true, "note": "a working national system that caps applications and releases leftover places"},
+    {"id": "A2", "name": "Published minimum entry scores in European university admissions", "kind": "institution", "apt": true, "note": "common practice that makes eligibility transparent"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Elite admissions affects only about a hundred colleges and a small share of students, so reform matters little", "resolved": true, "raised_by_paper": true, "how": "the competitive climate set by elite schools shapes millions of other applicants"},
+    {"id": "O2", "text": "Tickets for hardship invite exaggerated or false claims of adversity", "resolved": false, "raised_by_paper": true, "how": "says only real obstacles count, with no verification method"},
+    {"id": "O3", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "published minimum GPA and test scores, specialised requirements and achievement tickets keep a merit floor"},
+    {"id": "O4", "ref": "OB-0248", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "ref": "OB-2329", "resolved": false, "raised_by_paper": true, "how": "concedes it will never happen and offers it as a provocation"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Elite college admissions is not fair, and everyone know it.", "where": "opening"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The lottery above a bar is Schwartz's and Sandel's idea; the post adds a concrete ticket schedule, a UK-style application cap and a minimal application, a new combination.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "UK five-choice cap with Clearing and European published minima are apt working parallels for the side measures, but no lottery precedent is used.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "A fairly complete design (cap, minima, ticket rules, minimal application, leftover seats) but no verification of hardship claims, governance or pilot path.", "refs": ["K1", "K2"]},
+    "resilience": {"score": 3, "reason": "Answers the scope and merit objections, but hardship gaming and who chooses ticket categories are left open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Personal, witty blog voice with Swiftian title, numbered proposal list, anecdotes, and an unrelated ducks-and-geese coda."}
+}

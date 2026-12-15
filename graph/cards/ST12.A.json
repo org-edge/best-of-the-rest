@@ -1,0 +1,187 @@
+{
+ "source_id": "ST12",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017",
+ "first_public_basis": "EJPR 56(3) 2017, DOI 10.1111/1475-6765.12195 (online-first date not found)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0281",
+   "use": "The roughly 3% positive response in the three Belgian cases is the puzzle the paper explains"
+  },
+  {
+   "id": "C2",
+   "text": "Acceptance of invitations is low across comparable mini-publics, around 6-7% for the Canadian citizens' assemblies versus about 20% for Deliberative Polls",
+   "kind": "statistic",
+   "use": "Shows the Belgian 3% is not an outlier, so the logics of non-participation matter for the whole field",
+   "verdict": "fits",
+   "note": "BC 2004: 1,715 responses to 23,034 letters (about 7%), consistent with the 5.7-7.4% the paper cites; DP figure not checked.",
+   "sources": [
+    {
+     "url": "https://newdemocracy.com.au/wp-content/uploads/2013/11/docs_ACPBook_ACP_Book_ch3_2pp.pdf",
+     "title": "Lubensky & Carson, Choose Me: The Challenges of National Random Selection (Australian Citizens' Parliament book, ch. 3)",
+     "date": "2013",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Willingness to deliberate is widespread and highest among those disaffected with partisan politics (Neblo et al. 2010)",
+   "kind": "empirical",
+   "use": "Contrary position the paper argues is incomplete: stated willingness differs from actual acceptance",
+   "verdict": "fits",
+   "note": "Neblo et al. abstract matches; the paper uses it accurately as the view it qualifies.",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/a/cup/apsrev/v104y2010i03p566-583_00.html",
+     "title": "Neblo et al., Who Wants To Deliberate - And Why? (APSR)",
+     "date": "2010",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Neblo, Esterling, Kennedy, Lazer & Sokhey, Who Wants To Deliberate - And Why? (APSR)",
+   "url": "https://ideas.repec.org/a/cup/apsrev/v104y2010i03p566-583_00.html",
+   "date": "2010",
+   "relation": "Quantitative study of willingness to deliberate; Jacquet adds qualitative reasons of actual decliners",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Hibbing & Theiss-Morse, Stealth Democracy",
+   "url": "",
+   "date": "2002",
+   "relation": "Conflict-avoidance account of non-participation; Jacquet's public-meeting avoidance and alienation logics overlap it",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Verba, Schlozman & Brady, Voice and Equality (civic voluntarism model)",
+   "url": "",
+   "date": "1995",
+   "relation": "General participation model (resources, engagement, recruitment); Jacquet's internal inefficacy and private-sphere logics map onto it",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0001",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "name": "Logics of non-participation in mini-publics",
+   "description": "Six reasons invitees decline lot-based forums: private-sphere priority, internal inefficacy, public-meeting avoidance, schedule conflict, political alienation and doubt about the forum's impact",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0203",
+   "apt": true,
+   "note": "One of the three studied cases"
+  },
+  {
+   "id": "A2",
+   "name": "G100 Grez-Doiceau (2014) and Climate Citizens Parliament, Province of Li\u00e8ge (2015)",
+   "kind": "case",
+   "apt": true,
+   "note": "Other two studied cases, local civic and provincial authority-led"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0023",
+   "apt": true,
+   "note": "Comparison of acceptance rates; DPs pay participants"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Thirty-four interviews chosen for diversity cannot show how common each logic is among decliners",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; frequencies are reported only as 'often' or 'less often'"
+  },
+  {
+   "id": "O2",
+   "text": "Payment or compensation would offset most reasons for declining",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named as a question for future comparative research, not tested"
+  },
+  {
+   "id": "O3",
+   "text": "Decliners' after-the-fact explanations may be socially desirable excuses rather than real causes",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Treats schedule conflict as a possible easy excuse and probes beneath it in long interviews"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the perceived output of such democratic innovations",
+   "where": "Findings"
+  },
+  {
+   "id": "Q2",
+   "text": "With no guarantee of effectiveness, it is not worth spending time for deliberating",
+   "where": "Interview extract"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "First qualitative typology of why invitees decline mini-publics (K2), extending participation theory (P3) and stealth-democracy arguments (P2) and qualifying Neblo's willingness findings (P1).",
+   "refs": [
+    "K2",
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Built on three real Belgian mini-publics of different scale and origin, with acceptance rates compared against other designs.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Explains declines but offers only light remedies (communicate impact; test incentives); no recruitment design.",
+   "refs": [
+    "Q1",
+    "O2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles the excuse problem, but leaves sample generalisability and the payment alternative open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Careful qualitative-methods prose with interview extracts; plain, moderately long sentences, no drama; some non-native phrasing."
+ }
+}

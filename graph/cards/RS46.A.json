@@ -1,0 +1,159 @@
+{
+ "source_id": "RS46",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2011-08-16",
+ "first_public_basis": "Equality by Lot post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Stone's The Luck of the Draw explains the proper use of lotteries by a single 'sanitizing effect': a lottery keeps reasons, especially bad ones, out of the decision",
+   "kind": "empirical",
+   "use": "The thesis the review critiques",
+   "verdict": "fits",
+   "note": "NDPR's review of the book states the same thesis and Stone's test of bad reasons blocked versus good reasons excluded",
+   "sources": [
+    {
+     "url": "https://ndpr.nd.edu/news/the-luck-of-the-draw-the-role-of-lotteries-in-decision-making/",
+     "title": "NDPR review of Stone, The Luck of the Draw",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Dowlen treats sortition's value as protecting selection from subversion by faction and corruption, not as a form of representation",
+   "kind": "empirical",
+   "use": "Places Stone in the anti-corruption lineage the review argues is incomplete",
+   "verdict": "fits",
+   "note": "Dowlen's 2009 Political Studies abstract frames sortition as protecting selection from partisan subversion",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/a/bla/polstu/v57y2009i2p298-315.html",
+     "title": "Dowlen, Sortition and liberal democracy: a reconsideration (Political Studies)",
+     "date": "2009-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "A lottery's protection against corruption lasts only until the draw; afterwards allotted members, free of re-election and party discipline, can be corrupted",
+   "kind": "causal",
+   "use": "Main reason the sanitizing principle is called a weak basis for sortition",
+   "verdict": "unverifiable",
+   "note": "An argument rather than evidence; no comparative data found on corruption of allotted versus elected members",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Goodwin, Justice by Lottery",
+   "date": "1992",
+   "relation": "Earlier lottery-justice theory the review says Stone overlaps",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Dowlen, The Political Potential of Sortition",
+   "date": "2008",
+   "relation": "Arational 'blind break' account of sortition; the review contrasts it with descriptive representation",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Elster, Solomonic Judgements: Studies in the Limitations of Rationality",
+   "date": "1989",
+   "relation": "Classic account of lotteries as a response to indeterminacy and partiality",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Sanitizing effect of lotteries (Stone)",
+   "description": "A lottery is justified when keeping bad reasons (partiality, corruption) out of an allocation outweighs excluding good reasons",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0002",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Stratified or quota sampling could give descriptive representation without randomness",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Only random selection copes with the combinatorial number of relevant traits"
+  },
+  {
+   "id": "O2",
+   "text": "Athenian practice guarded against corruption after the draw (scrutiny, audits, short terms), so the sanitizing protection can be extended beyond the draw",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Raised only in reader comments"
+  },
+  {
+   "id": "O3",
+   "text": "A statistically representative sample mirrors the population but need not represent its interests or the general will",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Debated in comments with no resolution in the review"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the Lottery Principle only applies before the draw",
+   "where": "critique"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A fresh critique of Stone: descriptive representation is a positive function the sanitizing principle cannot explain, and the protection ends at the draw; builds on Goodwin and Dowlen.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "No working precedents in the review itself; it rests on readings of Stone and Dowlen.",
+   "refs": [
+    "C2",
+    "P2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "A conceptual critique that proposes no institution; the post-draw corruption point is asserted, not modelled.",
+   "refs": [
+    "Q1",
+    "C3"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the stratified-sampling objection but leaves the Athenian safeguards and interest-representation objections open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Dense academic book review with British spelling, parenthetical asides and a firm closing judgement."
+ }
+}

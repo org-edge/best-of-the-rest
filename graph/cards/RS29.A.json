@@ -1,0 +1,43 @@
+{
+  "source_id": "RS29", "scorer": "A", "read_depth": "full", "first_public": "2020-10-10", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Robert Hogan estimates the base rate of incompetent leadership at 65 to 75 percent", "kind": "statistic", "use": "shows current selection of leaders fails, so a lottery would lose little",
+     "verdict": "overstated", "note": "Hogan's own firm summarised ten published estimates as 30-67% with a base rate of about 50%; 65-75% is the top of older estimates",
+     "sources": [{"url": "https://info.hoganassessments.com/blog/bad-management-and-its-consequences", "title": "Hogan Assessments, Bad management and its consequences", "date": "2008-06-02", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "In the 2016 Women in the Workplace survey only about 40% of women and slightly over half of men wanted to be a top executive", "kind": "statistic", "use": "argues capable people opt out of leadership because of how it is selected",
+     "verdict": "fits", "note": "40% of women and 56% of men; the survey links this to stress and pressure, not to selection methods, so the causal reading is the author's",
+     "sources": [{"url": "https://www.mentalfloss.com/article/86977/women-are-less-interested-men-becoming-top-bosses", "title": "Mental Floss on Women in the Workplace 2016", "date": "2016-10-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Lottery-selected student councils in Bolivia drew more volunteers than elections and did not lower leadership quality", "kind": "empirical", "use": "the only evidence that lot-selection works in practice",
+     "verdict": "unverifiable", "note": "Democracy In Practice describes the programme but the pages read report no volunteer counts or quality measures and no independent evaluation",
+     "sources": [{"url": "https://www.opendemocracy.net/en/reinventing-student-government-in-bolivia-democracy-in-practice/", "title": "Reinventing student government in Bolivia", "date": "2016-11-18", "stance": "context", "read": true},
+                 {"url": "https://www.newdemocracy.com.au/2016/11/30/student-powered-democratic-experimentation-democracy-in-practice-usa-bolivia", "title": "newDemocracy: Student-powered democratic experimentation", "date": "2016-11-30", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Boyle, Proposed Social Invention: Random Selection", "url": "https://www.conallboyle.com/lottery/SocialInvention_Randomselection.pdf", "date": "1987-05-13", "relation": "Proposes lottery hiring above published minimum criteria to remove bias; Millerd adds only the corporate entry-level setting and redirecting saved recruiting budget", "source_ref": "RS27", "found_by": "graph"},
+    {"id": "P2", "title": "Schwartz, Top colleges should select randomly from a pool of 'good enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "Same good-enough-pool lottery logic applied to admissions", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0881", "relation": "extends"},
+    {"id": "K2", "ref": "K-0002", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "kind": "institution", "apt": true, "note": "Athens filled offices by lot; a fair if distant parallel to filling roles"},
+    {"id": "A2", "name": "Democracy In Practice lottery-selected student councils (Bolivia)", "kind": "case", "apt": true, "note": "a real use of lot to fill leadership roles, though unevaluated"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "cut-off criteria (experience, GPA, technical skill) keep a merit floor"},
+    {"id": "O2", "text": "Managers and existing staff will resist hires unlike those they usually choose", "resolved": false, "raised_by_paper": true, "how": "accepted as a trade-off"},
+    {"id": "O3", "ref": "OB-2331", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-2330", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Lottery hiring above minimum criteria was proposed by Boyle in 1987; the corporate entry-level setting and budget redirection are small additions.", "refs": ["P1", "K1"]},
+    "anchoring": {"score": 3, "reason": "Athenian lot and the Bolivian student councils are reasonable parallels, though neither is evaluated hiring.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Opt-in pool, cut-off criteria, livestreamed draw and redirected budget are sketched; no evaluation design, legal check or role-fit handling.", "refs": ["K1"]},
+    "resilience": {"score": 2, "reason": "Only the merit objection is answered; resistance is accepted, and job fit and bias in cut-offs are not raised.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Chatty newsletter voice, first person, short sections, exclamation in the title, mixed with unrelated news items."}
+}

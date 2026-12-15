@@ -1,0 +1,43 @@
+{
+  "source_id": "ST16", "scorer": "A", "read_depth": "full", "first_public": "2022", "first_public_basis": "NeurIPS 2022 proceedings (no earlier preprint found)",
+  "claims": [
+    {"id": "C1", "ref": "CL-2478", "use": "The fairness-representation tension under quotas that motivates a formal test of whether uniform lotteries can be both"},
+    {"id": "C2", "text": "Uniform random selection gives constant-factor representation (q-cost) for k/2 < q <= k - Omega(k), while for q <= k/2 no algorithm much fairer than q/k can guarantee any representation", "kind": "empirical", "use": "The headline answer: when sortition is and is not both fair and representative",
+     "verdict": "unverifiable", "note": "Formal theorems proved in the paper; no independent check found as of 2022.",
+     "sources": [{"url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/165bbd0a0a1b9470ec34d5afec582d2e-Abstract.html", "title": "Is Sortition Both Representative and Fair? (NeurIPS 2022 abstract page)", "date": "2022", "stance": "context", "read": false}]},
+    {"id": "C3", "text": "On metrics built from the Adult and UK European Social Survey data, uniform selection achieves representation above 55% for q > k/2", "kind": "statistic", "use": "Empirical support that uniform sortition is representative in practice",
+     "verdict": "unverifiable", "note": "Authors' synthetic-metric experiments; metrics are constructed, not real opinion distances; no replication found.",
+     "sources": [{"url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/165bbd0a0a1b9470ec34d5afec582d2e-Abstract.html", "title": "Is Sortition Both Representative and Fair? (NeurIPS 2022 abstract page)", "date": "2022", "stance": "context", "read": false}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Chamberlin & Courant, Representative deliberations and representative decisions: proportional representation and the Borda rule (APSR)", "url": "", "date": "1983", "relation": "Committee selection minimising each voter's distance to a representative; the paper adds the fairness (selection-probability) constraint and q-th-closest cost", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Chen, Fain, Lyu & Munagala, Proportionally fair clustering (ICML)", "url": "", "date": "2019", "relation": "Core-style proportional representation in metric clustering; the paper ties such representation to random selection", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Flanigan et al., Fair algorithms for selecting citizens' assemblies (Nature)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/", "date": "2021-08", "relation": "Fairness under descriptive quotas; this paper replaces quotas with metric representation", "found_by": "terms"},
+    {"id": "P4", "title": "Boosting Sortition via Proportional Representation (arXiv 2406.00913)", "url": "https://arxiv.org/pdf/2406.00913", "date": "2024-06", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0080", "relation": "extends"},
+    {"id": "K2", "name": "Metric (q-cost) representation of a sortition panel", "description": "Represent people as points in a metric space and judge a panel by each person's distance to their q-th closest member, then ask what representation is achievable at a given minimum selection probability", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "European Social Survey and Adult census data used as population proxies", "kind": "analogy", "apt": true, "note": "Real survey populations, but distances are synthetic constructions"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Practitioners cannot observe people's positions in an opinion metric, so q-cost representation cannot be measured or targeted in real selection", "resolved": false, "raised_by_paper": true, "how": "Acknowledges synthetic metrics and lists open questions; no elicitation method"},
+    {"id": "O2", "ref": "OB-0150", "resolved": false, "raised_by_paper": false, "how": "Analysis assumes the whole population is selectable; volunteer self-selection is not modelled"},
+    {"id": "O3", "text": "Worst-case q-cost bounds may not reflect what makes a panel legitimate to the public, which practitioners measure by demographic quotas", "resolved": false, "raised_by_paper": true, "how": "Positions the model as complementary to quota approaches without comparing them experimentally"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Uniformly random selection is perfectly fair, but is it representative?", "where": "Abstract"},
+    {"id": "Q2", "text": "uniform selection achieves representation consistently greater than 55%.", "where": "Experiments"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "A new formal notion of panel representation (K2) combined with selection-probability fairness, extending committee-representation (P1) and proportional-clustering (P2) ideas to sortition.", "refs": ["K2", "P1", "P2", "P3"]},
+    "anchoring": {"score": 2, "reason": "Linked to real assemblies only by motivation; evaluated on synthetic metrics over survey data, not on any working panel.", "refs": ["A1"]},
+    "mechanism": {"score": 3, "reason": "Clear algorithms and bounds (uniform selection, random replacement), but the key part for practice, how to obtain the metric, is missing.", "refs": ["K2", "O1"]},
+    "resilience": {"score": 2, "reason": "Names the synthetic-metric and quota-comparison limits but resolves none, and ignores pool self-selection.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Theory-CS paper: definitions, theorems, proofs, plots; terse motivation, rhetorical question in abstract only."}
+}

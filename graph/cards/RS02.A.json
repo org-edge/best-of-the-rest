@@ -1,0 +1,40 @@
+{
+  "source_id": "RS02", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-08-30", "first_public_basis": "mBio letter publication date (mBio.01369-16)",
+  "claims": [
+    {"id": "C1", "text": "As of 2016 only one research funder, the Health Research Council of New Zealand, had used a lottery to allocate grants", "kind": "empirical",
+     "use": "frames lotteries as untried and resisted, motivating the political argument",
+     "verdict": "fits", "note": "HRC Explorer Grants began in 2013; Volkswagen Foundation and SNSF followed only from 2017-2018, per the HRC's own later account",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery (mBio)", "date": "2016-04-12", "stance": "supports", "read": true},
+                 {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6996170", "title": "Liu et al., The acceptability of using a lottery to allocate research funding (HRC history of Explorer Grants)", "date": "2020-02-03", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Earlier studies of the effect of research funding on careers were observational and open to confounding, so a funding lottery offers the first clean test", "kind": "causal",
+     "use": "the research-opportunity half of the letter rests on lotteries filling a gap no other design fills",
+     "verdict": "overstated", "note": "Jacob and Lefgren (2011) already used a quasi-experimental discontinuity at the NIH payline; randomisation is cleaner but not the only credible design",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156466", "title": "Jacob and Lefgren, The impact of research grant funding on scientific productivity (J Public Econ)", "date": "2011-10", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Australian funding agencies consulted by Barnett's team reacted very negatively to a lottery, one saying it would make the agency look unsure", "kind": "empirical",
+     "use": "the evidence for the political problem the letter names",
+     "verdict": "unverifiable", "note": "first-hand anecdote with no published record", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Cullen, Jacob and Levitt, The effect of school choice: evidence from randomized lotteries (Econometrica)", "url": "", "date": "2006", "relation": "Established use of oversubscription lotteries as natural experiments; the letter applies the same logic to grant lotteries", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Jacob and Lefgren, The impact of research grant funding on scientific productivity", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156466", "date": "2007-10", "relation": "Quasi-experimental estimate of the effect of NIH funding (NBER w13519, 2007); the letter does not cite it", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04-12", "relation": "The proposal the letter responds to", "source_ref": "RS01", "found_by": "terms"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0368", "relation": "extends"}, {"id": "K2", "ref": "K-0367", "relation": "describes"}],
+  "precedents": [{"id": "A1", "ref": "PR-0589", "apt": true, "note": "the only operating funding lottery and the basis for the proposed trial"}],
+  "objections": [
+    {"id": "O1", "text": "Agencies and politicians see a funding lottery as an admission that they cannot assess proposals, so it is politically unpalatable", "resolved": false, "raised_by_paper": true, "how": "calls for better communication but gives no strategy or evidence it would work"},
+    {"id": "O2", "text": "Small lottery cohorts and long lags make randomised studies of funding effects underpowered and slow", "resolved": false, "raised_by_paper": true, "how": "acknowledged (at least a decade) but not addressed"},
+    {"id": "O3", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "points to repeated failures to rank proposals reliably"}
+  ],
+  "quotes": [{"id": "Q1", "text": "What is the impact of funding on a researcher's career?", "where": "research opportunities"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Using grant lotteries as natural experiments applies the well-established school-lottery design to research funding; a useful new application, not a new mechanism.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "One apt, directly relevant precedent (HRC Explorer Grants, being followed by the author's group); no wider parallels drawn.", "refs": ["A1"]},
+    "mechanism": {"score": 2, "reason": "The trial idea names outcomes (publications, citations, later funding) but no design, sample or analysis plan; the political fix is only 'communicate better'.", "refs": ["Q1", "O1"]},
+    "resilience": {"score": 2, "reason": "Names the political and power problems but resolves neither.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, plain letter with a first-person anecdote; human-typical."}
+}

@@ -1,0 +1,46 @@
+{
+  "source_id": "RS39", "scorer": "A", "read_depth": "full", "first_public": "2021-02-11", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The Specialty Coffee Association switched its Sensory Summit scholarships to random selection to avoid biased judgements of deservingness", "kind": "precedent", "use": "the industry example that grounds the proposal",
+     "verdict": "fits", "note": "podcast notes confirm scholarships were entered into a lottery and the application process dropped",
+     "sources": [{"url": "https://play.fountain.fm/episode/2AaUiufznf1y4M4AasQ6", "title": "Boss Barista ep. 138, On Lotteries and Scholarships with Mansi Chokshi", "date": "2021-02-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "In Bolivia, Democracy in Practice's lottery-selected student councils drew more students' interest and pursued more varied issues", "kind": "empirical", "use": "evidence that lotteries widen participation",
+     "verdict": "overstated", "note": "case record shows more representative councils and projects beyond fundraising, but does not report more interest in serving",
+     "sources": [{"url": "https://participedia.net/case/4196", "title": "Participedia case: Democracy in Practice student government lotteries, Cochabamba", "date": "2014", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "A modified lottery (baseline merit review, then random selection) can improve the diversity of funded applicants", "kind": "causal", "use": "the design the post adopts",
+     "verdict": "fits", "note": "accurately reports Fang and Casadevall's argument; it is a proposal, not tested evidence",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery (mBio)", "date": "2016-04-12", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Early lucky breaks compound into later advantage (Matthew effect), which merit framing hides", "kind": "causal", "use": "why merit-based awards reproduce existing advantage",
+     "verdict": "fits", "note": "well-documented cumulative advantage, e.g. near-threshold grant winners gaining more later funding; mixed in some areas",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Matthew_effect", "title": "Matthew effect (Wikipedia)", "date": "1968", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "same design; the post applies it to scholarships and hiring in specialty coffee", "found_by": "terms"},
+    {"id": "P2", "title": "Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "same good-enough pool plus lottery", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Merton, The Matthew Effect in Science", "url": "", "date": "1968", "relation": "the cumulative-advantage premise", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "extends"},
+    {"id": "K2", "name": "Cumulative advantage (Matthew effect)", "description": "Early success or luck compounds into later advantage, so outcomes overstate differences in underlying merit", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "SCA Sensory Summit scholarship lottery (2021)", "kind": "case", "apt": true, "note": "direct industry use of a lottery for awards"},
+    {"id": "A2", "name": "Democracy in Practice lottery student councils, Bolivia (2014-)", "kind": "case", "apt": true, "note": "sortition in school governance"},
+    {"id": "A3", "name": "US Coffee Championships unconscious-bias training for judges", "kind": "case", "apt": true, "note": "contrast case: debiasing one stage leaves earlier selection untouched"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Pure lotteries ignore the need for minimum competence", "resolved": true, "raised_by_paper": true, "how": "keeps a baseline qualification before the draw"},
+    {"id": "O2", "text": "It is unclear how far lotteries fit hiring, promotion and funding, where roles differ", "resolved": false, "raised_by_paper": true, "how": "left open"},
+    {"id": "O3", "ref": "OB-2322", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the modified-lottery design it cites and applies it informally to coffee-industry awards and hiring.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt real cases (SCA scholarship lottery, Bolivian student councils), though small and anecdotal.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Baseline then random draw, with stated values, but no detail on setting the floor or where it applies.", "refs": ["C3", "O2"]},
+    "resilience": {"score": 2, "reason": "Handles the competence floor; scope and the quality-above-the-bar objection remain open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Personal newsletter voice, first person, link-heavy, open about uncertainty."}
+}

@@ -1,0 +1,157 @@
+{
+ "source_id": "RS48",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-09-09",
+ "first_public_basis": "University of Groningen Library blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2318",
+   "use": "Panels reviewing the same proposals reached different decisions, showing randomness already in peer review"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-2331",
+   "use": "Shows the mechanism has been tested and adopted"
+  },
+  {
+   "id": "C3",
+   "text": "Applicants generally accepted SNSF lottery decisions, and reviewers' initial doubts gave way to trust with experience",
+   "kind": "empirical",
+   "use": "Answers the legitimacy and reputation objection",
+   "verdict": "fits",
+   "note": "SNSF's own evaluation reports general acceptance; self-reported by the funder, with no independent survey figures given",
+   "sources": [
+    {
+     "url": "https://snf.ch/en/JyifP2I9SUo8CPxI/news/news-210331-drawing-lots-as-a-tie-breaker",
+     "title": "SNSF: Drawing lots as a tie-breaker",
+     "date": "2021-03-31",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Fang and Casadevall, Research Funding: The Case for a Modified Lottery (mBio)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "date": "2016-04",
+   "relation": "Lottery among meritorious proposals; SNSF limits it to an indistinguishable middle band",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects",
+   "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html",
+   "date": "2007",
+   "relation": "Lottery among middle-ranked projects",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Roumbanis, Blind luck: could lotteries be a more efficient mechanism for allocating research funds than peer review?",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2019/12/11/blind-luck-could-lotteries-be-a-more-efficient-mechanism-for-allocating-research-funds-than-peer-review",
+   "date": "2019-12-11",
+   "relation": "Argues the general case; this interview reports an operating scheme",
+   "source_ref": "RS41",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0367",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0591",
+   "apt": true,
+   "note": "The interview's subject"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0789",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Lots are drawn only after full assessment, as a last-resort tie-breaker among indistinguishable proposals"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0793",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "A committee separate from the evaluation sets the cut-off and eligibility, with a Bayesian ranking method in development"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-2307",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Panellists feared reputational harm; answered only with growing trust anecdotes"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-2309",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Acceptance evidence is the funder's own and not independently surveyed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "we apply RS only as a last resort or \u2018tie-breaker\u2019",
+   "where": "interview"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Reports an operating version of a long-proposed partial lottery; the separate cut-off committee and filmed draw are procedural refinements.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in the funder's own piloted and extended scheme.",
+   "refs": [
+    "A1",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Full procedure: two reviewers, triage, ranking, separate cut-off committee, documented draw, disclosure to applicants, and pilot-then-extend.",
+   "refs": [
+    "Q1",
+    "C2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the merit and cut-off objections; reputational doubts and reliance on self-reported acceptance remain.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain Q&A interview; institutional register, no rhetorical devices."
+ }
+}

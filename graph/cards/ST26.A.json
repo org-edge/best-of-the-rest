@@ -1,0 +1,48 @@
+{
+  "source_id": "ST26", "scorer": "A", "read_depth": "full", "first_public": "2026-07-15", "first_public_basis": "date printed on DemocracyNext paper PDF",
+  "claims": [
+    {"id": "C1", "text": "Over 1,000 citizens' assemblies have run worldwide, more than two-thirds at local or regional level, about 25 of them institutionalised (OECD)", "kind": "statistic",
+     "use": "Establishes that the local level is where assemblies happen and that permanence is the next frontier",
+     "verdict": "overstated", "note": "OECD's latest published count (Government at a Glance 2025) is 716 cases 1979-2023 with 70% local/regional in 2021-23 and 19 permanent; local share fits but 'over 1,000' outruns the OECD figures it cites",
+     "sources": [{"url": "https://www.oecd.org/en/publications/2025/06/government-at-a-glance-2025_70e14c6c/full-report/citizen-participation-and-deliberation_52b90285.html", "title": "OECD Government at a Glance 2025: Citizen participation and deliberation", "date": "2025-06", "stance": "context", "read": true},
+                 {"url": "https://www.peoplepowered.org/resources-content/oecd-deliberative-democracy-database", "title": "People Powered: OECD deliberative democracy database (600+ cases, updated 2023)", "date": "2025-05", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "The Deschutes County youth homelessness assembly (2024) saw 16 of its 22 recommendations addressed and spawned a nonprofit", "kind": "empirical",
+     "use": "Main evidence that city assemblies run with follow-up produce real uptake",
+     "verdict": "unverifiable", "note": "Only independent count found: county commissioners endorsed 8 of 22 recommendations; DemocracyNext's own Oct 2025 update gives no count; 'addressed' undefined",
+     "sources": [{"url": "https://ktvz.com/?p=1515312", "title": "KTVZ: Deschutes commissioners support eight of 22 assembly recommendations", "date": "2025", "stance": "context", "read": true},
+                 {"url": "https://demnext.substack.com/p/a-year-of-action-in-deschutes-county", "title": "DemocracyNext: A year of action in Deschutes County", "date": "2025-10-23", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-0191", "use": "Paris, Ostbelgien and Brussels standing bodies show permanence is feasible"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "OECD, Eight ways to institutionalise deliberative democracy (Public Governance Policy Paper 12)", "url": "https://www.oecd.org/governance/innovative-citizen-participation/icp-institutionalising%20deliberation.pdf", "date": "2021-12", "relation": "Same thesis (move from one-off to standing/legally required assemblies) and same models; ST26 adds city-programme evidence and an ecosystem-capacity route", "found_by": "institution"},
+    {"id": "P2", "title": "OECD, Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave", "url": "https://www.oecd.org/en/publications/innovative-citizen-participation-and-new-democratic-institutions_339306da-en.html", "date": "2020-06", "relation": "Database and good-practice principles; already argues for institutionalisation", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0003", "relation": "extends"},
+    {"id": "K2", "name": "Ecosystem-first institutionalisation of local assemblies", "description": "Build local practitioner capacity, independent evaluation, follow-up mechanisms (MoUs, 6- and 12-month committees, budget lines) and funding before the first assembly so that one-off city assemblies can become standing institutions", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0914", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0002", "apt": true, "note": "Standing sortition council anchored in law"},
+    {"id": "A2", "ref": "PR-0030", "apt": true, "note": "City-level standing assembly"},
+    {"id": "A3", "ref": "PR-1033", "apt": true, "note": "Brussels deliberative committees with citizen members"},
+    {"id": "A4", "name": "DemocracyNext Cities Programme assemblies (Deschutes, Vilnius, Esch-sur-Alzette, Kerewan)", "kind": "case", "apt": true, "note": "Four documented local pilots with budgets, response rates and follow-up"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0001", "resolved": false, "raised_by_paper": true, "how": "Formal follow-up committees and MoUs proposed, but recommendations stay advisory and uptake evidence is thin"},
+    {"id": "O2", "text": "Partisan attacks on assemblies as biased undermine them in polarised localities", "resolved": true, "raised_by_paper": true, "how": "Cross-party buy-in before launch plus independent local academic evaluation, shown in Deschutes"},
+    {"id": "O3", "ref": "OB-0714", "resolved": true, "raised_by_paper": true, "how": "Phased model: philanthropy funds ecosystem and first assembly, government funds later ones; costed at about $500k plus $200k"},
+    {"id": "O4", "ref": "OB-0036", "resolved": false, "raised_by_paper": false, "how": "Response rates of 2.5-6% reported but self-selection effects not analysed; stratification only"},
+    {"id": "O5", "text": "Permanence that depends on a new municipal majority or external NGO funding can be undone by the next council", "resolved": false, "raised_by_paper": false, "how": "Paper urges legal anchoring but none of its four cases has yet achieved it"}
+  ],
+  "quotes": [{"id": "Q1", "text": "It needs to be approached like a marathon, not a sprint.", "where": "lessons"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Core thesis and models restate the OECD 2021 institutionalisation paper; the ecosystem-first sequencing and city evidence are an incremental addition.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (Ostbelgien, Paris, Brussels) plus four documented pilots.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Concrete, costed path: co-design, follow-up committees at 6 and 12 months, budget hooks, local evaluation and a funding handover, tested in pilots; the final step to legal permanence is left open.", "refs": ["Q1", "A4", "K2"]},
+    "resilience": {"score": 3, "reason": "Answers partisan-bias and funding objections, but uptake, self-selection and reversibility remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Practitioner report: plain, case-heavy, numbered lessons, upbeat advocacy tone with few rhetorical devices."}
+}

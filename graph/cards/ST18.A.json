@@ -1,0 +1,56 @@
+{
+  "source_id": "ST18", "scorer": "A", "read_depth": "full",
+  "first_public": "2012", "first_public_basis": "La Vie des idées French original (2012, after the 15 Feb 2012 Collège de France seminar); English Books & Ideas translation 5 June 2012",
+  "claims": [
+    {"id": "C1", "text": "Lot disappeared from politics after the 17th-18th century revolutions mainly because the concept of the representative sample did not exist until the late 19th century", "kind": "causal",
+     "use": "Core historical thesis: explains both the eclipse of lot and its revival via polling",
+     "verdict": "overstated", "note": "Kiaer's representative method dates from 1895 and random sampling from Bowley (1906-12), so the timing fits; but calling it the decisive factor is stretched, since Venetian and Florentine lot served anti-factional ends that did not depend on representativeness",
+     "sources": [{"url": "https://www150.statcan.gc.ca/n1/pub/12-001-x/2013002/article/11883/section2-eng.htm", "title": "Three controversies in the history of survey sampling (Statistics Canada, Survey Methodology)", "date": "2013-12", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Iceland convened a 2009 assembly of about 1,200 randomly chosen citizens plus a few hundred others, repeated in 2010, and elected a 25-member constitutional body from 523 candidates", "kind": "precedent",
+     "use": "Lead contemporary example of lot feeding constitutional reform",
+     "verdict": "fits", "note": "2009 assembly: about 1,200 random plus 300 representatives; November 2010 assembly of 950 random citizens; 25 delegates elected from 522 candidates (523 is a one-off discrepancy)",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/2010%E2%80%932013_Icelandic_constitutional_reform", "title": "2010-2013 Icelandic constitutional reform (living encyclopedia page reporting 2009-2011 events)", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0148", "use": "BC Citizens' Assembly sent an electoral reform proposal to a 2005 referendum"},
+    {"id": "C4", "ref": "CL-0022", "use": "Claims social science broadly corroborates ordinary citizens' deliberative competence"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Bernard Manin, The Principles of Representative Government", "url": "https://doi.org/10.1017/CBO9780511659935", "date": "1997", "relation": "Explains the eclipse of lot by consent theory and elite preference; Sintomer adds the representative-sample explanation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Yves Sintomer, Le pouvoir au peuple: jurys citoyens, tirage au sort et démocratie participative", "url": "https://www.editionsladecouverte.fr/le_pouvoir_au_peuple-9782707153388", "date": "2007", "relation": "Author's own book already makes the representative-sample argument and the survey of mini-publics; the essay condenses it", "found_by": "snowball"},
+    {"id": "P3", "title": "James Fishkin, Democracy and Deliberation", "url": "https://yalebooks.yale.edu/book/9780300051636/democracy-and-deliberation/", "date": "1991", "relation": "Statistical microcosm plus deliberation as the modern justification of random selection", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Lyn Carson and Brian Martin, Random Selection in Politics", "url": "https://www.bmartin.cc/pubs/99rsip/", "date": "1999", "relation": "Earlier survey of citizen juries, consensus conferences and proposals to institutionalise lot", "found_by": "terms"},
+    {"id": "P5", "title": "Yves Sintomer, From deliberative to radical democracy? Sortition and politics in the twenty-first century", "url": "https://doi.org/10.1177/0032329218789888", "date": "2018-09", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0002", "relation": "extends"},
+    {"id": "K2", "ref": "K-0001", "relation": "describes"},
+    {"id": "K3", "name": "Representative-sample explanation of the eclipse and revival of lot", "description": "Political lot lost out to election because pre-statistical thinking saw it as arbitrary; the late-19th-century idea of the representative sample (and polling) made random selection legible again as a microcosm of the people", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "apt": true, "note": "Athenian lot and rotation as the original model"},
+    {"id": "A2", "ref": "PR-0130", "apt": true, "note": "Florentine lot among rotating officials"},
+    {"id": "A3", "ref": "PR-1394", "apt": true, "note": "Iceland assemblies and constitutional council"},
+    {"id": "A4", "ref": "PR-0021", "apt": true, "note": "Assembly whose proposal went to referendum"},
+    {"id": "A5", "ref": "PR-0023", "apt": true, "note": "Fishkin's polls as a mini-public device"},
+    {"id": "A6", "ref": "PR-1647", "apt": true, "note": "Danish consensus conferences from the late 1980s"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0795", "resolved": false, "raised_by_paper": true, "how": "Unequal speaking ability noted; equality said never to be perfect"},
+    {"id": "O2", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "Accountability of allotted citizens raised as an open question"},
+    {"id": "O3", "ref": "OB-0001", "resolved": false, "raised_by_paper": true, "how": "Notes recommendations rejected in several experiments; answers only that lot must be legally institutionalised"},
+    {"id": "O4", "ref": "OB-0011", "resolved": false, "raised_by_paper": true, "how": "Black box of deliberation and possible entrenchment acknowledged, not answered"},
+    {"id": "O5", "ref": "OB-0034", "resolved": false, "raised_by_paper": false, "how": "Who would legislate lot into place against incumbent interests is not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "tends to be broadly corroborated", "where": "justifications section, on citizens' deliberative capacity"},
+    {"id": "Q2", "text": "have yet to be demonstrated", "where": "objections, on deliberation's effects on individuals"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Condenses the author's 2007 book; the representative-sample thesis is his own earlier contribution, and the survey of devices and justifications follows Manin, Fishkin and Carson and Martin.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+    "anchoring": {"score": 4, "reason": "Many apt working precedents across ancient, Renaissance and contemporary cases, though they are listed rather than analysed for what made them work.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 2, "reason": "Calls for legal institutionalisation and combining lot with elections but gives no design, powers or pathway.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Lists the main objections candidly but resolves none; adoption by incumbents is not discussed.", "refs": ["O1", "O2", "O3", "O4", "O5", "Q2"]}
+  },
+  "style": {"description": "Measured academic essay, long paragraphs, enumerated justifications and objections, translated French register; little drama."}
+}

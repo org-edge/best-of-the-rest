@@ -1,0 +1,49 @@
+{
+  "source_id": "ST03", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-11", "first_public_basis": "Irish Political Studies online first 1 Nov 2018 (accepted manuscript dated 7 Oct 2018)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0001", "use": "Shows the Assembly linked to a referendum outcome, the core of the 'systematizing' case"},
+    {"id": "C2", "text": "Ireland's 2012-14 Convention on the Constitution, which included randomly selected citizens, recommended the same-sex marriage referendum that the government then held in 2015", "kind": "empirical",
+     "use": "Second leg of the claim that Ireland is the first country to link two successive mini-publics to referendums",
+     "verdict": "fits", "note": "Government accepted the Convention's recommendation on 5 Nov 2013 and committed to a referendum by mid-2015",
+     "sources": [{"url": "https://www.oireachtas.ie/en/debates/debate/dail/2013-12-17/27/", "title": "Dail debate: Third Report of the Constitutional Convention - Same-Sex Marriage", "date": "2013-12-17", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The 2016-18 Citizens' Assembly suffered high turnover (152 members recruited over 15 months) and seven late replacements were not randomly recruited", "kind": "empirical",
+     "use": "Key evidence of the limits of the model as run (no honoraria, long duration)",
+     "verdict": "fits", "note": "RTE reports a Red C recruiter used family and friends to select seven replacement members recruited in December 2017",
+     "sources": [{"url": "https://www.rte.ie/news/ireland/2018/0222/942598-citizens-assembly", "title": "RTE: Citizens' Assembly recruitment irregularity", "date": "2018-02-22", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Apart from abortion, the Assembly's recommendations (ageing, climate, referendums, fixed-term parliaments) had drawn no government response", "kind": "empirical",
+     "use": "Shows weak uptake, qualifying how far deliberation has been systematized",
+     "verdict": "superseded", "note": "True at October 2018; in 2019 a Joint Committee on Climate Action reported, the Dail declared a climate emergency and a Climate Action Plan followed, and a written response on ageing was given",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Citizens%27_Assembly_(Ireland)", "title": "Wikipedia: Citizens' Assembly (Ireland)", "date": "2019-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mansbridge et al., A systemic approach to deliberative democracy (in Parkinson & Mansbridge, Deliberative Systems)", "url": "", "date": "2012", "relation": "Supplies the systemic frame; the article applies it descriptively to Ireland's sequence of mini-publics and referendums", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Farrell, The 2013 Irish Constitutional Convention: a bold step or a damp squib? (in Comparative Reflections on 75 Years of the Irish Constitution)", "url": "", "date": "2013", "relation": "Earlier evaluation of the first Irish mini-public by the same lead author", "found_by": "snowball"},
+    {"id": "P3", "title": "Fournier, van der Kolk, Carty, Blais & Rose, When Citizens Decide: Lessons from Citizen Assemblies on Electoral Reform", "url": "", "date": "2011", "relation": "Prior comparative evaluation of BC, Ontario and Dutch assemblies linked to referendums or government decisions", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0007", "relation": "extends"},
+    {"id": "K2", "ref": "K-0003", "relation": "describes"},
+    {"id": "K3", "ref": "K-0001", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0001", "kind": "institution", "apt": true, "note": "Subject of the study"},
+    {"id": "A2", "name": "Irish Convention on the Constitution (2012-14)", "kind": "institution", "apt": true, "note": "Mixed body of 66 random citizens and 33 politicians that led to the 2015 marriage referendum"},
+    {"id": "A3", "ref": "PR-0021", "kind": "institution", "apt": true, "note": "Comparison for turnover and honoraria"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0001", "resolved": false, "raised_by_paper": true, "how": "Documents slow or absent responses on four of five topics; offers no remedy"},
+    {"id": "O2", "ref": "OB-0003", "resolved": false, "raised_by_paper": true, "how": "Notes topics and time allocation reflected manifesto, coalition and budget politics; no safeguard proposed"},
+    {"id": "O3", "text": "Unpaid, long-running assemblies suffer attrition and repeated recruitment, which erodes random selection and representativeness", "resolved": false, "raised_by_paper": true, "how": "Links turnover to lack of honoraria but proposes no design fix"}
+  ],
+  "quotes": [{"id": "Q1", "text": "is an open question", "where": "conclusion, on whether the practice continues"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A descriptive evaluation that applies the deliberative-systems frame to Ireland's second assembly, close to the authors' own earlier work on the Convention and to comparative assembly studies.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Grounded in two working Irish assemblies and compared with BC, Ontario and Dutch assemblies, all apt.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "Describes how the Assembly ran but proposes no mechanism for 'systematizing' it; leaves continuation to political actors.", "refs": ["Q1", "K2"]},
+    "resilience": {"score": 2, "reason": "Candidly raises weak uptake, political topic selection and attrition but resolves none of them.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Plain academic case-study prose with tables and survey figures; measured, no drama."}
+}

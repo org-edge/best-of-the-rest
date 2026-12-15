@@ -1,0 +1,46 @@
+{
+  "source_id": "RS09", "scorer": "A", "read_depth": "full",
+  "first_public": "2009", "first_public_basis": "Topics in Cognitive Science 1(3), 2009 (received July 2008; no earlier preprint found)",
+  "claims": [
+    {"id": "C1", "text": "In the MusicLab experiments, showing download counts (social influence) made the success of songs more unequal than in an independent world", "kind": "empirical",
+     "use": "core finding that individual-level social influence produces collective inequality of success",
+     "verdict": "fits", "note": "Salganik, Dodds and Watts (2006) report higher Gini in all eight influence worlds, rising with a stronger social signal",
+     "sources": [{"url": "https://pdodds.w3.uvm.edu/research/papers/years/2006/salganik2006a.pdf", "title": "Salganik, Dodds & Watts, Experimental study of inequality and unpredictability in an artificial cultural market (Science)", "date": "2006-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Social influence made success unpredictable: the same songs reached very different market shares in parallel influence worlds, and quality only loosely constrained outcomes", "kind": "empirical",
+     "use": "basis for the argument that success in cultural markets cannot be predicted from quality alone",
+     "verdict": "fits", "note": "Supported by the 2006 study; the paper itself reports that the extra unpredictability from a stronger signal was only marginally significant (p about .06)",
+     "sources": [{"url": "https://pdodds.w3.uvm.edu/research/papers/years/2006/salganik2006a.pdf", "title": "Salganik, Dodds & Watts (Science)", "date": "2006-02", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Salganik, Dodds & Watts, Experimental study of inequality and unpredictability in an artificial cultural market (Science)", "url": "https://pdodds.w3.uvm.edu/research/papers/years/2006/salganik2006a.pdf", "date": "2006-02", "relation": "the original multiple-worlds experiments; this paper reviews them, adds a third experiment and sets out a programme for web-based macro-sociology", "found_by": "terms"},
+    {"id": "P2", "title": "Zelditch, Can you really study an army in the laboratory?", "url": "", "date": "1969", "relation": "classic argument on the limits of lab study of macro phenomena; the paper answers it with web-scale experiments", "found_by": "snowball"},
+    {"id": "P3", "title": "Bikhchandani, Hirshleifer & Welch, A theory of fads, fashion, custom and cultural change as informational cascades", "url": "", "date": "1992", "relation": "theory of herding and cascades from economics; the paper supplies an experimental test at group scale", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Reips, The Web experiment method", "url": "", "date": "2000", "relation": "methodology of internet experiments in psychology; the paper extends it to many-participant interacting worlds", "found_by": "vocabulary"},
+    {"id": "P5", "title": "van de Rijt et al., Field experiments of success-breeds-success dynamics (PNAS)", "url": "", "date": "2014", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Multiple-worlds web experiment", "description": "Randomly assign thousands of online participants to parallel independent and social-influence 'worlds' with identical starting conditions, so collective outcomes can be replicated and compared", "relation": "extends"},
+    {"id": "K2", "name": "Cumulative advantage makes cultural success unequal and unpredictable", "description": "When people see others' choices, small early differences are amplified, so success becomes more unequal and only loosely tied to quality", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Superstar markets in books, films and music (Rosen; Frank and Cook)", "kind": "case", "apt": true, "note": "Real markets with extreme inequality of success that motivate the study"},
+    {"id": "A2", "name": "Small-group laboratory experiments in social psychology", "kind": "analogy", "apt": true, "note": "The tradition the web design scales up"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "An artificial market with 48 unknown songs, no media and one-off visits may not reflect real cultural markets", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limit; left to future work"},
+    {"id": "O2", "text": "Results may depend on who is recruited (teenagers vs older, international samples)", "resolved": true, "raised_by_paper": true, "how": "Experiment 3 with a different population reproduced the aggregate patterns"},
+    {"id": "O3", "text": "Paying thousands of web participants makes such experiments too costly to scale", "resolved": false, "raised_by_paper": true, "how": "Proposes micropayments and intrinsically rewarding designs, untested"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "could create self-fulfilling prophecies", "where": "footnote on manipulated download counts"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Mostly reviews the authors' 2006 Science experiments; adds a third experiment and a programme for web-based macro-sociology that answers Zelditch's challenge.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Grounded in real superstar markets and lab traditions, but few working precedents of the proposed method beyond the authors' own.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 4, "reason": "The multiple-worlds design is concrete and was run three times; proposals for scaling (agent models, real-time platforms, micropayments) are sketched.", "refs": ["K1", "C1", "O3"]},
+    "resilience": {"score": 3, "reason": "Handles sample dependence with a new population; external validity and cost remain open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Measured academic prose with figures and tables; careful hedging of significance; no rhetorical flourishes."}
+}

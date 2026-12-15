@@ -1,0 +1,178 @@
+{
+ "source_id": "RS55",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-11-27",
+ "first_public_basis": "EA Forum post date",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2343",
+   "use": "the Bolivian student-government example (Democracy in Practice) showing lotteries raise diversity"
+  },
+  {
+   "id": "C2",
+   "text": "In Democracy in Practice's Bolivian schools, lottery-chosen student governments pursued more ambitious projects than elected ones",
+   "kind": "empirical",
+   "use": "evidence that lot-chosen bodies perform at least as well",
+   "verdict": "overstated",
+   "note": "Participedia's case reports projects beyond usual fundraising (libraries, ID cards, a trip) in three pilot schools, described as anecdotal and reported by the organisers",
+   "sources": [
+    {
+     "url": "https://participedia.net/case/4196",
+     "title": "Participedia case: Democracy In Practice student governments, Bolivia",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0669",
+   "use": "peer review spots bad research but ranks good research poorly, motivating a modified grant lottery"
+  },
+  {
+   "id": "C4",
+   "text": "Ireland's Citizens' Assembly, set up in 2016, has 100 members of whom 66 are randomly selected citizens, and its recommendations were well received",
+   "kind": "empirical",
+   "use": "example of sortition working at national scale",
+   "verdict": "overstated",
+   "note": "The 2016-18 Assembly had a chair plus 99 random citizens; 66 citizens plus 33 politicians was the 2012-14 Convention. Its abortion recommendations did lead to a referendum",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Citizens%27_Assembly_(Ireland)",
+     "title": "Citizens' Assembly (Ireland)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Research Funding: the Case for a Modified Lottery (Fang and Casadevall)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "date": "2016-04",
+   "relation": "the modified grant lottery the post repeats (it links this article)",
+   "source_ref": "RS01",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Against Elections (Van Reybrouck)",
+   "url": "https://www.vice.com/en/article/against-elections-the-case-for-democracy/",
+   "date": "2016",
+   "relation": "popular case for sortition in politics, including Ireland",
+   "source_ref": "ST20",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Taming Chance (Elster)",
+   "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf",
+   "date": "1987-05",
+   "relation": "general theory of lotteries across domains, the 'lotteries for everything' question",
+   "source_ref": "RS11",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "When should EAs allocate funding randomly? (Max Daniel)",
+   "url": "https://forum.effectivealtruism.org/posts/Q3TaTgFzZoYF9SX5W",
+   "date": "2018-11-17",
+   "relation": "earlier EA review of the same question, not engaged in the post",
+   "source_ref": "RS54",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0884",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0367",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0209",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1788",
+   "apt": true,
+   "note": "small pilot, apt as an example"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0001",
+   "apt": true,
+   "note": "apt, though its composition is misdescribed"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-2335",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "the post asks readers for objections; raised in comments, answered only partly in replies"
+  },
+  {
+   "id": "O2",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "commenters note low success rates make pure lotteries unsustainable for researchers; not in the post",
+   "text": "With success rates under 20%, pure grant lotteries would fund individual researchers too rarely to sustain continuous work"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 1,
+   "reason": "Restates known cases for lotteries in funding and politics, linking the sources it draws on, and misses the earlier EA review of the same question.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Three real precedents (Bolivian student governments, Irish assembly, modified grant lottery), though thinly described.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Only the screen-then-draw grant lottery is sketched, borrowed from its source.",
+   "refs": [
+    "C3",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "No objections addressed; the post asks for them.",
+   "refs": [
+    "O1",
+    "O2"
+   ]
+  }
+ },
+ "style": {
+  "description": "Very short forum question post; three examples then open questions; plain, informal."
+ }
+}

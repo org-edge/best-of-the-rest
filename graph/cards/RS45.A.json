@@ -1,0 +1,155 @@
+{
+ "source_id": "RS45",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016-07-05",
+ "first_public_basis": "blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Hiring interviews are noisy measures: the same candidate's interview performance varies widely from one interview to the next",
+   "kind": "empirical",
+   "use": "Premise that hiring judgements carry large error",
+   "verdict": "fits",
+   "note": "interviewing.io data (299 interviews, 67 people, Jan 2016): only about a quarter performed consistently",
+   "sources": [
+    {
+     "url": "https://blog.interviewing.io/technical-interview-performance-is-kind-of-arbitrary-heres-the-data/",
+     "title": "Technical interview performance is kind of arbitrary. Here's the data",
+     "date": "2016-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Errors that are correlated across hires (from shared criteria or a central committee) harm a team more than uncorrelated errors, which average out",
+   "kind": "causal",
+   "use": "Core argument for randomising decisions to decorrelate hiring mistakes",
+   "verdict": "fits",
+   "note": "Consistent with Hong and Page (2004): similar high scorers get stuck at the same optima while diverse searchers do not; their model's interpretation is contested",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC528939/",
+     "title": "Hong and Page, Groups of diverse problem solvers can outperform groups of high-ability problem solvers (PNAS)",
+     "date": "2004-11-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Hong and Page, Groups of diverse problem solvers can outperform groups of high-ability problem solvers",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC528939/",
+   "date": "2004-11",
+   "relation": "Diversity beats correlated ability; no hiring lottery",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Pluchino, Rapisarda and Garofalo, The Peter principle revisited: a computational study (random promotion)",
+   "date": "2009-07",
+   "relation": "Random promotion outperforms merit promotion in simulation; nearest randomised personnel decision",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects",
+   "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html",
+   "date": "2007",
+   "relation": "Randomise where evaluators are uncertain",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Probabilistic hiring to decorrelate errors",
+   "description": "Assign each candidate a hiring probability reflecting the interviewers' confidence and draw, so uncertain cases are sometimes hired and the team's mistakes become varied rather than systematic",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Biodiversity and genetic variation as resilience (analogy)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Loose but relevant: variety protects against shared failure modes"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Candidates rejected by a draw will feel duped and unfairly treated",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded"
+  },
+  {
+   "id": "O2",
+   "text": "Randomised hiring could be used to mask deliberate discrimination",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Biases can already be hidden without randomness, so the lottery adds no new cover"
+  },
+  {
+   "id": "O3",
+   "text": "Strong candidates will avoid firms that hire probabilistically, leaving only weak ones and certain hires (adverse selection)",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Conceded; the author abandons the lottery for better rubrics and decentralised interviewing"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "play dice with its candidates",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the diversity-versus-correlated-ability idea to hiring through a probability-weighted draw; random personnel decisions had been modelled before.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "No working precedent; only a loose biodiversity analogy.",
+   "refs": [
+    "A1"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A concrete rule (hire if a random number falls below P) built on a funnel model of where errors arise; no test or calibration.",
+   "refs": [
+    "K1",
+    "C2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Raises adverse selection itself and concedes it is fatal; only the discrimination objection is answered.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Half-satirical personal blog: comic asides, invented firms, absurd props, then a sincere reversal at the end."
+ }
+}

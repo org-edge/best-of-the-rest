@@ -1,0 +1,59 @@
+{
+  "source_id": "ST34", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-03-22", "first_public_basis": "Resilience.org post date",
+  "claims": [
+    {"id": "C1", "text": "Most people who seek political power are mentally disordered or psychopathic, so elections select dangerous people",
+     "kind": "empirical", "use": "the core case against elections that motivates replacing them with sortition",
+     "verdict": "overstated",
+     "note": "The linked Conversation piece says dark-triad traits are disproportionately common among leaders; it gives no prevalence and does not say 'most'",
+     "sources": [{"url": "https://theconversation.com/how-to-stop-psychopaths-and-narcissists-from-winning-positions-of-power-158183", "title": "How to stop psychopaths and narcissists from winning positions of power (The Conversation)", "date": "2021-04-07", "stance": "context", "read": true}]},
+    {"id": "C2", "ref": "CL-0001", "use": "main working precedent offered that citizens' assemblies can settle a divisive issue ('resolved the abortion issue in Ireland')"},
+    {"id": "C3", "text": "Extinction Rebellion has demanded that a citizens' assembly (sortition) decide climate policy",
+     "kind": "empirical", "use": "shows a live movement already backs sortition for climate, linking it to the degrowth agenda",
+     "verdict": "fits",
+     "note": "XR's third demand is for government to create and be led by a citizens' assembly on climate and ecological justice; selection method not stated on that page but citizens' assemblies are drawn by lot",
+     "sources": [{"url": "https://extinctionrebellion.uk/2019/10/02/why-xr-demands-a-citizens-assembly-on-climate-and-ecological-justice", "title": "Why XR demands a citizens' assembly on climate and ecological justice", "date": "2019-10-02", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "A randomly chosen US Senate would include about twelve uninsured members, matching the 12% of Americans who are uninsured",
+     "kind": "statistic", "use": "illustrates the descriptive-representation benefit of a sortition chamber",
+     "verdict": "overstated",
+     "note": "Census reported about 7.9% of all people and 10.8% of adults 19-64 uninsured in 2022; 12% overstates the rate, and Senate-eligible adults (30+) skew lower still",
+     "sources": [{"url": "https://census.gov/library/publications/2023/demo/p60-281.html", "title": "Health Insurance Coverage in the United States: 2022 (US Census Bureau)", "date": "2023-09", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Callenbach and Phillips, A Citizen Legislature", "url": "", "date": "1985", "relation": "Already proposed replacing the US House with a randomly selected chamber, with pay, terms and mechanics; ST34 restates the idea with less detail", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Van Reybrouck, Against Elections: The Case for Democracy", "url": "", "date": "2016", "relation": "Book-length case that elections select badly and sortition should replace or supplement them; ST34 adds only the degrowth pairing", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Guerrero, Against Elections: The Lottocratic Alternative (Philosophy & Public Affairs)", "url": "", "date": "2014", "relation": "Full design for replacing elected legislatures with lottery bodies; ST34 gives no design", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0002", "relation": "describes"},
+    {"id": "K2", "ref": "K-0013", "relation": "describes"},
+    {"id": "K3", "ref": "K-0263", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0042", "apt": true, "note": "Real case of an allotted body shaping a divisive decision, though advisory, not a legislature"},
+    {"id": "A2", "ref": "PR-0020", "apt": true, "note": "Mentioned as the origin of sortition; not developed"},
+    {"id": "A3", "name": "NBA draft lottery (Spurs and Wembanyama)", "kind": "analogy", "apt": false, "note": "A lottery assigning draft picks among losing teams says nothing about whether random citizens can govern competently"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0029", "resolved": false, "raised_by_paper": false, "how": "Only answered by asserting ordinary people's inherent goodness"},
+    {"id": "O2", "ref": "OB-0030", "resolved": false, "raised_by_paper": false, "how": "Not discussed: staff, lobbyists and experts around a lay legislature"},
+    {"id": "O3", "ref": "OB-0004", "resolved": false, "raised_by_paper": false, "how": "Not discussed"},
+    {"id": "O4", "ref": "OB-0034", "resolved": false, "raised_by_paper": true, "how": "Notes the ruling class and CEOs would oppose sortition; offers only 'first comes the organizing'"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Most people who seek power in any political system are mentally deformed and broken.", "where": "case against elections"},
+    {"id": "Q2", "text": "But first comes the organizing.", "where": "closing line"},
+    {"id": "Q3", "text": "bound, cuffed and mandated to serve", "where": "proposal"}
+  ],
+  "flags": [
+    {"flag": "sensationalism", "reason": "Loaded claim that most power seekers are mentally deformed, plus monster and zombie analogies, with no evidence chain; the cited source says only that dark traits are over-represented", "refs": ["C1", "Q1"]}
+  ],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Replacing elections with a random legislature restates Callenbach and Phillips, Guerrero and Van Reybrouck; the only addition is the unargued pairing with degrowth.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 2, "reason": "The Irish assembly and Athens are apt but barely developed, and the NBA draft lottery analogy is inapt as evidence of competent governance.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 1, "reason": "Beyond compulsory two-year terms there is no pool, pay, scope, transition path or relation to existing institutions; the route is 'first comes the organizing'.", "refs": ["Q2", "Q3"]},
+    "resilience": {"score": 1, "reason": "Competence, capture by staff and lobbyists, and accountability are not addressed, and elite opposition is noted without an answer.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Satirical polemic: horror-film framing, hyperbole, jokes and rhetorical asides, US-centred; human-typical irregular voice, not AI-typical."}
+}

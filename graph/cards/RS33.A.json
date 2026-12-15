@@ -1,0 +1,53 @@
+{
+  "source_id": "RS33", "scorer": "A", "read_depth": "full", "first_public": "2025-07-11", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Campbell's law: the more a quantitative social indicator is used for social decisions, the more it is corrupted and distorts the process it measures", "kind": "causal", "use": "premise that visible selection criteria get gamed",
+     "verdict": "fits", "note": "accurately states Campbell's adage (Goodhart-type), a well-established generalisation",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Campbell%27s_law", "title": "Campbell's law (Wikipedia, citing Campbell 1979)", "date": "1979", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0193", "use": "Venice as a long-lived lottery-based selection of councils and doge"},
+    {"id": "C3", "text": "Georgia county grand juries appoint and oversee some local officials", "kind": "precedent", "use": "modern US precedent for citizen panels doing hiring and oversight",
+     "verdict": "fits", "note": "grand juries appoint county boards of equalization, nominate registrars and inspect county offices; historically also chose school boards in some counties",
+     "sources": [{"url": "https://www.accgov.com/DocumentCenter/View/104886/Grand-Jury-Handbook---Western-Judicial-Circuit", "title": "Grand Jury Handbook, Western Judicial Circuit (Georgia)", "date": "2017", "stance": "supports", "read": true},
+                 {"url": "https://www.edweek.org/education/ga-board-selection-process-called-discriminatory/1988/02", "title": "Ga. Board Selection Process Called Discriminatory (Education Week)", "date": "1988-02-03", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "Groups often outperform individual experts under the right conditions, so lot-chosen boards need not be incompetent", "kind": "empirical", "use": "answer to the competence objection",
+     "verdict": "overstated", "note": "the pooling evidence (majority votes on diagnostic tasks) shows gains for above-chance independent judges; it does not show lay boards outperform experts at hiring or governance",
+     "sources": [{"url": "https://pure.mpg.de/pubman/item/item_3242324_14/component/file_3330558/1-s2.0-S2589004221007082-main.pdf", "title": "Kurvers et al., Pooling decisions decreases variation in response bias and accuracy (iScience)", "date": "2021-07", "stance": "context", "read": true}]},
+    {"id": "C5", "text": "Random selection removes the payoff from scheming, because no action improves one's odds", "kind": "causal", "use": "central mechanism of the argument",
+     "verdict": "overstated", "note": "matches Stone's sanitizing effect for the draw itself, but with an eligibility pool the gaming shifts to the eligibility test and to whoever sets it",
+     "sources": [{"url": "https://edepositireland.ie/handle/2262/61820", "title": "Stone, Three Arguments for Lotteries (Social Science Information)", "date": "2010", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Peter Stone, Three Arguments for Lotteries (sanitizing effect)", "url": "https://edepositireland.ie/handle/2262/61820", "date": "2010", "relation": "same core mechanism: lotteries exclude bad reasons, so manipulation stops paying; Melman applies it to Goodhart gaming", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Alexander Guerrero, Against Elections: The Lottocratic Alternative", "url": "", "date": "2014", "relation": "lottocracy against electoral capture; Melman widens it to firms and hiring", "found_by": "graph"},
+    {"id": "P3", "title": "Donald Campbell, Assessing the impact of planned social change", "url": "https://en.wikipedia.org/wiki/Campbell%27s_law", "date": "1979", "relation": "source of the gaming premise", "found_by": "terms"},
+    {"id": "P4", "title": "Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "eligibility pool plus lottery, in admissions", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Lottery as anti-gaming device (sanitizing effect)", "description": "Random choice among the eligible blocks both good and bad reasons, so effort spent manipulating criteria or selectors no longer pays (Stone); proposed against Goodhart/Campbell gaming", "relation": "extends"},
+    {"id": "K2", "ref": "K-0025", "relation": "extends"},
+    {"id": "K3", "ref": "K-0877", "relation": "extends"},
+    {"id": "K4", "ref": "K-0077", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0027", "apt": true, "note": "juries as trusted random selection"},
+    {"id": "A2", "ref": "PR-0130", "apt": true, "note": "Venice lot in councils and doge selection"},
+    {"id": "A3", "ref": "PR-0020", "apt": true, "note": "Athenian administrative and judicial lot"},
+    {"id": "A4", "name": "Georgia grand juries appointing and inspecting county officials", "kind": "institution", "apt": true, "note": "citizen panels with appointment and oversight powers"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0029", "resolved": false, "raised_by_paper": true, "how": "cites group-pooling evidence, training and group size; the evidence is about diagnostic tasks, not governance"},
+    {"id": "O2", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "transparency, post-hoc review and recall, not specified"},
+    {"id": "O3", "text": "Random selection bodies do not scale to large organisations or states", "resolved": false, "raised_by_paper": true, "how": "nested multi-layer lotteries, asserted without design"},
+    {"id": "O4", "text": "With an eligibility pool, gaming moves to the eligibility test and to whoever defines it", "resolved": false, "raised_by_paper": false, "how": "partly anticipated by having a random board set the exam, not argued"}
+  ],
+  "quotes": [{"id": "Q1", "text": "corruption entropy", "where": "benefits section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The anti-manipulation case for lotteries is Stone's sanitizing effect, and lottocracy and eligibility-pool lotteries predate it; framing it as the cure for Goodhart gaming across firms is a modest re-application.", "refs": ["P1", "P2", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Juries, Venice, Athens and Georgia grand juries are apt, though none tests lot in corporate hiring or boards.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Five proposals are listed with no selection rules, sizes, terms or pilot path; 'nested lotteries' is a label.", "refs": ["O3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Competence, accountability and scale objections are named but answered by assertion; the shift of gaming to eligibility rules is not addressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Essayistic, list-heavy, coined phrases ('corruption entropy'), biological analogies."}
+}

@@ -1,0 +1,159 @@
+{
+ "source_id": "RS51",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2008-11-26",
+ "first_public_basis": "La Vie des idees / Books & Ideas publication date (English translation)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2342",
+   "use": "why deciding custody by coin toss from the outset could be wiser than a lengthy best-interest determination"
+  },
+  {
+   "id": "C2",
+   "text": "Lotteries are already used to choose adoptive parents",
+   "kind": "precedent",
+   "use": "shows chance allocation of children is already accepted, and anchors the custody proposal",
+   "verdict": "unverifiable",
+   "note": "no source given; a history of agency adoption practice describes screening for the best home, not lotteries; no adoption lottery found",
+   "sources": [
+    {
+     "url": "https://muse.jhu.edu/books/9780472024636/9780472024636-9.pdf",
+     "title": "Adoption agencies and the search for the ideal family, 1918-1965 (introduction)",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "People weight losses more than equivalent unrealised gains, which makes a lottery more acceptable in adoption than in custody",
+   "kind": "causal",
+   "use": "explains why custody lotteries meet resistance that adoption lotteries do not",
+   "verdict": "unverifiable",
+   "note": "loss aversion is well established, but its application to custody versus adoption is a conjecture offered in conversation",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Solomonic Judgments: Against the Best Interest of the Child (Elster, University of Chicago Law Review 54:1)",
+   "url": "https://chicagounbound.uchicago.edu/uclrev/vol54/iss1/1",
+   "date": "1987",
+   "relation": "the original custody-by-lottery argument; the interview restates it",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Taming Chance: Randomization in Individual and Social Decisions (Elster, Tanner Lectures)",
+   "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf",
+   "date": "1987-05",
+   "relation": "same proposal set within a general theory of when lotteries are rational",
+   "source_ref": "RS11",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Child Custody Adjudication: Judicial Functions in the Face of Indeterminacy (Mnookin)",
+   "url": "https://hls.harvard.edu/bibliography/child-custody-adjudication-judicial-functions-in-the-face-of-indeterminacy",
+   "date": "1975",
+   "relation": "the indeterminacy diagnosis that Elster's argument builds on",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0883",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0882",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Lotteries used to select adoptive parents",
+   "kind": "institution",
+   "apt": true,
+   "note": "apt if it exists, but unsourced and not found"
+  },
+  {
+   "id": "A2",
+   "name": "Chicago radio caller chosen for adoption by lottery",
+   "kind": "case",
+   "apt": true,
+   "note": "a single anecdote that the selected parents preferred chance to being judged"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-2334",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "raised on air ('children's fate left to dice'); Elster concedes it will never happen"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-2332",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "courts owe reasons to parents and child; not addressed"
+  },
+  {
+   "id": "O3",
+   "text": "Where one parent is clearly less fit, a coin toss risks harming the child; a lottery needs a screen to decide which cases are 'many cases'",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Elster limits it to 'many cases' without saying how to pick them"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates Elster's own 1987 custody-by-lottery argument; the prospect-theory gloss on custody versus adoption is the only new element.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Rests on an unsourced claim that adoption lotteries exist and on one radio anecdote.",
+   "refs": [
+    "A1",
+    "A2",
+    "C2"
+   ]
+  },
+  "mechanism": {
+   "score": 1,
+   "reason": "A coin toss 'in many cases', with no rule for which cases or how a lottery would sit within family law.",
+   "refs": [
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 1,
+   "reason": "The main objection is conceded rather than answered, and the screening problem is not raised.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Translated intellectual-biography interview; lottery material is a short section among rationality, justice and biography; conversational, anecdotal."
+ }
+}

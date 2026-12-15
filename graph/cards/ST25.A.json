@@ -1,0 +1,61 @@
+{
+  "source_id": "ST25", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-04-26", "first_public_basis": "newDemocracy R&D Note date",
+  "claims": [
+    {"id": "C1", "text": "In New Zealand's 2020 election about 74% of the eligible population cast valid votes, so the scheme would give 31 of 120 seats to lottery MPs", "kind": "statistic",
+     "use": "Worked example showing the scale of the proposal",
+     "verdict": "fits", "note": "About 2.89 million valid party votes against roughly 3.9 million estimated eligible gives about 74%; the valid-vote count quoted differs slightly from the official 2,886,420",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Results_of_the_2020_New_Zealand_general_election", "title": "Results of the 2020 New Zealand general election", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Turnout measures such as get-out-the-vote drives, postal or online voting and auto-enrolment do not make much difference", "kind": "causal",
+     "use": "Motivates representing non-voters directly instead of raising turnout",
+     "verdict": "overstated", "note": "Internet voting has little effect, but aggregate research finds registration rules and compulsory voting reliably move turnout",
+     "sources": [{"url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2CCC1F9A8B742953B2D10C87C13D9F12/S0017257X16000300a.pdf/what_affects_voter_turnout_a_review_articlemetaanalysis_of_aggregate_research.pdf", "title": "Stockemer, What Affects Voter Turnout? A Review Article/Meta-Analysis of Aggregate Research", "date": "2016-08", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Brussels deliberative committees seat 45 randomly selected citizens with 15 MPs", "kind": "precedent",
+     "use": "Shows mixed allotted-elected bodies already work inside parliaments",
+     "verdict": "fits", "note": "45 citizens by lottery and 15 MPs",
+     "sources": [{"url": "https://www.newdemocracy.com.au/wp-content/uploads/2021/04/RD-Note-Brussels-Deliberative-Committees-Model.pdf", "title": "newDemocracy R&D Note: Brussels Deliberative Committees Model", "date": "2020-04-12", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Lower-income and marginalised groups vote less, so stratified lottery MPs would extend their representation", "kind": "empirical",
+     "use": "First claimed benefit of the scheme",
+     "verdict": "fits", "note": "Income gaps in turnout are documented across OECD countries, largest where inequality is high",
+     "sources": [{"url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/2614625FB94C52562761C8A2D4E5D0A8/S1755773919000201a.pdf/dont-play-if-you-cant-win-does-economic-inequality-undermine-political-equality.pdf", "title": "Schafer and Schwander, Don't play if you can't win (EPSR)", "date": "2019-09-25", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Delannoi and Carson, newDemocracy note on Melenchon's Constituent Assembly with a voter-chosen share of allotted seats", "url": "https://newdemocracy.com.au/docs/researchnotes/2017_June/nDF_RN_20170620_FrenchElection.pdf", "date": "2017-06-20", "relation": "Seat share filled by lot set by how many voters choose the lottery option; the note ties the share to abstention instead", "found_by": "institution"},
+    {"id": "P2", "title": "Escanos en Blanco (Spain): leave seats empty in proportion to blank votes", "url": "https://es.wikipedia.org/wiki/Escaños_en_Blanco", "date": "2010", "relation": "Gives non-support a seat share (empty seats); the note fills such seats by lot and uses abstention", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Ernest Callenbach and Michael Phillips, A Citizen Legislature", "url": "https://www.imprint.co.uk/product/a-citizen-legislature/", "date": "1985", "relation": "Allotted legislators beside elected ones, without a link to abstention", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Fergus Murray, Electing 'None of the Above' (abstention-based sortition)", "url": "https://medium.com/socrates-cafe/electing-none-of-the-above-7e8dcd8b9a43", "date": "2024-08-21", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Abstention-proportional lottery seats", "description": "After each election, add to parliament a share of randomly selected, stratified 'lottery MPs' equal to the share of eligible citizens who cast no valid vote; they are drawn after government formation, rotate, are paid and supported to deliberate, and vote on legislation", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0013", "relation": "extends"},
+    {"id": "K3", "ref": "K-0002", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1033", "apt": true, "note": "Allotted citizens sitting with MPs in parliamentary committees"},
+    {"id": "A2", "ref": "PR-0002", "apt": true, "note": "Standing allotted body with agenda power linked to a parliament"},
+    {"id": "A3", "ref": "PR-0030", "apt": true, "note": "Standing allotted assembly of 100"},
+    {"id": "A4", "ref": "PR-0203", "apt": true, "note": "Citizen response to a 500-plus-day government crisis"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Lottery members would displace elected MPs", "resolved": true, "raised_by_paper": true, "how": "Seats are added so elected numbers stay the same"},
+    {"id": "O2", "text": "Small parties lose representation when allotted seats are added", "resolved": true, "raised_by_paper": true, "how": "Lower thresholds, e.g. New Zealand 5% to 3%"},
+    {"id": "O3", "ref": "OB-0036", "resolved": true, "raised_by_paper": true, "how": "Salaries, childcare, job protection and rotation every six to twelve months"},
+    {"id": "O4", "text": "Lottery MPs become pawns of parties or swayed by misinformation", "resolved": true, "raised_by_paper": true, "how": "Built-in deliberation time, research support and neutral expert advice"},
+    {"id": "O5", "ref": "OB-0181", "resolved": false, "raised_by_paper": false, "how": "Identifiable lottery MPs holding swing votes invite lobbying and inducements"},
+    {"id": "O6", "text": "Tying seats to abstention lets parties or voters shift the allotted share by encouraging or practising abstention, and the drawn MPs are not specifically non-voters", "resolved": false, "raised_by_paper": false, "how": "Incentive effects and whom the sample represents are not analysed"},
+    {"id": "O7", "ref": "OB-0004", "resolved": false, "raised_by_paper": false, "how": "Pivotal unelected votes in a two-party parliament lack authorisation and accountability"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "filling a proportion of seats in parliament with randomly selected citizens", "where": "proposal"},
+    {"id": "Q2", "text": "This idea is currently only in its infancy", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Joins two earlier ideas, a voter-set share of allotted seats and seats for non-support, into a new rule tying allotted seats to abstention; no earlier work found with that exact rule.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt precedents of allotted citizens working with parliaments, but none tests seat allocation by abstention.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Seat formula, worked examples, timing after government formation, rotation, pay and a 12-24 month trial, but voting rules (individual or bloc) and selection details are left open.", "refs": ["K1", "Q1", "Q2"]},
+    "resilience": {"score": 3, "reason": "Answers displacement, small-party, livelihood and pawn objections, but not bribery of swing members, abstention incentives or authorisation.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7"]}
+  },
+  "style": {"description": "Short think-tank note; plain sentences, bulleted benefits and requirements, worked numerical examples, modest framing."}
+}

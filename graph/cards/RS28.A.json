@@ -1,0 +1,47 @@
+{
+  "source_id": "RS28", "scorer": "A", "read_depth": "full", "first_public": "2026-07-13", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The FWF 1000 Ideas programme (since 2019) anonymises applications, screens them for plausibility, has an international jury define a fundable pool and then decides by partial randomisation", "kind": "empirical", "use": "describes the scheme whose results are reported",
+     "verdict": "fits", "note": "Evaluation report confirms launch in 2019, double-blind review, board pre-scoring, jury and a random draw among proposals rated worthy of funding",
+     "sources": [{"url": "https://repository.fteval.at/id/eprint/838/1/FWF_1000Ideas_Evaluation-Report.pdf", "title": "Technopolis, Evaluation of the FWF 1000 Ideas programme", "date": "2026-04", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Partial randomisation weakens the link between funding and prior citation performance and strengthens the link with novelty and interdisciplinarity", "kind": "empirical", "use": "main evidence that the lottery changes what gets funded",
+     "verdict": "overstated", "note": "The report gives this direction but calls it indicative only because few applications reach the lottery stage; the post states it without that caveat",
+     "sources": [{"url": "https://repository.fteval.at/id/eprint/838/1/FWF_1000Ideas_Evaluation-Report.pdf", "title": "Technopolis, Evaluation of the FWF 1000 Ideas programme", "date": "2026-04", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "1000 Ideas projects show significantly greater spread in citation outcomes than conventional FWF projects", "kind": "statistic", "use": "evidence of productive uncertainty rather than higher averages",
+     "verdict": "fits", "note": "SD of field-weighted citation residuals 3.01 vs 2.45 for PI projects (p<0.01) among funded projects; early signal as many projects are ongoing",
+     "sources": [{"url": "https://repository.fteval.at/id/eprint/838/1/FWF_1000Ideas_Evaluation-Report.pdf", "title": "Technopolis, Evaluation of the FWF 1000 Ideas programme", "date": "2026-04", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Most 1000 Ideas awardees reported little difficulty publishing, even after changing direction or getting null results", "kind": "empirical", "use": "answers the worry that failure harms careers",
+     "verdict": "fits", "note": "About a third agreed publishing null or negative results is hard; self-report with 62% awardee response",
+     "sources": [{"url": "https://repository.fteval.at/id/eprint/838/1/FWF_1000Ideas_Evaluation-Report.pdf", "title": "Technopolis, Evaluation of the FWF 1000 Ideas programme", "date": "2026-04", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Technopolis, Evaluation of the Austrian Science Fund (FWF) 1000 Ideas programme", "url": "https://repository.fteval.at/id/eprint/838/", "date": "2026-04", "relation": "The evaluation the post summarises; the post adds no new analysis", "found_by": "terms"},
+    {"id": "P2", "title": "Volkswagen Foundation Experiment! partial randomisation and its evaluation", "url": "", "date": "2017", "relation": "Earlier HRHR lottery with similar findings on risk-taking; not cited", "found_by": "graph"},
+    {"id": "P3", "title": "Liu et al., The acceptability of using a lottery to allocate research funding: a survey of applicants (HRC New Zealand)", "url": "", "date": "2020", "relation": "Earlier evaluation of applicant views of a funding lottery; not cited", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "describes"},
+    {"id": "K2", "name": "Productive uncertainty as a success criterion for high-risk funding", "description": "Judge high-risk, high-reward schemes by the spread of outcomes and by learning from failed or redirected projects, not by average output, and tell applicants in advance that failure is acceptable", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0592", "kind": "institution", "apt": true, "note": "the evaluated scheme itself"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2329", "resolved": true, "raised_by_paper": true, "how": "acceptable when framed as a step after expert assessment that makes existing hidden randomness explicit"},
+    {"id": "O2", "text": "Failure in high-risk projects damages early-career researchers' publication records", "resolved": false, "raised_by_paper": true, "how": "little sign of it, but no comparison by career stage or with conventional schemes"},
+    {"id": "O3", "ref": "OB-2309", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-2308", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "some uncertainty is not a problem to solve", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Summarises the Technopolis evaluation; HRHR lotteries and their evaluation already existed (Volkswagen, HRC NZ).", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Rests on one apt, evaluated working scheme, without comparison to other funders' lotteries.", "refs": ["A1"]},
+    "mechanism": {"score": 4, "reason": "The mechanism is an operating, evaluated scheme (anonymised screen, jury pool, draw), and the recommendation to extend it is concrete.", "refs": ["C1", "K2"]},
+    "resilience": {"score": 2, "reason": "Legitimacy is answered with interview evidence, but career effects, survey response bias and small lottery samples are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Clear institutional blog summary, measured tone, short headed sections, one memorable closing line."}
+}

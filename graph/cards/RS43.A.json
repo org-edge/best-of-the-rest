@@ -1,0 +1,245 @@
+{
+ "source_id": "RS43",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-08-24",
+ "first_public_basis": "Conversable Economist post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Collecting appointment requests in batches and allocating by lottery, with cancelled slots rolled into the next batch, makes scalping of online booking slots unprofitable",
+   "kind": "causal",
+   "use": "Shows randomness can fix an unfairness that first-come-first-served creates",
+   "verdict": "fits",
+   "note": "Hakimov et al. (AER 2021) show this in theory and lab experiments; no field test reported",
+   "sources": [
+    {
+     "url": "https://benny.aeaweb.org/research/black-markets-online-booking-systems",
+     "title": "AEA Research Highlights: How to avoid black markets for appointments",
+     "date": "2021-07-26",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Selecting by lottery among a qualified shortlist attracts more women to compete without lowering the quality of entrants",
+   "kind": "empirical",
+   "use": "Evidence that qualify-then-lottery widens the pool",
+   "verdict": "fits",
+   "note": "Lab experiment with 420 ETH students: women's entry rose from about 14% to 41% with no drop in qualifications; authors call for field tests",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7679159",
+     "title": "Berger, Osterloh and Rost, Focal random selection closes the gender gap in competitiveness (Science Advances)",
+     "date": "2020-11-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Leaders chosen partly by lottery after preselection show less hubris than leaders chosen competitively",
+   "kind": "empirical",
+   "use": "Second benefit of partial randomness beyond fairness",
+   "verdict": "fits",
+   "note": "Lab experiment (Berger et al., Leadership Quarterly 2020): overconfident leaders chosen partly at random misused power less",
+   "sources": [
+    {
+     "url": "https://phys.org/news/2020-05-randomly-leaders-remedy-hubris.html",
+     "title": "Randomly selecting leaders could prove to be a remedy for hubris",
+     "date": "2020-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-2325",
+   "use": "Historical precedent (Basel 1718)"
+  },
+  {
+   "id": "C5",
+   "text": "Nigeria's YouWiN! competition gave top-scoring plans grants outright and drew 729 further winners by lottery from 1,841 semifinalists",
+   "kind": "precedent",
+   "use": "Working large-scale example of score-then-lottery grants",
+   "verdict": "fits",
+   "note": "World Bank Development Impact blog gives the same figures",
+   "sources": [
+    {
+     "url": "https://blogs.worldbank.org/en/impactevaluations/what-happens-when-you-give-50000-aspiring-nigerian-entrepreneur",
+     "title": "What happens when you give $50,000 to an aspiring Nigerian entrepreneur",
+     "date": "2015-09-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making",
+   "url": "https://ndpr.nd.edu/news/the-luck-of-the-draw-the-role-of-lotteries-in-decision-making/",
+   "date": "2011",
+   "relation": "Theory of when lotteries are fair (keeping bad reasons out); the post is an applied roundup of the same idea",
+   "source_ref": "RS46",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects",
+   "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html",
+   "date": "2007",
+   "relation": "Qualify-then-lottery for selection decisions",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Fang and Casadevall, Research Funding: The Case for a Modified Lottery (mBio)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "date": "2016-04",
+   "relation": "Screen-then-draw grant allocation",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Osterloh and Frey, How to avoid borrowed plumes in academia",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048733319301519",
+   "date": "2019",
+   "relation": "Focal randomisation for journals; cited in the post",
+   "source_ref": "RS42",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Qualify-then-lottery selection",
+   "description": "Screen candidates against a quality threshold, then choose among those who pass by lottery, across domains such as admissions, appointments, leadership and grants",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "name": "Batch-lottery appointment allocation",
+   "description": "Collect booking requests over a fixed window and allocate scarce slots by lottery, rolling cancellations into the next batch, so scalpers cannot profit",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0367",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1780",
+   "apt": true,
+   "note": "Qualified shortlist then lot"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1777",
+   "apt": true,
+   "note": "Lottery when oversubscribed"
+  },
+  {
+   "id": "A3",
+   "name": "Oregon Medicaid expansion lottery (2008)",
+   "kind": "institution",
+   "apt": true,
+   "note": "About 90,000 applicants for 30,000 places"
+  },
+  {
+   "id": "A4",
+   "name": "Nigeria YouWiN! business plan competition lottery (2011)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Score-then-lottery grants at scale"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0591",
+   "apt": true,
+   "note": "Lottery among middle-ranked proposals"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Qualified applicants rejected by lottery will call the process unfair",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "All were qualified and had an equal chance, so their claim is weak"
+  },
+  {
+   "id": "O2",
+   "text": "First-come-first-served is a rival fairness standard that a lottery overrides",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged, not argued"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0793",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Bias can move into where the qualification threshold is set; not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the candidate to be appointed was chosen by lottery.",
+   "where": "Basel example"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "A roundup of qualify-then-lottery uses; the cross-domain case was already made by Stone and by the focal-randomisation literature.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 5,
+   "reason": "Several apt working precedents (Basel, charter schools, Oregon Medicaid, YouWiN, SNSF) plus experimental evidence.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "The batch design is specified by the cited paper; elsewhere the mechanism is the generic screen-then-draw, with threshold setting left open.",
+   "refs": [
+    "K2",
+    "C1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the rejected-applicant complaint; FCFS fairness and threshold gaming remain open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Conversational economist blog: long quoted passages, first person, 'Thus' and asides; no punchlines."
+ }
+}

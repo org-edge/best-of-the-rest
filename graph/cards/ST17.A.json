@@ -1,0 +1,50 @@
+{
+  "source_id": "ST17", "scorer": "A", "read_depth": "full", "first_public": "2022-11", "first_public_basis": "Scientific American vol. 327 no. 5 (November 2022 issue)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0001", "use": "Ireland's abortion assembly as the flagship evidence that citizens' assemblies matter"},
+    {"id": "C2", "ref": "CL-0154", "use": "Old greedy selection gave some volunteers near-zero chances (under 0.03%); the new algorithm raises the minimum to 2.6%"},
+    {"id": "C3", "ref": "CL-0155", "use": "Deployment of the fair algorithm (Panelot, Sortition Foundation) shows it is already in practical use"},
+    {"id": "C4", "text": "In Climate Assembly UK, 63% of volunteers had the highest education level against 27% of Britons, so quotas are needed to correct self-selection", "kind": "statistic", "use": "Shows why quotas, and hence a fair algorithm, are needed",
+     "verdict": "unverifiable", "note": "Population baseline (27.2% Level 4+) and 30,000 invitations/110 members confirmed; the 63% volunteer share not found in public sources or the Nature paper.",
+     "sources": [{"url": "https://www.climateassembly.uk/detail/recruitment/", "title": "Climate Assembly UK: Recruitment", "date": "2020", "stance": "context", "read": true},
+                 {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/", "title": "Flanigan et al., Fair algorithms for selecting citizens' assemblies (Nature)", "date": "2021-08", "stance": "context", "read": true}]},
+    {"id": "C5", "text": "After a citizens' jury backed it, Jersey's parliament approved assisted dying in principle", "kind": "empirical", "use": "Example of an algorithm-selected body linked to a policy outcome",
+     "verdict": "fits", "note": "States Assembly voted 36-10 in November 2021, after the 2021 citizens' jury supported legalisation; the jury's causal weight is not shown.",
+     "sources": [{"url": "https://itv.com/news/channel/2021-11-25/politicians-vote-in-favour-of-allowing-assisted-dying-in-jersey", "title": "Jersey politicians vote in favour of allowing assisted dying (ITV)", "date": "2021-11-25", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Flanigan, Goelz, Gupta, Hennig & Procaccia, Fair algorithms for selecting citizens' assemblies (Nature)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/", "date": "2021-08", "relation": "The research the essay popularises; no new idea beyond it", "found_by": "terms"},
+    {"id": "P2", "title": "Flanigan, Kehne & Procaccia, Fair Sortition Made Transparent", "url": "https://procaccia.info/wp-content/uploads/2021/05/transparent.pdf", "date": "2021-05", "relation": "Source of the transparent-lottery idea mentioned in a caption", "source_ref": "ST15", "found_by": "graph"},
+    {"id": "P3", "title": "OECD, Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave", "url": "", "date": "2020-06", "relation": "Earlier survey of the spread of citizens' assemblies the essay describes", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0080", "relation": "describes"},
+    {"id": "K2", "ref": "K-0209", "relation": "describes"},
+    {"id": "K3", "ref": "K-0932", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0042", "apt": true, "note": "Assembly recommendation followed by referendum"},
+    {"id": "A2", "ref": "PR-0037", "apt": true, "note": "Recruitment and quota example"},
+    {"id": "A3", "name": "Jersey Citizens' Jury on Assisted Dying (2021)", "kind": "case", "apt": true, "note": "Selected with the fair algorithm; parliament later voted in principle"},
+    {"id": "A4", "ref": "PR-0045", "apt": true, "note": "US state-level climate assembly"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0150", "resolved": false, "raised_by_paper": true, "how": "Notes volunteer skew and corrects it with quotas, but admits some groups must be over-selected, so end-to-end chances stay unequal"},
+    {"id": "O2", "ref": "OB-0152", "resolved": false, "raised_by_paper": true, "how": "Only a caption mentions fortune-wheel spins for transparency; not developed"},
+    {"id": "O3", "ref": "OB-0004", "resolved": false, "raised_by_paper": false, "how": "Asserts descriptive representation lends legitimacy without addressing authorisation or accountability"},
+    {"id": "O4", "ref": "OB-0001", "resolved": false, "raised_by_paper": false, "how": "Celebrates impact cases without discussing ignored or cherry-picked recommendations"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the least fortunate volunteer is chosen with a probability of at least 2.6 percent", "where": "Body"},
+    {"id": "Q2", "text": "Descriptive representation, in turn, lends legitimacy to the assembly", "where": "Body"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A popular account of the author's own published algorithm (P1) and transparency work (P2); adds no new concept.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 5, "reason": "Explicit, apt parallels to several working assemblies in Ireland, the UK, Jersey and the US, some selected with the algorithm itself.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Explains a deployed selection mechanism with concrete numbers and an open tool, though the essay itself leaves out how assemblies connect to decisions.", "refs": ["Q1", "C3"]},
+    "resilience": {"score": 2, "reason": "Names volunteer skew and transparency but resolves neither, and ignores the legitimacy and cherry-picking objections.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Popular-science magazine essay: first person, anecdotal opening, enthusiastic, accessible; some promotional tone about the author's tool."}
+}

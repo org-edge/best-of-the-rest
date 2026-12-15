@@ -1,0 +1,40 @@
+{
+  "source_id": "RS30", "scorer": "A", "read_depth": "full", "first_public": "2022-07-22", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The Dutch medical school lottery is weighted to give applicants with the highest exam scores better odds", "kind": "precedent", "use": "the only working precedent offered for a weighted admissions lottery",
+     "verdict": "overstated", "note": "The national lottery did weight odds by pre-university GPA (ratios 9:6:4:3), but it was abolished in 2017 and in mid-2022 a return was only proposed; presented as current",
+     "sources": [{"url": "https://link.springer.com/article/10.1007/s10459-017-9762-5", "title": "Advances in Health Sciences Education: Dutch weighted lottery and selection", "date": "2017", "stance": "supports", "read": true},
+                 {"url": "https://www.erasmusmagazine.nl/en/?p=163741", "title": "Erasmus Magazine: Do medicine programmes want the lottery again?", "stance": "contradicts", "read": true},
+                 {"url": "https://timeshighereducation.com/node/725218", "title": "THE: Netherlands plots cautious return to degree admission lotteries", "date": "2023-01-30", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Once an applicant pool is filtered to qualified candidates, final admissions choices among them are essentially arbitrary", "kind": "empirical", "use": "the premise that a lottery loses nothing",
+     "verdict": "unverifiable", "note": "Asserted from examples; no data on admissions-reader reliability is given and none was checked", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Schwartz, Top colleges should select randomly from a pool of 'good enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "Same proposal and same 'good enough' premise; not cited", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Sandel, The Tyranny of Merit (lottery among qualified Harvard applicants)", "url": "", "date": "2020-09", "relation": "Same proposal and the same humility argument; not cited", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Soares proposal for elite-college lottery among top-10% students (reported by Inside Higher Ed)", "url": "https://www.insidehighered.com/admissions/article/2017/07/24/article-renews-discussion-about-lottery-approach-elite-college", "date": "2017-07-23", "relation": "Threshold lottery for elite admissions; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Schindele, College Admissions Should Be Done by Lottery", "url": "https://marischindele.substack.com/p/college-admissions-should-be-done", "date": "2021-12-02", "relation": "Weighted-ticket admissions lottery, also titled a modest proposal", "source_ref": "RS32", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0881", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Dutch weighted lottery for medical school admission (GPA-weighted odds, 1975-2017)", "kind": "institution", "apt": true, "note": "a real weighted lottery among qualified applicants, though no longer running when cited"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "only candidates above the qualification threshold enter the draw"},
+    {"id": "O2", "ref": "OB-0248", "resolved": false, "raised_by_paper": true, "how": "asks whether first-generation or minority applicants should get extra tickets but defers it"},
+    {"id": "O3", "text": "Colleges gain prestige, rankings and donor support from selectivity, so they have no incentive to adopt a lottery", "resolved": false, "raised_by_paper": true, "how": "noted in an author comment, not answered"},
+    {"id": "O4", "ref": "OB-2329", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the threshold admissions lottery of Schwartz, Soares and Sandel without adding design.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "The Dutch weighted lottery is an apt working parallel, though it had been abolished by the time of writing.", "refs": ["A1"]},
+    "mechanism": {"score": 2, "reason": "A threshold and optional weighting are named, but who sets the threshold, the weights and the draw are left open.", "refs": ["K1"]},
+    "resilience": {"score": 2, "reason": "Merit is answered by the threshold, but weighting choices, institutional incentives and acceptability are left open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Reflective column by a philosopher, conversational, Swiftian title, hedged and personal, few sources."}
+}

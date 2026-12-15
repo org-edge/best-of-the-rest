@@ -1,0 +1,40 @@
+{
+  "source_id": "ST11", "scorer": "A", "read_depth": "full", "first_public": "2020-06", "first_public_basis": "Representation online-first (DOI 10.1080/00344893.2020.1778513); issue 57(1) 2021",
+  "claims": [
+    {"id": "C1", "text": "Research on minipublic consequences mostly studies proximate effects (participants' opinion and knowledge, congruence of recommendations) and rarely distant effects (non-participants, behaviour, structural change)", "kind": "empirical", "use": "The central finding from the 212-study database; the paper's gaps and agenda follow from it",
+     "verdict": "fits", "note": "Thompson (2008) already observed empirical work centred on single episodes and participants' information gains; the review quantifies this.",
+     "sources": [{"url": "https://dash.harvard.edu/server/api/core/bitstreams/8afb1d8e-7cc5-4518-bf60-17e5ef9df851/content", "title": "Thompson, Deliberative Democratic Theory and Empirical Political Science (Annual Review of Political Science)", "date": "2008", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The proximate focus arose because early minipublics served as laboratories for deliberative theory and because distant effects are harder to measure", "kind": "causal", "use": "Explains the gap and justifies the proposed shift in methods",
+     "verdict": "fits", "note": "Thompson (2008) describes the same laboratory framing and calls policy effects causally 'several steps removed'; offered as explanation, plausible not tested.",
+     "sources": [{"url": "https://dash.harvard.edu/server/api/core/bitstreams/8afb1d8e-7cc5-4518-bf60-17e5ef9df851/content", "title": "Thompson, Deliberative Democratic Theory and Empirical Political Science", "date": "2008", "stance": "supports", "read": true},
+                 {"url": "https://ideas.repec.org/a/sae/polsoc/v34y2006i2p219-244.html", "title": "Goodin & Dryzek, Deliberative Impacts: The Macro-Political Uptake of Mini-Publics", "date": "2006", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Goodin & Dryzek, Deliberative Impacts: The Macro-Political Uptake of Mini-Publics (Politics & Society)", "url": "https://ideas.repec.org/a/sae/polsoc/v34y2006i2p219-244.html", "date": "2006", "relation": "Earlier typology of macro-political impacts (policy-making, informing debate, legitimation, oversight); the review adds a systematic count and an individual-vs-policy, proximate-vs-distant map", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Thompson, Deliberative Democratic Theory and Empirical Political Science", "url": "https://dash.harvard.edu/server/api/core/bitstreams/8afb1d8e-7cc5-4518-bf60-17e5ef9df851/content", "date": "2008", "relation": "Narrative review already noting the focus on single episodes and participants; the review adds systematic evidence", "found_by": "vocabulary"},
+    {"id": "P3", "title": "van der Does & Jacquet, Small-Scale Deliberation and Mass Democracy: systematic review of spillover effects (Political Studies)", "url": "https://vlex.co.uk/vid/small-scale-deliberation-and-925771508", "date": "2021", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0001", "relation": "describes"},
+    {"id": "K2", "ref": "K-0007", "relation": "extends"},
+    {"id": "K3", "name": "Proximate vs distant consequences of minipublics", "description": "Classify minipublic effects by target (participants, non-participants, elites; policy congruence, consideration, structural change of the system) and by distance from the forum, to expose which effects are under-studied", "relation": "proposes"}
+  ],
+  "precedents": [],
+  "objections": [
+    {"id": "O1", "text": "Distant effects (on non-participants, behaviour, system structure) are confounded and hard to attribute to a minipublic, so the proposed agenda may not be feasible", "resolved": false, "raised_by_paper": true, "how": "Acknowledges difficulty and suggests qualitative follow-up and long-term case studies without a causal identification strategy"},
+    {"id": "O2", "ref": "OB-2193", "resolved": false, "raised_by_paper": false, "how": "Database is English-language, peer-reviewed Scopus only; grey literature and practitioner evaluations, where policy follow-up is often reported, are excluded"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "it has mostly considered their proximate effects on individuals and policy-making", "where": "Abstract/conclusion"},
+    {"id": "Q2", "text": "Gathering information about distant consequences is more difficult", "where": "Discussion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "First systematic count of the consequences literature with a new proximate/distant map (K3), but the gap was already noted by Thompson and the macro-impact typology by Goodin and Dryzek.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 2, "reason": "Anchored in a literature database rather than in working institutions; cites few concrete cases of distant effects.", "refs": ["C1"]},
+    "mechanism": {"score": 2, "reason": "A research agenda listing questions and methods (follow-up interviews, long-term cases) rather than a mechanism; no design for testing distant effects.", "refs": ["Q2", "O1"]},
+    "resilience": {"score": 2, "reason": "Names measurement difficulty but does not resolve it, and does not address the bias from excluding grey literature.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Short, plain academic review; even paragraphs, counts and tables, no rhetorical drama."}
+}

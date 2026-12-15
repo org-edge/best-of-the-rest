@@ -1,0 +1,37 @@
+{
+  "source_id": "ST31", "scorer": "A", "read_depth": "full", "first_public": "2014-05-06", "first_public_basis": "LessWrong post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0021", "use": "Elections skew representation to the wealthy and under-represent minorities, motivating lot"},
+    {"id": "C2", "text": "A lot-selected legislature with separated agenda, drafting and voting bodies would reduce corruption, electioneering and the influence of wealth", "kind": "causal",
+     "use": "The main claimed benefit of the design",
+     "verdict": "unverifiable", "note": "Asserted with no evidence; no lot-chosen legislature exists to test it, and the graph records the counter-hypothesis that one-term lottery members are more open to capture", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bouricius, Democracy Through Multi-Body Sortition: Athenian Lessons for the Modern Day", "url": "https://delibdemjournal.org/articles/10.16997/jdd.160", "date": "2013", "relation": "Same separation of agenda-setting, drafting and up-or-down voting among different lot-chosen bodies, in more detail", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Callenbach and Phillips, A Citizen Legislature", "url": "https://www.imprint.co.uk/product/a-citizen-legislature/", "date": "1985", "relation": "Earlier proposal to fill a legislative chamber by lot", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0016", "relation": "describes"},
+    {"id": "K2", "name": "Non-deliberating mass allotted ratification body", "description": "A large (1,000-5,000) lot-chosen body whose members never meet and only vote bills up or down, with close votes escalating to a population-wide referendum", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0027", "apt": false, "note": "Juries deliberate together on one case; the central body here never meets, so the analogy does not carry"},
+    {"id": "A2", "name": "Randomisation and blinding in scientific method", "kind": "analogy", "apt": true, "note": "Random assignment removes selection bias, which fits who-decides but says nothing about decision quality"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Lay members cannot read the volume of law the system would produce, so staff summaries become a new point of capture", "resolved": false, "raised_by_paper": false, "how": "Raised in comments; author defers details"},
+    {"id": "O2", "text": "Expert seats (PhD holders) and eligibility screens (diplomas, intelligence) are easy to rig and exclude relevant practitioners", "resolved": false, "raised_by_paper": false, "how": "Raised in comments, unanswered"},
+    {"id": "O3", "ref": "OB-0004", "resolved": false, "raised_by_paper": false, "how": "Not addressed"},
+    {"id": "O4", "ref": "OB-0034", "resolved": false, "raised_by_paper": false, "how": "No path to adoption; commenters suggest piloting in small communities first"}
+  ],
+  "quotes": [{"id": "Q1", "text": "inherently flawed", "where": "problem statement"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A variant of Bouricius's multi-body sortition; the non-meeting mass ratification body with referendum escalation is a small twist.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 2, "reason": "Only the jury and science analogies, and the jury analogy does not fit a body that never deliberates.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Bodies, sizes, terms and vote thresholds are specified, but executive, pay, expert selection and information flow are missing and there is no pilot path.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 1, "reason": "Main holes (capture via summaries, rigged eligibility, legitimacy, adoption) left open; the author defers or stops replying.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short forum post with abbreviations (C2, IC, SC), assertive tone ('insane'), no citations."}
+}

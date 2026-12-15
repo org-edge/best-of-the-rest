@@ -1,0 +1,41 @@
+{
+  "source_id": "ST30", "scorer": "A", "read_depth": "full", "first_public": "2023-11-20", "first_public_basis": "EA Forum post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-2458", "use": "A lottery legislature would be ineffective and captured by its bureaucracy, so lot does not fit legislatures"},
+    {"id": "C2", "text": "When members share common training and knowledge, as judges do, selection by lot yields homogeneous, replicable and impartial decisions", "kind": "causal",
+     "use": "The positive case for drawing high-court judges by lot from a qualified pool",
+     "verdict": "overstated", "note": "Lot does block targeted appointment, but judges with shared training still vote along appointing-party lines and shift with panel composition, so decisions are not homogeneous",
+     "sources": [{"url": "https://www.brookings.edu/book/are-judges-political/", "title": "Sunstein, Schkade, Ellman and Sawicki, Are Judges Political? (Brookings)", "date": "2006-06", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Epps and Sitaraman, How to Save the Supreme Court (Yale Law Journal) - the 'Lottery Court'", "url": "https://www.yalelawjournal.org/article/how-to-save-the-supreme-court", "date": "2019", "relation": "Already proposes drawing Supreme Court panels by lot from sitting appellate judges to depoliticise the court; ST30 adds merit-based eligibility criteria and expert-panel extension", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making", "url": "https://global.oup.com/academic/product/the-luck-of-the-draw-9780199756100", "date": "2011", "relation": "Sanitizing-effect argument for lotteries among the qualified to keep partiality out", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Dowlen, The Political Potential of Sortition", "url": "https://www.imprint.co.uk/product/the-political-potential-of-sortition/", "date": "2008", "relation": "Treats lot's value as protecting selection from faction and corruption rather than representation", "source_ref": "", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0878", "relation": "extends"},
+    {"id": "K2", "ref": "K-0911", "relation": "extends"},
+    {"id": "K3", "ref": "K-0013", "relation": "critiques"},
+    {"id": "K4", "name": "Lottery high court from a merit-qualified senior-judge pool", "description": "Legislature sets judicial career criteria (exam, seniority, agreement with superior courts); judges in their last decade who qualify form a pool from which supreme court members are drawn by lot, with mixed elected/senior/allotted committees assessing eligibility", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0027", "apt": true, "note": "Juries as the surviving modern use of lot"},
+    {"id": "A2", "ref": "PR-0040", "apt": false, "note": "Used to argue lot needs small citizenry and long careers; the Athenian contrast is asserted without evidence"},
+    {"id": "A3", "name": "US Supreme Court appointment clustering in single presidencies", "kind": "case", "apt": true, "note": "Motivating problem for lottery selection"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2374", "resolved": false, "raised_by_paper": false, "how": "Ideological and competence differences among qualified judges not addressed"},
+    {"id": "O2", "text": "Whoever sets the eligibility criteria (exam, congruence with superior courts) controls the pool, moving politicisation upstream", "resolved": false, "raised_by_paper": false, "how": "Committees with some allotted members proposed but capture of criteria not discussed"},
+    {"id": "O3", "ref": "OB-0246", "resolved": false, "raised_by_paper": false, "how": "Counter-argument that elections select for the wrong competence, raised only in a comment"}
+  ],
+  "quotes": [{"id": "Q1", "text": "homogeneous, replicable and impartial decisions", "where": "lot for experts"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Lottery selection of high-court judges from sitting judges was proposed by Epps and Sitaraman; adding a merit-qualified pool and extension to expert committees is incremental.", "refs": ["P1", "P2", "K1", "K4"]},
+    "anchoring": {"score": 2, "reason": "Few precedents, and the Athens contrast is asserted rather than shown; existing random case-assignment practice is not used.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "A recognisable design (criteria, pool, draw, oversight committee) but terms, panel size and how criteria are set are missing.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 2, "reason": "No objection answered; judicial heterogeneity and criteria capture are the obvious holes.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short forum essay; assertive, abstract, non-native English phrasing, few citations, no data."}
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "ST33", "scorer": "A", "read_depth": "full", "first_public": "2024-07-30", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Only 16% of Americans approved of Congress as of July 2024 (Gallup)", "kind": "statistic",
+     "use": "Diagnosis that Congress is broken and lacks public support",
+     "verdict": "fits", "note": "Gallup July 1-21 2024: 16% approve, 78% disapprove",
+     "sources": [{"url": "https://news.gallup.com/file/poll/652184/2024_10_16_Approvals%20of%20Harris,%20Biden,%20Congress.pdf", "title": "Gallup approval trends incl. Congress, 2024", "date": "2024-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Only about 30 of 435 House seats (~7%) were competitive in 2024 (Politico)", "kind": "statistic",
+     "use": "Shows single-member districts deny real choice, motivating national PR",
+     "verdict": "overstated", "note": "Direction fits, but the share depends on a narrow definition; Brennan's 8-point measure gave about 14% after 2022 redistricting",
+     "sources": [{"url": "https://www.brennancenter.org/our-work/analysis-opinion/gerrymandering-competitive-districts-near-extinction", "title": "Brennan Center: Gerrymandering competitive districts to near extinction", "date": "2022-08-11", "stance": "context", "read": true}]},
+    {"id": "C3", "ref": "CL-0191", "use": "Belgian and French standing assemblies show lot-chosen bodies already work"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Bouricius, Democracy Through Multi-Body Sortition", "url": "https://delibdemjournal.org/articles/10.16997/jdd.160", "date": "2013", "relation": "Same agenda council, non-debating policy juries, rules and oversight councils; the post adapts it as a fourth branch beside a reformed House", "found_by": "snowball"},
+    {"id": "P2", "title": "Landemore, Open Democracy", "url": "https://press.princeton.edu/books/hardcover/9780691181998/open-democracy", "date": "2020", "relation": "Open agenda-setting allotted assemblies with paid rotating members", "found_by": "snowball"},
+    {"id": "P3", "title": "Party candidate selection by lot (Podemos, Morena)", "url": "https://en.wikipedia.org/wiki/Morena_(political_party)", "date": "2018", "relation": "Earlier use of lot to choose among party candidates, which the post applies to PR list seats", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0016", "relation": "extends"},
+    {"id": "K2", "ref": "K-0030", "relation": "describes"},
+    {"id": "K3", "name": "National-list PR House with seats filled by lot within each party", "description": "Abolish districts and the Senate; voters choose parties on one national list, seats are allocated proportionally and then filled by lottery among each party's candidates to cut charisma-, connection- and money-driven campaigning", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0040", "apt": true, "note": "Historical lot-based offices"},
+    {"id": "A2", "ref": "PR-0002", "apt": true, "note": "Belgian standing council"},
+    {"id": "A3", "ref": "PR-0026", "apt": true, "note": "French convention"},
+    {"id": "A4", "ref": "PR-0001", "apt": true, "note": "Irish assembly"},
+    {"id": "A5", "ref": "PR-0027", "apt": true, "note": "Ordinary citizens handle serious decisions"},
+    {"id": "A6", "ref": "PR-1839", "apt": true, "note": "Lot used inside parties to pick candidates"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0029", "resolved": true, "raised_by_paper": true, "how": "Jury system and expert advisers chosen by oversight chamber"},
+    {"id": "O2", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "Keeps an elected House but does not explain why an allotted agenda council may direct it"},
+    {"id": "O3", "ref": "OB-0034", "resolved": false, "raised_by_paper": false, "how": "Abolishing the Senate needs constitutional change; enactment path left to a future People's Convention"},
+    {"id": "O4", "text": "Filling party seats by lot among a party's candidates leaves list composition to party gatekeepers, shifting rather than removing elite control", "resolved": false, "raised_by_paper": false, "how": "Not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Democracy by Assembly", "where": "proposal"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The allotted bodies follow Bouricius's multi-body design closely; pairing them with a national-list PR House filled by intra-party lottery is a modest new combination.", "refs": ["P1", "P2", "P3", "K1", "K3"]},
+    "anchoring": {"score": 3, "reason": "Reasonable precedents (Athens, Ostbelgien, France, Ireland, juries, PR systems) but none for the combined design.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 2, "reason": "Components named, but sizes are inconsistent (750 vs 1,000), terms and powers are vague and the enactment route is deferred.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Only the competence objection is answered; authority, adoption and party-gatekeeping are open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Campaign-style Substack post: bold headings, slogans and hashtags (#unifyUSA), reference list at end."}
+}

@@ -1,0 +1,46 @@
+{
+  "source_id": "RS26", "scorer": "A", "read_depth": "full", "first_public": "2021-03", "first_public_basis": "Mercatus working paper date",
+  "claims": [
+    {"id": "C1", "text": "Cole, Cole and Simon found that whether an NSF proposal is funded depends to a significant extent on chance (which reviewers are drawn)", "kind": "empirical", "use": "core evidence that chance already shapes merit review",
+     "verdict": "fits", "note": "Re-review of 150 proposals showed reviewer disagreement large enough that funding often turned on reviewer selection; no systematic bias found",
+     "sources": [{"url": "https://scilit.com/publications/d7e4c76f1eaf2dddd5e91ff07738667c", "title": "Cole, Cole & Simon, Chance and Consensus in Peer Review (Science)", "date": "1981", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "NIH grant reviewers show low agreement on the same applications, and panel discussion can deepen disagreement", "kind": "empirical", "use": "shows fine ranking among fundable proposals is unreliable",
+     "verdict": "fits", "note": "Pier et al. (PNAS 2018) found no agreement between reviewers on the same proposals; earlier work found discussion amplified disagreements",
+     "sources": [{"url": "https://news.wisc.edu/reviewers-of-nih-grants-cannot-distinguish-the-good-from-the-great-study-suggests/", "title": "UW-Madison: Reviewers of NIH grants cannot distinguish the good from the great", "date": "2018-03-05", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-2317", "use": "working precedents (HRC New Zealand, SNSF) for a modified lottery"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fang & Casadevall, Research Funding: the Case for a Modified Lottery (mBio)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "Same two-stage design (peer review to a fundable pool, then lottery); Valdivia builds on it and adds compounding odds, budget-weighted tickets, excellence fund and scaled reviewer thresholds", "found_by": "snowball"},
+    {"id": "P2", "title": "Osterloh & Frey, How to avoid borrowed plumes in academia (Research Policy)", "url": "", "date": "2020", "relation": "Proposes focal randomisation for grants and journals; cited", "found_by": "snowball"},
+    {"id": "P3", "title": "Greenberg, Chance and grants (The Lancet)", "url": "", "date": "1998", "relation": "Early proposal to fund grants by lottery after a quality screen; not cited", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Avin, Mavericks and lotteries (Studies in History and Philosophy of Science)", "url": "", "date": "2019", "relation": "Philosophical and simulation case for funding lotteries; not cited", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "extends"},
+    {"id": "K2", "name": "Modified grant lottery with compounding odds and budget-weighted tickets", "description": "Finalists from peer review enter size-specific pools with budgets announced in advance; cheaper proposals get more tickets, repeatedly unfunded finalists get compounding odds, past performance can add odds, standout projects are funded directly from an excellence fund, and larger pools require higher reviewer-agreement thresholds", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0589", "kind": "institution", "apt": true, "note": "operating partial lottery for exploratory grants"},
+    {"id": "A2", "ref": "PR-0591", "kind": "institution", "apt": true, "note": "SNSF use of lots among tied proposals"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "extra odds for good past performance and exclusion for misconduct preserve the incentive to exert effort; modelled in an appendix"},
+    {"id": "O2", "text": "Persistent bad luck can repeatedly deny funding to excellent researchers", "resolved": true, "raised_by_paper": true, "how": "compounding doubled odds for repeat finalists with new proposals"},
+    {"id": "O3", "ref": "OB-2305", "resolved": true, "raised_by_paper": true, "how": "warns past-performance odds may hurt the young and offers separate pools by career stage"},
+    {"id": "O4", "ref": "OB-2307", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O5", "ref": "OB-0793", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O6", "ref": "OB-0792", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Federally sponsored research is just too important not to leave it to chance.", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The two-stage modified lottery is Fang and Casadevall's (and Greenberg's earlier); the compounding odds, budget-weighted tickets and scaled agreement thresholds are new design work on it.", "refs": ["P1", "P3", "K2"]},
+    "anchoring": {"score": 3, "reason": "Two apt working precedents (HRC NZ, SNSF) plus the peer-review reliability literature, but no wider parallels.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 4, "reason": "A worked design with pools, ticket schedules, thresholds and an effort model, and a suggested start with early-career grants; evaluation design is left for later.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 3, "reason": "Effort, bad luck and early-career effects are answered by design, but political acceptability, gaming of the pool cut-off and unchanged applicant effort are not addressed.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Academic working paper, measured and structured, with a formal appendix model and a closing aphorism."}
+}

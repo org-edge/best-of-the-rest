@@ -1,0 +1,74 @@
+{
+  "source_id": "RS90", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-10-25", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "In 360-degree ratings of managers, idiosyncratic rater effects explained 62% and 53% of rating variance against 21% and 25% for actual performance (Scullen, Mount and Goff 2000)",
+     "kind": "statistic", "use": "core evidence that measured quality is noisy enough that candidates near a threshold cannot be separated",
+     "verdict": "fits",
+     "note": "Journal of Applied Psychology 2000 abstract reports these figures for two samples (2,350 and 2,142 managers); ratings data, not selection tests",
+     "sources": [{"url": "https://academicnewsletter.sufe.edu.cn/info/372766", "title": "Understanding the latent structure of job performance ratings (Scullen, Mount and Goff, abstract)", "date": "2000", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Framing an organisation as meritocratic led managers to give men larger bonuses than equally rated women, and reducing discretion removed the gap (Castilla and Benard 2010)",
+     "kind": "causal", "use": "evidence that discretion presented as merit carries bias, motivating declared tie-breaks",
+     "verdict": "overstated",
+     "note": "The meritocracy effect fits; but removing discretion language in Experiment 3 only ended a pro-women gap in the non-meritocratic condition, and reduced discretion was a recommendation, not a tested fix for the male advantage",
+     "sources": [{"url": "https://gap.hks.harvard.edu/paradox-meritocracy-organizations", "title": "The Paradox of Meritocracy in Organizations (summary, Harvard GAP)", "date": "2010-12", "stance": "context", "read": true},
+                 {"url": "https://dspace.mit.edu/handle/1721.1/65884", "title": "The Paradox of Meritocracy in Organizations (MIT DSpace abstract)", "date": "2010-12", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-2381", "use": "MusicLab evidence that early visible success compounds into unequal outcomes in cultural markets"},
+    {"id": "C4", "text": "A place on Spotify's Today's Top Hits adds almost 20 million streams, worth about $116,000-163,000 (Aguiar and Waldfogel 2018)",
+     "kind": "statistic", "use": "shows platform placement is a valuable tie-break that can be bought or captured in media",
+     "verdict": "fits",
+     "note": "NBER w24713 abstract gives these figures; effect of curated placement, not of paid promotion as such",
+     "sources": [{"url": "https://www.nber.org/papers/w24713", "title": "Platforms, Promotion, and Product Discovery: Evidence from Spotify Playlists (NBER)", "date": "2018-06", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "On Amazon, items ranked beyond 100th organically appear as sponsored results above the top organic results, and top sponsored results are usually pricier and of lower quality (Dash et al. 2024)",
+     "kind": "empirical", "use": "core retail evidence that paid placement overrides measured quality in the tie-break",
+     "verdict": "fits",
+     "note": "arXiv 2407.19099 (AIES 2024): 4,800 simulated searches in four countries; quality proxied by ratings and reviews",
+     "sources": [{"url": "https://arxiv.org/abs/2407.19099", "title": "Sponsored is the New Organic (Dash et al., arXiv)", "date": "2024-07-26", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making", "url": "", "date": "2011", "relation": "Gives the sanitizing rationale for lotteries among equal claims; RS90 cites it and adds the measurement-error definition of the pool and the disclosure and audit controls", "found_by": "snowball"},
+    {"id": "P2", "title": "Cascio, Outtz, Zedeck and Goldstein, Statistical implications of six methods of test score use in personnel selection", "url": "", "date": "1991", "relation": "Test-score banding already treats scores within the standard error of difference as equivalent; RS90 cites it and generalises the band beyond tests", "found_by": "snowball"},
+    {"id": "P3", "title": "Fang and Casadevall, Research funding: the case for a modified lottery (mBio)", "url": "https://journals.asm.org/doi/10.1128/mbio.00422-16", "date": "2016-04-12", "relation": "Threshold then lottery for grants; cited in references but not engaged in the text", "source_ref": "RS01", "found_by": "graph"},
+    {"id": "P4", "title": "Berger, Osterloh, Rost and Ehrmann, focal random selection closes the gender gap in competitiveness (IZA DP 9331)", "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp9331", "date": "2015", "relation": "Preselection then lottery for hiring and leadership to reduce bias; closest hiring precedent, not cited", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Frank, Success and Luck: Good Fortune and the Myth of Meritocracy", "url": "https://press.princeton.edu/books/ebook/9781400880270/success-and-luck-pdf", "date": "2016", "relation": "Argues small luck advantages compound in winner-take-all markets and are then read as merit; same compounding claim, not cited", "found_by": "vocabulary"},
+    {"id": "P6", "title": "Merton, The Matthew effect in science (Science)", "url": "", "date": "1968", "relation": "Classic statement of cumulative advantage; RS90's compounding stage restates it", "found_by": "vocabulary"},
+    {"id": "P7", "title": "Heyard et al., Rethinking the funding line at the Swiss National Science Foundation: Bayesian ranking and lottery", "url": "", "date": "2022", "relation": "Uncertainty-defined lottery band for grants; RS90 cites it as its model for publishing threshold precision", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "extends"},
+    {"id": "K2", "ref": "K-0880", "relation": "describes"},
+    {"id": "K3", "ref": "K-0885", "relation": "describes"},
+    {"id": "K4", "ref": "K-0895", "relation": "extends"},
+    {"id": "K5", "name": "Declared tie-break controls across selection markets", "description": "Treat hiring, cultural markets and retail placement as one structure (noisy threshold, indistinguishable pool, discretionary tie-break, compounding) and govern it with published threshold precision, thresholds pre-set by non-selectors, evidence-then-lottery tie-breaks, item-level disclosure of paid or networked influence, and pooled outcome audits", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0591", "apt": true, "note": "Working use of an uncertainty-defined lottery band with direct funding of clear winners"},
+    {"id": "A2", "ref": "PR-0227", "apt": true, "note": "Existing template for published selection-rate audits of hiring tools"},
+    {"id": "A3", "ref": "PR-0589", "apt": true, "note": "Funder randomising among qualified proposals, named via Liu et al."},
+    {"id": "A4", "name": "Test-score banding in personnel selection (Cascio et al. 1991)", "kind": "institution", "apt": true, "note": "Established practice of treating scores within measurement error as tied"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2335", "resolved": false, "raised_by_paper": true, "how": "Limits randomising to the overlap zone and argues the loss is small, but defers quantifying it to future work"},
+    {"id": "O2", "text": "Everyone's selection is biased anyway, so undeclared discretion is no worse than any rule (tu quoque)", "resolved": true, "raised_by_paper": true, "how": "Undeclared bias cannot be audited, so the remedy is declaration or randomisation"},
+    {"id": "O3", "text": "Consumer markets are not discrimination: buyer preferences and advertising are legitimate, so hiring remedies do not transfer", "resolved": true, "raised_by_paper": true, "how": "Accepts it and narrows the market case to transparency for buyers; only the controls transfer, not the moral analogy"},
+    {"id": "O4", "ref": "OB-2337", "resolved": false, "raised_by_paper": true, "how": "Relies on thresholds fixed in advance by non-selectors, which moves but does not remove the gaming point"},
+    {"id": "O5", "text": "Outcome audits at a single firm are statistically underpowered and push organisations toward quotas", "resolved": true, "raised_by_paper": true, "how": "Pool across units, stratify by role and report confidence intervals rather than targets"},
+    {"id": "O6", "text": "Rank, lottery and discretion are not the only tie-break options (more evidence, multi-criteria scoring, selecting none)", "resolved": true, "raised_by_paper": true, "how": "Folds evidence-gathering in as a step before the draw and argues the others shrink but rarely remove the pool"},
+    {"id": "O7", "ref": "OB-2389", "resolved": false, "raised_by_paper": true, "how": "Concedes via Liu et al. that unselected applicants accept lotteries less; no remedy offered"},
+    {"id": "O8", "ref": "OB-2395", "resolved": false, "raised_by_paper": false, "how": "Missed: no field evidence that hiring by lottery among the qualified works in organisations"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "early tie-breaks compound into advantage that later looks earned", "where": "abstract"},
+    {"id": "Q2", "text": "an undeclared tie-break captured by whoever has access to the decision-maker", "where": "introduction"},
+    {"id": "Q3", "text": "the decisive step is usually the one nobody has to explain", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Threshold-then-lottery, banding, the sanitizing effect and cumulative advantage all predate it; the new part is a cross-domain synthesis that adds item-level disclosure of paid or networked influence and pooled audits to the lottery.", "refs": ["P1", "P2", "P4", "P5", "K1", "K5"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (SNSF band, NZ lottery, test-score banding, NYC audit law), though none from media or retail, where the controls are least tested.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Five controls say who sets the threshold, how the pool is defined, when to randomise, what to disclose and how to audit, giving a testable path; the draw procedure and pool calculation are left unspecified.", "refs": ["K5", "Q2"]},
+    "resilience": {"score": 3, "reason": "Half the objections are resolved, but the expected-value cost, gaming of the threshold, applicant acceptance and the lack of field evidence for hiring lotteries stay open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6", "O7", "O8"]}
+  },
+  "style": {"description": "Structured essay with numbered sections, many citations and a self-written objections section; measured tone, long sentences, British spelling, some AI-typical evenness of structure."}
+}

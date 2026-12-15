@@ -1,0 +1,36 @@
+{
+  "source_id": "RS07", "scorer": "A", "read_depth": "full",
+  "first_public": "2009-07", "first_public_basis": "arXiv 0907.0455 v1",
+  "claims": [
+    {"id": "C1", "text": "In real organisations competence at a new level may be essentially unrelated to competence at the previous level (the Peter hypothesis), so promoting the best can lower efficiency", "kind": "causal",
+     "use": "the case for random promotion rests on this hypothesis being realistic enough that managers cannot rule it out",
+     "verdict": "overstated", "note": "as of 2009 the hypothesis had theoretical support only for partial decline (Lazear: regression to the mean), not full independence, and no field evidence; later field data (Benson, Li and Shue 2018) found top salespeople made worse managers, but this cannot support the 2009 claim",
+     "sources": [{"url": "https://nber.org/papers/w8094", "title": "Lazear, The Peter Principle: Promotions and Declining Productivity (NBER w8094)", "date": "2001-01", "stance": "context", "read": true},
+                 {"url": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly", "title": "NBER Digest: The Peter Principle Isn't Just Real, It's Costly (Benson, Li and Shue)", "date": "2018-04-30", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Peter and Hull, The Peter Principle", "url": "", "date": "1969", "relation": "Original verbal claim that people rise to their level of incompetence; the paper formalises it in simulation", "found_by": "terms"},
+    {"id": "P2", "title": "Lazear, The Peter Principle: Promotions and Declining Productivity", "url": "https://nber.org/papers/w8094", "date": "2001-01", "relation": "Economic theory of post-promotion decline via regression to the mean; proposes adjusting promotion standards, not randomising", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Lazear and Rosen, Rank-order tournaments as optimum labor contracts", "url": "", "date": "1981", "relation": "Promotion as an incentive tournament; the paper does not engage the incentive role of merit promotion", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Benson, Li and Shue, Promotions and the Peter Principle", "url": "https://www.nber.org/papers/w24343", "date": "2018-04", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Random promotion as a remedy for the Peter principle", "description": "Promote at random (or alternate best and worst) because, when it is unknown whether competence carries over to the next level, random promotion avoids the efficiency losses of always promoting the best", "relation": "proposes"}
+  ],
+  "precedents": [],
+  "objections": [
+    {"id": "O1", "text": "Random promotion removes the incentive role of promotion tournaments, lowering effort at lower levels", "resolved": false, "raised_by_paper": false, "how": "the model has no effort or incentive response"},
+    {"id": "O2", "text": "Full independence of competence across levels is an extreme assumption; with partial carry-over, promoting the best likely still beats random", "resolved": false, "raised_by_paper": false, "how": "only the two polar hypotheses are modelled"},
+    {"id": "O3", "text": "Results may be artefacts of the chosen pyramid, dismissal and retirement parameters", "resolved": true, "raised_by_paper": true, "how": "robustness runs across numbers of levels, agents and parameter values"}
+  ],
+  "quotes": [{"id": "Q1", "text": "level of minimum competence", "where": "results, career tracking"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "The Peter principle and Lazear's theory of decline were known, but random or alternating promotion as a remedy, compared in simulation across hypotheses, is not in the prior work found.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 1, "reason": "No working precedent of random promotion is offered; the argument rests on a 1969 popular book and a toy model.", "refs": ["P1"]},
+    "mechanism": {"score": 3, "reason": "A clear simulated mechanism links promotion rule to efficiency, but there is no empirical calibration, implementation design or path to a field test.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Parameter robustness is shown, but the obvious incentive objection and the extremity of the Peter hypothesis are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Plain physics-style modelling prose with tables and figures; human-typical."}
+}

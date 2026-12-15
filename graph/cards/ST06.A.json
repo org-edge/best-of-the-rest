@@ -1,0 +1,49 @@
+{
+  "source_id": "ST06", "scorer": "A", "read_depth": "full",
+  "first_public": "2018", "first_public_basis": "Politics & Society 46(3), 2018 special issue (preprint copy undated, cites 2018 forthcoming work)",
+  "claims": [
+    {"id": "C1", "ref": "CL-2451", "use": "Irish Convention leading to a referendum is evidence of the empowered second wave"},
+    {"id": "C2", "ref": "CL-0002", "use": "Mongolia's 2017 law as a second-wave institutionalised, empowered use"},
+    {"id": "C3", "text": "Mexico's Morena party used lot to select its proportional-representation legislative candidates for 2015", "kind": "empirical",
+     "use": "Evidence for the stream of sortition inside party politics",
+     "verdict": "fits", "note": "Party president announced in Dec 2014 that PR candidates would be drawn by lot among members; the two-thirds share via assembly pre-selection is not confirmed by this source",
+     "sources": [{"url": "https://politica.expansion.mx/adnpolitico/2014/12/19/morena-definira-con-un-sorteo-diputaciones-plurinominales-marti-batres", "title": "Expansion: Morena definira con un sorteo diputaciones plurinominales", "date": "2014-12-19", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Sintomer, Petite histoire de l'experimentation democratique: tirage au sort et politique d'Athenes a nos jours", "url": "", "date": "2011", "relation": "Author's earlier history of sortition; the article adds the two-wave typology and the radical-democracy reading", "found_by": "snowball"},
+    {"id": "P2", "title": "Manin, The Principles of Representative Government", "url": "", "date": "1997", "relation": "Earlier account of why lot disappeared, which the article calls incomplete", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Callenbach & Phillips, A Citizen Legislature", "url": "", "date": "1985", "relation": "Earlier proposal of a lot-chosen legislature", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Bouricius, Democracy Through Multi-Body Sortition (Journal of Public Deliberation 9(1))", "url": "", "date": "2013", "relation": "Earlier empowered sortition design beyond consultative mini-publics", "found_by": "graph"},
+    {"id": "P5", "title": "Owen & Smith, Sortition, rotation and mandate (Politics & Society 46(3))", "url": "", "date": "2018", "relation": "Same-issue source of the 6,000-member rotating sortition chamber the article adopts", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0002", "relation": "extends"},
+    {"id": "K2", "ref": "K-0013", "relation": "extends"},
+    {"id": "K3", "name": "Two waves of contemporary sortition", "description": "A first wave of top-down, one-shot, consultative mini-publics tied to deliberative democracy, followed by a plural second wave (assemblies tied to referendums, permanent councils, sortition in parties and movements) closer to a neo-Athenian radical democracy", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0021", "kind": "institution", "apt": true, "note": "Assembly linked to a referendum"},
+    {"id": "A2", "ref": "PR-1834", "kind": "institution", "apt": true, "note": "Mixed convention leading to the marriage referendum"},
+    {"id": "A3", "ref": "PR-0004", "kind": "institution", "apt": true, "note": "Legal requirement of deliberative polls; process flaws noted"},
+    {"id": "A4", "ref": "PR-1394", "kind": "case", "apt": true, "note": "Iceland's process reached a dead end, used as a caution"},
+    {"id": "A5", "ref": "PR-0020", "kind": "institution", "apt": true, "note": "Athenian lot for council, magistracies and juries"},
+    {"id": "A6", "name": "Sortition in party candidate selection (Morena, Podemos, La Republique en Marche)", "kind": "case", "apt": true, "note": "Lot used inside parties"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0001", "resolved": true, "raised_by_paper": true, "how": "Proposes empowered, institutionalised bodies not left to rulers' discretion, with referendum validation"},
+    {"id": "O2", "ref": "OB-0173", "resolved": true, "raised_by_paper": true, "how": "Second-wave uses are embedded in participatory dynamics, PB and movements rather than replacing mass participation"},
+    {"id": "O3", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "Asserts lot-chosen members feel accountable to peers, the public and commissioning body; no mechanism"},
+    {"id": "O4", "ref": "OB-0003", "resolved": false, "raised_by_paper": false, "how": "An empowered sortition chamber depends on organisers, staff and experts; capture not discussed"},
+    {"id": "O5", "ref": "OB-0029", "resolved": false, "raised_by_paper": false, "how": "Competence of a legislating lot-chosen chamber not addressed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "We needed these bodies to become more than “just talk.”", "where": "second-wave section"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A new two-wave typology and a radical-democracy reading of sortition, building on the author's earlier history and on Manin; the sortition chamber itself is borrowed from Owen and Smith.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+    "anchoring": {"score": 5, "reason": "Wide, apt range of historical and contemporary cases across countries and arenas (state, parties, movements), with failures noted.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 3, "reason": "Sketches a rotating sortition chamber with referendum validation, but powers, selection and relation to the elected chamber are left open.", "refs": ["K2", "P5"]},
+    "resilience": {"score": 3, "reason": "Addresses weak uptake and the elitism critique, but accountability, capture and competence of an empowered chamber remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Historical-sociological essay, long comparative tables, some French-inflected phrasing (PDO metaphor); no AI-typical habits."}
+}

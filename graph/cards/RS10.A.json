@@ -1,0 +1,60 @@
+{
+  "source_id": "RS10", "scorer": "A", "read_depth": "full",
+  "first_public": "1997-07-09", "first_public_basis": "Paper read before the Royal Statistical Society, 9 July 1997 (published The Statistician 47(2), 1998)",
+  "claims": [
+    {"id": "C1", "text": "Eleven-plus selection misallocated a sizeable share of pupils because of test unreliability and prediction error (Vernon 1957 and NFER)", "kind": "statistic",
+     "use": "the main real-world evidence that measurement error near a selection cut-off is large enough to matter",
+     "verdict": "fits", "note": "Contemporary debate cited NFER research finding about 78,000 children affected by 11-plus error in 1955; Boyle's own 26% sum of error sources is flagged by him as challengeable",
+     "sources": [{"url": "https://api.parliament.uk/historic-hansard/commons/1958/may/22/11-plus-selection", "title": "Hansard HC Deb 22 May 1958, 11-plus selection", "date": "1958-05-22", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Edgeworth showed that examination marks carry a large chance element, so candidates near a cut-off are not reliably ranked", "kind": "empirical",
+     "use": "statistical basis for the graduated lottery and the border zone",
+     "verdict": "fits", "note": "Edgeworth's 1888 and 1890 JRSS papers on the statistics and the element of chance in examinations",
+     "sources": [{"url": "https://www.york.ac.uk/depts/maths/histstat/bib/edgeworthkey.htm", "title": "Selected papers by F. Y. Edgeworth (bibliography)", "date": "1890", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The 1970 US draft lottery was not properly random because capsules were poorly mixed, so later birth dates got lower numbers", "kind": "empirical",
+     "use": "reason Boyle requires draws to be public and published so flaws can be detected",
+     "verdict": "fits", "note": "Challenged in January 1970 by statisticians; later analyses (Fienberg 1971; Starr 1997) confirm the late-year bias",
+     "sources": [{"url": "https://sites.oxy.edu/lengyel/m150/draftLottery/NYT.htm", "title": "NYT: Statisticians challenge draft lottery randomness", "date": "1970-01-04", "stance": "supports", "read": true},
+                 {"url": "https://jse.amstat.org/v5n2/datasets.starr.html", "title": "Starr, Nonrandom Risk: The 1970 Draft Lottery (JSE)", "date": "1997", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Edgeworth, The element of chance in competitive examinations (JRSS)", "url": "", "date": "1890", "relation": "proposed the graduated lottery for examination candidates; Boyle applies it to organisational selection with a border zone and staging", "found_by": "snowball"},
+    {"id": "P2", "title": "Elster, Taming Chance (Tanner Lectures)", "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf", "date": "1987-05", "relation": "general theory of lotteries under indeterminacy, including weighted admissions lotteries; Boyle adds a measurement-error rationale and operating rules", "source_ref": "RS11", "found_by": "graph"},
+    {"id": "P3", "title": "Goodwin, Justice by Lottery", "url": "", "date": "1992", "relation": "normative case for lotteries in social allocation; Boyle is narrower and more operational", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Vernon (ed.), Secondary School Selection: a BPS inquiry", "url": "", "date": "1957", "relation": "measured error in 11-plus selection and proposed a deterministic border-zone reassessment; Boyle replaces reassessment with a lottery", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "extends"},
+    {"id": "K2", "name": "Graduated border-zone lottery sized by measurement error", "description": "Admit clear top scorers, reject clear bottom scorers, and allocate the border zone (set by the test's error) by lot, with odds rising with score, staged draws, public draws and repeat entries", "relation": "extends"},
+    {"id": "K3", "ref": "K-0882", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "apt": true, "note": "Athenian officials by lot"},
+    {"id": "A2", "ref": "PR-0130", "apt": true, "note": "Venetian use of lot"},
+    {"id": "A3", "ref": "PR-0027", "apt": true, "note": "Jury selection"},
+    {"id": "A4", "ref": "PR-1776", "apt": true, "note": "US green card lottery, 40,000 places from 1992"},
+    {"id": "A5", "ref": "PR-1775", "apt": true, "note": "Draft lottery as a warning about unpublished flaws in draws"},
+    {"id": "A6", "name": "Burnley school allocating 100 of 173 places by lot for 13 years", "kind": "case", "apt": true, "note": "UK school admission lottery"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Adding a lottery adds error and makes selection less reliable than ranking by test score", "resolved": true, "raised_by_paper": true, "how": "Scores are issued as found; the lottery is used only at the shortlist stage among candidates the test cannot separate"},
+    {"id": "O2", "text": "A single lottery can produce a rogue result for an individual", "resolved": true, "raised_by_paper": true, "how": "Split benefits into small units and allow repeat entries so no one faces a single draw"},
+    {"id": "O3", "ref": "OB-2329", "resolved": false, "raised_by_paper": true, "how": "Boyle argues people grasp chance intuitively and professionals should educate them; no evidence of acceptance offered"},
+    {"id": "O4", "ref": "OB-2335", "resolved": true, "raised_by_paper": true, "how": "Argues gains from varied intake, reduced effort on fine discrimination and fewer disputes"},
+    {"id": "O5", "text": "Tests should be improved rather than bypassed with a lottery", "resolved": false, "raised_by_paper": true, "how": "Agrees tests should still improve but does not show when a lottery beats a better test"},
+    {"id": "O6", "text": "Lottery allocation of public places may face legal challenge", "resolved": false, "raised_by_paper": true, "how": "Declared outside scope"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Fairness means that relevantly like cases should be treated alike", "where": "2.2"},
+    {"id": "Q2", "text": "Candidates could be told their actual score; the draw could be a public event.", "where": "4.3"},
+    {"id": "Q3", "text": "a single lottery is quite capable of producing a rogue result", "where": "5.3"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Edgeworth proposed the graduated exam lottery and Elster the general theory; Boyle's contribution is a worked application to organisational selection with border-zone sizing and operating rules.", "refs": ["P1", "P2", "P4", "K2"]},
+    "anchoring": {"score": 5, "reason": "Many apt working precedents: Athenian and Venetian lot, juries, the green card lottery, a UK school lottery, with the draft as a cautionary case.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6"]},
+    "mechanism": {"score": 4, "reason": "Specifies the border zone from the error budget, staged draws, public draws and repeat entries, with a worked 11-plus example; no pilot.", "refs": ["K2", "Q2", "C1"]},
+    "resilience": {"score": 4, "reason": "Discussants raised many objections; the reply resolves added error, rogue results and efficiency, leaving acceptance, test improvement and legality open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Formal statistical paper with worked numerical examples, followed by the RSS discussion and a point-by-point reply; British spelling."}
+}

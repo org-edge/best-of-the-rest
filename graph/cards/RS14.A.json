@@ -1,0 +1,46 @@
+{
+  "source_id": "RS14", "scorer": "A", "read_depth": "full",
+  "first_public": "2024-08-17", "first_public_basis": "Research Evaluation advance article, published online 17 August 2024",
+  "claims": [
+    {"id": "C1", "ref": "CL-2331", "use": "SNSF tie-breaking draw is the model case of the Type 1 lottery"},
+    {"id": "C2", "ref": "CL-2317", "use": "funders' adoption of modified lotteries motivates the taxonomy"},
+    {"id": "C3", "ref": "CL-0761", "use": "HRC New Zealand is the model Type 3 (fundable-pool) lottery"},
+    {"id": "C4", "ref": "CL-0613", "use": "unreliable reviewer judgements are the premise of the simulated evaluation error and of the case for randomness"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Shaw, Peer review in funding-by-lottery: a systematic overview and expansion (Research Evaluation)", "url": "", "date": "2022", "relation": "earlier taxonomy of funding lotteries; this paper adds a Type 0 baseline, the tie-breaking type and a simulation-based fairness evaluation", "found_by": "snowball"},
+    {"id": "P2", "title": "Fang & Casadevall, Research funding: the case for a modified lottery (mBio)", "url": "", "date": "2016-04", "relation": "proposed the fundable-pool lottery that becomes Type 3", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Boyle, Organizations selecting people: fairer by appropriate use of lotteries", "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf", "date": "1997-07", "relation": "border-zone lottery under measurement error, the general idea behind partial lotteries; the paper quantifies the fairness trade-off", "source_ref": "RS10", "found_by": "graph"},
+    {"id": "P4", "title": "Avin, Mavericks and lotteries (Studies in History and Philosophy of Science)", "url": "", "date": "2019", "relation": "epistemic case for funding lotteries", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "extends"},
+    {"id": "K2", "name": "Funding-lottery taxonomy by role of randomness with fairness-correctness evaluation", "description": "Classify funder procedures from no lottery (Type 0) through tie-breaking, bypass, fundable-pool and full lotteries (Type 4), and compare them by simulation on epistemic correctness, unbiased fairness and distributive fairness", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0880", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0591", "apt": true, "note": "Type 1 tie-break lottery"},
+    {"id": "A2", "ref": "PR-0590", "apt": true, "note": "Type 2 lottery with bypass"},
+    {"id": "A3", "ref": "PR-0589", "apt": true, "note": "Type 3 fundable-pool lottery"},
+    {"id": "A4", "ref": "PR-1810", "apt": true, "note": "Type 3 fundable-pool lottery"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2335", "resolved": false, "raised_by_paper": true, "how": "Quantifies the loss of epistemic correctness as randomness rises; leaves the choice to other criteria"},
+    {"id": "O2", "ref": "OB-2306", "resolved": false, "raised_by_paper": false, "how": "The model holds reviewer error fixed and does not treat the pool boundary as a new site of noise"},
+    {"id": "O3", "text": "Simulated fairness results depend on model assumptions and may not hold for real funders", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; calls for funders to share data"},
+    {"id": "O4", "ref": "OB-2307", "resolved": false, "raised_by_paper": true, "how": "Public acceptance and cost named as deciding criteria but not evaluated"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "an underappreciated consequential aspect of lottery design", "where": "Discussion (lottery choice rate)"},
+    {"id": "Q2", "text": "to our knowledge no funder has ever run a full lottery.", "where": "Taxonomy"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Extends Shaw's taxonomy and Fang and Casadevall's modified lottery with a baseline, a tie-break type and a three-measure simulation; a new synthesis rather than a new mechanism.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 5, "reason": "Each type is tied to named funders already running it (SNSF, Volkswagen Foundation, HRC NZ, NFRF).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Gives design guidance (tune and publish the lottery choice rate) and released simulation code, but no tested pathway beyond simulation.", "refs": ["K2", "Q1", "O3"]},
+    "resilience": {"score": 2, "reason": "States its limits and trade-offs but resolves none of the main objections.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Methodical social-simulation paper; tables of types and factors; neutral, explicitly non-advocating."}
+}

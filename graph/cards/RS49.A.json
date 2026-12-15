@@ -1,0 +1,47 @@
+{
+  "source_id": "RS49", "scorer": "A", "read_depth": "full",
+  "first_public": "2017-12-11", "first_public_basis": "post date shown on the blog page (URL slug carries 2017-11-07 draft date)",
+  "claims": [
+    {"id": "C1", "text": "Natasha Warikoo's The Diversity Bargain (2016) proposes that selective colleges admit by lottery from a pool of qualified applicants", "kind": "empirical",
+     "use": "the proposal the post sets out to critique", "verdict": "fits",
+     "note": "Warikoo's own later piece confirms the book proposes a threshold lottery with special-category exemptions",
+     "sources": [{"url": "https://www.timeshighereducation.com/node/666157", "title": "Elite colleges should use a lottery to admit students (Warikoo)", "date": "2019-01-12", "stance": "supports", "read": true},
+                 {"url": "https://www.gse.harvard.edu/ideas/news/16/10/problem-how-higher-education-treats-diversity", "title": "The problem with how higher education treats diversity (HGSE)", "date": "2016-10-28", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Texas guarantees state-university admission to the top 10% of each high school class, but UT Austin guarantees only about the top 8%, leaving room for other admission goals", "kind": "empirical",
+     "use": "example of crude qualifying criteria and of reserving discretion alongside a rule", "verdict": "fits",
+     "note": "UT Austin's threshold was 8% for 2017 entry and 7% for 2018, set yearly so automatic admits fill 75% of in-state seats with the rest holistic",
+     "sources": [{"url": "https://news.utexas.edu/2017/09/15/growth-in-texas-drives-automatic-admission-to-top-6-percent", "title": "Growth in Texas Drives UT Austin Automatic Admission to Top 6 Percent", "date": "2017-09-15", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "A district magnet-school admission lottery among test-qualified applicants led to a perceived drop in overall student quality, prompting a ranked-choice fix", "kind": "empirical",
+     "use": "the only first-hand evidence that a threshold lottery degrades outcomes", "verdict": "unverifiable",
+     "note": "author's anecdote; he says he lacks the confidential data to show the drop", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Top Colleges Should Select Randomly From A Pool Of 'Good Enough' (Barry Schwartz)", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "same threshold-lottery proposal for admissions; the post adds only the criteria-bias caveat", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Organizations selecting people: how the process could be made fairer by the appropriate use of lotteries (Boyle)", "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf", "date": "1998", "relation": "general case for lotteries among the qualified, with discussion of criteria", "source_ref": "RS10", "found_by": "graph"},
+    {"id": "P3", "title": "Dutch weighted lottery for medical school places (numerus fixus)", "url": "", "date": "1975", "relation": "long-running working admissions lottery among qualified applicants, not mentioned", "found_by": "institution"},
+    {"id": "P4", "title": "Alternative grant models might perpetuate Black-white funding gaps (Lee, Grant, Erosheva)", "url": "https://par.nsf.gov/servlets/purl/10254030", "date": "2020", "relation": "echoes: same argument that bias in the pre-lottery screen carries through, applied to grants"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0882", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Texas Top Ten Percent automatic admission rule (UT Austin capped)", "kind": "institution", "apt": true, "note": "a threshold rule rather than a lottery, but apt as an example of crude qualifying criteria"},
+    {"id": "A2", "name": "District magnet-school admission lottery among test-qualified applicants (author's school)", "kind": "case", "apt": true, "note": "direct case of a threshold lottery, reported anecdotally"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2330", "resolved": false, "raised_by_paper": true, "how": "raised as the post's main objection to admission lotteries; no fix proposed"},
+    {"id": "O2", "ref": "OB-2322", "resolved": false, "raised_by_paper": true, "how": "the magnet anecdote implies a quality drop; ranked choices patched it but the point is not tested"},
+    {"id": "O3", "text": "Elite admission is not a lottery among the qualified: holistic review systematically favours legacy, donor and wealthy applicants, so telling applicants to treat it as luck misdescribes it", "resolved": false, "raised_by_paper": false, "how": "the post concedes legacy adjustments but keeps the 'already a lottery' framing"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Threshold admission lotteries were proposed before (Schwartz 2005, Boyle 1998) and run in the Netherlands; the criteria-bias caveat and the 'already a lottery' reframing are modest additions.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Two relevant cases (Texas rule, the author's magnet-school lottery), the second first-hand but anecdotal; the long-running Dutch medical lottery is not used.", "refs": ["A1", "A2", "P3"]},
+    "mechanism": {"score": 1, "reason": "No design is proposed; the post ends with advice to applicants to think of admission as luck.", "refs": ["O3"]},
+    "resilience": {"score": 2, "reason": "Its own objections to lotteries are stated but untested, and the 'elite admission is already random' framing is open to the obvious objection that holistic review is systematically skewed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Conversational admissions-counsellor blog; first-person anecdote, short sections, hedged ('I'm intrigued, but...'), human-typical asides."}
+}

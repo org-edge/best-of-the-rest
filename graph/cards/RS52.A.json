@@ -1,0 +1,41 @@
+{
+  "source_id": "RS52", "scorer": "A", "read_depth": "full",
+  "first_public": "2007-03-21", "first_public_basis": "ScienceBlogs post date",
+  "claims": [
+    {"id": "C1", "text": "Davidson College dropped loans from its need-based aid packages, replacing them with grants, to attract low-income applicants", "kind": "empirical",
+     "use": "companion news item; frames the post's view that admissions and aid are driven by fuzzy, gameable judgements", "verdict": "fits",
+     "note": "Announced March 2007: loans replaced with grants and jobs; first small liberal arts college to do so",
+     "sources": [{"url": "https://www.npr.org/2007/03/19/8989545/davidson-college-dropping-student-loans", "title": "Davidson College Dropping Student Loans (NPR)", "date": "2007-03-19", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "A random admission scheme would push students to apply to many more schools, and would be inconsistent unless most colleges adopted it", "kind": "causal",
+     "use": "the post's main practical reservation about admission lotteries", "verdict": "unverifiable",
+     "note": "plausible prediction taken from Munger's post; no evidence offered either way", "sources": []},
+    {"id": "C3", "text": "Students' choice of college and their eventual fit are largely a matter of chance and self-determination", "kind": "causal",
+     "use": "suggests the effort spent matching students to colleges is poorly spent", "verdict": "unverifiable",
+     "note": "supported only by the author's own experience", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Top Colleges Should Select Randomly From A Pool Of 'Good Enough' (Barry Schwartz)", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "the original proposal the post discusses", "found_by": "snowball"},
+    {"id": "P2", "title": "Should college admissions be random? (Dave Munger, Cognitive Daily)", "url": "https://scienceblogs.com/cognitivedaily/2007/03/19/should-college-admissions-be-r", "date": "2007-03-19", "relation": "the post's trigger; already raises the application-spamming and partial-adoption objections", "found_by": "snowball"},
+    {"id": "P3", "title": "Dutch weighted lottery for medical school places", "url": "", "date": "1975", "relation": "working admissions lottery that answers the 'would it work in practice' question; not mentioned", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Davidson College no-loan financial aid (2007)", "kind": "case", "apt": false, "note": "an aid policy, not a selection mechanism; does not bear on whether lotteries work"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Random admission would multiply applications per student, raising rather than lowering stress", "resolved": false, "raised_by_paper": true, "how": "accepted as likely; no answer in the post"},
+    {"id": "O2", "text": "A lottery adopted by only some colleges would be inconsistent and lose its benefits", "resolved": false, "raised_by_paper": true, "how": "noted, not answered"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 1, "reason": "Relays Schwartz's proposal and Munger's reservations without adding a new idea.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 1, "reason": "No lottery precedent is used; the only case is an aid policy that does not bear on selection.", "refs": ["A1", "P3"]},
+    "mechanism": {"score": 1, "reason": "No mechanism proposed; the post muses on whether the idea would help.", "refs": ["C2"]},
+    "resilience": {"score": 1, "reason": "Names two practical objections and leaves both open.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Personal science-blog musing; long conversational paragraphs, autobiographical asides, hedged conclusion."}
+}

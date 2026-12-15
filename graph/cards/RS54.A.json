@@ -1,0 +1,225 @@
+{
+ "source_id": "RS54",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018-11-17",
+ "first_public_basis": "EA Forum post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Pluchino et al.'s finding that random promotion beats merit promotion depends on assuming performance after promotion is unrelated to performance before it",
+   "kind": "empirical",
+   "use": "central reason the review discounts agent-based evidence for lotteries",
+   "verdict": "fits",
+   "note": "The paper states its result holds when promotion rewards the best and competence at the new level does not depend on the old",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/0907.0455",
+     "title": "The Peter Principle Revisited: A Computational Study",
+     "date": "2009-07-02",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Sinatra et al.'s 'random impact rule' holds within careers, while the same study finds persistent ability differences between scientists, so it does not show scientific success is luck",
+   "kind": "empirical",
+   "use": "corrects a common misreading used to support funding lotteries",
+   "verdict": "fits",
+   "note": "Q is roughly stable over a career for most scientists and differs between them",
+   "sources": [
+    {
+     "url": "https://barabasi.com/media/pub_imports/files/825.pdf",
+     "title": "Quantifying the evolution of individual scientific impact (Sinatra et al., Science)",
+     "date": "2016-11-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In Pluchino et al.'s (2018) talent-versus-luck model, egalitarian funding beat random funding",
+   "kind": "empirical",
+   "use": "shows even pro-luck models do not single out lotteries as optimal",
+   "verdict": "fits",
+   "note": "The egalitarian criterion is reported as the most efficient way to distribute funds",
+   "sources": [
+    {
+     "url": "https://ar5iv.labs.arxiv.org/html/1802.07068",
+     "title": "Talent vs Luck: the role of randomness in success and failure",
+     "date": "2018-02-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Solomonic Judgements (Elster)",
+   "url": "",
+   "date": "1989",
+   "relation": "classic account of when lotteries are justified, cited for fairness and compromise",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Taming Chance (Elster, Tanner Lectures)",
+   "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf",
+   "date": "1987-05",
+   "relation": "conditions under which random choice is rational",
+   "source_ref": "RS11",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Research Funding: the Case for a Modified Lottery (Fang and Casadevall)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "date": "2016-04",
+   "relation": "science-funding lottery case the review weighs",
+   "source_ref": "RS01",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "Policy considerations for random allocation of research funds (Avin)",
+   "url": "",
+   "date": "2018",
+   "relation": "the strongest pro-lottery work the review draws on (exploration, anti-novelty bias, cost)",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "The optimizer's curse (Smith and Winkler)",
+   "url": "",
+   "date": "2006",
+   "relation": "decision-analysis result the review shows does not itself favour lotteries",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0367",
+   "relation": "critiques"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0882",
+   "relation": "critiques"
+  },
+  {
+   "id": "K3",
+   "name": "Lottery as benchmark to beat (bottom-up lottery test)",
+   "description": "Before randomising, assess how a decision affects future decisions and what it costs to account for that; try to beat a lottery and use one only if that fails or costs too much, treating the lottery as a benchmark",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0589",
+   "apt": true,
+   "note": "one of the funders using lotteries"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0590",
+   "apt": true,
+   "note": "one of the funders using lotteries"
+  },
+  {
+   "id": "A3",
+   "name": "Open Philanthropy Second Chance Program",
+   "kind": "institution",
+   "apt": true,
+   "note": "a non-lottery alternative offered with similar benefits"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "The optimizer's curse means the apparent best option is overestimated, so choosing by lot could do better",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "shows overestimation of the winner does not imply another option has higher expected value"
+  },
+  {
+   "id": "O2",
+   "text": "Heavy-tailed, luck-driven outcomes (Matthew effects) mean merit-based selection is futile",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "heavy tails alone do not favour lotteries; Sinatra shows persistent ability differences"
+  },
+  {
+   "id": "O3",
+   "text": "Simulation studies show lotteries match or beat merit-based selection",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "the models are ad hoc, unvalidated, rest on extreme assumptions or compare against the worst strategy"
+  },
+  {
+   "id": "O4",
+   "text": "Lotteries are fairer and reduce self-promotion and gaming, which matter even if expected value is equal",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "set aside as out of scope for EA funding"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-2335",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "the review's own conclusion leans this way but it does not test whether EA evaluators actually beat chance"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A critical synthesis of Elster, Avin and the agent-based literature; the 'try to beat a lottery, use it as benchmark' procedure is a modest new framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Names working funder lotteries and a real non-lottery alternative, but they are not examined in depth.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A three-step decision procedure is given, but without guidance on estimating indirect effects or a test case.",
+   "refs": [
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 4,
+   "reason": "Engages the main pro-lottery arguments and answers most of them; fairness and incentive effects are set aside rather than resolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long, carefully hedged forum literature review with endnotes and explicit uncertainty; numbered conclusions."
+ }
+}

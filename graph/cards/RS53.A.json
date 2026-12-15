@@ -1,0 +1,56 @@
+{
+  "source_id": "RS53", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-12", "first_public_basis": "LessWrong post 2021-12-07; cross-posted from the author's Substack, whose original date was not found",
+  "claims": [
+    {"id": "C1", "text": "Naskapi hunters used shoulder-blade divination to randomise where they hunted caribou, because caribou avoid places where they have seen hunters", "kind": "precedent",
+     "use": "the anchoring example that humans have benefited from deliberately injected randomness", "verdict": "overstated",
+     "note": "Moore's 1957 randomisation reading, popularised by Henrich, is a contested interpretation (Slaughter 1981 replied); ethnographic accounts describe dream-guided readings to locate herds, presented here as settled fact",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Scapulimancy", "title": "Scapulimancy (Wikipedia)", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Zollman (2009) found that journals do best by publishing relatively few papers chosen at random from those above a quality threshold", "kind": "empirical",
+     "use": "model support for journal-acceptance lotteries", "verdict": "fits",
+     "note": "matches the abstract; the result is from an agent-based model with stated limits",
+     "sources": [{"url": "https://stafforini.com/works/zollman-2009-optimal-publishing-strategies/", "title": "Optimal publishing strategies (Zollman, Episteme)", "date": "2009", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Biomedical scientists follow conservative research strategies centred on well-studied molecules, which slows collective discovery", "kind": "empirical",
+     "use": "the core diagnosis that science needs more exploration and therefore more randomness", "verdict": "fits",
+     "note": "Rzhetsky, Foster, Foster and Evans (PNAS 2015)",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4664375", "title": "Choosing experiments to accelerate collective discovery", "date": "2015-11-09", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "When labs on the Paris Jussieu campus were quasi-randomly relocated, the forced new proximity produced more collaboration and better-cited work", "kind": "empirical",
+     "use": "evidence that random reshuffling of who meets whom improves science", "verdict": "overstated",
+     "note": "Catalini found colocation raised collaboration about 3.5 times and made labs more likely to pursue both lower- and higher-quality projects, not uniformly better work",
+     "sources": [{"url": "https://dspace.mit.edu/handle/1721.1/120163", "title": "Microgeography and the Direction of Inventive Activity (Catalini)", "date": "2017-07", "stance": "context", "read": true}]},
+    {"id": "C5", "ref": "CL-0761", "use": "shows funders are already experimenting with grant lotteries"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Optimal publishing strategies (Zollman)", "url": "https://stafforini.com/works/zollman-2009-optimal-publishing-strategies/", "date": "2009", "relation": "journal-lottery result the post relays", "found_by": "snowball"},
+    {"id": "P2", "title": "Mavericks and lotteries (Avin)", "url": "https://cser.ac.uk/resources/mavericks-and-lotteries", "date": "2019", "relation": "fuller philosophy-of-science case for funding lotteries via exploration; the post cites it", "found_by": "snowball"},
+    {"id": "P3", "title": "Research Funding: the Case for a Modified Lottery (Fang and Casadevall)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "grant-lottery proposal", "source_ref": "RS01", "found_by": "graph"},
+    {"id": "P4", "title": "The Peter Principle Revisited: A Computational Study (Pluchino, Rapisarda, Garofalo)", "url": "https://arxiv.org/abs/0907.0455", "date": "2009-07", "relation": "random-promotion model the post cites for hiring lotteries", "found_by": "snowball"},
+    {"id": "P5", "title": "Divination: a new perspective (O. K. Moore, American Anthropologist)", "url": "", "date": "1957", "relation": "source of the idea that divination works as a randomising device", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "describes"},
+    {"id": "K2", "ref": "K-0876", "relation": "describes"},
+    {"id": "K3", "ref": "K-0887", "relation": "describes"},
+    {"id": "K4", "name": "Deliberate randomness as a counter to conservative science", "description": "Inject chance into science at several points (grant and journal lotteries, threshold hiring lotteries, random co-location, 'serendipity engineering', even divination-like prompts) to offset scientists' bias toward safe, well-trodden work", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1787", "apt": true, "note": "a fair analogy for strategic randomisation, though its interpretation is contested"},
+    {"id": "A2", "ref": "PR-0589", "apt": true, "note": "working grant lottery"},
+    {"id": "A3", "name": "Jussieu campus lab relocations (asbestos removal) as a natural experiment", "kind": "case", "apt": true, "note": "quasi-random co-location with measured effects"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "No organisation is known to hire by lottery among qualified candidates, so the hiring proposal has no field evidence", "resolved": false, "raised_by_paper": true, "how": "acknowledged; only simulation studies offered"},
+    {"id": "O2", "ref": "OB-2338", "resolved": false, "raised_by_paper": false, "how": "not addressed"},
+    {"id": "O3", "ref": "OB-2337", "resolved": false, "raised_by_paper": false, "how": "raised by a commenter (randomness can be gamed); not in the post"}
+  ],
+  "quotes": [{"id": "Q1", "text": "in all sincerity", "where": "section III, on divination"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Each application has prior proponents (Zollman, Fang and Casadevall, Avin, Pluchino), but gathering them under one 'more randomness against conservatism' programme, with serendipity engineering, is a new framing.", "refs": ["P1", "P2", "P3", "P4", "K4"]},
+    "anchoring": {"score": 3, "reason": "Uses a working grant lottery, a natural experiment and an anthropological analogy; some are stretched in the telling.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 2, "reason": "A list of possible applications with no design for any of them; divination is suggested sincerely but not specified.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 1, "reason": "Few objections considered; acceptability and gaming are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Essayistic blog post with numbered sections, many citations, playful provocations; some rhetorical questions."}
+}

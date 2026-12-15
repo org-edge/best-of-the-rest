@@ -1,0 +1,56 @@
+{
+  "source_id": "RS12", "scorer": "A", "read_depth": "full",
+  "first_public": "2009", "first_public_basis": "William and Mary Law Review 51(1), 2009",
+  "claims": [
+    {"id": "C1", "text": "A Michigan family court judge was publicly censured in 2003 for deciding a custody dispute over the children's Christmas by coin toss", "kind": "precedent",
+     "use": "shows that courts sanction merits randomization even in trivial, indeterminate disputes",
+     "verdict": "fits", "note": "In re Brown, Michigan Supreme Court, public censure ordered 19 June 2003 for a December 2001 coin flip",
+     "sources": [{"url": "https://syfert.com/caselaw/case.php?id=1608268", "title": "In re Brown, 662 N.W.2d 733 (Mich. 2003)", "date": "2003-06-19", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Asylum grant rates vary enormously between immigration judges hearing similar cases, from about 5% to about 90%", "kind": "statistic",
+     "use": "evidence that random assignment to judges already makes outcomes depend on chance",
+     "verdict": "fits", "note": "Refugee Roulette: Colombian applicants in Miami had a 5% chance with one judge and 88% with another",
+     "sources": [{"url": "https://www.stanfordlawreview.org/print/article/feature-refugee-roulette-disparities-in-asylum-adjudication/", "title": "Ramji-Nogales, Schoenholtz & Schrag, Refugee Roulette (Stanford Law Review 60(2))", "date": "2007-11", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Federal appellate judges' votes in contested areas track the party of the appointing president and shift with panel composition", "kind": "empirical",
+     "use": "shows that who is drawn to hear a case affects outcomes, so assignment randomization has merits effects",
+     "verdict": "fits", "note": "Sunstein, Schkade and Ellman find ideological and panel effects in several areas, but not in criminal appeals, federalism or takings",
+     "sources": [{"url": "https://virginialawreview.org/articles/ideological-voting-federal-courts-appeals-preliminary-investigation/", "title": "Sunstein, Schkade & Ellman, Ideological Voting on Federal Courts of Appeals (90 Va. L. Rev. 301)", "date": "2004", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Duxbury, Random Justice: On Lotteries and Legal Decision-Making", "url": "", "date": "1999", "relation": "book-length treatment of lotteries in law; Samaha adds the contrast between tolerated assignment randomization and punished merits randomization", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Elster, Taming Chance (Tanner Lectures)", "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf", "date": "1987-05", "relation": "discusses legal lotteries, custody by lot and indeterminacy; Samaha applies the analysis to court administration", "source_ref": "RS11", "found_by": "graph"},
+    {"id": "P3", "title": "Greely, The equality of allocation by lot", "url": "", "date": "1977", "relation": "legal analysis of lot allocation and equal protection", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Ramji-Nogales et al., Refugee Roulette", "url": "https://www.stanfordlawreview.org/print/article/feature-refugee-roulette-disparities-in-asylum-adjudication/", "date": "2007-11", "relation": "documents decision-maker variance under assignment; Samaha draws the normative implications", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Random case assignment as allocation of scarce judicial quality", "description": "Assigning cases to judges by lot fairly spreads judicial excellence and ideology among litigants, roughly honours appointment politics and creates a natural experiment; a stratified lottery among judges suited to a case type is a middle option", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0882", "relation": "extends"},
+    {"id": "K3", "ref": "K-0883", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Random assignment of cases to judges in US courts", "kind": "institution", "apt": true, "note": "Routine, decentralised practice the paper defends"},
+    {"id": "A2", "name": "Michigan coin-flip custody censure (In re Brown, 2003)", "kind": "case", "apt": true, "note": "Example of merits randomization sanctioned"},
+    {"id": "A3", "ref": "PR-1775", "apt": true, "note": "Draft lottery upheld in litigation (Stodolsky)"},
+    {"id": "A4", "ref": "PR-0027", "apt": true, "note": "Jury selection as litigant-accepted randomization"},
+    {"id": "A5", "name": "Partition of jointly owned land by lot", "kind": "institution", "apt": true, "note": "Lawful merits lottery in property law"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2332", "resolved": true, "raised_by_paper": true, "how": "A lottery used after genuine effort shows humility rather than disrespect"},
+    {"id": "O2", "text": "Random case assignment treats like cases unalike because judges differ in ideology and competence", "resolved": false, "raised_by_paper": true, "how": "Conceded; offers a stratified lottery and partisan balancing of panels but no firm reform"},
+    {"id": "O3", "text": "Letting litigants or officials choose judges (political or merit assignment) would match cases better than a lottery", "resolved": true, "raised_by_paper": true, "how": "Shows forum shopping, uneven workloads, capture by intense parties and conflict with appointments politics"},
+    {"id": "O4", "ref": "OB-2329", "resolved": false, "raised_by_paper": true, "how": "Recognises the public-relations case for a merits-randomization ban and leaves it standing"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "judges habitually randomize case assignments while they routinely punish merits randomization", "where": "Part II"},
+    {"id": "Q2", "text": "Randomization is the mark of humility in decision making", "where": "Part II"},
+    {"id": "Q3", "text": "a case assignment lottery virtually guarantees that like cases will be treated unalike", "where": "Part II"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Duxbury and Elster covered lotteries in law; the systematic contrast between tolerated assignment randomization and punished merits randomization, and the defence of assignment as allocating judicial quality, is new.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 5, "reason": "Anchored in working institutions and cases: routine case assignment, the draft lottery litigation, juries, partition by lot and the Brown censure.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Stratified lottery and partisan panel balancing are sketched; no firm design or path to test.", "refs": ["K1", "O2"]},
+    "resilience": {"score": 3, "reason": "Answers disrespect and choice-based alternatives; concedes like-cases-unalike and the public-relations case.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long law-review prose, heavily footnoted, even-handed and exploratory; conclusions hedged."}
+}

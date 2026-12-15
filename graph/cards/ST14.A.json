@@ -1,0 +1,39 @@
+{
+  "source_id": "ST14", "scorer": "A", "read_depth": "full", "first_public": "2024-12", "first_public_basis": "Democratic Theory 11(2) issue date, December 2024 (DOI 10.3167/dt.2024.110209)",
+  "claims": [
+    {"id": "C1", "text": "Voters largely choose by party (and incumbency), with gender stereotypes playing little role, so voter prejudice need not systematically shift electoral outcomes", "kind": "empirical", "use": "Central empirical reply to Abizadeh's claim that discrimination makes free elections inherently inegalitarian",
+     "verdict": "fits", "note": "Dolan's US data show party, not stereotypes, drives votes for women candidates; Lever uses it cautiously as an open empirical question.",
+     "sources": [{"url": "https://blogs.lse.ac.uk/usappblog/2014/02/26/there-is-much-less-gender-bias-against-women-candidates-than-election-year-anecdotes-would-have-us-believe", "title": "Dolan, There is much less gender bias against women candidates than anecdotes suggest (LSE USAPP)", "date": "2014-02-26", "stance": "supports", "read": true}]},
+    {"id": "C2", "ref": "CL-0281", "use": "Low acceptance of invitations is why Abizadeh needs stratification to correct for willingness to serve, which Lever argues breaks formal equality"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Abizadeh, Representation, Bicameralism, Political Equality, and Sortition (Perspectives on Politics)", "url": "", "date": "2021", "relation": "The target: egalitarian case for a lot-chosen chamber; Lever rebuts its anti-election argument", "found_by": "terms"},
+    {"id": "P2", "title": "Landa & Pevnick, Is Random Selection a Cure for the Ills of Electoral Representation? (Journal of Political Philosophy)", "url": "", "date": "2021", "relation": "Earlier defence of elections against sortition on representation and accountability grounds; Lever focuses on equality and candidate claims", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Umbers, Against Lottocracy (European Journal of Political Theory)", "url": "", "date": "2021", "relation": "Earlier critique of lottocracy; Lever narrows to the political-equality argument", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Mansbridge, Rethinking Representation (APSR)", "url": "", "date": "2003", "relation": "Source of gyroscopic representation, which Lever argues Abizadeh misreads as descriptive", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0013", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0002", "relation": "critiques"},
+    {"id": "K3", "name": "Citizens' claims as candidates for office", "description": "Political equality includes each citizen's standing as a potential candidate, not only as a voter, so electoral ethics and candidate claims belong in the comparison of voting and sortition", "relation": "proposes"}
+  ],
+  "precedents": [],
+  "objections": [
+    {"id": "O1", "text": "Free elections are inherently inegalitarian because voters may discriminate against candidates by race, sex, looks or wealth", "resolved": true, "raised_by_paper": true, "how": "Separates moral wrong from political injustice and shows the effect on outcomes is empirical and likely blunted by party voting"},
+    {"id": "O2", "text": "Stratified sortition correcting for willingness to serve still gives everyone equal opportunity for office", "resolved": true, "raised_by_paper": true, "how": "Shows that others' refusals alter one's chances, so stratification trades formal equality for group proportionality"},
+    {"id": "O3", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "Raises accountability and Stone's authorisation point but leaves the account of voter and candidate accountability unworked"},
+    {"id": "O4", "text": "Elections are inegalitarian on the candidate side through money, party gatekeeping and incumbency, not only through voter prejudice", "resolved": false, "raised_by_paper": false, "how": "Lever's defence addresses voter discrimination; candidate-side barriers, central to sortition advocates, go largely unanswered"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Abizadeh is right: political equality cannot be reduced to the right to vote", "where": "Conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A focused rebuttal of Abizadeh (P1) in a debate already joined by Landa and Pevnick and Umbers (P2, P3); adds the candidate-claims framing (K3) and the stratification argument.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 2, "reason": "Purely theoretical; draws on voting-behaviour evidence but no institutional precedents for either design.", "refs": ["C1"]},
+    "mechanism": {"score": 2, "reason": "Offers no design; points only to an ethics of voting and possible re-runs or sanctions for prejudiced outcomes, unworked.", "refs": ["Q1", "K3"]},
+    "resilience": {"score": 3, "reason": "Resolves the discrimination and stratification arguments, but leaves accountability and candidate-side inequality open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Analytic political philosophy; long hedged sentences, first person, many qualifications, close textual engagement; no drama."}
+}

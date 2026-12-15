@@ -1,0 +1,50 @@
+{
+  "source_id": "RS13", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-12-04", "first_public_basis": "MedEdPublish version 1, 4 December 2018",
+  "claims": [
+    {"id": "C1", "text": "From 1975 the Netherlands admitted medical students by a lottery weighted by pre-university grades, with top scorers (8 or more) admitted directly from 1999, before moving to full selection in 2017", "kind": "empirical",
+     "use": "the national natural experiment that supplies the comparison between lottery and selection",
+     "verdict": "fits", "note": "Erasmus MC thesis introduction gives the 1975-76 weighted lottery, the 1999 direct admission for pu-GPA 8 or more and the 2017 move to school selection",
+     "sources": [{"url": "https://repub.eur.nl/pub/109919/109919_Chapter_1-Introduction.pdf", "title": "Erasmus MC thesis (LoCUS), Chapter 1 Introduction", "date": "2018-10", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Selection yields only small gains over a lottery in medical school outcomes (Taylor-Russell estimate: success rising from 81.3% to 83.1%)", "kind": "statistic",
+     "use": "the main empirical basis for preferring an unweighted lottery",
+     "verdict": "overstated", "note": "Early Dutch comparisons found little performance difference, but a controlled Rotterdam study found selected students 2.6 times less likely to drop out, a larger gain than the estimate implies",
+     "sources": [{"url": "https://repub.eur.nl/pub/109919/109919_Chapter_1-Introduction.pdf", "title": "Erasmus MC thesis, Chapter 1 (early selection experiments)", "date": "2018-10", "stance": "supports", "read": true},
+                 {"url": "https://pure.eur.nl/en/publications/selection-of-medical-students-a-controlled-experiment/", "title": "Urlings-Strop et al., Selection of medical students: a controlled experiment (Medical Education)", "date": "2009", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Selection on prior attainment and selection procedures disadvantage ethnic minority and lower-SES applicants in Dutch medical admissions", "kind": "empirical",
+     "use": "the diversity argument for a lottery over selection",
+     "verdict": "fits", "note": "Dutch evidence reports adverse impact of attainment-based selection on non-traditional applicants",
+     "sources": [{"url": "https://repub.eur.nl/pub/109919/109919_Chapter_1-Introduction.pdf", "title": "Erasmus MC thesis, Chapter 1", "date": "2018-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Boyle, Organizations selecting people: fairer by appropriate use of lotteries", "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf", "date": "1997-07", "relation": "general case for border-zone lotteries in selection; Wouters et al. apply a stakeholder lens to medical admissions", "source_ref": "RS10", "found_by": "graph"},
+    {"id": "P2", "title": "Urlings-Strop et al., Selection of medical students: a controlled experiment", "url": "https://pure.eur.nl/en/publications/selection-of-medical-students-a-controlled-experiment/", "date": "2009", "relation": "empirical comparison of selected and lottery students in the same system", "found_by": "institution"},
+    {"id": "P3", "title": "Elster, Taming Chance", "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf", "date": "1987-05", "relation": "weighted admissions lotteries justified by indeterminacy", "source_ref": "RS11", "found_by": "graph"},
+    {"id": "P4", "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making", "url": "", "date": "2011", "relation": "sanitizing argument for lotteries among the qualified; the paper adds the stakeholder comparison", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "describes"},
+    {"id": "K2", "name": "Stakeholder comparison of lottery and selection in admissions", "description": "Judge admissions methods by their effects on applicants, institutions and society separately, with society's needs (workforce diversity) given priority over institutional gains", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1809", "apt": true, "note": "The Dutch national weighted lottery"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Selected students drop out less and are more motivated, so selection has real predictive value", "resolved": false, "raised_by_paper": true, "how": "Says gains are small and motivation quality does not differ; does not engage the dropout effect size"},
+    {"id": "O2", "text": "Applicants rejected by lottery have no control over the outcome and may feel it is unfair", "resolved": false, "raised_by_paper": true, "how": "Noted as a cost to applicants; weighed against transparency and absence of personal rejection"},
+    {"id": "O3", "ref": "OB-2330", "resolved": false, "raised_by_paper": false, "how": "Not discussed: who sets weights and the threshold for a lottery"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "We argue that society's needs should drive admissions policies rather than institutional gains.", "where": "Conclusion"},
+    {"id": "Q2", "text": "selection yields only small gains compared to a lottery procedure", "where": "Medical schools"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the established lottery-versus-selection debate (Boyle, Elster, Stone) for Dutch medical admissions; the stakeholder framing is a modest addition.", "refs": ["P1", "P3", "P4", "K2"]},
+    "anchoring": {"score": 3, "reason": "Rests on one strong working precedent, the Dutch national weighted lottery.", "refs": ["A1"]},
+    "mechanism": {"score": 2, "reason": "Recommends an unweighted lottery unless selection is shown unbiased, but gives no threshold, design or transition path.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names the main objections but resolves none.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short narrative review, plain and balanced; structured by stakeholder; hedged conclusions."}
+}

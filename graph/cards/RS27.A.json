@@ -1,0 +1,48 @@
+{
+  "source_id": "RS27", "scorer": "A", "read_depth": "full", "first_public": "1987-05-13", "first_public_basis": "date on the Institute for Social Inventions submission",
+  "claims": [
+    {"id": "C1", "text": "Racial bias persisted in 1980s British council house allocation and local-authority hiring despite anti-discrimination law", "kind": "empirical", "use": "the problem that random selection is meant to solve",
+     "verdict": "fits", "note": "CRE's 1984 Hackney allocations report was before Parliament; a 1984 Liverpool report found white applicants far more likely to get houses and new homes",
+     "sources": [{"url": "https://api.parliament.uk/historic-hansard/written-answers/1984/apr/10/council-houses-hackney", "title": "HC Deb 10 April 1984: Council houses, Hackney (CRE report)", "date": "1984-04-10", "stance": "supports", "read": true},
+                 {"url": "https://www.insidehousing.co.uk/insight/from-the-archive--liverpool-council-faces-racism-probe-61357", "title": "Inside Housing archive: Liverpool council faces racism probe", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Interview and rating judgements are distorted by a halo effect", "kind": "empirical", "use": "argues judged selection is unreliable, so chance loses little",
+     "verdict": "fits", "note": "Thorndike (1920) showed ratings of separate traits are coloured by a general impression",
+     "sources": [{"url": "https://www.Gwern.net/doc/psychology/personality/1920-thorndike.pdf", "title": "Thorndike, A constant error in psychological ratings", "date": "1920", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Random selection makes bribery of officials impossible so long as true randomness is ensured", "kind": "causal", "use": "a main benefit claimed for the method",
+     "verdict": "unverifiable", "note": "No evidence offered either way; holds for the draw itself, but the proposed minimum criteria and rank weights remain discretionary and bribable", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Greely, The Equality of Allocation by Lot (Harvard Civil Rights-Civil Liberties Law Review)", "url": "", "date": "1977", "relation": "Analyses when allocation by lot is just for scarce goods; Boyle applies the idea as an anti-discrimination tool for housing, jobs and admissions", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Dutch national weighted lottery for medical school places (GPA-weighted odds)", "url": "https://link.springer.com/article/10.1007/s10459-017-9762-5", "date": "1975", "relation": "An operating rank-weighted lottery among qualified applicants that already embodies Boyle's second modification; not cited", "found_by": "institution"},
+    {"id": "P3", "title": "Elster, Solomonic Judgements: Studies in the Limitations of Rationality", "url": "", "date": "1989", "relation": "echoes"},
+    {"id": "P4", "title": "Goodwin, Justice by Lottery", "url": "", "date": "1992", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0002", "relation": "extends"},
+    {"id": "K2", "name": "Allocation by lot among qualified applicants (threshold lottery for scarce goods)", "description": "Set published minimum criteria, then allocate places, jobs, housing or grants by lottery among all who meet them, optionally weighting odds by rank or by group, to remove bias and fine-grained judgement", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0027", "kind": "institution", "apt": true, "note": "jury selection by lot shows the public accepts chance for civic duties"},
+    {"id": "A2", "ref": "PR-1775", "kind": "case", "apt": true, "note": "conscription ballots show lot used for high-stakes allocation"},
+    {"id": "A3", "name": "Primogeniture and strict seniority as chance-based allocation", "kind": "analogy", "apt": false, "note": "birth order and seniority are arbitrary but systematic, not equal-odds draws, so they do not show a lottery is fair"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Random selection is perceived as arbitrary or unfair ('nothing better than a lottery'), so people will not accept it", "resolved": false, "raised_by_paper": true, "how": "asserted to be a presentation problem without evidence"},
+    {"id": "O2", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "minimum criteria and rank-weighted odds keep merit in the process"},
+    {"id": "O3", "text": "Bias can re-enter a lottery through who sets the minimum criteria, rankings and weights", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "text": "A lottery stops employers matching candidates to the particular needs of a job", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "There is only one method which can ensure a fair outcome.", "where": "Proposed method"},
+    {"id": "Q2", "text": "Bribery of officials is impossible so long as true randomness is ensured.", "where": "Advantages"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Allocation by lot and rank-weighted lotteries already existed in theory (Greely) and practice (Dutch medical lottery); the new step is framing the lottery as a general replacement for equality bureaucracy in housing, jobs and admissions.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "Juries and draft ballots are apt, but the closest working allocation precedent is missed and the seniority/primogeniture analogy is strained.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Two clear design options (published minimum criteria; rank-weighted odds) and a public draw, but no pilot path, governance of criteria or evaluation.", "refs": ["K2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Merit objection is answered by design, but acceptability is waved away and the strongest objection, that bias moves into criteria setting, is missed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short typed memo with OCR noise; plain, assertive sentences, numbered options, little hedging, British spelling."}
+}

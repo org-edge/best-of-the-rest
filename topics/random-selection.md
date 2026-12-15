@@ -1,0 +1,105 @@
+# Random selection and lotteries
+
+Choosing by lot from a pool of qualified candidates: citizens' assemblies and juries, research-grant lotteries, admissions lotteries, and hiring or promotion from shortlists.
+
+*Part of Democratic innovation. 56 pieces scored. Refresh: annual.*
+
+## Start here: the canon
+
+Works on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.
+
+- **[Research Funding: the Case for a Modified Lottery](https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526)** (Ferric Fang, Arturo Casadevall, 2016). cited as prior work by 28 pieces — idea 3, how 3.5, evidence 3.
+- **[Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'](https://works.swarthmore.edu/fac-psychology/11)** (Barry Schwartz, 2005). cited as prior work by 11 pieces.
+- **[Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects (Science and Public Policy)](https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html)** (Elise Brezis, 2007). cited as prior work by 10 pieces.
+- **[Taming Chance: Randomization in Individual and Social Decisions (Tanner Lectures)](https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf)** (Jon Elster, 1987). cited as prior work by 6 pieces — idea 4.5, how 3, evidence 5.
+- **[Organizations selecting people: how the process could be made fairer by the appropriate use of lotteries](https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf)** (Conall Boyle, 1998). cited as prior work by 5 pieces — idea 4, how 4, evidence 5.
+- **[Greenberg, Chance and grants (The Lancet)](https://pubmed.ncbi.nlm.nih.gov/9500372/)** (Daniel Greenberg, 1998). cited as prior work by 5 pieces.
+- **[Dutch national weighted lottery for medical school places (GPA-weighted odds)](https://link.springer.com/article/10.1007/s10459-017-9762-5)** (Government of the Netherlands, 1975). cited as prior work by 5 pieces.
+- **Michael Sandel, The Tyranny of Merit** (Michael Sandel, 2020). cited as prior work by 5 pieces.
+- **[Mavericks and lotteries (Avin)](https://cser.ac.uk/resources/mavericks-and-lotteries)** (Shahar Avin, 2019). cited as prior work by 5 pieces.
+- **[Avin, Funding Science by Lottery](https://link.springer.com/doi/10.1007/978-3-319-23015-3_9)** (Shahar Avin, 2015). cited as prior work by 4 pieces.
+- **[Stone, The Luck of the Draw: The Role of Lotteries in Decision Making](https://global.oup.com/academic/product/the-luck-of-the-draw-9780199756100)** (Peter Stone, 2011). cited as prior work by 4 pieces.
+- **Greely, The Equality of Allocation by Lot (Harvard Civil Rights-Civil Liberties Law Review)** (Henry Greely, 1977). cited as prior work by 3 pieces.
+- **[Barbara Goodwin, Justice by Lottery](https://www.imprint.co.uk/product/justice-by-lottery/)** (Barbara Goodwin, 1992). cited as prior work by 3 pieces.
+- **[Jon Elster, Solomonic Judgements: Studies in the Limitations of Rationality](https://doi.org/10.1017/CBO9780511624711)** (Jon Elster, 1989). cited as prior work by 3 pieces.
+- **[Funding by Lottery: Political Problems and Research Opportunities](https://pmc.ncbi.nlm.nih.gov/articles/PMC4999556)** (Adrian Barnett, 2016). cited as prior work by 2 pieces — idea 3, how 2, evidence 3.
+- **[The Peter Principle Revisited: A Computational Study](https://arxiv.org/pdf/0907.0455)** (Alessandro Pluchino, Andrea Rapisarda, Cesare Garofalo, 2009). cited as prior work by 2 pieces — idea 2.5, how 2.5, evidence 3.
+- **[Talent vs Luck: the role of randomness in success and failure](https://arxiv.org/abs/1802.07068v3)** (Alessandro Pluchino, Alessio Biondo, Andrea Rapisarda, 2018). widely read — idea 2.5, how 2.5, evidence 3.
+- **[Web-Based Experiments for the Study of Collective Social Dynamics in Cultural Markets](https://www.princeton.edu/~mjs3/salganik_watts09.pdf)** (Matthew Salganik, Duncan Watts, 2009). widely read — idea 3, how 3.5, evidence 5.
+- **[College Admissions Should Be Done by Lottery](https://marischindele.substack.com/p/college-admissions-should-be-done)** (Mari Schindele, 2021). cited as prior work by 2 pieces — idea 3, how 3, evidence 3.
+- **[Peter Stone, Three Arguments for Lotteries (sanitizing effect)](https://edepositireland.ie/handle/2262/61820)** (Peter Stone, 2010). cited as prior work by 2 pieces.
+
+## Hidden gems, by what each needs next
+
+Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, claps or citations.
+
+### Complete: idea, how and evidence
+
+- **[Rethinking the Funding Line at the Swiss National Science Foundation: Bayesian Ranking and Lottery](https://arxiv.org/pdf/2102.09958)** (Rachel Heyard, Manuela Ott, Georgia Salanti et al., 2021). Idea 4, how 4, evidence 5. *Next:* unanswered: The credible-interval width that defines the lottery band is arbitrary; unanswered: Results from one funder, with SNSF-affiliated authors, may not generalise
+- **[Organizations selecting people: how the process could be made fairer by the appropriate use of lotteries](https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf)** (Conall Boyle, 1997). Idea 4, how 4, evidence 5. *Next:* unanswered: Random selection is perceived as arbitrary or unfair ('nothing better than a lottery'), so people will not accept it; unanswered: Tests should be improved rather than bypassed with a lottery
+- **[Smooth Partial Lotteries for Stable Randomized Selection](https://arxiv.org/pdf/2605.20069)** (Alexander Goldberg, Giulia Fanti, Nihar Shah, 2026). Idea 4, how 4, evidence 4. *Next:* unanswered: Smoothness assumes a trusted cardinal score scale, but real review scores are noisy, miscalibrated and ordinal; unanswered: Random selection is perceived as arbitrary or unfair ('nothing better than a lottery'), so people will not accept it
+- **[The experimental research funder's handbook (2nd ed.)](https://www.fwf.ac.at/fileadmin/Website/publications/Publikationen/FWF-Selbstevaluation/RoRI/The_experimental_research_funders_handbook_2nd_ed.pdf)** (Sandra Bendiscioli, Teo Firpo, Albert Bravo-Biosca, 2021). Idea 4, how 4, evidence 5. *Next:* unanswered: Evidence of benefit comes from small seed schemes and surveys of winners, so effects on research outcomes are unknown; unanswered: Partial randomisation does not reduce applicant effort, since most do not spend less time applying; *Needs grounding:* read [Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects (Science and Public Policy)](https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html); [Avin, Funding Science by Lottery](https://link.springer.com/doi/10.1007/978-3-319-23015-3_9); [Funding by Lottery: Political Problems and Research Opportunities](https://pmc.ncbi.nlm.nih.gov/articles/PMC4999556)
+
+### Needs how: a sound idea, without a worked mechanism
+
+- **[Randomization in Adjudication](https://wmlawreview.org/sites/default/files/Samaha_final.pdf)** (Adam Samaha, 2009). Idea 4.5, how 3, evidence 5. *Next:* unanswered: Random case assignment treats like cases unalike because judges differ in ideology and competence; unanswered: Random selection is perceived as arbitrary or unfair ('nothing better than a lottery'), so people will not accept it
+- **[Funding lotteries for research grant allocation: An extended taxonomy and evaluation of their fairness](https://cora.ucc.ie/server/api/core/bitstreams/1a854cc8-e2a3-496a-9f4e-2784b185d441/content)** (Thomas Feliciani, Junwen Luo, Kalpana Shankar, 2024). Idea 4, how 2.5, evidence 4. *Next:* unanswered: Lotteries are less efficient than screening for the best candidate; unanswered: The merit screen still relies on the same unreliable reviewers, so noise moves to the pool boundary rather than disappearing
+- **[The Lottery as a Democratic Institution](https://www.tara.tcd.ie/bitstreams/0e3e07e8-eb81-492d-8847-21e1aa20197f/download)** (Gil Delannoi, Oliver Dowlen, Peter Stone, 2013). Idea 4, how 3, evidence 5. *Next:* unanswered: Identifiable lot-chosen members can be lobbied or bribed once their identities are known; unanswered: Political and economic elites will block adoption of sortition
+
+### Needs both how and evidence
+
+- **[Ballots in School Admissions](https://dera.ioe.ac.uk/30372/1/BallotsInSchoolAdmissions-1.pdf)** (Sutton Trust, 2007). Idea 4, how 3, evidence 3. *Next:* overstated: Direction right, figure off: the Trust's own reports give 6.0% (2005) and 5.6% (2006) for top comprehensives against 14.3% nationally; 3% was for all top-200 state schools including grammars.; unanswered: Ballots held within catchments or behind other criteria leave intake social mix largely unchanged; unanswered: Universities fear adverse publicity from admitting by lot
+
+## Protagonists
+
+The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
+
+- **Arturo Casadevall**: cited by 28 pieces. Key works: [Research Funding: the Case for a Modified Lottery](https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526).
+- **Ferric Fang**: cited by 28 pieces. Key works: [Research Funding: the Case for a Modified Lottery](https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526).
+- **Barry Schwartz**: cited by 11 pieces. Key works: [Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'](https://works.swarthmore.edu/fac-psychology/11).
+- **Shahar Avin**: cited by 10 pieces. Key works: [Mavericks and lotteries (Avin)](https://cser.ac.uk/resources/mavericks-and-lotteries); [Avin, Funding Science by Lottery](https://link.springer.com/doi/10.1007/978-3-319-23015-3_9); Policy considerations for random allocation of research funds (Avin).
+- **Elise Brezis**: cited by 10 pieces. Key works: [Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects (Science and Public Policy)](https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html).
+- **Jon Elster**: cited by 8 pieces. Key works: [Taming Chance: Randomization in Individual and Social Decisions (Tanner Lectures)](https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf); [Jon Elster, Solomonic Judgements: Studies in the Limitations of Rationality](https://doi.org/10.1017/CBO9780511624711); [Solomonic Judgments: Against the Best Interest of the Child (Elster, University of Chicago Law Review 54:1)](https://chicagounbound.uchicago.edu/uclrev/vol54/iss1/1).
+- **Peter Stone**: cited by 6 pieces. Key works: [Stone, The Luck of the Draw: The Role of Lotteries in Decision Making](https://global.oup.com/academic/product/the-luck-of-the-draw-9780199756100); [Peter Stone, Three Arguments for Lotteries (sanitizing effect)](https://edepositireland.ie/handle/2262/61820).
+- **Conall Boyle**: cited by 6 pieces. Key works: [Organizations selecting people: how the process could be made fairer by the appropriate use of lotteries](https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf); [Proposed Social Invention: Random Selection](https://www.conallboyle.com/lottery/SocialInvention_Randomselection.pdf).
+- **Daniel Greenberg**: cited by 6 pieces. Key works: [Greenberg, Chance and grants (The Lancet)](https://pubmed.ncbi.nlm.nih.gov/9500372/); Greenberg, Peer review at NIH: a lottery would be better (cited by the editorial).
+- **Margit Osterloh**: cited by 5 pieces. Key works: Osterloh & Frey, How to avoid borrowed plumes in academia (Research Policy); [Berger, Osterloh, Rost and Ehrmann, focal random selection closes the gender gap in competitiveness (IZA DP 9331)](https://econpapers.repec.org/RePEc:iza:izadps:dp9331); [To ensure the quality of peer reviewed research introduce randomness](https://blogs.lse.ac.uk/impactofsocialsciences/2020/03/09/to-ensure-the-quality-of-peer-reviewed-research-introduce-randomness).
+- **Michael Sandel**: cited by 5 pieces. Key works: Michael Sandel, The Tyranny of Merit.
+- **Bruno Frey**: cited by 4 pieces. Key works: Osterloh & Frey, How to avoid borrowed plumes in academia (Research Policy); Zeitoun, Osterloh & Frey, Learning from ancient Athens: demarchy and corporate governance (Academy of Management Perspectives); [To ensure the quality of peer reviewed research introduce randomness](https://blogs.lse.ac.uk/impactofsocialsciences/2020/03/09/to-ensure-the-quality-of-peer-reviewed-research-introduce-randomness).
+
+**Institutions most cited:** American Society for Microbiology (28); Oxford University Press (18); Chronicle of Higher Education (11); Elsevier (9); Royal Statistical Society (7); Elsevier (The Lancet) (6); Science (AAAS) (6); Tanner Lectures on Human Values (University of Utah) (6).
+
+## Field map
+
+**Main ideas:** Partial randomisation in grant funding (30); Threshold-plus-lottery selection among the qualified (14); Experimental research funding (7); Sortition (7); Lotteries as the honest response to indeterminacy (6); Allocation by lot among qualified applicants (threshold lottery for scarce goods) (6); Bayesian ranking with an uncertainty-defined lottery band (4); Cumulative advantage (Matthew effect) (3); Lottery as anti-gaming device (sanitizing effect) (3); Child custody by lottery (3).
+
+**Claims the field repeats:**
+
+- The Health Research Council of New Zealand has run partially randomised Explorer Grants since 2013; most surveyed applicants accept it, though 75% did not spend less time applying — made by 7 pieces; checked: fits.
+- The SNSF piloted drawing lots as a tie-breaker in Postdoc.Mobility from 2018, with only a small share of proposals near the funding line entering the draw, then made it an optional tool in all its schemes — made by 6 pieces; checked: fits.
+- Peer review filters out weak work reliably but ranks among competitive submissions poorly (re-review correlations about 0.5-0.7; near-universal rejection of clearly flawed or duplicate papers) — made by 6 pieces; checked: fits.
+- Grant evaluators systematically give lower scores to highly novel proposals and to proposals close to their own expertise (Boudreau et al.) — made by 4 pieces; checked: fits.
+- Following the HRC, the Volkswagen Foundation (from 2017) and the Swiss National Science Foundation (from 2019) adopted modified lotteries for some grants — made by 4 pieces; checked: fits.
+- The Volkswagen Foundation's Experiment! lottery trial increased risky proposals and diversity, with 84% of recipients saying it encouraged risk — made by 3 pieces; checked: fits.
+- Agreement between journal peer reviewers is low — made by 3 pieces; checked: fits.
+- The Athenian Council of 500 was chosen annually by lot from the ten tribes, with a daily lot-drawn chair and a limit of two terms per lifetime, so rotation was rapid — made by 3 pieces; checked: fits.
+- The Dutch medical school lottery is weighted to give applicants with the highest exam scores better odds — made by 2 pieces; checked: overstated.
+- In the MusicLab experiments, showing download counts (social influence) made the success of songs more unequal than in an independent world — made by 2 pieces; checked: fits.
+
+**Objections left unanswered:**
+
+- Random selection is perceived as arbitrary or unfair ('nothing better than a lottery'), so people will not accept it (9)
+- Applicants and panels may game the cut-off between direct funding and the lottery pool (9)
+- Partial randomisation does not reduce applicant effort, since most do not spend less time applying (8)
+- Agencies and politicians see a funding lottery as an admission that they cannot assess proposals, so it is politically unpalatable (7)
+- Random choice among the qualified ignores real quality differences above the bar and weakens incentives to excel beyond it (5)
+- Lotteries are less efficient than screening for the best candidate (4)
+- Bias can re-enter a lottery through who sets the minimum criteria, rankings and weights (4)
+- Funder lottery evaluations survey mostly successful applicants and lack control groups, so claimed benefits are unproven (4)
+
+## Overlaps
+
+- [Future of work and basic income](future-of-work.md): 1 shared pieces
+- [Research and science governance](science-governance.md): 1 shared pieces
+- [Sortition and citizens' assemblies](sortition.md): 7 shared pieces
+

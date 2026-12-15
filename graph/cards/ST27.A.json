@@ -1,0 +1,38 @@
+{
+  "source_id": "ST27", "scorer": "A", "read_depth": "full", "first_public": "2024-08-13", "first_public_basis": "date on Sortition Europe report",
+  "claims": [
+    {"id": "C1", "text": "The 40 people drawn from a pool of 99 approximately reflect Europe's diversity by gender, age, education and views on the EU", "kind": "empirical",
+     "use": "The report's only outcome claim: that ad hoc transnational lottery recruitment yields a representative group",
+     "verdict": "unverifiable", "note": "Demographic tables are images with no population benchmarks; the report itself admits youth over-representation and missing data", "sources": []},
+    {"id": "C2", "text": "The Democratic Odyssey is an EUI-led multi-partner project to institutionalise sortition and deliberation at EU level, with a first assembly in Athens on 27-29 September 2024", "kind": "empirical",
+     "use": "Frames the recruitment as part of an institutionalisation campaign",
+     "verdict": "fits", "note": "Participedia confirms EUI STG coordination, 20+ partners and Athens dates (assembly drew 205 people from 8 recruitment pools, of which this report covers one)",
+     "sources": [{"url": "https://participedia.net/case/14868", "title": "Participedia: Democratic Odyssey Athens assembly", "date": "2024", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Global Assembly on the Climate and Ecological Crisis (random geographic points, community-host recruitment)", "url": "https://globalassembly.org", "date": "2021-10", "relation": "Already used random location draws plus door-to-door recruitment by local partners for a transnational assembly; ST27 applies the same approach in Europe at small scale", "found_by": "vocabulary"},
+    {"id": "P2", "title": "European Citizens' Panels of the Conference on the Future of Europe", "url": "https://futureu.europa.eu", "date": "2021-09", "relation": "Earlier EU-level random selection with stratification by country, gender, age, education", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0001", "relation": "describes"},
+    {"id": "K2", "ref": "K-0003", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Reserve pool from an earlier transnational door-to-door recruited event", "kind": "case", "apt": true, "note": "Reused as one of the two pools"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A small, under-funded pool cannot meet stratification targets, so the panel skews (here, to young people)", "resolved": false, "raised_by_paper": true, "how": "Admitted; data gaps to be filled later"},
+    {"id": "O2", "text": "Address draws by dice, darts or local lottery methods are ad hoc and cannot be audited as random", "resolved": false, "raised_by_paper": false, "how": "Not discussed"},
+    {"id": "O3", "ref": "OB-0036", "resolved": false, "raised_by_paper": false, "how": "Response and refusal rates not reported, so volunteer self-selection cannot be assessed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "impossible to meet some of the targets perfectly", "where": "selection results"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Describes a recruitment run; random-location door-to-door recruitment for transnational assemblies was already used by the 2021 Global Assembly and EU citizens' panels used stratified lots.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Only an internal prior event is invoked; established transnational precedents are not drawn on.", "refs": ["A1"]},
+    "mechanism": {"score": 3, "reason": "The procedure (pools, address lotteries, home visits, stratified draw, onboarding) is described step by step, but without response rates, algorithm or benchmarks it cannot be replicated or tested.", "refs": ["Q1", "A1"]},
+    "resilience": {"score": 2, "reason": "Shortfalls are admitted but none is resolved; auditability and self-selection are not addressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short practitioner process report; plain, descriptive, with images and videos carrying the data."}
+}

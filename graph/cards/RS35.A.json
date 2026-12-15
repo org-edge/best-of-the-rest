@@ -1,0 +1,41 @@
+{
+  "source_id": "RS35", "scorer": "A", "read_depth": "full", "first_public": "2023-08-30", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "Sandel proposes that Harvard and Stanford, with about 50,000 applicants for about 2,000 places, screen out the unqualified and admit the remaining 20,000-25,000 by lottery", "kind": "empirical", "use": "the version Caplan rejects",
+     "verdict": "fits", "note": "matches Sandel's proposal as reported in 2021",
+     "sources": [{"url": "https://www.marketplace.org/story/2021/07/02/admission-by-lottery-a-proposal-to-reimagine-college-acceptance", "title": "Admission by lottery: a proposal to reimagine college acceptance (Marketplace)", "date": "2021-07-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Hess proposes that colleges taking public grants, contracts or aid publish transparent qualifications and admit randomly among those who meet them, with higher bars allowed for specialised programmes", "kind": "empirical", "use": "the version Caplan endorses; the argument turns on its self-set bars",
+     "verdict": "unverifiable", "note": "a secondary summary confirms Hess urged lottery admissions but not the public-funds condition or self-set bars; the original article was not read",
+     "sources": [{"url": "https://nationalreview.com/corner/should-colleges-admit-students-by-lottery/amp", "title": "Should colleges admit students by lottery? (NR Corner, Leef)", "date": "2023", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "If colleges set their own bars, top schools will set them so high that the lottery barely matters, yielding more meritocracy than now", "kind": "causal", "use": "the core argument for endorsing Hess",
+     "verdict": "unverifiable", "note": "a prediction of college behaviour with no evidence offered or found; it also ignores the political cost of near-deterministic bars",
+     "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "the threshold lottery Caplan responds to", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Michael Sandel, The Tyranny of Merit", "url": "", "date": "2020", "relation": "the lottery proposal Caplan rejects", "found_by": "terms"},
+    {"id": "P3", "title": "Peter Stone, Three Arguments for Lotteries", "url": "https://edepositireland.ie/handle/2262/61820", "date": "2010", "relation": "notes a lottery's effect depends on how the eligible pool is drawn; Caplan's point is a special case", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Kurt Vonnegut's Harrison Bergeron (enforced equality by handicapping)", "kind": "analogy", "apt": false, "note": "lottery among the qualified does not handicap anyone; the analogy is rhetorical"},
+    {"id": "A2", "name": "Nobel prizes and Olympic medals to the best performers", "kind": "analogy", "apt": true, "note": "rewards for demonstrated performance; partial fit for admissions, which predict potential"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Random admission from a broad qualified pool destroys the selectivity that makes elite colleges valuable", "resolved": true, "raised_by_paper": true, "how": "Hess's self-set bars let colleges keep selectivity"},
+    {"id": "O2", "text": "Merit is hard to measure outside quantifiable settings; grades and tests correlate with outcomes but are not merit", "resolved": false, "raised_by_paper": false, "how": "raised by commenters only"},
+    {"id": "O3", "text": "If college is mainly a signal, a lottery weakens the signal, in tension with the author's own signalling thesis", "resolved": false, "raised_by_paper": false, "how": "raised by commenters only"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Endorsing a threshold lottery only because self-set bars neutralise it is a small twist on Schwartz and Sandel; that pool definition drives a lottery's effect is in Stone.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 2, "reason": "Rests on a dystopian fiction analogy (inapt) and prize analogies; no working admissions lottery is examined.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Relays Hess's rule and predicts colleges' response with no evidence; no design of its own.", "refs": ["C2", "C3"]},
+    "resilience": {"score": 2, "reason": "Answers only the selectivity objection; measurement and signalling objections are left to commenters.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, combative columnist voice; self-citation chains, punchy imperatives ('Do it')."}
+}

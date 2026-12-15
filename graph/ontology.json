@@ -1,21 +1,199 @@
-{"topics":[
- {"id":"gov","name":"Governance","parent":null,"cadence":"","description":"How societies make and carry out collective decisions."},
- {"id":"digital-state","name":"Digital state","parent":"gov","cadence":"","description":"How the state builds and runs digital systems."},
- {"id":"dpi","name":"Digital public infrastructure","parent":"digital-state","cadence":"semiannual","description":"Shared digital systems such as identity, payments and data exchange, provided or governed in the public interest."},
- {"id":"digital-government","name":"Digital government and services","parent":"digital-state","cadence":"semiannual","description":"Delivering public services digitally: service design, platforms, procurement and capability."},
- {"id":"data-governance","name":"Data governance and privacy","parent":"digital-state","cadence":"semiannual","description":"Rules and institutions for collecting, sharing and protecting data."},
- {"id":"tech-ai","name":"Technology and AI","parent":"gov","cadence":"","description":"Governing technologies and the firms that build them."},
- {"id":"ai-governance","name":"AI governance","parent":"tech-ai","cadence":"quarterly","description":"Rules, institutions and practices for developing and deploying AI."},
- {"id":"platform-regulation","name":"Platform and competition regulation","parent":"tech-ai","cadence":"semiannual","description":"Competition, interoperability and content rules for digital platforms."},
- {"id":"internet-governance","name":"Internet governance and standards","parent":"tech-ai","cadence":"annual","description":"Who sets the internet's technical standards and rules, and how."},
- {"id":"democratic-innovation","name":"Democratic innovation","parent":"gov","cadence":"","description":"New ways for citizens to take part in decisions."},
- {"id":"sortition","name":"Sortition and citizens' assemblies","parent":"democratic-innovation","cadence":"annual","description":"Selecting decision-makers by lot, and assemblies of randomly selected citizens."},
- {"id":"deliberation","name":"Deliberation and participation","parent":"democratic-innovation","cadence":"annual","description":"Participatory budgeting, deliberative polling, online participation and consultation."},
- {"id":"election-integrity","name":"Election integrity","parent":"democratic-innovation","cadence":"semiannual","description":"Administering elections securely and fairly, including election technology and misinformation."},
- {"id":"institutions-knowledge","name":"Institutions and knowledge","parent":"gov","cadence":"","description":"The capacity of public institutions and the systems that produce knowledge."},
- {"id":"state-capacity","name":"State capacity and public sector reform","parent":"institutions-knowledge","cadence":"annual","description":"How governments build the ability to deliver: civil service, management and reform."},
- {"id":"science-governance","name":"Research and science governance","parent":"institutions-knowledge","cadence":"annual","description":"Funding, peer review, publishing and the incentives of research."},
- {"id":"economic-social","name":"Economic and social governance","parent":"gov","cadence":"","description":"Governing work, welfare and the economy."},
- {"id":"future-of-work","name":"Future of work and basic income","parent":"economic-social","cadence":"semiannual","description":"Automation, labour markets, job guarantees and basic income."}
-],
-"related":[["dpi","digital-government"],["dpi","data-governance"],["dpi","platform-regulation"],["ai-governance","data-governance"],["ai-governance","platform-regulation"],["ai-governance","future-of-work"],["platform-regulation","internet-governance"],["sortition","deliberation"],["deliberation","election-integrity"],["digital-government","state-capacity"],["science-governance","ai-governance"],["election-integrity","platform-regulation"]]}
+{
+ "topics": [
+  {
+   "id": "gov",
+   "name": "Governance",
+   "parent": null,
+   "cadence": "",
+   "description": "How societies make and carry out collective decisions."
+  },
+  {
+   "id": "digital-state",
+   "name": "Digital state",
+   "parent": "gov",
+   "cadence": "",
+   "description": "How the state builds and runs digital systems."
+  },
+  {
+   "id": "dpi",
+   "name": "Digital public infrastructure",
+   "parent": "digital-state",
+   "cadence": "semiannual",
+   "description": "Shared digital systems such as identity, payments and data exchange, provided or governed in the public interest."
+  },
+  {
+   "id": "digital-government",
+   "name": "Digital government and services",
+   "parent": "digital-state",
+   "cadence": "semiannual",
+   "description": "Delivering public services digitally: service design, platforms, procurement and capability."
+  },
+  {
+   "id": "data-governance",
+   "name": "Data governance and privacy",
+   "parent": "digital-state",
+   "cadence": "semiannual",
+   "description": "Rules and institutions for collecting, sharing and protecting data."
+  },
+  {
+   "id": "tech-ai",
+   "name": "Technology and AI",
+   "parent": "gov",
+   "cadence": "",
+   "description": "Governing technologies and the firms that build them."
+  },
+  {
+   "id": "ai-governance",
+   "name": "AI governance",
+   "parent": "tech-ai",
+   "cadence": "quarterly",
+   "description": "Rules, institutions and practices for developing and deploying AI."
+  },
+  {
+   "id": "platform-regulation",
+   "name": "Platform and competition regulation",
+   "parent": "tech-ai",
+   "cadence": "semiannual",
+   "description": "Competition, interoperability and content rules for digital platforms."
+  },
+  {
+   "id": "internet-governance",
+   "name": "Internet governance and standards",
+   "parent": "tech-ai",
+   "cadence": "annual",
+   "description": "Who sets the internet's technical standards and rules, and how."
+  },
+  {
+   "id": "democratic-innovation",
+   "name": "Democratic innovation",
+   "parent": "gov",
+   "cadence": "",
+   "description": "New ways for citizens to take part in decisions."
+  },
+  {
+   "id": "sortition",
+   "name": "Sortition and citizens' assemblies",
+   "parent": "democratic-innovation",
+   "cadence": "annual",
+   "description": "Selecting decision-makers by lot, and assemblies of randomly selected citizens."
+  },
+  {
+   "id": "deliberation",
+   "name": "Deliberation and participation",
+   "parent": "democratic-innovation",
+   "cadence": "annual",
+   "description": "Participatory budgeting, deliberative polling, online participation and consultation."
+  },
+  {
+   "id": "election-integrity",
+   "name": "Election integrity",
+   "parent": "democratic-innovation",
+   "cadence": "semiannual",
+   "description": "Administering elections securely and fairly, including election technology and misinformation."
+  },
+  {
+   "id": "random-selection",
+   "name": "Random selection and lotteries",
+   "parent": "democratic-innovation",
+   "cadence": "annual",
+   "description": "Choosing by lot from a pool of qualified candidates: citizens' assemblies and juries, research-grant lotteries, admissions lotteries, and hiring or promotion from shortlists."
+  },
+  {
+   "id": "institutions-knowledge",
+   "name": "Institutions and knowledge",
+   "parent": "gov",
+   "cadence": "",
+   "description": "The capacity of public institutions and the systems that produce knowledge."
+  },
+  {
+   "id": "state-capacity",
+   "name": "State capacity and public sector reform",
+   "parent": "institutions-knowledge",
+   "cadence": "annual",
+   "description": "How governments build the ability to deliver: civil service, management and reform."
+  },
+  {
+   "id": "science-governance",
+   "name": "Research and science governance",
+   "parent": "institutions-knowledge",
+   "cadence": "annual",
+   "description": "Funding, peer review, publishing and the incentives of research."
+  },
+  {
+   "id": "economic-social",
+   "name": "Economic and social governance",
+   "parent": "gov",
+   "cadence": "",
+   "description": "Governing work, welfare and the economy."
+  },
+  {
+   "id": "future-of-work",
+   "name": "Future of work and basic income",
+   "parent": "economic-social",
+   "cadence": "semiannual",
+   "description": "Automation, labour markets, job guarantees and basic income."
+  }
+ ],
+ "related": [
+  [
+   "dpi",
+   "digital-government"
+  ],
+  [
+   "dpi",
+   "data-governance"
+  ],
+  [
+   "dpi",
+   "platform-regulation"
+  ],
+  [
+   "ai-governance",
+   "data-governance"
+  ],
+  [
+   "ai-governance",
+   "platform-regulation"
+  ],
+  [
+   "ai-governance",
+   "future-of-work"
+  ],
+  [
+   "platform-regulation",
+   "internet-governance"
+  ],
+  [
+   "sortition",
+   "deliberation"
+  ],
+  [
+   "deliberation",
+   "election-integrity"
+  ],
+  [
+   "digital-government",
+   "state-capacity"
+  ],
+  [
+   "science-governance",
+   "ai-governance"
+  ],
+  [
+   "election-integrity",
+   "platform-regulation"
+  ],
+  [
+   "random-selection",
+   "sortition"
+  ],
+  [
+   "random-selection",
+   "science-governance"
+  ],
+  [
+   "random-selection",
+   "future-of-work"
+  ]
+ ]
+}

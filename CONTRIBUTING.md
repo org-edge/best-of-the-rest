@@ -11,3 +11,7 @@ Three ways to help, in order of value:
 - **No credentials.** Author, venue, length, polish, citation count and style never move a score. Popularity and protagonist rank are used only to find work.
 - **Judged as of the date written.** Claims overtaken by later events are marked *superseded*, not held against the piece. Novelty is judged only against earlier work.
 - **Every score explained.** Caps and evidence rules are applied by code, so the same records always give the same result.
+
+## Maintainer's own work
+
+The maintainer's own writing is scanned and scored by the same method as everything else, and disclosed in `graph/maintainer_disclosures.csv`. Each such piece also gets a second, fully blind rating (scorer B) run with no disclosure in the scorer's inputs; both ratings are in `graph/cards/`.

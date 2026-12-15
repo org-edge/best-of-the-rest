@@ -1,0 +1,38 @@
+{
+  "source_id": "RS23", "scorer": "A", "read_depth": "full",
+  "first_public": "2021-03-31", "first_public_basis": "SNSF news item dated 31.03.2021",
+  "claims": [
+    {"id": "C1", "ref": "CL-2331", "use": "The Postdoc.Mobility pilot is the basis for extending lots to all schemes"},
+    {"id": "C2", "ref": "CL-0669", "use": "Peer review and discussion cannot always separate close cases"},
+    {"id": "C3", "ref": "CL-2330", "use": "Research on evaluation shows biases (e.g. against risky or unconventional work) can sway tied decisions"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fang and Casadevall, Research funding: the case for a modified lottery (mBio)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "Lottery among equally fundable proposals; SNSF narrows it to a tie-breaker at the funding line", "found_by": "vocabulary"},
+    {"id": "P2", "title": "SNSF Postdoc.Mobility evaluation study with lottery near the funding line (bioRxiv)", "url": "https://www.biorxiv.org/content/10.1101/2020.11.26.400028v1", "date": "2020-11-26", "relation": "SNSF's own prior analysis of the pilot; the news item announces the policy that follows", "found_by": "terms"},
+    {"id": "P3", "title": "Barnett, Funding by lottery: political problems and research opportunities (mBio)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4999556/", "date": "2016-08", "relation": "Discusses legitimacy problems of funding lotteries that SNSF answers with documentation and disclosure", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0591", "apt": true, "note": "The SNSF's own pilot"},
+    {"id": "A2", "ref": "PR-0589", "apt": true, "note": "New Zealand (dated 2015 in the item)"},
+    {"id": "A3", "ref": "PR-0590", "apt": true, "note": "Volkswagen Foundation since 2017"},
+    {"id": "A4", "ref": "PR-0592", "apt": true, "note": "FWF 1000 Ideas"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "A random grant decision can be unjust and end a researcher's career", "resolved": true, "raised_by_paper": true, "how": "Lots apply only to projects equal on scientific merit, where a draw is the bias-blind option"},
+    {"id": "O2", "ref": "OB-0790", "resolved": false, "raised_by_paper": false, "how": "Discloses use of lots in decision letters but does not consider stigma for those funded by lot"},
+    {"id": "O3", "ref": "OB-0793", "resolved": false, "raised_by_paper": false, "how": "Does not say how ties are identified or guarded against panel manipulation of the tie band"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A funder policy adopting the established modified lottery in its narrowest tie-breaker form, following its own earlier pilot analysis.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Rests on its own pilot and three other working funder lotteries, all apt.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Specifies a concrete, documented and filmed physical draw, scope limits and disclosure in decision letters, already running; how ties are identified is not stated.", "refs": ["K1", "A1"]},
+    "resilience": {"score": 2, "reason": "Answers the injustice objection by restricting draws to equal-merit ties, but stigma and manipulation of the tie band are not addressed.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short institutional news item with a quoted official; plain, reassuring tone."}
+}

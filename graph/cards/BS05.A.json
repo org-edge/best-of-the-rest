@@ -1,0 +1,204 @@
+{
+ "source_id": "BS05",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "1999-03",
+ "first_public_basis": "NBER Working Paper w7001 (March 1999)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Winning a modest prize (about $15,000 a year for 20 years) does not substantially affect labour supply or earnings",
+   "kind": "empirical",
+   "use": "Key evidence that moderate unearned income leaves work largely intact",
+   "verdict": "fits",
+   "note": "In line with small income effects in the income-maintenance experiments and small effects of small inheritances; samples are small so modest effects cannot be ruled out",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/a/uwp/jhriss/v20y1985i4p567-582.html",
+     "title": "Robins, A Comparison of the Labor Supply Findings from the Four Negative Income Tax Experiments (JHR)",
+     "date": "1985",
+     "stance": "context",
+     "read": true
+    },
+    {
+     "url": "https://ideas.repec.org/a/oup/qjecon/v108y1993i2p413-435..html",
+     "title": "Holtz-Eakin, Joulfaian & Rosen, The Carnegie Conjecture: Some Empirical Evidence (QJE)",
+     "date": "1993-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "A much larger prize (about $80,000 rather than $15,000 a year) reduces hours, participation and Social Security earnings",
+   "kind": "empirical",
+   "use": "Establishes a real wealth effect on labour supply at large amounts",
+   "verdict": "fits",
+   "note": "Consistent with tax-return evidence that large inheritances sharply raise exit from the labour force",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/a/oup/qjecon/v108y1993i2p413-435..html",
+     "title": "Holtz-Eakin, Joulfaian & Rosen, The Carnegie Conjecture: Some Empirical Evidence (QJE)",
+     "date": "1993-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Large prizes raise overall savings but not retirement-account savings, while modest prizes reduce some savings",
+   "kind": "empirical",
+   "use": "Savings and consumption responses named in the title",
+   "verdict": "unverifiable",
+   "note": "No independent estimate of savings responses to large windfalls found from before 1999",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Holtz-Eakin, Joulfaian & Rosen, The Carnegie Conjecture: Some Empirical Evidence",
+   "url": "https://ideas.repec.org/a/oup/qjecon/v108y1993i2p413-435..html",
+   "date": "1992",
+   "relation": "Inheritances as unearned-income shocks; this paper uses randomly assigned lottery prizes with richer outcomes",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Robins, labour supply findings from the four negative income tax experiments",
+   "url": "https://ideas.repec.org/a/uwp/jhriss/v20y1985i4p567-582.html",
+   "date": "1985",
+   "relation": "Experimental income effects mixed with tax-rate substitution effects; lottery prizes isolate the income effect",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Kaplan, Lottery winners: the myth and reality (Journal of Gambling Behavior)",
+   "url": "",
+   "date": "1987",
+   "relation": "Descriptive survey of lottery winners' work behaviour without a comparison design",
+   "found_by": "terms"
+  },
+  {
+   "id": "P4",
+   "title": "Cesarini, Lindqvist, Notowidigdo & Ostling, The Effect of Wealth on Individual and Household Labor Supply: Evidence from Swedish Lotteries",
+   "url": "",
+   "date": "2015",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Lottery prizes as randomised unearned income",
+   "description": "Using lottery winners compared with similar non-winning players to identify wealth effects on labour supply, savings and consumption",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0220",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0221",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0361",
+   "apt": true,
+   "note": "Prior experimental evidence on income effects, used as the benchmark"
+  },
+  {
+   "id": "A2",
+   "name": "Inheritance receipt and labour-force exit (Carnegie conjecture)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Another windfall with similar labour-supply effects at large amounts"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0429",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Quantifies it: little effect at modest amounts, clear effects at large ones"
+  },
+  {
+   "id": "O2",
+   "text": "Winners and non-winners differ in ticket-buying habits, so the comparison may be confounded",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Controls for tickets bought and season-ticket status; propensity-score adjustment"
+  },
+  {
+   "id": "O3",
+   "text": "A response rate near 46%, falling with prize size, may bias the estimates",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Adjusts on observables; selection on unobservables remains"
+  },
+  {
+   "id": "O4",
+   "text": "Lottery players and lottery windfalls may not represent recipients of government transfers",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Stated as a caution"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "does not affect labor supply or earnings substantially",
+   "where": "abstract"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Earlier windfall studies used inheritances or descriptive winner surveys; a controlled comparison of lottery winners with players is a new identification design.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Benchmarked against the income-maintenance experiments and inheritance evidence, both apt but few.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "The design is clear and replicable, but it measures responses rather than proposing how transfers should work, and the step to policy is only cautioned.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles the confounding and work-disincentive objections; nonresponse and external validity stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Statistical prose, methodical and hedged, heavy on estimators and robustness tables; human-typical."
+ }
+}

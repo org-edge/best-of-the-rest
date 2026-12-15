@@ -1,0 +1,56 @@
+{
+  "source_id": "ST24", "scorer": "A", "read_depth": "full",
+  "first_public": "2024", "first_public_basis": "Filosoficky casopis special issue 2024/1 (DOI 10.46854/fc.2024.1s139)",
+  "claims": [
+    {"id": "C1", "text": "Randomly selected citizens' assemblies were used in British Columbia (2004), Ontario (2006), Iceland's 2010-13 constitution drafting and Ireland (2016)", "kind": "precedent",
+     "use": "Establishes the 'sortition turn' the review assesses",
+     "verdict": "overstated", "note": "BC, Ontario and Ireland fit, but Iceland's draft was written by an elected (then parliament-appointed) council; only the 2010 national forum was drawn by lot",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/2010%E2%80%932013_Icelandic_constitutional_reform", "title": "2010-2013 Icelandic constitutional reform", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "Athenian sortition filled advisory, judicial and supervisory roles, not legislation", "kind": "empirical",
+     "use": "Historical ground (via Urbinati) for confining lot to complementary roles",
+     "verdict": "overstated", "note": "Fourth-century nomothetai who enacted and repealed laws were drawn from the sworn juror pool, itself chosen by lot; the allotted Council also set the Assembly's agenda",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Nomothetai", "title": "Nomothetai", "stance": "contradicts", "read": true}]},
+    {"id": "C3", "text": "Italy's Five Star Movement proposed drawing one parliamentary chamber by lot", "kind": "empirical",
+     "use": "Example of the populist, anti-partisan motive behind the sortition revival",
+     "verdict": "overstated", "note": "Beppe Grillo proposed allotted senators on his blog in June 2018, explicitly not the movement's official line",
+     "sources": [{"url": "https://www.fanpage.it/la-proposta-di-beppe-grillo-senatori-eletti-a-sorte-fra-i-cittadini/", "title": "La proposta di Beppe Grillo: senatori eletti a sorte fra i cittadini (Fanpage)", "date": "2018-06", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Cristina Lafont, Democracy without Shortcuts", "url": "https://global.oup.com/academic/product/democracy-without-shortcuts-9780198848189", "date": "2020", "relation": "Already argues for mini-publics as complements that feed public debate rather than replace elected decision-making", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Yves Sintomer, From deliberative to radical democracy? Sortition and politics in the twenty-first century", "url": "https://doi.org/10.1177/0032329218789888", "date": "2018-09", "relation": "Maps the same debate between complementary and replacement uses of lot", "found_by": "graph"},
+    {"id": "P3", "title": "Nadia Urbinati and Luciano Vandelli, La democrazia del sorteggio", "url": "https://www.einaudi.it/catalogo-libri/problemi-contemporanei/la-democrazia-del-sorteggio-nadia-urbinati-9788806244644/", "date": "2020", "relation": "Reviewed work; source of the accountability and representation critique the author partly adopts", "found_by": "terms"},
+    {"id": "P4", "title": "Hélène Landemore, Open Democracy", "url": "https://press.princeton.edu/books/hardcover/9780691181998/open-democracy", "date": "2020", "relation": "Reviewed work; the replacement paradigm the author rejects", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0030", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0369", "relation": "describes"},
+    {"id": "K3", "ref": "K-0001", "relation": "extends"},
+    {"id": "K4", "ref": "K-0910", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0021", "apt": true, "note": "Allotted assembly on electoral reform"},
+    {"id": "A2", "ref": "PR-0042", "apt": true, "note": "Irish assembly and abortion referendum"},
+    {"id": "A3", "ref": "PR-1394", "apt": false, "note": "Presented as random-selection drafting, but the drafting council was elected"},
+    {"id": "A4", "ref": "PR-0040", "apt": true, "note": "Athenian lot with rotation and audit (euthynai)"},
+    {"id": "A5", "ref": "PR-0130", "apt": true, "note": "Florentine lot aimed at stability"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0004", "resolved": true, "raised_by_paper": true, "how": "Argues the accountability problem is less pressing when lot only complements elected institutions"},
+    {"id": "O2", "text": "Statistical representation is a passive mirror of society, not political representation of ideas and interests", "resolved": false, "raised_by_paper": true, "how": "Reported from Urbinati; not answered beyond limiting lot's role"},
+    {"id": "O3", "ref": "OB-0050", "resolved": false, "raised_by_paper": true, "how": "Anti-partisan, technocratic-populist motive noted, not resolved"},
+    {"id": "O4", "ref": "OB-0001", "resolved": false, "raised_by_paper": false, "how": "A complementary mini-public can be ignored or cherry-picked, the main weakness of the position adopted"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the sortition presumes irresponsibility", "where": "Urbinati section"},
+    {"id": "Q2", "text": "offer a counterfactual representation of what the people would think", "where": "Fishkin section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A review whose own position (lot as complement with mini-publics) restates Lafont's and others' earlier view.", "refs": ["P1", "P2", "P3", "P4", "K3"]},
+    "anchoring": {"score": 3, "reason": "Uses apt assemblies and historical cases, but treats Iceland's elected drafting council as random selection.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 1, "reason": "No institution or design is proposed beyond saying lot should complement existing institutions.", "refs": ["K3", "Q2"]},
+    "resilience": {"score": 2, "reason": "Answers the accountability objection only by limiting lot's role, leaves the representation and populism critiques open, and misses that complementary bodies can be ignored.", "refs": ["O1", "O2", "O3", "O4", "Q1"]}
+  },
+  "style": {"description": "Academic review essay translated or written in English for a Czech journal; summary-heavy, long paragraphs, frequent quotation; no drama."}
+}

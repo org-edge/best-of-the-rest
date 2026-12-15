@@ -1,0 +1,51 @@
+{
+  "source_id": "RS01", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-04-12", "first_public_basis": "mBio editorial publication date (vol 7 issue 2, e00422-16)",
+  "claims": [
+    {"id": "C1", "text": "Among funded NIH R01s scoring at or better than the 20th percentile, percentile scores barely predict productivity (about 1% of variance; AUC about 0.54)", "kind": "statistic",
+     "use": "core evidence that panels cannot stratify meritorious proposals, so ranking within the pool is near chance",
+     "verdict": "fits", "note": "Fang, Bowen and Casadevall eLife 2016 reports r2 about 0.008 and AUC 0.54 in the top-20 range; Li and Agha 2015 find a correlation across the full range, which the editorial acknowledges",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4769156", "title": "NIH peer review percentile scores are poorly predictive of grant productivity (eLife)", "date": "2016-02-16", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Grant panel scoring is so variable that about 59% of funded NHMRC proposals would sometimes not be funded once score variability is taken into account (Graves et al. 2011)", "kind": "statistic",
+     "use": "shows chance already decides outcomes near the payline",
+     "verdict": "fits", "note": "BMJ 2011 bootstrap of 2009 NHMRC panel scores; one agency, one year; scores not independent",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181233", "title": "Funding grant proposals for scientific research: retrospective analysis of scores by members of grant review panel (BMJ)", "date": "2011-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "After controls, Black applicants were about 10 percentage points less likely than white applicants to receive an NIH R01 award (Ginther et al. 2011)", "kind": "statistic",
+     "use": "evidence that current peer review carries bias a lottery would dilute",
+     "verdict": "fits", "note": "Ginther et al. Science 2011 find a 10.4-point gap after controls; they say its cause is unclear and do not attribute it to reviewer bias alone",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/3412416", "title": "Race, Ethnicity, and NIH Research Awards (Science, author manuscript)", "date": "2011-08", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0661", "use": "the time cost of grant writing motivates a cheaper allocation process"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects (Science and Public Policy)", "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html", "date": "2007-12", "relation": "Already proposed peer review followed by a lottery among middle-ranked proposals; Fang and Casadevall add an NIH-specific design (payline-linked pool, rolling draws, new-investigator lottery)", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Greenberg, Peer review at NIH: a lottery would be better (cited by the editorial)", "url": "", "date": "2008", "relation": "Earlier call for an NIH lottery; the editorial cites it and adds evidence and a two-stage design", "found_by": "snowball"},
+    {"id": "P3", "title": "Health Research Council of New Zealand Explorer Grants (random selection among fundable proposals)", "url": "", "date": "2013", "relation": "Working institution already using the mechanism; cited by the editorial", "found_by": "graph"}
+  ],
+  "concepts": [{"id": "K1", "ref": "K-0367", "relation": "extends"}],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0589", "apt": true, "note": "direct operating precedent for funding lotteries"},
+    {"id": "A2", "name": "US Vietnam-era draft lottery", "kind": "institution", "apt": true, "note": "lottery used to allocate a scarce, high-stakes burden fairly"},
+    {"id": "A3", "name": "US diversity visa (green card) lottery", "kind": "institution", "apt": true, "note": "lottery among eligible applicants for a scarce good"},
+    {"id": "A4", "name": "Charter school admission lotteries", "kind": "institution", "apt": true, "note": "random selection among qualified applicants when oversubscribed"},
+    {"id": "A5", "name": "Random or index portfolios matching actively selected ones", "kind": "analogy", "apt": true, "note": "loose analogy for limited ability to pick winners ex ante"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "peer review is kept to screen out weak work, where it is reliable; ranking above the bar is shown to be near chance already"},
+    {"id": "O2", "text": "A lottery would further disadvantage new investigators against established labs (Matthew effect)", "resolved": true, "raised_by_paper": true, "how": "separate lottery or extra weight for new investigators"},
+    {"id": "O3", "ref": "OB-0792", "resolved": false, "raised_by_paper": false, "how": "the editorial assumes time savings without evidence that applicants will write fewer or shorter proposals"},
+    {"id": "O4", "text": "The merit screen still relies on the same unreliable reviewers, so noise moves to the pool boundary rather than disappearing", "resolved": false, "raised_by_paper": false, "how": "not addressed; the editorial asserts the binary screen is reliable without evidence"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the system is already in essence a lottery without the benefits of being random", "where": "argument"},
+    {"id": "Q2", "text": "review panels cannot accurately stratify proposals", "where": "opening"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The two-stage design (screen then draw) was proposed by Brezis in 2007 and called for at NIH by Greenberg in 2008, and HRC NZ had run it since 2013; the editorial adds an NIH-tailored operating design and an evidence case.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt, working lottery institutions (HRC Explorer, draft, visa and school lotteries) anchor the proposal; the portfolio analogy is looser.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 4, "reason": "Concrete operating design: binary merit screen, pool sized from the payline, computer draw, re-entry every four months, one application per draw, new-investigator lottery and program-officer discretion; no pilot or evaluation plan beyond noting NZ.", "refs": ["Q1", "O2"]},
+    "resilience": {"score": 3, "reason": "Answers the merit and new-investigator objections, but leaves open whether the screen itself is reliable and whether applicant effort actually falls.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Brisk editorial prose, dense citations, a few punchy lines; human-typical."}
+}

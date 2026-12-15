@@ -1,0 +1,51 @@
+{
+  "source_id": "ST09", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-06", "first_public_basis": "Humanities & Social Sciences Communications publication 22 June 2022 (submitted Nov 2021; no earlier preprint confirmed)",
+  "claims": [
+    {"id": "C1", "text": "The President's pledge to pass the Convention's proposals 'without filter' was not kept: proposals were vetoed or reworked by government", "kind": "empirical",
+     "use": "Central to the finding that the missing commitment structure undermined the process",
+     "verdict": "fits", "note": "Press in March 2021 reports the promise as far off and members rating the bill 3.3/10 for fidelity to their proposals",
+     "sources": [{"url": "https://www.politis.fr/articles/2021/03/cent-filtres-et-cent-reproches-42886/", "title": "Politis: Cent filtres et cent reproches", "date": "2021-03-02", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The resulting climate bill fell short of the 40% by 2030 target, with the High Council on Climate doubting the government's impact estimate", "kind": "empirical",
+     "use": "Shows limited policy uptake of the co-constructed output",
+     "verdict": "fits", "note": "HCC (Feb 2021) said the impact study lacked transparency, measures lacked strategic scope and could not be assessed against carbon budgets",
+     "sources": [{"url": "https://reporterre.net/loi-Climat-timide-Haut-Conseil", "title": "Reporterre: loi Climat timide selon le Haut Conseil", "date": "2021-02-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The wider public was largely unaware of the Convention and many doubted its representativeness, although its members were broadly representative", "kind": "statistic",
+     "use": "Basis for the conclusion that co-construction did not build resonance with the wider public",
+     "verdict": "fits", "note": "Working paper by the same research group, with survey comparisons of members and the public",
+     "sources": [{"url": "https://ideas.repec.org/p/hal/ciredw/halshs-03265053.html", "title": "Fabre et al., Who Are the Citizens of the French Convention for Climate? (CIRED WP)", "date": "2021-06", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Organisers' and experts' significant input did not impair citizens' agency, creativity or freedom of choice", "kind": "causal",
+     "use": "Main thesis about co-construction",
+     "verdict": "unverifiable", "note": "Rests on the embedded team's own observation; an independent governance study was found but its host refused access"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Roberts, Lightbody, Low & Elstub, Experts and evidence in deliberation: scrutinising the role of witnesses and evidence in mini-publics (Policy Sciences)", "url": "", "date": "2020", "relation": "Earlier analysis of how experts shape mini-public outputs; the article extends it to legal drafting and organiser framing in a high-stakes assembly", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Vaillancourt, Social economy in the co-construction of public policy (Annals of Public and Cooperative Economics)", "url": "", "date": "2009", "relation": "Earlier use of co-construction for shared state-civil society policy authorship", "found_by": "terms"},
+    {"id": "P3", "title": "Fung, Varieties of Participation in Complex Governance (Public Administration Review)", "url": "", "date": "2006", "relation": "Earlier framework of participant selection, communication mode and authority that covers shared authorship", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Fishkin, When the People Speak", "url": "", "date": "2009", "relation": "Earlier design norms on balanced briefing and expert input in deliberative bodies", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0001", "relation": "extends"},
+    {"id": "K2", "name": "Co-construction in citizens' assemblies", "description": "Assembly outputs jointly authored by lot-chosen citizens with organisers, experts and legal drafters, judged by whether external input preserves citizens' agency and whether the output resonates with the wider public", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0026", "kind": "institution", "apt": true, "note": "Subject of the study"},
+    {"id": "A2", "ref": "PR-0001", "kind": "institution", "apt": true, "note": "Comparison of assembly primacy and referendum link"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0003", "resolved": true, "raised_by_paper": true, "how": "Observation and voting data: citizens set aside the carbon tax and went beyond experts on speed limits and food, so framing did not remove agency"},
+    {"id": "O2", "ref": "OB-0001", "resolved": false, "raised_by_paper": true, "how": "Documents vetoes and reworking; recommends an explicit commitment structure without designing it"},
+    {"id": "O3", "text": "Block voting on packages inflated approval and made it hard to reject individual measures", "resolved": false, "raised_by_paper": true, "how": "Reported as a design flaw only"},
+    {"id": "O4", "text": "Embedded researchers who also evaluate the process may be too close to judge organiser influence", "resolved": false, "raised_by_paper": false, "how": "A non-interference charter is described, but independence of the evaluation is not discussed"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Applies the co-construction idea from policy studies to a citizens' assembly with unusually rich embedded data; expert influence in mini-publics was already studied.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 3, "reason": "Rests on one well-documented case with brief comparison to assemblies like Ireland's.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "Explains how expert and legal input shaped the outputs and names the missing commitment structure, but gives no design for it.", "refs": ["K2", "O2"]},
+    "resilience": {"score": 3, "reason": "Tests the capture objection with evidence, but leaves uptake, voting rules and its own independence open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Multi-author empirical article, survey figures and process narrative, candid about failures; even academic tone."}
+}

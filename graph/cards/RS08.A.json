@@ -1,0 +1,42 @@
+{
+  "source_id": "RS08", "scorer": "A", "read_depth": "full",
+  "first_public": "2018-02-20", "first_public_basis": "arXiv 1802.07068 v1",
+  "claims": [
+    {"id": "C1", "text": "Because talent is roughly normally distributed while wealth and success follow a power law, hidden factors, chiefly luck, must drive extreme success", "kind": "causal",
+     "use": "the central inference the model is built to illustrate",
+     "verdict": "overstated", "note": "the wealth literature explains Pareto tails by several mechanisms (skewed earnings, stochastic returns, explosive accumulation with inheritance); luck is one, but the mismatch alone does not single it out, and the model assumes equal starting capital",
+     "sources": [{"url": "https://www.nber.org/system/files/working_papers/w21924/w21924.pdf", "title": "Benhabib and Bisin, Skewed Wealth Distributions: Theory and Empirics (NBER w21924)", "date": "2016-01", "stance": "contradicts", "read": true}]},
+    {"id": "C2", "text": "The highest-impact work falls at random within a scientist's sequence of publications (Sinatra et al. 2016 'random impact rule')", "kind": "empirical",
+     "use": "carries the luck argument from wealth into science and so supports random funding",
+     "verdict": "fits", "note": "Sinatra et al. report the random impact rule, but also a stable individual Q factor, so ability still matters",
+     "sources": [{"url": "https://www.sciencedaily.com/releases/2016/11/161103142438.htm", "title": "ScienceDaily: summary of Sinatra et al., Quantifying the evolution of individual scientific impact (Science 2016)", "date": "2016-11-04", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Frank, Success and Luck: Good Fortune and the Myth of Meritocracy", "url": "", "date": "2016", "relation": "Argued that small luck advantages decide winner-take-all outcomes among the talented; the paper gives an agent-based version", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Champernowne, A model of income distribution (random multiplicative shocks generate Pareto tails)", "url": "", "date": "1953", "relation": "Classical stochastic-growth explanation of Pareto tails; the paper's luck mechanism is a variant", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04-12", "relation": "Already argued for random funding from evidence on reviewer noise; the paper adds a simulation comparing funding strategies", "source_ref": "RS01", "found_by": "graph"},
+    {"id": "P4", "title": "Challet, Pluchino, Biondo and Rapisarda, On the origins of extreme wealth inequality in the Talent vs Luck Model", "url": "https://arxiv.org/abs/1907.04237", "date": "2019-07-09", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Luck-dominated success and egalitarian or random funding", "description": "In a model where talent only scales the payoff of random lucky events, the most successful are moderately talented and lucky; spreading funds evenly or at random rewards talent better than funding past success", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0367", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Serendipitous discoveries (penicillin, radioactivity, cosmic microwave background, graphene)", "kind": "analogy", "apt": true, "note": "illustrates chance in discovery, not the funding strategies proposed"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "The model's structure (fixed talent, success only through random events, equal starting capital) builds in the conclusion that luck dominates", "resolved": false, "raised_by_paper": false, "how": "rules described as intentionally simple; no variant where talent drives success directly"},
+    {"id": "O2", "text": "Random or egalitarian funding may weaken effort and incentives, which the model omits", "resolved": false, "raised_by_paper": true, "how": "notes psychological effects could favour mixed strategies but does not model them"},
+    {"id": "O3", "text": "Results may hinge on the chosen talent distribution and share of lucky events", "resolved": true, "raised_by_paper": true, "how": "varies talent mean and spread and the lucky-event share; qualitative result holds"}
+  ],
+  "quotes": [{"id": "Q1", "text": "intentionally simple", "where": "model description"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The role of luck in winner-take-all success (Frank) and random funding (Fang and Casadevall) were argued before; the agent-based comparison of funding strategies is a new synthesis rather than a new idea.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 2, "reason": "Only anecdotal serendipity examples; no working random-funding precedent or calibration to real careers.", "refs": ["A1"]},
+    "mechanism": {"score": 3, "reason": "A coherent toy mechanism and a quantified comparison of funding rules, but no calibration, no design for a real funder and no test path.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Varies parameters, but the main objection, that the model's rules build in the luck result, and incentive effects are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Physics-style modelling paper with many figures and popular framing; human-typical."}
+}

@@ -1,0 +1,53 @@
+{
+  "source_id": "ST21", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-03-05", "first_public_basis": "The Conversation publication date",
+  "claims": [
+    {"id": "C1", "text": "Athenian allotment rested on a belief that the kleroterion expressed divine backing, a guarantee modern democracies lack", "kind": "empirical",
+     "use": "Historical objection: lot cannot be transplanted without its religious legitimation, so modern democracy needs elected leaders",
+     "verdict": "overstated", "note": "Contested: Demont reads lot as often seen as divine choice, but Hansen finds 'not a single reliable source' that democratic allotment was religious; presented as settled",
+     "sources": [{"url": "https://booksandideas.net/Allotment-and-Democracy-in-Ancient", "title": "Paul Demont, Allotment and Democracy in Ancient Greece (Books & Ideas)", "date": "2010-12-13", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Elections are spreading, not withering: voting extends to diasporas, workplaces, schools and global bodies", "kind": "empirical",
+     "use": "Empirical rebuttal of 'election fatigue'",
+     "verdict": "fits", "note": "External voting provisions alone existed in about 115 countries and territories by 2007; spread of voting procedures is well documented, though spread is not evidence of health",
+     "sources": [{"url": "https://www.idea.int/publications/catalogue/voting-abroad-international-idea-handbook?lang=en", "title": "Voting from Abroad: The International IDEA Handbook", "date": "2007", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "The G1000, launched in Belgium in 2011 with Van Reybrouck's help, was funded by donations", "kind": "empirical",
+     "use": "Strategic objection: sortition lacks political forces and public funding to scale",
+     "verdict": "fits", "note": "Fully crowdfunded: about EUR 300,000 from 3,059 donors, no public money",
+     "sources": [{"url": "https://researchportal.unamur.be/files/55578722/Jacquet_V_Reuchamps_M_Fundraising_G1000.pdf", "title": "Jacquet and Reuchamps, Who wants to pay for deliberative democracy? The crowdfunders of the G1000", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "John Keane, The Life and Death of Democracy", "url": "https://www.simonandschuster.com/books/The-Life-and-Death-of-Democracy/John-Keane/9781439106822", "date": "2009", "relation": "Source of the monitory-democracy frame and medieval roots of representation that the article applies against Van Reybrouck", "found_by": "snowball"},
+    {"id": "P2", "title": "Pierre Rosanvallon, Counter-Democracy: Politics in an Age of Distrust", "url": "https://doi.org/10.1017/CBO9780511755835", "date": "2008", "relation": "Watchdog and oversight powers complementing elections under distrust", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Bernard Manin, The Principles of Representative Government", "url": "https://doi.org/10.1017/CBO9780511659935", "date": "1997", "relation": "The aristocratic-election thesis Van Reybrouck relies on and Keane disputes", "found_by": "vocabulary"},
+    {"id": "P4", "title": "David Van Reybrouck, Tegen verkiezingen (Against Elections)", "url": "https://www.debezigebij.nl/boek/tegen-verkiezingen/", "date": "2013", "relation": "The target of the critique", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Monitory democracy", "description": "Democracy in which courts, watchdogs, NGOs, media and other scrutiny bodies restrain power alongside, and increasingly beyond, periodic elections (Keane)", "relation": "extends"},
+    {"id": "K2", "ref": "K-0002", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0013", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0203", "apt": true, "note": "Donor-funded summit used to show lot lacks a political base"},
+    {"id": "A2", "ref": "PR-0020", "apt": true, "note": "Used to contrast Athenian conditions with modern ones"},
+    {"id": "A3", "name": "Founding elections (India late 1940s, Taiwan 2016)", "kind": "case", "apt": true, "note": "Elections generating shared public legitimacy"},
+    {"id": "A4", "name": "Voting in FIFA, IOC, WTO and the Eurovision Song Contest as evidence elections thrive", "kind": "analogy", "apt": false, "note": "Spread of voting in clubs and contests says little about the health of political representation"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0246", "resolved": false, "raised_by_paper": false, "how": "Epistemic case against elections (voter ignorance, capture, short-termism) is not engaged"},
+    {"id": "O2", "text": "Money, lobbying and unequal turnout skew elections toward the affluent, so renewing them may not restore equality", "resolved": false, "raised_by_paper": true, "how": "Conceded; lists campaign-finance and lobbying limits without showing they work"},
+    {"id": "O3", "text": "Falling trust and party membership show electoral institutions are losing legitimacy whatever their spread", "resolved": false, "raised_by_paper": true, "how": "Answered only by noting voting spreads to new domains"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "joyous carnivals of equality", "where": "conclusion"},
+    {"id": "Q2", "text": "electoral democracy is 'killing' democracy", "where": "summary of Van Reybrouck"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Applies the author's 2009 monitory-democracy frame and familiar defences of representation against Van Reybrouck; no new institution.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Some apt cases (G1000 funding, founding elections) but the list of sport and contest voting is a strained analogy.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Electoral renewal is a list of reforms (same-day registration, lower voting age, lobbying limits) with no design linking them.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Concedes money and distrust problems without resolving them and does not engage the epistemic case against elections.", "refs": ["O1", "O2", "O3", "Q2"]}
+  },
+  "style": {"description": "Op-ed register with lists, quoted phrases from the opponent, rhetorical flourishes ('joyous carnivals'), Australian/British spelling."}
+}

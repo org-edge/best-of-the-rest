@@ -1,0 +1,43 @@
+{
+  "source_id": "RS06", "scorer": "A", "read_depth": "full",
+  "first_public": "2020-11-20", "first_public_basis": "Science Advances publication date",
+  "claims": [
+    {"id": "C1", "text": "Given equal performance, women are much less likely than men to choose a winner-take-all tournament (Niederle and Vesterlund: about 35% vs 75%)", "kind": "empirical",
+     "use": "the gap the experiment sets out to close",
+     "verdict": "fits", "note": "NBER w11474 (2005, QJE 2007): equal performance, 75% of men vs 35% of women enter; overconfidence and taste for competition explain the gap; the paper's own performance treatment replicates it (49% vs 14%)",
+     "sources": [{"url": "https://www.nber.org/digest/feb06/do-women-shy-away-competition", "title": "NBER Digest: Do Women Shy Away From Competition?", "date": "2006-02-01", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Gender differences in competitiveness help explain women's under-representation in competitive careers and leadership", "kind": "causal",
+     "use": "links a lab gap to the policy goal of a less leaky leadership pipeline",
+     "verdict": "fits", "note": "Buser, Niederle and Oosterbeek find competitiveness explains up to 23% of the gender gap in Dutch school track choice; a partial, not dominant, factor",
+     "sources": [{"url": "https://nber.org/papers/w18576", "title": "Buser, Niederle and Oosterbeek, Gender, Competitiveness and Career Choices (NBER)", "date": "2012-11-29", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Niederle, Segal and Vesterlund, How costly is diversity? Affirmative action in light of gender differences in competitiveness (Management Science)", "url": "", "date": "2013", "relation": "Showed changing tournament rules (quota-like affirmative action) raises women's entry; this paper uses a gender-neutral lottery among top performers instead", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Brezis, Focal randomisation: an optimal mechanism for the evaluation of R&D projects", "url": "https://ideas.repec.org/a/oup/scippl/v34y2007i10p691-698.html", "date": "2007-12", "relation": "Coined focal randomisation (lottery among a preselected pool) for R&D funding; this paper tests it in personnel selection and on gender", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Niederle and Vesterlund, Do Women Shy Away from Competition? (NBER w11474)", "url": "https://www.nber.org/digest/feb06/do-women-shy-away-competition", "date": "2005-06", "relation": "Established the gap and the experimental paradigm reused here", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Focal random selection for leadership and personnel decisions", "description": "Choose among a preselected pool of top candidates by lot, to reduce competitive pressure, hubris and bias and so make selection less leaky for under-represented groups", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0367", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "University of Basel lot-drawing in professorial appointments (18th century)", "kind": "institution", "apt": true, "note": "historical use of lots among nominated candidates for academic posts; the university history site records a lot device used to elect professors"},
+    {"id": "A2", "ref": "PR-0589", "apt": true, "note": "modern lottery among preselected proposals, via Osterloh and Frey"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "only top performers enter the draw, so the winner is always among the most able"},
+    {"id": "O2", "text": "Leaders may need competitiveness, so removing competitive selection could select less suitable leaders", "resolved": false, "raised_by_paper": true, "how": "suggests lotteries may curb hubris but calls for more research"},
+    {"id": "O3", "text": "A one-shot student lab experiment may not carry over to real promotion and leadership contests", "resolved": false, "raised_by_paper": true, "how": "acknowledged; no field test"},
+    {"id": "O4", "text": "Focal random selection lowers the expected reward of the very best performers, which may reduce their effort or drive them elsewhere", "resolved": false, "raised_by_paper": false, "how": "the data show high-performing men earned less, but incentive effects are not discussed"}
+  ],
+  "quotes": [{"id": "Q1", "text": "focal random selection closes the gender gap in competitiveness", "where": "title/abstract"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Prior work closed the gap with quota-like rule changes and proposed focal randomisation for funding; testing a gender-neutral lottery among top performers as the fix is a new application with a new finding.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Some reasonable precedents (historical Basel lots, modern funder lotteries), but no working case of lottery-based promotion or leadership selection.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 3, "reason": "A clean incentivised experiment identifies the effect and its channels (risk, confidence, stereotype), but the step to real selection procedures is only sketched.", "refs": ["K1", "Q1", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers the ability objection by preselection; leaves leadership suitability, external validity and top-performer incentives open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Compact journal prose with results-first structure; human-typical."}
+}

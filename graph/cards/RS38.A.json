@@ -1,0 +1,47 @@
+{
+  "source_id": "RS38", "scorer": "A", "read_depth": "full", "first_public": "2023-07-28", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "At Ivy-Plus colleges legacy applicants are about 3x (below the 90th income percentile) to 5x or more (top 1%) as likely to be admitted as non-legacies with the same test scores", "kind": "statistic", "use": "shows the size of the legacy boost that motivates reform",
+     "verdict": "fits", "note": "Chetty, Deming and Friedman (NBER w31492) report roughly 3x below the 90th percentile and 5x for the top 1%; the 7x top 0.1% figure was not located in the pages read",
+     "sources": [{"url": "https://www.nber.org/system/files/working_papers/w31492/w31492.pdf", "title": "Diversifying Society's Leaders? (NBER w31492)", "date": "2023-07", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Legacy status does not transfer: legacy applicants are only slightly more likely than others to be admitted at other Ivy-Plus colleges", "kind": "empirical", "use": "rules out the reading that legacies are simply better qualified",
+     "verdict": "fits", "note": "the paper states legacy advantage does not carry across colleges",
+     "sources": [{"url": "https://www.nber.org/system/files/working_papers/w31492/w31492.pdf", "title": "Diversifying Society's Leaders? (NBER w31492)", "date": "2023-07", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "About 25,000 low- and middle-income students a year meet the Ivy-Plus academic bar; a need-affirmative policy would add about 250 per college with no loss in post-college outcomes", "kind": "statistic", "use": "answers the objection that there are too few qualified low-income applicants",
+     "verdict": "fits", "note": "paper gives 24,500 high-rated students per cohort, 250 more per college, and better outcomes for added admits",
+     "sources": [{"url": "https://www.nber.org/system/files/working_papers/w31492/w31492.pdf", "title": "Diversifying Society's Leaders? (NBER w31492), counterfactual section", "date": "2023-07", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "A high academic threshold followed by a lottery, with extra tickets for under-represented groups, can widen socioeconomic access at selective colleges", "kind": "causal", "use": "the core proposal",
+     "verdict": "overstated", "note": "Baker and Bastedo's simulations (which Deming cites) found threshold lotteries cut low-income and minority shares sharply; the weighted-ticket fix is untested and legally uncertain",
+     "sources": [{"url": "https://news.umich.edu/?p=75946", "title": "Admissions lotteries might reduce enrollment of students of color, low-income students and men (U-M news on Baker and Bastedo)", "date": "2021-11-04", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Lani Guinier, NYT op-ed proposing admissions lotteries", "url": "", "date": "1997", "relation": "same threshold-lottery idea for admissions; Deming cites it and adds the Chetty data and weighting"},
+    {"id": "P2", "title": "Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "same proposal; Deming adds evidence on who clears the bar", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery (mBio)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "the same two-stage design in research funding", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Baker and Bastedo, simulation of admissions lotteries", "url": "https://news.umich.edu/?p=75946", "date": "2021-11", "relation": "contrary simulation evidence; Deming cites it", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Threshold-plus-lottery selection among the qualified", "description": "Set a qualification bar (test, score or peer-review cut), then choose at random among all who clear it, optionally with weighted tickets; applied to admissions, hiring, posts and grants", "relation": "extends"},
+    {"id": "K2", "ref": "K-0367", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Boston Marathon qualifying-time standard", "kind": "analogy", "apt": true, "note": "apt for the qualifying bar; Boston rations excess qualifiers by fastest time, not by lottery"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "There are too few academically qualified low- and middle-income applicants to change the make-up of elite colleges", "resolved": true, "raised_by_paper": true, "how": "Chetty et al. estimates of about 25,000 qualified students a year"},
+    {"id": "O2", "text": "Ending legacy preferences alone just swaps rich legacies for rich non-legacies", "resolved": true, "raised_by_paper": true, "how": "accepts it and pairs reform with need-affirmative weighting and expansion"},
+    {"id": "O3", "text": "Threshold lotteries can reduce the share of low-income, minority and male students (Baker and Bastedo)", "resolved": false, "raised_by_paper": true, "how": "proposes weighted tickets but gives no simulation"},
+    {"id": "O4", "text": "Weighting lottery tickets by race or group may be unlawful after SFFA v Harvard", "resolved": false, "raised_by_paper": true, "how": "flags it with a disclaimer only"},
+    {"id": "O5", "text": "Random choice among the qualified ignores real quality differences above the bar and weakens incentives to excel beyond it", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The threshold-plus-lottery design restates Guinier and Schwartz; what is new is tying it to fresh admissions data and to weighted tickets.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Only one analogy (the Boston qualifying time) is offered; working lotteries such as charter-school or Dutch medical admissions are not used.", "refs": ["A1"]},
+    "mechanism": {"score": 4, "reason": "Specifies the bar, the lottery, weighting and a phased 10% expansion, grounded in the paper's counterfactuals; a college could pilot it.", "refs": ["C3", "C4", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers the supply and swap objections with data, but the diversity-loss and legality objections stay open, and the quality-above-the-bar objection is not raised.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Plain economist's blog voice, data-led, hedged ('I'm not a lawyer'), few rhetorical devices."}
+}

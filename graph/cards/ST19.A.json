@@ -1,0 +1,52 @@
+{
+  "source_id": "ST19", "scorer": "A", "read_depth": "full",
+  "first_public": "2011", "first_public_basis": "PSA annual conference paper (University of Exeter), references dated up to 2011; hosted by newDemocracy",
+  "claims": [
+    {"id": "C1", "text": "BC Citizens' Assembly recruitment: letters to 23,034 people drew 1,715 responses, about 964 attended selection meetings and 158 were chosen", "kind": "statistic",
+     "use": "Shows heavy self-selection in practice, supporting the case for a large aggregate body rather than small volunteer panels",
+     "verdict": "fits", "note": "Technical report gives 23,034 letters and 1,715 responses; 158 members was the design figure (160 after two additions); attendance figure not confirmed in the part read",
+     "sources": [{"url": "https://citizensassembly.arts.ubc.ca/resources/TechReport(full).pdf", "title": "Citizens' Assembly on Electoral Reform: Technical Report", "date": "2004-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Allotted members who speak and advocate carry unequal persuasive force, so individual advocacy breaks the body's descriptive representativeness", "kind": "causal",
+     "use": "Load-bearing premise for restricting allotted members to silent aggregate judgment",
+     "verdict": "overstated", "note": "Status gaps in speaking and influence were documented in juries before 2011 (Strodtbeck 1957; Sanders 1997), but Deliberative Poll studies found little domination by advantaged participants, and later work shows gaps depend on design; inequality does not by itself show advocacy voids legitimacy",
+     "sources": [{"url": "https://doi.org/10.2307/2088419", "title": "Strodtbeck, James and Hawkins, Social Status in Jury Deliberations (ASR)", "date": "1957", "stance": "supports", "read": false},
+                 {"url": "https://www.cambridge.org/core/journals/american-political-science-review/article/gender-inequality-in-deliberativeparticipation/CE7441632EB3B0BD21CC5045C7E1AF76", "title": "Karpowitz, Mendelberg and Shaker, Gender Inequality in Deliberative Participation (APSR)", "date": "2012-08", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Keith Sutherland, A People's Parliament", "url": "https://www.imprint.co.uk/product/a-peoples-parliament/", "date": "2008", "relation": "Author's own book already proposes the allotted chamber that only votes on party proposals; the paper adds a representation-theory defence", "found_by": "snowball"},
+    {"id": "P2", "title": "James Harrington, The Commonwealth of Oceana", "url": "https://oll.libertyfund.org/titles/harrington-the-commonwealth-of-oceana-and-a-system-of-politics", "date": "1656", "relation": "Senate debates and proposes, a large popular assembly resolves without debate: the 'divide and choose' structure the paper reuses with lot", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Alex Zakaras, Lot and Democratic Representation: A Modest Proposal (Constellations)", "url": "https://doi.org/10.1111/j.1467-8675.2010.00597.x", "date": "2010", "relation": "Allotted citizen chamber with veto power alongside elected chambers", "found_by": "snowball"},
+    {"id": "P4", "title": "Anthony Barnett and Peter Carty, The Athenian Option", "url": "https://www.opendemocracy.net/en/athenian-option/", "date": "1998", "relation": "Allotted second chamber for the UK, a fuller-powered version", "found_by": "snowball"},
+    {"id": "P5", "title": "Hanna Pitkin, The Concept of Representation", "url": "https://www.ucpress.edu/book/9780520021563/the-concept-of-representation", "date": "1967", "relation": "Descriptive versus acting-for representation, the distinction the paper turns into an aggregate-only rule", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Aggregate-judgment-only allotted chamber (divide and choose)", "description": "A large allotted chamber of several hundred that neither initiates nor debates individually but votes, as a statistical whole, on proposals put by elected parties or initiatives, inside a mixed constitution", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0013", "relation": "extends"},
+    {"id": "K3", "ref": "K-0369", "relation": "critiques"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0040", "apt": true, "note": "Athenian boule, courts and nomothetai as allotted bodies judging others' proposals"},
+    {"id": "A2", "ref": "PR-0021", "apt": true, "note": "Recruitment figures show self-selection at each stage"},
+    {"id": "A3", "ref": "PR-0023", "apt": true, "note": "Shows a few hundred members are needed for statistical representativeness"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0029", "resolved": true, "raised_by_paper": true, "how": "Chamber only judges proposals drafted by elected actors, so no legislative craft is required of members"},
+    {"id": "O2", "ref": "OB-0148", "resolved": true, "raised_by_paper": true, "how": "Rejects small panels and committees; the body acts only in aggregate at several hundred members"},
+    {"id": "O3", "ref": "OB-0004", "resolved": true, "raised_by_paper": true, "how": "Initiation and authorisation stay with elections or initiatives; lot supplies only a considered aggregate verdict"},
+    {"id": "O4", "ref": "OB-0030", "resolved": false, "raised_by_paper": true, "how": "Lobbying and corruption of members noted as practical concerns without a design answer"},
+    {"id": "O5", "text": "A chamber barred from debate and amendment registers little more than briefed opinion, losing the deliberative quality that justifies lot over a poll", "resolved": false, "raised_by_paper": false, "how": "Who informs the chamber and how members reason together is left open"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "sortition could only serve an aggregative judgment role", "where": "abstract"},
+    {"id": "Q2", "text": "populism checked by deliberative rationality", "where": "conclusion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Defends the design of the author's 2008 book, which itself transposes Harrington's divide-and-choose structure onto lot; the Pitkin-based argument is a new framing of that design.", "refs": ["P1", "P2", "P3", "P5", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt use of Athenian bodies and the BC recruitment data, but few working precedents of a silent judging chamber are examined.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Clear division of labour (elected initiation, allotted aggregate verdict, chamber size), but information supply, voting procedure and amendment are not specified and no pilot path is given.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers competence, representativeness and authorisation objections by design, but lobbying and the loss of deliberation remain open.", "refs": ["O1", "O2", "O3", "O4", "O5", "Q2"]}
+  },
+  "style": {"description": "Dense conference prose with philosophical citations (Berlin, Hayek, Juvenal), dry asides and British spelling; argumentative rather than dramatic."}
+}

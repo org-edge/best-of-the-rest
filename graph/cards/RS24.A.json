@@ -1,0 +1,57 @@
+{
+  "source_id": "RS24", "scorer": "A", "read_depth": "full",
+  "first_public": "2013", "first_public_basis": "TCD Policy Institute Studies in Public Policy 28; discussion document from the October 2012 workshop, drafts presented 2013",
+  "claims": [
+    {"id": "C1", "ref": "CL-0229", "use": "Athens as the model of lot-selected boards, council and rotating chair"},
+    {"id": "C2", "ref": "CL-0194", "use": "Venice's centuries-long lot-and-vote doge selection as evidence lot curbs faction and domination"},
+    {"id": "C3", "ref": "CL-0145", "use": "Late medieval Italian republics used lot against factional capture, supporting the anti-domination thesis"},
+    {"id": "C4", "text": "Ireland's 2012 Convention on the Constitution included randomly selected citizens (66 of 100 members)", "kind": "precedent",
+     "use": "Shows sortition entering contemporary constitutional practice",
+     "verdict": "fits", "note": "66 randomly chosen citizens sat with 33 politicians and a chair, first meeting December 2012.",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Constitutional_Convention_(Ireland)", "title": "Constitutional Convention (Ireland), Wikipedia", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "Repair California's 2010 initiative for a constitutional convention was abandoned for lack of funds", "kind": "precedent",
+     "use": "Illustrates political and financial barriers to sortition-based reform",
+     "verdict": "fits", "note": "The group dropped the effort in February 2010, having raised about $352,000 against the roughly $2.2m needed to qualify.",
+     "sources": [{"url": "https://ballotpedia.org/California_Constitution_reform_group_pulls_the_plug", "title": "Ballotpedia: California Constitution reform group pulls the plug", "date": "2010-02-15", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Manin, The Principles of Representative Government", "url": "", "date": "1997", "relation": "Historical account of lot versus election in Athens, Venice and Florence; the report builds its rationale ranking on this", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Dowlen, The Political Potential of Sortition", "url": "", "date": "2008", "relation": "Author's own 'arational' anti-corruption rationale for lot; report generalises it", "found_by": "terms"},
+    {"id": "P3", "title": "Stone, The Luck of the Draw: The Role of Lotteries in Decision Making", "url": "", "date": "2011", "relation": "Author's own 'sanitizing effect' theory; report applies it to political institutions", "found_by": "terms"},
+    {"id": "P4", "title": "Barnett and Carty, The Athenian Option", "url": "", "date": "1998", "relation": "Proposed a lot-chosen second chamber able to return legislation; discussed by the report", "found_by": "snowball"},
+    {"id": "P5", "title": "Burnheim, Is Democracy Possible? (demarchy)", "url": "", "date": "1985", "relation": "Earlier design of lot-chosen functional bodies", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0002", "relation": "extends"},
+    {"id": "K2", "name": "Sortition as impartial guardianship", "description": "Lot's main value is preventing corruption and domination, so allotted citizens are best used as impartial guardians of the political system (e.g. monitors of security services, election observers, boundary commissions) rather than for descriptive representation", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0077", "relation": "extends"},
+    {"id": "K4", "ref": "K-0013", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "apt": true, "note": "Athenian lot for boards, council presidency and juries"},
+    {"id": "A2", "ref": "PR-0130", "apt": true, "note": "Venice and north Italian city republics"},
+    {"id": "A3", "ref": "PR-0027", "apt": true, "note": "Anglo-American jury as a working lot-based guardian institution"},
+    {"id": "A4", "name": "Irish Convention on the Constitution (2012-14)", "kind": "institution", "apt": true, "note": "Mixed citizen and politician body"},
+    {"id": "A5", "name": "Roman tribunes as guardians against domination", "kind": "analogy", "apt": true, "note": "Analogy for the protective role of allotted guardians, not lot itself"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0004", "resolved": true, "raised_by_paper": true, "how": "Accepts lot gives no authorisation and limits it to guardian and oversight roles that do not need an electoral mandate"},
+    {"id": "O2", "ref": "OB-0029", "resolved": true, "raised_by_paper": true, "how": "Training, incentives and narrowly defined tasks"},
+    {"id": "O3", "ref": "OB-0036", "resolved": true, "raised_by_paper": true, "how": "Compulsory entry into the initial pool, with voluntary later pools"},
+    {"id": "O4", "ref": "OB-0181", "resolved": false, "raised_by_paper": false, "how": "Bribery or lobbying of allotted guardians once identified is not addressed, though it is the main threat to the anti-corruption rationale"},
+    {"id": "O5", "ref": "OB-0034", "resolved": false, "raised_by_paper": false, "how": "Notes reforms failing (Repair California) but not how to overcome elite resistance"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "impartial guardians of the political system", "where": "conclusions"},
+    {"id": "Q2", "text": "simply not necessary", "where": "on rotation"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Builds on the authors' own earlier theories (Dowlen's arationality, Stone's sanitizing effect) and Manin; new is ranking the rationales and steering sortition to guardian roles rather than representation.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 5, "reason": "Apt, explicit parallels to Athens, Venice and the Italian republics, the jury and the Irish convention.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Sketches institutions (allotted chamber, monitors of security services, election observers, boundary commissions, pool design) but without powers, sizes or terms worked out.", "refs": ["K2", "K4", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers authorisation, competence and volunteer-bias objections, but leaves open bribery of identified guardians and elite resistance, the main threats to its own anti-corruption thesis.", "refs": ["O1", "O2", "O3", "O4", "O5", "Q2"]}
+  },
+  "style": {"description": "Academic discussion paper, measured and analytical; long paragraphs, explicit typology of rationales."}
+}

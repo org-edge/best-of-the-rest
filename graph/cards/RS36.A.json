@@ -1,0 +1,40 @@
+{
+  "source_id": "RS36", "scorer": "A", "read_depth": "full", "first_public": "2024-03-19", "first_public_basis": "Substack post date",
+  "claims": [
+    {"id": "C1", "text": "The department received about 110 applications for two tenure-track posts and could interview about 20 by Zoom and seven on campus", "kind": "statistic", "use": "establishes the three-digit pool and single-digit slots that justify heavy materials and a lottery stage",
+     "verdict": "unverifiable", "note": "first-hand account of one search; plausible but no public record", "sources": []},
+    {"id": "C2", "text": "Screening on CVs alone would favour applicants from prestigious institutions and with high publication counts", "kind": "causal", "use": "defends statements and letters as levellers",
+     "verdict": "fits", "note": "faculty placement follows a steep prestige hierarchy of doctoral institutions",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4644075", "title": "Clauset, Arbesman and Larremore, Systematic inequality and hierarchy in faculty hiring networks (Science Advances)", "date": "2015-02-12", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Strong candidates often rank near the top for some committee members and near the bottom for others", "kind": "empirical", "use": "grounds the case that fine distinctions among qualified candidates are noisy, so a lottery stage is defensible",
+     "verdict": "fits", "note": "consistent with evidence of near-zero agreement among reviewers scoring the same proposals",
+     "sources": [{"url": "https://news.wisc.edu/reviewers-of-nih-grants-cannot-distinguish-the-good-from-the-great-study-suggests/", "title": "Reviewers of NIH grants cannot distinguish the good from the great (UW-Madison news on Pier et al., PNAS)", "date": "2018-03-05", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fang and Casadevall, Research Funding: the Case for a Modified Lottery", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "same threshold-then-lottery logic for grants; Orzel moves it to the interview stage of hiring", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Barry Schwartz, Top Colleges Should Select Randomly From a Pool of 'Good Enough'", "url": "https://works.swarthmore.edu/fac-psychology/11", "date": "2005", "relation": "good-enough pool plus lottery, in admissions", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Pier et al., Low agreement among reviewers evaluating the same NIH grant applications", "url": "https://news.wisc.edu/reviewers-of-nih-grants-cannot-distinguish-the-good-from-the-great-study-suggests/", "date": "2018-03", "relation": "evidence base for noise among the qualified", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0877", "relation": "extends"},
+    {"id": "K2", "ref": "K-0367", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Author's department double tenure-track search with a failed second offer (2023-24)", "kind": "case", "apt": true, "note": "first-hand illustration of pool size and offer cascades"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Candidates and institutions want to believe merit drives hiring, so a lottery is a hard sell", "resolved": false, "raised_by_paper": true, "how": "acknowledged only"},
+    {"id": "O2", "text": "Random final selection is unsuitable for a decades-long hiring commitment", "resolved": true, "raised_by_paper": true, "how": "confines the lottery to the interview stage; final choice stays deliberate"},
+    {"id": "O3", "ref": "OB-0792", "resolved": false, "raised_by_paper": false, "how": "a lottery after screening does not cut the materials applicants prepare"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Moves the known threshold-lottery design to the interview shortlist of academic hiring, keeping deliberate final choice; a new application of prior work.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 2, "reason": "Anchored only in the author's own search; grant lotteries that would support the idea are not used.", "refs": ["A1"]},
+    "mechanism": {"score": 3, "reason": "Two steps are sketched (moderate threshold, random draw for interviews), but threshold setting, pool size and who runs the draw are missing.", "refs": ["K1", "C3"]},
+    "resilience": {"score": 2, "reason": "Resolves the final-selection objection by limiting scope, but leaves acceptability and applicant burden open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Conversational academic blog, long paragraphs, self-deprecating asides, hedged ('thread a difficult needle')."}
+}

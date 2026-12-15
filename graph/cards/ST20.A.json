@@ -1,0 +1,54 @@
+{
+  "source_id": "ST20", "scorer": "A", "read_depth": "full",
+  "first_public": "2016-08-08", "first_public_basis": "VICE publication date (page last modified 2024)",
+  "claims": [
+    {"id": "C1", "text": "In 2013 two-thirds or more of people in Britain, Belgium, France and Spain, and about 90% in Greece, saw political parties as corrupt (Transparency International)", "kind": "statistic",
+     "use": "Main evidence that distrust targets the electoral machinery, not democracy",
+     "verdict": "fits", "note": "2013 Global Corruption Barometer: UK 67% say parties affected by corruption, Greece 90%; figures quoted are within a point",
+     "sources": [{"url": "https://archive.transparency.org.uk/node/674", "title": "Transparency International UK press release on Global Corruption Barometer 2013", "date": "2013-07-09", "stance": "supports", "read": true},
+                 {"url": "https://www.csmonitor.com/World/Europe/2013/0709/From-Greece-to-Germany-Europeans-see-government-failing-on-corruption", "title": "From Greece to Germany, Europeans see government failing on corruption (CSM)", "date": "2013-07-09", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Belgium went about a year and a half without a government in 2010-11", "kind": "empirical",
+     "use": "Presented as an early symptom of the democratic malaise",
+     "verdict": "fits", "note": "541 days from the June 2010 election to the Di Rupo government in December 2011",
+     "sources": [{"url": "https://www.guinnessworldrecords.com/world-records/96893-longest-time-without-a-government-in-peacetime", "title": "Longest time without a government in peacetime (Guinness World Records)", "date": "2011-12", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-2445", "use": "Irish Constitutional Convention mixing 66 allotted citizens with politicians, which backed the same-sex marriage referendum"},
+    {"id": "C4", "text": "Over 90% of people worldwide favour democracy even as distrust of politicians grows", "kind": "statistic",
+     "use": "Frames the problem as the procedure, not the democratic ideal",
+     "verdict": "unverifiable", "note": "Plausibly from World Values Survey approval of a democratic system, but no source was named and none read confirms the figure", "sources": []}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "David Van Reybrouck, Tegen verkiezingen (Against Elections)", "url": "https://www.debezigebij.nl/boek/tegen-verkiezingen/", "date": "2013", "relation": "The interview restates the book's diagnosis and bi-representative proposal", "found_by": "terms"},
+    {"id": "P2", "title": "Ernest Callenbach and Michael Phillips, A Citizen Legislature", "url": "https://www.imprint.co.uk/product/a-citizen-legislature/", "date": "1985", "relation": "Earlier proposal for an allotted chamber beside an elected one", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Anthony Barnett and Peter Carty, The Athenian Option", "url": "https://www.opendemocracy.net/en/athenian-option/", "date": "1998", "relation": "Allotted second chamber for the UK", "found_by": "vocabulary"},
+    {"id": "P4", "title": "British Columbia Citizens' Assembly and 2005 referendum", "url": "https://citizensassembly.arts.ubc.ca/resources/TechReport(full).pdf", "date": "2004-12", "relation": "Working model of an allotted assembly deliberating for months before a referendum, as in the Brexit suggestion", "found_by": "graph"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0013", "relation": "describes"},
+    {"id": "K2", "ref": "K-0209", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1834", "apt": true, "note": "Mixed allotted-elected convention leading to a referendum"},
+    {"id": "A2", "ref": "PR-0022", "apt": true, "note": "Juries as a well-accepted use of lot"},
+    {"id": "A3", "name": "Utrecht citizens' panel on renewable energy (150 allotted citizens, 2016)", "kind": "case", "apt": true, "note": "Local advisory use"},
+    {"id": "A4", "name": "French aristocracy on the eve of 1789 as analogy for politicians' resistance", "kind": "analogy", "apt": false, "note": "Pre-revolutionary analogy with no chain of evidence linking current distrust to systemic collapse"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Sortition is utopian theory without practical track record", "resolved": true, "raised_by_paper": true, "how": "Points to working uses in the Low Countries and Ireland"},
+    {"id": "O2", "ref": "OB-0034", "resolved": false, "raised_by_paper": true, "how": "Concedes politicians cling to power and predicts a crash"},
+    {"id": "O3", "ref": "OB-0004", "resolved": false, "raised_by_paper": false, "how": "Authorisation and accountability of allotted members not discussed"},
+    {"id": "O4", "ref": "OB-0029", "resolved": false, "raised_by_paper": false, "how": "Competence of allotted citizens not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The problem is not the people - it's the procedure.", "where": "on distrust"},
+    {"id": "Q2", "text": "You have a vote, you don't have a voice", "where": "on elections"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Popular restatement of the author's 2013 book; allotted chambers and assembly-before-referendum designs predate it.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Ireland, juries and Utrecht are apt, but the pre-revolutionary analogy is strained.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Brexit sketch (1,000 citizens, six months, multi-option referendum) and a Senate idea; no powers, selection or link to Parliament specified.", "refs": ["K1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Only the 'mere theory' objection is answered; accountability, competence and adoption are left open.", "refs": ["O1", "O2", "O3", "O4", "Q2"]}
+  },
+  "style": {"description": "Interview Q&A; punchy aphorisms ('Elections are primitive'), dramatic forecasts of a crash, conversational asides."}
+}

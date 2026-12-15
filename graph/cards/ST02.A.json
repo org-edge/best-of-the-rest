@@ -1,0 +1,47 @@
+{
+  "source_id": "ST02", "scorer": "A", "read_depth": "full",
+  "first_public": "2017", "first_public_basis": "Daedalus 146(3), Summer 2017 (PhilArchive preprint marked forthcoming)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0787", "use": "Underpins the 'filter undermines the mirror' argument: after deliberation a representative sample no longer holds the public's views"},
+    {"id": "C2", "text": "Background checks on US gun sales are supported by about 85% of the public yet cannot pass the legislature", "kind": "statistic",
+     "use": "Main example of the 'vigilant' use: a mini-public matching majority opinion exposes an unresponsive system",
+     "verdict": "fits", "note": "Gallup found ~91% support for universal checks in 2013 while the Senate vote failed 54-46 under the 60-vote rule; the paper gives no citation for 85%",
+     "sources": [{"url": "https://news.gallup.com/opinion/polling-matters/169574/senate-defeats-background-check-measure-public-supports-why.aspx", "title": "Gallup: Senate defeats background check measure public supports", "date": "2013-04-23", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Only informing the citizenry until an issue is settled shields a polity from manipulation; shortcuts that bypass citizens merely delay settlement (Europe's settled rejection of the death penalty vs the US)", "kind": "causal",
+     "use": "Core premise of the 'long participatory road' and the case against empowered shortcuts",
+     "verdict": "overstated", "note": "Europe's settlement followed elite-led abolition against majority opinion (France 1981, 63% favoured the guillotine), i.e. a shortcut; the example cuts against the causal claim",
+     "sources": [{"url": "https://news.cnrs.fr/articles/the-end-of-the-death-penalty-marked-a-sharp-turn-in-french-history", "title": "CNRS News: The end of the death penalty marked a sharp turn in French history", "date": "2021-05-20", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Lafont, Deliberation, Participation, and Democratic Legitimacy: Should Deliberative Mini-publics Shape Public Policy? (Journal of Political Philosophy 23(1))", "url": "https://philarchive.org/archive/LAFCDB", "date": "2015", "relation": "Same filter/mirror argument against empowered mini-publics; the Daedalus piece restates it and adds the contestatory, vigilant and anticipatory uses", "found_by": "snowball"},
+    {"id": "P2", "title": "Goodin & Dryzek, Deliberative Impacts: The Macro-Political Uptake of Mini-Publics (Politics & Society 34(2))", "url": "", "date": "2006", "relation": "Earlier catalogue of non-binding uses of mini-publics incl. popular oversight, which anticipates the 'vigilant' use", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Parkinson, Deliberating in the Real World: Problems of Legitimacy in Deliberative Democracy", "url": "", "date": "2006", "relation": "Earlier statement of the legitimacy deficit of small deliberative forums relative to the wider public", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0001", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0007", "relation": "extends"},
+    {"id": "K3", "name": "Participatory (non-shortcut) uses of mini-publics", "description": "Mini-publics used to feed public debate rather than decide: contestatory (minorities challenge majorities with considered opinion), vigilant (signal unresponsive policy), anticipatory (surface issues the public should debate), with binding uses rejected as shortcuts", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0023", "kind": "institution", "apt": true, "note": "Deliberative Polls as the gold standard of the mirror"},
+    {"id": "A2", "name": "US universal background check gridlock (2013 Senate vote)", "kind": "case", "apt": true, "note": "Fits the vigilant use: policy diverges from majority opinion"},
+    {"id": "A3", "name": "European settlement against the death penalty", "kind": "case", "apt": false, "note": "Used to show informed settled views protect against manipulation, but abolition came from elite decisions against majority opinion"},
+    {"id": "A4", "ref": "PR-0027", "kind": "institution", "apt": true, "note": "Jury selection contrasted with mirroring the people"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "If mini-publics' considered judgments are better, they should prevail over raw public opinion (epistemic defence of empowerment)", "resolved": true, "raised_by_paper": true, "how": "Argues the epistemic defence proves too much: it would equally license expert rule or replacing elections"},
+    {"id": "O2", "ref": "OB-0001", "resolved": false, "raised_by_paper": false, "how": "Non-binding uses depend on uptake; the vigilant use only signals unresponsiveness and gives no lever when officials ignore it"},
+    {"id": "O3", "text": "Citizens already defer to elected representatives and experts they do not control, so the 'blind deference' objection proves too much against representative democracy too", "resolved": false, "raised_by_paper": false, "how": "Not addressed in this piece beyond asserting electoral accountability differs"},
+    {"id": "O4", "text": "The 'long participatory road' of informing the whole citizenry is infeasible given mass inattention, so rejecting shortcuts leaves issues unsettled", "resolved": false, "raised_by_paper": false, "how": "No mechanism given for how mass opinion would be informed beyond mini-publics raising visibility"}
+  ],
+  "quotes": [{"id": "Q1", "text": "the shortcut to better outcomes is the long (participatory) road", "where": "p. 94"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Restates the author's 2015 filter/mirror critique but adds a clear typology of contestatory, vigilant and anticipatory uses; the vigilant use echoes Goodin and Dryzek's popular oversight.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 3, "reason": "Deliberative Polls, juries and the background-check gridlock are apt, but the European death penalty example is inapt for the claim it carries (cap 3).", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Uses are sketched with some institutional hooks (amicus briefs, suspect-classification cases, agenda setting) but no design for who convenes, triggers or acts on them.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Handles the epistemic objection well but leaves open that non-binding outputs are ignored, that her deference argument also hits representation, and that the long road may be infeasible.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Dense analytic philosophy prose, long sentences, stepwise dilemmas, few examples; no AI-typical habits."}
+}

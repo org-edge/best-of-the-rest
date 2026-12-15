@@ -1,0 +1,55 @@
+{
+  "source_id": "RS18", "scorer": "A", "read_depth": "full",
+  "first_public": "2022-02", "first_public_basis": "FAS/IFP memo dated February 2022; appendix bill text dated 2 February 2022",
+  "claims": [
+    {"id": "C1", "ref": "CL-0669", "use": "Core rationale: peer scores among meritorious proposals are often statistically indistinguishable"},
+    {"id": "C2", "text": "NSF reviewers rate nearly 70% of proposals as equally meritorious, but only about a third are funded", "kind": "statistic",
+     "use": "Shows a large pool of fundable-but-unfunded proposals for a second-chance lottery",
+     "verdict": "overstated", "note": "NSF merit review reports show billions in declined proposals rated Very Good or better, but no NSF report found that rates 70% 'equally meritorious'; source not named in the memo.",
+     "sources": [{"url": "https://www.research.fsu.edu/media/4480/nsf-merit-review-report-fy2016.pdf", "title": "NSF Merit Review Report FY2016 (NSB-2017-26)", "date": "2017-08", "stance": "context", "read": true},
+                 {"url": "https://www.aip.org/fyi/2014/nsf-merit-review-process-fy-2013-digest", "title": "AIP FYI: NSF merit review process FY2013 digest", "date": "2014-10-24", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Re-review of NSF proposals by a new set of experts would have changed the award decision about a quarter of the time (Cole, Cole and Simon 1981)", "kind": "empirical",
+     "use": "Evidence that grant decisions near the line depend heavily on chance",
+     "verdict": "fits", "note": "The 25% reversal figure is accurate; Harnad argued the sample and interpretation exaggerate luck, which the memo does not mention.",
+     "sources": [{"url": "https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad85.peerev.htm", "title": "Harnad, Rational disagreement in peer review (1985)", "date": "1985", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "An NSF proposal takes on average about 116 hours of PI time to write", "kind": "statistic",
+     "use": "Cost side of the efficiency argument",
+     "verdict": "fits", "note": "von Hippel and von Hippel survey: about 116 PI hours plus 55 co-investigator hours per proposal.",
+     "sources": [{"url": "https://arxiv.org/abs/1503.04201v1", "title": "von Hippel and von Hippel, To apply or not to apply (PLoS ONE 2015)", "date": "2015-03", "stance": "supports", "read": true}]},
+    {"id": "C5", "ref": "CL-0661", "use": "Memo says proposal writing takes nearly 45% of top researchers' time"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Fang and Casadevall, Research funding: the case for a modified lottery (mBio)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526", "date": "2016-04", "relation": "Proposed a lottery among fundable NIH proposals; the memo adds a statutory pilot design and reporting duties for NSF", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Avin, Funding science by lottery", "url": "", "date": "2015", "relation": "Philosophical case for lotteries among fundable proposals; memo cites the idea, not this work", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Gross and Bergstrom, Contest models highlight inherent inefficiencies of scientific funding competitions (PLoS Biology)", "url": "", "date": "2019-01", "relation": "Formal efficiency case for partial lotteries; memo's efficiency argument is a policy application", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Azoulay, Turn the scientific method on ourselves (Nature 484)", "url": "https://ideas.repec.org/a/nat/nature/v484y2012i7392d10.1038_484031a.html", "date": "2012-04", "relation": "Earlier call for funders to experiment on themselves; memo's evaluation-as-pilot framing follows it", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0367", "relation": "extends"},
+    {"id": "K2", "ref": "K-0368", "relation": "extends"},
+    {"id": "K3", "name": "Legislated second-chance grant lottery pilot", "description": "Statute directs a funder to run a lottery among peer-reviewed meritorious but unfunded proposals, with eligibility rules, fraud safeguards and mandated evaluation reports to the legislature", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0589", "apt": true, "note": "New Zealand cited as working precedent"},
+    {"id": "A2", "ref": "PR-0590", "apt": true, "note": "Germany (Volkswagen) cited"},
+    {"id": "A3", "ref": "PR-0591", "apt": true, "note": "Switzerland (SNSF) cited"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0789", "resolved": true, "raised_by_paper": true, "how": "Only meritorious proposals enter, and the pilot itself tests whether lottery winners underperform"},
+    {"id": "O2", "text": "Allocating public research money by chance is arbitrary and hard to justify to legislators and the public", "resolved": true, "raised_by_paper": true, "how": "Draw is among proposals with statistically indistinguishable scores, formalising existing randomness"},
+    {"id": "O3", "ref": "OB-2323", "resolved": false, "raised_by_paper": true, "how": "Mandates reports and a comparison with traditional awardees, but that comparison is confounded by score differences; no lottery-winner versus lottery-loser design"},
+    {"id": "O4", "ref": "OB-0793", "resolved": false, "raised_by_paper": false, "how": "Not discussed: programme officers set the meritorious threshold and timeliness checks"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "why not formalize that and try to get the best of both approaches?", "where": "quoted New Zealand official"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The second-chance lottery among fundable proposals restates Fang and Casadevall and Avin; new is drafting it as legislation with eligibility and reporting rules for NSF.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 4, "reason": "Three working funder lotteries are cited aptly, though briefly and without their results.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 4, "reason": "Concrete eligibility rules, fraud safeguards, alternates, bill text and reporting timelines give a direct path to a pilot; funding amount and evaluation design left open.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Answers merit and arbitrariness objections, but the evaluation design is confounded and threshold gaming is not considered.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Policy memo prose, numbered recommendations and bill text; brisk, some advocacy framing, no AI-typical tics."}
+}

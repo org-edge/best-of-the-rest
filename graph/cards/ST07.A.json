@@ -1,0 +1,51 @@
+{
+  "source_id": "ST07", "scorer": "A", "read_depth": "full",
+  "first_public": "2020", "first_public_basis": "Ungated author copy marked JPP forthcoming, uploaded 2020-04; journal issue 2021",
+  "claims": [
+    {"id": "C1", "text": "Decision-makers who are pivotal behave more self-interestedly; low pivotality makes ethical choices cheap (Feddersen, Gailmard and Sandroni 2009)", "kind": "empirical",
+     "use": "Grounds the core claim that pivotality without accountability, as in lottery bodies, is dangerous",
+     "verdict": "fits", "note": "APSR theory with lab evidence consistent with moral bias at low pivot probability; it says nothing about accountability, which the authors add",
+     "sources": [{"url": "https://ideas.repec.org/a/cup/apsrev/v103y2009i02p175-192_09.html", "title": "Feddersen, Gailmard & Sandroni, Moral Bias in Large Elections (APSR 103(2))", "date": "2009", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Despite poorly informed individual voters, aggregate opinion and electoral outcomes produce meaningful policy responsiveness (macro polity)", "kind": "empirical",
+     "use": "Answers the voter-ignorance case for lot; shows elections can deliver accountability",
+     "verdict": "fits", "note": "Erikson, MacKuen and Stimson's aggregate findings, extended to 2012; contested by Achen and Bartels, whom the authors engage",
+     "sources": [{"url": "https://www.amacad.org/publication/daedalus/public-opinion-macro-level", "title": "Erikson, Public Opinion at the Macro Level (Daedalus)", "date": "2012-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "One-term lottery legislators, lacking re-election incentives, would be more prone than elected ones to sell influence (revolving door) and to bureaucratic or interest-group capture", "kind": "causal",
+     "use": "Central rebuttal of the claim that lot resists capture",
+     "verdict": "unverifiable", "note": "No lottery legislature exists to test it; the nearest evidence, state legislative term limits, is read as shifting power to executives and lobbyists but the excerpt read gives no findings",
+     "sources": [{"url": "https://assets.cambridge.org/97805215/48731/excerpt/9780521548731_excerpt.pdf", "title": "Kousser, Term Limits and the Dismantling of State Legislative Professionalism (excerpt)", "date": "2005", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Umbers, Against Lottocracy (European Journal of Political Theory)", "url": "", "date": "2018", "relation": "Earlier critique of Guerrero on accountability and capture; Landa and Pevnick add the pivotality-accountability frame and the map of hybrid designs", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Lafont, Deliberation, Participation, and Democratic Legitimacy (Journal of Political Philosophy)", "url": "https://philarchive.org/archive/LAFCDB", "date": "2015", "relation": "Earlier critique of empowered mini-publics on legitimacy grounds; this paper argues from incentives instead", "found_by": "graph", "source_ref": "ST02"},
+    {"id": "P3", "title": "Ferejohn, Incumbent Performance and Electoral Control (Public Choice 50)", "url": "", "date": "1986", "relation": "Earlier theory of electoral sanctioning as the source of representative accountability", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Mansbridge, A 'Selection Model' of Political Representation (Journal of Political Philosophy 17(4))", "url": "", "date": "2009", "relation": "Earlier contrast of selection and sanction models of representation", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0025", "relation": "critiques"},
+    {"id": "K2", "ref": "K-0013", "relation": "critiques"},
+    {"id": "K3", "ref": "K-0001", "relation": "extends"},
+    {"id": "K4", "name": "Pivotality-accountability trade-off in selecting policymakers", "description": "Good epistemic outcomes require that decision-makers who are pivotal are also accountable; lottery bodies combine high pivotality with no accountability, so lot suits informational, partly authoritative roles beside accountable elected officials", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0003", "kind": "institution", "apt": true, "note": "Informational hybrid the authors favour"},
+    {"id": "A2", "ref": "PR-0021", "kind": "institution", "apt": true, "note": "Discussed with the caveat that electoral systems lack clear winners and losers"},
+    {"id": "A3", "ref": "PR-0023", "kind": "institution", "apt": true, "note": "Advisory mini-publics as the defensible use"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0246", "resolved": true, "raised_by_paper": true, "how": "Capture arises from independence and weak constraint, which lot does not remove; aggregate evidence shows electoral responsiveness despite voter ignorance"},
+    {"id": "O2", "text": "Post-service lobbying bans and severe penalties could close the lottery revolving door", "resolved": true, "raised_by_paper": true, "how": "Penalties deter volunteers and undercut descriptive representativeness; compulsion is too costly to freedom"},
+    {"id": "O3", "text": "Training programmes can make lottery members competent enough to resist capture by officials", "resolved": true, "raised_by_paper": true, "how": "Training cannot make them epistemic equals of career officials and creates new capture points"},
+    {"id": "O4", "text": "Retiring and defeated elected officials face the same revolving door, so lot is no worse on that count", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the argument assumes re-election incentives bind most legislators"}
+  ],
+  "quotes": [{"id": "Q1", "text": "Accountability in an environment of low pivotality is unlikely to be effective.", "where": "section on accountability"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "New pivotality-accountability frame and a two-axis map of designs, but the accountability-and-capture critique of lottocracy was already made by Umbers and the sanction model is long established.", "refs": ["P1", "P3", "P4", "K4"]},
+    "anchoring": {"score": 3, "reason": "Uses some apt working mini-publics, but the core claim about lottery legislatures has no working precedent and relies on theory.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "The incentive mechanism is clear, but the favoured design (partly authoritative mini-publics beside elected officials) is only mapped, not specified.", "refs": ["K4", "Q1"]},
+    "resilience": {"score": 4, "reason": "Systematically answers the lottocrats' replies on electoral capture, penalties and training; misses that elected officials share the revolving door.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Analytic political theory with formal-theory intuitions, a 2D figure, measured tone, one sardonic aside (Hunger Games)."}
+}

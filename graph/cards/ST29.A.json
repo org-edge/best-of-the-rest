@@ -1,0 +1,51 @@
+{
+  "source_id": "ST29", "scorer": "A", "read_depth": "full", "first_public": "2024-10-27", "first_public_basis": "EA Forum post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0027", "use": "Deliberation improves judgement and narrows partisan gaps: the core case that lot plus deliberation raises competence"},
+    {"id": "C2", "text": "A 2021 national climate deliberation raised support for net-zero by about 23 points and shifted views on nuclear and carbon pricing by about 15 points in 2-4 days", "kind": "statistic",
+     "use": "Quantifies how much deliberation changes informed opinion",
+     "verdict": "fits", "note": "America in One Room: Climate and Energy (Sept 2021, n=962 with control) shifted significantly on 66 of 72 propositions incl. more support for new nuclear; exact point values not located in sources read",
+     "sources": [{"url": "https://fsi.stanford.edu/node/21614", "title": "Stanford FSI: Americans more aligned on climate action than expected", "date": "2021-12", "stance": "supports", "read": true},
+                 {"url": "https://cafwd.org/news/deliberative-approach-to-energy-and-climate-challenges-shows-how-to-bring-americans-together/", "title": "California Forward: deliberative approach to energy and climate", "date": "2021", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0001", "use": "Ireland shows lot-chosen assemblies can unlock contested reforms"},
+    {"id": "C4", "ref": "CL-0190", "use": "Voters cannot hold politicians accountable, so rotation by lot can replace electoral accountability"},
+    {"id": "C5", "text": "A 500-member assembly sitting 160 hours each costs about $8M, less than the roughly $15M cost of a million citizens spending one hour on a referendum", "kind": "statistic",
+     "use": "Claims sortition is cheaper per informed decision than mass voting",
+     "verdict": "unverifiable", "note": "Author's illustrative arithmetic with assumed hourly values; no cost data cited", "sources": []}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Gastil and Wright (eds), Legislature by Lot: Transformative Designs for Deliberative Governance", "url": "https://www.versobooks.com/products/694-legislature-by-lot", "date": "2019", "relation": "Already makes the bicameral elected-plus-allotted case and surveys the evidence the post summarises", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Bouricius, Democracy Through Multi-Body Sortition (Journal of Public Deliberation)", "url": "https://delibdemjournal.org/articles/10.16997/jdd.160", "date": "2013", "relation": "Source of the multi-body design the post adopts", "found_by": "terms"},
+    {"id": "P3", "title": "Guerrero, Against Elections: The Lottocratic Alternative", "url": "https://onlinelibrary.wiley.com/doi/10.1111/papa.12029", "date": "2014", "relation": "Earlier argument that electoral accountability fails and lot does better", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0013", "relation": "describes"},
+    {"id": "K2", "ref": "K-0016", "relation": "describes"},
+    {"id": "K3", "name": "Allotted review jury for elected officials", "description": "A lot-chosen panel that reviews and grades each elected official's performance annually, like a jury, to supply the accountability voters fail to provide", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0028", "apt": true, "note": "Deliberative polling evidence"},
+    {"id": "A2", "ref": "PR-0001", "apt": true, "note": "Assembly leading to referendums"},
+    {"id": "A3", "ref": "PR-0021", "apt": true, "note": "Used as a cautionary case: recommendation failed at referendum"},
+    {"id": "A4", "ref": "PR-0026", "apt": true, "note": "Recommendations weakened by parliament"},
+    {"id": "A5", "ref": "PR-0040", "apt": true, "note": "Historical lot-based offices"},
+    {"id": "A6", "ref": "PR-0030", "apt": true, "note": "Standing advisory body"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0029", "resolved": true, "raised_by_paper": true, "how": "Deliberation with balanced briefing and facilitation raises informed judgement (deliberative-poll evidence)"},
+    {"id": "O2", "ref": "OB-2336", "resolved": true, "raised_by_paper": true, "how": "A small random sample statistically represents a large population, so scale is not a barrier"},
+    {"id": "O3", "text": "Elections give a peaceful channel for contesting power, which lot alone does not (Abizadeh)", "resolved": true, "raised_by_paper": true, "how": "Concedes the point and proposes hybrids that keep an elected chamber"},
+    {"id": "O4", "ref": "OB-0001", "resolved": false, "raised_by_paper": true, "how": "French convention and BC cases cited but no mechanism proposed to secure uptake"},
+    {"id": "O5", "ref": "OB-0034", "resolved": false, "raised_by_paper": false, "how": "No path to adoption by incumbents"}
+  ],
+  "quotes": [{"id": "Q1", "text": "the only technology we have to democratically raise the competence of citizens", "where": "thesis"}],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A well-sourced summary of existing lottocratic and bicameral proposals; the annual allotted review jury and EA giving application are small additions.", "refs": ["P1", "P2", "P3", "K3"]},
+    "anchoring": {"score": 4, "reason": "Several apt precedents, including failures (BC, French convention) as well as successes.", "refs": ["A1", "A2", "A3", "A4", "A6"]},
+    "mechanism": {"score": 2, "reason": "Lists several designs without specifying any one (powers, terms, selection, link to elected bodies).", "refs": ["K1", "K2", "K3"]},
+    "resilience": {"score": 3, "reason": "Answers competence, scale and peaceful-contestation objections, but uptake and adoption remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Forum explainer: headed sections, bullet lists, plain tone, some illustrative arithmetic; reads as a careful literature summary."}
+}
