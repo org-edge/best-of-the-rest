@@ -9,6 +9,7 @@ Scores are read from stored scorecards; nothing here changes a score.
 import csv, json, os, re, sqlite3, sys, collections
 
 IDEA, HOW, EVID, HIDDEN_TIER = 3.75, 3.5, 4, 2
+RUNNER_IDEA, RUNNER_HOW = 3.5, 3  # runners-up: on a par with the median canon work (idea 3.5)
 CANON_MIN, CANON_MAX, PROT_MAX = 10, 20, 12
 CLASSES = [("complete", "Complete: idea, how and evidence"),
            ("needs evidence", "Needs evidence: the idea and the how are there; key claims don't hold up yet"),
@@ -74,6 +75,9 @@ def build(gdir, out, ann_path=None):
         s = ", ".join(a[:3]) + (" et al." if len(a) > 3 else "")
         return s or publisher.get(w, "") or (srcinfo.get(w, ("",) * 5)[1] if w in srcinfo else "")
 
+    def cell(x):
+        return str(x).replace('|', '\\|').replace('\n', ' ')
+
     def link(w):
         t, u, y, sid = work[w]
         return f"[{t}]({u})" if u else t
@@ -127,7 +131,7 @@ def build(gdir, out, ann_path=None):
             if publisher.get(w): ic[publisher[w]] |= ss
         insts = sorted(ic, key=lambda n: (-len(ic[n]), n))[:8]
         # ---- gems
-        gems = collections.defaultdict(list); grounding = {}
+        gems = collections.defaultdict(list); grounding = {}; runners = []
         for s in scored:
             idea, how, ev = axes(con, main[s]); c = classify(idea, how, ev, main[s] in flagged)
             if c and tier.get(s, 0) <= HIDDEN_TIER:
@@ -137,6 +141,9 @@ def build(gdir, out, ann_path=None):
                     grounding[s] = miss
                     nxt = (nxt + "; " if nxt else "") + "*Needs grounding:* read " + "; ".join(link(w) for w in miss[:3])
                 gems[c].append((s, idea, how, ev, nxt))
+            elif (not c and main[s] not in flagged and tier.get(s, 0) <= HIDDEN_TIER
+                  and RUNNER_IDEA <= idea < IDEA and how >= RUNNER_HOW):
+                runners.append((s, idea, how, ev))
         # ---- field map
         concepts = q(con, f"""SELECT k.name, count(DISTINCT l.source) n FROM concept_links l JOIN concepts k ON k.id=l.concept
                               WHERE l.source IN ({','.join('?'*len(scored))}) GROUP BY k.id HAVING n>=2 ORDER BY n DESC LIMIT 10""", *scored) if scored else []
@@ -153,33 +160,43 @@ def build(gdir, out, ann_path=None):
         parent = topics.get(T["parent"], {}).get("name", "")
         L.append(f"*Part of {parent}. {len(scored)} pieces scored. Refresh: {T['cadence'] or 'as needed'}.*\n")
         L.append("## Start here: the canon\n\nWorks on two or more independent expert reading lists, the works this field's own writing builds on most, and widely read pieces from the scan. "
-                 "Scores (idea / how / evidence, 1–5) are shown where the work was scored in full.\n")
+                 "Scores (1–5) are shown where the work was scored in full; a dash means it was cited but not scanned.\n")
+        L.append("| Work | By | Year | Idea | How | Evidence | Why it's here |\n|---|---|---|---|---|---|---|")
         for w in canon:
-            sc = ""
-            if w in main:
-                i, h, e = axes(con, main[w]); sc = f" — idea {i:g}, how {h:g}, evidence {e:g}"
+            i = h = e = "–"
+            if w in main: i, h, e = (f"{x:g}" for x in axes(con, main[w]))
             src_ = []
-            if w in exp: src_.append("on two or more independent expert reading lists")
-            if cites[w]: src_.append(f"cited as prior work by {cites[w]} pieces")
+            if w in exp: src_.append("on 2+ expert reading lists")
+            if cites[w]: src_.append(f"cited by {cites[w]} pieces")
             why = ann.get(w, {}).get("summary") or ("; ".join(src_) if src_ else "widely read")
             y = (work[w][2] or "")[:4]
-            L.append(f"- **{link(w)}** ({byline(w)}{', ' + y if y else ''}). {why}{sc}.")
+            L.append(f"| {cell(link(w))} | {cell(byline(w))} | {y} | {i} | {h} | {e} | {cell(why)} |")
         L.append("\n## Hidden gems, by what each needs next\n\nStrong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, claps or citations.\n")
         any_gem = False
         for key, label in CLASSES:
             if not gems.get(key): continue
             any_gem = True; L.append(f"### {label}\n")
-            for s, i, h, e, nxt in sorted(gems[key], key=lambda g: -g[1]):
+            L.append("| Piece | By | Year | Idea | How | Evidence | Next |\n|---|---|---|---|---|---|---|")
+            for s, i, h, e, nxt in sorted(gems[key], key=lambda g: (-g[1], -g[2], -g[3])):
                 y = (srcinfo[s][4] or "")[:4]
-                L.append(f"- **{link(s)}** ({byline(s)}{', ' + y if y else ''}). Idea {i:g}, how {h:g}, evidence {e:g}."
-                         + (f" *Next:* {nxt}" if nxt else ""))
+                L.append(f"| {cell(link(s))} | {cell(byline(s))} | {y} | {i:g} | {h:g} | {e:g} | {cell(nxt)} |")
             L.append("")
         if not any_gem: L.append("None found in this scan yet.\n")
+        L.append("## Runners-up\n\nLittle-read pieces (fewer than 50 likes or citations, no red flags) with an idea score of 3.5, the same as the median canon work, "
+                 "and a how score of 3 or more. Worth reading; they fall just short of the gem bar.\n")
+        if runners:
+            L.append("| Piece | By | Year | Idea | How | Evidence |\n|---|---|---|---|---|---|")
+            for s, i, h, e in sorted(runners, key=lambda g: (-g[1], -g[2], -g[3])):
+                y = (srcinfo[s][4] or "")[:4]
+                L.append(f"| {cell(link(s))} | {cell(byline(s))} | {y} | {i:g} | {h:g} | {e:g} |")
+            L.append("")
+        else: L.append("None yet.\n")
         L.append("## Protagonists\n\nThe people whose work this field's writing cites most, counted by distinct citing pieces. "
                  "Used to find work, never to score it.\n")
+        L.append("| Person | Citing pieces | Key works |\n|---|---|---|")
         for n in prots:
             ws = sorted(pw[n] & set(citers), key=lambda w: -cites[w])[:3]
-            L.append(f"- **{n}**: cited by {len(pc[n])} pieces. Key works: " + "; ".join(link(w) for w in ws) + ".")
+            L.append(f"| {cell(n)} | {len(pc[n])} | " + cell("; ".join(link(w) for w in ws)) + " |")
         if insts:
             L.append("\n**Institutions most cited:** " + "; ".join(f"{n} ({len(ic[n])})" for n in insts) + ".\n")
         L.append("## Field map\n")
@@ -198,22 +215,25 @@ def build(gdir, out, ann_path=None):
         json.dump(dict(topic=t, canon=canon, expert_canon=exp, gems={k: [g[0] for g in v] for k, v in gems.items()},
                        needs_grounding=grounding, protagonists=prots,
                        institutions=insts, scored=scored), open(f"{out}/data/{t}.json", "w"), indent=1)
-        index_rows.append((t, len(scored), len(canon), sum(len(v) for v in gems.values()), len(prots), len(concepts), len(related)))
+        index_rows.append((t, len(scored), len(canon), sum(len(v) for v in gems.values()), len(prots), len(concepts), len(related), len(runners)))
     # ---- index and exports
-    I = ["# Best of the rest: open reading lists for governance\n",
-         "Reading lists for governance fields: the canon, the hidden gems and the people doing the work. "
+    I = ["# Best of the rest: open reading lists\n",
+         "A curated list of the best thinking within a topic domain, including hidden gems, scored against a structured rubric: "
+         "originality and grounding of the idea, how it would work, and whether the evidence holds. Each topic lists the canon, the hidden gems, "
+         "runners-up and the people doing the work. The first domain is governance. "
          "Every scored pick is judged on the idea, the how and the evidence, never on author, venue or popularity, "
          "and every score links to the sources behind it.\n", "## Topics\n"]
     for root in [t for t, x in topics.items() if x["parent"] == "gov"]:
         I.append(f"### {topics[root]['name']}\n")
+        I.append("| Topic | Pieces scored | Hidden gems | Runners-up |\n|---|---|---|---|")
         for t in [l for l in leaves if topics[l]["parent"] == root]:
             r = next((x for x in index_rows if x[0] == t), None)
             if r and r[1] >= 30:
-                I.append(f"- [{topics[t]['name']}](topics/{t}.md): {r[1]} pieces scored, {r[3]} hidden gem{'s' if r[3] != 1 else ''}")
+                I.append(f"| [{topics[t]['name']}](topics/{t}.md) | {r[1]} | {r[3]} | {r[7]} |")
             elif r and r[1]:
-                I.append(f"- [{topics[t]['name']}](topics/{t}.md): early list from {r[1]} pieces; full scan in progress")
+                I.append(f"| [{topics[t]['name']}](topics/{t}.md) | {r[1]} (early list) | {r[3]} | {r[7]} |")
             else:
-                I.append(f"- {topics[t]['name']}: scan in progress")
+                I.append(f"| {topics[t]['name']} | scan in progress | | |")
         I.append("")
     fund = os.path.join(out, ".github", "FUNDING.yml")
     if os.path.exists(fund):
