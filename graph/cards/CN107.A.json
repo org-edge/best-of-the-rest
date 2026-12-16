@@ -1,0 +1,45 @@
+{
+  "source_id": "CN107", "scorer": "A", "read_depth": "full", "first_public": "2023-07", "first_public_basis": "UNDP report PDF dated July 2023",
+  "claims": [
+    {"id": "C1", "text": "Adopting finance-sector DPI would accelerate GDP growth in 70 LMICs by 20-33% (US$200-280bn) by 2030, with large inclusion, climate and justice gains", "kind": "statistic", "use": "The headline modelled impact on which the case for investment rests; distinct from CL-0010, which only records that UNDP made the estimate",
+     "verdict": "unverifiable", "note": "Projection extrapolated from a few cases and proxies; no independent evaluation existed at publication and the report itself says it is not rigorous",
+     "sources": [{"url": "https://discovery.ucl.ac.uk/10211014/1/Eaves_the_economics_of_shared_digital_infrastructures.pdf", "title": "Eaves et al., The economics of shared digital infrastructures (IIPP)", "date": "2025-03", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Togo's Novissi delivered fully digital COVID cash transfers via mobile money and used phone data with machine learning to target the poorest", "kind": "precedent", "use": "Example of G2P DPI enabling fast, targeted transfers",
+     "verdict": "fits", "note": "Nature study documents launch in April 2020, about 510,000 Lomé beneficiaries and ML targeting that cut exclusion versus geographic options",
+     "sources": [{"url": "https://www.nature.com/articles/s41586-022-04484-9", "title": "Aiken et al., Machine learning and phone data can improve targeting of humanitarian aid (Nature)", "date": "2022-03", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0015", "use": "Pix as evidence of rapid adoption of public payment rails"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "McKinsey Global Institute, Digital identification: a key to inclusive growth", "url": "", "date": "2019-04", "relation": "Already quantified the economic value of digital ID at 3-13% of GDP by 2030 with use-case modelling; the report applies a similar method across payments, climate and justice DPI.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "World Bank, World Development Report 2016: Digital Dividends", "url": "", "date": "2016-01", "relation": "Framed digital public platforms as drivers of inclusion and efficiency; the report adds the DPI label and modelled 2030 figures.", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0004", "relation": "describes"},
+    {"id": "K2", "ref": "K-0396", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0012", "apt": true, "note": "Digital G2P transfers in a crisis"},
+    {"id": "A2", "ref": "PR-0007", "apt": true, "note": "Public instant payment rail"},
+    {"id": "A3", "ref": "PR-0005", "apt": true, "note": "Interoperable payment rail at scale"},
+    {"id": "A4", "ref": "PR-0011", "apt": true, "note": "Data exchange model reused by Palestine's MIZAN case system"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0014", "resolved": false, "raised_by_paper": true, "how": "Acknowledges limited rigorous evaluation and reliance on proxies, but still presents point projections"},
+    {"id": "O2", "ref": "OB-0013", "resolved": false, "raised_by_paper": true, "how": "Lists governance, privacy and redress safeguards without showing how they would be enforced"},
+    {"id": "O3", "ref": "OB-0023", "resolved": false, "raised_by_paper": true, "how": "Notes open source is not a panacea; recommends procurement reform without detail"},
+    {"id": "O4", "text": "Documented exclusion and transaction costs from ID-linked welfare (e.g. Aadhaar authentication) could offset projected inclusion gains", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "should not be read as a rigorous, conclusive evaluation", "where": "Methodology limitations"},
+    {"id": "Q2", "text": "not a panacea", "where": "Safeguards, on open source"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Use-case modelling of 2030 economic gains from digital public platforms follows earlier McKinsey and World Bank work; the cross-sector scope (climate, justice) is the main addition.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 4, "reason": "Draws on several apt working systems (Novissi, Pix, UPI, X-Road) as the basis for each use case.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Recommendations (build ecosystems, raise public capacity, share knowledge) are goals; no causal model links DPI deployment to the projected gains beyond adoption curves.", "refs": ["C1", "Q1"]},
+    "resilience": {"score": 2, "reason": "Names evidence, surveillance and lock-in concerns but resolves none, and ignores documented exclusion from ID-linked welfare.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Institutional report: headline-number boxes, infographics, ranges, consultant structure, upbeat framing with caveats in a methodology section."}
+}

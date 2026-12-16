@@ -1,0 +1,47 @@
+{
+  "source_id": "CN105", "scorer": "A", "read_depth": "full", "first_public": "2018-02", "first_public_basis": "NBER Working Paper 24312 v1 (read January 2020 revision)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0454", "use": "Headline finding of the synthetic control: no employment loss, more part-time work"},
+    {"id": "C2", "text": "Randomised lottery wealth modestly but persistently reduces recipients' labour earnings (Cesarini et al.)", "kind": "empirical", "use": "The partial-equilibrium income effect that the macro demand effect must offset to explain the null",
+     "verdict": "fits", "note": "Swedish lottery study finds immediate, persistent modest earnings reductions, MPE about -0.11",
+     "sources": [{"url": "https://www.nber.org/papers/w21762", "title": "Cesarini et al., The Effect of Wealth on Individual and Household Labor Supply: Evidence from Swedish Lotteries", "date": "2015", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Alaskans substantially increase spending on receipt of the dividend", "kind": "empirical", "use": "Supports the demand channel by which the dividend raises local labour demand in non-tradable sectors",
+     "verdict": "fits", "note": "Transaction data show about a quarter of the payment spent on nondurables and services within a quarter",
+     "sources": [{"url": "https://ideas.repec.org/a/oup/qjecon/v133y2018i4p1693-1751..html", "title": "Kueng, Excess Sensitivity of High-Income Consumers (QJE; NBER w21772, 2015)", "date": "2015", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "US negative income tax experiments (Robins 1985 synthesis)", "url": "", "date": "1985", "relation": "Individual-level, temporary, means-tested transfers showing modest labour supply falls; the source studies a universal permanent transfer at the macro level, capturing general equilibrium effects. Cited and engaged.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Akee et al., Parents' incomes and children's outcomes: Cherokee casino transfers (AEJ Applied)", "url": "", "date": "2010", "relation": "Unconditional per-capita dividend to a tribal population, studied at household level; the source scales the question to a state economy. Cited.", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Cesarini et al., Swedish lottery labour supply", "url": "https://www.nber.org/papers/w21762", "date": "2015", "relation": "Micro income effects; the source uses them as the benchmark that macro effects offset. Cited and engaged.", "found_by": "snowball"},
+    {"id": "P4", "title": "Feinberg and Kuehn, Guaranteed nonlabor income and labor supply: the effect of the Alaska Permanent Fund Dividend", "url": "", "date": "2018", "relation": "Contemporaneous Alaska study finding negative hours effects; engaged as contrary evidence.", "found_by": "snowball"},
+    {"id": "P5", "title": "Egger et al., General equilibrium effects of cash transfers: experimental evidence from Kenya", "url": "", "date": "2019-12", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0220", "relation": "describes"},
+    {"id": "K2", "name": "Macro offset of cash-transfer income effects", "description": "A universal transfer's negative individual labour supply effect can be offset in aggregate by the extra local demand it creates, so the net employment effect is near zero while hours shift to part-time", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0360", "apt": true, "note": "The case studied"},
+    {"id": "A2", "ref": "PR-0361", "apt": true, "note": "Comparison for individual-level labour supply effects"},
+    {"id": "A3", "ref": "PR-1865", "apt": true, "note": "Another unconditional dividend for comparison"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0429", "resolved": true, "raised_by_paper": true, "how": "Synthetic control finds no aggregate employment fall, with a demand-side explanation"},
+    {"id": "O2", "text": "Synthetic control results are fragile: the pre-period fit is only moderate and alternative specifications change the estimates", "resolved": true, "raised_by_paper": true, "how": "Placebo inference and many alternative specifications; none show a negative employment effect"},
+    {"id": "O3", "text": "Alaska's oil-driven economy and migration confound the comparison", "resolved": true, "raised_by_paper": true, "how": "Controls for oil production and migration adjustments leave the result unchanged"},
+    {"id": "O4", "ref": "OB-0445", "resolved": false, "raised_by_paper": true, "how": "Noted that larger transfers and their financing could have stronger effects"},
+    {"id": "O5", "text": "A small dividend in one small, resource-rich state may not generalise to a national basic income", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limit"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a universal and permanent cash transfer does not significantly decrease aggregate employment", "where": "Abstract"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Prior evidence (negative income tax trials, lotteries, Cherokee dividend) was individual-level; the source gives the first aggregate estimate for a universal permanent transfer and proposes the demand-offset mechanism.", "refs": ["P1", "P2", "P3", "K2"]},
+    "anchoring": {"score": 4, "reason": "Explicitly benchmarked against several apt transfer programmes and lottery evidence.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "A clear causal story (income effect offset by demand), tested with sector splits, but the policy implication is a brief inference rather than a designed proposal.", "refs": ["K2", "C3", "Q1"]},
+    "resilience": {"score": 3, "reason": "Handles method and confounding objections thoroughly; the decisive objections on scale, financing and generalisability are named but open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Standard empirical economics working paper: neutral, hedged, figure- and table-driven."}
+}

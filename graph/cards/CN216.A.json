@@ -1,0 +1,219 @@
+{
+ "source_id": "CN216",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-01-04",
+ "first_public_basis": "arXiv v1 submission date (read v1 HTML; v2 8 Jan 2024)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Academia's share of large-scale ML models fell from about 65% in the early 2010s to about 10% in the early 2020s as industry came to dominate",
+   "kind": "statistic",
+   "use": "Core evidence of the compute divide",
+   "verdict": "fits",
+   "note": "AI Index data: 32 significant models from industry versus three from academia in 2022; academia led until 2014",
+   "sources": [
+    {
+     "url": "https://spectrum.ieee.org/state-of-ai-2023",
+     "title": "The state of AI in 15 graphs (IEEE Spectrum, AI Index 2023)",
+     "date": "2023-04-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0290",
+   "use": "Compute growth outpacing Moore's law drives the divide"
+  },
+  {
+   "id": "C3",
+   "text": "As research topics become more compute-intensive, academic-only teams' share of the work declines",
+   "kind": "causal",
+   "use": "Links the compute divide to academia's retreat from frontier topics",
+   "verdict": "fits",
+   "note": "Consistent with Ahmed and Wahed's synthetic-control finding that deep learning's rise crowded out non-elite universities; the paper itself reports associations only",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2010.15581",
+     "title": "The De-democratization of AI: Deep Learning and the Compute Divide in AI Research",
+     "date": "2020-10-22",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Industry-only teams are about 32% less likely than academic-only teams to release code",
+   "kind": "empirical",
+   "use": "Supports the claim that academic decline reduces scrutiny",
+   "verdict": "unverifiable",
+   "note": "Own regression on 94 NeurIPS 2021 novel-model papers; no independent source checked",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "The De-democratization of AI: Deep Learning and the Compute Divide in AI Research (Ahmed and Wahed)",
+   "url": "https://arxiv.org/abs/2010.15581",
+   "date": "2020-10-22",
+   "relation": "Coined the compute divide and showed industry and elite universities crowding out others; this paper extends it to foundation models, code release and scrutiny",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "The growing influence of industry in AI research (Ahmed, Wahed and Thompson, Science)",
+   "url": "",
+   "date": "2023-03",
+   "relation": "Documented industry dominance of models, talent and compute and called for public compute; overlaps closely",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "AI Index Report 2023 (Stanford HAI)",
+   "url": "https://hai.stanford.edu/ai-index/2023-ai-index-report",
+   "date": "2023-04",
+   "relation": "Reported industry's lead in significant models",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Compute trends across three eras of machine learning (Sevilla et al.)",
+   "url": "",
+   "date": "2022-02",
+   "relation": "Source of the compute growth data the paper builds on",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Industry-academia compute divide",
+   "description": "Unequal access to large-scale compute between industry and academic labs that pushes academia out of compute-intensive research and weakens independent evaluation of frontier models",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Structured access to industry models for researchers",
+   "description": "Controlled, standardised access for vetted researchers to industry models (via APIs or programmes) so they can study and audit systems they cannot train or download",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0123",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0226",
+   "apt": true,
+   "note": "Proposed national compute; the NAIRR pilot launched weeks later"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0297",
+   "apt": true,
+   "note": "Open science collaboration sharing a pre-trained model"
+  },
+  {
+   "id": "A3",
+   "name": "UK AI Research Resource",
+   "kind": "institution",
+   "apt": true,
+   "note": "National compute for researchers"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Academic research may need less compute because of topic choice, so the divide reflects preferences rather than lack of access",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; findings framed as associations"
+  },
+  {
+   "id": "O2",
+   "text": "Notable-model datasets over-select industry models, inflating industry's share",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Adds a random sample of NeurIPS 2021 papers as a check"
+  },
+  {
+   "id": "O3",
+   "text": "Industry has legitimate reasons (IP, misuse risk) to withhold models, so reduced openness is not simply a loss of scrutiny",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Proposes structured access and third-party auditing that respect those reasons"
+  },
+  {
+   "id": "O4",
+   "text": "Open-weight industry models let academics study frontier-class systems without training compute, so scrutiny need not decline",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes the shift to industry pre-trained models but frames it as dependency without testing its effect on scrutiny"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0261",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Does not show national compute could be large enough to matter"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "critical evaluation and scrutiny",
+   "where": "Abstract"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The divide and industry dominance were documented earlier (P1, P2); new are the topic-level keyword regression, code-release evidence and the scrutiny framing",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Remedies tied to apt working or planned initiatives (NAIRR, BigScience, UK AIRR)",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Four remedies named with priorities, but no sizing, access rules or governance for structured access or audits",
+   "refs": [
+    "K2",
+    "O5"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles sample bias and industry's reasons to withhold; topic choice, open-weight access and scale of public compute stay open",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Empirical policy paper; figures and regressions, hedged causal language"
+ }
+}

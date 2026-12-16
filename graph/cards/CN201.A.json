@@ -1,0 +1,219 @@
+{
+ "source_id": "CN201",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-10",
+ "first_public_basis": "gov.uk publication of the independent review, 15 Oct 2017",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "AI could add about £630bn (US$814bn) to the UK economy by 2035, raising annual GVA growth from 2.5% to 3.9%",
+   "kind": "statistic",
+   "use": "Headline economic case for the review's investment recommendations",
+   "verdict": "fits",
+   "note": "Accurately cites the Accenture/Frontier Economics scenario model; it is a scenario, not a forecast, and the review says 'could'",
+   "sources": [
+    {
+     "url": "https://newsroom.accenture.com/news/2016/artificial-intelligence-poised-to-double-annual-economic-growth-rate-in-12-developed-economies-and-boost-labor-productivity-by-up-to-40-percent-by-2035-according-to-new-research-by-accenture",
+     "title": "Accenture, AI poised to double annual economic growth rate in 12 developed economies",
+     "date": "2016-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0782",
+   "use": "Defines the review's data trusts as repeatable data-sharing frameworks"
+  },
+  {
+   "id": "C3",
+   "text": "UK demand for machine-learning skills, especially at PhD level, outstrips training supply",
+   "kind": "empirical",
+   "use": "Basis for the Masters, PhD, fellowship and conversion-course recommendations",
+   "verdict": "fits",
+   "note": "Royal Society (April 2017) found a critical need for more PhD-level training and recommended funded Masters",
+   "sources": [
+    {
+     "url": "https://royalsociety.org/news/2017/04/machine-learning-requires-careful-stewardship-says-royal-society/",
+     "title": "Royal Society, Machine learning requires careful stewardship",
+     "date": "2017-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Neil Lawrence, Data trusts could allay our privacy fears (Guardian)",
+   "url": "https://inverseprobability.com/2016/06/03/data-trusts",
+   "date": "2016-06",
+   "relation": "Coined 'data trust' as a mutual managing data for its members; the review reuses the term for inter-organisation sharing frameworks with a support body. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Royal Society, Machine learning: the power and promise of computers that learn by example",
+   "url": "https://royalsociety.org/news/2017/04/machine-learning-requires-careful-stewardship-says-royal-society/",
+   "date": "2017-04",
+   "relation": "Already recommends funded ML Masters, more PhD training and frameworks for sharing non-open data; the review turns these into targets and owners. Cited.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Royal Society and British Academy, Data management and use: governance in the 21st century",
+   "url": "",
+   "date": "2017-06",
+   "relation": "Proposes a data stewardship body; the review suggests it help develop data trusts. Cited.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Pan-Canadian Artificial Intelligence Strategy (CIFAR)",
+   "url": "",
+   "date": "2017-03",
+   "relation": "National AI strategy built on talent and research institutes; review cites it as a comparator.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P5",
+   "title": "ODI data trust pilots with the UK Office for AI",
+   "url": "",
+   "date": "2019-04",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Data trusts as repeatable data-sharing frameworks with a support organisation",
+   "description": "Data trusts defined not as legal entities but as standard, trusted frameworks and agreements for organisations to share data, developed through a staged programme (evidence, frameworks, sector trials) and a Data Trusts Support Organisation that acts as default trustee, provides template contracts and charges commercial users only once value is created",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0693",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "ONS Virtual Microdata Lab and the Five Safes framework",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working UK model for controlled access to sensitive data"
+  },
+  {
+   "id": "A2",
+   "name": "Alvey Programme (1983-87) and the 1973 Lighthill report",
+   "kind": "case",
+   "apt": true,
+   "note": "Past UK AI policy cycles and AI winters, used as a hype warning"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-1461",
+   "apt": true,
+   "note": "Shows the legitimacy cost of ad hoc data deals"
+  },
+  {
+   "id": "A4",
+   "name": "Google's acquisition of DeepMind (2014)",
+   "kind": "case",
+   "apt": true,
+   "note": "Illustrates foreign acquisition of UK AI firms and talent"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Large firms negotiate data access more easily, so AI growth may entrench incumbents like Google and Facebook",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Data trusts with free templates and a support body are designed to cut data-sharing costs for small firms"
+  },
+  {
+   "id": "O2",
+   "text": "Foreign acquisition of UK AI firms moves talent and IP abroad",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Noted; recommendations focus on growth capital and talent supply without addressing acquisition"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-2296",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Privacy is treated as a barrier to sharing; the trade-off with individuals' interests is not designed for"
+  },
+  {
+   "id": "O4",
+   "text": "Leaving ethics and labour-market effects out of scope makes an industrial strategy blind to AI's harms",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as out of scope and left to others"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "These trusts are not a legal entity or institution.",
+   "where": "Data trusts section"
+  },
+  {
+   "id": "Q2",
+   "text": "as an expert leadership group, rather than as a trade association",
+   "where": "AI Council section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Mostly assembles recommendations already in the Royal Society reports; the data trust programme with a support organisation is a new application of Lawrence's term.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Anchored in working UK institutions (Five Safes, Turing Institute), past programmes and real cases.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Eighteen concrete recommendations with named owners and targets, and a staged data trust programme with a sector trial.",
+   "refs": [
+    "K1",
+    "Q1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers incumbent entrenchment with the data trust design, but foreign acquisition, privacy trade-offs and harms are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Government review prose: numbered recommendations, case-study boxes, statistics-heavy, neutral tone."
+ }
+}

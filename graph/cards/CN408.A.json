@@ -1,0 +1,58 @@
+{
+  "source_id": "CN408", "scorer": "A", "read_depth": "full", "first_public": "2013-12-08", "first_public_basis": "The American Interest online publication date",
+  "claims": [
+    {"id": "C1", "text": "Since the 1960s Congress has delegated enforcement to private litigants, so private employment discrimination suits rose from under 100 a year to over 22,000 by the late 1990s", "kind": "statistic",
+     "use": "core evidence that adversarial legalism shifted administration from bureaucracies to courts",
+     "verdict": "fits", "note": "the exact Title VII count was not found, but Farhang's 2010 data show private federal statutory suits per capita rising almost tenfold from 1967 to 1996, the same trend",
+     "sources": [{"url": "https://www.law.berkeley.edu/wp-content/uploads/2019/10/Rights-and-Retrenchment-Burbank-Farhang.pdf", "title": "Burbank and Farhang, Rights and Retrenchment (ms, reporting Farhang 2010 data)", "date": "2017", "stance": "supports", "read": true},
+                 {"url": "https://escholarship.org/content/qt3zt8p1wv/qt3zt8p1wv.pdf?t=krn7t0", "title": "Farhang, Congressional Mobilization of Private Litigants", "date": "2007-09-14", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "Corporate lobbying exploded after the 1970s: from 175 firms with registered lobbyists in 1971 to about 2,500 a decade later, and 13,700 registered lobbyists spending over $3.5 billion by 2009", "kind": "statistic",
+     "use": "evidence for interest-group capture and the 'gift exchange' account of repatrimonialization",
+     "verdict": "fits", "note": "Drutman reports $3.47bn direct lobbying in 2009 and over 2,000 domestic companies in the Washington directory by 1981; the 1971 count of 175 was not located",
+     "sources": [{"url": "https://techliberation.com/wp-content/uploads/2012/12/business_of_america_is_lobbying.pdf", "title": "Drutman, The Business of America is Lobbying (working paper)", "date": "2010", "stance": "supports", "read": true},
+                 {"url": "https://www.newamerica.org/insights/there-wasnt-always-much-corporate-lobbying/", "title": "Drutman, There Wasn't Always This Much Corporate Lobbying", "date": "2015-04-16", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "Litigation and procedural challenges delayed Oakland harbor dredging for years at many times the original cost", "kind": "empirical",
+     "use": "the emblematic case of adversarial legalism's costs",
+     "verdict": "fits", "note": "drawn from Kagan's 1991 Port of Oakland case study, which documents large dispute costs and procedural delay",
+     "sources": [{"url": "https://econpapers.repec.org/RePEc:wly:jpamgt:v:10:y:1991:i:3:p:369-406", "title": "Kagan, The Dredging Dilemma (JPAM 10(3))", "date": "1991", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "The US system of checks and balances, with many veto points and congressional control of budgets, turns into gridlock ('vetocracy') when parties polarize, unlike Westminster systems", "kind": "causal",
+     "use": "the third structural cause of decay and the basis for the parliamentary comparison",
+     "verdict": "fits", "note": "consistent with the political-science literature on veto players and gridlock as a product of US constitutional design; the October 2013 shutdown is an apt illustration",
+     "sources": [{"url": "https://www.brookings.edu/book/stalemate/", "title": "Binder, Stalemate: Causes and Consequences of Legislative Gridlock", "date": "2003-02-25", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Kagan, Adversarial Legalism: The American Way of Law", "url": "", "date": "2001", "relation": "the essay adopts Kagan's concept wholesale for its first structural cause", "found_by": "snowball"},
+    {"id": "P2", "title": "Olson, The Rise and Decline of Nations", "url": "", "date": "1982", "relation": "earlier theory that accumulating interest groups cause institutional sclerosis; the essay restates it with a kin-selection gloss", "found_by": "snowball"},
+    {"id": "P3", "title": "Tsebelis, Veto Players", "url": "", "date": "2002", "relation": "general theory that more veto players raise policy stability; 'vetocracy' applies it to a polarized US", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Rauch, Demosclerosis", "url": "", "date": "1994", "relation": "popular earlier account of US government hardening under interest-group accretion", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Huntington, Political Development and Political Decay", "url": "", "date": "1965", "relation": "origin of 'political decay' as institutions failing to adapt; the essay applies it to a rich democracy", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "American political decay (vetocracy and repatrimonialization)", "description": "US institutions decay through rigidity and capture: courts and Congress doing administration, interest groups reclaiming the state through legal gift exchange, and checks and balances becoming a vetocracy under polarization, locked in a distrust-rules-poor-performance equilibrium", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0446", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Westminster budget process (Treasury drafts, single parliamentary vote)", "kind": "institution", "apt": true, "note": "contrast case showing fewer entry points for lobbyists"},
+    {"id": "A2", "ref": "PR-0901", "kind": "case", "apt": true, "note": "Progressive Era reform shows decay was reversed before, after a shock and with a reform coalition"},
+    {"id": "A3", "name": "Brown v. Board of Education pursued by litigation rather than legislation (1954)", "kind": "case", "apt": true, "note": "illustrates the US habit of using courts for social change that Europe made through ministries"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Pluralists from Madison and Tocqueville to Dahl see interest groups and associations as healthy democratic representation", "resolved": true, "raised_by_paper": true, "how": "answered with Schattschneider and Olson: organized groups are unrepresentative and extract rents"},
+    {"id": "O2", "text": "Moving to a more unified parliamentary system is politically infeasible in the United States", "resolved": false, "raised_by_paper": true, "how": "concedes it is barely conceivable and that reform likely needs a crisis"},
+    {"id": "O3", "ref": "OB-1062", "resolved": false, "raised_by_paper": false, "how": "greater bureaucratic autonomy is urged without safeguards against a hostile executive"},
+    {"id": "O4", "text": "The claim that US government quality has declined rests on anecdotes and case studies rather than systematic measures of administrative performance", "resolved": false, "raised_by_paper": false, "how": "not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "So we have a problem.", "where": "conclusion"},
+    {"id": "Q2", "text": "a vetocracy", "where": "structural characteristics"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A strong synthesis of Huntington's decay, Kagan's adversarial legalism, Olson's sclerosis and veto-player theory into one account of US decline; the repatrimonialization framing is the new element.", "refs": ["P1", "P2", "P3", "P4", "P5", "K1"]},
+    "anchoring": {"score": 4, "reason": "Apt comparative and historical anchors: Westminster budgeting, the Progressive Era, Brown and the Oakland harbor case.", "refs": ["A1", "A2", "A3", "C3"]},
+    "mechanism": {"score": 2, "reason": "The causal mechanism of decay is clear, but remedies are gestures (a reform coalition, more bureaucratic autonomy, a parliamentary system the author calls barely conceivable) with no path to test.", "refs": ["K1", "O2", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers the pluralist defence but leaves infeasibility, executive abuse of a stronger bureaucracy and the thin measurement of decline open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long magazine essay, academic but accessible, historical sweep, few rhetorical tricks, closing understatement."}
+}

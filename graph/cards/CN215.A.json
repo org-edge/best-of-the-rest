@@ -1,0 +1,235 @@
+{
+ "source_id": "CN215",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-08-06",
+ "first_public_basis": "Lawfare article date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Compensatory damages cannot deter risks of harms larger than the liable party can pay",
+   "kind": "causal",
+   "use": "Core reason ordinary tort fails for catastrophic AI risk and punitive damages are needed",
+   "verdict": "fits",
+   "note": "Standard judgment-proof result: when assets are below potential harm, care and activity levels are inefficient",
+   "sources": [
+    {
+     "url": "https://faculty.law.harvard.edu/steven-shavell/wp-content/uploads/sites/23/2024/10/6_Inter_Rev_Law_Econ_45.pdf",
+     "title": "Shavell, The judgment proof problem (Int Rev Law & Econ 6)",
+     "date": "1986",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0356",
+   "use": "Why strict liability beats negligence for unknown safety measures"
+  },
+  {
+   "id": "C3",
+   "text": "Standard punitive damages doctrine requires malice or recklessness and courts resist high punitive multiples",
+   "kind": "empirical",
+   "use": "Concedes the doctrinal obstacle the proposal must overcome",
+   "verdict": "fits",
+   "note": "State Farm v. Campbell: few awards above single-digit ratios satisfy due process; reprehensibility is the key guidepost",
+   "sources": [
+    {
+     "url": "https://www.law.cornell.edu/supremecourt/text/01-1289",
+     "title": "State Farm Mut. Auto. Ins. Co. v. Campbell, 538 U.S. 408",
+     "date": "2003-04-07",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Mandatory liability insurance scaled to model capability would make insurers act as a cautious pre-deployment check",
+   "kind": "causal",
+   "use": "Fills the gap where developers are judgment-proof",
+   "verdict": "overstated",
+   "note": "Theory supports mandatory insurance only where insurers can observe and price care; otherwise insurance dulls incentives, a condition not shown for frontier AI",
+   "sources": [
+    {
+     "url": "https://faculty.law.harvard.edu/steven-shavell/wp-content/uploads/sites/23/2024/10/6_Inter_Rev_Law_Econ_45.pdf",
+     "title": "Shavell, The judgment proof problem (Int Rev Law & Econ 6)",
+     "date": "1986",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Weil, SSRN)",
+   "url": "https://papers.ssrn.com/abstract=4694006",
+   "date": "2024-01",
+   "relation": "Same author's paper that sets out strict liability, punitive damages for uninsurable risk and insurance; the Lawfare piece condenses it into a reply",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Tort Law and Frontier AI Governance",
+   "url": "",
+   "date": "2024-05-24",
+   "relation": "The piece answered: tort as a gap-filler until regulation",
+   "source_ref": "AG61",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "The judgment proof problem (Shavell)",
+   "url": "https://faculty.law.harvard.edu/steven-shavell/wp-content/uploads/sites/23/2024/10/6_Inter_Rev_Law_Econ_45.pdf",
+   "date": "1986",
+   "relation": "Theory of liability and insurance when harms exceed assets, which the proposal applies to AI",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Your AI Breaks It? You Buy It.",
+   "url": "",
+   "date": "2024-09-10",
+   "relation": "echoes",
+   "source_ref": "AG63",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0116",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0215",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0117",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0118",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0204",
+   "apt": true,
+   "note": "Used as a contrast: rejected because frontier AI safety cannot be assured by regulation as nuclear plants are"
+  },
+  {
+   "id": "A2",
+   "name": "Carbon tax as a Pigouvian response to climate externalities",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Contrast: AI harms are more traceable to their source than emissions, so liability fits better"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0422",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Says every risk policy faces estimation problems and juries can use expert testimony; arbitrariness of awards remains"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0252",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Liability only chills activity whose risks exceed benefits; subsidies handle positive externalities"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0249",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Legislation can clarify rules in advance; regulation would also be slow and poorly informed"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0421",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a limit"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0253",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged: legally noncompensable harms are out of reach"
+  },
+  {
+   "id": "O6",
+   "text": "Courts are unlikely to award punitive damages without malice for near-misses unless legislatures act, and such legislation faces the same political obstacles as regulation",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed beyond noting doctrinal hurdles"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "directly addresses the core policy problem of frontier AI",
+   "where": "Core argument"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Condenses the author's own earlier SSRN proposal into a reply to VRA; the doctrinal ideas predate the piece",
+   "refs": [
+    "P1",
+    "P2",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Uses Price-Anderson and carbon pricing aptly as contrasts and grounds in liability theory, but has no working precedent for the proposed doctrines",
+   "refs": [
+    "A1",
+    "A2",
+    "C1"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Specific doctrinal levers (strict liability, punitive damages for near-misses, capability-scaled insurance) are named, but how courts or legislatures adopt them and how insurance is scaled are left open",
+   "refs": [
+    "Q1",
+    "C4",
+    "K3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers innovation and speed objections, concedes several limits, and misses the adoption problem",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Argumentative legal commentary; direct reply structure, hypotheticals and explicit concessions"
+ }
+}

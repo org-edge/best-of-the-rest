@@ -1,0 +1,216 @@
+{
+ "source_id": "SC65",
+ "scorer": "R",
+ "read_depth": "full",
+ "first_public": "2024-09-24",
+ "first_public_basis": "The Digitalist Papers publication date; Niskanen repost 2024-09-26",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1273",
+   "use": "Example of a safeguard hardened into a blanket mandate that delays delivery and weakens security"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1274",
+   "use": "Shows rulemaking is too slow for fast-changing AI, so rigid rules lock in"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1192",
+   "use": "In-house capacity (Direct File) as the positive contrast case"
+  },
+  {
+   "id": "C4",
+   "text": "The 2024 FAFSA rollout failed badly, including a backlog of tens of thousands of emailed income proofs from mixed-status families, because the Education Department relied on rigid contracting rather than in-house capacity",
+   "kind": "causal",
+   "use": "Negative contrast case supporting capacity over constraint",
+   "verdict": "overstated",
+   "note": "GAO documents severe failures and a manual-verification backlog (about 219,000 vs 3,500 planned), but attributes them to department management, testing and planning rather than specifically to contracting rigidity; the 70,000-email figure was not confirmed",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2024/09/24/nx-s1-5121218/fafsa-college-financial-aid-gao",
+     "title": "NPR: Watchdog report on FAFSA rollout (GAO)",
+     "date": "2024-09-24",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Draft federal AI guidance (OMB, 2023) set safeguards so broad, including halting use on negative feedback and opt-outs, that they could stop long-established low-risk uses such as postal digit recognition",
+   "kind": "empirical",
+   "use": "Direct evidence that AI safeguards are starting down the cascade of rigidity",
+   "verdict": "fits",
+   "note": "Stanford RegLab's comment on the draft made the same overbreadth, negative-feedback and USPS opt-out points; the final memo softened the feedback language",
+   "sources": [
+    {
+     "url": "https://hai.stanford.edu/sites/default/files/2024-01/Response-Stanford-RegLab.pdf",
+     "title": "Stanford RegLab comment on draft OMB AI memo",
+     "date": "2023-11-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better",
+   "url": "",
+   "date": "2023-06",
+   "relation": "Introduces the cascade of rigidity and the capacity-over-compliance argument; this essay applies it to AI governance",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Howard, The Death of Common Sense: How Law Is Suffocating America",
+   "url": "",
+   "date": "1995",
+   "relation": "Earlier argument that detailed rules displace official judgment and produce perverse results",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Bagley, The Procedure Fetish (Michigan Law Review)",
+   "url": "",
+   "date": "2019",
+   "relation": "Argues procedural constraints encumber the state without securing legitimacy; Pahlka adds the AI-delivery case",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0527",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0551",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0886",
+   "apt": true,
+   "note": "In-house team delivered a well-rated service"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1023",
+   "apt": true,
+   "note": "Failure case, though the cause is more mixed than presented"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0932",
+   "apt": true,
+   "note": "SME-based hiring pilot as evidence that judgment beats rigid HR process"
+  },
+  {
+   "id": "A4",
+   "name": "FISMA security-control compliance practice",
+   "kind": "case",
+   "apt": true,
+   "note": "Safeguard applied as an all-controls checklist"
+  },
+  {
+   "id": "A5",
+   "name": "Driver education and licensing as competence-based regulation",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Regulating by building competence rather than enumerating constraints"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1374",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Accepts constraints are needed and shows rigid application can worsen outcomes (FISMA weakening security, delayed services harming people)"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1125",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "More discretion for officials could reopen patronage or uneven treatment; not addressed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1143",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes pay is not the only issue but does not show how hiring will overcome pay gaps"
+  },
+  {
+   "id": "O4",
+   "text": "Without hard rules, agencies may deploy harmful AI in benefits and enforcement before capacity exists to manage it",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Proposes upward feedback and iteration but no test of when enablement should yield to precaution"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "People, not rules, build state capacity.",
+   "where": "conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the author's own cascade-of-rigidity concept and the long rules-versus-judgment critique to AI governance; a timely application, not a new mechanism.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working cases (Direct File, SME hiring, FISMA practice) and a sound competence analogy.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Recommendations (encourage judgment, AI-enabling roles, enablement framework, upward feedback) are directional; no concrete design for how guidance or authority changes, or how it would be piloted.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the need-for-safeguards objection but leaves discretion abuse, pay and premature deployment open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Essayistic, first-person anecdotes from practice, coined phrases ('stop energy'), aphoristic close."
+ },
+ "source": "DG26",
+ "note": " Second rating: scored as SC65, a duplicate entry of DG26."
+}

@@ -1,5 +1,45 @@
 # Critical research skill — specification
 
+## v6 changes (collections)
+
+### Use case update
+Some arguments live in more than one text: a book that is closed plus the author's own open articles, essays and talks on it, or a series of closely related posts by one author. Scoring each text alone either misses the argument (when the main work can't be read) or splits it into thin pieces. A reader needs to see the individual texts and one judgement of the argument they make together.
+
+### Specification
+- **Collection.** A named group of texts by the same author (or co-authors) that set out the same core argument. Two kinds: `closed-main` (a main work that couldn't be read, plus the author's open texts on it) and `series` (related open texts, all readable). Stored in tables `collections(id, kind, title, main_work, author_key, note)` and `collection_items(collection, source_or_work, role, first_public)`, where role is `main`, `author-text` or `about` (reviews and summaries by others).
+- **Membership.** An author text joins a collection only if it is by the same author or co-author and a scorer confirms it argues the same core idea (not just the same topic). Reviews and others' summaries are `about` items: linked for readers, never scored as part of the collection.
+- **Aggregate score.** A separate scorecard for the collection, scored as one argument from all its author texts together, with every reason citing the item it came from. It is not an average of the item scores. Its first_public date is the earliest author text, except that a `closed-main` collection is dated by its main work (the argument dates from the book, even if the open texts came later); novelty is judged from that date. Items keep their own scorecards unchanged.
+- **Display.** Topic pages show the collection as one row with its aggregate scores and the items listed underneath with their own scores. A `closed-main` row says the main work "was cited but not available for analysis; scored from N author texts (years)". In this release collections are shown in their own section and in the canon row of their main work; they don't enter the gems or runners-up tables (a closed book's popularity isn't recorded, so "hidden" can't be judged fairly). An item that is itself a gem is still listed as one.
+- **Canon "about it" column.** Every canon work without a score gets the note "cited but not available for analysis" and, where one exists, a link to a substantial open review or summary (`about` item).
+
+### Exit tests
+- **C1 (closed-main):** collections are built and scored for Frischmann (*Infrastructure*), Pahlka (*Recoding America*) and Landemore (*Open Democracy*), each from at least one author text, with the book marked not available.
+- **C2 (no borrowed credit):** no reason in a collection scorecard cites an `about` item.
+- **C3 (items unchanged):** item scorecards are identical before and after collections are added.
+- **C4 (series):** at least 3 `series` collections are found across the graph, each confirmed by a scorer as one argument; a sample of 3 same-author pairs that are *not* the same argument is rejected.
+- **C5 (dating):** every `series` collection's first_public equals its earliest author text; every `closed-main` collection's equals its main work's.
+- **C6 (display):** every collection row shows its items, and every `closed-main` row carries the "not available for analysis" wording.
+
+## v5 changes (best summaries)
+
+### Use case update
+A newcomer to a topic wants one or two pieces that lay out the field's main works, ideas and disputes fairly, so they can come up to speed before reading the canon and the gems. Good reviews, handbooks and overviews do this well but score low on idea and how by design: they restate rather than propose. The idea, how and evidence scores stay as they are; a separate coverage measure finds the summaries worth reading first.
+
+### Specification
+- **Field map (frozen per topic).** At scoring time each topic's field map is written to `data/fieldmap_<topic>.json` with its date: the canon (up to 20 works), the main ideas (concepts linked by two or more pieces, top 15) and the main unanswered objections (top 8). Coverage is always judged against a named field-map version.
+- **Screen.** Only likely summaries are scored for coverage: pieces whose title, venue or notes mark them as a review, survey, overview, handbook, guide, primer, introduction, "state of", literature review or explainer, plus any piece a scorer flags as mainly a summary. The screen list is kept in `data/summary_screen.csv` with the reason each piece was included.
+- **Coverage card.** The scorer reads the piece and, for each field-map item, records `fair` (represented accurately), `misrepresented` (present but distorted) or `absent`, with a location and a short note. Coverage = fair items ÷ field-map items. Stored in table `coverage(card, source, topic, fieldmap_date, item_kind, item_id, status, location, note)`. The piece's existing evidence score supplies accuracy on its own claims.
+- **Summary class.** A piece is listed under "Best summaries: start here" when the coverage scorer judges it mainly a summary (`is_summary`), coverage ≥ 0.20, no item misrepresented more than once, evidence ≥ 4 and no red flags. A piece's own entry in its field map is excluded from its coverage. The section shows up to 3 per topic, ranked by coverage, with coverage %, year and evidence. Popularity doesn't matter: summaries can be canon-level or little read. Thresholds were set from the pilot (15 Dec 2026): good summaries covered 0.21–0.38 of a 40–43 item field map, and one single-proposal theory paper (Bagg, J15) reached 0.37, so coverage alone can't separate summaries from wide-ranging arguments; the `is_summary` judgement does, and both pilot scorers agreed on it in 5 of 5 cases.
+- **Independence.** Listing as a summary never changes a piece's idea, how or evidence scores, and the coverage scorer is not shown those scores.
+
+### Exit tests
+- **S1 (screen recall):** known reviews already in the graph appear in the screen: Delli Carpini, Cook & Jacobs 2004 (DL64), Kubíková 2024 (ST24), Feliciani et al. 2024 (RS14), the OECD deliberative-wave report (J11).
+- **S2 (reproducibility):** two independent scorers on 5 screened pieces give coverage within 0.15 of each other on at least 4.
+- **S3 (control):** 3 non-summary gems (single-proposal pieces) are not listed as summaries. (Pilot: none listed; on coverage alone one of the three, J15, scored 0.37, which is why the `is_summary` gate exists.)
+- **S4 (reach):** at least 10 of 13 topics have one or more listed summaries, or the topic page says none was found.
+- **S5 (independence):** idea, how and evidence scores for every screened piece are identical before and after the coverage run.
+- **S6 (traceability):** every coverage figure links to its field-map version and to item-level records.
+
 ## v4 changes (domain discovery and publishing)
 
 **Use case updated.** The main purpose of a scan is now **domain discovery**: helping a writer or thinker get up to speed in a field by listing what they should read. That means the canon, the hidden gems and the people doing the work. Scoring stays, and decides which pieces are gems.

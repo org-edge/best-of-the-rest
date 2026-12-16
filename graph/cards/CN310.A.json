@@ -1,0 +1,59 @@
+{
+  "source_id": "CN310", "scorer": "A", "read_depth": "full", "first_public": "2023-07-10", "first_public_basis": "arXiv v1 (2307.04699)",
+  "claims": [
+    {"id": "C1", "text": "The compute needed to reach a given level of AI performance falls roughly tenfold every two years, so frontier capabilities diffuse quickly", "kind": "statistic",
+     "use": "Grounds the global-externality and proliferation case for international rather than national control",
+     "verdict": "fits", "note": "Erdil and Besiroglu find algorithmic halving of required compute about every 9 months (CI 4-25), ~6x in two years before hardware gains; combined with GPU price-performance trends, roughly 10x is reasonable, though measured on image classification",
+     "sources": [{"url": "https://epoch.ai/publications/revisiting-algorithmic-progress", "title": "Revisiting algorithmic progress (Epoch, Erdil and Besiroglu)", "date": "2022-12-12", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "The IPCC's most recent assessment involved 234 scientists from 66 states and drew on about 14,000 papers", "kind": "statistic",
+     "use": "Shows an expert commission can build authoritative scientific consensus at scale, anchoring the Commission on Frontier AI",
+     "verdict": "fits", "note": "AR6 WGI had 234 authors from 66 countries and cited over 14,000 references",
+     "sources": [{"url": "https://wmo.int/ar/node/14130", "title": "Climate change widespread, rapid, and intensifying - IPCC (WMO release)", "date": "2021-08-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "US, Japanese and Dutch export controls already restrict sales of advanced AI chips and chipmaking equipment to China", "kind": "empirical",
+     "use": "Evidence that control of AI inputs is already exercised internationally, supporting an input-control function",
+     "verdict": "fits", "note": "US controls from Oct 2022; Netherlands and Japan announced aligned equipment controls in March 2023, Japan's effective July 2023",
+     "sources": [{"url": "https://www.csis.org/analysis/japan-and-netherlands-announce-plans-new-export-controls-semiconductor-equipment", "title": "Japan and the Netherlands Announce Plans for New Export Controls on Semiconductor Equipment (CSIS)", "date": "2023-03", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0435", "use": "Concentrated chip and cloud supply chain makes input control and compute monitoring feasible"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Should Artificial Intelligence Governance be Centralised? Design Lessons from History (Cihon, Maas, Kemp)", "url": "https://arxiv.org/abs/2001.03573v1", "date": "2020-01", "relation": "Already weighed centralised vs fragmented international AI institutions using historical regime lessons; the paper adds a function-by-function mapping and four concrete institutional models", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Regulating Artificial Intelligence: Proposal for a Global Solution (Erdelyi and Goldsmith, AIES)", "url": "https://dl.acm.org/doi/10.1145/3278721.3278731", "date": "2018-02", "relation": "Proposed an International AI Organization for standard-setting; the paper splits such roles across four bodies", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Governance of superintelligence (OpenAI), proposing an IAEA for AI", "url": "https://openai.com/blog/governance-of-superintelligence", "date": "2023-05-22", "relation": "Proposed an IAEA-style inspection body; the paper places this among other functions and tests its feasibility", "found_by": "terms"},
+    {"id": "P4", "title": "Proposal for an International Panel on AI (France-Canada IPAI, later GPAI)", "url": "https://gpai.ai/", "date": "2018-12", "relation": "IPCC-style panel for AI already proposed and partly realised; the paper's Commission on Frontier AI narrows it to frontier risks", "found_by": "institution"},
+    {"id": "P5", "title": "UN High-level Advisory Body on AI, Governing AI for Humanity", "url": "https://www.un.org/ai-advisory-body", "date": "2024-09", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Four-model architecture for international frontier AI institutions", "description": "Map international AI governance functions (research, consensus, access, standards, implementation, compliance, input control) onto four complementary bodies: a scientific Commission on Frontier AI, an Advanced AI Governance Organization for standards and compliance, a Frontier AI Collaborative for access, and a pooled AI Safety Project", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0124", "relation": "extends"},
+    {"id": "K3", "ref": "K-0135", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0327", "apt": true, "note": "Model for the Commission on Frontier AI, with its politicisation buffers"},
+    {"id": "A2", "ref": "PR-0228", "apt": true, "note": "Compliance-monitoring model; the paper flags AI verification is harder"},
+    {"id": "A3", "ref": "PR-1738", "apt": true, "note": "ICAO standards backed by airspace access restrictions as a participation incentive"},
+    {"id": "A4", "name": "Financial Action Task Force (FATF) standards and peer review", "kind": "institution", "apt": true, "note": "Standards with implementation support and peer pressure on non-compliant jurisdictions"},
+    {"id": "A5", "name": "Gavi and the Global Fund", "kind": "institution", "apt": true, "note": "Public-private access and distribution vehicles for the Frontier AI Collaborative"},
+    {"id": "A6", "name": "ITER and CERN as pooled research projects", "kind": "institution", "apt": true, "note": "Pooled big-science model for an AI Safety Project"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "An international AI science commission will be politicised and struggle to reach consensus on a thin evidence base", "resolved": true, "raised_by_paper": true, "how": "IPCC/IPBES-style buffers: scientist-led working groups, broad representation, policy-relevant but not prescriptive"},
+    {"id": "O2", "text": "International standard-setting is too slow for frontier AI progress", "resolved": true, "raised_by_paper": true, "how": "Partner with faster expert bodies and start with a small group of frontier states"},
+    {"id": "O3", "text": "States lack incentives to join and comply with an AI governance organisation", "resolved": true, "raised_by_paper": true, "how": "Offer technical support and AI/compute access as rewards, and ICAO-style import restrictions on uncertified jurisdictions"},
+    {"id": "O4", "ref": "OB-0416", "resolved": false, "raised_by_paper": true, "how": "Proposes compute tracking and secret-preserving monitoring but admits verification regimes are hard to negotiate"},
+    {"id": "O5", "text": "Sharing frontier models through an international collaborative spreads dual-use capability and risks weight theft", "resolved": false, "raised_by_paper": true, "how": "Security and member exclusion proposed, but the paper leaves legitimacy and control uncertain"},
+    {"id": "O6", "ref": "OB-0413", "resolved": false, "raised_by_paper": true, "how": "Notes geopolitical competition and governance clubs but gives no route to US-China participation"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "policy-relevant", "where": "Commission on Frontier AI"},
+    {"id": "Q2", "text": "global externalities", "where": "Introduction"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "International AI bodies (IPCC-style panel, International AI Organization, IAEA for AI, centralisation debate) were all proposed earlier; the contribution is a systematic function map and a four-model synthesis.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 5, "reason": "Each model is tied to several working international institutions (IPCC, IAEA, ICAO, FATF, Gavi, CERN/ITER), with their challenges drawn out explicitly.", "refs": ["A1", "A2", "A3", "A4", "A5", "A6", "C2"]},
+    "mechanism": {"score": 3, "reason": "Functions, membership incentives and monitoring spectrum are sketched, but the models are explicitly idealised, without mandates, funding, legal basis or a pilot path.", "refs": ["K1", "Q1", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers politicisation, speed and incentive objections; verification, dual-use diffusion and great-power buy-in remain open.", "refs": ["O1", "O2", "O3", "O4", "O5", "O6"]}
+  },
+  "style": {"description": "Measured academic policy prose; structured by model with challenge sections; hedged and non-prescriptive."}
+}

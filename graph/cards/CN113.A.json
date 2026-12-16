@@ -1,0 +1,244 @@
+{
+ "source_id": "CN113",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-08",
+ "first_public_basis": "Zenodo record v1, 8 Aug 2024 (October 2024 revision read)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0287",
+   "use": "Premise: AI development is concentrated in a few unaccountable firms"
+  },
+  {
+   "id": "C2",
+   "text": "Many 'open' generative AI models are open only in name (open-washing), so open source alone cannot secure public AI",
+   "kind": "empirical",
+   "use": "Rebuts the alternative that open-source releases make public provision unnecessary",
+   "verdict": "fits",
+   "note": "FAccT 2024 assessment of 46 systems found most share weights at best, with big commercial models least open",
+   "sources": [
+    {
+     "url": "https://facctconference.org/static/papers24/facct24-120.pdf",
+     "title": "Liesenfeld and Dingemanse, Rethinking open source generative AI: open-washing and the EU AI Act",
+     "date": "2024-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Public AI is already being built, e.g. the Swiss AI Initiative committing over ten million GPU hours on a public supercomputer",
+   "kind": "empirical",
+   "use": "Feasibility evidence that public compute and models exist",
+   "verdict": "fits",
+   "note": "EPFL/ETH announcement (Dec 2023): ten million GPU hours on Alps over 12 months, 75+ professors",
+   "sources": [
+    {
+     "url": "https://actu.epfl.ch/news/joint-initiative-for-trustworthy-ai-4/",
+     "title": "EPFL, Joint initiative for trustworthy AI",
+     "date": "2023-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0359",
+   "use": "NAIRR pilot cited as a working public AI compute example"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Schneier and Sanders, Build AI by the People, for the People",
+   "url": "https://www.schneier.com/essays/archives/2023/06/build-ai-by-the-people-for-the-people.html",
+   "date": "2023-06",
+   "relation": "Already proposes a government-built AI public option and rejects public-buyer and nonprofit-only alternatives; source adds a three-attribute definition, horizontal/vertical platforms and moonshot public goods. Cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Sitaraman and Alstott, The Public Option",
+   "url": "",
+   "date": "2019",
+   "relation": "General public-option theory the paper applies. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Brett Frischmann, Infrastructure: The Social Value of Shared Resources",
+   "url": "",
+   "date": "2012",
+   "relation": "Theory of infrastructure as shared, open-access resources managed as commons; source applies it to AI layers. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Mariana Mazzucato, The Entrepreneurial State",
+   "url": "",
+   "date": "2013",
+   "relation": "Public investment in strategic technology. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Sitaraman and Parek, The Global Rise of Public AI",
+   "url": "",
+   "date": "2025-05",
+   "relation": "echoes",
+   "source_ref": "CN111"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0123",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0125",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Horizontal and vertical public AI platforms",
+   "description": "Public AI built either as shared horizontal layers (public compute, datasets, foundation models, standards, auditing) that others build on, or as vertical end-to-end public AI utilities that compete with private services, like a public broadcaster or postal service",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0213",
+   "apt": true,
+   "note": "Public service broadcasting as a vertical public option"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0216",
+   "apt": true,
+   "note": "Free, universal public access to knowledge"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0215",
+   "apt": true,
+   "note": "Universal-access public network competing with private carriers"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0214",
+   "apt": true,
+   "note": "Pooled public research infrastructure that also produced the Web"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0281",
+   "apt": true,
+   "note": "Open public protocol layer as horizontal infrastructure"
+  },
+  {
+   "id": "A6",
+   "name": "Swiss AI Initiative (ETH/EPFL on the Alps supercomputer)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working publicly funded AI compute and model programme"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0261",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Lists funding sources (state, philanthropy, partnerships, fees) without costing or showing they suffice"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1834",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Argues regulation is too slow ('sand storm'), but offers no comparative evidence"
+  },
+  {
+   "id": "O3",
+   "text": "Open-source models already provide a public alternative, so public AI is unnecessary",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Shows open-washing and that hosting economics leave open model builders dependent on outside funding"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0264",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Dependence of public AI on commercial chips, cloud and talent is not addressed"
+  },
+  {
+   "id": "O5",
+   "text": "Government-controlled AI models risk political control of outputs and state surveillance",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Asserts public accountability builds trust; no safeguards designed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "It's like trying to draw lines in a sand storm.",
+   "where": "Why regulation is not enough (quoted report)"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Builds on Schneier and Sanders' AI public option and public-option theory; adds a crisp three-attribute definition and the horizontal/vertical platform frame.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents (public broadcasting, libraries, postal service, CERN, TCP/IP) plus live public AI programmes.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Names components, platform structures and funding options, but governance, costing and a path to pilot are missing.",
+   "refs": [
+    "K3",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers the open-source objection, but cost, dependence on Big Tech inputs and political-control risks are unresolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy white paper; confident, values-forward, frequent historical analogies and sets of three attributes."
+ }
+}

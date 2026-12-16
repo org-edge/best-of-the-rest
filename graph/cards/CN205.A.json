@@ -1,0 +1,247 @@
+{
+ "source_id": "CN205",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-09-24",
+ "first_public_basis": "Zenodo preprint v1 (record 5526635); published Royal Society Open Science Jul 2023",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0610",
+   "use": "Publisher margins near or above 40% show money that could be redirected to infrastructure"
+  },
+  {
+   "id": "C2",
+   "text": "Publishers charge roughly ten times what the underlying publishing services cost",
+   "kind": "statistic",
+   "use": "Funds the transition: redirected subscription money would more than pay for replacement infrastructure",
+   "verdict": "fits",
+   "note": "Grossmann and Brembs (2021) estimate about $400-600 per article in costs against about $4,000 in subscription price per article, a factor of roughly 7-10",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276192",
+     "title": "Grossmann and Brembs, Current market rates for scholarly publishing services",
+     "date": "2021-01-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Prestigious journals publish work that is no more, and on several measures less, reliable than lower-ranked journals",
+   "kind": "empirical",
+   "use": "Replicability crisis leg of the diagnosis: journal rank is not a quality filter worth keeping",
+   "verdict": "fits",
+   "note": "Review finds rank unrelated or negatively related to power, effect-size accuracy and reporting errors; one contrary finding (fewer image duplications); review is by a co-author",
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5826185",
+     "title": "Brembs, Prestigious Science Journals Struggle to Reach Even Average Reliability",
+     "date": "2018-02-20",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Major publishers surveil academic users, and RELX is reported to sell user data to ICE",
+   "kind": "empirical",
+   "use": "Adds a surveillance and lock-in harm to the case for public infrastructure",
+   "verdict": "overstated",
+   "note": "LexisNexis (RELX) sold general data-broker data to ICE; tracking code on ScienceDirect was reported separately, but no evidence that academic user data went to ICE",
+   "sources": [
+    {
+     "url": "https://sparcopen.org/news/2021/addressing-the-alarming-systems-of-surveillance-built-by-library-vendors/",
+     "title": "SPARC: Addressing the alarming systems of surveillance built by library vendors",
+     "date": "2021-04-09",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Priem and Hemminger, Decoupling the scholarly journal (Front. Comput. Neurosci.)",
+   "url": "https://www.frontiersin.org/articles/10.3389/fncom.2012.00019/full",
+   "date": "2012",
+   "relation": "Proposed unbundling journal functions into separate services; the source adds institution-run federated infrastructure, funding by redirected subscriptions and a standards body",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "COAR, Next Generation Repositories",
+   "url": "",
+   "date": "2017",
+   "relation": "Vision of networked institutional repositories with added layers of services; the source adds the replacement of journals and the funding switch",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "Grossmann and Brembs, Current market rates for scholarly publishing services",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276192",
+   "date": "2021-01-12",
+   "relation": "Co-author's cost analysis the proposal relies on",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Council of the EU conclusions on high-quality, transparent, open, trustworthy and equitable scholarly publishing",
+   "url": "",
+   "date": "2023-05",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Federated institution-run scholarly infrastructure replacing journals",
+   "description": "Institutions cancel subscriptions and redirect the money to an interoperable, open-source, open-standards network of repositories and layered services (outputs, narrative articles, community), governed by a scholarly standards body that excludes commercial control, with funders and procurement rules forcing the switch",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0289",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0288",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "SCOAP3 consortium converting subscription money to open access in particle physics",
+   "kind": "institution",
+   "apt": true,
+   "note": "A working case of pooled library money redirected to open publishing"
+  },
+  {
+   "id": "A2",
+   "name": "Open Research Europe funder-owned publishing platform",
+   "kind": "institution",
+   "apt": true,
+   "note": "Funder-run publishing outside commercial journals"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0665",
+   "apt": true,
+   "note": "W3C-style standards governance proposed for the scholarly infrastructure"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0466",
+   "apt": true,
+   "note": "DORA and funders that refuse journal-based evaluation, used to decouple rewards from journals"
+  },
+  {
+   "id": "A5",
+   "name": "Finland's university funding model weighting open outputs",
+   "kind": "institution",
+   "apt": true,
+   "note": "A funding rule that rewards openness"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0619",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Decouple evaluation from journals through DORA/CoARA and funder eligibility rules"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0621",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Open-source and open-standards requirements, exclusion of commercial control, antitrust monitoring"
+  },
+  {
+   "id": "O3",
+   "text": "Public tenders are slow and imperfect ways to buy scholarly services",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Still more transparent than secret single-source negotiations"
+  },
+  {
+   "id": "O4",
+   "text": "The technology for a journal-free system does not yet exist",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Over 700 existing tools; the gap is governance, not technology"
+  },
+  {
+   "id": "O5",
+   "text": "Institutions and funders must move together; first movers risk losing access and their researchers' standing in the interim",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Funder mandates are assumed rather than shown to be politically achievable"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the perfect should not be the enemy of the good",
+   "where": "Objections section"
+  },
+  {
+   "id": "Q2",
+   "text": "fundamentally broken",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Unbundling journals and networked repositories existed (Priem and Hemminger 2012, COAR 2017); the new step is replacing journals outright, funded by redirected subscriptions and governed by a non-commercial standards body.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt working precedents for each part: SCOAP3 money redirection, ORE, W3C-style governance, DORA and Finland's funding rule.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Ties a layered architecture, open standards, governance and a funding switch together and names levers (funder eligibility, tender rules); lacks a costed pilot plan.",
+   "refs": [
+    "K1",
+    "A1",
+    "A4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers prestige, capture, tender and feasibility objections, but the transition rests on coordinated funder and regulator action whose political feasibility is not shown.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Manifesto-like academic essay: emphatic diagnosis ('fundamentally broken'), many co-authors, lists of crises and layers, references heavy on the authors' own work."
+ }
+}

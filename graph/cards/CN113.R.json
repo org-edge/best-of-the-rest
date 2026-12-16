@@ -1,0 +1,274 @@
+{
+ "source_id": "CN213",
+ "scorer": "R",
+ "read_depth": "full",
+ "first_public": "2024-08-10",
+ "first_public_basis": "Public AI Network white paper, first released 10 Aug 2024 (read Oct 2024 revision)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0287",
+   "use": "Premise: AI is concentrated in a few unaccountable firms"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0359",
+   "use": "Shows public compute options already exist to build on"
+  },
+  {
+   "id": "C3",
+   "text": "Regulation alone cannot steer AI because firms can withdraw products from regulated markets",
+   "kind": "causal",
+   "use": "Why public provision is needed beyond regulation",
+   "verdict": "fits",
+   "note": "Meta withheld its next multimodal models from the EU in July 2024, citing regulatory unpredictability",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2024/07/17/meta-future-multimodal-ai-models-eu",
+     "title": "Scoop: Meta won't offer future multimodal AI models in EU (Axios)",
+     "date": "2024-07-17",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The Swiss AI initiative commits over ten million GPU hours to public-interest models",
+   "kind": "statistic",
+   "use": "Example that public foundation-model efforts are feasible",
+   "verdict": "fits",
+   "note": "EPFL/ETH announced ten million GPU hours on Alps over 12 months in Dec 2023",
+   "sources": [
+    {
+     "url": "https://actu.epfl.ch/news/joint-initiative-for-trustworthy-ai-4/",
+     "title": "Joint initiative for trustworthy AI (EPFL)",
+     "date": "2023-12-04",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Build AI by the People, for the People (Schneier and Sanders, Foreign Policy)",
+   "url": "https://www.schneier.com/essays/archives/2023/06/build-ai-by-the-people-for-the-people.html",
+   "date": "2023-06-12",
+   "relation": "Earlier call for government-built public AI as an alternative to regulating private AI; the white paper adds the three-feature definition and stack-layer platforms",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Public AI as an Alternative to Corporate AI",
+   "url": "",
+   "date": "2024-03-14",
+   "relation": "Earlier public AI argument in the graph",
+   "source_ref": "AG64",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "The Public Option (Sitaraman and Alstott)",
+   "url": "",
+   "date": "2019",
+   "relation": "General theory of public options competing alongside private providers, applied here to AI",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "How public AI can strengthen democracy (Brookings TechTank)",
+   "url": "https://www.brookings.edu/blog/techtank/2023/11/21/how-public-ai-can-strengthen-democracy/",
+   "date": "2023-11-21",
+   "relation": "Earlier public AI case grounded in democratic accountability",
+   "found_by": "terms"
+  },
+  {
+   "id": "P5",
+   "title": "If open source is to win, it must go public",
+   "url": "",
+   "date": "2025-07",
+   "relation": "echoes",
+   "source_ref": "AG17",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0123",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0199",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0124",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0176",
+   "relation": "describes"
+  },
+  {
+   "id": "K5",
+   "name": "Horizontal and vertical public AI platforms",
+   "description": "Public AI delivered either as public options at each layer of the AI stack (compute, data, models, standards, governance) or as end-to-end public AI utilities that compete on affordability and values, BBC- or USPS-style",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0213",
+   "apt": true,
+   "note": "BBC as a vertical public provider"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0217",
+   "apt": true,
+   "note": "Public provider alongside private carriers"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0226",
+   "apt": true,
+   "note": "Public compute layer"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0214",
+   "apt": true,
+   "note": "Pooled public research infrastructure"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0216",
+   "apt": true,
+   "note": "Library Bill of Rights as a public-access norm"
+  },
+  {
+   "id": "A6",
+   "name": "SEA-LION (AI Singapore) regional public language model",
+   "kind": "institution",
+   "apt": true,
+   "note": "Publicly funded foundation model for under-served languages"
+  },
+  {
+   "id": "A7",
+   "ref": "PR-0207",
+   "apt": true,
+   "note": "Public auditing capacity at the governance layer"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0261",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Lists funding sources (state capital, philanthropy, PPPs, open building blocks) without costing"
+  },
+  {
+   "id": "O2",
+   "text": "Private firms will capture or enclose public AI projects over time",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Cites enclosure cases and calls for permanent governance safeguards, untested"
+  },
+  {
+   "id": "O3",
+   "text": "'Public AI' is too vague a label to guide design",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Embraces the vagueness as coalition-building"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0263",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Argues for building public-sector capacity rather than outsourcing, without a plan"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0262",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Public accountability and citizens' assemblies proposed, with no design against government misuse"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0264",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "vague but exciting",
+   "where": "Objections section, citing Berners-Lee"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Public AI and the AI public option were already argued (P1, P2, P4); the three-feature definition and the horizontal/vertical stack framing are a new synthesis",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1",
+    "K5"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Many apt precedents across broadcasting, post, libraries, research infrastructure and existing public compute and models",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Layers, funding options and governance forms are sketched, but there is no costing, institutional design or pilot path",
+   "refs": [
+    "K5",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names funding, capture, vagueness and capacity objections but resolves none, and misses dependence on Big Tech chips and cloud",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  }
+ },
+ "style": {
+  "description": "Advocacy white paper; layered lists, many historical analogies, upbeat tone"
+ },
+ "source": "CN113",
+ "note": " Second rating: scored as CN213, a duplicate entry of CN113."
+}

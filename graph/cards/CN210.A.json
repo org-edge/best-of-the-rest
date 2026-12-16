@@ -1,0 +1,183 @@
+{
+ "source_id": "CN210",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2023-08-19",
+ "first_public_basis": "G20 Digital Economy Ministers Meeting outcome, Annexure 1, dated 19 Aug 2023",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0013",
+   "use": "Framework rests its voluntary, flexible design on DPI being an evolving, context-specific concept"
+  },
+  {
+   "id": "C2",
+   "text": "Interoperable DPI systems for identity, payments and consented data sharing can bring transformative change to the digital economy and help countries reach development goals",
+   "kind": "causal",
+   "use": "Sole justification for adopting the framework (para 8)",
+   "verdict": "fits",
+   "note": "Hedged ('can'); IMF 2023 credits India Stack with inclusion and efficiency gains, but descriptively, not as causal estimates",
+   "sources": [
+    {
+     "url": "https://www.imf.org/en/Publications/WP/Issues/2023/03/31/Stacking-up-the-Benefits-Lessons-from-Indias-Digital-Journey-531692.",
+     "title": "IMF WP 2023/078 Stacking up the Benefits: Lessons from India's Digital Journey",
+     "date": "2023-03-31",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "What is digital public infrastructure?",
+   "url": "",
+   "date": "2023-04",
+   "relation": "Earlier definition of DPI as shared digital rails; the G20 text codifies a similar definition intergovernmentally",
+   "source_ref": "M01",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "The DPI Approach: A Playbook (UNDP)",
+   "url": "",
+   "date": "2023-08",
+   "relation": "contemporaneous: near-identical three-part structure (interoperable technology, governance, local ecosystem/community)",
+   "source_ref": "DX37",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Principles for Digital Development",
+   "url": "https://digitalprinciples.org",
+   "date": "2014",
+   "relation": "Earlier principle set for digital programmes (user-centred, open standards, reuse, privacy) that the framework's principles restate; cited in footnote 5",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Stacking up the Benefits: Lessons from India's Digital Journey (IMF WP)",
+   "url": "https://www.imf.org/en/Publications/WP/Issues/2023/03/31/Stacking-up-the-Benefits-Lessons-from-Indias-Digital-Journey-531692.",
+   "date": "2023-03-31",
+   "relation": "Earlier description of the ID-payments-data stack and its benefits, the trio the framework names as enablers",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Digital Public Infrastructure: a framework for conceptualisation and measurement",
+   "url": "",
+   "date": "2025-01",
+   "relation": "echoes",
+   "source_ref": "J02",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0004",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0065",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0098",
+   "apt": true,
+   "note": "Cited in footnote 5 as a principle set the DPI principles build on"
+  },
+  {
+   "id": "A2",
+   "name": "CPMI-IOSCO Principles for Financial Market Infrastructures",
+   "kind": "institution",
+   "apt": true,
+   "note": "Cited as a basis for the principles; a working standard for payment and settlement infrastructure"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0019",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges DPI is evolving and may be called different names, but leaves the boundary open by design"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0017",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Privacy, human-rights and grievance principles are listed but there is no mechanism to hold states to them"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0014",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Asserts transformative potential without evidence"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0022",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Inclusivity principle names last-mile access and bias but gives no safeguard design"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a promising approach towards digitalisation",
+   "where": "para 1"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates definitions and pillar structures already in circulation (Co-Develop/M01, UNDP playbook) and older digital-principle sets; its contribution is intergovernmental endorsement, not a new idea",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 2,
+   "reason": "Anchors only to other principle sets in a footnote; names no working DPI system as a precedent",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Three components and twelve principles, but voluntary and with no implementation, funding or accountability mechanism in the text",
+   "refs": [
+    "Q1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Raises definitional and exclusion concerns only by listing principles; surveillance, capture and thin causal evidence go unanswered",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Consensus diplomatic prose; 'may', 'can' and 'suggested' throughout; numbered paragraphs and a lettered principle list"
+ }
+}

@@ -2,7 +2,7 @@
 
 How governments build the ability to deliver: civil service, management and reform.
 
-*Part of Institutions and knowledge. 89 pieces scored. Refresh: annual.*
+*Part of Institutions and knowledge. 93 pieces scored. Refresh: annual.*
 
 ## Start here: the canon
 
@@ -10,26 +10,36 @@ Works on two or more independent expert reading lists, the works this field's ow
 
 | Work | By | Year | Idea | How | Evidence | Why it's here |
 |---|---|---|---|---|---|---|
-| [Building State Capability: Evidence, Analysis, Action](https://library.oapen.org/bitstream/20.500.12657/31857/1/624551.pdf) | Matt Andrews, Lant Pritchett, Michael Woolcock | 2017 | 4 | 3.5 | 5 | on 2+ expert reading lists; cited by 1 pieces |
+| [Building State Capability: Evidence, Analysis, Action](https://library.oapen.org/bitstream/20.500.12657/31857/1/624551.pdf) | Matt Andrews, Lant Pritchett, Michael Woolcock | 2017 | 4 | 3.5 | 5 | on 2+ expert reading lists; cited by 2 pieces |
 | [Management of Bureaucrats and Public Service Delivery: Evidence from the Nigerian Civil Service](https://assets.publishing.service.gov.uk/media/57a08a5640f0b652dd000696/Rasul-Rogger-2013-Working-Paper.pdf) | Imran Rasul, Daniel Rogger | 2013 | 3.5 | 3 | 3 | on 2+ expert reading lists |
-| [Bureaucratic Structure and Bureaucratic Performance in Less Developed Countries](https://escholarship.org/content/qt0sb0w38d/qt0sb0w38d.pdf?t=li5ax7) | James Rauch, Peter Evans | 1999 | 4 | 3.5 | 3 | on 2+ expert reading lists |
-| [The Origins of State Capacity: Property Rights, Taxation, and Politics](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf) | Timothy Besley, Torsten Persson | 2009 | 4 | 3 | 4 | on 2+ expert reading lists; cited by 2 pieces |
+| [Bureaucratic Structure and Bureaucratic Performance in Less Developed Countries](https://escholarship.org/content/qt0sb0w38d/qt0sb0w38d.pdf?t=li5ax7) | James Rauch, Peter Evans | 1999 | 4 | 3.5 | 3 | on 2+ expert reading lists; cited by 1 pieces |
+| [The Origins of State Capacity: Property Rights, Taxation, and Politics](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf) | Timothy Besley, Torsten Persson | 2009 | 4 | 3 | 4 | on 2+ expert reading lists; cited by 4 pieces |
 | [Leviathan's Latent Dimensions: Measuring State Capacity for Comparative Political Research](https://websites.umich.edu/~jkhanson/resources/hanson_sigman21.pdf) | Jonathan Hanson, Rachel Sigman | 2021 | 3.5 | 3.5 | 5 | on 2+ expert reading lists |
 | [Strengthening State Capabilities: The Role of Financial Incentives in the Call to Public Service](https://docs.iza.org/dp6645.pdf) | Ernesto Dal Bó, Frederico Finan, Martín Rossi | 2012 | 3 | 3.5 | 5 | on 2+ expert reading lists |
 | [Improving Police Performance in Rajasthan, India: Experimental Evidence on Incentives, Managerial Autonomy, and Training](https://economics.mit.edu/sites/default/files/2022-08/pol.20190664.pdf) | Abhijit Banerjee, Raghabendra Chattopadhyay, Esther Duflo et al. | 2021 | 3.5 | 4 | 5 | on 2+ expert reading lists |
 | [Tax Farming Redux: Experimental Evidence on Performance Pay for Tax Collectors](https://www.nber.org/papers/w20627.pdf) | Adnan Khan, Asim Khwaja, Benjamin Olken | 2014 | 4 | 3.5 | 5 | on 2+ expert reading lists |
-| [Political Order and Political Decay (Fukuyama)](https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay/) | Francis Fukuyama | 2014 | – | – | – | cited by 13 pieces |
-| Adversarial Legalism: The American Way of Law (Kagan) | Robert Kagan | 2001 | – | – | – | cited by 7 pieces |
-| Bagley, The Procedure Fetish (Michigan Law Review) | Andrew Russell | 2019 | – | – | – | cited by 6 pieces |
-| Pahlka, Recoding America | Jacques Crémer, Yves-Alexandre de Montjoye, Heike Schweitzer | 2023 | – | – | – | cited by 6 pieces |
-| [What Is Governance?](https://cgdev.org/sites/default/files/1426906_file_Fukuyama_What_Is_Governance.pdf) | Francis Fukuyama | 2013 | 3.5 | 2 | 3 | cited by 3 pieces |
-| [DiIulio, Bring Back the Bureaucrats](https://researchonline.lse.ac.uk/id/eprint/61954) | John DiIulio | 2014 | – | – | – | cited by 5 pieces |
-| [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841) | Matt Andrews, Lant Pritchett, Michael Woolcock | 2012 | 3.5 | 3 | 4 | cited by 2 pieces |
-| [What libertarianism has become and will become -- State Capacity Libertarianism](https://marginalrevolution.com/marginalrevolution/2020/01/what-libertarianism-has-become-and-will-become-state-capacity-libertarianism.html) | Tyler Cowen | 2020 | 2.5 | 1.5 | 4 | cited by 4 pieces |
-| [Johnson & Koyama, States and economic growth: Capacity and constraints (Explorations in Economic History)](https://doi.org/10.1016/j.eeh.2016.11.002) | Noel Johnson, Mark Koyama | 2017 | – | – | – | cited by 4 pieces |
-| [Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better](https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story) | Jennifer Pahlka | 2023 | – | – | – | cited by 4 pieces |
-| Teles, Kludgeocracy in America (National Affairs) | Steven Teles | 2013 | – | – | – | cited by 4 pieces |
+| [Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better](https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story) | Jennifer Pahlka | 2023 | 3.5 | 3 | 3 | cited by 14 pieces; cited but not available for analysis; scored as a collection from 2 author text(s) (2023, 2024): [Culture eats policy](https://niskanencenter.org/culture-eats-policy); [AI meets the cascade of rigidity](https://www.niskanencenter.org/ai-meets-the-cascade-of-rigidity/); about it: [Alec Stapp, American Affairs (Winter 2023); reposted by Institute for Progress (2023)](https://ifp.org/how-to-be-a-policy-entrepreneur-in-the-american-vetocracy/); [Perla Ni, Stanford Social Innovation Review (2023)](https://ssir.org/books/reviews/entry/system_error) |
+| [Political Order and Political Decay (Fukuyama)](https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay/) | Francis Fukuyama | 2014 | 3.5 | 2 | 5 | cited by 14 pieces; cited but not available for analysis; scored as a collection from 1 author text(s) (2013): [The Decay of American Political Institutions](https://www.the-american-interest.com/2013/12/08/the-decay-of-american-political-institutions/) |
+| Adversarial Legalism: The American Way of Law (Kagan) | Robert Kagan | 2001 | 4 | 3 | 3 | cited by 7 pieces; cited but not available for analysis; scored as a collection from 1 author text(s) (1994): [Do Lawyers Cause Adversarial Legalism? A Preliminary Inquiry](https://lawcat.berkeley.edu/record/1115070/files/fulltext.pdf) |
+| [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841) | Matt Andrews, Lant Pritchett, Michael Woolcock | 2012 | 3.5 | 3 | 4 | cited by 4 pieces |
+| [What libertarianism has become and will become -- State Capacity Libertarianism](https://marginalrevolution.com/marginalrevolution/2020/01/what-libertarianism-has-become-and-will-become-state-capacity-libertarianism.html) | Tyler Cowen | 2020 | 2.5 | 1.5 | 4 | cited by 5 pieces |
+| [DiIulio, Bring Back the Bureaucrats](https://researchonline.lse.ac.uk/id/eprint/61954) | John DiIulio | 2014 | – | – | – | cited by 5 pieces; cited but not available for analysis |
+| Bagley, The Procedure Fetish (Michigan Law Review) | Nicholas Bagley | 2019 | – | – | – | cited by 5 pieces; cited but not available for analysis |
+| [Johnson & Koyama, States and economic growth: Capacity and constraints (Explorations in Economic History)](https://doi.org/10.1016/j.eeh.2016.11.002) | Noel Johnson, Mark Koyama | 2017 | – | – | – | cited by 4 pieces; cited but not available for analysis |
+| Fukuyama, State-Building: Governance and World Order in the 21st Century | Francis Fukuyama | 2004 | – | – | – | cited by 4 pieces; cited but not available for analysis |
 | [State Capacity: What Is It, How We Lost It, And How to Get It Back](https://www.niskanencenter.org/wp-content/uploads/2021/11/State-Capacity-What-Is-It-How-We-Lost-It-and-How-to-Get-it-Back.pdf) | Brink Lindsey | 2021 | 3.5 | 3 | 5 | cited by 3 pieces |
+| [Looking Like a State: Techniques of Persistent Failure in State Capability for Implementation](https://bsc.hks.harvard.edu/files/2023/01/239.pdf) | Lant Pritchett, Michael Woolcock, Matt Andrews | 2012 | 4 | 3.5 | 3 | cited by 1 pieces |
+| [What Is Governance?](https://cgdev.org/sites/default/files/1426906_file_Fukuyama_What_Is_Governance.pdf) | Francis Fukuyama | 2013 | 3.5 | 2 | 3 | cited by 1 pieces |
+
+## Best summaries: start here
+
+Reviews, handbooks and overviews that lay out this field's main works, ideas and unanswered objections fairly. Coverage is the share of the topic's field map (its canon, main ideas and main objections) that the piece represents accurately. A summary's own idea and how scores aren't the point here, so they aren't shown.
+
+| Piece | By | Year | Coverage | Evidence | Kind |
+|---|---|---|---|---|---|
+| [What Is State Capacity?](https://documents1.worldbank.org/curated/ru/336421549909150048/pdf/WPS8734.pdf) | Stuti Khemani | 2019 | 29% (12/42) | 5 | review |
+| [State Capacity: What Is It, How We Lost It, And How to Get It Back](https://www.niskanencenter.org/wp-content/uploads/2021/11/State-Capacity-What-Is-It-How-We-Lost-It-and-How-to-Get-it-Back.pdf) | Brink Lindsey | 2021 | 22% (9/41) | 5 | report |
+
 
 ## Hidden gems, by what each needs next
 
@@ -39,7 +49,7 @@ Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, c
 
 | Piece | By | Year | Idea | How | Evidence | Next |
 |---|---|---|---|---|---|---|
-| [State Capacity for Building Infrastructure](https://economicstrategygroup.org/wp-content/uploads/2024/11/Liscow-AESG-2024.pdf) | Zachary Liscow | 2024 | 4 | 3.5 | 5 | unanswered: Public participation is valuable and curbing it silences affected communities; unanswered: Staffing and consultant evidence is correlational, so more hiring may not cut costs; *Needs grounding:* read Bagley, The Procedure Fetish (Michigan Law Review); Pahlka, Recoding America; [DiIulio, Bring Back the Bureaucrats](https://researchonline.lse.ac.uk/id/eprint/61954) |
+| [State Capacity for Building Infrastructure](https://economicstrategygroup.org/wp-content/uploads/2024/11/Liscow-AESG-2024.pdf) | Zachary Liscow | 2024 | 4 | 3.5 | 5 | unanswered: Public participation is valuable and curbing it silences affected communities; unanswered: Staffing and consultant evidence is correlational, so more hiring may not cut costs; *Needs grounding:* read [DiIulio, Bring Back the Bureaucrats](https://researchonline.lse.ac.uk/id/eprint/61954); Bagley, The Procedure Fetish (Michigan Law Review); [State Capacity: What Is It, How We Lost It, And How to Get It Back](https://www.niskanencenter.org/wp-content/uploads/2021/11/State-Capacity-What-Is-It-How-We-Lost-It-and-How-to-Get-it-Back.pdf) |
 
 ## Runners-up
 
@@ -50,7 +60,17 @@ Little-read pieces (fewer than 50 likes or citations, no red flags) with an idea
 | [The Priority List](https://www.brookings.edu/wp-content/uploads/2025/08/The-Priority-List_Schleicher.pdf) | David Schleicher | 2025 | 3.5 | 3.5 | 5 |
 | [An Organizational Theory of State Capacity](https://conference.nber.org/conf_papers/f164511/f164511.pdf) | Erik Snowberg, Michael Ting | 2022 | 3.5 | 3.5 | 4 |
 | [State Capacity: Its Evolution, Invisibility, and Deconstruction](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/411/2026/03/capacity_ceip_032026.pdf) | David Lewis | 2026 | 3.5 | 3 | 5 |
+| [AI meets the cascade of rigidity](https://www.niskanencenter.org/ai-meets-the-cascade-of-rigidity/) | Jennifer Pahlka | 2024 | 3.5 | 3 | 4 |
 | [Managing for Motivation as Public Performance Improvement Strategy in Education & Far Beyond](https://bsc.hks.harvard.edu/files/2023/01/2022-03-cid-wp-409-managing-for-motivation.pdf) | Dan Honig | 2022 | 3.5 | 3 | 3 |
+
+## Collections
+
+Arguments that live in more than one text by the same author: a book that couldn't be read plus the author's own open texts on it, or a series of closely related posts. The collection is scored once as one argument; each text keeps its own score.
+
+| Collection | By | Idea | How | Evidence | Texts (own scores) |
+|---|---|---|---|---|---|
+| Adversarial Legalism | Robert Kagan | 4 | 3 | 3 | Adversarial Legalism: The American Way of Law (Kagan): cited but not available for analysis; [Do Lawyers Cause Adversarial Legalism? A Preliminary Inquiry](https://lawcat.berkeley.edu/record/1115070/files/fulltext.pdf) (1994; 4/3/3) |
+| Political Order and Political Decay | Francis Fukuyama | 3.5 | 2 | 5 | [Political Order and Political Decay (Fukuyama)](https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay/): cited but not available for analysis; [The Decay of American Political Institutions](https://www.the-american-interest.com/2013/12/08/the-decay-of-american-political-institutions/) (2013; 3.5/2/5) |
 
 ## Protagonists
 
@@ -58,24 +78,24 @@ The people whose work this field's writing cites most, counted by distinct citin
 
 | Person | Citing pieces | Key works |
 |---|---|---|
-| Francis Fukuyama | 20 | [Political Order and Political Decay (Fukuyama)](https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay/); [What Is Governance?](https://cgdev.org/sites/default/files/1426906_file_Fukuyama_What_Is_Governance.pdf); Fukuyama, State-Building: Governance and World Order in the 21st Century |
-| Matt Andrews | 8 | [Escaping Capability Traps through Problem Driven Iterative Adaptation (Andrews, Pritchett, Woolcock)](https://doi.org/10.1016/j.worlddev.2012.09.011); [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841); Pritchett, Woolcock and Andrews, Looking Like a State: capability traps (Journal of Development Studies) |
-| Lant Pritchett | 8 | [Escaping Capability Traps through Problem Driven Iterative Adaptation (Andrews, Pritchett, Woolcock)](https://doi.org/10.1016/j.worlddev.2012.09.011); [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841); Pritchett, Woolcock and Andrews, Looking Like a State: capability traps (Journal of Development Studies) |
-| Michael Woolcock | 8 | [Escaping Capability Traps through Problem Driven Iterative Adaptation (Andrews, Pritchett, Woolcock)](https://doi.org/10.1016/j.worlddev.2012.09.011); [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841); Pritchett, Woolcock and Andrews, Looking Like a State: capability traps (Journal of Development Studies) |
-| Timothy Besley | 8 | [The Origins of State Capacity: Property Rights, Taxation, and Politics](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf); Besley and Ghatak: Competition and Incentives with Motivated Agents; [Besley and Persson, The Origins of State Capacity](https://www.nber.org/papers/w13028) |
-| Robert Kagan | 7 | Adversarial Legalism: The American Way of Law (Kagan) |
-| Andrew Russell | 6 | Bagley, The Procedure Fetish (Michigan Law Review) |
-| Heike Schweitzer | 6 | Pahlka, Recoding America |
-| Jacques Crémer | 6 | Pahlka, Recoding America |
-| Yves-Alexandre de Montjoye | 6 | Pahlka, Recoding America |
-| Jennifer Pahlka | 5 | [Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better](https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story); [The How We Need Now: A Capacity Agenda for 2025 and Beyond](https://digitalgovernmenthub.org/wp-content/uploads/2025/01/Niskanen-State-Capacity-Paper_-Jen-Pahlka-and-Andrew-Greenway-2.pdf) |
-| Torsten Persson | 5 | [The Origins of State Capacity: Property Rights, Taxation, and Politics](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf); [Besley and Persson, The Origins of State Capacity](https://www.nber.org/papers/w13028); [Besley & Persson, Pillars of Prosperity](https://press.princeton.edu/books/paperback/9780691152684/pillars-of-prosperity) |
+| Francis Fukuyama | 20 | [Political Order and Political Decay (Fukuyama)](https://us.macmillan.com/books/9780374535629/politicalorderandpoliticaldecay/); Fukuyama, State-Building: Governance and World Order in the 21st Century; [What Is Governance? (Fukuyama)](https://doi.org/10.1111/gove.12035) |
+| Jennifer Pahlka | 15 | [Pahlka, Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better](https://www.govexec.com/management/2023/06/government-has-policy-over-people-problem-civic-tech-leader-argues/388976/?oref=ge-next-story); [The How We Need Now: A Capacity Agenda for 2025 and Beyond](https://digitalgovernmenthub.org/wp-content/uploads/2025/01/Niskanen-State-Capacity-Paper_-Jen-Pahlka-and-Andrew-Greenway-2.pdf) |
+| Matt Andrews | 9 | [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841); [Building State Capability: Evidence, Analysis, Action](https://library.oapen.org/bitstream/20.500.12657/31857/1/624551.pdf); [Andrews: Isomorphism and the Limits to African Public Financial Management Reform](https://www.pefa.org/resources/isomorphism-and-limits-african-public-financial-management-reform) |
+| Lant Pritchett | 9 | [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841); [Building State Capability: Evidence, Analysis, Action](https://library.oapen.org/bitstream/20.500.12657/31857/1/624551.pdf); [Looking Like a State: Techniques of Persistent Failure in State Capability for Implementation](https://bsc.hks.harvard.edu/files/2023/01/239.pdf) |
+| Michael Woolcock | 9 | [Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)](https://appext.hks.harvard.edu/publications/getFile.aspx?Id=841); [Building State Capability: Evidence, Analysis, Action](https://library.oapen.org/bitstream/20.500.12657/31857/1/624551.pdf); [Looking Like a State: Techniques of Persistent Failure in State Capability for Implementation](https://bsc.hks.harvard.edu/files/2023/01/239.pdf) |
+| Timothy Besley | 8 | [The Origins of State Capacity: Property Rights, Taxation, and Politics](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf); Besley and Ghatak: Competition and Incentives with Motivated Agents; [Besley & Persson, Pillars of Prosperity](https://press.princeton.edu/books/paperback/9780691152684/pillars-of-prosperity) |
+| Robert Kagan | 8 | Adversarial Legalism: The American Way of Law (Kagan); Robert Kagan, Adversarial Legalism |
+| Nicholas Bagley | 7 | Bagley, The Procedure Fetish (Michigan Law Review); [Bagley, The Procedure Fetish](https://core.ac.uk/download/270046048.pdf); The Procedure Fetish (Bagley, Michigan Law Review) |
+| Torsten Persson | 5 | [The Origins of State Capacity: Property Rights, Taxation, and Politics](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/tim-besley/selected-publications/the-origins-of-state-capacity.pdf); [Besley & Persson, Pillars of Prosperity](https://press.princeton.edu/books/paperback/9780691152684/pillars-of-prosperity) |
+| Tyler Cowen | 5 | [What libertarianism has become and will become -- State Capacity Libertarianism](https://marginalrevolution.com/marginalrevolution/2020/01/what-libertarianism-has-become-and-will-become-state-capacity-libertarianism.html) |
+| John DiIulio | 5 | [DiIulio, Bring Back the Bureaucrats](https://researchonline.lse.ac.uk/id/eprint/61954) |
+| Donald Moynihan | 4 | [Herd & Moynihan, Administrative Burden: Policymaking by Other Means](https://www.russellsage.org/publications/administrative-burden); [Moynihan and Kroll, Performance Management Routines That Work? (Public Administration Review)](https://www.govexec.com/management/2016/06/after-two-decades-agencies-finally-are-starting-make-performance-based-decisions/128719/?oref=ge-next-story); Dysfunction by Design: Trumpism as Administrative Doctrine (Moynihan and Roberts, PAR) |
 
-**Institutions most cited:** Cornell University Press (17); Oxford University Press (12); Princeton University Press (12); Cambridge University Press (11); Wiley (11); Harvard University Press (10); Institute for Government (8); NBER (8).
+**Institutions most cited:** Farrar, Straus and Giroux (14); Metropolitan Books (14); Oxford University Press (14); Princeton University Press (12); Harvard University Press (11); Cambridge University Press (10); Wiley (9); Institute for Government (8).
 
 ## Field map
 
-**Main ideas:** State capacity (31); Two-sided erosion of state capacity (anti-statism plus progressive proceduralism) (20); State capacity libertarianism (8); Two tests for state reform (defined vision, guiding mind) (6); Embedded routines of change in the civil service (6); Infrastructure state capacity (personnel, procedure, tools) (5); Administrative burden reduction (5); Invisible state capacity (5); Bureaucratic performance over state capacity (5); Complementary investment in legal and fiscal capacity (4).
+**Main ideas:** State capacity (33); Two-sided erosion of state capacity (anti-statism plus progressive proceduralism) (22); State capacity libertarianism (8); Two tests for state reform (defined vision, guiding mind) (6); Embedded routines of change in the civil service (6); Infrastructure state capacity (personnel, procedure, tools) (5); Administrative burden reduction (5); Invisible state capacity (5); Bureaucratic performance over state capacity (5); Complementary investment in legal and fiscal capacity (4).
 
 **Claims the field repeats:**
 
@@ -98,10 +118,10 @@ The people whose work this field's writing cites most, counted by distinct citin
 - Iterative, locally specific problem-solving is hard to scale, evaluate or hold accountable, and PDIA is itself unproven (4)
 - Reforming Whitehall is politically costly and slow (4)
 - Civil service transformations have a weak record and cost money (4)
+- A stronger administrative state can be turned to authoritarian ends by a future executive (4)
 - Cross-country correlations between capacity and GDP may reflect reverse causation or common causes (4)
-- State capacity can be measured with input indicators (tax take, census frequency, bureaucratic quality) independently of development outcomes (3)
 
 ## Overlaps
 
-- [Digital government and services](digital-government.md): 1 shared pieces
+- [Digital government and services](digital-government.md): 4 shared pieces
 

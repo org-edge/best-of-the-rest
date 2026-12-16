@@ -1,0 +1,58 @@
+{
+  "source_id": "CN416", "scorer": "A", "read_depth": "full",
+  "first_public": "2008", "first_public_basis": "Ecology Law Quarterly vol. 35 (2008), pp. 151-178; no earlier preprint found",
+  "claims": [
+    {"id": "C1", "text": "Costanza et al. (1997) valued global ecosystem services at about US$33 trillion a year, above global GNP of about US$18 trillion", "kind": "statistic",
+     "use": "Illustrates the scale of environmental value that markets and ordinary valuation miss",
+     "verdict": "fits", "note": "Figures match the NCEAS account of Costanza et al.; the essay notes the estimate is contested and does not rely on its precision",
+     "sources": [{"url": "https://nceas.ucsb.edu/impact/price-our-planet-first-economic-valuation-global-ecosystem-services", "title": "NCEAS: Price our planet - first economic valuation of global ecosystem services", "date": "1997", "stance": "supports", "read": true},
+                 {"url": "https://www.nature.com/articles/387253a0", "title": "Costanza et al., The value of the world's ecosystem services and natural capital, Nature 387", "date": "1997-05", "stance": "supports", "read": false}]},
+    {"id": "C2", "text": "The Millennium Ecosystem Assessment found about 60% of the ecosystem services it evaluated degraded or used unsustainably", "kind": "statistic",
+     "use": "Evidence that environmental infrastructure is undervalued and mismanaged in practice",
+     "verdict": "fits", "note": "MA (2005) reports 15 of 24 services (about 60%) degraded or used unsustainably",
+     "sources": [{"url": "https://www.greenfacts.org/en/ecosystems/millennium-assessment-3/99-main-findings-0.htm", "title": "GreenFacts summary of Millennium Ecosystem Assessment main findings", "date": "2005", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Markets tend to undersupply open infrastructure because private willingness to pay reflects only captured benefits, not the spillovers users create, so commons management can outperform", "kind": "causal",
+     "use": "Core theoretical step that carries infrastructure theory over to lakes, forests and the atmosphere",
+     "verdict": "fits", "note": "Standard positive-externality logic, consistent with Rose's argument that open access to roads and waterways is more productive than enclosure; argued in theory rather than tested",
+     "sources": [{"url": "https://openyls.law.yale.edu/server/api/core/bitstreams/9dbc9912-5359-4e5d-864c-4e76d3f2c583/content", "title": "Carol Rose, text on the comedy of the commons and inherently public property (Yale repository)", "stance": "supports", "read": true},
+                 {"url": "https://chicagounbound.uchicago.edu/uclrev/vol53/iss3/1", "title": "Rose, The Comedy of the Commons, U. Chicago Law Review 53 (1986)", "date": "1986", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Frischmann, An Economic Theory of Infrastructure and Commons Management, Minnesota Law Review 89", "url": "", "date": "2005", "relation": "Source theory; this essay applies it to natural resources rather than adding a new mechanism", "found_by": "snowball"},
+    {"id": "P2", "title": "Rose, The Comedy of the Commons: Custom, Commerce, and Inherently Public Property", "url": "https://chicagounbound.uchicago.edu/uclrev/vol53/iss3/1", "date": "1986", "relation": "Earlier case that some resources are more productive held open; essay generalises via demand-side infrastructure test", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Costanza et al. / Daily (ed.), ecosystem services and natural capital", "url": "https://nceas.ucsb.edu/impact/price-our-planet-first-economic-valuation-global-ecosystem-services", "date": "1997", "relation": "Already treats nature as capital yielding service flows to many uses; essay adds the open-access/commons management lens", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Benedict and McMahon, Green Infrastructure: Smart Conservation for the 21st Century", "url": "https://planning.org/knowledgebase/resource/9195919", "date": "2002", "relation": "Already frames natural systems as infrastructure (life-support network) for planning; not cited; essay adds economic demand-side theory", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Smith, Semicommon Property, Columbia Law Review", "url": "", "date": "2000", "relation": "Source of the semicommons idea the essay adopts for mixed regulation of rival and nonrival uses", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0010", "relation": "extends"},
+    {"id": "K2", "name": "Environmental infrastructure as a regulatory semicommons", "description": "Treat lakes, forests and the atmosphere as infrastructure: regulate strongly rival uses (extraction, diversion), keep open access for compatible uses, and protect integrity for nonhuman users and future generations", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0308", "apt": true, "note": "Common-pool resource institutions cited via Hess and Ostrom as the governance tradition the essay builds on"},
+    {"id": "A2", "name": "US multiple-use management of public lands (Multiple Use Sustained Yield Act 1960)", "kind": "institution", "apt": true, "note": "Existing statutory model for managing one resource for many uses, close to the proposed semicommons"},
+    {"id": "A3", "name": "Great Lakes place-based, post-sovereign governance (Karkkainen)", "kind": "case", "apt": true, "note": "Integrated, adaptive regional governance offered as a model for managing environmental infrastructure"},
+    {"id": "A4", "name": "Public roads and waterways as inherently public property", "kind": "analogy", "apt": true, "note": "Traditional open-access infrastructure that motivates the theory"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Monetary valuations of ecosystem services are unreliable and contested", "resolved": true, "raised_by_paper": true, "how": "The argument does not depend on the figures; it uses them only to show undervaluation and notes the critiques"},
+    {"id": "O2", "text": "Open access to environmental resources leads to congestion and depletion (tragedy of the commons)", "resolved": true, "raised_by_paper": true, "how": "Proposes a semicommons that regulates rival uses and keeps commons only for compatible ones"},
+    {"id": "O3", "text": "Nonhuman users and future generations cannot express demand, so demand-side valuation omits them", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; says their contributions should be considered but gives no method"},
+    {"id": "O4", "text": "The infrastructure framing adds little beyond existing ecosystem-services and multiple-use management approaches", "resolved": false, "raised_by_paper": true, "how": "Concedes the theory fits within existing scholarship and offers only modest lessons"},
+    {"id": "O5", "text": "Deciding which uses count as rival and must be regulated is a political choice open to capture by extractive interests", "resolved": false, "raised_by_paper": false, "how": "Not addressed; the semicommons assumes a neutral regulator"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The Environment can be viewed as a natural infrastructure that supports life on Earth.", "where": "Introduction"},
+    {"id": "Q2", "text": "managing infrastructure as a commons kills two birds with one stone", "where": "I.C"},
+    {"id": "Q3", "text": "sustains the integrity of the resource for nonhuman users and future generations", "where": "II.C"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A new application of the author's demand-side infrastructure theory to nature; green infrastructure, ecosystem services and Rose's inherently public property already covered much of the ground.", "refs": ["P1", "P2", "P3", "P4", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt parallels to commons institutions, US multiple-use management, Great Lakes governance and public roads and waterways.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "Offers criteria and a semicommons sketch but explicitly leaves the institutions, decision rules and any test to future work.", "refs": ["K2", "Q3"]},
+    "resilience": {"score": 3, "reason": "Handles valuation and tragedy-of-the-commons objections, but leaves nonhuman and future users open and misses capture of the rival/nonrival line.", "refs": ["O1", "O2", "O3", "O5"]}
+  },
+  "style": {"description": "Measured law-review essay; long footnoted sentences, explicit hedging ('raises more questions than it answers'), lake example carried throughout; human-typical."}
+}

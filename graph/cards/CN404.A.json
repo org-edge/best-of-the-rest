@@ -1,0 +1,55 @@
+{
+  "source_id": "CN404", "scorer": "A", "read_depth": "full", "first_public": "2017-10-03", "first_public_basis": "date of House Judiciary subcommittee hearing and written statement",
+  "claims": [
+    {"id": "C1", "ref": "CL-1569", "use": "historical basis: Section 230 fixed the Stratton Oakmont rule that moderation creates liability"},
+    {"id": "C2", "text": "Section 230 immunity is eroding: courts denied full immunity in 14 of 27 opinions in July 2015-June 2016, against full immunity in nearly all of 10 opinions around 2001", "kind": "statistic",
+     "use": "shows immunity is not absolute and courts already narrow it, so a targeted change is not a break with the law",
+     "verdict": "fits", "note": "author's own case review; his working paper gives the early window as 2001-2002 and counts two IP cases outside 230, a minor slip",
+     "sources": [{"url": "https://blogs.oii.ox.ac.uk/ipp-conference/sites/ipp/files/documents/Twenty%2520Years%2520of%2520Intermediary%2520Immunity.pdf", "title": "Kosseff, Twenty Years of Intermediary Immunity: the U.S. Experience", "date": "2016", "stance": "supports", "read": true},
+                 {"url": "https://journals.library.columbia.edu/index.php/stlr/article/view/4011", "title": "Kosseff, The Gradual Erosion of the Law that Shaped the Internet (Columbia STLR)", "date": "2017", "stance": "supports", "read": false}]},
+    {"id": "C3", "ref": "CL-2579", "use": "the hard case (Doe v. Backpage) that motivates a trafficking carve-out"},
+    {"id": "C4", "text": "The Senate Permanent Subcommittee on Investigations found in January 2017 that Backpage knowingly edited ads to conceal child sex trafficking", "kind": "empirical",
+     "use": "shows Backpage's conduct went beyond neutral hosting, undermining the case for immunity",
+     "verdict": "fits", "note": "PSI staff report and hearing (10 Jan 2017) describe automated deletion of words like 'teen' and 'Lolita'; a congressional finding, not a court finding",
+     "sources": [{"url": "https://www.govinfo.gov/content/pkg/CHRG-115shrg24401/html/CHRG-115shrg24401.htm", "title": "Senate Hearing 115-6, Backpage.com's Knowing Facilitation of Online Sex Trafficking", "date": "2017-01-10", "stance": "supports", "read": true}]},
+    {"id": "C5", "text": "The modern US internet of user-generated platforms traces back to Section 230; without it firms would avoid hosting or moderating user content", "kind": "causal",
+     "use": "the reason any amendment must be narrow",
+     "verdict": "fits", "note": "a counterfactual, contested, but supported by comparative work crediting US intermediary-liability law for Silicon Valley's lead; the testimony itself concedes amendment would not shut the internet down",
+     "sources": [{"url": "https://scholarlycommons.law.emory.edu/elj/vol63/iss3/3/", "title": "Chander, How Law Made Silicon Valley (Emory LJ 63)", "date": "2014", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Chander, How Law Made Silicon Valley", "url": "https://scholarlycommons.law.emory.edu/elj/vol63/iss3/3/", "date": "2014", "relation": "earlier argument that US intermediary-liability law made its platform industry; the testimony adds the case history and a trafficking-specific reform frame", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Citron and Wittes, The Internet Will Not Break: Denying Bad Samaritans Section 230 Immunity", "url": "", "date": "2017", "relation": "contemporaneous proposal to narrow immunity for bad actors via a reasonableness condition; the testimony prefers a knowledge standard over negligence", "found_by": "vocabulary"},
+    {"id": "P3", "title": "DMCA s.512 notice-and-takedown (statute)", "url": "", "date": "1998", "relation": "earlier knowledge-triggered intermediary liability model, close to the testimony's actual-knowledge carve-out", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Knowledge-based trafficking carve-out from platform immunity", "description": "Narrow, nationally uniform exception to Section 230 for platforms that knowingly facilitate sex trafficking, with an actual-knowledge mens rea, reporting and takedown duties and restitution, avoiding negligence standards", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0493", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-1757", "kind": "case", "apt": true, "note": "shows notice-based liability was rejected for scale and chilling reasons"},
+    {"id": "A2", "ref": "PR-1885", "kind": "case", "apt": true, "note": "court-made narrowing where a site helps create unlawful content"},
+    {"id": "A3", "ref": "PR-1501", "kind": "institution", "apt": true, "note": "voluntary platform-NCMEC-law enforcement cooperation on child abuse imagery as a model for trafficking"},
+    {"id": "A4", "name": "Delfi AS v. Estonia (ECtHR 2015)", "kind": "case", "apt": true, "note": "European contrast where a news site was held liable for user comments; misattributed to the CJEU in the text but the footnote is correct"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-1550", "resolved": true, "raised_by_paper": true, "how": "requires actual knowledge, rejects recklessness and negligence standards, targets only knowing facilitation"},
+    {"id": "O2", "ref": "OB-2071", "resolved": true, "raised_by_paper": true, "how": "recommends letting victims and states sue or prosecute knowing platforms, with restitution"},
+    {"id": "O3", "text": "A carve-out enforced by 50 states would create a patchwork of inconsistent platform liability rules", "resolved": true, "raised_by_paper": true, "how": "proposes one national standard modelled on the SAVE Act"},
+    {"id": "O4", "text": "Platform liability displaces trafficking ads to offshore or dark-web sites, making victims harder to find and harming sex workers", "resolved": false, "raised_by_paper": true, "how": "notes the dark web and calls for law-enforcement funding, but does not weigh displacement"},
+    {"id": "O5", "ref": "OB-2079", "resolved": false, "raised_by_paper": false, "how": "compliance and litigation costs for small platforms not discussed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Section 230 is a statutory privilege, not a constitutional guarantee.", "where": "moving forward"},
+    {"id": "Q2", "text": "Recklessness or negligence standards for user-generated content could create great uncertainty.", "where": "recommendations"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A careful synthesis of the liability case history and earlier arguments that the law made US platforms (Chander), with a knowledge-based carve-out close to the DMCA model; its own contribution is the erosion data and the calibrated drafting principles.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Rich, apt anchoring in the leading cases, the PhotoDNA/NCMEC cooperation model and a European comparison.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Concrete drafting principles: actual-knowledge mens rea, reporting and takedown, restitution, a national standard with a named model statute, plus non-liability measures.", "refs": ["K1", "Q2", "O3"]},
+    "resilience": {"score": 3, "reason": "Answers over-removal, victim remedy and patchwork concerns, but leaves displacement to darker venues and the incumbent-advantage objection open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Measured legal testimony, numbered sections, case-by-case narrative, explicit neutrality on bills; no rhetorical flourish."}
+}

@@ -1,0 +1,44 @@
+{
+  "source_id": "CN101", "scorer": "A", "read_depth": "full", "first_public": "2019-09", "first_public_basis": "NBER Working Paper 26296, September 2019",
+  "claims": [
+    {"id": "C1", "ref": "CL-0767", "use": "Motivating example: a few hundred thousand app users revealed data on tens of millions (paper cites 50M+)"},
+    {"id": "C2", "ref": "CL-2255", "use": "Core premise: one user's shared data reveals information about correlated others"},
+    {"id": "C3", "text": "Users say they value privacy yet give away their data for small compensation (privacy paradox)", "kind": "empirical", "use": "Used to argue that low observed data prices reflect depressed prices from others' sharing, not low privacy value",
+     "verdict": "fits", "note": "MIT field experiment found small incentives sharply raise disclosure despite stated privacy preferences",
+     "sources": [{"url": "https://siepr.stanford.edu/publications/working-paper/digital-privacy-paradox-small-money-small-costs-small-talk", "title": "Athey, Catalini, Tucker, The Digital Privacy Paradox: Small Money, Small Costs, Small Talk", "date": "2017-09", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Choi, Jeon, Kim, Privacy and personal data collection with information externalities (J. Public Economics 173)", "url": "https://econpapers.repec.org/RePEc:eee:pubeco:v:173:y:2019:i:c:p:113-124", "date": "2019-05", "relation": "Already shows monopoly data controllers collect too much personal data because sharing users reveal non-users; the source adds heterogeneous privacy values, price depression, competition results and a de-correlation mediator. Cited and engaged.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Fairfield and Engel, Privacy as a Public Good (Duke Law Journal)", "url": "", "date": "2015", "relation": "Frames privacy as a public good with spillovers from each person's disclosure; source formalises the externality and its price effect. Cited.", "found_by": "snowball"},
+    {"id": "P3", "title": "MacCarthy, New Directions in Privacy: Disclosure, Unfairness and Externalities", "url": "", "date": "2010", "relation": "Early statement that disclosure creates negative externalities on others; source provides an equilibrium model. Cited.", "found_by": "snowball"},
+    {"id": "P4", "title": "Varian, Economic aspects of personal privacy", "url": "", "date": "2009", "relation": "Argues markets may yield too little information flow; source argues the opposite via externalities. Cited and engaged.", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Data externality price depression (too much data)", "description": "When users' data are correlated, each user's sharing reveals others, which lowers what the platform must pay for anyone's data and leads to excessive data sharing and possibly negative welfare from data markets", "relation": "proposes"},
+    {"id": "K2", "name": "De-correlation data mediation", "description": "A trusted mediator transforms each user's data to strip the part correlated with others before passing it to platforms, so sharing reveals only the user's own information and surplus stays non-negative", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0470", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0836", "apt": true, "note": "Friends-data leakage is a direct instance of the data externality modelled"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Data markets produce too little data, not too much, because data are non-rival and under-shared", "resolved": true, "raised_by_paper": true, "how": "Shows that when users' data are correlated, the leakage externality pushes equilibrium sharing above the efficient level"},
+    {"id": "O2", "text": "Low prices paid for personal data show that most users place little value on privacy", "resolved": true, "raised_by_paper": true, "how": "Model shows prices are depressed by others' sharing, so low prices are consistent with high privacy values"},
+    {"id": "O3", "text": "Competition between platforms will discipline excessive data collection", "resolved": true, "raised_by_paper": true, "how": "Section 4 shows competition does not remove, and can add, inefficiency"},
+    {"id": "O4", "text": "A de-correlating data mediator must itself be trusted and cannot stop sharing that bypasses it", "resolved": false, "raised_by_paper": true, "how": "Named as open; no governance design for the mediator"},
+    {"id": "O5", "text": "Results rest on Gaussian types, squared-error privacy loss and a monopoly baseline with no empirical calibration, so the size of the welfare loss is unknown", "resolved": false, "raised_by_paper": false, "how": ""}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the data externalities depress the price of data", "where": "Abstract"},
+    {"id": "Q2", "text": "shutting down data markets improves (utilitarian) welfare", "where": "Results (Corollary 2)"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "The core over-collection result from information externalities appears months earlier in Choi, Jeon and Kim; the price-depression result, competition analysis and de-correlation mediator are genuine additions but extend rather than found the idea.", "refs": ["P1", "P2", "K1", "K2"]},
+    "anchoring": {"score": 3, "reason": "Anchored mainly in formal theory and the economics literature, with one apt real case (Cambridge Analytica friends data); few working institutional precedents for the remedies.", "refs": ["A1", "P4"]},
+    "mechanism": {"score": 4, "reason": "A fully specified equilibrium model that links correlation, prices and welfare, with formal remedies (personalised taxes, de-correlation) whose effects are proved; implementation of the mediator is left open.", "refs": ["K2", "Q1", "O4"]},
+    "resilience": {"score": 3, "reason": "Resolves the main rival views (too little data, low privacy value, competition) within the model, but leaves mediator trust open and does not address that conclusions depend on stylised Gaussian assumptions.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Formal economic theory: dense propositions and proofs, plain prose in introduction, no rhetorical flourish."}
+}

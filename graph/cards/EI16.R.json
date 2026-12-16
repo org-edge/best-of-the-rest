@@ -1,0 +1,216 @@
+{
+ "source_id": "CN307",
+ "scorer": "R",
+ "read_depth": "full",
+ "first_public": "2018-09-06",
+ "first_public_basis": "National Academies report release date (prepublication)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1044",
+   "use": "Foreign targeting of election infrastructure motivates the whole report"
+  },
+  {
+   "id": "C2",
+   "text": "In 2016 attackers ran SQL-injection queries against Illinois's voter registration system about 5 times per second and accessed tens of thousands of records",
+   "kind": "precedent",
+   "use": "Shows registration databases are a live attack surface, grounding recommendations 4.1-4.4",
+   "verdict": "fits",
+   "note": "Illinois SBE report to Senate Intelligence: queries from June 2016, about 90,000 records accessed, site taken offline",
+   "sources": [
+    {
+     "url": "https://www.intelligence.senate.gov/sites/default/files/documents/os-ssandvoss-062117_0.pdf",
+     "title": "Illinois SBE, Illinois Voter Registration System breach report (Senate Intelligence testimony materials)",
+     "date": "2017-06-21",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-1183",
+   "use": "RLAs need only hundreds of ballots and are practical (Colorado 2017), supporting the mandate before certification"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0791",
+   "use": "Basis for rejecting internet return of marked ballots"
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0800",
+   "use": "Paper ballots are needed because only a voter-verified record allows outcome audits"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Rivest & Wack, On the notion of 'software independence' in voting systems",
+   "url": "https://nist.gov/system/files/si-in-voting.pdf",
+   "date": "2006-07-28",
+   "relation": "Supplies the software-independence rationale for paper ballots the report adopts",
+   "source_ref": "CN306",
+   "found_by": "graph"
+  },
+  {
+   "id": "P2",
+   "title": "Lindeman & Stark, A Gentle Introduction to Risk-Limiting Audits (IEEE Security & Privacy)",
+   "url": "",
+   "date": "2012",
+   "relation": "RLA method the report recommends mandating",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "National Research Council, Asking the Right Questions About Electronic Voting",
+   "url": "",
+   "date": "2006",
+   "relation": "Earlier Academies study of e-voting trade-offs; the 2018 report moves to firm recommendations after 2016",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0399",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0385",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0386",
+   "relation": "describes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0086",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0650",
+   "apt": true,
+   "note": "Statewide RLA pilot shows mandate is feasible"
+  },
+  {
+   "id": "A2",
+   "name": "Illinois voter registration system breach (2016)",
+   "kind": "case",
+   "apt": true,
+   "note": "Demonstrated attack on registration data"
+  },
+  {
+   "id": "A3",
+   "name": "ERIC cross-state voter-list matching",
+   "kind": "institution",
+   "apt": true,
+   "note": "Working model for registration-list maintenance"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-1893",
+   "apt": true,
+   "note": "Paperless DREs versus paper-based systems"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-1281",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledges little evidence voters check BMD printouts; calls for research"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1284",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Finds internet voting's risks outweigh convenience; E2E-V necessary but not sufficient"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0875",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Keeps BMDs for accessibility but separates marking from tabulation and requires voter review"
+  },
+  {
+   "id": "O4",
+   "text": "Replacing paperless equipment and running audits costs well over $1 billion that states and counties lack",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls for sustained federal funding without a mechanism to secure it"
+  },
+  {
+   "id": "O5",
+   "text": "Decentralised administration leaves small jurisdictions without IT staff to implement security and audits",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Recommends training and curricula; capacity gap remains"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "States should mandate risk-limiting audits prior to the certification of election results.",
+   "where": "Recommendation 5.8"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Consolidates established expert positions (software independence, paper ballots, RLAs, no internet voting) into authoritative recommendations; little new in idea terms.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Recommendations rest on apt working precedents: Colorado RLAs, ERIC, paper-based systems, and documented 2016 attacks.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Specific, dated, actor-assigned recommendations (paper by 2020, RLAs before certification, EAC/NIST funding, data formats) with a tested audit method; funding and BMD verification left to research.",
+   "refs": [
+    "Q1",
+    "K1",
+    "C3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers internet-voting and accessibility objections but leaves BMD verification, funding and local capacity open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Consensus-report style: findings and numbered recommendations per chapter, cautious and comprehensive."
+ },
+ "source": "EI16",
+ "note": " Second rating: scored as CN307, a duplicate entry of EI16."
+}

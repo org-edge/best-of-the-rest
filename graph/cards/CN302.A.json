@@ -1,0 +1,48 @@
+{
+  "source_id": "CN302", "scorer": "A", "read_depth": "full",
+  "first_public": "2017-07", "first_public_basis": "F1000Research version 1 (read version 3, 2017-11-29)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0613", "use": "Unreliability of traditional review motivates the search for alternatives"},
+    {"id": "C2", "text": "About 20% of biomedical researchers perform 70-95% of peer reviews", "kind": "statistic", "use": "Shows review burden is concentrated and the system is strained",
+     "verdict": "fits", "note": "Kovanis et al. 2016: 20% of researchers performed 69-94% of reviews",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104353", "title": "Kovanis et al., The Global Burden of Journal Peer Review in the Biomedical Literature, PLOS ONE", "date": "2016-11-10", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "After Behavioral Ecology adopted double-blind review in 2001, accepted papers with female first authors rose significantly while a comparable single-blind journal saw no rise", "kind": "empirical", "use": "Main evidence that single-blind review carries gender bias that blinding fixes",
+     "verdict": "overstated", "note": "Webb et al. 2008 re-analysis found similar rises in single-blind ecology journals; Nature withdrew the bias inference in 2008; not mentioned",
+     "sources": [{"url": "https://www.nature.com/articles/453711c", "title": "Nature correction: Working double-blind (Nature 453, 711)", "date": "2008-06", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Priem & Hemminger, Decoupling the scholarly journal", "url": "https://www.frontiersin.org/articles/10.3389/fncom.2012.00019/full", "date": "2012-04", "relation": "Unbundled journal functions with a market of review services; source surveys how social platforms could deliver the review function", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Kriegeskorte, Open evaluation: a vision for entirely transparent post-publication peer review and rating for science", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3473231", "date": "2012-10-17", "relation": "Already proposed open post-publication ratings with reviewer reputation; source adds Reddit/Stack Exchange/GitHub-style moderation and versioning", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0311", "relation": "extends"},
+    {"id": "K2", "ref": "K-0289", "relation": "describes"},
+    {"id": "K3", "name": "Hybrid community peer-review platform (social web model)", "description": "A journal-independent review platform combining Stack Exchange-style reputation, Reddit-style elected moderation, GitHub-style versioned issue review and ORCID-verified identity, with reviews issued DOIs", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0473", "apt": true, "note": "Preprint servers as base layer"},
+    {"id": "A2", "ref": "PR-0467", "apt": true, "note": "Working open post-publication review"},
+    {"id": "A3", "ref": "PR-1565", "apt": true, "note": "Community moderation models the platform borrows; apt as governance analogy, though not for expert judgement"},
+    {"id": "A4", "name": "Journal of Open Source Software (GitHub issue-based review)", "kind": "institution", "apt": true, "note": "Working open, versioned, issue-based review"},
+    {"id": "A5", "name": "PLOS article ratings and comments (low engagement)", "kind": "case", "apt": true, "note": "Cautionary case: 0.06 ratings and 0.15 comments per article"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0655", "resolved": false, "raised_by_paper": true, "how": "Names the build-it-and-they-will-come fallacy and need for a critical mass; no answer beyond community-led development"},
+    {"id": "O2", "ref": "OB-0748", "resolved": false, "raised_by_paper": true, "how": "Gaming and rich-get-richer popularity are named; moderation and verified identity suggested but not shown to work"},
+    {"id": "O3", "ref": "OB-0629", "resolved": false, "raised_by_paper": true, "how": "Retaliation fears discussed with options but no resolution"},
+    {"id": "O4", "ref": "OB-0632", "resolved": false, "raised_by_paper": false, "how": "Platform funding is touched on only as a warning against monetisation"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "We already have the technology we need.", "where": "Section 4.4"},
+    {"id": "Q2", "text": "a novel hybrid platform model", "where": "Abstract"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Post-publication open evaluation with reviewer reputation was proposed by Kriegeskorte (2012) and decoupling by Priem & Hemminger (2012); the source's contribution is a broad survey and a synthesis mapping social-web mechanisms onto review.", "refs": ["P1", "P2", "K3"]},
+    "anchoring": {"score": 4, "reason": "Rich, mostly apt working precedents (preprint servers, F1000Research, JOSS, community moderation), including a cautionary engagement case.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 3, "reason": "Platform components (moderation, reputation, identity, versioning, DOIs) are sketched, but incentives to participate, funding and a pilot path are missing.", "refs": ["K3", "O1", "O4"]},
+    "resilience": {"score": 2, "reason": "Candidly lists participation, gaming and retaliation problems but resolves none.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Long multi-author review with many sections and examples; neutral, survey-like, occasional rallying statements."}
+}

@@ -1,0 +1,208 @@
+{
+ "source_id": "CN110",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2020-10",
+ "first_public_basis": "arXiv 2010.15581 v1, 22 Oct 2020",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Since deep learning took off in 2012, large tech firms and elite universities have increased their presence at top AI conferences while mid- and lower-tier universities lost ground",
+   "kind": "empirical",
+   "use": "Central empirical finding behind 'de-democratization'",
+   "verdict": "fits",
+   "note": "Consistent with independent work showing private-sector AI research concentrating on compute-heavy deep learning; the paper's own tier estimates are reported inconsistently (about -14 vs -8 for QS 201-300)",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2009.10385v1",
+     "title": "Klinger, Mateos-Garcia, Stathoulopoulos, A narrowing of AI research?",
+     "date": "2020-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The divergence is caused by unequal access to compute (a 'compute divide') created by GPU-based deep learning",
+   "kind": "causal",
+   "use": "Causal story that justifies a public research cloud as the remedy",
+   "verdict": "overstated",
+   "note": "Compute is measured only as an aggregate frontier trend, not organisation-level access; the talent channel (AI faculty leaving for industry, rising sharply in the same years) is a rival explanation the design does not separate",
+   "sources": [
+    {
+     "url": "https://www.simon.rochester.edu/blog/deans-corner/brain-drain",
+     "title": "Simon Business School, The AI brain drain (Gofman and Jin)",
+     "date": "2019",
+     "stance": "contradicts",
+     "read": true
+    },
+    {
+     "url": "https://openai.com/index/ai-and-compute",
+     "title": "OpenAI, AI and Compute",
+     "date": "2018-05",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Compute used in the largest AI training runs grew more than 300,000-fold from 2012 to 2018, doubling about every 3.4 months",
+   "kind": "statistic",
+   "use": "Measure of compute intensity used in the fixed-effects compute analysis",
+   "verdict": "fits",
+   "note": "Matches the OpenAI analysis the paper uses",
+   "sources": [
+    {
+     "url": "https://openai.com/index/ai-and-compute",
+     "title": "OpenAI, AI and Compute",
+     "date": "2018-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Klinger, Mateos-Garcia, Stathoulopoulos, A narrowing of AI research?",
+   "url": "https://arxiv.org/abs/2009.10385v1",
+   "date": "2020-09",
+   "relation": "A month earlier, shows private-sector AI research is less diverse, more compute-heavy and more influential; the source adds a causal design around 2012 and the university-tier divide. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Gofman and Jin, Artificial Intelligence, Education, and Entrepreneurship (AI brain drain)",
+   "url": "https://www.simon.rochester.edu/blog/deans-corner/brain-drain",
+   "date": "2019",
+   "relation": "Documents industry hiring of AI faculty as a channel of concentration; source cites it but does not test talent against compute. Cited but not engaged.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Paula Stephan, How Economics Shapes Science",
+   "url": "",
+   "date": "2012",
+   "relation": "Equipment costs and funding stratify who can do science (cumulative advantage); source applies this to GPUs in AI. Cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Besiroglu et al., The Compute Divide in Machine Learning",
+   "url": "",
+   "date": "2024-01",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Compute divide (de-democratization of AI research)",
+   "description": "Unequal access to large-scale compute stratifies who can do frontier AI research, concentrating knowledge production in big tech firms and elite universities",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0123",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "2012 ImageNet win by GPU-trained AlexNet as an exogenous shock",
+   "kind": "case",
+   "apt": true,
+   "note": "Widely recognised turning point to compute-heavy deep learning; reasonable event for the design"
+  },
+  {
+   "id": "A2",
+   "name": "Proposed US National Research Cloud / NAIRR (2020 legislation)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Live policy proposal that the remedy maps onto"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Rising firm presence may reflect firms choosing to publish more, not a compute advantage",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as possible overstatement in later years; not tested"
+  },
+  {
+   "id": "O2",
+   "text": "University rankings shift over time, so tier assignments may bias estimates",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Robustness checks with 2011 QS and US News rankings"
+  },
+  {
+   "id": "O3",
+   "text": "Migration of AI faculty and students to industry, not compute, may drive the divergence",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Talent literature is cited but no test separates talent from compute"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0264",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "A national research cloud built on commercial cloud may reproduce dependence; not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "rather than the democratization of AI, we observe a concentration of knowledge production",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "First causal study tying the university-tier divide in AI publishing to deep learning's compute demands and naming the compute divide; Klinger et al. had shown private-sector narrowing just before.",
+   "refs": [
+    "P1",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "A credible shock event and a live policy proposal, but few parallels from other fields of big science.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "The remedy is a one-line call for a national research cloud and public datasets with no design.",
+   "refs": [
+    "A2",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Handles ranking drift, but the talent explanation and dependence of a public cloud on hyperscalers are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Standard empirical social-science preprint; measured, with a few punchy framing lines ('haves and have-nots')."
+ }
+}

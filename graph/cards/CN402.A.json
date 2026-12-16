@@ -1,0 +1,43 @@
+{
+  "source_id": "CN402", "scorer": "A", "read_depth": "full", "first_public": "2013-01-06", "first_public_basis": "GDS blog post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-1816", "use": "statistics that show policy work crowds out delivery in Whitehall"},
+    {"id": "C2", "ref": "CL-0776", "use": "evidence that building a minimum viable product beat policy-then-procurement for GOV.UK"},
+    {"id": "C3", "text": "The 2009 Public Administration Select Committee found UK policymaking hurried and insufficiently informed by practical and delivery experience", "kind": "empirical",
+     "use": "external authority for the claim that the policy process neglects delivery",
+     "verdict": "fits", "note": "PASC 'Good Government' (June 2009) criticised initiative overload and called for weight on operational and delivery skills; the post's paraphrase is fair",
+     "sources": [{"url": "https://webtest.parliament.uk/business/news/news-by-year/2009/06/report-on-good-government", "title": "PASC report on Good Government (news release)", "date": "2009-06-18", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Directgov 2010 and beyond: revolution not evolution (Martha Lane Fox)", "url": "https://gov.uk/government/publications/directgov-2010-and-beyond-revolution-not-evolution-a-report-by-martha-lane-fox", "date": "2010-11", "relation": "proposed the central digital unit, digital by default and a single domain; the post reframes the follow-through as a strategy of delivery", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Instruction to Deliver (Michael Barber), on the Prime Minister's Delivery Unit", "url": "", "date": "2007", "relation": "earlier UK doctrine that the centre should focus on delivery over policy announcements; the post adds iterative software build and user need", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Implementation (Pressman and Wildavsky)", "url": "", "date": "1973", "relation": "classic finding that policy fails in implementation; the post's diagnosis of policy-delivery separation restates it for digital services", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0495", "relation": "extends"},
+    {"id": "K2", "ref": "K-0743", "relation": "describes"},
+    {"id": "K3", "ref": "K-0761", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0685", "kind": "institution", "apt": true, "note": "the post's own delivery record (GOV.UK alpha, beta, launch) is its main anchor"},
+    {"id": "A2", "ref": "PR-0607", "kind": "case", "apt": true, "note": "replacing Directgov and Business Link with GOV.UK by MVP rather than procurement"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Delivery so far is mainly publishing websites, not the harder transactional services where policy and legacy systems bite", "resolved": false, "raised_by_paper": false, "how": "raised by a commenter; the post lists 2013 transaction plans but no evidence they will work"},
+    {"id": "O2", "ref": "OB-1141", "resolved": false, "raised_by_paper": false, "how": "not addressed; agile iteration at scale is assumed to work"},
+    {"id": "O3", "text": "Policy officials and incumbent suppliers will resist a delivery-led centre because it exposes them and cuts lock-in", "resolved": false, "raised_by_paper": true, "how": "named as a threat; answer is only continued delivery and political backing"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the strategy was flawless, but I couldn't get anything done", "where": "earlier digital leaders, middle"},
+    {"id": "Q2", "text": "The strategy is delivery. Again.", "where": "title"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A sharp reframing for digital government of older delivery and implementation doctrine (Barber, Pressman and Wildavsky) and of Lane Fox's proposals; the user-need, MVP-first twist is the new part.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Anchored in GDS's own 2011-12 record and the GOV.UK replacement, which are apt but self-reported and single-case.", "refs": ["A1", "A2", "C2"]},
+    "mechanism": {"score": 2, "reason": "The mechanism is a slogan plus a delivery timeline: deliver iteratively to user need. It does not say how policy and delivery are to be joined, funded or governed.", "refs": ["Q2", "K1"]},
+    "resilience": {"score": 2, "reason": "Names resistance from policymakers and suppliers but resolves no objection; the harder transactional and scale problems are left open.", "refs": ["O1", "O2", "O3"]}
+  },
+  "style": {"description": "Short, punchy blog post; insider voice, lists and a milestone timeline, quotable lines, British spelling."}
+}

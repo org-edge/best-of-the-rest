@@ -6,10 +6,11 @@ Writes, for every leaf topic: OUT_DIR/topics/<topic>.md, and OUT_DIR/data/<topic
 plus OUT_DIR/README.md (index) and OUT_DIR/data/{sources,works,people}.csv.
 Scores are read from stored scorecards; nothing here changes a score.
 """
-import csv, json, os, re, sqlite3, sys, collections
+import glob, csv, json, os, re, sqlite3, sys, collections
 
 IDEA, HOW, EVID, HIDDEN_TIER = 3.75, 3.5, 4, 2
-RUNNER_IDEA, RUNNER_HOW = 3.5, 3  # runners-up: on a par with the median canon work (idea 3.5)
+RUNNER_IDEA, RUNNER_HOW = 3.5, 3
+SUM_COV, SUM_MAX = 0.20, 3  # v5 best summaries  # runners-up: on a par with the median canon work (idea 3.5)
 CANON_MIN, CANON_MAX, PROT_MAX = 10, 20, 12
 CLASSES = [("complete", "Complete: idea, how and evidence"),
            ("needs evidence", "Needs evidence: the idea and the how are there; key claims don't hold up yet"),
@@ -69,6 +70,25 @@ def build(gdir, out, ann_path=None):
     for w, name in q(con, "SELECT a.work, p.name FROM authored a JOIN people p ON p.id=a.person"): authors[w].append(name)
     publisher = {w: n for w, n in q(con, "SELECT b.work, i.name FROM published_by b JOIN institutions i ON i.id=b.institution")}
     index_rows = []
+    # ---- v6 collections
+    colls = {}
+    for cid, kind, ctitle, mw, ctopic, cfp in q(con, "SELECT id, kind, title, main_work, topic, first_public FROM collections"):
+        items = q(con, "SELECT item, role, first_public, url, label FROM collection_items WHERE collection=? ORDER BY first_public", cid)
+        colls[cid] = dict(kind=kind, title=ctitle, main=mw, topic=ctopic, fp=cfp,
+                          texts=[i for i, r, *_ in items if r == "author-text"], about=[(u, lab) for i, r, f, u, lab in items if r == "about"])
+    coll_by_main = {c["main"]: cid for cid, c in colls.items() if c["main"]}
+    # ---- v5 coverage (merged works counted once; a piece's own entry excluded)
+    mp = os.path.join(gdir, "work_merges.json"); wmap = json.load(open(mp)) if os.path.exists(mp) else {}
+    cov = {}
+    for src_, top_, kind_, iid, st in q(con, "SELECT source, topic, item_kind, item_id, status FROM coverage WHERE scorer='A'"):
+        iid = wmap.get(iid, iid)
+        if kind_ == "canon" and iid == src_: continue
+        d = cov.setdefault((src_, top_), {}); k = (kind_, iid)
+        d[k] = "fair" if st == "fair" or d.get(k) == "fair" else st
+    is_sum = {}
+    for f in glob.glob(os.path.join(gdir, "cards", "*.cov.A.json")):
+        try: cj = json.load(open(f)); is_sum[(cj["source"], cj["topic"])] = (bool(cj.get("is_summary")), cj.get("kind", ""), cj.get("note", ""))
+        except Exception: pass
 
     def byline(w):
         a = authors.get(w) or []
@@ -84,7 +104,8 @@ def build(gdir, out, ann_path=None):
 
     for t in leaves:
         srcs = topic_sources(con, t)
-        scored = [s for s in srcs if s in main]
+        collids = {r[0] for r in q(con, 'SELECT id FROM collections')}
+        scored = [s for s in srcs if s in main and s not in collids]
         prim = {s for (s,) in q(con, "SELECT source FROM source_topics WHERE topic=? AND is_primary=1", t)}
         # ---- canon: works cited as prior work by the most distinct pieces in this topic, plus widely read scanned pieces
         cites = collections.Counter(); citers = collections.defaultdict(set)
@@ -164,13 +185,48 @@ def build(gdir, out, ann_path=None):
         L.append("| Work | By | Year | Idea | How | Evidence | Why it's here |\n|---|---|---|---|---|---|---|")
         for w in canon:
             i = h = e = "–"
-            if w in main: i, h, e = (f"{x:g}" for x in axes(con, main[w]))
             src_ = []
             if w in exp: src_.append("on 2+ expert reading lists")
             if cites[w]: src_.append(f"cited by {cites[w]} pieces")
-            why = ann.get(w, {}).get("summary") or ("; ".join(src_) if src_ else "widely read")
+            if w in main: i, h, e = (f"{x:g}" for x in axes(con, main[w]))
+            elif w in coll_by_main:
+                C = colls[coll_by_main[w]]
+                yrs = sorted({(srcinfo[x][4] or "")[:4] for x in C["texts"] if x in srcinfo} - {""})
+                if coll_by_main[w] in main:
+                    i, h, e = (f"{x:g}" for x in axes(con, main[coll_by_main[w]]))
+                    src_.append(f"cited but not available for analysis; scored as a collection from {len(C['texts'])} author text(s) ({', '.join(yrs)}): "
+                                + "; ".join(link(x) for x in C["texts"] if x in work))
+                else:
+                    src_.append("cited but not available for analysis; author's own open text(s): " + "; ".join(link(x) for x in C["texts"] if x in work))
+                if C["about"]: src_.append("about it: " + "; ".join(f"[{lab}]({u})" for u, lab in C["about"]))
+            else:
+                src_.append("cited but not available for analysis")
+            why = ann.get(w, {}).get("summary") or "; ".join(src_)
             y = (work[w][2] or "")[:4]
             L.append(f"| {cell(link(w))} | {cell(byline(w))} | {y} | {i} | {h} | {e} | {cell(why)} |")
+        # ---- v5 best summaries
+        sums = []
+        for (src_, top_), d in cov.items():
+            if top_ != t or src_ not in main: continue
+            ok, kind_, note_ = is_sum.get((src_, top_), (False, "", ""))
+            if not ok: continue
+            fair = sum(1 for v in d.values() if v == "fair"); mis = sum(1 for v in d.values() if v == "misrepresented")
+            share = fair / len(d) if d else 0
+            ia, ha, ea = axes(con, main[src_])
+            if share >= SUM_COV and mis <= 1 and ea >= 4 and main[src_] not in flagged:
+                sums.append((share, src_, fair, len(d), ea, kind_))
+        sums.sort(reverse=True)
+        L.append("\n## Best summaries: start here\n\nReviews, handbooks and overviews that lay out this field's main works, ideas and unanswered objections fairly. "
+                 "Coverage is the share of the topic's field map (its canon, main ideas and main objections) that the piece represents accurately. "
+                 "A summary's own idea and how scores aren't the point here, so they aren't shown.\n")
+        if sums:
+            L.append("| Piece | By | Year | Coverage | Evidence | Kind |\n|---|---|---|---|---|---|")
+            for share, src_, fair, n, ea, kind_ in sums[:SUM_MAX]:
+                y = (srcinfo[src_][4] or "")[:4]
+                L.append(f"| {cell(link(src_))} | {cell(byline(src_))} | {y} | {share:.0%} ({fair}/{n}) | {ea:g} | {cell(kind_)} |")
+            L.append("")
+        else:
+            L.append("None found yet.\n")
         L.append("\n## Hidden gems, by what each needs next\n\nStrong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, claps or citations.\n")
         any_gem = False
         for key, label in CLASSES:
@@ -191,6 +247,27 @@ def build(gdir, out, ann_path=None):
                 L.append(f"| {cell(link(s))} | {cell(byline(s))} | {y} | {i:g} | {h:g} | {e:g} |")
             L.append("")
         else: L.append("None yet.\n")
+        tc = [cid for cid, C in colls.items() if C["topic"] == t]
+        if tc:
+            L.append("## Collections\n\nArguments that live in more than one text by the same author: a book that couldn't be read plus the author's own open texts on it, "
+                     "or a series of closely related posts. The collection is scored once as one argument; each text keeps its own score.\n")
+            L.append("| Collection | By | Idea | How | Evidence | Texts (own scores) |\n|---|---|---|---|---|---|")
+            for cid in sorted(tc, key=lambda x: colls[x]["title"]):
+                C = colls[cid]
+                i = h = e = "–"
+                if cid in main: i, h, e = (f"{x:g}" for x in axes(con, main[cid]))
+                parts = []
+                if C["kind"] == "closed-main" and C["main"] in work:
+                    parts.append(f"{link(C['main'])}: cited but not available for analysis")
+                for x in C["texts"]:
+                    if x in main and x in work:
+                        a_, b_, c_ = axes(con, main[x]); parts.append(f"{link(x)} ({(srcinfo[x][4] or '')[:4]}; {a_:g}/{b_:g}/{c_:g})")
+                    elif x in work: parts.append(link(x))
+                if C["about"]: parts.append("about it: " + "; ".join(f"[{lab}]({u})" for u, lab in C["about"]))
+                common = [a for a in authors.get(C["texts"][0], []) if all(a in authors.get(x, []) for x in C["texts"])] if C["texts"] else []
+                by = (byline(C["main"]) if C["main"] in work and authors.get(C["main"]) else "") or (", ".join(common[:3]) if common else byline(C["texts"][0]))
+                L.append(f"| {cell(C['title'])} | {cell(by)} | {i} | {h} | {e} | {cell('; '.join(parts))} |")
+            L.append("")
         L.append("## Protagonists\n\nThe people whose work this field's writing cites most, counted by distinct citing pieces. "
                  "Used to find work, never to score it.\n")
         L.append("| Person | Citing pieces | Key works |\n|---|---|---|")

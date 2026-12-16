@@ -2,7 +2,7 @@
 
 Participatory budgeting, deliberative polling, online participation and consultation.
 
-*Part of Democratic innovation. 89 pieces scored. Refresh: annual.*
+*Part of Democratic innovation. 94 pieces scored. Refresh: annual.*
 
 ## Start here: the canon
 
@@ -10,26 +10,36 @@ Works on two or more independent expert reading lists, the works this field's ow
 
 | Work | By | Year | Idea | How | Evidence | Why it's here |
 |---|---|---|---|---|---|---|
-| [A Ladder of Citizen Participation](https://www.maindee.org/uploads/documents/ladder-of-citizen-participation.pdf) | Sherry Arnstein | 1969 | 4 | 2.5 | 3 | on 2+ expert reading lists; cited by 5 pieces |
+| [A Ladder of Citizen Participation](https://www.maindee.org/uploads/documents/ladder-of-citizen-participation.pdf) | Sherry Arnstein | 1969 | 4 | 2.5 | 3 | on 2+ expert reading lists; cited by 10 pieces |
 | [Varieties of Participation in Complex Governance](https://www.hks.harvard.edu/publications/varieties-participation-complex-governance) | Archon Fung | 2006 | 4.5 | 4 | 5 | on 2+ expert reading lists; cited by 7 pieces |
-| [Deepening Democracy: Institutional Innovations in Empowered Participatory Governance](https://ssc.wisc.edu/soc/faculty/pages/wright/Deepening.pdf) | Archon Fung, Erik Olin Wright | 2003 | 4 | 3.5 | 5 | on 2+ expert reading lists; cited by 5 pieces |
+| [Deepening Democracy: Institutional Innovations in Empowered Participatory Governance](https://ssc.wisc.edu/soc/faculty/pages/wright/Deepening.pdf) | Archon Fung, Erik Olin Wright | 2003 | 4 | 3.5 | 5 | on 2+ expert reading lists; cited by 4 pieces |
 | [Experimenting with a Democratic Ideal: Deliberative Polling and Public Opinion](https://doi.org/10.1057/palgrave.ap.5500121) | James Fishkin, Robert Luskin | 2005 | 3 | 3.5 | 3 | on 2+ expert reading lists; cited by 1 pieces |
 | [Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on "America in One Room"](https://knowledge.uchicago.edu/record/14044/files/is-deliberation-an-antidote-to-extreme-partisan-polarization-reflections-on-america-in-one-room.pdf) | James Fishkin, Alice Siu, Larry Diamond et al. | 2021 | 3 | 3.5 | 5 | on 2+ expert reading lists |
 | [Improving Social Well-Being Through New Democratic Institutions](https://doi.org/10.1177/0010414013512601) | Michael Touchton, Brian Wampler | 2014 | 2.5 | 3 | 3 | on 2+ expert reading lists |
-| [A Guide to Participatory Budgeting (ch. 1 in Shah (ed.), Participatory Budgeting)](https://documents1.worldbank.org/curated/en/635011468330986995/pdf/394980REVISED0101OFFICIAL0USE0ONLY1.pdf) | Brian Wampler | 2007 | 3 | 3.5 | 5 | on 2+ expert reading lists; cited by 7 pieces |
-| [Innovative Citizen Participation and New Democratic Institutions](https://oecd-ilibrary.org/governance/innovative-citizen-participation-and-new-democratic-institutions_6bd5ad28-en) | OECD | 2020 | 4 | 4 | 5 | cited by 7 pieces |
-| Arnstein, A Ladder of Citizen Participation | UNECE | 1969 | – | – | – | cited by 5 pieces |
+| [A Guide to Participatory Budgeting (ch. 1 in Shah (ed.), Participatory Budgeting)](https://documents1.worldbank.org/curated/en/635011468330986995/pdf/394980REVISED0101OFFICIAL0USE0ONLY1.pdf) | Brian Wampler | 2007 | 3 | 3.5 | 5 | on 2+ expert reading lists; cited by 6 pieces |
+| [Innovative Citizen Participation and New Democratic Institutions](https://oecd-ilibrary.org/governance/innovative-citizen-participation-and-new-democratic-institutions_6bd5ad28-en) | OECD | 2020 | 4 | 4 | 5 | cited by 8 pieces |
+| Wampler, Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability | Brian Wampler | 2007 | – | – | – | cited by 6 pieces; cited but not available for analysis |
+| [Participation, Activism, and Politics: The Porto Alegre Experiment and Deliberative Democratic Theory](https://www.sup.org/books/sociology/militants-and-citizens) | Gianpaolo Baiocchi | 1999 | 3 | 3.5 | 3 | cited by 2 pieces |
 | [Social Accountability: What Does the Evidence Really Say?](https://accountabilityresearch.org/publication/social-accountability-what-does-the-evidence-really-say-2015/) | Jonathan Fox | 2015 | 3.5 | 3 | 5 | cited by 2 pieces |
-| [Gianpaolo Baiocchi, Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre](https://www.sup.org/books/sociology/militants-and-citizens) | Gianpaolo Baiocchi | 2005 | – | – | – | cited by 4 pieces |
-| [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) | Katherine Levine Einstein, David Glick, Maxwell Palmer | 2019 | – | – | – | cited by 4 pieces |
+| Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre (Baiocchi) | Gianpaolo Baiocchi | 2005 | 3 | 3.5 | 3 | cited by 4 pieces; cited but not available for analysis; scored as a collection from 1 author text(s) (1999): [Participation, Activism, and Politics: The Porto Alegre Experiment and Deliberative Democratic Theory](https://www.sup.org/books/sociology/militants-and-citizens) |
+| [Can AI bring deliberative democracy to the masses?](https://www.law.nyu.edu/sites/default/files/Helen%20Landemore%20Can%20AI%20bring%20deliberative%20democracy%20to%20the%20masses.pdf) | Hélène Landemore | 2022 | 3.5 | 2.5 | 3 | cited by 3 pieces |
 | [When Does ICT-Enabled Citizen Voice Lead to Government Responsiveness?](https://bulletin.ids.ac.uk/index.php/idsbo/article/download/34/html?inline=1) | Tiago Peixoto, Jonathan Fox | 2016 | 3.5 | 3 | 3 | cited by 1 pieces |
+| [Localizing Development: Does Participation Work?](https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f) | Ghazala Mansuri, Vijayendra Rao | 2013 | 4 | 3 | 5 | cited by 1 pieces |
 | [The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil](https://ideas.repec.org/a/eee/wdevel/v53y2014icp94-110.html) | Sónia Gonçalves | 2014 | 3.5 | 3.5 | 3 | cited by 1 pieces |
-| [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy) | Hélène Landemore | 2020 | – | – | – | cited by 3 pieces |
-| [Tessler, Bakker et al., AI can help humans find common ground in democratic deliberation (Science)](https://deepmind.google/research/publications/ai-can-help-humans-find-common-ground-in-democratic-deliberation/) | Michael Henry Tessler, Michiel Bakker, Christopher Summerfield et al. | 2024 | – | – | – | cited by 3 pieces |
-| [Beth Simone Noveck, Wiki Government](https://www.brookings.edu/books/wiki-government/) | Beth Simone Noveck | 2009 | – | – | – | cited by 3 pieces |
-| [William Fischel, The Homevoter Hypothesis](https://www.hup.harvard.edu/books/9780674015951) | William Fischel | 2001 | – | – | – | cited by 3 pieces |
-| [Can AI bring deliberative democracy to the masses? (Landemore)](https://www.law.nyu.edu/sites/default/files/Helen%20Landemore%20Can%20AI%20bring%20deliberative%20democracy%20to%20the%20masses.pdf) | Hélène Landemore | 2022 | – | – | – | cited by 3 pieces |
-| [Localizing Development: Does Participation Work?](https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f) | Ghazala Mansuri, Vijayendra Rao | 2013 | 4 | 3 | 5 | widely read |
+| [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy) | Hélène Landemore | 2020 | 4 | 3 | 3 | cited by 3 pieces; cited but not available for analysis; scored as a collection from 2 author text(s) (2017, 2026): [How to Fix Democracy? Out With the Politicians! (FP Live interview)](https://foreignpolicy.com/2026/03/18/democracy-politics-without-politicians/); [Deliberative Democracy as Open, Not (Just) Representative Democracy](https://amacad.org/sites/default/files/publication/downloads/06_landemore.pdf); about it: [Christopher Kutz, Los Angeles Review of Books (2021)](https://lareviewofbooks.org/article/jazz-not-math-on-helene-landemores-open-democracy-and-chiara-cordellis-the-privatized-state); [Peter Stone, Democratic Theory 11(2) (open access, CC BY) (2024)](https://www.cambridge.org/core/product/11F464FE40CB7C2FCDE2EF1120BAAD6D/core-reader) |
+| [Tessler, Bakker et al., AI can help humans find common ground in democratic deliberation (Science)](https://deepmind.google/research/publications/ai-can-help-humans-find-common-ground-in-democratic-deliberation/) | Michael Henry Tessler, Michiel Bakker, Christopher Summerfield et al. | 2024 | – | – | – | cited by 3 pieces; cited but not available for analysis |
+| [Engaging Citizens: Participatory Budgeting and the Inclusive Governance Movement within the United States](https://ash.harvard.edu/files/ash/files/participatory-budgeting-paper.pdf) | Hollie Russon Gilman | 2016 | 3 | 2.5 | 4 | cited by 2 pieces |
+| [The Life of a Digital Democracy (Plurality ch. 2-2)](https://plurality.net/read/2-2/) | Glen Weyl, Audrey Tang | 2024 | 3 | 2.5 | 3 |  |
+
+## Best summaries: start here
+
+Reviews, handbooks and overviews that lay out this field's main works, ideas and unanswered objections fairly. Coverage is the share of the topic's field map (its canon, main ideas and main objections) that the piece represents accurately. A summary's own idea and how scores aren't the point here, so they aren't shown.
+
+| Piece | By | Year | Coverage | Evidence | Kind |
+|---|---|---|---|---|---|
+| [Innovative Citizen Participation and New Democratic Institutions](https://oecd-ilibrary.org/governance/innovative-citizen-participation-and-new-democratic-institutions_6bd5ad28-en) | OECD | 2020 | 27% (11/41) | 5 | report |
+| [Localizing Development: Does Participation Work?](https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f) | Ghazala Mansuri, Vijayendra Rao | 2012 | 27% (11/41) | 5 | review |
+
 
 ## Hidden gems, by what each needs next
 
@@ -57,43 +67,53 @@ Little-read pieces (fewer than 50 likes or citations, no red flags) with an idea
 | [Artificial Realism](https://informationaldemocracy.substack.com/p/artificial-realism) | Manon Revel | 2026 | 3.5 | 3 | 3 |
 | [A Redesigned Democracy (the Polity and its Auditors)](https://somethingcompletelydifferent2026.substack.com/p/a-redesigned-democracy) | Something Completely Different (Substack) | 2026 | 3.5 | 3 | 3 |
 
+## Collections
+
+Arguments that live in more than one text by the same author: a book that couldn't be read plus the author's own open texts on it, or a series of closely related posts. The collection is scored once as one argument; each text keeps its own score.
+
+| Collection | By | Idea | How | Evidence | Texts (own scores) |
+|---|---|---|---|---|---|
+| Militants and Citizens | Gianpaolo Baiocchi | 3 | 3.5 | 3 | Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre (Baiocchi): cited but not available for analysis; [Participation, Activism, and Politics: The Porto Alegre Experiment and Deliberative Democratic Theory](https://www.sup.org/books/sociology/militants-and-citizens) (1999; 3/3.5/3) |
+| Open Democracy | Hélène Landemore | 4 | 3 | 3 | [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy): cited but not available for analysis; [How to Fix Democracy? Out With the Politicians! (FP Live interview)](https://foreignpolicy.com/2026/03/18/democracy-politics-without-politicians/) (2026; 3/2/3); [Deliberative Democracy as Open, Not (Just) Representative Democracy](https://amacad.org/sites/default/files/publication/downloads/06_landemore.pdf) (2017; 3.5/2.5/3); about it: [Christopher Kutz, Los Angeles Review of Books (2021)](https://lareviewofbooks.org/article/jazz-not-math-on-helene-landemores-open-democracy-and-chiara-cordellis-the-privatized-state); [Peter Stone, Democratic Theory 11(2) (open access, CC BY) (2024)](https://www.cambridge.org/core/product/11F464FE40CB7C2FCDE2EF1120BAAD6D/core-reader) |
+| Wiki Government | Beth Simone Noveck | 4 | 3.5 | 3 | [Beth Simone Noveck, Wiki Government](https://www.brookings.edu/books/wiki-government/): cited but not available for analysis; [Wiki-Government](https://democracyjournal.org/magazine/7/wiki-government) (2007; 4/3.5/3) |
+
 ## Protagonists
 
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
 
 | Person | Citing pieces | Key works |
 |---|---|---|
-| Archon Fung | 14 | [Varieties of Participation in Complex Governance](https://www.hks.harvard.edu/publications/varieties-participation-complex-governance); [Deepening Democracy: Institutional Innovations in Empowered Participatory Governance](https://ssc.wisc.edu/soc/faculty/pages/wright/Deepening.pdf); Mansbridge et al., A systemic approach to deliberative democracy |
-| James Fishkin | 9 | [James Fishkin, Democracy and Deliberation](https://yalebooks.yale.edu/book/9780300051636/democracy-and-deliberation/); Ackerman and Fishkin, Deliberation Day; [Gelauff et al., Achieving parity with human moderators](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003215929-15/achieving-parity-human-moderators-lodewijk-gelauff-liubov-nikolenko-sukolsak-sakshuwong-james-fishkin-ashish-goel-kamesh-munagala-alice-siu) |
-| Brian Wampler | 9 | [A Guide to Participatory Budgeting (ch. 1 in Shah (ed.), Participatory Budgeting)](https://documents1.worldbank.org/curated/en/635011468330986995/pdf/394980REVISED0101OFFICIAL0USE0ONLY1.pdf); [Boulding and Wampler, Voice, Votes, and Resources: Evaluating the Effect of Participatory Democracy on Well-Being](https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html) |
-| Gianpaolo Baiocchi | 8 | [Gianpaolo Baiocchi, Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre](https://www.sup.org/books/sociology/militants-and-citizens); Baiocchi, Participation, Activism and Politics: the Porto Alegre Experiment; Ganuza, Baiocchi and Summers, Conflicts and paradoxes in the rhetoric of participation |
-| Hélène Landemore | 7 | [Can AI bring deliberative democracy to the masses? (Landemore)](https://www.law.nyu.edu/sites/default/files/Helen%20Landemore%20Can%20AI%20bring%20deliberative%20democracy%20to%20the%20masses.pdf); [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy); [Five Design Principles for Crowdsourced Policymaking: Finland's off-road traffic law (Aitamurto and Landemore)](https://papers.ssrn.com/abstract=2716769) |
-| Erik Olin Wright | 6 | [Deepening Democracy: Institutional Innovations in Empowered Participatory Governance](https://ssc.wisc.edu/soc/faculty/pages/wright/Deepening.pdf); Deepening Democracy: Innovations in Empowered Participatory Governance (Fung and Wright) |
-| Hollie Russon Gilman | 5 | [Engaging Citizens: Participatory Budgeting and the Inclusive Governance Movement within the United States](https://ash.harvard.edu/files/ash/files/participatory-budgeting-paper.pdf); Democracy Reinvented: Participatory Budgeting and Civic Innovation in America (Gilman); Civic Power: Rebuilding American Democracy in an Era of Crisis (Rahman and Gilman) |
-| Sherry Arnstein | 5 | [A Ladder of Citizen Participation](https://www.maindee.org/uploads/documents/ladder-of-citizen-participation.pdf) |
-| David Glick | 4 | [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) |
-| Katherine Levine Einstein | 4 | [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) |
-| Maxwell Palmer | 4 | [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) |
-| Michael Henry Tessler | 4 | [Tessler, Bakker et al., AI can help humans find common ground in democratic deliberation (Science)](https://deepmind.google/research/publications/ai-can-help-humans-find-common-ground-in-democratic-deliberation/); [Can AI Mediation Improve Democratic Deliberation? (Tessler et al., Knight Institute)](https://knightcolumbia.org/content/can-ai-mediation-improve-democratic-deliberation) |
+| Archon Fung | 15 | [Varieties of Participation in Complex Governance](https://www.hks.harvard.edu/publications/varieties-participation-complex-governance); [Deepening Democracy: Institutional Innovations in Empowered Participatory Governance](https://ssc.wisc.edu/soc/faculty/pages/wright/Deepening.pdf); [Deepening Democracy: Empowered Participatory Governance (Fung and Wright)](https://sscc.wisc.edu/soc/faculty/pages/wright/deliberative.html) |
+| Brian Wampler | 12 | Wampler, Participatory Budgeting in Brazil: Contestation, Cooperation, and Accountability; [A Guide to Participatory Budgeting (ch. 1 in Shah (ed.), Participatory Budgeting)](https://documents1.worldbank.org/curated/en/635011468330986995/pdf/394980REVISED0101OFFICIAL0USE0ONLY1.pdf); [Boulding and Wampler, Voice, Votes, and Resources: Evaluating the Effect of Participatory Democracy on Well-Being](https://ideas.repec.org/a/eee/wdevel/v38y2010i1p125-135.html) |
+| Sherry Arnstein | 10 | [A Ladder of Citizen Participation](https://www.maindee.org/uploads/documents/ladder-of-citizen-participation.pdf) |
+| James Fishkin | 9 | Ackerman and Fishkin, Deliberation Day; [Deliberative democracy in an unlikely place: deliberative polling in China (Fishkin, He, Luskin and Siu, on Zeguo township budget)](https://doi.org/10.1017/S0007123409990330); [Luskin, Fishkin & Jowell, Considered Opinions: Deliberative Polling in Britain](https://moodle.epfl.ch/pluginfile.php/2721133/mod_resource/content/1/considered_opinions_deliberative_polling_in_britain.pdf) |
+| Gianpaolo Baiocchi | 8 | Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre (Baiocchi); [Participation, Activism, and Politics: The Porto Alegre Experiment and Deliberative Democratic Theory](https://www.sup.org/books/sociology/militants-and-citizens); Ganuza, Baiocchi and Summers, Conflicts and paradoxes in the rhetoric of participation |
+| Hélène Landemore | 7 | [Can AI bring deliberative democracy to the masses?](https://www.law.nyu.edu/sites/default/files/Helen%20Landemore%20Can%20AI%20bring%20deliberative%20democracy%20to%20the%20masses.pdf); [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy); [Five Design Principles for Crowdsourced Policymaking: Finland's off-road traffic law (Aitamurto and Landemore)](https://papers.ssrn.com/abstract=2716769) |
+| Erik Olin Wright | 7 | [Deepening Democracy: Institutional Innovations in Empowered Participatory Governance](https://ssc.wisc.edu/soc/faculty/pages/wright/Deepening.pdf); [Deepening Democracy: Empowered Participatory Governance (Fung and Wright)](https://sscc.wisc.edu/soc/faculty/pages/wright/deliberative.html); Deepening Democracy: Innovations in Empowered Participatory Governance (Fung and Wright) |
+| Hollie Russon Gilman | 5 | [Engaging Citizens: Participatory Budgeting and the Inclusive Governance Movement within the United States](https://ash.harvard.edu/files/ash/files/participatory-budgeting-paper.pdf); [Digital tools enable citizen budgeting](https://www.brookings.edu/articles/digital-tools-enable-citizen-budgeting/); Democracy Reinvented: Participatory Budgeting and Civic Innovation in America (Gilman) |
+| David Glick | 4 | [Einstein, Glick and Palmer, Neighborhood Defenders](https://assets.cambridge.org/97811084/77277/excerpt/9781108477277_excerpt.pdf); Neighborhood Defenders: Participatory Politics and America's Housing Crisis (Einstein, Glick, Palmer); [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) |
+| Katherine Levine Einstein | 4 | [Einstein, Glick and Palmer, Neighborhood Defenders](https://assets.cambridge.org/97811084/77277/excerpt/9781108477277_excerpt.pdf); Neighborhood Defenders: Participatory Politics and America's Housing Crisis (Einstein, Glick, Palmer); [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) |
+| Maxwell Palmer | 4 | [Einstein, Glick and Palmer, Neighborhood Defenders](https://assets.cambridge.org/97811084/77277/excerpt/9781108477277_excerpt.pdf); Neighborhood Defenders: Participatory Politics and America's Housing Crisis (Einstein, Glick, Palmer); [Einstein, Glick and Palmer, Neighborhood Defenders](https://www.cambridge.org/core/books/neighborhood-defenders/) |
+| Alexander Guerrero | 4 | [Guerrero, Lottocracy: Democracy Without Elections (2024)](https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections); [Guerrero, Against Elections: The Lottocratic Alternative (2014)](https://onlinelibrary.wiley.com/doi/10.1111/papa.12029) |
 
-**Institutions most cited:** Cambridge University Press (13); OECD (8); Oxford University Press (8); Verso (8); Penn State University Press (7); Princeton University Press (7); Public Administration Review (Wiley / ASPA) (7); World Bank (7).
+**Institutions most cited:** Cambridge University Press (14); Taylor & Francis (11); World Bank (10); OECD (9); Verso (9); Oxford University Press (8); Princeton University Press (7); Public Administration Review (Wiley / ASPA) (7).
 
 ## Field map
 
-**Main ideas:** Representative deliberative process (mini-public) (18); Ladder of citizen participation (10); Sortition (9); Inclusive governance movement (7); PB as a network-reshaping institution (6); Participatory budgeting across levels of government (6); Opinion-mapping wiki survey with group-informed consensus (Polis) (6); Deliberative system (6); Institutionalised deliberation (6); Participatory budgeting (5).
+**Main ideas:** Representative deliberative process (mini-public) (18); Ladder of citizen participation (10); Sortition (9); Inclusive governance movement (7); PB as a network-reshaping institution (6); Participatory budgeting across levels of government (6); Opinion-mapping wiki survey with group-informed consensus (Polis) (6); Empowered participatory governance (EPG) (6); Sortition and citizens' assemblies (6); Deliberative system (6).
 
 **Claims the field repeats:**
 
 - The Irish Citizens' Assembly's recommendations led the government to call the abortion referendum — made by 6 pieces; checked: fits.
 - Participatory budgeting has spread to about 11,690-11,825 cases in 71 countries (PB World Atlas 2019) — made by 5 pieces; checked: fits.
 - Polis consensus outputs in vTaiwan fed into actual government regulation (e.g. ride-hailing rules) — made by 5 pieces; checked: fits.
+- Porto Alegre's participatory budget shifted investment to poor areas, with water rising from 75% to 98% and sewage from 46% to 98% of households and municipal schools from 29 to 86 — made by 5 pieces; checked: fits.
 - People who speak at local zoning and planning meetings are disproportionately older, homeowners and otherwise unrepresentative of their communities — made by 4 pieces; checked: fits.
-- Porto Alegre's participatory budget shifted investment to poor areas, with water rising from 75% to 98% and sewage from 46% to 98% of households and municipal schools from 29 to 86 — made by 4 pieces; checked: fits.
+- Gilens & Page (2014): US policy tracks economic elites' preferences; average citizens have little independent influence — made by 4 pieces; checked: overstated.
 - Brazil, PB's birthplace, has largely abandoned participatory budgeting — made by 3 pieces; checked: fits.
 - Participatory budgets are small: Paris allocates about 5% of its investment budget (about 1% of the total), other cities far less — made by 3 pieces; checked: fits.
 - Notice-and-comment participation is skewed toward sophisticated, well-resourced players and gives others little ability to shape rule design — made by 3 pieces; checked: fits.
 - Deliberative Poll participants make large knowledge gains and their opinion change is driven mainly by what they learn — made by 3 pieces; checked: fits.
-- America in One Room deliberative polls showed deliberation moves partisans toward common ground — made by 3 pieces; checked: fits.
 
 **Objections left unanswered:**
 
@@ -101,13 +121,13 @@ The people whose work this field's writing cites most, counted by distinct citin
 - Organisers or commissioning governments can capture mini-publics through remit, information or facilitation (10)
 - Authorities can ignore or cherry-pick mini-public recommendations, so influence is weak (10)
 - Participatory budgets control a tiny share of spending, so they cannot give citizens meaningful agency at scale (8)
-- Self-selected participatory processes have weak legitimacy and are unrepresentative (7)
-- Online participation platforms draw small, unrepresentative and digitally literate participants, so 'distributed' input can amplify the already engaged (7)
-- Randomly selected bodies lack the democratic authorisation and accountability of elected representatives (6)
+- Self-selected participatory processes have weak legitimacy and are unrepresentative (8)
+- Online participation platforms draw small, unrepresentative and digitally literate participants, so 'distributed' input can amplify the already engaged (8)
+- Randomly selected bodies lack the democratic authorisation and accountability of elected representatives (8)
 - Political and economic elites will block adoption of sortition (5)
 
 ## Overlaps
 
 - [Election integrity](election-integrity.md): 1 shared pieces
-- [Sortition and citizens' assemblies](sortition.md): 12 shared pieces
+- [Sortition and citizens' assemblies](sortition.md): 13 shared pieces
 

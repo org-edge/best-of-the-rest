@@ -1,0 +1,72 @@
+{
+  "source_id": "CN417", "scorer": "A", "read_depth": "full",
+  "first_public": "2026-03-18", "first_public_basis": "Foreign Policy web transcript post date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0021", "use": "Core diagnosis: elections are an oligarchic selection mechanism favouring the wealthy and connected"},
+    {"id": "C2", "text": "France's Citizens' Convention for Climate (150 randomly selected citizens) produced 149 proposals and included no carbon tax, despite experts repeatedly recommending one", "kind": "empirical",
+     "use": "Main example that lot-chosen citizens deliberate competently and find alternatives to expert-preferred but unpopular policy",
+     "verdict": "fits", "note": "150 members and 149 adopted proposals confirmed; Giraudet et al. show carbon tax was dropped from the agenda and members favoured a moratorium; 'all experts' recommending it is the speaker's gloss",
+     "sources": [{"url": "https://vie-publique.fr/eclairage/279701-convention-citoyenne-pour-le-climat-de-2020-un-bilan-mitige", "title": "Vie publique: Convention citoyenne pour le climat de 2020, un bilan mitigé", "stance": "supports", "read": true},
+                 {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214676", "title": "Giraudet et al., 'Co-construction' in deliberative democracy: lessons from the French CCC", "date": "2022-06-22", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Polls showed 74 percent of the French supported most of the Climate Convention's recommendations, including mandatory energy renovation of housing", "kind": "statistic",
+     "use": "Shows assembly outputs carry public support, answering the legitimacy objection",
+     "verdict": "overstated", "note": "Odoxa found 74% support for the renovation obligation but about 62% overall support among those aware; Elabe found 64% judged the work useful; 74% does not describe 'most recommendations'",
+     "sources": [{"url": "https://equalitybylot.com/2020/07/28/the-french-overwhelmingly-support-the-proposals-of-the-climate-convention", "title": "Equality by lot: Odoxa poll on Climate Convention proposals", "date": "2020-07-28", "stance": "contradicts", "read": true},
+                 {"url": "https://reseauactionclimat.org/wp-content/uploads/2020/06/elabe_rac_25062020.pdf", "title": "Elabe for Réseau Action Climat poll, June 2020", "date": "2020-06-25", "stance": "context", "read": true},
+                 {"url": "https://yougov.com/fr-fr/articles/30639-convention-citoyenne-pour-le-climat-opinion", "title": "YouGov France: Convention citoyenne pour le climat opinion", "date": "2020-07-02", "stance": "context", "read": true}]},
+    {"id": "C4", "text": "There are close to a thousand citizens' assembly cases of various sizes worldwide, mostly at the local level", "kind": "statistic",
+     "use": "Shows the model is already widely practised, not utopian",
+     "verdict": "fits", "note": "OECD counted 716 representative deliberative processes in OECD countries to 2023, about 70% local or regional in 2021-23; adding later and non-OECD cases makes 'close to a thousand' plausible",
+     "sources": [{"url": "https://www.oecd.org/en/publications/2025/06/government-at-a-glance-2025_70e14c6c/full-report/citizen-participation-and-deliberation_52b90285.html", "title": "OECD Government at a Glance 2025: Citizen participation and deliberation", "date": "2025-06", "stance": "supports", "read": true},
+                 {"url": "https://medium.com/participo/2023-trends-in-deliberative-democracy-oecd-database-update-c8802935f116", "title": "OECD Participo: 2023 trends in deliberative democracy database update", "date": "2023", "stance": "context", "read": true}]},
+    {"id": "C5", "text": "Studies of referenda in US states and Switzerland show direct votes are not markedly more anti-minority than non-direct decision-making", "kind": "empirical",
+     "use": "Defends keeping referenda as a mass-decision moment in the proposed system",
+     "verdict": "overstated", "note": "Literature is mixed: some older studies find no systematic harm, but Gamble (1997) and the Swiss naturalisation natural experiment find referendums worse for minorities than councils",
+     "sources": [{"url": "https://www.nottingham.ac.uk/gep/documents/seminars/2014/hangartner.pdf", "title": "Hainmueller and Hangartner, Swiss naturalisation by referendum vs council (seminar paper)", "date": "2014", "stance": "contradicts", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century", "url": "", "date": "2020", "relation": "Same author's earlier model of rotating allotted assemblies; the interview restates and radicalises it", "found_by": "graph"},
+    {"id": "P2", "title": "Manin, The Principles of Representative Government", "url": "", "date": "1997", "relation": "Already argues elections are an aristocratic selection method, the interview's central diagnosis", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Van Reybrouck, Against Elections (Dutch original Tegen verkiezingen)", "url": "https://blogs.lse.ac.uk/usappblog/2016/10/23/book-review-against-elections-the-case-for-democracy-by-david-van-reybrouck", "date": "2013", "relation": "Already argues elections are aristocratic and proposes replacing them with lot-chosen assemblies", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Guerrero, Against Elections: The Lottocratic Alternative", "url": "", "date": "2014", "relation": "Already proposes replacing elected legislatures with lottery-selected bodies", "found_by": "graph"},
+    {"id": "P5", "title": "Gastil and Wright (eds), Legislature by Lot", "url": "", "date": "2019", "relation": "Source of the reformist allotted-chamber option the interview cites", "found_by": "terms"},
+    {"id": "P6", "title": "Burnheim, Is Democracy Possible? (demarchy)", "url": "", "date": "1985", "relation": "Early full nonelectoral design built on randomly selected bodies", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0030", "relation": "extends"},
+    {"id": "K2", "ref": "K-0209", "relation": "describes"},
+    {"id": "K3", "ref": "K-0013", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0026", "apt": true, "note": "Main example of lot-chosen citizens producing detailed national policy proposals"},
+    {"id": "A2", "ref": "PR-1834", "apt": true, "note": "Irish assembly route to the marriage equality referendum"},
+    {"id": "A3", "name": "French Citizens' Convention on the End of Life (2022-23)", "kind": "institution", "apt": true, "note": "Used to show majorities giving a dissenting minority real voice in the report"},
+    {"id": "A4", "ref": "PR-0020", "apt": true, "note": "Athenian practice of electing generals while ordinary citizens decided war"},
+    {"id": "A5", "ref": "PR-1394", "apt": true, "note": "Crisis-born participatory constitution drafting"},
+    {"id": "A6", "name": "Gradual loss of House of Lords powers as a model for assemblies displacing elected bodies", "kind": "analogy", "apt": true, "note": "Shows institutions can be hollowed out incrementally"},
+    {"id": "A7", "name": "Quezon City deliberative forums on drug-war violence (Curato)", "kind": "case", "apt": true, "note": "Deliberation producing reconciliation between victims and perpetrators' families; speaker flags it as outside her field"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "Admits the relation between electoral and lottery legitimacy is unclear"},
+    {"id": "O2", "ref": "OB-0029", "resolved": true, "raised_by_paper": true, "how": "Cites French climate and end-of-life assemblies taking hard trade-offs when given time and information"},
+    {"id": "O3", "ref": "OB-0407", "resolved": false, "raised_by_paper": true, "how": "Warns of participation-washing but offers no safeguard"},
+    {"id": "O4", "text": "Incumbent elected politicians will not hand power to randomly selected bodies", "resolved": false, "raised_by_paper": true, "how": "Says individual politicians gain legitimacy and cites a planned Connecticut assembly; no path to binding power"},
+    {"id": "O5", "text": "Allotted assemblies cannot act decisively in war or emergencies", "resolved": false, "raised_by_paper": true, "how": "Suggests temporary delegation to an executive appointed by the assembly, without detail"},
+    {"id": "O6", "text": "Referenda the model relies on can produce poor or anti-minority outcomes (e.g. Brexit)", "resolved": false, "raised_by_paper": true, "how": "Defends referenda as popular sovereignty and relies on contested evidence"},
+    {"id": "O7", "ref": "OB-0030", "resolved": false, "raised_by_paper": false, "how": "Not addressed: in a nonelectoral system short-term lay members depend on staff, experts and organisers who set agendas"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Elections are an oligarchic selection mechanism.", "where": "Opening answer"},
+    {"id": "Q2", "text": "to get rid of elections altogether", "where": "Opening answer"},
+    {"id": "Q3", "text": "We have close to a thousand cases of various sizes", "where": "Citizens' assemblies section"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates the anti-electoral case of Manin, Van Reybrouck and Guerrero and the author's own Open Democracy; the reversed vision/implementation assembly is a passing idea.", "refs": ["P1", "P2", "P3", "P4"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents: French climate and end-of-life conventions, Ireland, Athens, Iceland.", "refs": ["A1", "A2", "A3", "A4", "A5"]},
+    "mechanism": {"score": 2, "reason": "Radical and reformist versions are named, but selection, powers, accountability and the link between the two legitimacies are left open in this text.", "refs": ["K1", "O1", "Q2"]},
+    "resilience": {"score": 2, "reason": "Competence objection answered with examples; legitimacy, incumbent resistance, emergencies, referenda and capture by organisers stay open.", "refs": ["O1", "O2", "O4", "O5", "O7"]}
+  },
+  "style": {"description": "Conversational interview transcript; long spoken answers with asides, personal anecdotes (Normandy, 55 percent sure on Brexit), hedges; human-typical, lightly edited."}
+}

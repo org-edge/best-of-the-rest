@@ -1,0 +1,53 @@
+{
+  "source_id": "CN411", "scorer": "A", "read_depth": "full", "first_public": "1994", "first_public_basis": "Law & Social Inquiry 19(1) publication year",
+  "claims": [
+    {"id": "C1", "text": "Litigation over responsibility consumed a large share of Superfund money (up to 44% of cleanup funds) and by 1990 only 63 of over 1,200 priority sites had been cleaned up", "kind": "statistic",
+     "use": "the leading example of adversarial legalism's costs in regulation",
+     "verdict": "fits", "note": "RAND (1992) found transaction costs, mostly legal, of 21% for large firms and 88% for insurers, and about 7% of 1,245 NPL sites cleaned up; the 44% figure lies within this range",
+     "sources": [{"url": "https://www.csmonitor.com/1992/0511/11072.html", "title": "Costs of Superfund Lawsuits Stir Up Calls for Change (reporting RAND study)", "date": "1992-05-11", "stance": "supports", "read": true},
+                 {"url": "https://www.rand.org/pubs/reports/R4132.html", "title": "RAND, Superfund and Transaction Costs (R-4132)", "date": "1992", "stance": "context", "read": true}]},
+    {"id": "C2", "text": "US medical malpractice claims are about 9 times as frequent per physician as Canada's, with premiums about 11 times as high", "kind": "statistic",
+     "use": "cross-national evidence that US legal arrangements, not injury rates, drive litigation",
+     "verdict": "unverifiable", "note": "attributed to the Dewees, Trebilcock and Coyte comparative study (1991); the pages opened do not show the ratios",
+     "sources": [{"url": "https://scholarship.law.duke.edu/lcp/vol54/iss1/7", "title": "Dewees, Trebilcock and Coyte, The Medical Malpractice Crisis: A Comparative Empirical Perspective", "date": "1991", "stance": "context", "read": true},
+                 {"url": "https://pubmed.ncbi.nlm.nih.gov/10113010/", "title": "Coyte et al., Canadian medical malpractice liability (J Health Econ)", "date": "1991-07", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "US spending on lawyers rose from about $9 billion to $54 billion (1983 dollars) between 1960 and 1987", "kind": "statistic",
+     "use": "shows the growth of the legal sector that the 'lawyers as cause' hypothesis rests on",
+     "verdict": "unverifiable", "note": "Sander and Williams (1989) document law as a fast-growing sector but the figures were not visible in the opened text",
+     "sources": [{"url": "https://cambridge.org/core/journals/law-and-social-inquiry/article/why-are-there-so-many-lawyers-perspectives-on-a-turbulent-market/99DAEDADD4D839BA70A78E53F9B28525", "title": "Sander and Williams, Why Are There So Many Lawyers?", "date": "1989", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Damaška, The Faces of Justice and State Authority", "url": "", "date": "1986", "relation": "comparative typology of hierarchical versus coordinate (party-driven) legal process; Kagan's adversarial legalism is a policy-oriented version", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Atiyah and Summers, Form and Substance in Anglo-American Law", "url": "", "date": "1987", "relation": "earlier contrast of substantive, litigation-oriented US law with formal English law", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Lawrence Friedman, Total Justice", "url": "", "date": "1985", "relation": "the culture-of-rights explanation that the article treats as the 'lawyers as consequence' view", "found_by": "snowball"},
+    {"id": "P4", "title": "Kagan, Adversarial Legalism and American Government (JPAM)", "url": "", "date": "1991", "relation": "the author's own earlier statement of the concept; this article adds the definition table and the lawyers-as-cause question", "found_by": "terms"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Adversarial legalism", "description": "A mode of policymaking and dispute resolution marked by formal legal contestation, party and lawyer activism and substantive uncertainty, distinct from hierarchical, expert, political or mediated modes; characteristic of US government", "relation": "proposes"},
+    {"id": "K2", "name": "Lawyers as a secondary cause of adversarial legalism", "description": "Political culture and fragmented government are the primary causes, but lawyers amplify adversarial legalism through legal education, lobbying for fee-shifting and against reform, entrepreneurial litigation and creative judging, with feedback loops", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0975", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0289", "kind": "institution", "apt": true, "note": "Superfund liability as a high-transaction-cost regime"},
+    {"id": "A2", "name": "Wisconsin final-offer adjudication in workers' compensation", "kind": "institution", "apt": true, "note": "a less adversarial forum that cut attorney use and friction costs"},
+    {"id": "A3", "name": "Legal process in other rich democracies (UK, continental Europe, Canada)", "kind": "case", "apt": true, "note": "comparative baseline showing lawyers there accept more hierarchical, less litigious modes"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Lawyers merely respond to client demand and to political structure, so they are not a cause of adversarial legalism", "resolved": true, "raised_by_paper": true, "how": "shows independent lawyer effects: fee-shifting lobbying, ATLA blocking no-fault and caps, entrepreneurial class actions and creative judging"},
+    {"id": "O2", "text": "Adversarial legalism gives individuals and excluded groups leverage and accountability that hierarchical systems deny them", "resolved": false, "raised_by_paper": true, "how": "acknowledged as a real benefit but not weighed against the costs"},
+    {"id": "O3", "text": "The evidence that lawyers induce litigation is largely anecdotal and lacks systematic measurement", "resolved": false, "raised_by_paper": true, "how": "admitted; calls for more systematic research"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a significant independent role", "where": "introduction, on lawyers"},
+    {"id": "Q2", "text": "really haven't established much about the issue", "where": "section III, on evidence"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Turns comparative legal-process typologies (Damaška, Atiyah and Summers) into a policy concept and poses a new causal question about lawyers' own role; builds on the author's 1991 statement.", "refs": ["P1", "P2", "P3", "P4", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Rich comparative and case anchoring: other democracies, Superfund, workers' compensation and the Wisconsin alternative.", "refs": ["A1", "A2", "A3"]},
+    "mechanism": {"score": 3, "reason": "Spells out the channels by which lawyers amplify litigation and lists reforms, but the reforms are hypothetical and there is no testable design.", "refs": ["K2", "A2"]},
+    "resilience": {"score": 3, "reason": "Answers the 'mere mouthpiece' objection with evidence, but concedes the anecdotal base and leaves the access-to-justice benefit unweighed.", "refs": ["O1", "O2", "O3", "Q2"]}
+  },
+  "style": {"description": "Academic socio-legal article; long, heavily footnoted, careful hedging, comparative tables, occasional wry closing image."}
+}

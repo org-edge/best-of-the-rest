@@ -1,0 +1,189 @@
+{
+ "source_id": "CO05",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2010",
+ "first_public_basis": "closed-main collection dated by its main work, Privacy in Context (Stanford UP, 2010); scored from DA01 (2004-02)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0860",
+   "use": "DA01: dominant doctrine leaves public surveillance unprotected, the gap contextual integrity fills"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0861",
+   "use": "DA01: public outcry at aggregating individually public data shows intuitions the three principles miss"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0862",
+   "use": "DA01: harm from moving public records into a new flow"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Walzer, Spheres of Justice",
+   "url": "",
+   "date": "1983",
+   "relation": "Distributive spheres and complex equality; DA01 turns them into context-specific norms of information flow",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Rachels, Why Privacy Is Important",
+   "url": "",
+   "date": "1975",
+   "relation": "Privacy varies with relationships; DA01 generalises to contexts with two kinds of norm",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "OECD Privacy Guidelines (purpose specification, use limitation)",
+   "url": "",
+   "date": "1980",
+   "relation": "Ties permissible use to the purpose of collection; DA01 grounds this in social context and values",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Westin, Privacy and Freedom",
+   "url": "",
+   "date": "1967",
+   "relation": "Privacy as individual control over information, the view DA01 calls too universal",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Solove, A Taxonomy of Privacy",
+   "url": "",
+   "date": "2006",
+   "relation": "Pluralist, problem-based account of privacy harms including aggregation; a different route away from the public/private dichotomy",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0412",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0677",
+   "apt": true,
+   "note": "DA01: conceptual parent for distribution norms"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0678",
+   "apt": true,
+   "note": "DA01: public reaction to aggregation of public data"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0679",
+   "apt": true,
+   "note": "DA01: contrast case the framework improves on"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0680",
+   "apt": true,
+   "note": "DA01: earlier institutional response to data flows"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0912",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "DA01: the status quo is only a presumption; novel flows win if they better serve the context's values"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0913",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "DA01: separates actual from prescribed practice by testing flows against moral and political values"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0914",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "DA01: the reasonable-expectation test tracks practice and leaves privacy claims too weak"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0915",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "DA01 treats variation as a virtue but gives no way to settle which norms govern overlapping or new contexts"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "contextual integrity is the appropriate benchmark of privacy",
+   "where": "DA01, Part I"
+  },
+  {
+   "id": "Q2",
+   "text": "contextual integrity sets up a presumption in favor of the status quo",
+   "where": "DA01, Part III.C"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "DA01 builds on Walzer's spheres, Rachels, purpose limitation and Westin's control view, but its two-norm model of appropriate flow with a values test for novel flows is a concept not found in them; Solove's taxonomy takes a different, harm-based route.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "DA01 uses apt, accurately described anchors: Walzer, the Katz line of cases, fair information practices and the Lotus MarketPlace withdrawal.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "DA01 gives a judgement procedure (identify context and its norms, test the flow, weigh novel flows against values) and triggers for political response, but no operational way to establish norms and no institution to apply it.",
+   "refs": [
+    "K1",
+    "Q2",
+    "O4"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "DA01 answers conservatism, drift and mere-preference objections; the strongest, indeterminacy of norms in overlapping or new digital contexts, is left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "DA01: careful analytic philosophy in law-review form, long footnotes and worked cases; human-typical."
+ }
+}

@@ -2,7 +2,7 @@
 
 Administering elections securely and fairly, including election technology and misinformation.
 
-*Part of Democratic innovation. 62 pieces scored. Refresh: semiannual.*
+*Part of Democratic innovation. 64 pieces scored. Refresh: semiannual.*
 
 ## Start here: the canon
 
@@ -10,26 +10,35 @@ Works on two or more independent expert reading lists, the works this field's ow
 
 | Work | By | Year | Idea | How | Evidence | Why it's here |
 |---|---|---|---|---|---|---|
-| [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf) | Mark Lindeman, Philip Stark, Vincent Yates | 2012 | 3 | 4.5 | 5 | cited by 6 pieces |
+| [On the notion of 'software independence' in voting systems](https://nist.gov/system/files/si-in-voting.pdf) | Ronald Rivest, John Wack | 2006 | 3.5 | 3.5 | 5 | cited by 11 pieces |
+| [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf) | Mark Lindeman, Philip Stark | 2012 | 3 | 4.5 | 5 | cited by 7 pieces |
+| [Securing the Vote: Protecting American Democracy](https://www.nationalacademies.org/read/25120/chapter/1) | National Academies Press | 2018 | 3 | 4 | 5 | cited by 7 pieces |
+| [Evidence-Based Elections](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf) | Philip Stark, David Wagner | 2012 | 4 | 3.5 | 4 | cited by 6 pieces |
 | [The Truth About Voter Fraud](https://www.brennancenter.org/our-work/research-reports/truth-about-voter-fraud) | Justin Levitt | 2007 | 2.5 | 2.5 | 5 | cited by 4 pieces |
-| [Securing the Vote: Protecting American Democracy](https://www.nationalacademies.org/read/25120/chapter/1) | National Academies Press | 2018 | 3 | 4 | 5 | cited by 3 pieces |
-| Rivest & Wack, On the notion of 'software independence' in voting systems | David Johnson, David Post | 2006 | – | – | – | cited by 5 pieces |
 | [Statistical detection of systematic election irregularities](https://pmc.ncbi.nlm.nih.gov/articles/PMC3478593) | Peter Klimek, Yuri Yegorov, Rudolf Hanel et al. | 2012 | 3.5 | 3.5 | 5 | cited by 2 pieces |
-| [Lorraine Minnite, The Myth of Voter Fraud](https://www.cornellpress.cornell.edu/book/9780801448485/the-myth-of-voter-fraud/) | Lorraine Minnite | 2010 | – | – | – | cited by 4 pieces |
+| [Stark, Conservative statistical post-election audits (Annals of Applied Statistics)](https://arxiv.org/abs/0807.4005) | Philip Stark | 2008 | – | – | – | cited by 4 pieces; cited but not available for analysis |
+| [Brennan Center, The Machinery of Democracy: Protecting Elections in an Electronic World](https://www.brennancenter.org/our-work/research-reports/machinery-democracy-protecting-elections-electronic-world) | Brennan Center for Justice | 2006 | – | – | – | cited by 4 pieces; cited but not available for analysis |
+| [Lorraine Minnite, The Myth of Voter Fraud](https://www.cornellpress.cornell.edu/book/9780801448485/the-myth-of-voter-fraud/) | Lorraine Minnite | 2010 | – | – | – | cited by 4 pieces; cited but not available for analysis |
 | [Identifying and Minimizing the Risk of Election Subversion and Stolen Elections in the Contemporary United States](https://harvardlawreview.org/2022/04/identifying-and-minimizing-the-risk-of-election-subversion-and-stolen-elections-in-the-contemporary-united-states/) | Richard Hasen | 2022 | 3.5 | 3.5 | 5 | cited by 3 pieces |
-| [National Academies, Securing the Vote: Protecting American Democracy](https://www.nationalacademies.org/news/2018/09/securing-the-vote-new-report) | National Academies of Sciences, Engineering, and Medicine | 2018 | – | – | – | cited by 3 pieces |
-| [Stark, Conservative statistical post-election audits (Annals of Applied Statistics)](https://arxiv.org/abs/0807.4005) | Philip Stark | 2008 | – | – | – | cited by 3 pieces |
-| [Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf) | Philip Stark, David Wagner, Ronald Rivest et al. | 2012 | – | – | – | cited by 3 pieces |
-| [Hasen, Election Meltdown](https://yalebooks.yale.edu/book/9780300248197/election-meltdown/) | Richard Hasen | 2020 | – | – | – | cited by 3 pieces |
-| [Brennan Center, The Machinery of Democracy: Protecting Elections in an Electronic World](https://www.brennancenter.org/our-work/research-reports/machinery-democracy-protecting-elections-electronic-world) | Brennan Center for Justice | 2006 | – | – | – | cited by 3 pieces |
-| [Hasen, Beyond the Margin of Litigation: Reforming U.S. Election Administration to Avoid Electoral Meltdown (Washington and Lee Law Review 62)](https://scholarlycommons.law.wlu.edu/wlulr/vol62/iss3/4/) | Richard Hasen | 2005 | – | – | – | cited by 3 pieces |
-| [Rivest & Wack, On the notion of software independence in voting systems](https://people.csail.mit.edu/rivest/RivestWack-OnTheNotionOfSoftwareIndependenceInVotingSystems.pdf) | Jacques Crémer, Yves-Alexandre de Montjoye, Heike Schweitzer | 2006 | – | – | – | cited by 3 pieces |
+| [Hasen, Election Meltdown](https://yalebooks.yale.edu/book/9780300248197/election-meltdown/) | Richard Hasen | 2020 | – | – | – | cited by 3 pieces; cited but not available for analysis |
+| [Hasen, Beyond the Margin of Litigation: Reforming U.S. Election Administration to Avoid Electoral Meltdown (Washington and Lee Law Review 62)](https://scholarlycommons.law.wlu.edu/wlulr/vol62/iss3/4/) | Richard Hasen | 2005 | – | – | – | cited by 3 pieces; cited but not available for analysis |
+| Jefferson, Rubin, Simons & Wagner, A Security Analysis of the Secure Electronic Registration and Voting Experiment (SERVE) | David Jefferson, Aviel Rubin, Barbara Simons et al. | 2004 | – | – | – | cited by 3 pieces; cited but not available for analysis |
 | [Going from Bad to Worse: From Internet Voting to Blockchain Voting](https://people.csail.mit.edu/rivest/pubs/PSNR20.pdf) | Sunoo Park, Michael Specter, Neha Narula et al. | 2020 | 3.5 | 4 | 5 | cited by 2 pieces |
-| [Detecting Election Fraud and Responding to it](https://raylutz.substack.com/p/detecting-election-fraud-and-responding) | Ray Lutz | 2025 | 2.5 | 2.5 | 3 | widely read |
-| [The Comprehensive 2024 Election Theft Fact Check](https://cmarmitage.substack.com/p/is-the-dnc-is-covering-up-something) | Christopher Armitage | 2025 | 2 | 1 | 2 | widely read |
-| [Rivest and Wack, On the notion of software independence in voting systems](https://nist.gov/system/files/si-in-voting.pdf) | Ronald Rivest, John Wack | 2006 | – | – | – | cited by 2 pieces |
-| Sarah Everett, The usability of electronic voting machines and how votes can be changed without detection (PhD thesis) | Sarah Everett | 2007 | – | – | – | cited by 2 pieces |
-| [Foley, Preparing for a Disputed Presidential Election (Loyola Univ. Chicago Law Journal)](https://lawecommons.luc.edu/luclj/vol51/iss2/) | Edward Foley | 2019 | – | – | – | cited by 2 pieces |
+| [Election Officials Under Attack (testimony to House Committee on House Administration)](https://docs.house.gov/meetings/HA/HA00/20210728/113971/HHRG-117-HA00-Wstate-RamachandranG-20210728.pdf) | Gowri Ramachandran | 2021 | 3 | 2.5 | 4 | cited by 2 pieces |
+| [Detecting Election Fraud and Responding to it](https://raylutz.substack.com/p/detecting-election-fraud-and-responding) | Ray Lutz | 2025 | 2.5 | 2.5 | 3 |  |
+| [The Comprehensive 2024 Election Theft Fact Check](https://cmarmitage.substack.com/p/is-the-dnc-is-covering-up-something) | Christopher Armitage | 2025 | 2 | 1 | 2 |  |
+| Sarah Everett, The usability of electronic voting machines and how votes can be changed without detection (PhD thesis) | Sarah Everett | 2007 | – | – | – | cited by 2 pieces; cited but not available for analysis |
+| [Kelley, Quality of Elections Data (ICPSR 31461)](https://www.icpsr.umich.edu/web/ICPSR/studies/31461/summary) | Judith Kelley | 2011 | – | – | – | cited by 2 pieces; cited but not available for analysis |
+| [Foley, Preparing for a Disputed Presidential Election (Loyola Univ. Chicago Law Journal)](https://lawecommons.luc.edu/luclj/vol51/iss2/) | Edward Foley | 2019 | – | – | – | cited by 2 pieces; cited but not available for analysis |
+
+## Best summaries: start here
+
+Reviews, handbooks and overviews that lay out this field's main works, ideas and unanswered objections fairly. Coverage is the share of the topic's field map (its canon, main ideas and main objections) that the piece represents accurately. A summary's own idea and how scores aren't the point here, so they aren't shown.
+
+| Piece | By | Year | Coverage | Evidence | Kind |
+|---|---|---|---|---|---|
+| [Evidence-Based Elections: Create a Meaningful Paper Trail, Then Audit](https://www.cs.princeton.edu/~appel/papers/Appel-Stark-GLTR-2020.pdf) | Andrew Appel, Philip Stark | 2020 | 25% (10/40) | 5 | overview |
+
 
 ## Hidden gems, by what each needs next
 
@@ -57,29 +66,29 @@ The people whose work this field's writing cites most, counted by distinct citin
 
 | Person | Citing pieces | Key works |
 |---|---|---|
-| Philip Stark | 12 | [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf); [Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); [Stark, Conservative statistical post-election audits (Annals of Applied Statistics)](https://arxiv.org/abs/0807.4005) |
-| Richard Hasen | 9 | [Hasen, Election Meltdown](https://yalebooks.yale.edu/book/9780300248197/election-meltdown/); [Identifying and Minimizing the Risk of Election Subversion and Stolen Elections in the Contemporary United States](https://harvardlawreview.org/2022/04/identifying-and-minimizing-the-risk-of-election-subversion-and-stolen-elections-in-the-contemporary-united-states/); [Hasen, Beyond the Margin of Litigation: Reforming U.S. Election Administration to Avoid Electoral Meltdown (Washington and Lee Law Review 62)](https://scholarlycommons.law.wlu.edu/wlulr/vol62/iss3/4/) |
-| Ronald Rivest | 8 | [Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); [Rivest and Wack, On the notion of software independence in voting systems](https://nist.gov/system/files/si-in-voting.pdf); [Going from Bad to Worse: From Internet Voting to Blockchain Voting](https://people.csail.mit.edu/rivest/pubs/PSNR20.pdf) |
-| Mark Lindeman | 6 | [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf) |
-| Vincent Yates | 6 | [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf) |
+| Philip Stark | 16 | [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf); [Evidence-Based Elections](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); [Stark, Conservative statistical post-election audits (Annals of Applied Statistics)](https://arxiv.org/abs/0807.4005) |
+| Ronald Rivest | 14 | [On the notion of 'software independence' in voting systems](https://nist.gov/system/files/si-in-voting.pdf); [Going from Bad to Worse: From Internet Voting to Blockchain Voting](https://people.csail.mit.edu/rivest/pubs/PSNR20.pdf); Rivest, Consistent Sampling with Replacement |
+| John Wack | 11 | [On the notion of 'software independence' in voting systems](https://nist.gov/system/files/si-in-voting.pdf) |
+| Richard Hasen | 9 | [Hasen, Beyond the Margin of Litigation: Reforming U.S. Election Administration to Avoid Electoral Meltdown (Washington and Lee Law Review 62)](https://scholarlycommons.law.wlu.edu/wlulr/vol62/iss3/4/); [Hasen, Election Meltdown](https://yalebooks.yale.edu/book/9780300248197/election-meltdown/); [Identifying and Minimizing the Risk of Election Subversion and Stolen Elections in the Contemporary United States](https://harvardlawreview.org/2022/04/identifying-and-minimizing-the-risk-of-election-subversion-and-stolen-elections-in-the-contemporary-united-states/) |
+| David Wagner | 8 | [Evidence-Based Elections](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); Jefferson, Rubin, Simons & Wagner, A Security Analysis of the Secure Electronic Registration and Voting Experiment (SERVE) |
+| Mark Lindeman | 7 | [A Gentle Introduction to Risk-limiting Audits](https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf); SOBA: secrecy-preserving observable ballot-level audit (Benaloh, Jones, Lazarus, Lindeman, Stark, EVT/WOTE) |
 | Lorraine Minnite | 5 | [Lorraine Minnite, The Myth of Voter Fraud](https://www.cornellpress.cornell.edu/book/9780801448485/the-myth-of-voter-fraud/); [Securing the Vote: An Analysis of Election Fraud (Minnite and Callahan, Demos)](https://www.demos.org/sites/default/files/publications/EDR_-_Securing_the_Vote.pdf) |
-| John Wack | 5 | [Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); [Rivest and Wack, On the notion of software independence in voting systems](https://nist.gov/system/files/si-in-voting.pdf) |
-| David Johnson | 5 | Rivest & Wack, On the notion of 'software independence' in voting systems |
-| David Post | 5 | Rivest & Wack, On the notion of 'software independence' in voting systems |
-| Sarah Birch | 4 | [Electoral Malpractice (Birch)](https://global.oup.com/academic/product/electoral-malpractice-9780199606160); [Birch, Electoral institutions and popular confidence in electoral processes: a cross-national analysis](https://repository.essex.ac.uk/3418/); [Birch and van Ham: Getting away with foul play? (EJPR)](https://www.cambridge.org/core/product/245D43D186E04E92AC10FC7F54745052/core-reader) |
-| Walter Mebane | 4 | Mebane, election forensics toolkit (digit tests and turnout/vote-share models); [Election Truth Alliance / Mebane Pennsylvania forensics release](https://www.streetinsider.com/PRNewswire/Election+Forensics+Expert+Finds+Vote+Manipulation+Concerns+in+Pennsylvania/24944909.html); Election forensics (Mebane; Klimek et al.) - graph concept K-0392 |
-| David Wagner | 4 | [Stark & Wagner, Evidence-Based Elections (IEEE Security & Privacy)](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); [The Myth of "Secure" Blockchain Voting](https://www.usvotefoundation.org/es/blockchain-voting-is-not-a-security-strategy) |
+| Sarah Birch | 4 | Electoral Malpractice (Birch, Oxford University Press); [Birch, Electoral institutions and popular confidence in electoral processes: a cross-national analysis](https://repository.essex.ac.uk/3418/); [Birch and van Ham: Getting away with foul play? (EJPR)](https://www.cambridge.org/core/product/245D43D186E04E92AC10FC7F54745052/core-reader) |
+| Walter Mebane | 4 | Election forensics (Mebane; Klimek et al.) - graph concept K-0392; Mebane, election forensics toolkit (digit tests and turnout/vote-share models); Election forensics literature (e.g. Mebane) |
+| David Jefferson | 4 | Jefferson, Rubin, Simons & Wagner, A Security Analysis of the Secure Electronic Registration and Voting Experiment (SERVE); [DEF CON 26 Voting Village report](https://harris.uchicago.edu/files/cpi_-_def_con_26_voting_village_report_-_final_4.pdf) |
+| Justin Levitt | 4 | [The Truth About Voter Fraud](https://www.brennancenter.org/our-work/research-reports/truth-about-voter-fraud); Levitt: a comprehensive investigation of voter impersonation finds 31 credible incidents out of one billion ballots |
+| Andreas Schedler | 3 | [Elections Without Democracy: The Menu of Manipulation (Schedler)](https://www.journalofdemocracy.org/articles/elections-without-democracy-the-menu-of-manipulation/); [Mozaffar and Schedler: The comparative study of electoral governance (IPSR)](https://journals.sagepub.com/doi/10.1177/0192512102023001001); [Schedler, The Menu of Manipulation (Journal of Democracy)](https://doi.org/10.1353/jod.2002.0031) |
 
-**Institutions most cited:** Brennan Center for Justice (14); IEEE Security & Privacy (6); Cornell University Press (5); Stanford Law Review (5); Yale University Press (4); Cambridge University Press (3); European Commission (3); Harvard Law Review Forum (3).
+**Institutions most cited:** Brennan Center for Justice (15); IEEE Security & Privacy (13); National Institute of Standards and Technology (11); National Academies Press (7); Cornell University Press (5); Institute of Mathematical Statistics (Annals of Applied Statistics) (4); Yale University Press (4); Cambridge University Press (3).
 
 ## Field map
 
-**Main ideas:** Evidence-based elections (trustworthy paper record, compliance audit, risk-limiting audit) (13); Risk-limiting audit (11); Election forensics (statistical fraud detection from results) (8); Software independence (8); internet voting (8); Local election officials as discretionary stewards of democracy (7); Voter fraud as knowing ineligible voting, measured as a substantiated rate (6); Voter-roll accuracy through cross-database matching and proof of citizenship (5); Photo voter identification at polling stations (5); Election subversion (5).
+**Main ideas:** Evidence-based elections (trustworthy paper record, compliance audit, risk-limiting audit) (14); Risk-limiting audit (13); Software independence (10); internet voting (9); Election forensics (statistical fraud detection from results) (8); Local election officials as discretionary stewards of democracy (7); Voter fraud as knowing ineligible voting, measured as a substantiated rate (6); Voter-roll accuracy through cross-database matching and proof of citizenship (5); Photo voter identification at polling stations (5); Election subversion (5).
 
 **Claims the field repeats:**
 
-- A risk-limiting audit has a known maximum chance of failing to escalate to a full hand count when the reported outcome is wrong — made by 7 pieces; checked: fits.
-- Only software-independent systems with a voter-marked or voter-verified paper trail can be audited this way; paperless DREs cannot — made by 5 pieces; checked: fits.
+- A risk-limiting audit has a known maximum chance of failing to escalate to a full hand count when the reported outcome is wrong — made by 8 pieces; checked: fits.
+- Only software-independent systems with a voter-marked or voter-verified paper trail can be audited this way; paperless DREs cannot — made by 8 pieces; checked: fits.
 - No known remote electronic voting technology meets secrecy, software independence and verifiability together, so paper ballots with audits should be used — made by 5 pieces; checked: fits.
 - A 2018 North Carolina congressional race was thrown out over absentee ballot collection fraud — made by 3 pieces; checked: fits.
 - Photo ID requirements would not stop the fraud actually alleged and would burden eligible voters who lack ID — made by 3 pieces; checked: fits.

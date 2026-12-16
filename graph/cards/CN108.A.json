@@ -1,0 +1,38 @@
+{
+  "source_id": "CN108", "scorer": "A", "read_depth": "full", "first_public": "2017-02", "first_public_basis": "Original English edition dated February 2017 (OSCE-hosted copy)",
+  "claims": [
+    {"id": "C1", "text": "About 1.5 billion people in the developing world lack proof of legal identity (ID4D Global Dataset, 2016)", "kind": "statistic", "use": "Establishes the scale of the identification gap that motivates the principles",
+     "verdict": "superseded", "note": "Was the current ID4D estimate at publication; the June 2017 update revised it to 1.1 billion, partly through better methods and Aadhaar enrolment",
+     "sources": [{"url": "https://blogs.worldbank.org/en/digital-development/counting-uncounted-11-billion-people-without-ids", "title": "World Bank, Counting the uncounted: 1.1 billion people without IDs", "date": "2017-06-06", "stance": "context", "read": true}]},
+    {"id": "C2", "ref": "CL-0012", "use": "Exclusion risk from ID-linked services motivates the inclusion and grievance principles"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Cameron, The Laws of Identity", "url": "", "date": "2005-05", "relation": "Principles for digital identity systems already set out user control, minimal disclosure, justifiable parties and pluralism; the source adapts such design principles to state ID for development and adds inclusion and governance.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "OECD Guidelines on the Protection of Privacy and Transborder Flows of Personal Data (fair information practices)", "url": "", "date": "1980", "relation": "Data minimisation, purpose limitation, individual participation and accountability principles that principles 6, 8 and 10 restate for ID systems.", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Gelb and Clark, Identification for Development: The Biometrics Revolution (CGD Working Paper 315)", "url": "", "date": "2013-01", "relation": "Facilitator's earlier analysis of development ID, its benefits and risks; the source converts it into a consensus principles document.", "found_by": "institution"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Consensus principles for inclusive, trusted identification systems", "description": "A multi-endorser set of ten principles for national ID systems grouped as inclusion (universal coverage, barrier removal), design (unique and secure identity, interoperability, open standards, privacy by design, sustainability) and governance (legal framework, clear accountability, independent oversight and grievance redress)", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0004", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0010", "apt": true, "note": "Aadhaar cited for scale of enrolment and as a source of both benefits and concerns"},
+    {"id": "A2", "name": "ISO/IEC 29115 and NIST identity assurance frameworks", "kind": "institution", "apt": true, "note": "Existing assurance standards referenced for robust, secure identity design"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0787", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O2", "ref": "OB-0013", "resolved": false, "raised_by_paper": true, "how": "Privacy by design and data minimisation stated, but no limit on linking a unique ID across services"},
+    {"id": "O3", "text": "Unique, universal identification from birth sits in tension with the minimal-data and privacy principles, and the document gives no way to resolve trade-offs between principles", "resolved": false, "raised_by_paper": false, "how": ""},
+    {"id": "O4", "ref": "OB-0023", "resolved": false, "raised_by_paper": true, "how": "Principle 5 calls for open standards and avoiding lock-in, without procurement mechanisms"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "Restates established identity-system and fair-information principles for the development context; the contribution is consensus and endorsement rather than a new idea.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 3, "reason": "Refers to working assurance standards and Aadhaar's scale, but does not draw on worked cases to justify individual principles.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 2, "reason": "Ten principles with a call for monitoring and independent oversight, but no compliance test, monitoring body or sanction for endorsers or adopters.", "refs": ["K1", "O1"]},
+    "resilience": {"score": 2, "reason": "Names exclusion, surveillance and lock-in risks but resolves none, and leaves trade-offs between principles and non-binding status unaddressed.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short consensus policy text: numbered principles, institutional register, logo list of endorsers, no argument or rhetoric."}
+}

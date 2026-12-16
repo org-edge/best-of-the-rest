@@ -36,6 +36,9 @@ CREATE TABLE IF NOT EXISTS source_topics(source TEXT, topic TEXT, is_primary INT
 CREATE TABLE IF NOT EXISTS works(id TEXT PRIMARY KEY, title TEXT, url TEXT, year TEXT, kind TEXT, source_id TEXT);
 CREATE TABLE IF NOT EXISTS work_refs(card INTEGER, local_id TEXT, work TEXT, PRIMARY KEY(card, local_id));
 CREATE TABLE IF NOT EXISTS people(id TEXT PRIMARY KEY, name TEXT, key TEXT UNIQUE, url TEXT);
+CREATE TABLE IF NOT EXISTS collections(id TEXT PRIMARY KEY, kind TEXT, title TEXT, main_work TEXT, author_key TEXT, topic TEXT, first_public TEXT, note TEXT);
+CREATE TABLE IF NOT EXISTS collection_items(collection TEXT, item TEXT, role TEXT, first_public TEXT, url TEXT, label TEXT, PRIMARY KEY(collection, item));
+CREATE TABLE IF NOT EXISTS coverage(source TEXT, scorer TEXT, topic TEXT, fieldmap_date TEXT, item_kind TEXT, item_id TEXT, status TEXT, location TEXT, note TEXT, PRIMARY KEY(source, scorer, topic, item_kind, item_id));
 CREATE TABLE IF NOT EXISTS institutions(id TEXT PRIMARY KEY, name TEXT, key TEXT UNIQUE, kind TEXT, url TEXT);
 CREATE TABLE IF NOT EXISTS authored(person TEXT, work TEXT, PRIMARY KEY(person, work));
 CREATE TABLE IF NOT EXISTS published_by(institution TEXT, work TEXT, PRIMARY KEY(institution, work));
@@ -100,9 +103,13 @@ def same_text(con, table, col, text):
     return None
 
 def next_id(con, table, prefix):
-    n = con.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0] + 1
-    while con.execute(f"SELECT 1 FROM {table} WHERE id=?", (f"{prefix}-{n:04d}",)).fetchone():
-        n += 1
+    """Never reuses an id: ids freed by merges stay retired (a high-water mark per prefix is kept)."""
+    con.execute("CREATE TABLE IF NOT EXISTS id_counter(prefix TEXT PRIMARY KEY, last INTEGER)")
+    hw = con.execute("SELECT last FROM id_counter WHERE prefix=?", (prefix,)).fetchone()
+    nums = [int(r[0][len(prefix) + 1:]) for r in con.execute(f"SELECT id FROM {table} WHERE id LIKE ?", (prefix + "-%",))
+            if r[0][len(prefix) + 1:].isdigit()]
+    n = max([hw[0] if hw else 0] + nums) + 1
+    con.execute("INSERT OR REPLACE INTO id_counter VALUES(?,?)", (prefix, n))
     return f"{prefix}-{n:04d}"
 
 def tier(v):
@@ -545,7 +552,8 @@ def build_works(d):
             con.execute("INSERT INTO works VALUES(?,?,?,?,?,?)", (sid, title, url, year, "source", sid)); n += 1
         keys[_wkey(url, title)] = sid
     for card, lid, title, url, tgt, date in con.execute("SELECT card, local_id, title, url, target_source, date FROM prior_work").fetchall():
-        wid = tgt if tgt and con.execute("SELECT 1 FROM works WHERE id=?", (tgt,)).fetchone() else keys.get(_wkey(url, title))
+        cur = con.execute("SELECT r.work FROM work_refs r JOIN works w ON w.id=r.work WHERE r.card=? AND r.local_id=?", (card, lid)).fetchone()
+        wid = cur[0] if cur else (tgt if tgt and con.execute("SELECT 1 FROM works WHERE id=?", (tgt,)).fetchone() else keys.get(_wkey(url, title)))
         if not wid:
             wid = next_id(con, "works", "W")
             con.execute("INSERT INTO works VALUES(?,?,?,?,?,?)", (wid, title, url, (date or "")[:4], "prior", None))
@@ -634,6 +642,33 @@ def refresh_plan(d, topic, today=None):
                       "score_new": new, "recheck_claims_current_verdict": stale}, indent=1))
 
 
+def add_coverage(d, path):
+    """Validate and store a coverage card (v5): one record per field-map item."""
+    card = json.load(open(path)); con = connect(d)
+    src, scorer, topic = card["source"], card["scorer"], card["topic"]
+    fm = json.load(open(os.path.join(d, f"fieldmap_{topic}.json")))
+    want = {("canon", x["id"]) for x in fm["canon"]} | {("idea", x["id"]) for x in fm["ideas"]} | {("objection", x["id"]) for x in fm["objections"]}
+    errs = []
+    if card.get("fieldmap_date") != fm["date"]: errs.append(f"fieldmap_date must be {fm['date']}")
+    got = {}
+    for it in card["items"]:
+        k = (it["kind"], it["id"])
+        if k not in want: errs.append(f"unknown field-map item {k}")
+        if it["status"] not in ("fair", "misrepresented", "absent"): errs.append(f"bad status {it['status']} for {k}")
+        if it["status"] != "absent" and not it.get("location"): errs.append(f"{k}: location needed when present")
+        got[k] = it
+    miss = want - set(got)
+    if miss: errs.append(f"{len(miss)} field-map items not assessed, e.g. {sorted(miss)[:3]}")
+    if errs:
+        print("INVALID"); [print(" -", e) for e in errs]; return False
+    con.execute("DELETE FROM coverage WHERE source=? AND scorer=? AND topic=?", (src, scorer, topic))
+    for (kind, iid), it in got.items():
+        con.execute("INSERT INTO coverage VALUES(?,?,?,?,?,?,?,?,?)", (src, scorer, topic, fm["date"], kind, iid, it["status"], it.get("location", ""), it.get("note", "")))
+    con.commit()
+    fair = sum(1 for it in got.values() if it["status"] == "fair"); mis = sum(1 for it in got.values() if it["status"] == "misrepresented")
+    print(f"stored {src} {topic}: coverage {fair}/{len(want)} = {fair/len(want):.2f}, misrepresented {mis}"); return True
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: print(__doc__); sys.exit()
@@ -658,4 +693,5 @@ if __name__ == "__main__":
     elif cmd == "mergeworks": merge_works(a[1])
     elif cmd == "refresh": refresh_plan(a[1], a[2], a[3] if len(a) > 3 else None)
     elif cmd == "people": load_people(a[1], a[2])
+    elif cmd == "coverage": sys.exit(0 if add_coverage(a[1], a[2]) else 1)
     else: print(__doc__)

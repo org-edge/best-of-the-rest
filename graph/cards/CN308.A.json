@@ -1,0 +1,54 @@
+{
+  "source_id": "CN308", "scorer": "A", "read_depth": "full", "first_public": "2021-08", "first_public_basis": "arXiv v1 (2108.12427, August 2021)",
+  "claims": [
+    {"id": "C1", "text": "After the Gender Shades audit named biased commercial face-analysis systems, IBM and other targeted vendors reduced their bias", "kind": "empirical",
+     "use": "Main evidence that independent measurement changes developer behaviour, motivating government monitoring",
+     "verdict": "fits", "note": "Raji and Buolamwini (2019) found IBM, Microsoft and Megvii all cut subgroup error gaps within 7 months of the audit",
+     "sources": [{"url": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/", "title": "Actionable Auditing (Raji and Buolamwini, AIES 2019)", "date": "2019-01-24", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "NIST's 2019 Face Recognition Vendor Test evaluated over 100 commercial systems, showing government can run large-scale AI evaluations", "kind": "empirical",
+     "use": "Proof of concept that a government body already measures deployed AI at scale",
+     "verdict": "fits", "note": "NIST's December 2019 demographic-effects report evaluated 189 algorithms from 99 developers",
+     "sources": [{"url": "https://www.nist.gov/node/1603646", "title": "NIST study evaluates effects of race, age, sex on face recognition software", "date": "2019-12-19", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Amazon ran a robotics picking challenge from 2015 to 2017 and then retired it, apparently because progress was slower than hoped", "kind": "empirical",
+     "use": "Example that commercially important capabilities (robotics) lack sustained evaluation, so government should fund it",
+     "verdict": "fits", "note": "The challenge ran 2015-2017 and was discontinued after 2017; the reason is not documented, but the paper hedges it as 'apparently'",
+     "sources": [{"url": "https://en.wikipedia.org/wiki/Bin_picking", "title": "Bin picking (Wikipedia)", "date": "2021", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "AI Index annual report (Stanford/AI100)", "url": "https://aiindex.stanford.edu/", "date": "2017-11", "relation": "Already tracked AI progress via bibliometrics and benchmarks; the paper argues governments, not academics, should own such infrastructure and tie it to policy", "found_by": "vocabulary"},
+    {"id": "P2", "title": "OECD.AI Policy Observatory", "url": "https://oecd.ai/en/wonk/the-launch-of-the-oecds-ai-policy-observatory-brings-global-stakeholders-together-around-a-commitment-to-sharing-and-shaping-ai-policy", "date": "2020-02-26", "relation": "Intergovernmental live AI data and trend monitoring for policymakers already existed; the paper adds national capacity, harm testing of deployed systems and capability early warning", "found_by": "institution"},
+    {"id": "P3", "title": "US Office of Technology Assessment (Technology Assessment Act 1972)", "url": "https://en.wikipedia.org/wiki/Office_of_Technology_Assessment", "date": "1972", "relation": "Classic government technology assessment capacity; the paper's version is continuous, data-driven measurement rather than ad hoc reports", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims (Brundage et al.)", "url": "https://arxiv.org/abs/2004.07213", "date": "2020-04", "relation": "Proposed third-party auditing, bias bounties and incident sharing; the paper shifts the measuring role to government", "found_by": "snowball"},
+    {"id": "P5", "title": "UK AI Safety Institute and US AISI evaluation programmes", "url": "https://www.gov.uk/government/organisations/ai-safety-institute", "date": "2023-11", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Government AI measurement and monitoring infrastructure", "description": "Governments build standing capacity to continuously measure AI capabilities, research progress, inputs and deployed-system harms, with core datasets and tools held in government and some work contracted out, to inform regulation and early warning", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0134", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0186", "apt": true, "note": "Government benchmark of deployed AI at scale"},
+    {"id": "A2", "name": "Gender Shades audit of commercial face analysis (2018)", "kind": "case", "apt": true, "note": "Shows public measurement shifting developer behaviour"},
+    {"id": "A3", "name": "Quasi-governmental measurement bodies (UK National Physical Laboratory, MITRE)", "kind": "institution", "apt": true, "note": "Models for standing technical measurement capacity near government"},
+    {"id": "A4", "name": "Partnership on AI's AI Incident Database", "kind": "institution", "apt": true, "note": "Template for national harm-incident monitoring"},
+    {"id": "A5", "name": "Energy Star-style rating of products", "kind": "analogy", "apt": true, "note": "Ranking AI systems by fairness or energy efficiency"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0280", "resolved": true, "raised_by_paper": true, "how": "Test commercial systems against pre-built datasets and avoid privileged government access to corporate IP"},
+    {"id": "O2", "text": "A government measurement body cut off from policymaking will produce little of use", "resolved": true, "raised_by_paper": true, "how": "Start with policy-led pilots tied to specific decisions and embed measurement in existing agencies or a hybrid network"},
+    {"id": "O3", "ref": "OB-0326", "resolved": false, "raised_by_paper": true, "how": "Acknowledges measures are insufficient for societal impact and proposes funding better methods, but offers no validity safeguards"},
+    {"id": "O4", "ref": "OB-0362", "resolved": false, "raised_by_paper": false, "how": "Not addressed: once government benchmarks carry regulatory weight, developers may optimise to them"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Monitoring is the process of operationalizing measurement over time.", "where": "Section 2"},
+    {"id": "Q2", "text": "Governments should play a central role in establishing measurement and monitoring initiatives themselves", "where": "Section 5"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Monitoring AI via benchmarks and bibliometrics already existed (AI Index, OECD.AI); the new step is arguing governments should own continuous measurement as regulatory infrastructure, a framing later echoed by AI safety institutes.", "refs": ["P1", "P2", "P3", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents: NIST FRVT, the Gender Shades audit, NPL/MITRE-style bodies and an incident database.", "refs": ["A1", "A2", "A3", "A4", "C2"]},
+    "mechanism": {"score": 4, "reason": "Specifies what to monitor, eight concrete pilot projects and three implementation options (existing agencies, new department, hybrid network), though legal access powers and funding are left open.", "refs": ["Q1", "Q2", "K1"]},
+    "resilience": {"score": 3, "reason": "Answers privacy/IP and policy-relevance concerns, but leaves measurement validity and benchmark gaming open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Plain policy-paper prose, numbered lists and footnoted caveats; little rhetorical drama."}
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "CN313", "scorer": "A", "read_depth": "full", "first_public": "2005", "first_public_basis": "Minnesota Law Review vol. 89 (2005), 89 Minn. L. Rev. 917; CORE repository copy",
+  "claims": [
+    {"id": "C1", "ref": "CL-2618", "use": "Core demand-manifestation argument: private willingness to pay understates infrastructure's social value, so commons management can outperform"},
+    {"id": "C2", "text": "Basic research and ideas generate large spillovers that producers cannot capture, so their social value greatly exceeds private returns", "kind": "causal",
+     "use": "Grounds the classification of intellectual resources as public infrastructure deserving open access",
+     "verdict": "fits", "note": "Jones and Williams estimate R&D social returns of 30% to over 100%, with optimal R&D at least four times actual",
+     "sources": [{"url": "https://www.federalreserve.gov/pubs/feds/1997/199712/199712abs.html", "title": "Measuring the Social Return to R&D (Jones and Williams, FEDS 1997-12)", "date": "1997", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Patents on upstream research restrict access and stifle follow-on research, as with delayed malaria vaccine and agricultural biotech work (Rai)", "kind": "causal",
+     "use": "Shows the cost of private control over intellectual infrastructure, supporting open access",
+     "verdict": "overstated", "note": "Plausible for low-commercial-value fields, but the 2003 Walsh-Arora-Cohen survey found research tool patents rarely blocked research, as researchers worked around them",
+     "sources": [{"url": "https://www.cato.org/regulation/summer-2004/there-biomedical-anticommons", "title": "Is There a Biomedical Anticommons? (Regulation, reporting Walsh, Arora and Cohen, Science 2003)", "date": "2004", "stance": "contradicts", "read": true}]},
+    {"id": "C4", "text": "The Internet has so far been managed as an openly accessible commons through end-to-end design, but broadband operators are under pressure to discriminate among uses", "kind": "empirical",
+     "use": "Premise of the network neutrality application in Part IV",
+     "verdict": "fits", "note": "Wu (2003) documented broadband operators' discrimination practices in the early 2000s against a background of neutral design",
+     "sources": [{"url": "https://papers.ssrn.com/abstract=388863", "title": "Network Neutrality, Broadband Discrimination (Wu), SSRN abstract", "date": "2003-06-05", "stance": "supports", "read": true},
+                 {"url": "https://www.smithsonianmag.com/smart-news/heres-paper-popularized-net-neutrality-180949376/", "title": "Here's the Paper That Popularized Net Neutrality (Smithsonian)", "date": "2014-01", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "The Comedy of the Commons: Custom, Commerce, and Inherently Public Property (Carol Rose, U. Chi. L. Rev.)", "url": "https://chicagounbound.uchicago.edu/uclrev/vol53/iss3/1/", "date": "1986", "relation": "Argued roads and waterways gain value from open use; Frischmann generalises this into a demand-side theory with a typology", "found_by": "snowball"},
+    {"id": "P2", "title": "The Future of Ideas (Lessig)", "url": "https://www.the-future-of-ideas.com/", "date": "2001", "relation": "Case for an innovation commons and end-to-end openness; Frischmann adds a spillover-based economic test", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Essential facilities doctrine in antitrust (Terminal Railroad 1912 onward)", "url": "https://en.wikipedia.org/wiki/Essential_facilities_doctrine", "date": "1912", "relation": "Mandated access to bottleneck infrastructure on competition grounds; Frischmann justifies access on demand-side spillovers instead", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Public goods and club goods theory (Cornes and Sandler, The Theory of Externalities, Public Goods and Club Goods)", "url": "https://www.cambridge.org/core/books/theory-of-externalities-public-goods-and-club-goods/", "date": "1986", "relation": "Supply-side theory of partially rival, congestible goods that Frischmann builds on and argues misses downstream demand", "found_by": "vocabulary"},
+    {"id": "P5", "title": "Infrastructure: The Social Value of Shared Resources (Frischmann, OUP)", "url": "https://global.oup.com/academic/product/infrastructure-9780199895656", "date": "2012", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0010", "relation": "proposes"},
+    {"id": "K2", "name": "Commercial, public and social infrastructure typology", "description": "Classify infrastructure by the outputs it feeds (private goods, public goods, nonmarket goods); open access matters most for public and social infrastructure, where demand is poorly revealed by markets", "relation": "proposes"},
+    {"id": "K3", "ref": "K-0972", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0032", "apt": true, "note": "Roads as openly accessible but priced and regulated infrastructure"},
+    {"id": "A2", "name": "Lakes as multi-use environmental infrastructure", "kind": "analogy", "apt": true, "note": "Regulate polluting uses while keeping open access for compatible ones"},
+    {"id": "A3", "name": "Fair use in copyright as preserved open access to intellectual infrastructure", "kind": "institution", "apt": true, "note": "Mirror image of environmental regulation"},
+    {"id": "A4", "name": "Internet end-to-end architecture (TCP/IP)", "kind": "institution", "apt": true, "note": "Working open-access mixed infrastructure"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-2577", "resolved": true, "raised_by_paper": true, "how": "Congestion is managed by pricing, timing, capacity and targeted restrictions on strongly rival uses"},
+    {"id": "O2", "text": "Subsidising access below marginal cost is inefficient (Coase)", "resolved": true, "raised_by_paper": true, "how": "Accepted for commercial infrastructure; rejected for public and social infrastructure where demand is undercounted"},
+    {"id": "O3", "text": "Open access weakens incentives to build and maintain infrastructure", "resolved": false, "raised_by_paper": true, "how": "Concedes inadequate incentives under a commons and points to subsidies, tax incentives and joint ventures without a full answer"},
+    {"id": "O4", "text": "Downstream spillover value cannot be measured, so the infrastructure test is hard to apply", "resolved": false, "raised_by_paper": true, "how": "Admits valuation methods are underdeveloped and incomplete proxies"},
+    {"id": "O5", "text": "Network neutrality deters broadband investment and blocks quality-of-service for latency-sensitive uses", "resolved": false, "raised_by_paper": true, "how": "Notes end-to-end costs and investment pressures but says they should be resisted"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "The market mechanism exhibits a bias for outputs that generate observable and appropriable benefits", "where": "Part II"},
+    {"id": "Q2", "text": "The debate ought to be about optimizing the Internet for society as a whole.", "where": "Part IV"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 4, "reason": "Rose's comedy of the commons and Lessig's innovation commons were prior, but the demand-side test of infrastructure and the commercial/public/social typology are new concepts not found in that work.", "refs": ["P1", "P2", "P3", "P4", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt, worked examples across fields: roads, lakes, basic research and fair use, and the Internet's end-to-end design.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Gives a three-part test and maps tools (pricing, targeted regulation, subsidy), but no way to measure spillovers or fund provision, so application is left to future work.", "refs": ["K2", "Q1", "O4"]},
+    "resilience": {"score": 3, "reason": "Answers congestion and Coase's subsidy objection, but leaves investment incentives, measurement and the broadband investment critique open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Long law-and-economics article; heavy footnotes, careful definitions, measured tone."}
+}

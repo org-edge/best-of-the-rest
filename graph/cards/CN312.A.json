@@ -1,0 +1,48 @@
+{
+  "source_id": "CN312", "scorer": "A", "read_depth": "full", "first_public": "2022", "first_public_basis": "Co-Develop insights page (undated); its figures (Findex 2021 unbanked, Pix two-year adoption) date it to the second half of 2022; NASWA repository copy dated 2023-04-05",
+  "claims": [
+    {"id": "C1", "ref": "CL-0014", "use": "Need for identity as DPI: 850 million lack legal identity"},
+    {"id": "C2", "ref": "CL-0216", "use": "Aadhaar's reach (over 1.3 billion) shows identity DPI at population scale"},
+    {"id": "C3", "text": "About 1.4 billion people remain unbanked", "kind": "statistic",
+     "use": "Need for payments as DPI",
+     "verdict": "fits", "note": "Global Findex 2021 (released mid-2022) reports 1.4 billion unbanked adults; the article says people, the source says adults",
+     "sources": [{"url": "https://blogs.worldbank.org/en/allaboutfinance/global-findex-database-2021-identifies-opportunities-increasing-financial-inclusion", "title": "Global Findex Database 2021 identifies opportunities for increasing financial inclusion (World Bank)", "date": "2022-07-05", "stance": "supports", "read": true}]},
+    {"id": "C4", "ref": "CL-0015", "use": "Pix's rapid adoption shows payment DPI can reach most adults quickly"}
+  ],
+  "contrary_engaged": false,
+  "prior_work": [
+    {"id": "P1", "title": "Digital Public Infrastructure for an Equitable Recovery (Co-Develop / Rockefeller Foundation)", "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2021/08/Co-Develop-Digital-Public-Infrastructure-for-an-Equitable-Recovery-Full-Report.pdf", "date": "2021-08", "relation": "Already framed identity, payments and data sharing as DPI; the article adds four design principles and a Frischmann-based rationale", "found_by": "institution"},
+    {"id": "P2", "title": "Infrastructure: The Social Value of Shared Resources (Frischmann)", "url": "https://global.oup.com/academic/product/infrastructure-9780199895656", "date": "2012", "relation": "Source of the 'shared means to many ends' theory the article applies", "source_ref": "CN313", "found_by": "snowball"},
+    {"id": "P3", "title": "India Stack (Aadhaar, UPI, DigiLocker) as layered public digital rails", "url": "https://indiastack.org/", "date": "2016", "relation": "Practical precedent of identity, payments and data exchange as public rails", "found_by": "vocabulary"},
+    {"id": "P4", "title": "The Case for Digital Public Infrastructure (Zuckerman)", "url": "https://knightcolumbia.org/content/the-case-for-digital-public-infrastructure", "date": "2020-01", "relation": "Earlier use of 'digital public infrastructure' for public-interest digital systems, focused on media platforms", "found_by": "terms"},
+    {"id": "P5", "title": "G20 New Delhi Leaders' Declaration DPI definition", "url": "https://www.g20.org/", "date": "2023-09", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0004", "relation": "extends"},
+    {"id": "K2", "ref": "K-0010", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0010", "apt": true, "note": "Population-scale identity rail"},
+    {"id": "A2", "ref": "PR-0007", "apt": true, "note": "Fast public payments rail"},
+    {"id": "A3", "ref": "PR-0011", "apt": true, "note": "Data exchange rail"},
+    {"id": "A4", "name": "Roads, electricity grids and telecoms as public infrastructure", "kind": "analogy", "apt": true, "note": "Shared means to many ends, with public regulation or finance where access is inequitable"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0019", "resolved": false, "raised_by_paper": true, "how": "Calls the definition still emergent and a political choice, without settling boundaries"},
+    {"id": "O2", "ref": "OB-0020", "resolved": false, "raised_by_paper": true, "how": "Says government participation is insufficient and stakeholders must be involved, but gives no governance or enforcement design"},
+    {"id": "O3", "ref": "OB-0022", "resolved": false, "raised_by_paper": false, "how": "Not addressed, though it holds up Aadhaar, where exclusion is documented"},
+    {"id": "O4", "ref": "OB-0017", "resolved": false, "raised_by_paper": false, "how": "Strongest missed objection: state-run identity and data rails enable surveillance and misuse"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Deciding which capabilities are public infrastructure is fundamentally a political choice.", "where": "Body"},
+    {"id": "Q2", "text": "Building DPI is not just about digitizing sectors", "where": "What DPI is not"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "The identity-payments-data trio as public infrastructure was already set out (Co-Develop 2021, India Stack) and the rationale is Frischmann's; the four design principles are a modest refinement.", "refs": ["P1", "P2", "P3", "K1", "K2"]},
+    "anchoring": {"score": 4, "reason": "Apt working precedents for each layer (Aadhaar, Pix, X-Road) and the classic infrastructure analogy.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 2, "reason": "A definition and design principles; no account of who builds, funds or governs DPI or how accountability is enforced.", "refs": ["Q1", "O2"]},
+    "resilience": {"score": 2, "reason": "Acknowledges contested boundaries and vague accountability but resolves none, and ignores exclusion and surveillance critiques.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Short explainer in plain prose with headed sections and a list of principles; mild advocacy tone."}
+}

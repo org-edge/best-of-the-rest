@@ -1,0 +1,42 @@
+{
+  "source_id": "CN103", "scorer": "A", "read_depth": "full", "first_public": "2009-05-29", "first_public_basis": "PLoS ONE publication date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0618", "use": "The headline pooled estimate (about 2% self-admitted, about 14% seen in colleagues) on which the conclusion rests"},
+    {"id": "C2", "text": "Martinson et al. (2005) surveyed about 3,247 NIH-funded scientists and found about a third admitted at least one questionable research practice", "kind": "statistic", "use": "The largest single study; drives the self-report estimate and the questionable-practice range",
+     "verdict": "fits", "note": "Contemporary report gives 3,247 respondents and one in three admitting at least one of ten top behaviours",
+     "sources": [{"url": "https://www.chronicle.com/article/scientific-misconduct-is-rampant-study-suggests/", "title": "Chronicle of Higher Education, Scientific Misconduct Is Rampant, Study Suggests", "date": "2005-06-09", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Earlier unsystematic estimates put serious research misconduct at around 1% (Steneck 2006) and retraction-based estimates far lower", "kind": "statistic", "use": "Baseline for the conclusion that fabrication and falsification are more common than previously estimated",
+     "verdict": "unverifiable", "note": "Could open only a bibliographic record of Steneck 2006, not the estimate itself",
+     "sources": [{"url": "https://ouci.dntb.gov.ua/works/4KaEKko9", "title": "Steneck, Fostering integrity in research (bibliographic record)", "date": "2006", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Steneck, Fostering integrity in research: definitions, current knowledge, and future directions (Sci Eng Ethics)", "url": "https://ouci.dntb.gov.ua/works/4KaEKko9", "date": "2006", "relation": "Narrative review of misconduct frequency; the source replaces it with a systematic, pooled, meta-regressed estimate. Cited and engaged.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Martinson, Anderson and de Vries, Scientists behaving badly (Nature 435)", "url": "https://www.chronicle.com/article/scientific-misconduct-is-rampant-study-suggests/", "date": "2005-06", "relation": "Single large survey of questionable practices; the source pools it with 17 others. Cited and engaged.", "found_by": "snowball"},
+    {"id": "P3", "title": "Swazey, Anderson and Louis, Ethical problems in academic research (American Scientist)", "url": "", "date": "1993", "relation": "Early survey of observed misconduct among graduate students and faculty; one of the primary studies the source synthesises.", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Meta-analytic prevalence estimate of research misconduct", "description": "Pooling survey data on admitted and observed fabrication, falsification and questionable research practices, with meta-regression on survey method, to estimate how common misconduct is", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "FDA clinical investigator data audits (Glick 1992)", "kind": "case", "apt": true, "note": "Independent audit-based estimate of about 2% serious misconduct, used as a cross-check"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0711", "resolved": true, "raised_by_paper": true, "how": "Treats the self-report figure as a conservative lower bound and reports colleague-observation rates alongside"},
+    {"id": "O2", "text": "Colleague-observation rates double-count the same incidents witnessed by several respondents", "resolved": false, "raised_by_paper": true, "how": "Acknowledged as a limitation; not corrected"},
+    {"id": "O3", "text": "One large study (Martinson 2005) dominates the pooled self-report estimate", "resolved": true, "raised_by_paper": true, "how": "Leave-one-out sensitivity analysis shows the estimate rises to nearly 3% without it"},
+    {"id": "O4", "text": "Survey items differ in wording (e.g. 'modifying' data can include legitimate cleaning), so pooling mixes different behaviours", "resolved": true, "raised_by_paper": true, "how": "Meta-regression on wording and a restricted analysis of items using 'fabrication' or 'falsification' (about 1%)"},
+    {"id": "O5", "text": "Few, heterogeneous studies with low response rates and possible publication bias limit the precision of the pooled estimate", "resolved": false, "raised_by_paper": true, "how": "Acknowledged; funnel plots judged unsuitable"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a conservative estimate of the true prevalence of scientific misconduct", "where": "Discussion"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "First systematic meta-analysis of misconduct surveys, applying an established method to a question earlier addressed by narrative review and single surveys.", "refs": ["P1", "P2", "K1"]},
+    "anchoring": {"score": 3, "reason": "Results are cross-checked against independent audit evidence and earlier estimates, a reasonable but thin set of anchors.", "refs": ["A1", "P1"]},
+    "mechanism": {"score": 2, "reason": "An estimate rather than a proposal; it recommends only standardised future surveys and sociological study, with no mechanism for reducing misconduct.", "refs": ["Q1"]},
+    "resilience": {"score": 4, "reason": "Handles the main methodological objections with sensitivity analysis and meta-regression; double-counting and small-sample limits remain open but are stated plainly.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Standard empirical article; plain, hedged, technical prose with tables and forest plots."}
+}

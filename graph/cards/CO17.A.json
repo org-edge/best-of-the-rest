@@ -1,0 +1,221 @@
+{
+ "source_id": "CO17",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2014",
+ "first_public_basis": "closed-main collection dated by the main work, DeNardis, The Global War for Internet Governance (Yale, 2014); scored from one author text, IG72 (2015); the book itself was not available for analysis",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2084",
+   "use": "IG72: evidence for the first trend, loss of trust"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-2085",
+   "use": "IG72: surveillance changes behaviour, eroding trust"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-2086",
+   "use": "IG72: governments are no safer data stewards than firms, undercutting localisation"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0998",
+   "use": "IG72: evidence for the fourth trend, overlaying national borders"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Lessig, Code and Other Laws of Cyberspace",
+   "url": "",
+   "date": "1999",
+   "relation": "architecture as a regulator; the collection locates that regulation in specific infrastructure control points (DNS, interconnection, standards) and in a geopolitical contest over them",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Clark, Wroclawski, Sollins and Braden, Tussle in Cyberspace",
+   "url": "",
+   "date": "2002",
+   "relation": "political conflict built into network design; the collection extends it from design to governance of operating control points",
+   "source_ref": "IG56",
+   "found_by": "graph"
+  },
+  {
+   "id": "P3",
+   "title": "Mueller, Networks and States: The Global Politics of Internet Governance",
+   "url": "https://mitpress.mit.edu/9780262014595/networks-and-states/",
+   "date": "2010",
+   "relation": "states reasserting control and DNS/IP enforcement as levers",
+   "found_by": "institution"
+  },
+  {
+   "id": "P4",
+   "title": "Goldsmith and Wu, Who Controls the Internet?",
+   "url": "",
+   "date": "2006",
+   "relation": "states controlling the internet through intermediaries",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Internet Society, Internet Invariants: What Really Matters",
+   "url": "https://www.internetsociety.org/internet-invariants-what-really-matters/",
+   "date": "2012-02",
+   "relation": "the yardstick IG72 uses for stability",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P6",
+   "title": "Drake, Cerf and Kleinwächter, Internet Fragmentation: An Overview (WEF)",
+   "url": "",
+   "date": "2016-01",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0388",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0402",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0802",
+   "relation": "proposes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0515",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1173",
+   "apt": true,
+   "note": "IG72: uncertainty over the US stewardship transition"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1506",
+   "apt": true,
+   "note": "IG72: zero-rating as proprietary gatekeeping"
+  },
+  {
+   "id": "A3",
+   "name": "Egypt's 2011 internet and phone shutdown",
+   "kind": "case",
+   "apt": true,
+   "note": "IG72: infrastructure used for state control"
+  },
+  {
+   "id": "A4",
+   "name": "US ICE domain name seizures",
+   "kind": "case",
+   "apt": true,
+   "note": "IG72: DNS used for content and IP enforcement"
+  },
+  {
+   "id": "A5",
+   "name": "OPM data breach (2015)",
+   "kind": "case",
+   "apt": true,
+   "note": "IG72: government breach undermining trust"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Zero-rating expands access to education and health and builds demand for infrastructure",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "IG72 acknowledges the benefits and asserts gatekeeping costs without weighing them"
+  },
+  {
+   "id": "O2",
+   "text": "Governments are more reliable stewards of personal data than private firms, so localisation and state control protect users",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "IG72: government breaches (OPM) rebut it"
+  },
+  {
+   "id": "O3",
+   "text": "Internet governance is just a technical administration issue",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "IG72 shows control points carry political consequences"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0892",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "IG72 treats localisation as surveillance-driven and does not weigh developing states' sovereignty interests"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "a control network",
+   "where": "IG72, on the Internet of things"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "IG72 (condensing the 2014 book): a new synthesis that moves Lessig's architecture-as-regulation and the design 'tussle' into a geopolitical contest over operating control points, with stability itself as a governed condition; states-through-infrastructure control was already in Mueller and Goldsmith and Wu.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K3",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "IG72 gives apt, documented cases for each trend: the IANA transition, Egypt, ICE seizures, Free Basics, OPM.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "IG72's recommendations (default encryption, collaborative security, internationalisation, accountability for state use of infrastructure) are goals without actors or a path to adoption.",
+   "refs": [
+    "K3",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "IG72 answers the government-steward and 'just technical' objections, but leaves zero-rating benefits and legitimate sovereignty claims unweighed.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "One text only (IG72): structured law-review article with numbered trends, dense footnoted evidence, measured register."
+ }
+}

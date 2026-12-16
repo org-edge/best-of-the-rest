@@ -1,0 +1,246 @@
+{
+ "source_id": "SE01",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-08-06",
+ "first_public_basis": "series dated by its earliest author text, CN215 (Lawfare, 2024-08-06); also AG63 (Noema, 2024-09-10)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2573",
+   "use": "CN215: compensatory damages fail for harms beyond what the developer can pay, the gap punitive damages fill"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0356",
+   "use": "CN215: strict liability makes developers internalise full social cost, the core of the proposal"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0441",
+   "use": "AG63: negligence reaches only skipped proven precautions, the case for moving to strict liability"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-2575",
+   "use": "CN215: capability-scaled mandatory insurance turns insurers into pre-deployment gatekeepers"
+  },
+  {
+   "id": "C5",
+   "ref": "CL-2574",
+   "use": "CN215: punitive doctrine needs malice and resists high multiples, so legal reform is required"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Weil, Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (SSRN)",
+   "url": "",
+   "date": "2024-01",
+   "relation": "The same author's law-review paper first set out strict liability, punitive damages for uninsurable risk and mandatory insurance; CN215 and AG63 restate and defend it in public venues",
+   "found_by": "terms"
+  },
+  {
+   "id": "P2",
+   "title": "Shavell, The judgment proof problem",
+   "url": "",
+   "date": "1986",
+   "relation": "Theory of liability when harms exceed injurers' assets; the series applies it to catastrophic AI risk and adds the near-miss punitive damages remedy",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Restatement doctrine of strict liability for abnormally dangerous activities (Rylands v Fletcher line)",
+   "url": "",
+   "date": "1868",
+   "relation": "Existing doctrine AG63 proposes to extend to building powerful systems that are not understood",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "van der Merwe, Ramakrishnan and Anderljung, Tort Law and Frontier AI Governance (Lawfare)",
+   "url": "",
+   "date": "2024-05-24",
+   "relation": "Treats tort as a gap-filler until regulation; CN215 replies by making liability the centrepiece",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0116",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0215",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0216",
+   "relation": "proposes"
+  },
+  {
+   "id": "K4",
+   "ref": "K-0117",
+   "relation": "extends"
+  },
+  {
+   "id": "K5",
+   "ref": "K-0118",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0210",
+   "apt": true,
+   "note": "AG63: blasting and wild-animal strict liability as the doctrinal model"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0204",
+   "apt": true,
+   "note": "CN215 and AG63: Price-Anderson as the contrast case built for compensation, not catastrophe prevention"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0349",
+   "apt": true,
+   "note": "AG63: PLCAA shows Congress can block liability, the adoption risk"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0350",
+   "apt": true,
+   "note": "AG63: FDA pre-approval as the backstop if warning shots are rare"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-1882",
+   "apt": true,
+   "note": "CN215: carbon tax as the Pigouvian alternative that fits AI less well"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0252",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "CN215 and AG63: liability only slows deployment when expected harm rivals benefit; subsidies handle positive externalities"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0249",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "CN215: legislation can set rules in advance because expected liability, not awards, shapes behaviour"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0250",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "AG63 and CN215: punitive damages for near-misses price in uninsurable risk before catastrophe"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0422",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "CN215 says juries will know more after a failure; no method for estimating tail risk is given"
+  },
+  {
+   "id": "O5",
+   "ref": "OB-0421",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "AG63 concedes the scheme fails if warning shots are rare and falls back on FDA-style approval"
+  },
+  {
+   "id": "O6",
+   "ref": "OB-0253",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Both texts concede diffuse harms (elections, open weights) fit poorly in tort"
+  },
+  {
+   "id": "O7",
+   "ref": "OB-0256",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "AG63 names reciprocal enforcement treaties without a design"
+  },
+  {
+   "id": "O8",
+   "ref": "OB-2535",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "CN215 says courts or legislatures can reform punitive doctrine but not how that reform would pass"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "I view ex post liability as the ideal centerpiece of AI regulation",
+   "where": "CN215"
+  },
+  {
+   "id": "Q2",
+   "text": "Tort law should be the centerpiece of AI governance",
+   "where": "CN215, title"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Punitive damages keyed to near-misses that reveal uninsurable risk (AG63, CN215) is new against the judgment-proof literature (Shavell) and abnormally-dangerous-activity doctrine, but both texts restate the author's own earlier SSRN paper, which predates the series.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt legal anchors across both texts: strict liability for blasting, PLCAA and FDA approval (AG63), Price-Anderson and carbon pricing as contrasts (CN215, AG63); no working precedent of near-miss punitive damages exists.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Together the texts specify a chain: strict liability (AG63), a punitive-damages formula for near-misses with a worked example and capability-scaled mandatory insurance (CN215), and legislation as the adoption route (CN215); missing is how courts would quantify tail risk.",
+   "refs": [
+    "C2",
+    "C4",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Innovation, speed and uninsurability objections are answered (CN215, AG63), but warning-shot rarity, tail-risk estimation, diffuse harms, arbitrage and the politics of punitive reform are conceded and left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O8"
+   ]
+  }
+ },
+ "style": {
+  "description": "CN215 is a law-review-style reply; AG63 a plain-spoken magazine essay with worked examples."
+ }
+}

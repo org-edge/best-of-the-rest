@@ -1,0 +1,171 @@
+{
+ "source_id": "CO09",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2018",
+ "first_public_basis": "closed-main collection dated by main work, Digital Transformation at Scale (2018, co-authored by Bracken); scored from author text CN402 (2013-01-06)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1816",
+   "use": "CN402: 19,436 civil servants in 'policy delivery' and about 171 strategy documents per department a year show policy work crowding out delivery"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-2605",
+   "use": "CN402: PASC 2009 found policymaking hurried and uninformed by practical experience"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Lane Fox, Directgov 2010 and beyond: revolution not evolution",
+   "url": "https://www.gov.uk/government/publications/directgov-2010-and-beyond-revolution-not-evolution-a-report-by-martha-lane-fox",
+   "date": "2010-11",
+   "relation": "Proposed the central digital unit, digital by default and a single domain; CN402 reframes the follow-through as delivery-led strategy",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Barber, Instruction to Deliver",
+   "url": "",
+   "date": "2007",
+   "relation": "Earlier UK doctrine that the centre should focus on delivery over announcements; CN402 adds iterative software and user need",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Pressman and Wildavsky, Implementation",
+   "url": "",
+   "date": "1973",
+   "relation": "Classic finding that policy fails in implementation; CN402's policy-delivery split restates it for digital services",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Dunleavy, Margetts, Bastow and Tinkler, Digital Era Governance",
+   "url": "",
+   "date": "2006",
+   "relation": "Argued digital change should reintegrate fragmented government around needs; CN402 is a practitioner version focused on delivery",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "US Digital Services Playbook (USDS)",
+   "url": "https://playbook.cio.gov/",
+   "date": "2014-08",
+   "relation": "Codified user needs, agile iteration and in-house delivery before 2018, drawing on GDS practice",
+   "found_by": "institution"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0495",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0743",
+   "relation": "describes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0761",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0685",
+   "apt": true,
+   "note": "CN402: GDS's own 2011-12 delivery record (alpha, beta, launch, e-petitions)"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0607",
+   "apt": true,
+   "note": "CN402: GOV.UK replacing earlier sites by building rather than procuring"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-2569",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "CN402 lists 2013 transaction plans but no evidence they will work (raised by a commenter)"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1141",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "CN402 does not address it; iteration at scale is assumed"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-2570",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "CN402 names the resistance; the only answer is continued delivery"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "the strategy was flawless, but I couldn't get anything done",
+   "where": "CN402, on earlier digital leaders"
+  },
+  {
+   "id": "Q2",
+   "text": "or at least a minimum viable product",
+   "where": "CN402, on building versus policy"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Against work before 2018, CN402's delivery-first stance reframes Barber's delivery doctrine, Pressman and Wildavsky and Lane Fox's proposals; user need and building a minimum viable product before policy is the new twist, and by 2018 the USDS playbook had codified much of it.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "CN402 rests on GDS's own record and the GOV.UK replacement: apt but self-reported and a single case.",
+   "refs": [
+    "A1",
+    "A2"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "CN402 offers a slogan and a milestone timeline (deliver to user need, then let delivery shape strategy) but says nothing on how policy and delivery are to be organised, funded or governed together.",
+   "refs": [
+    "K1",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "CN402 names resistance from policymakers and suppliers but resolves no objection; transactional services and scale are left open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3"
+   ]
+  }
+ },
+ "style": {
+  "description": "CN402: short, punchy insider blog post with a milestone list, British spelling."
+ }
+}

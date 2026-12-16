@@ -1,0 +1,42 @@
+{
+  "source_id": "CN106", "scorer": "A", "read_depth": "full", "first_public": "1985", "first_public_basis": "Book first edition 1985 (author-hosted online text, both parts read)",
+  "claims": [
+    {"id": "C1", "ref": "CL-0229", "use": "Athenian boule as the historical model for rotation and lot selection"},
+    {"id": "C2", "text": "The 1983 House was unrepresentative: about 5% women against 51% of adults, with lawyers close to half the members", "kind": "statistic", "use": "Core motivation that elections produce an unrepresentative chamber",
+     "verdict": "fits", "note": "CRS lists 22 women in the 98th Congress House (about 5%); the lawyer share was not separately confirmed",
+     "sources": [{"url": "https://digital.library.unt.edu/ark:/67531/metacrs8860/m2/1/high_res_d/83-49GOV_1983Jul13.pdf", "title": "CRS Report 83-49 GOV, Women in the United States Congress (rev. July 1983)", "date": "1983-07-13", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "A random sample of 435 would mirror the population with a margin of error of about 2.5%", "kind": "statistic", "use": "Grounds the claim that a lot-chosen House would be statistically representative, replacing electoral accountability",
+     "verdict": "overstated", "note": "For n=435 the 95% margin for a proportion is about 4.7 points; 2.5 points is roughly one standard error. The qualitative point holds",
+     "sources": [{"url": "https://online.stat.psu.edu/stat500/book/export/html/518", "title": "Penn State STAT 500, Sample Size Computation", "date": "", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Mueller, Tollison and Willett, Representative democracy via random selection (Public Choice 12)", "url": "https://equalitybylot.com/2023/12/27/mueller-tollison-and-willett-advocating-sortition-in-1972/", "date": "1972", "relation": "Already proposed a national legislature chosen by lot, discussing pool, pay and size; the book adds a bicameral design keeping the Senate, staggered thirds, training school, cost estimate and a state-first path. Not cited.", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Burnheim, Is Democracy Possible? (demarchy)", "url": "", "date": "1985", "relation": "contemporaneous", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0013", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0002", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0020", "apt": true, "note": "Athenian council by lot with rotation"},
+    {"id": "A2", "ref": "PR-0027", "apt": true, "note": "Jury duty as existing civic lot service, including re-employment protection"},
+    {"id": "A3", "ref": "PR-0130", "apt": true, "note": "Venice and Florence used lot in republican government"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0029", "resolved": true, "raised_by_paper": true, "how": "Training school, bill-clarity standards, and evidence that elected members are not more capable"},
+    {"id": "O2", "ref": "OB-0033", "resolved": true, "raised_by_paper": true, "how": "Too many unknown members to bribe a majority; disclosure rules and detection"},
+    {"id": "O3", "ref": "OB-0030", "resolved": false, "raised_by_paper": true, "how": "Independent staff proposed, but respondents (Hancock, Vasconcellos, Margolin) press the point and it is not answered in depth"},
+    {"id": "O4", "ref": "OB-0004", "resolved": false, "raised_by_paper": true, "how": "Claims statistical resemblance replaces electoral consent; Margolin's response shows the objection stands"},
+    {"id": "O5", "ref": "OB-0084", "resolved": false, "raised_by_paper": true, "how": "Suggests state initiatives first and a convention, without a credible path to a federal amendment"}
+  ],
+  "quotes": [],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "A lot-chosen national legislature was proposed in 1972; the book adds a concrete bicameral design, rotation, training and a state-first route.", "refs": ["P1", "K1"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (Athens, juries, Italian republics) used accurately for selection, rotation and service obligations.", "refs": ["A1", "A2", "A3", "C1"]},
+    "mechanism": {"score": 4, "reason": "Specifies pool, draw, term, staggering, pay, training, re-employment and bicameral powers, with state chambers as a pilot path.", "refs": ["K1", "O5"]},
+    "resilience": {"score": 2, "reason": "Competence and bribery are answered, but staff capture, consent and the amendment path, pressed by its own respondents, remain open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Short advocacy book chapters in plain, hopeful prose, with rhetorical questions and a closing set of critical responses."}
+}

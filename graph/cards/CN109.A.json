@@ -1,0 +1,211 @@
+{
+ "source_id": "CN109",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2006-07",
+ "first_public_basis": "NIST-hosted TGDC discussion draft dated 28 July 2006",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Undetected software faults can silently change counts: a paperless Carteret County, NC machine lost about 4,400 votes in 2004 after hitting a 3,000-vote storage limit",
+   "kind": "precedent",
+   "use": "Concrete case that software errors can change outcomes undetectably when there is no independent record",
+   "verdict": "fits",
+   "note": "Computerworld confirms about 4,400 votes lost, a 3,000-vote limit versus 10,000 claimed, no paper record, and a re-vote ordered",
+   "sources": [
+    {
+     "url": "https://www.computerworld.com/article/1705996/e-voting-woes-force-new-election-in-n-c-county.html",
+     "title": "Computerworld, Touch-screen errors led to loss of 4,400 ballots",
+     "date": "2004-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0800",
+   "use": "Core classification: paperless DREs are software-dependent; VVPAT and optical-scan systems are software-independent and auditable"
+  },
+  {
+   "id": "C3",
+   "text": "Testing (logic-and-accuracy or parallel testing) cannot establish that software errors or tampering left an election outcome unchanged, so detection must rest on independent records",
+   "kind": "causal",
+   "use": "Premise for preferring software independence over certification and testing of complex software",
+   "verdict": "fits",
+   "note": "Brennan Center task force (June 2006) found all major systems vulnerable to inserted corrupt software and saw paper records plus audits as needed; it still backed parallel testing as a partial check for paperless machines",
+   "sources": [
+    {
+     "url": "https://www.brennancenter.org/our-work/analysis-opinion/brennan-center-task-force-says-software-attacks-pose-real-danger-all",
+     "title": "Brennan Center, Task force says software attacks pose real danger to all systems",
+     "date": "2006-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Rebecca Mercuri, Electronic Vote Tabulation: Checks and Balances (PhD thesis, U. Pennsylvania) and the Mercuri method of voter-verified paper records",
+   "url": "https://en.wikipedia.org/wiki/Rebecca_Mercuri",
+   "date": "2000",
+   "relation": "Already argued that untrustworthy voting software must be checked by a voter-verified paper record; the source abstracts this into a technique-neutral property (software independence) that also admits cryptographic systems, and adds strong/weak variants. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Brennan Center Task Force on Voting System Security, The Machinery of Democracy: Protecting Elections in an Electronic World",
+   "url": "https://www.brennancenter.org/our-work/analysis-opinion/brennan-center-task-force-says-software-attacks-pose-real-danger-all",
+   "date": "2006-06",
+   "relation": "Threat analysis concluding that software attacks threaten all systems and that paper records need automatic audits; the source turns the conclusion into a certification criterion. Not cited.",
+   "found_by": "institution"
+  },
+  {
+   "id": "P3",
+   "title": "David Chaum, Secret-ballot receipts: true voter-verifiable elections (IEEE Security & Privacy)",
+   "url": "",
+   "date": "2004",
+   "relation": "Cryptographic end-to-end verifiability, which the source folds in as 'virtual' software independence. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Stark and Wagner, Evidence-based elections",
+   "url": "",
+   "date": "2012",
+   "relation": "echoes"
+  },
+  {
+   "id": "P5",
+   "title": "Appel and Stark, Evidence-based elections: create a meaningful paper trail, then audit (BMD contestability)",
+   "url": "",
+   "date": "2020",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0386",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Strong versus weak software independence",
+   "description": "Distinguishes voting systems where a detected software error can be corrected without rerunning the election (strong, e.g. a VVPAT that is the ballot of record) from those where it can only be detected (weak)",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Paperless DREs versus VVPAT and optical-scan systems in US elections (2000s)",
+   "kind": "case",
+   "apt": true,
+   "note": "The working systems the definition sorts; the classification follows directly from whether an independent record exists"
+  },
+  {
+   "id": "A2",
+   "name": "Carteret County, NC 2004 vote loss on a paperless UniLect DRE",
+   "kind": "case",
+   "apt": true,
+   "note": "Real undetectable-at-the-time software/configuration failure that changed counts"
+  },
+  {
+   "id": "A3",
+   "name": "SSL/TLS as trusted cryptography users do not understand",
+   "kind": "analogy",
+   "apt": false,
+   "note": "Web users trust SSL without checking it, which is the kind of unverifiable trust the paper otherwise rejects; elections need evidence ordinary observers can check"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Blind and other disabled voters must rely on software to read back their ballot, so software independence cannot hold for them",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Scopes the definition to typical voters unless qualified; does not supply an independent check for disabled voters"
+  },
+  {
+   "id": "O2",
+   "text": "Cryptographic voting schemes detect software misbehaviour only probabilistically and are hard for voters to understand",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Labels them 'virtually' software-independent: each checking voter catches cheating with probability at least one half, so detection compounds across voters"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-1693",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The paper assumes voters verify the paper record; it does not address evidence that many do not"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0845",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Chain of custody of the independent record is not discussed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "software-dependent voting systems should be avoided",
+   "where": "Conclusions"
+  },
+  {
+   "id": "Q2",
+   "text": "parallel testing can be at best an approximate or possibly rough gauge",
+   "where": "Testing discussion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Names and defines a technique-neutral property that later became the organising test for voting systems; the paper-record remedy itself was already in Mercuri's work and the Brennan analysis.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Anchored in real system types and a real vote-loss case, but the SSL analogy for trusting opaque cryptography is inapt.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Gives a precise test, strong/weak variants, a certification consequence (stricter review for software-dependent systems) and a direct path into VVSG 2007.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Handles the cryptographic objection but leaves accessibility open and misses that voters often do not check paper records and that records need custody.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Plain, definitional discussion paper with numbered questions and hedged recommendations; low drama, no AI-typical habits."
+ }
+}

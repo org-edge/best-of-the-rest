@@ -1,0 +1,242 @@
+{
+ "source_id": "CN217",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-07-27",
+ "first_public_basis": "SSRN v1 posting; published Fordham Law Review 86:401, Nov 2017",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-1569",
+   "use": "History: 230 was meant to encourage screening"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-1570",
+   "use": "Courts have read immunity broadly regardless of good faith"
+  },
+  {
+   "id": "C3",
+   "text": "Courts have granted \u00a7 230 immunity to sites deliberately structured to facilitate illegal conduct, such as Backpage's trafficking ads",
+   "kind": "empirical",
+   "use": "Main Bad Samaritan example",
+   "verdict": "fits",
+   "note": "First Circuit held claims barred despite allegations of a site designed to aid traffickers; remedy is 'legislation, not litigation'",
+   "sources": [
+    {
+     "url": "https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/15-1724P-01A.pdf",
+     "title": "Jane Doe No. 1 v. Backpage.com, LLC (1st Cir.)",
+     "date": "2016-03-14",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Conditioning immunity on reasonable steps will not break the Internet, because platforms have matured and can bear ordinary liability",
+   "kind": "causal",
+   "use": "Title claim answering the innovation objection",
+   "verdict": "unverifiable",
+   "note": "A forecast in 2017 supported by analogy (Title VII, auto liability); no evidence then could test it",
+   "sources": []
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Holding Internet Service Providers Accountable (Lichtman, Regulation)",
+   "url": "https://cato.org/regulation/winter-2004/holding-internet-service-providers-accountable",
+   "date": "2004",
+   "relation": "Argued for negligence-style intermediary liability instead of immunity, for malware rather than user content",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Collateral Censorship and the Limits of Intermediary Immunity (Wu, Notre Dame Law Review)",
+   "url": "",
+   "date": "2011",
+   "relation": "Argued for a narrower reading of 230 tied to its collateral-censorship rationale",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Hate Crimes in Cyberspace (Citron)",
+   "url": "",
+   "date": "2014",
+   "relation": "Author's earlier proposal for a narrow 230 carve-out for sites devoted to cyber stalking; generalised here into a reasonableness condition",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Platform Realism, Informational Inequality, and Section 230",
+   "url": "",
+   "date": "2021-11-16",
+   "relation": "echoes",
+   "source_ref": "PL74",
+   "found_by": "graph"
+  },
+  {
+   "id": "P5",
+   "title": "Interpreting the Ambiguities of Section 230",
+   "url": "",
+   "date": "2023-10-26",
+   "relation": "echoes",
+   "source_ref": "PL80",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0639",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0764",
+   "relation": "critiques"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1252",
+   "apt": true,
+   "note": "Prodigy decision that prompted 230"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1757",
+   "apt": true,
+   "note": "Source of the broad reading the authors contest"
+  },
+  {
+   "id": "A3",
+   "name": "Jane Doe No. 1 v. Backpage.com (1st Cir. 2016)",
+   "kind": "case",
+   "apt": true,
+   "note": "Immunity despite alleged design for trafficking"
+  },
+  {
+   "id": "A4",
+   "name": "Fair Housing Council v. Roommates.com (9th Cir. 2008)",
+   "kind": "case",
+   "apt": true,
+   "note": "Court said the Internet has outgrown its swaddling clothes"
+  },
+  {
+   "id": "A5",
+   "name": "Doe v. Internet Brands (9th Cir. 2016)",
+   "kind": "case",
+   "apt": true,
+   "note": "Failure-to-warn claim not barred; model for the narrow reading"
+  },
+  {
+   "id": "A6",
+   "name": "Employer adaptation to Title VII liability",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Predicted ruin did not follow liability"
+  },
+  {
+   "id": "A7",
+   "name": "Auto industry's loss of product-liability protection",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Industry adapted to ordinary liability"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0945",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Reasonableness condition rewards moderation and leaves (c)(2) intact"
+  },
+  {
+   "id": "O2",
+   "text": "Broad Section 230 immunity is needed to protect free speech online",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "230 is a policy layer above the First Amendment; abuse silences victims; newspapers operate without blanket immunity"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0879",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Internet no longer fragile; reasonableness scales with platform size"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1550",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Over-removal conceded only in a footnote"
+  },
+  {
+   "id": "O5",
+   "text": "A reasonableness condition turns immunity into a fact-bound defence, so platforms lose early dismissal and face litigation costs small firms cannot bear",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "reasonable steps to prevent or address unlawful uses of its services",
+   "where": "Proposed statutory amendment"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Earlier work argued for intermediary negligence (P1), narrower readings (P2) or narrow carve-outs (P3); conditioning 230 immunity on reasonable steps is a new mechanism, later taken up by others",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt cases and two apt analogies of industries adapting to liability",
+   "refs": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Gives draft statutory text and an interpretive route through courts, scaled to platform size; the content of 'reasonable' is left to courts",
+   "refs": [
+    "Q1",
+    "A5"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers moderation-incentive, free-speech and innovation objections, but not over-removal or loss of early dismissal",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Law review argument with vivid case examples, a punchy title and a clear two-path proposal"
+ }
+}

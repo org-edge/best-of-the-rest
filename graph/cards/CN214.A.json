@@ -1,0 +1,204 @@
+{
+ "source_id": "CN214",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2024-09-30",
+ "first_public_basis": "Mozilla blog post date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Nonprofit AI labs have collectively invested nearly $1 billion in open-source AI research and models",
+   "kind": "statistic",
+   "use": "Shows public AI is emerging but small",
+   "verdict": "unverifiable",
+   "note": "No source for the total found; the post gives no breakdown",
+   "sources": []
+  },
+  {
+   "id": "C2",
+   "text": "Private AI investment runs to hundreds of billions of dollars",
+   "kind": "statistic",
+   "use": "Scale gap that makes current public AI insufficient",
+   "verdict": "fits",
+   "note": "Mid-2024 capex: Microsoft ~$14B and Alphabet ~$12B a quarter, Meta guiding $35-40B a year; multi-year totals reach hundreds of billions",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2024/07/30/microsoft-earnings-ai-big-tech?stream=top",
+     "title": "Earnings watchers eye AI capex (Axios)",
+     "date": "2024-07-30",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0287",
+   "use": "Risk of relying on a few companies for AI"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Public AI: Infrastructure for the Common Good",
+   "url": "https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf",
+   "date": "2024-08-10",
+   "relation": "Same public AI case with a fuller definition and stack framing",
+   "source_ref": "CN213",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Build AI by the People, for the People (Schneier and Sanders)",
+   "url": "https://www.schneier.com/essays/archives/2023/06/build-ai-by-the-people-for-the-people.html",
+   "date": "2023-06-12",
+   "relation": "Earlier call for a public AI option",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Public AI as an Alternative to Corporate AI",
+   "url": "",
+   "date": "2024-03-14",
+   "relation": "Earlier public AI argument",
+   "source_ref": "AG64",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "If open source is to win, it must go public",
+   "url": "",
+   "date": "2025-07",
+   "relation": "echoes",
+   "source_ref": "AG17",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0123",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0199",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0213",
+   "apt": true,
+   "note": "Public broadcasting alongside commercial TV"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0217",
+   "apt": true,
+   "note": "Public and commercial couriers"
+  },
+  {
+   "id": "A3",
+   "name": "Nonprofit-backed web browser (Mozilla Firefox)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Non-commercial alternative that shaped a commercial market"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0163",
+   "apt": true,
+   "note": "Example of an under-resourced public-interest use"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0309",
+   "apt": true,
+   "note": "Mozilla's own open multilingual voice dataset"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0261",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Concedes the funding gap; asks policymakers to fund without amounts"
+  },
+  {
+   "id": "O2",
+   "text": "Companies' 'AI for good' programmes already provide public-interest AI",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Argues token side projects do not create a parallel non-commercial ecosystem"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0262",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0264",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Not addressed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "we can't afford the risk that they won't",
+   "where": "Closing section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 2,
+   "reason": "Restates the public AI case already made by the Public AI Network paper and Schneier and Sanders",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Apt analogies to public broadcasting, couriers and nonprofit browsers, briefly drawn",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Calls to action for developers, policymakers and the public plus Mozilla's own commitments; no mechanism for scale or governance",
+   "refs": [
+    "Q1",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers only the 'AI for good' objection; funding, state capture and infrastructure dependence remain open",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short corporate blog; contrast pairs, rhetorical stakes, bulleted commitments"
+ }
+}

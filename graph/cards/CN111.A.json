@@ -1,0 +1,252 @@
+{
+ "source_id": "CN111",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2025-05",
+ "first_public_basis": "Vanderbilt Policy Accelerator report PDF, May 2025",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The UK AI Research Resource was expanded in late 2023 with £500m of compute, built around the Isambard-AI (Bristol) and Dawn (Cambridge) supercomputers",
+   "kind": "empirical",
+   "use": "UK case for networked public compute",
+   "verdict": "fits",
+   "note": "Autumn Statement 2023 pledged £500m for compute as an AIRR expansion, on top of the £300m first phase for Isambard-AI and Dawn",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/news/science-innovation-and-technology-backed-in-chancellors-2023-autumn-statement",
+     "title": "DSIT, Science, innovation and technology backed in Chancellor's 2023 Autumn Statement",
+     "date": "2023-11",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.ukri.org/news/300-million-to-launch-first-phase-of-new-ai-research-resource/",
+     "title": "UKRI, £300 million to launch first phase of new AI Research Resource",
+     "date": "2023-11",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "IndiaAI made over 18,000 GPUs available by empanelling ten qualified private providers at lowest-bid rates for subsidised access",
+   "kind": "empirical",
+   "use": "Main example of the outsourced-provision model",
+   "verdict": "fits",
+   "note": "Government release lists 18,000+ GPUs, 10 technically qualified bidders, L1 rates below market and up to 40% cost support",
+   "sources": [
+    {
+     "url": "https://negd.gov.in/wp-content/uploads/2025/02/Draft-Press-Release-Updated-1.pdf",
+     "title": "MeitY/NeGD press release on IndiaAI compute",
+     "date": "2025-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The US NAIRR pilot depends heavily on resources contributed by private firms",
+   "kind": "empirical",
+   "use": "Basis for the critique that US public AI is outsourced and reinforces incumbents",
+   "verdict": "fits",
+   "note": "NSF launch lists 11 agency partners and 25 private, nonprofit and philanthropic partners, many supplying compute and tools",
+   "sources": [
+    {
+     "url": "https://www.nsf.gov/news/democratizing-future-ai-rd-nsf-launch-national-ai",
+     "title": "NSF, Democratizing the future of AI R&D: NSF to launch NAIRR pilot",
+     "date": "2024-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0405",
+   "use": "Empire AI as the state-level public option example"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Sitaraman and Alstott, The Public Option",
+   "url": "",
+   "date": "2019",
+   "relation": "General theory of public options competing with private provision; the source applies it as one of four models of public AI. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Schneier and Sanders, Build AI by the People, for the People (Foreign Policy)",
+   "url": "https://www.schneier.com/essays/archives/2023/06/build-ai-by-the-people-for-the-people.html",
+   "date": "2023-06",
+   "relation": "Proposes a government-built AI public option; source surveys how states actually do public AI. Cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Public AI Network, Public AI: Infrastructure for the Common Good",
+   "url": "https://zenodo.org/records/13914560",
+   "date": "2024-08",
+   "relation": "Defines public AI and horizontal/vertical public platforms; source narrows to government efforts and adds a cross-country typology.",
+   "source_ref": "CN113",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "Musacchio and Lazzarini, Reinventing State Capitalism",
+   "url": "",
+   "date": "2014",
+   "relation": "Typology of state ownership and minority stakes that maps onto the source's 'state-corporate fusion'; not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P5",
+   "title": "Mariana Mazzucato, The Entrepreneurial State",
+   "url": "",
+   "date": "2013",
+   "relation": "State as investor in strategic technology; source applies to AI infrastructure. Cited.",
+   "found_by": "snowball"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0123",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "name": "Four models of public AI provision",
+   "description": "Typology of how governments build AI infrastructure across hardware, cloud, models and applications: outsourced provision, networked collaboration, state-corporate fusion and public options, compared on state capacity, private dependence, competition, security and inequality",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0199",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0319",
+   "apt": true,
+   "note": "Working state-funded research compute consortium"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0226",
+   "apt": true,
+   "note": "Shows the outsourced/partnership model and its dependence on firms"
+  },
+  {
+   "id": "A3",
+   "name": "IndiaAI GPU empanelment (2025)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Live outsourced-provision programme"
+  },
+  {
+   "id": "A4",
+   "name": "UK AI Research Resource (Isambard-AI, Dawn)",
+   "kind": "institution",
+   "apt": true,
+   "note": "Networked public compute with deliberate vendor diversity"
+  },
+  {
+   "id": "A5",
+   "name": "AI Singapore SEA-LION regional language models",
+   "kind": "case",
+   "apt": true,
+   "note": "Public model built on open foundations for under-served languages"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0264",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Named as the main cost of outsourced provision (NAIRR criticism); left as a trade-off"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-0261",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Public options are said to need sustained spending; no funding answer"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0281",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "State-corporate fusion blurs public benefit and private gain; noted only"
+  },
+  {
+   "id": "O4",
+   "text": "Programmes are compared by design rather than by evidence of uptake or outcomes, so the typology cannot say which model works",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "No outcome data are offered for any model"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "government efforts to develop AI infrastructure in any of the four layers",
+   "where": "Definition"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A useful comparative typology of public AI built on existing public-option and state-capitalism ideas and on the Public AI Network's framing.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Grounded in many real, verified national programmes across eight jurisdictions.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Describes models and trade-offs but recommends no design, funding path or test for any jurisdiction.",
+   "refs": [
+    "K2",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Names dependence, funding and fusion risks but resolves none and gives no outcome evidence.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Policy-report survey prose, country-by-country, even-paced; some sets of trade-offs but no strong drama."
+ }
+}

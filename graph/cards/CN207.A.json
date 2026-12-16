@@ -1,0 +1,253 @@
+{
+ "source_id": "CN207",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2019-02",
+ "first_public_basis": "NBER Working Paper 25598 issue date",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Proxy-means targeting reaching 80% of the poor implies about 22-31% inclusion error",
+   "kind": "statistic",
+   "use": "Targeting errors are a main argument for considering universality",
+   "verdict": "fits",
+   "note": "Hanna and Olken (2018) simulations for Indonesia and Peru give these figures; they also find targeting gives higher welfare for a fixed budget, which the source acknowledges",
+   "sources": [
+    {
+     "url": "https://economics.mit.edu/sites/default/files/publications/JEP%20UBI%20vs%20Targeted%20Final.pdf",
+     "title": "Hanna and Olken, Universal Basic Incomes versus Targeted Transfers",
+     "date": "2018-08",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Cash transfer programmes show no systematic evidence of discouraging work",
+   "kind": "empirical",
+   "use": "Answers the labour-supply objection to UBI",
+   "verdict": "fits",
+   "note": "Re-analysis of seven RCTs of government transfers in six countries",
+   "sources": [
+    {
+     "url": "https://openknowledge.worldbank.org/entities/publication/9fa0e601-a8e9-5ae9-8cab-523fec22d5e8/full",
+     "title": "Banerjee, Hanna, Kreindler, Olken, Debunking the Stereotype of the Lazy Welfare Recipient",
+     "date": "2017-08-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Cash transfers reduce rather than raise spending on temptation goods such as alcohol and tobacco",
+   "kind": "empirical",
+   "use": "Answers the misuse objection",
+   "verdict": "fits",
+   "note": "Evans and Popova review: nearly all studies find no effect or a negative effect",
+   "sources": [
+    {
+     "url": "https://blogs.worldbank.org/en/developmenttalk/cash-transfers-and-temptation-goods-review-global-evidence",
+     "title": "Cash transfers and temptation goods: a review of global evidence",
+     "date": "2014-05-28",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Iran's nationwide universal transfer was large, about 29% of median household income in 2011",
+   "kind": "statistic",
+   "use": "The main real-world national UBI the paper uses as a precedent",
+   "verdict": "fits",
+   "note": "Salehi-Isfahani and Mostafavi-Dehzooei report 29% of median income and no fall in hours; the paper's 6.5%-of-GDP figure was not confirmed",
+   "sources": [
+    {
+     "url": "https://www.weforum.org/stories/economic-growth/iran-introduced-a-basic-income-scheme-and-something-strange-happened/",
+     "title": "Iran introduced a basic income scheme, and something strange happened",
+     "date": "2017-05-31",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Hanna and Olken, Universal Basic Incomes versus Targeted Transfers: Anti-Poverty Programs in Developing Countries (JEP)",
+   "url": "https://www.nber.org/papers/w24939",
+   "date": "2018-08",
+   "relation": "Closest prior work: the same universality-versus-targeting question in developing countries; the source adds growth channels, digital delivery and a research agenda",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Davala, Jhabvala, Mehta, Standing, Basic Income: A Transformative Policy for India",
+   "url": "",
+   "date": "2015",
+   "relation": "Reports the Madhya Pradesh pilot and argues for basic income in India",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Banerjee, Hanna, Kreindler, Olken, Debunking the Stereotype of the Lazy Welfare Recipient",
+   "url": "",
+   "date": "2017-08",
+   "relation": "Authors' own evidence base on labour supply",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Banerjee, Faye, Krueger, Niehaus, Suri, Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya",
+   "url": "",
+   "date": "2023-09",
+   "relation": "echoes",
+   "source_ref": "FW06"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0220",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0221",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "name": "Universality as a response to targeting error and weak state capacity",
+   "description": "In poor countries, universal transfers delivered over digital ID and payment rails may beat targeted ones because proxy-means targeting misclassifies many, poverty status churns, targeting gives officials discretion, and universal programmes build political support",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0362",
+   "apt": true,
+   "note": "Designed to separate effects of current and anticipated transfers"
+  },
+  {
+   "id": "A2",
+   "name": "Iran's 2010-11 universal cash transfer replacing energy subsidies",
+   "kind": "case",
+   "apt": true,
+   "note": "Only national-scale UBI-like scheme; its real value eroded without indexation"
+  },
+  {
+   "id": "A3",
+   "name": "Madhya Pradesh SEWA basic income pilot (2010-11)",
+   "kind": "case",
+   "apt": true,
+   "note": "Village-level universal pilot"
+  },
+  {
+   "id": "A4",
+   "name": "Namibia Otjivero basic income grant pilot (2008-09)",
+   "kind": "case",
+   "apt": true,
+   "note": "Village pilot that stalled politically"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-0010",
+   "apt": true,
+   "note": "Digital ID linked to payments lowers marginal delivery cost"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Recipients will spend unconditional cash on alcohol and tobacco",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Meta-analytic evidence of no or negative effects"
+  },
+  {
+   "id": "O2",
+   "text": "Unconditional transfers make people stop working",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "RCT evidence shows no systematic labour-supply fall"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0564",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Targeting's welfare advantage for a fixed budget is acknowledged; simple geographic or self-targeting suggested as a middle path"
+  },
+  {
+   "id": "O4",
+   "text": "Universal transfers could raise local prices and erode real benefits",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Treated as an open general-equilibrium question"
+  },
+  {
+   "id": "O5",
+   "text": "A meaningful UBI would consume a large share of poor countries' tax and aid budgets",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Funding scale is shown but no financing design proposed"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "as much a debate about what kind of society people want",
+   "where": "Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "A synthesis that closely follows Hanna and Olken (2018) on universality versus targeting, adding growth channels, digital delivery and an agenda for long-run experiments.",
+   "refs": [
+    "P1",
+    "K3"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Several apt precedents: Iran's national transfer, Indian and Namibian pilots, GiveDirectly Kenya and Aadhaar-linked payments.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "Design choices (universality, timing, lump sums, digital delivery, light targeting) are sketched, but financing and scale-up are left open.",
+   "refs": [
+    "K3",
+    "O5"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Misuse and labour-supply objections are answered with evidence; cost, price effects and targeting's welfare advantage are named but unresolved.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Review-article prose: even-handed, evidence-led, organised by questions; few flourishes."
+ }
+}

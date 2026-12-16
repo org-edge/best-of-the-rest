@@ -1,0 +1,43 @@
+{
+  "source_id": "CN305", "scorer": "A", "read_depth": "full",
+  "first_public": "1999-11", "first_public_basis": "Author's Real Utopias working paper, revised November 1999 (UW-Madison)",
+  "claims": [
+    {"id": "C1", "ref": "CL-2011", "use": "OP participation grew from 976 (1990) to 16,456 (1998), showing mass uptake"},
+    {"id": "C2", "ref": "CL-2310", "use": "Low-income, low-education participants are present in proportion and gain voice and office with years of participation; core rebuttal of the inequality worry"},
+    {"id": "C3", "ref": "CL-0854", "use": "Investment shifted to need (schools 29 to 86, housing aid), showing deliberation had real effects and was not captured"},
+    {"id": "C4", "text": "Porto Alegre's neighbourhood associations rose from about 300 (1988) to 540 (1998), so the budget process fostered rather than co-opted civil society", "kind": "statistic", "use": "Evidence for the 'school of deliberative democracy' claim against co-optation",
+     "verdict": "unverifiable", "note": "Source's own data; no independent pre-1999 count opened (Abers 1998 abstract not available); a 2001 account agrees PB drew in non-supporters but gives no counts",
+     "sources": [{"url": "https://www.lincolninst.edu/publications/articles/participatory-budgeting-power-politics-porto-alegre", "title": "Goldsmith & Vainer, Participatory budgeting and power politics in Porto Alegre, Land Lines", "date": "2001-01", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Abers, From Clientelism to Cooperation: Local Government, Participatory Policy, and Civic Organizing in Porto Alegre, Brazil (Politics & Society 26(4))", "url": "https://econpapers.repec.org/RePEc:sae:polsoc:v:26:y:1998:i:4:p:511-537", "date": "1998-12", "relation": "Earlier argument that OP fostered civic organising; the source adds survey tests of equality in participation and speaking and ties them to deliberative theory", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Santos, Participatory Budgeting in Porto Alegre: Toward a Redistributive Democracy (Politics & Society 26(4))", "url": "", "date": "1998-12", "relation": "Earlier institutional account of OP rules and redistribution", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0409", "relation": "extends"},
+    {"id": "K2", "name": "Participatory institutions as schools of deliberation (learning-by-participating)", "description": "Repeated participation in an empowered deliberative institution erodes initial class, education and gender gaps in voice, so inequality is a starting condition the institution can reduce rather than a fixed bar", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0668", "apt": true, "note": "The case itself, studied with survey data"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0795", "resolved": true, "raised_by_paper": true, "how": "Survey shows poor and less educated participate in proportion and speak almost as often; gaps shrink with years of participation (gender gap persists)"},
+    {"id": "O2", "ref": "OB-1849", "resolved": true, "raised_by_paper": true, "how": "Argues investments were not captured by more powerful groups and associations multiplied"},
+    {"id": "O3", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "Participants match each region's share of poor and low-education residents"},
+    {"id": "O4", "ref": "OB-1649", "resolved": false, "raised_by_paper": false, "how": "Dependence on the governing Workers' Party's vision is named as a condition but the risk of party capture or reversal on a change of government is not analysed"},
+    {"id": "O5", "text": "Clientelism may persist inside the process as delegates broker projects for their followers", "resolved": false, "raised_by_paper": false, "how": "Not directly addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Years of participation in the process is the most significant predictor.", "where": "Deliberation and the Problem of Inequality"},
+    {"id": "Q2", "text": "much more like a 'school of deliberative democracy'", "where": "Interfaces with Civil Society"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Porto Alegre's civic effects were argued by Abers (1998) and its design by Santos (1998); the source's addition is a survey-based test of deliberative theory's inequality objection and the learning-by-participating mechanism.", "refs": ["P1", "P2", "K2"]},
+    "anchoring": {"score": 3, "reason": "Deep, apt anchoring in one working institution but no parallels in other settings to show the findings generalise.", "refs": ["A1"]},
+    "mechanism": {"score": 4, "reason": "Explains how design rules, need-weighted allocation and repeated participation produce parity, tests the pathway with regression data, and names the enabling conditions (state capacity, political vision).", "refs": ["K2", "Q1", "C2"]},
+    "resilience": {"score": 3, "reason": "Resolves the inequality, co-optation and self-selection objections with data, but leaves party dependence and internal clientelism unexamined.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Sociological working paper mixing theory with tables and regressions; measured, with a normative closing."}
+}

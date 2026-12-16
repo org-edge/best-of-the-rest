@@ -1,0 +1,254 @@
+{
+ "source_id": "CN202",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2015-10",
+ "first_public_basis": "Balkinization blog precursor post (Oct 2015); article published UC Davis L. Rev. 49(4), Apr 2016",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Facebook ran a voter-mobilisation experiment on tens of millions of users that measurably changed turnout",
+   "kind": "empirical",
+   "use": "Shows platforms can manipulate users' political behaviour with their data, motivating duties of loyalty",
+   "verdict": "fits",
+   "note": "Bond et al. (Nature 2012): 61 million users, 2010 congressional elections, direct and social effects on voting",
+   "sources": [
+    {
+     "url": "https://www.nature.com/articles/nature11421",
+     "title": "A 61-million-person experiment in social influence and political mobilization",
+     "date": "2012-09",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Uber executives proposed digging up dirt on a journalist and a manager accessed a reporter's trip logs",
+   "kind": "empirical",
+   "use": "Opening story showing data holders can turn users' data against them",
+   "verdict": "fits",
+   "note": "Emil Michael's dinner remarks (BuzzFeed/NPR, Nov 2014) and Josh Mohrer tracking Johana Bhuiyan via God View (Engadget, Nov 2014)",
+   "sources": [
+    {
+     "url": "https://www.npr.org/sections/thetwo-way/2014/11/18/364852238/uber-exec-in-hot-water-after-suggesting-a-journalist-smear-campaign",
+     "title": "Uber Exec In Hot Water After Suggesting A Journalist Smear Campaign",
+     "date": "2014-11-18",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.engadget.com/2014-11-19-uber-godview-tracking.html",
+     "title": "Uber looking into violations of its God View customer-tracking app",
+     "date": "2014-11-19",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Speech within professional and fiduciary relationships can be regulated without the full First Amendment scrutiny given to public discourse",
+   "kind": "precedent",
+   "use": "The doctrinal hinge: it lets privacy duties on information fiduciaries survive First Amendment challenge",
+   "verdict": "superseded",
+   "note": "Fitted circuit law in 2015 (Pickup v. Brown 2013, King v. Christie 2014 treated professional speech/conduct as regulable); NIFLA v. Becerra (2018) rejected 'professional speech' as a separate category",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pickup_v._Brown_and_Welch_v._Brown",
+     "title": "Pickup v. Brown (9th Cir. 2013)",
+     "date": "2013-08",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://law.cornell.edu/supremecourt/text/16-1140",
+     "title": "NIFLA v. Becerra, 585 U.S. (2018)",
+     "date": "2018-06-26",
+     "stance": "contradicts",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "ref": "CL-2123",
+   "use": "Part VII argues the third-party doctrine should not apply to data given to fiduciaries"
+  },
+  {
+   "id": "C5",
+   "ref": "CL-0912",
+   "use": "Contract and privacy policies cannot carry privacy protection because users do not read or understand them"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Ian Kerr, The Legal Relationship Between Online Service Providers and Users (35 Can. Bus. L.J. 419)",
+   "url": "https://teachprivacy.com/information-fiduciaries-and-privacy/",
+   "date": "2001",
+   "relation": "Earliest argument that online service providers owe users fiduciary obligations; Balkin adds the First Amendment reconciliation and the information-fiduciary test",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P2",
+   "title": "Daniel Solove, The Digital Person (pp. 101-104)",
+   "url": "https://teachprivacy.com/information-fiduciaries-and-privacy/",
+   "date": "2004",
+   "relation": "Argued companies collecting personal data stand in a fiduciary relationship with individuals; no First Amendment analysis",
+   "source_ref": "DA49",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Jack Balkin, Information Fiduciaries in the Digital Age (Balkinization)",
+   "url": "https://balkin.blogspot.com/2014/03/information-fiduciaries-in-digital-age.html",
+   "date": "2014-03-05",
+   "relation": "Author's own blog sketch of the concept and incentive-based designation; the article develops the doctrine",
+   "found_by": "terms"
+  },
+  {
+   "id": "P4",
+   "title": "Robert Post, public discourse theory of the First Amendment",
+   "url": "",
+   "date": "1990",
+   "relation": "Supplies the public discourse versus professional speech distinction the article applies",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P5",
+   "title": "Khan and Pozen, A Skeptical View of Information Fiduciaries (133 Harv. L. Rev. 497)",
+   "url": "https://harvardlawreview.org/print/vol-133/a-skeptical-view-of-information-fiduciaries/",
+   "date": "2019",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0377",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "name": "Fiduciary-relationship carve-out from First Amendment protection of data flows",
+   "description": "Treat data collection, use and disclosure by trusted service providers as speech within a fiduciary relationship, regulable like professional confidentiality, rather than as protected public discourse",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1370",
+   "apt": true,
+   "note": "Doctors' and lawyers' confidentiality duties survive First Amendment scrutiny; Balkin scales them down to special-purpose duties"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0728",
+   "apt": true,
+   "note": "General fiduciary law grounds duties in trust, dependence and asymmetric knowledge rather than contract"
+  },
+  {
+   "id": "A3",
+   "name": "Financial advisers paid by commissions but bound to act for clients",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Shows fiduciaries may profit while owing loyalty, the model for ad-funded services"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Fiduciary duties would make free, data-funded online services impossible",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Duties are narrower than professionals'; monetisation is allowed so long as data is not used against users"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-1996",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "The conflict between loyalty to users and directors' duties to shareholders is not addressed"
+  },
+  {
+   "id": "O3",
+   "text": "Market discipline makes legal duties for data holders unnecessary",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Information asymmetry and secrecy stop markets punishing betrayals"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1619",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Sorrell is distinguished: regulating fiduciaries' use of client data is like regulating professionals, not public discourse"
+  },
+  {
+   "id": "O5",
+   "text": "Algorithms that use data about others to affect users or non-users fall outside any fiduciary relationship",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as a limit; only a call for broader duties of fair dealing to the public"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "\"Fiduciary\" does not mean \"not for profit.\"",
+   "where": "Part VI"
+  },
+  {
+   "id": "Q2",
+   "text": "should not act like con men",
+   "where": "Part V"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "The core idea that data holders owe users fiduciary duties predates the article (Kerr 2001, Solove 2004); the new contribution is the First Amendment reconciliation and the trust-based test for who is a fiduciary.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt parallels to professional confidentiality, general fiduciary law and commission-paid financial advisers, each adapted with stated differences.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 3,
+   "reason": "A three-part test for fiduciary status, a scoped set of duties and incentive-based self-designation (safe harbours, immunities) are sketched, but enforcement, remedies and who adjudicates are left open.",
+   "refs": [
+    "Q2",
+    "K1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers the business-model, market and Sorrell objections, but leaves open the conflict with shareholder duties and harms to non-users, and its doctrinal hinge was later weakened by NIFLA.",
+   "refs": [
+    "O1",
+    "O2",
+    "O4",
+    "O5",
+    "C3"
+   ]
+  }
+ },
+ "style": {
+  "description": "Long-form law review prose with opening stories, sectioned doctrinal analysis, measured tone and few rhetorical flourishes."
+ }
+}

@@ -2,7 +2,7 @@
 
 Rules, institutions and practices for developing and deploying AI.
 
-*Part of Technology and AI. 68 pieces scored. Refresh: quarterly.*
+*Part of Technology and AI. 77 pieces scored. Refresh: quarterly.*
 
 ## Start here: the canon
 
@@ -10,26 +10,36 @@ Works on two or more independent expert reading lists, the works this field's ow
 
 | Work | By | Year | Idea | How | Evidence | Why it's here |
 |---|---|---|---|---|---|---|
-| [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718) | Markus Anderljung, Joslyn Barnhart, Anton Korinek et al. | 2023 | 4.5 | 3.5 | 5 | cited by 2 pieces |
+| [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718) | Markus Anderljung, Joslyn Barnhart, Anton Korinek et al. | 2023 | 4.5 | 3.5 | 5 | cited by 3 pieces |
+| [Public AI: Infrastructure for the Common Good (Public AI White Paper)](https://zenodo.org/records/13914560) | Public AI Network | 2024 | 3.5 | 2.5 | 4 | cited by 5 pieces |
+| [A Layered Model for AI Governance](https://dash.harvard.edu/handle/1/34390353) | Urs Gasser, Virgilio Almeida | 2017 | 3 | 2 | 4 | cited by 2 pieces |
+| [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf) | Brandon Jackson, B. Cavello, Flynn Devine et al. | 2024 | – | – | – | cited by 4 pieces; cited but not available for analysis |
+| [Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006) | Gabriel Weil | 2024 | – | – | – | cited by 4 pieces; cited but not available for analysis |
 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797) | Girish Sastry, Lennart Heim, Haydn Belfield et al. | 2024 | 4.5 | 3.5 | 5 | cited by 3 pieces |
 | [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) | Toby Shevlane, Sebastian Farquhar, Ben Garfinkel et al. | 2023 | 4 | 3.5 | 5 | cited by 1 pieces |
-| [Public AI White Paper (Public AI Network, 2024)](https://zenodo.org/records/13914560) | Mark Raymond, Laura DeNardis | 2024 | – | – | – | cited by 3 pieces |
-| [Managing extreme AI risks amid rapid progress](https://arxiv.org/abs/2310.17688) | Yoshua Bengio, Geoffrey Hinton, Andrew Yao et al. | 2024 | 3.5 | 3 | 4 | widely read |
-| [Regulating ChatGPT and other Large Generative AI Models](https://arxiv.org/abs/2302.02337) | Philipp Hacker, Andreas Engel, Marco Mauer | 2023 | 3.5 | 3.5 | 4 | widely read |
-| [Artificial Intelligence Risk Management Framework (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) | National Institute of Standards and Technology (NIST) | 2023 | 3.5 | 3 | 4 | widely read |
-| [A pro-innovation approach to AI regulation (white paper)](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper) | UK Department for Science, Innovation and Technology (Office for AI) | 2023 | 3.5 | 2.5 | 3 | widely read |
-| [Unresolved debates about the future of AI](https://helentoner.substack.com/p/unresolved-debates-about-the-future) | Helen Toner | 2025 | 3 | 1.5 | 5 | widely read |
-| [Why and how governments should monitor AI development (Whittlestone and Clark, 2021)](https://arxiv.org/abs/2108.12427) | Jess Whittlestone, Jack Clark | 2021 | – | – | – | cited by 2 pieces |
-| [The De-democratization of AI: Deep Learning and the Compute Divide in AI Research (Ahmed and Wahed, 2020)](https://arxiv.org/abs/2010.15581) | Nur Ahmed, Muntasir Wahed | 2020 | – | – | – | cited by 2 pieces |
-| [Marda, Sun, Surman, Creating a public counterpoint for AI (Mozilla, Sept 2024)](https://blog.mozilla.org/en/mozilla/ai/public-ai-counterpoint/) | Nik Marda, Jasmine Sun, Mark Surman | 2024 | – | – | – | cited by 2 pieces |
-| [Public AI Network, Public AI White Paper (2024)](https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf) | Brandon Jackson, B. Cavello, Flynn Devine et al. | 2024 | – | – | – | cited by 2 pieces |
-| [Vanderbilt Policy Accelerator, The Global Rise of Public AI (2025)](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2025/05/05220054/The-Global-Rise-of-Public-AI.pdf) | Ganesh Sitaraman, Karun Parek | 2025 | – | – | – | cited by 2 pieces |
-| [Weil, Tort law should be the centerpiece of AI governance (Lawfare, 2024)](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance) | Gabriel Weil | 2024 | – | – | – | cited by 2 pieces |
-| [Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006) | Gabriel Weil | 2024 | – | – | – | cited by 2 pieces |
-| [A Layered Model for AI Governance (Gasser and Almeida, 2017)](https://dash.harvard.edu/handle/1/34390353) | Urs Gasser, Virgilio Almeida | 2017 | – | – | – | cited by 2 pieces |
-| [The Compute Divide in Machine Learning (Besiroglu et al., 2024)](https://arxiv.org/abs/2401.02452v2) | Tamay Besiroglu | 2024 | – | – | – | cited by 2 pieces |
-| [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) | Lewis Ho, Joslyn Barnhart, Robert Trager et al. | 2023 | – | – | – | cited by 2 pieces |
-| [Public AI Network, Public AI White Paper (2024)](https://zenodo.org/records/13914560/files/Public%20AI%20White%20Paper-15.pdf) | Public AI Network | 2024 | – | – | – | cited by 2 pieces |
+| [The De-democratization of AI: Deep Learning and the Compute Divide in Artificial Intelligence Research](https://arxiv.org/abs/2010.15581) | Nur Ahmed, Muntasir Wahed | 2020 | 3.5 | 2 | 3 | cited by 3 pieces |
+| [Build AI by the People, for the People (Schneier and Sanders, Foreign Policy)](https://www.schneier.com/essays/archives/2023/06/build-ai-by-the-people-for-the-people.html) | Bruce Schneier, Nathan Sanders | 2023 | – | – | – | cited by 3 pieces; cited but not available for analysis |
+| [Managing extreme AI risks amid rapid progress](https://arxiv.org/abs/2310.17688) | Yoshua Bengio, Geoffrey Hinton, Andrew Yao et al. | 2024 | 3.5 | 3 | 4 |  |
+| [Regulating ChatGPT and other Large Generative AI Models](https://arxiv.org/abs/2302.02337) | Philipp Hacker, Andreas Engel, Marco Mauer | 2023 | 3.5 | 3.5 | 4 |  |
+| [Artificial Intelligence Risk Management Framework (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) | National Institute of Standards and Technology (NIST) | 2023 | 3.5 | 3 | 4 |  |
+| [A pro-innovation approach to AI regulation (white paper)](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper) | UK Department for Science, Innovation and Technology (Office for AI) | 2023 | 3.5 | 2.5 | 3 |  |
+| [Unresolved debates about the future of AI](https://helentoner.substack.com/p/unresolved-debates-about-the-future) | Helen Toner | 2025 | 3 | 1.5 | 5 |  |
+| [Tort Law and Frontier AI Governance](https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance) | Matthew van der Merwe, Ketan Ramakrishnan, Markus Anderljung | 2024 | 3.5 | 3 | 5 | cited by 2 pieces |
+| [The Global Rise of Public AI](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2025/05/05220054/The-Global-Rise-of-Public-AI.pdf) | Ganesh Sitaraman, Karun Parek | 2025 | 3.5 | 2 | 5 | cited by 2 pieces |
+| [Creating a public counterpoint for AI](https://blog.mozilla.org/en/mozilla/ai/public-ai-counterpoint/) | Nik Marda, Jasmine Sun, Mark Surman | 2024 | 2.5 | 2 | 3 | cited by 2 pieces |
+| [Tort Law Should Be the Centerpiece of AI Governance](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance) | Gabriel Weil | 2024 | 2.5 | 3 | 3 | cited by 2 pieces |
+| [The Compute Divide in Machine Learning: A Threat to Academic Contribution and Scrutiny?](https://arxiv.org/abs/2401.02452v2) | Tamay Besiroglu, Sage Andrus Bergerson, Amelia Michael et al. | 2024 | 3 | 3 | 3 | cited by 2 pieces |
+| [Why and How Governments Should Monitor AI Development](https://arxiv.org/abs/2108.12427) | Jess Whittlestone, Jack Clark | 2021 | 3.5 | 3.5 | 4 | cited by 2 pieces |
+
+## Best summaries: start here
+
+Reviews, handbooks and overviews that lay out this field's main works, ideas and unanswered objections fairly. Coverage is the share of the topic's field map (its canon, main ideas and main objections) that the piece represents accurately. A summary's own idea and how scores aren't the point here, so they aren't shown.
+
+| Piece | By | Year | Coverage | Evidence | Kind |
+|---|---|---|---|---|---|
+| [The AI regulator's toolbox: A list of concrete AI governance practices](https://www.lesswrong.com/posts/EyEeznwJuQEgYERAk/the-ai-regulator-s-toolbox-a-list-of-concrete-ai-governance) | Adam Jones | 2024 | 29% (12/42) | 5 | guide |
+| [An Overview of Catastrophic AI Risks](https://arxiv.org/abs/2306.12001) | Dan Hendrycks, Mantas Mazeika, Thomas Woodside | 2023 | 21% (9/42) | 4 | review |
+
 
 ## Hidden gems, by what each needs next
 
@@ -39,7 +49,7 @@ Strong ideas (idea score 3.75 or more, no red flags) with fewer than 50 likes, c
 
 | Piece | By | Year | Idea | How | Evidence | Next |
 |---|---|---|---|---|---|---|
-| [A Computer Can Never Be Held Accountable](https://medium.com/@StevieMCline/a-computer-can-never-be-held-accountable-8c9d6d511e32) | Stevie Cline | 2026 | 4 | 3.5 | 5 | unanswered: Insurers cannot price novel, correlated AI tail risks, so pooled compensation may be unavailable or underfunded |
+| [A Computer Can Never Be Held Accountable](https://medium.com/@StevieMCline/a-computer-can-never-be-held-accountable-8c9d6d511e32) | Stevie Cline | 2026 | 4 | 3.5 | 5 | unanswered: Insurers cannot price novel, correlated AI tail risks, so pooled compensation may be unavailable or underfunded; *Needs grounding:* read [Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006); [Tort Law and Frontier AI Governance](https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance); [Tort Law Should Be the Centerpiece of AI Governance](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance) |
 
 ### Needs evidence: the idea and the how are there; key claims don't hold up yet
 
@@ -71,54 +81,62 @@ Little-read pieces (fewer than 50 likes or citations, no red flags) with an idea
 | [Tort Law and Frontier AI Governance](https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance) | Matthew van der Merwe, Ketan Ramakrishnan, Markus Anderljung | 2024 | 3.5 | 3 | 5 |
 | [If open source is to win, it must go public](https://arxiv.org/html/2507.09296v1) | Joshua Tan, Nicholas Vincent, Katherine Elkins et al. | 2025 | 3.5 | 3 | 3 |
 
+## Collections
+
+Arguments that live in more than one text by the same author: a book that couldn't be read plus the author's own open texts on it, or a series of closely related posts. The collection is scored once as one argument; each text keeps its own score.
+
+| Collection | By | Idea | How | Evidence | Texts (own scores) |
+|---|---|---|---|---|---|
+| Strict liability and punitive damages for frontier AI | Gabriel Weil | 3.5 | 3.5 | 3 | [Tort Law Should Be the Centerpiece of AI Governance](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance) (2024; 2.5/3/3); [Your AI Breaks It? You Buy It.](https://www.noemamag.com/your-ai-breaks-it-you-buy-it/) (2024; 4/3.5/3) |
+
 ## Protagonists
 
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
 
 | Person | Citing pieces | Key works |
 |---|---|---|
-| Markus Anderljung | 8 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
-| Yoshua Bengio | 6 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
-| Gillian Hadfield | 6 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) |
-| Miles Brundage | 6 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) |
-| Robert Trager | 6 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) |
-| Shahar Avin | 6 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
-| Gabriel Weil | 5 | [Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006); [Weil, Tort law should be the centerpiece of AI governance (Lawfare, 2024)](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance); [Your AI Breaks It? You Buy It.](https://www.noemamag.com/your-ai-breaks-it-you-buy-it/) |
-| Lennart Heim | 5 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Bernardi, Mukobi, Greaves, Heim, Anderljung, Societal Adaptation to Advanced AI (2024)](https://arxiv.org/abs/2405.10295); [Training Compute Thresholds: Features and Functions in AI Regulation (Heim and Koessler, 2024)](https://arxiv.org/abs/2405.10799v2) |
-| Lewis Ho | 5 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Ho et al. (2023) International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
-| Cullen O'Keefe | 5 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718) |
-| Divya Siddarth | 4 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324); [A Practical Framework for Applying Ostrom's Principles to Data Commons Governance (Mozilla Foundation, 2021)](https://www.mozillafoundation.org/en/blog/a-practical-framework-for-applying-ostroms-principles-to-data-commons-governance/) |
-| Jess Whittlestone | 4 | [Why and how governments should monitor AI development (Whittlestone and Clark, 2021)](https://arxiv.org/abs/2108.12427); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
+| Markus Anderljung | 10 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Tort Law and Frontier AI Governance](https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance) |
+| Lennart Heim | 8 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [The Compute Divide in Machine Learning: A Threat to Academic Contribution and Scrutiny?](https://arxiv.org/abs/2401.02452v2); Compute trends across three eras of machine learning (Sevilla et al.) |
+| Gillian Hadfield | 7 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) |
+| Miles Brundage | 7 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) |
+| Robert Trager | 7 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699) |
+| Shahar Avin | 7 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
+| Yoshua Bengio | 6 | [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797); [International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699); [International Scientific Report on the Safety of Advanced AI: Interim Report (May 2024)](https://arxiv.org/abs/2412.05282) |
+| Gabriel Weil | 6 | [Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence (Gabriel Weil)](https://papers.ssrn.com/abstract=4694006); [Tort Law Should Be the Centerpiece of AI Governance](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance) |
+| Lewis Ho | 6 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [International Institutions for Advanced AI](https://arxiv.org/abs/2307.04699); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
+| Cullen O'Keefe | 6 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797) |
+| Divya Siddarth | 5 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [A Practical Framework for Applying Ostrom's Principles to Data Commons Governance (Mozilla Foundation, 2021)](https://www.mozillafoundation.org/en/blog/a-practical-framework-for-applying-ostroms-principles-to-data-commons-governance/); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
+| Jess Whittlestone | 5 | [Frontier AI Regulation: Managing Emerging Risks to Public Safety](https://arxiv.org/abs/2307.03718); [Why and How Governments Should Monitor AI Development](https://arxiv.org/abs/2108.12427); [Model evaluation for extreme risks](https://arxiv.org/abs/2305.15324) |
 
-**Institutions most cited:** arXiv (17); Public AI Network (4); Centre for the Governance of AI (3); European Commission (3); International Theory (Cambridge University Press) (3); Lawfare (3); OECD (3); OpenAI (3).
+**Institutions most cited:** arXiv (20); Public AI Network (9); Foreign Policy (4); Lawfare (4); SSRN (4); Centre for the Governance of AI (3); European Commission (3); Harvard University Press (3).
 
 ## Field map
 
-**Main ideas:** Public AI (9); Compute governance (8); Compute know-your-customer requirements (7); Training compute thresholds (6); Tort liability as AI governance (6); Systemic risk as a legal category for GPAI (4); CERN for AI (4); Federal preemption of state AI law (3); Pre-deployment safety duties for frontier developers (SB 1047 model) (3); EU AI Act risk-tier classification (3).
+**Main ideas:** Public AI (14); Compute governance (9); Compute know-your-customer requirements (7); Tort liability as AI governance (7); CERN for AI (6); Training compute thresholds (6); Public option (competing alongside private providers) (4); Systemic risk as a legal category for GPAI (4); Mandatory AI liability insurance (4); Federal preemption of state AI law (3).
 
 **Claims the field repeats:**
 
-- Training compute of frontier AI models has grown about 4-5x per year (doubling roughly every 5-6 months) since 2010 — made by 3 pieces; checked: fits.
+- Training compute of frontier AI models has grown about 4-5x per year (doubling roughly every 5-6 months) since 2010 — made by 4 pieces; checked: fits.
+- Control of AI is concentrated in a few large technology corporations, so AI reflects their interests — made by 3 pieces; checked: fits.
 - Congress was considering a ten-year federal moratorium on state AI regulation — made by 3 pieces; checked: fits.
+- The AI chip supply chain is highly concentrated (NVIDIA designs most AI chips, TSMC makes most leading-edge chips, ASML is the sole EUV supplier) — made by 2 pieces; checked: fits.
+- New York's Empire AI joined seven universities with the state to build shared AI compute sited at the University at Buffalo — made by 2 pieces; checked: fits.
+- The NSF-led NAIRR Pilot, launched in January 2024 for two years, is a working template for permanent public AI compute — made by 2 pieces; checked: fits.
+- Strict liability makes developers internalise the full social cost of their activities, giving optimal precaution — made by 2 pieces; checked: fits.
 - SB 1047 protects employees who report safety concerns to government even when the concerns are not violations of law — made by 2 pieces; checked: fits.
 - OpenAI's March 2025 AI Action Plan submission asked for freedom to innovate and proposed reimagining the AI Safety Institute as a single front door to the federal government — made by 2 pieces; checked: fits.
 - Commerce Secretary Lutnick announced in June 2025 that the US AI Safety Institute would become the Center for AI Standards and Innovation, focused on security vulnerabilities, adversary AI and countering foreign regulation, saying innovators will no longer be limited by these standards — made by 2 pieces; checked: fits.
-- Compute controls tied to physical chips can be evaded through underground chip markets and remote access — made by 2 pieces; checked: fits.
-- The supply chain for advanced AI chips is extremely concentrated: ASML is the sole supplier of EUV lithography and TSMC fabricates most leading-edge chips — made by 2 pieces; checked: fits.
-- Open-source models are about four months behind the frontier — made by 2 pieces; checked: fits.
-- AWS, Microsoft Azure and Google Cloud hold about two-thirds of the cloud market — made by 2 pieces; checked: fits.
-- The Price-Anderson Act shows mandatory liability insurance with layered coverage can work for a catastrophic-risk industry — made by 2 pieces; checked: fits.
 
 **Objections left unanswered:**
 
-- Public AI cannot attract the funding needed to compete with private frontier labs (8)
-- Government-built AI risks state capture, censorship or political misuse (6)
+- Public AI cannot attract the funding needed to compete with private frontier labs (12)
+- Government-built AI risks state capture, censorship or political misuse (8)
+- A public AI option would still depend on Big Tech cloud, chips and talent, reproducing the dependence it aims to escape (6)
+- Control over compute centralises power and enables regulatory capture or authoritarian misuse (4)
 - Licensing and heavy compliance entrench incumbent labs and invite regulatory capture (4)
 - Fixed compute thresholds miss capable smaller models and post-training gains, so scope by compute may fail (4)
+- Diffuse societal harms (information ecosystem, elections) fit poorly in tort (4)
 - Dual regulatory and tort regimes or strict liability deter beneficial innovation (4)
-- Catastrophic or extinction-scale harms exceed developers' resources, so liability cannot deter them (4)
-- Open-weight models cannot be recalled, watermarked or controlled after release (3)
-- National security and the race with China require AI buildout with light regulation (3)
 
 ## Overlaps
 

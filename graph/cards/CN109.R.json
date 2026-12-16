@@ -1,0 +1,189 @@
+{
+ "source_id": "CN306",
+ "scorer": "R",
+ "read_depth": "full",
+ "first_public": "2006-07-28",
+ "first_public_basis": "NIST-hosted draft dated 28 July 2006",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Voting software is too complex to verify or test exhaustively, so certified systems can still carry undetected errors or vulnerabilities",
+   "kind": "causal",
+   "use": "Premise that outcome correctness cannot rest on software assurance",
+   "verdict": "fits",
+   "note": "Kohno et al. 2004 found serious flaws in a widely used certified paperless DRE",
+   "sources": [
+    {
+     "url": "https://homes.cs.washington.edu/~yoshi/papers/eVoting/index.html",
+     "title": "Kohno, Stubblefield, Rubin, Wallach, Analysis of an Electronic Voting System (IEEE S&P)",
+     "date": "2004-05",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In 2004 a paperless voting machine stored about 3,000 votes instead of the expected 10,000, losing votes undetectably by testing and unrecoverably",
+   "kind": "precedent",
+   "use": "Shows software-dependent systems can lose votes with no record to recover them",
+   "verdict": "fits",
+   "note": "Carteret County NC, Nov 2004: about 4,400 votes lost; no paper ballots; re-vote required",
+   "sources": [
+    {
+     "url": "https://www.computerworld.com/article/1705996/e-voting-woes-force-new-election-in-n-c-county.html",
+     "title": "Computerworld, E-voting woes force new election in N.C. county",
+     "date": "2004-12",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0800",
+   "use": "Only systems with a voter-verified record allow outcome-checking audits; paperless DREs do not"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Kohno et al., Analysis of an Electronic Voting System",
+   "url": "https://homes.cs.washington.edu/~yoshi/papers/eVoting/index.html",
+   "date": "2004-05",
+   "relation": "Showed certified paperless software is untrustworthy and recommended voter-verified paper trails; the source generalises this into a design property and certification criterion",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Mercuri, Electronic Vote Tabulation: Checks and Balances (PhD thesis; voter-verified paper ballot)",
+   "url": "",
+   "date": "2001",
+   "relation": "Proposed voter-verified paper ballots as an independent check on machines; source abstracts the requirement to be technology-neutral, covering cryptographic systems",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0386",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0962",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "Carteret County NC 2004 paperless DRE vote loss",
+   "kind": "case",
+   "apt": true,
+   "note": "Undetected, unrecoverable software-caused loss"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1893",
+   "apt": true,
+   "note": "VVPAT and optical scan as existing SI designs versus paperless DREs"
+  },
+  {
+   "id": "A3",
+   "name": "HTTPS public trust in unseen cryptography",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Used to argue cryptographic SI systems can earn trust without voter understanding"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "Detection alone is not enough: an SI system that reveals errors but cannot correct them may force a re-run election",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Strong versus weak SI distinction; strong SI requires a recoverable ballot of record"
+  },
+  {
+   "id": "O2",
+   "text": "Voters often do not check machine-printed records, so voter verification may fail to catch altered votes in practice",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Notes SI degrades if verification is hard to use; offers no remedy"
+  },
+  {
+   "id": "O3",
+   "text": "Blind and disabled voters cannot verify a printed record unaided, so SI may hold only for typical voters",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged; argues SI designs ease accessibility testing but does not resolve it"
+  },
+  {
+   "id": "O4",
+   "text": "Cryptographic end-to-end systems give probabilistic detection that voters cannot understand",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Calls them 'virtually' SI and appeals to HTTPS trust; leaves open"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "it is a common maxim that complexity is the enemy of security",
+   "where": "Sec. 2.1"
+  },
+  {
+   "id": "Q2",
+   "text": "Software-independent voting systems should support much greater assurance of the correctness",
+   "where": "Sec. 2.2"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Voter-verified paper (Mercuri) and evidence of certified-software failure (Kohno) existed; the source turns them into a technology-neutral, testable system property with strong and weak forms that covers cryptographic systems too.",
+   "refs": [
+    "P1",
+    "P2",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Apt precedents: existing VVPAT and optical-scan systems as working SI designs and the Carteret loss as the failure case.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "Gives a precise definition, classifies system types, and proposes concrete certification rules (disallow or heavily certify software-dependent systems, common cast-ballot record format) via the VVSG process.",
+   "refs": [
+    "K1",
+    "K2",
+    "Q2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Resolves the detection-versus-recovery problem but leaves voter non-verification, accessibility and cryptographic transparency open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short technical working note: definitions, numbered examples and recommendations; plain and precise."
+ },
+ "source": "CN109",
+ "note": " Second rating: scored as CN306, a duplicate entry of CN109."
+}

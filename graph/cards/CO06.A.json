@@ -1,0 +1,190 @@
+{
+ "source_id": "CO06",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2016",
+ "first_public_basis": "closed-main collection dated by its main work, Virtual Competition (Harvard UP, 2016); scored from CN218 (2015-04)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-2609",
+   "use": "CN218: the 2015 DOJ poster case as the messenger category in action"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-2610",
+   "use": "CN218: ATP fare signalling as computerised coordination precedent"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-2611",
+   "use": "CN218: transparency and speed make tacit collusion easier, the core economic mechanism"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-2612",
+   "use": "CN218: self-learning algorithms can reach collusive outcomes unaided, the autonomous category"
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Mehra, De-Humanizing Antitrust: The Rise of the Machines and the Regulation of Competition",
+   "url": "",
+   "date": "2014-10",
+   "relation": "Already argued robo-sellers ease tacit coordination beyond the agreement doctrine; CN218 adds the four-category liability taxonomy",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Ivaldi, Jullien, Rey, Seabright and Tirole, The Economics of Tacit Collusion",
+   "url": "",
+   "date": "2003-03",
+   "relation": "Market factors (transparency, frequent interaction) that facilitate tacit collusion, which CN218 applies to algorithms",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Waltman and Kaymak, Q-learning agents in a Cournot oligopoly model",
+   "url": "",
+   "date": "2008-10",
+   "relation": "Simulation showing learning agents reach partly collusive outcomes; the autonomous-machine scenario, not cited",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Posner, Oligopoly and the Antitrust Laws: A Suggested Approach",
+   "url": "",
+   "date": "1969",
+   "relation": "Argued tacit collusion should be reachable without proof of agreement; the doctrinal gap CN218 revisits for machines",
+   "found_by": "vocabulary"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0969",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0970",
+   "relation": "extends"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1913",
+   "apt": true,
+   "note": "CN218: algorithms implementing a human cartel"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1914",
+   "apt": true,
+   "note": "CN218: computerised fare system used to signal and coordinate"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-1915",
+   "apt": true,
+   "note": "CN218: intent proved through emails around an algorithm"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-1916",
+   "apt": true,
+   "note": "CN218: limits of reaching unilateral facilitating practices"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0252",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "CN218 notes intervention could chill innovation and pro-competitive transparency; leaves it open"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-2572",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "CN218 floats liability on awareness of tacit collusion but judges it unworkable"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-2573",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "CN218 argues from plausibility; doubt that autonomous collusion arises in real markets is not engaged"
+  },
+  {
+   "id": "O4",
+   "text": "Conscious parallelism is lawful, so condemning algorithm-enabled parallel pricing would stretch antitrust beyond agreement",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "CN218 concedes the point and only asks whether machine-engineered conditions should be condemned"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "The computer does not fear detection and possible financial penalties or incarceration",
+   "where": "CN218, Category III"
+  },
+  {
+   "id": "Q2",
+   "text": "policymakers must recognize the dwindling relevance of traditional antitrust concepts",
+   "where": "CN218, Conclusion"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Mehra (2014) had already argued algorithms ease tacit collusion beyond the agreement doctrine, resting on Ivaldi et al. and Posner's older gap; CN218's four-category taxonomy with liability per category is a new framing rather than a new mechanism.",
+   "refs": [
+    "P1",
+    "P2",
+    "P4",
+    "K1",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "CN218 anchors each category in apt legal precedents (the DOJ poster case, ATP, Athena, Ethyl); the autonomous category has no working case.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "CN218 is mainly diagnostic: remedies (ex ante reporting, market inquiries, liability on awareness, checks built into algorithms) are listed and each is doubted; no enforcement design or test path.",
+   "refs": [
+    "O2",
+    "Q2",
+    "K1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "CN218 names the innovation, deterrence and lawful-parallelism objections but resolves none, and does not engage doubts that autonomous collusion occurs in real markets.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "CN218: working-paper legal analysis structured by category, with vivid epigraphs and some alarm; human-typical."
+ }
+}

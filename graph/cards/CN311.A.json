@@ -1,0 +1,59 @@
+{
+  "source_id": "CN311", "scorer": "A", "read_depth": "full", "first_public": "2014-01-13", "first_public_basis": "SSRN draft announced on Balkinization blog, 13 Jan 2014 (HLR published June 2014)",
+  "claims": [
+    {"id": "C1", "text": "After WikiLeaks published diplomatic cables in 2010, Amazon, EveryDNS, PayPal, Visa and MasterCard cut it off under government pressure, without any formal legal order", "kind": "empirical",
+     "use": "Central illustration of public/private co-optation: speech suppressed through infrastructure owners rather than the publisher",
+     "verdict": "fits", "note": "Lieberman publicly urged firms to terminate ties and praised those that did; no order issued; firms cited terms of service, which Balkin treats as soft power",
+     "sources": [{"url": "https://www.npr.org/2010/12/08/131905226/wikileaks-fallout-unease-over-web-press-freedoms", "title": "WikiLeaks Fallout: Unease Over Web Press Freedoms (NPR)", "date": "2010-12-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "National security letters are issued by executive officials without a judge, tens of thousands a year, and about 97 percent carry gag orders", "kind": "statistic",
+     "use": "Shows digital prior restraint is routine and bureaucratised, the core of the 'new-school' prior restraint argument",
+     "verdict": "fits", "note": "The 97% estimate comes from In re National Security Letter (N.D. Cal. 2013); EFF records peaks of 56,507 NSLs a year and nearly 60 a day in 2013",
+     "sources": [{"url": "https://www.eff.org/node/102065", "title": "The Failed Fix to NSL Gag Orders (EFF), citing In re NSL, 930 F. Supp. 2d 1064 (N.D. Cal. 2013)", "date": "2019-12-13", "stance": "supports", "read": true},
+                 {"url": "https://www.eff.org/issues/national-security-letters/faq", "title": "National Security Letters FAQ (EFF)", "date": "2014", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-1995", "use": "DMCA 512 notice-and-takedown pushes intermediaries to remove lawful speech: collateral censorship in practice"},
+    {"id": "C4", "text": "In re National Security Letter (N.D. Cal. 2013) held the NSL nondisclosure provisions unconstitutional on their face", "kind": "empirical",
+     "use": "Shows courts recognise NSL gag orders as unconstitutional prior restraints",
+     "verdict": "fits", "note": "EFF confirms the Northern District of California held the NSL statute unconstitutional and enjoined enforcement of gag orders, pending appeal",
+     "sources": [{"url": "https://www.eff.org/issues/national-security-letters/faq", "title": "National Security Letters FAQ (EFF)", "date": "2014", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Censorship by Proxy: The First Amendment, Internet Intermediaries, and the Problem of the Weakest Link (Kreimer, U. Pa. L. Rev.)", "url": "https://scholarship.law.upenn.edu/penn_law_review/vol155/iss1/1/", "date": "2006-11", "relation": "Already analysed governments conscripting intermediaries to censor; Balkin adds the old/new-school frame, digital prior restraint and the link to surveillance", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Authors, Editors, and Uncommon Carriers (Meyerson), coining 'collateral censorship'", "url": "https://digitalcommons.law.umaryland.edu/", "date": "1995", "relation": "Origin of the collateral censorship concept Balkin uses as feature one", "found_by": "snowball"},
+    {"id": "P3", "title": "A Free Irresponsible Press: Wikileaks and the Battle over the Soul of the Networked Fourth Estate (Benkler, Harv. C.R.-C.L. L. Rev.)", "url": "https://journals.law.harvard.edu/crcl/wp-content/uploads/sites/80/2011/08/Benkler.pdf", "date": "2011", "relation": "Documented the WikiLeaks infrastructure blockade as public-private attack on a publisher; Balkin generalises it", "found_by": "snowball"},
+    {"id": "P4", "title": "Collateral Censorship and the Limits of Intermediary Immunity (Felix Wu, Notre Dame L. Rev.)", "url": "https://scholarship.law.nd.edu/ndlr/vol87/iss1/6/", "date": "2011", "relation": "Theory of why intermediaries over-remove and the role of immunity; Balkin builds on it", "found_by": "terms"},
+    {"id": "P5", "title": "Code and Other Laws of Cyberspace (Lessig)", "url": "https://lessig.org/product/code/", "date": "1999", "relation": "Regulation through code and intermediaries rather than direct commands", "found_by": "vocabulary"},
+    {"id": "P6", "title": "Against Jawboning (Derek Bambauer, Minn. L. Rev.)", "url": "https://minnesotalawreview.org/article/against-jawboning/", "date": "2015", "relation": "echoes"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "New-school speech regulation", "description": "State control of speech through the privately owned infrastructure of expression (ISPs, DNS, payment, search, advertisers) by collateral censorship, public/private co-optation and digital prior restraint, aimed at ex ante prevention and low visibility rather than ex post punishment of speakers", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0764", "relation": "extends"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "Smith v. California (1959) bookseller liability", "kind": "case", "apt": true, "note": "Classic logic of intermediary liability chilling speech"},
+    {"id": "A2", "name": "Prior restraint doctrine (Near v. Minnesota, Pentagon Papers, Freedman v. Maryland)", "kind": "case", "apt": true, "note": "Benchmark against which NSL gags and domain seizures are measured"},
+    {"id": "A3", "ref": "PR-0868", "apt": true, "note": "Notice-and-takedown inducing over-removal"},
+    {"id": "A4", "name": "2010 WikiLeaks infrastructure blockade", "kind": "case", "apt": true, "note": "Soft-power co-optation of hosts, DNS and payment firms"},
+    {"id": "A5", "name": "McCarthy-era blacklists via private employers", "kind": "analogy", "apt": true, "note": "Historical public/private cooperation to punish speakers"},
+    {"id": "A6", "name": "John Doe, Inc. v. Mukasey (2d Cir. 2008) reciprocal-notice procedure", "kind": "case", "apt": true, "note": "Judicial attempt to patch NSL gag orders"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Intermediaries such as payment firms cut off speakers for their own terms-of-service reasons, not because of state pressure", "resolved": false, "raised_by_paper": true, "how": "Argues the government would never have pressured the New York Times this way, but does not show the pressure caused the decisions"},
+    {"id": "O2", "text": "Judicial review of each of tens of thousands of NSLs a year is administratively impossible", "resolved": true, "raised_by_paper": true, "how": "The volume and routine character are the constitutional problem, not a justification"},
+    {"id": "O3", "text": "Classic prior restraint tests (Pentagon Papers) cannot apply to administrative digital gags", "resolved": true, "raised_by_paper": true, "how": "Maps six features of prior restraint onto filtering, seizures and gags to show they share its vices"},
+    {"id": "O4", "text": "Surveillance restraints target only foreigners", "resolved": true, "raised_by_paper": true, "how": "Notes the burden on domestic infrastructure owners and press, and that targeting foreigners is cold comfort"},
+    {"id": "O5", "text": "The state-action doctrine places private infrastructure owners' censorship beyond First Amendment review, so the diagnosis lacks a legal remedy", "resolved": false, "raised_by_paper": false, "how": "Calls for reimagining free speech principles but proposes no doctrinal or statutory fix beyond endorsing Review Group reforms"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "the state regulates party A in order to control speaker B", "where": "Part I"},
+    {"id": "Q2", "text": "the Internet treats speech regulation and surveillance as design requirements", "where": "Part II"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Collateral censorship, censorship by proxy and the WikiLeaks blockade were analysed earlier (Meyerson, Kreimer, Wu, Benkler); the old/new-school frame and its tie to surveillance-driven digital prior restraint is a strong new synthesis.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 4, "reason": "Built on apt legal precedents and documented cases (Smith v. California, prior restraint doctrine, DMCA 512, WikiLeaks, NSL litigation).", "refs": ["A1", "A2", "A3", "A4", "A6", "C1", "C2"]},
+    "mechanism": {"score": 2, "reason": "A diagnosis: it explains how new-school regulation works but offers little remedy beyond endorsing judicial authorisation and periodic review of gag orders.", "refs": ["Q1", "Q2", "O5"]},
+    "resilience": {"score": 3, "reason": "Answers the government's administrative and doctrinal defences, but not the alternative explanation of private motives or the state-action barrier.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Dense legal-academic prose with long paragraphs, neat typologies and footnotes; little rhetorical drama."}
+}

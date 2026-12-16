@@ -1,0 +1,46 @@
+{
+  "source_id": "CN304", "scorer": "A", "read_depth": "full",
+  "first_public": "2022", "first_public_basis": "Author's working-paper draft for NYU Law workshop; latest references dated June 2022",
+  "claims": [
+    {"id": "C1", "text": "France's 2019 Great National Debate drew about 1.9 million online contributions and some 10,000 local meetings, showing mass deliberative participation is feasible though self-selected", "kind": "statistic", "use": "Main case that large-scale deliberation can happen and of its limits",
+     "verdict": "fits", "note": "Official first results: about 1.9 million online contributions and 10,134 local meetings",
+     "sources": [{"url": "https://www.vie-publique.fr/en-bref/20307-grand-debat-national-les-premiers-enseignements", "title": "Vie publique, Grand debat national: les premiers enseignements", "date": "2019-04-08", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "Randomly selected deliberating assemblies predict what the wider public concludes after deliberation, as the Irish abortion assembly and referendum showed", "kind": "empirical", "use": "Grounds the rotating-assemblies route to mass legitimacy",
+     "verdict": "overstated", "note": "Assembly 64% vs referendum 66.4% is one striking match, but the questions differed and one case cannot establish general predictive validity",
+     "sources": [{"url": "https://involve.org.uk/news-opinion/opinion/citizens-assembly-behind-irish-abortion-referendum", "title": "Involve, The citizens' assembly behind the Irish abortion referendum", "date": "2018-05-30", "stance": "supports", "read": true}]},
+    {"id": "C3", "ref": "CL-0923", "use": "Shows AI facilitation of small online groups is workable"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Klein et al., MIT Collaboratorium / Deliberatorium (large-scale argument-mapping deliberation)", "url": "https://en.wikipedia.org/wiki/Deliberatorium", "date": "2008-12", "relation": "Software to scale deliberation via argument maps; source surveys AI functions more broadly and weighs them against mini-public rotation", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Velikanov & Prosser, Mass Online Deliberation", "url": "", "date": "2017", "relation": "Model the source evaluates (cited and engaged)", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0438", "relation": "extends"},
+    {"id": "K2", "ref": "K-0030", "relation": "extends"},
+    {"id": "K3", "name": "Mass deliberation by rotating a large share of citizens through AI-assisted mini-publics", "description": "Reaching mass participation by cycling 10-15% of the population through randomly selected assemblies, with AI doing facilitation, translation, summarising and cross-pollination of ideas between assemblies", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0940", "apt": true, "note": "Mass participation with AI analysis; flaws documented"},
+    {"id": "A2", "ref": "PR-0042", "apt": true, "note": "Mini-public outcome close to referendum result"},
+    {"id": "A3", "ref": "PR-0026", "apt": true, "note": "Large national mini-public"},
+    {"id": "A4", "name": "Stanford Online Deliberation Platform automated moderator", "kind": "institution", "apt": true, "note": "Working AI facilitation for small groups"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0364", "resolved": true, "raised_by_paper": true, "how": "Prefers random rotation over self-selected online crowds for representativeness"},
+    {"id": "O2", "text": "Online mass deliberation invites free-riding and scrolling rather than real deliberation", "resolved": false, "raised_by_paper": true, "how": "Raised against the MOD model; left open"},
+    {"id": "O3", "text": "AI facilitators and summarisers may be biased, manipulable or spread populist cascades", "resolved": false, "raised_by_paper": true, "how": "Ethics committee and participant reporting suggested; AI impartiality declared out of scope"},
+    {"id": "O4", "ref": "OB-0808", "resolved": false, "raised_by_paper": false, "how": "Who controls the AI and the agenda across assemblies is not addressed"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "offering the vision of 'all minds in one room'", "where": "p. 18, on MOD"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Computer-supported large-scale deliberation predates it (Deliberatorium, MOD, Stanford platform); the source adds a clear comparison of an integrated online room versus mass rotation through mini-publics and a catalogue of AI roles.", "refs": ["P1", "P2", "K1", "K3"]},
+    "anchoring": {"score": 4, "reason": "Apt cases anchor both routes: the Grand Debat, French Climate Convention, Irish assembly and the Stanford platform.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 3, "reason": "Two architectures and specific AI functions are sketched, with a rough population share for rotation, but costs, selection and integration with decision-making are left open.", "refs": ["K3", "Q1"]},
+    "resilience": {"score": 2, "reason": "Answers self-selection with random rotation but leaves free-riding, AI bias and control of the agenda open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Exploratory political-theory draft, conversational, with long case discussion and hedged conclusions."}
+}

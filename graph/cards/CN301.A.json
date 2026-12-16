@@ -1,0 +1,48 @@
+{
+  "source_id": "CN301", "scorer": "A", "read_depth": "full",
+  "first_public": "2019-02-12", "first_public_basis": "PLOS Biology publication date",
+  "claims": [
+    {"id": "C1", "ref": "CL-0630", "use": "Journal title and impact factor are poor proxies for an article's quality, which motivates moving quality signals to the article"},
+    {"id": "C2", "text": "Pre-publication selection with serial rejection and resubmission across journals substantially delays dissemination of life-science research", "kind": "empirical", "use": "Main cost of 'curate first, publish second' that the proposal removes",
+     "verdict": "fits", "note": "Nature 2016 analysis: review times at Nature/PLoS ONE rose; journal-shopping adds months; median data understate delays",
+     "sources": [{"url": "https://education.biu.ac.il/sites/education/files/shared/530148a.pdf", "title": "Powell, Does it take too long to publish research? Nature 530", "date": "2016-02", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "High-impact life-science journals publish fewer papers today than three decades ago, so competition for slots has intensified", "kind": "statistic", "use": "Supports the claim that gatekeeping scarcity drives distortions",
+     "verdict": "fits", "note": "Vale 2015: Nature down slightly, JCB down about half, Cell flat (1984 vs 2014) while the literature grew",
+     "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640799", "title": "Vale, Accelerating scientific publication in biology, PNAS", "date": "2015-10", "stance": "supports", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Priem & Hemminger, Decoupling the scholarly journal", "url": "https://www.frontiersin.org/articles/10.3389/fncom.2012.00019/full", "date": "2012-04", "relation": "Already proposed unbundling registration, certification and dissemination into separate services with post-publication evaluation; source adds funder-led path, review publication and revisable badges for life sciences", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Vale, Accelerating scientific publication in biology", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640799", "date": "2015-10", "relation": "Preprints-first for biology with funder recognition; source goes further by moving curation after publication", "found_by": "snowball"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0289", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0311", "relation": "extends"},
+    {"id": "K3", "name": "Revisable post-publication article badges", "description": "Curators attach multidimensional, revisable quality labels to individual published articles, replacing journal title as the quality signal", "relation": "proposes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0473", "apt": true, "note": "arXiv shows publish-first works in physics; bioRxiv growing in biology"},
+    {"id": "A2", "ref": "PR-0467", "apt": true, "note": "Working model of publish then review with public reports"},
+    {"id": "A3", "ref": "PR-0478", "apt": true, "note": "Reviewer credit records"},
+    {"id": "A4", "name": "eLife 2018 trial ending editorial rejection after peer review", "kind": "case", "apt": true, "note": "Live test of separating review from the accept decision"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0632", "resolved": false, "raised_by_paper": true, "how": "Funders pay for curation initially, libraries later; left as an open question"},
+    {"id": "O2", "ref": "OB-0624", "resolved": true, "raised_by_paper": true, "how": "Published reviews, quality-check standards and badges replace the journal-name signal"},
+    {"id": "O3", "ref": "OB-0623", "resolved": false, "raised_by_paper": true, "how": "Argues curation is lighter than review and can use trainees, but total review load is not shown to fall"},
+    {"id": "O4", "ref": "OB-0629", "resolved": true, "raised_by_paper": true, "how": "Dynamic anonymity: reviewers may stay anonymous and reveal later"},
+    {"id": "O5", "ref": "OB-0655", "resolved": false, "raised_by_paper": false, "how": "Not engaged: past post-publication commenting drew little participation"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "curate first, publish second", "where": "Abstract (status quo rejected)"},
+    {"id": "Q2", "text": "post-publication curation is closer to reporting wins or losses", "where": "Section 3"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Decoupled publishing and post-publication evaluation were set out by Priem & Hemminger (2012) and preprints-first by Vale (2015); the source adds a coherent life-science blueprint with published reviews, revisable badges and a funder-led transition.", "refs": ["P1", "P2", "K1", "K3"]},
+    "anchoring": {"score": 4, "reason": "Several apt working precedents (arXiv/bioRxiv, F1000Research, reviewer credit, the eLife trial) back each component.", "refs": ["A1", "A2", "A3", "A4"]},
+    "mechanism": {"score": 4, "reason": "Specifies roles for platforms, curators, funders and institutions and proposes funded pilots with measured effects, though the curation incentive and business model stay open.", "refs": ["K1", "K3", "O1"]},
+    "resilience": {"score": 3, "reason": "Answers the quality-signal and reviewer-candour objections but leaves the business model, reviewer load and the weak record of post-publication participation open.", "refs": ["O1", "O2", "O3", "O4", "O5"]}
+  },
+  "style": {"description": "Clear policy-essay prose with numbered principles and an explicit list of open questions; low drama."}
+}

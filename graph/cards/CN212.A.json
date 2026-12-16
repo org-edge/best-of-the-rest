@@ -1,0 +1,262 @@
+{
+ "source_id": "CN212",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2012",
+ "first_public_basis": "Author preprint (manuscript received 9 Jan 2012, last edited 8 May 2012); IEEE Security & Privacy 10(5), Sep/Oct 2012",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "About a quarter of US voters use paperless voting equipment that leaves no voter-verifiable record",
+   "kind": "statistic",
+   "use": "Scale of the problem the framework addresses",
+   "verdict": "fits",
+   "note": "Verified Voting figure (about 25% of Americans on paperless e-voting in 2012) reported by AFP",
+   "sources": [
+    {
+     "url": "https://phys.org/news/2012-11-voting-machines-election.pdf",
+     "title": "Voting machines remain worry in US election (AFP via phys.org)",
+     "date": "2012-11-03",
+     "stance": "supports",
+     "read": true
+    },
+    {
+     "url": "https://www.theblaze.com/news/2012/11/01/why-are-some-states-dumping-their-electronic-voting-machines-and-going-back-to-paper",
+     "title": "Why are some states dumping their electronic voting machines (TheBlaze, citing Verified Voting)",
+     "date": "2012-11-01",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "A touch-screen machine in Carteret County, North Carolina lost about 4,400 votes in 2004",
+   "kind": "empirical",
+   "use": "Example that tabulation equipment fails in ways certification does not catch",
+   "verdict": "fits",
+   "note": "Machine stored 3,000 votes against a claimed 10,000 capacity; about 4,400 votes lost",
+   "sources": [
+    {
+     "url": "https://www.computerworld.com/article/1705996/e-voting-woes-force-new-election-in-n-c-county.html",
+     "title": "E-voting woes force new election in N.C. county (Computerworld)",
+     "date": "2004-12-06",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "ref": "CL-0800",
+   "use": "Why auditability requires a voter-verifiable paper record"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-0801",
+   "use": "Why risk-limiting audits give a known minimum chance of correcting a wrong outcome"
+  },
+  {
+   "id": "C5",
+   "text": "Federal voting-system certification is slow and costly (millions of dollars, up to two years) yet misses serious flaws",
+   "kind": "empirical",
+   "use": "Grounds for replacing much of certification with evidence-based requirements",
+   "verdict": "fits",
+   "note": "Industry described certification as indefinite in time and money, with no EAC certification from Feb 2007 to 2010; exact $2-4M figure not confirmed",
+   "sources": [
+    {
+     "url": "https://www.govtech.com/security/e-vote-voting-machine-industry-says-federal.html",
+     "title": "Voting machine industry says federal certification delays (Government Technology)",
+     "date": "2010-07-27",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "On the notion of software independence in voting systems (Rivest and Wack)",
+   "url": "https://www.nist.gov/document/ronald-r-rivest-and-john-p-wack-notion-software-independence-voting-systems-july-28-2006",
+   "date": "2006-07-28",
+   "relation": "Defines software independence, one of the three components; this paper adds compliance and risk-limiting audits and recasts certification",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Conservative statistical post-election audits (Stark, Annals of Applied Statistics)",
+   "url": "",
+   "date": "2008",
+   "relation": "Introduces risk-limiting audit statistics; this paper places them in an end-to-end evidence framework",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "SOBA: secrecy-preserving observable ballot-level audit (Benaloh, Jones, Lazarus, Lindeman, Stark, EVT/WOTE)",
+   "url": "",
+   "date": "2011",
+   "relation": "Earlier statement of compliance audits and ballot-level auditing; this paper generalises into policy and certification reform",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "A Gentle Introduction to Risk-limiting Audits",
+   "url": "",
+   "date": "2012-03",
+   "relation": "contemporaneous: same authors' circle, explains RLAs but not the certification argument",
+   "source_ref": "EI02",
+   "found_by": "graph"
+  },
+  {
+   "id": "P5",
+   "title": "Evidence-Based Elections: Create a Meaningful Paper Trail, Then Audit",
+   "url": "",
+   "date": "2020",
+   "relation": "echoes",
+   "source_ref": "EI03",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0399",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0386",
+   "relation": "extends"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0385",
+   "relation": "extends"
+  },
+  {
+   "id": "K4",
+   "name": "Evidence-based certification of voting equipment",
+   "description": "Replace most equipment certification (source review, open-ended vulnerability testing) with requirements that systems produce reliable audit trails, mandated compliance and risk-limiting audits, safe-harbour procedures in regulation, failure-report clearinghouses and optional vendor self-attestation",
+   "relation": "proposes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-1036",
+   "apt": true,
+   "note": "California AB 2023 required an RLA pilot in 2011"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1038",
+   "apt": true,
+   "note": "Cuyahoga County pilot"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-1037",
+   "apt": true,
+   "note": "Boulder County audits"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0650",
+   "apt": true,
+   "note": "Cited as Colorado law (1-7-515) requiring RLAs by 2014; statewide practice came later"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "'Convincing evidence' is undefined: convincing to whom?",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Adopts a reasonable-person standard"
+  },
+  {
+   "id": "O2",
+   "text": "Dropping source-code review and vulnerability testing from certification would leave usability, accessibility, privacy and reliability unchecked",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Keeps usability, privacy and reliability testing; drops only tests that cannot assure outcomes"
+  },
+  {
+   "id": "O3",
+   "text": "Risk-limiting audits for ranked-choice and instant-runoff contests are opaque and computationally demanding",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Acknowledged as possible but hard"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-1279",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Ballot-level comparison audits and pilots inspecting 16 to 7,000 ballots show the burden is modest"
+  },
+  {
+   "id": "O5",
+   "text": "Voters often do not check voter-verified paper records, so the audited paper trail may not reflect voter intent",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Notes fragile DRE printouts but does not address whether voters verify them"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "evidence = auditability + auditing",
+   "where": "Introduction"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "Software independence, RLAs and compliance audits existed separately (P1-P3); this paper joins them into an evidence-based framework and turns it on certification policy, which the prior work does not do",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1",
+    "K4"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Cites several working audit pilots and a state statute, all apt",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "The three components fit together with concrete statutory and regulatory steps and existing pilots; ranked-choice audits are left open",
+   "refs": [
+    "Q1",
+    "K4",
+    "O3"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Answers definitional, testing-gap and burden objections, but leaves ranked-choice audits and voter non-verification of paper records open",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  }
+ },
+ "style": {
+  "description": "Compact technical-policy prose with defined terms, bulleted requirements and a formula-like slogan"
+ }
+}

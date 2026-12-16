@@ -1,0 +1,44 @@
+{
+  "source_id": "CN303", "scorer": "A", "read_depth": "full",
+  "first_public": "2023-12", "first_public_basis": "Nature news, print issue 21/28 Dec 2023 (figures as of 8 Dec 2023); online date not seen",
+  "claims": [
+    {"id": "C1", "ref": "CL-0619", "use": "Hindawi's mass retractions drive the record"},
+    {"id": "C2", "text": "More than 10,000 research papers were retracted in 2023, an annual record", "kind": "statistic", "use": "Headline finding",
+     "verdict": "fits", "note": "Retraction Watch counted about 4,600 in 2022, the prior high; Hindawi's 8,000+ in 2023 alone takes the year past 10,000",
+     "sources": [{"url": "https://retractionwatch.com/2022/12/27/nearing-5000-retractions-a-review-of-2022", "title": "Retraction Watch, Nearing 5,000 retractions: a review of 2022", "date": "2022-12-27", "stance": "supports", "read": true},
+                 {"url": "https://arxiv.org/html/2511.21176v1", "title": "Prevalence and trends in global retractions explored through a topic lens", "date": "2025-11", "stance": "context", "read": true}]},
+    {"id": "C3", "text": "The share of papers later retracted has risen faster than publication output, more than tripling in a decade to over 0.2% for 2022", "kind": "statistic", "use": "Shows the problem is growing, not just scale",
+     "verdict": "fits", "note": "Retraction Watch 2022 review reports a rising rate; Nature's exact 0.2% uses its own Scopus-based denominator",
+     "sources": [{"url": "https://retractionwatch.com/2022/12/27/nearing-5000-retractions-a-review-of-2022", "title": "Retraction Watch, review of 2022", "date": "2022-12-27", "stance": "supports", "read": true}]},
+    {"id": "C4", "text": "Among countries with over 100,000 papers in two decades, Saudi Arabia, Pakistan, Russia and China have the highest retraction rates", "kind": "statistic", "use": "Locates the problem geographically",
+     "verdict": "unverifiable", "note": "Nature's own analysis of Retraction Watch and Scopus data; no independent contemporaneous country ranking found",
+     "sources": []},
+    {"id": "C5", "ref": "CL-0611", "use": "Basis for the 'tip of the iceberg' claim that paper-mill output runs to hundreds of thousands"}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Retraction Watch, Nearing 5,000 retractions: a review of 2022", "url": "https://retractionwatch.com/2022/12/27/nearing-5000-retractions-a-review-of-2022", "date": "2022-12-27", "relation": "Annual tally and rising rate already reported; source updates the count to the Hindawi year and adds country rates", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "ref": "K-0294", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "ref": "PR-0470", "apt": true, "note": "The case reported"},
+    {"id": "A2", "name": "IEEE mass withdrawal of 2010-2011 conference papers", "kind": "case", "apt": true, "note": "Explains a quarter of all retractions and China's rate when conference papers are included"}
+  ],
+  "objections": [
+    {"id": "O1", "ref": "OB-0628", "resolved": false, "raised_by_paper": false, "how": "Not discussed; experts quoted call counts the tip of the iceberg"},
+    {"id": "O2", "text": "Retraction counts mix misconduct with honest error and publisher batch withdrawals, so they are a weak measure of fraud", "resolved": true, "raised_by_paper": true, "how": "Separates IEEE withdrawals, notes honest-error retractions and reports rates with and without conference papers"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "Paper-mill products are a problem even if no one reads them", "where": "Closing section (quoted expert)"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 2, "reason": "A news analysis updating an already-reported rising retraction trend; the new parts are the 2023 count and a country-rate table, with no new concept.", "refs": ["P1", "K1"]},
+    "anchoring": {"score": 3, "reason": "Grounded in apt cases (Hindawi, IEEE withdrawals) and the Retraction Watch database, but proposes nothing that needs anchoring beyond them.", "refs": ["A1", "A2"]},
+    "mechanism": {"score": 1, "reason": "Reports a problem and Wiley's response; offers no mechanism or proposal of its own.", "refs": ["Q1"]},
+    "resilience": {"score": 2, "reason": "Handles the measurement caveat about conference withdrawals well but leaves the detection-versus-misconduct explanation unaddressed.", "refs": ["O1", "O2"]}
+  },
+  "style": {"description": "Standard Nature news-feature style: data-led, expert quotes, short paragraphs, with an explicit methods box."}
+}

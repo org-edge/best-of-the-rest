@@ -1,0 +1,182 @@
+{
+ "source_id": "CN206",
+ "scorer": "R",
+ "read_depth": "full",
+ "first_public": "2024-07",
+ "first_public_basis": "NBER Working Paper 32719 first issued July 2024 (text read is Jan 2026 revision)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "A $1,000 monthly unconditional transfer for three years modestly reduced recipients' employment and cut hours by about 1.3 a week, with partners also working less",
+   "kind": "empirical",
+   "use": "Main result: a moderate labour-supply response to guaranteed income",
+   "verdict": "fits",
+   "note": "Pre-registered RCT (1,000 treated, 2,000 control) using survey and UI records; July 2024 reporting matches the 1.3 hours finding; revised version reports a 4.1 pp pooled employment fall",
+   "sources": [
+    {
+     "url": "https://www.route-fifty.com/management/2024/07/results-biggest-study-guaranteed-income-programs-are-finally/398260/",
+     "title": "The results of the biggest study on guaranteed income programs are finally in",
+     "date": "2024-07-23",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Time freed from work went mainly to leisure, with no significant gains in job quality, human capital or business start-ups",
+   "kind": "empirical",
+   "use": "Rules out the claim that guaranteed income lets people find better jobs or train",
+   "verdict": "fits",
+   "note": "Reported in the RCT; contemporaneous coverage notes younger participants' somewhat greater study, which the paper reports as non-significant",
+   "sources": [
+    {
+     "url": "https://www.route-fifty.com/management/2024/07/results-biggest-study-guaranteed-income-programs-are-finally/398260/",
+     "title": "The results of the biggest study on guaranteed income programs are finally in",
+     "date": "2024-07-23",
+     "stance": "context",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "US negative income tax experiments (Robins 1985 synthesis)",
+   "url": "",
+   "date": "1985",
+   "relation": "Earlier randomised tests of guaranteed income found modest work reductions; the source adds administrative earnings data and broad outcome measures",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Cesarini et al., The Effect of Wealth on Individual and Household Labor Supply: Evidence from Swedish Lotteries (AER)",
+   "url": "",
+   "date": "2017",
+   "relation": "Lottery wealth shocks produce small, persistent earnings reductions, consistent with the source",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P3",
+   "title": "Jones and Marinescu, The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund",
+   "url": "",
+   "date": "2018",
+   "relation": "Finds no employment fall from a universal dividend, a contrary result the source does not discuss in depth",
+   "found_by": "graph"
+  },
+  {
+   "id": "P4",
+   "title": "Banerjee, Faye, Krueger, Niehaus, Suri, Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya",
+   "url": "",
+   "date": "2023-09",
+   "relation": "Long-term UBI RCT finding no fall in total labour supply",
+   "source_ref": "FW06",
+   "found_by": "graph"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0220",
+   "relation": "describes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0944",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "US means-tested benefits with built-in work disincentives",
+   "kind": "analogy",
+   "apt": true,
+   "note": "The paper notes these add disincentives beyond the pure income effect it measures"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-0361",
+   "apt": true,
+   "note": "Earlier guaranteed-income experiments that the study updates"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0529",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Temporary transfers and missing general-equilibrium effects are acknowledged as limits"
+  },
+  {
+   "id": "O2",
+   "text": "Only about 71-73% of participants matched to UI records, so administrative estimates may be biased",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Lee bounds and pooled survey measures"
+  },
+  {
+   "id": "O3",
+   "text": "Survey measures of income and work are self-reported and may be understated",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Cross-checked against UI administrative records and time diaries"
+  },
+  {
+   "id": "O4",
+   "text": "Subgroup and secondary findings may be false positives",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Pre-registration and false-discovery-rate corrections reported"
+  }
+ ],
+ "quotes": [],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Labour-supply effects of unconditional income were tested before (NIT experiments, lotteries, Alaska, Kenya); this is a new, well-measured application to low-income US adults with broad outcomes.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable comparisons with earlier guaranteed-income experiments and US means-tested programmes, but contrary universal-transfer evidence is cited rather than engaged.",
+   "refs": [
+    "A1",
+    "A2",
+    "P3"
+   ]
+  },
+  "mechanism": {
+   "score": 4,
+   "reason": "A pre-registered RCT with administrative data and an MVPF calculation ties the transfer to measured outcomes; it is itself the test, though not of a permanent, financed programme.",
+   "refs": [
+    "C1",
+    "O1"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Measurement objections are well handled, but the central limit, that a temporary transfer cannot show what a permanent universal income would do, remains open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Dense economics working paper: tables, pre-specified outcomes, elasticities and caveats; neutral tone."
+ },
+ "source": "FW03",
+ "note": " Second rating: scored as CN206, a duplicate entry of FW03."
+}

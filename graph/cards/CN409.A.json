@@ -1,0 +1,51 @@
+{
+  "source_id": "CN409", "scorer": "A", "read_depth": "full", "first_public": "2020-09", "first_public_basis": "hardcover publication of the book (Introduction and ch. 1); the sample's paperback Prologue was added in 2021",
+  "claims": [
+    {"id": "C1", "text": "Elite college places track wealth: over two-thirds of Ivy League students come from the top fifth of incomes, and Princeton and Yale enrol more from the top 1% than from the bottom 60%", "kind": "statistic",
+     "use": "shows that 'merit' in admissions is entangled with money, the premise for the critique of meritocracy",
+     "verdict": "fits", "note": "Chetty et al. Mobility Report Cards (2017) show about 70% of Harvard students from the top quintile and top-1% children 77 times as likely as bottom-quintile children to attend Ivy-Plus",
+     "sources": [{"url": "https://ccrc.tc.columbia.edu/wp-content/uploads/2017/04/Friedman-CAPSEE-plenary-040717.pdf", "title": "Friedman, Mobility Report Cards (CAPSEE plenary slides)", "date": "2017-04", "stance": "supports", "read": true},
+                 {"url": "https://olab.berkeley.edu/news/2017/1/18/some-colleges-have-more-students-from-the-top-1-percent-than-the-bottom-60-find-yours", "title": "Some colleges have more students from the top 1 percent than the bottom 60", "date": "2017-01-18", "stance": "supports", "read": true}]},
+    {"id": "C2", "text": "SAT scores closely track family income", "kind": "empirical",
+     "use": "shows standardized merit measures reproduce advantage",
+     "verdict": "fits", "note": "2014 College Board data: about 1722 of 2400 for $200k+ households against 1324 for under $20k",
+     "sources": [{"url": "https://www.wbaa.org/education/2014-10-13/study-sat-scores-correspond-to-family-income", "title": "Study: SAT scores correspond to family income", "date": "2014-10-13", "stance": "supports", "read": true}]},
+    {"id": "C3", "text": "Populist anger (Brexit, Trump 2016) is a reaction to the loss of social esteem among working people, produced by how meritocratic elites and mainstream parties governed", "kind": "causal",
+     "use": "the book's central political claim linking meritocratic hubris to populism",
+     "verdict": "overstated", "note": "evidence links falling subjective status of non-graduate men to populist-right voting and ties it partly to credential expansion, but attributes it to joint economic and cultural change, not chiefly to elite governance or meritocratic ethic",
+     "sources": [{"url": "https://blogs.lse.ac.uk/europpblog/2017/12/23/understanding-the-political-impact-of-white-working-class-men-who-feel-society-no-longer-values-them", "title": "Gidron and Hall, white working-class men who feel society no longer values them (LSE)", "date": "2017-12-14", "stance": "context", "read": true}]}
+  ],
+  "contrary_engaged": true,
+  "prior_work": [
+    {"id": "P1", "title": "Michael Young, The Rise of the Meritocracy", "url": "", "date": "1958", "relation": "original satire that a perfected meritocracy breeds elite arrogance and resentment below; the sample restates it for the populist era", "found_by": "vocabulary"},
+    {"id": "P2", "title": "Christopher Lasch, The Revolt of the Elites and the Betrayal of Democracy", "url": "", "date": "1995", "relation": "earlier argument that a credentialed meritocratic elite detaches from and disdains ordinary citizens", "found_by": "vocabulary"},
+    {"id": "P3", "title": "Daniel Markovits, The Meritocracy Trap", "url": "", "date": "2019-09", "relation": "a year earlier: meritocracy entrenches elites and harms both winners and losers, with a stronger economic analysis", "found_by": "vocabulary"},
+    {"id": "P4", "title": "Robert Frank, Success and Luck", "url": "", "date": "2016", "relation": "argued that winners underrate luck and that this erodes support for public investment, close to the humility argument", "found_by": "vocabulary"}
+  ],
+  "concepts": [
+    {"id": "K1", "name": "Meritocratic hubris", "description": "Even a fair meritocracy leads winners to believe they made it on their own and losers to feel deserving of their fate, eroding humility, solidarity and the common good and fuelling populist resentment", "relation": "proposes"},
+    {"id": "K2", "ref": "K-0895", "relation": "describes"}
+  ],
+  "precedents": [
+    {"id": "A1", "name": "US college admissions bribery scandal (Operation Varsity Blues, 2019)", "kind": "case", "apt": true, "note": "used to show that legal back-door advantages differ only in degree from the illegal side door"},
+    {"id": "A2", "name": "Brexit referendum and Trump election (2016) as populist backlash", "kind": "case", "apt": true, "note": "the political events the diagnosis sets out to explain"}
+  ],
+  "objections": [
+    {"id": "O1", "text": "Populism is mainly a backlash against racial, ethnic and gender diversity rather than a response to meritocratic humiliation", "resolved": false, "raised_by_paper": true, "how": "grants it partial truth but only asserts that it does not give populism its due"},
+    {"id": "O2", "text": "The remedy is a fairer meritocracy with a level playing field, not less meritocracy", "resolved": true, "raised_by_paper": true, "how": "argues that even a perfectly fair meritocracy breeds hubris and humiliation"},
+    {"id": "O3", "text": "Populism reflects economic dislocation from trade and technology, so the answer is jobs and training", "resolved": false, "raised_by_paper": true, "how": "called incomplete without showing status explains more than economics"},
+    {"id": "O4", "text": "Merit-based selection outperforms the alternatives of patronage, inheritance and nepotism, so weakening it carries real costs", "resolved": false, "raised_by_paper": false, "how": "not addressed in the sample"}
+  ],
+  "quotes": [
+    {"id": "Q1", "text": "a common good beyond the sorting and the striving", "where": "Introduction, close"},
+    {"id": "Q2", "text": "drains public discourse of substantive moral argument", "where": "ch. 1, on technocracy"}
+  ],
+  "flags": [],
+  "scores": {
+    "novelty": {"score": 3, "reason": "Young, Lasch, Frank and Markovits had made most of the critique; the sample's contribution is to tie meritocratic hubris directly to the 2016 populist backlash.", "refs": ["P1", "P2", "P3", "P4", "K1"]},
+    "anchoring": {"score": 3, "reason": "Apt cases (the admissions scandal, the 2016 votes) and sound mobility data, but no working institutional precedent for an alternative.", "refs": ["A1", "A2", "C1"]},
+    "mechanism": {"score": 1, "reason": "The text read offers no mechanism: it calls for a politics of the common good and for parties to rethink their mission, without saying how.", "refs": ["Q1", "K1"]},
+    "resilience": {"score": 2, "reason": "Rebuts the 'fairer meritocracy' reply, but leaves the racial-backlash and economic explanations and the costs of weakening merit open.", "refs": ["O1", "O2", "O3", "O4"]}
+  },
+  "style": {"description": "Lucid public-philosophy prose, anecdote-led opening, rhetorical questions and framing pairs (back door/side door), moralising close."}
+}

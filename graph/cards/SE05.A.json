@@ -1,0 +1,196 @@
+{
+ "source_id": "SE05",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2021-05",
+ "first_public_basis": "series dated by its earliest author text, ST15 (author preprint, May 2021); also ST17 (Scientific American, November 2022)",
+ "claims": [
+  {
+   "id": "C1",
+   "ref": "CL-0154",
+   "use": "ST15 and ST17: greedy selection leaves some volunteers near-zero chances; maximal fairness raises them"
+  },
+  {
+   "id": "C2",
+   "ref": "CL-0155",
+   "use": "ST15 and ST17: the fair algorithm is deployed for many real assemblies"
+  },
+  {
+   "id": "C3",
+   "ref": "CL-2499",
+   "use": "ST15: rounding to a uniform lottery over 1,000 panels loses almost no fairness"
+  },
+  {
+   "id": "C4",
+   "ref": "CL-2510",
+   "use": "ST17: volunteer pools skew educated, which is why quotas and fair selection matter"
+  }
+ ],
+ "contrary_engaged": true,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Lipton, Markakis and Mehta, Playing large games using simple strategies",
+   "url": "",
+   "date": "2003",
+   "relation": "Any mixed strategy can be approximated by a uniform distribution over few pure strategies; ST15 applies this to panel lotteries",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "Gandhi, Khuller, Parthasarathy and Srinivasan, Dependent rounding and its applications",
+   "url": "",
+   "date": "2006",
+   "relation": "Rounding technique ST15 adapts to the quantised-lottery objective",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Beck and Fiala, Integer-making theorems",
+   "url": "",
+   "date": "1981",
+   "relation": "Discrepancy result behind one of ST15's rounding algorithms",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P4",
+   "title": "Flanigan, Goelz, Gupta, Hennig and Procaccia, Fair algorithms for selecting citizens' assemblies (Nature)",
+   "url": "",
+   "date": "2021-08",
+   "relation": "Companion work defining maximal-fairness selection, published after ST15; not counted against novelty",
+   "found_by": "terms"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "ref": "K-0080",
+   "relation": "extends"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0932",
+   "relation": "proposes"
+  },
+  {
+   "id": "K3",
+   "ref": "K-0209",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "ref": "PR-0135",
+   "apt": true,
+   "note": "ST15: ten real practitioner instances from sortition organisations"
+  },
+  {
+   "id": "A2",
+   "ref": "PR-1853",
+   "apt": true,
+   "note": "ST15: public physical lottery draws as the model for verifiability"
+  },
+  {
+   "id": "A3",
+   "ref": "PR-0037",
+   "apt": true,
+   "note": "ST17: Climate Assembly UK as quota-constrained selection"
+  },
+  {
+   "id": "A4",
+   "ref": "PR-0042",
+   "apt": true,
+   "note": "ST17: Irish Citizens' Assembly"
+  },
+  {
+   "id": "A5",
+   "ref": "PR-1860",
+   "apt": true,
+   "note": "ST17: Jersey Citizens' Jury"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "ref": "OB-0152",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "ST15: a uniform lottery over a short published list can be drawn in public, e.g. with numbered balls"
+  },
+  {
+   "id": "O2",
+   "ref": "OB-2461",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "ST15 concedes observers cannot verify the panel list itself is fair"
+  },
+  {
+   "id": "O3",
+   "ref": "OB-0150",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "ST15 and ST17 name volunteer self-selection; quotas only partly correct it"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0001",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "ST17 presents assemblies as upgrading democracy without addressing cherry-picking of their output"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Of all possible lotteries, our algorithm seeks to construct the fairest one",
+   "where": "ST17"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 4,
+   "reason": "ST15's uniform lottery over a small set of quota-satisfying panels, rounded from a maximally fair distribution with proved loss bounds, is a new mechanism for sortition built on known approximation and rounding results (Lipton et al., Gandhi et al., Beck and Fiala); ST17 adds no new idea.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K2"
+   ]
+  },
+  "anchoring": {
+   "score": 4,
+   "reason": "Tested on ten real practitioner instances and modelled on public physical lotteries (ST15), and tied to several working assemblies (ST17).",
+   "refs": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  },
+  "mechanism": {
+   "score": 5,
+   "reason": "ST15 gives algorithms with proved bounds, experiments and a drop-in path into the deployed pipeline; ST17 shows that pipeline in use through an open tool.",
+   "refs": [
+    "C2",
+    "C3",
+    "K2"
+   ]
+  },
+  "resilience": {
+   "score": 3,
+   "reason": "Verifiability of the final draw is resolved (ST15), but verification of the panel list, volunteer self-selection and the use made of assemblies are left open (ST15, ST17).",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "A technical CS paper (ST15) and a popular magazine essay (ST17)."
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "source_id": "CN112",
+ "scorer": "A",
+ "read_depth": "full",
+ "first_public": "2017-11",
+ "first_public_basis": "IEEE Internet Computing 21(6), Nov-Dec 2017 (Harvard DASH copy)",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "AI systems are black boxes that create large information asymmetries between developers and users or policymakers",
+   "kind": "causal",
+   "use": "First of three structural challenges that motivate the layered model",
+   "verdict": "fits",
+   "note": "Established theme by 2017 (Pasquale's black-box society)",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Black_Box_Society",
+     "title": "The Black Box Society (Pasquale) summary",
+     "date": "2015",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The GDPR's 'right to explanation' of automated decisions is limited",
+   "kind": "empirical",
+   "use": "Shows existing law does not solve the asymmetry, justifying new layered instruments",
+   "verdict": "fits",
+   "note": "Wachter, Mittelstadt and Floridi (Jan 2017) argue only a limited right to be informed exists",
+   "sources": [
+    {
+     "url": "https://papers.ssrn.com/abstract=2903469",
+     "title": "Wachter, Mittelstadt, Floridi, Why a Right to Explanation... Does Not Exist in the GDPR",
+     "date": "2017-01",
+     "stance": "supports",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "contrary_engaged": false,
+ "prior_work": [
+  {
+   "id": "P1",
+   "title": "Richard Whitt, A Horizontal Leap Forward: formulating a new communications public policy framework based on the network layers model",
+   "url": "https://en.wikipedia.org/wiki/Layered_Model_of_Regulation",
+   "date": "2004",
+   "relation": "Layered model of regulation for communications; source carries layering to AI and adds ethical and social-legal layers. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P2",
+   "title": "David Clark, Characterizing cyberspace: past, present and future (four-layer model)",
+   "url": "",
+   "date": "2010",
+   "relation": "Layered description of cyberspace used as the template. Cited.",
+   "found_by": "snowball"
+  },
+  {
+   "id": "P3",
+   "title": "Lawrence Lessig, Code and Other Laws of Cyberspace (law, norms, market, architecture)",
+   "url": "",
+   "date": "1999",
+   "relation": "Combining technical architecture, norms and law as joint regulators; source stacks them as layers for AI. Not cited.",
+   "found_by": "vocabulary"
+  },
+  {
+   "id": "P4",
+   "title": "Mökander et al., Auditing large language models: a three-layered approach",
+   "url": "",
+   "date": "2023",
+   "relation": "echoes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "K1",
+   "name": "Layered model of AI governance",
+   "description": "AI governance organised as three interacting layers: a technical layer (algorithm and data principles such as accountability, explainability, fairness), an ethical layer (cross-cutting principles from human rights) and a social-legal layer (institutions, responsibilities, regulation), with soft instruments first and legislation as applications mature",
+   "relation": "proposes"
+  },
+  {
+   "id": "K2",
+   "ref": "K-0143",
+   "relation": "describes"
+  }
+ ],
+ "precedents": [
+  {
+   "id": "A1",
+   "name": "OSI reference model as layered architecture for managing complexity",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Modular layering is a sound design heuristic; the paper uses it only as inspiration"
+  },
+  {
+   "id": "A2",
+   "name": "Internet governance layered models (Clark's four layers)",
+   "kind": "analogy",
+   "apt": true,
+   "note": "Nearest governance analogue"
+  },
+  {
+   "id": "A3",
+   "name": "IEEE Ethically Aligned Design and Dagstuhl 'Data, Responsibly' principles",
+   "kind": "institution",
+   "apt": true,
+   "note": "Real principle sets populating the ethical and technical layers"
+  }
+ ],
+ "objections": [
+  {
+   "id": "O1",
+   "text": "There is no agreed definition of AI, so a dedicated governance framework is hard to scope",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Treats AI as a family of techniques and governs through cross-cutting layers rather than a definition"
+  },
+  {
+   "id": "O2",
+   "text": "Separate rules for algorithms, AI and robotics treat intertwined issues as unrelated",
+   "resolved": true,
+   "raised_by_paper": true,
+   "how": "Layers apply across all three"
+  },
+  {
+   "id": "O3",
+   "text": "National and cultural legal differences block a global AI governance framework",
+   "resolved": false,
+   "raised_by_paper": true,
+   "how": "Suggests a global multistakeholder body to curate norms, without showing it can work"
+  },
+  {
+   "id": "O4",
+   "ref": "OB-0285",
+   "resolved": false,
+   "raised_by_paper": false,
+   "how": "Relies on principles and standards in the near term without addressing enforcement"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q1",
+   "text": "Modularity is one of the main mechanisms for managing complex systems.",
+   "where": "Layered model section"
+  }
+ ],
+ "flags": [],
+ "scores": {
+  "novelty": {
+   "score": 3,
+   "reason": "Applies the established layered-regulation idea from communications policy and cyberspace to AI, adding ethical and social-legal layers.",
+   "refs": [
+    "P1",
+    "P2",
+    "P3",
+    "K1"
+   ]
+  },
+  "anchoring": {
+   "score": 3,
+   "reason": "Reasonable analogies to OSI and Internet governance plus real principle sets, but no working layered AI regime to point to.",
+   "refs": [
+    "A1",
+    "A2",
+    "A3"
+   ]
+  },
+  "mechanism": {
+   "score": 2,
+   "reason": "Self-described heuristic: lists instruments per layer and a rough timing but no institutions, responsibilities or test.",
+   "refs": [
+    "K1",
+    "Q1"
+   ]
+  },
+  "resilience": {
+   "score": 2,
+   "reason": "Answers definitional and fragmentation points, but enforcement and global divergence, the main objections, stay open.",
+   "refs": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  }
+ },
+ "style": {
+  "description": "Short magazine-column academic prose, list-driven, neutral; little drama."
+ }
+}
