@@ -1,0 +1,131 @@
+{
+ "idea": "I073",
+ "concept": "K-0558",
+ "name": "Data leverage (data strikes, data poisoning, conscious data contribution)",
+ "definition": "A mechanism by which the people who generate data gain bargaining power over data-dependent firms by acting collectively on that data: withholding or deleting it (data strike), contributing harmful data (data poisoning), or redirecting it to a rival (conscious data contribution).",
+ "boundary": {
+  "nearest": "K-0267 Data as labour",
+  "difference": "Data as labour argues that data producers should be paid for data as a form of work; data leverage is the collective pressure tactic (withhold, corrupt, redirect) that can be used to win payment or other concessions, with or without a wage frame."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Imanol Arrieta Ibarra; Leonard Goff; Diego Jimenez Hernandez; Jaron Lanier; E. Glen Weyl",
+  "date": "2018-02-21",
+  "title": "(see source; title not recorded by the challenger)",
+  "url": "https://www.brookings.edu/blog/techtank/2018/02/21/should-we-treat-data-as-labor-lets-open-up-the-discussion/",
+  "quote": "\"Data labor unions\" can work both as a force to credibly call a powerful strike as well as to certify data quality.",
+  "cross_field": "",
+  "revised_by": "adversarial check",
+  "cross_field_note": "Card leaves cross_field empty and says the strike idea draws on labour action 'within this field'. The 2018 source explicitly transfers the labour-union strike from labour economics/industrial relations to data, and the poisoning lever comes from adversarial machine learning (Barreno et al. 2006, cited in the Data Leverage paper as the definition of data poisoning, opened via its related work) and"
+ },
+ "precursors": [
+  {
+   "originator": "Eric A. Posner; E. Glen Weyl",
+   "date": "2018-04-25",
+   "title": "Data Workers of the World, Unite (ProMarket)",
+   "url": "https://www.promarket.org/2018/04/25/data-workers-world-unite",
+   "note": "Opened. Data unions could 'call on its members to stop using Facebook or Google for a day if the companies do not negotiate' - a data strike for bargaining, within the data-as-labour frame (Radical Markets, 2018). Partial: strike only, no poisoning or redirect."
+  },
+  {
+   "originator": "Finn Brunton; Helen Nissenbaum",
+   "date": "2015",
+   "title": "Obfuscation: A User's Guide for Privacy and Protest",
+   "url": "",
+   "note": "Unverified (not opened). Cited by the 2020 Data Leverage paper as the source for obfuscation / data poisoning as protest. Partial: individual privacy protest, not collective bargaining."
+  }
+ ],
+ "origin_searches": [
+  "\"data leverage\" framework data strikes data poisoning conscious data contribution Vincent Li Hecht",
+  "\"Data Strikes\": Evaluating the Effectiveness of a New Form of Collective Action Against Technology Companies 2019",
+  "users collectively withhold data bargaining power \"data union\" strike platform 2018 Arrieta-Ibarra Posner Weyl \"data as labor\""
+ ],
+ "graph_earliest": {
+  "source": "DA82 Matt Prewitt, A View Of The Future Of Our Data (Noema)",
+  "date": "2021-02-23",
+  "note": "Graph's earliest piece is a 2021 descriptive essay; the origin is Vincent, Hecht & Sen 2019 (and the Posner-Weyl 2018 data-union strike precursor). The graph has no 'proposes' link."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 4,
+  "extends": 3,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Vincent; Hecht; Sen (origin, 2019)",
+   "Vincent; Li; Tilly; Chancellor; Hecht (Data Leverage framework, 2020-21)",
+   "Posner; Weyl (data-union strike precursor, 2018)",
+   "Shan; Zhao et al., University of Chicago (Nightshade data poisoning tool, 2023-24)"
+  ],
+  "note": "Graph groups: Prewitt; Li et al.; Vincent; Kim & Vincent = 4, but three of these share Nicholas Vincent, so the scholarly line is essentially one research team. Extending groups in graph: Li et al. and Vincent = 2."
+ },
+ "adoption": [
+  {
+   "name": "Reddit moderator blackout: thousands of subreddits went private for 48+ hours over API pricing (charging for data access)",
+   "place": "Reddit (global)",
+   "year": "2023",
+   "url": "https://www.axios.com/2023/06/12/reddit-communities-protest",
+   "note": "Opened. A collective withholding of content/labour against a data-dependent platform; framed in the graph (DA38) as a data-leverage episode. Ad hoc protest, not an institution."
+  },
+  {
+   "name": "Nightshade image-poisoning tool for artists",
+   "place": "University of Chicago (global downloads)",
+   "year": "2024",
+   "url": "https://news.artnet.com/art-world/nightshade-ai-downloaded-250000-times-2426956",
+   "note": "Opened. Released 18 Jan 2024; 250,000+ downloads in under a week; poisons models trained on images without consent. Framed as protection rather than bargaining."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "First stated 2019 (7 years; Posner-Weyl strike precursor 2018). Graph: 3 extending pieces (2023), 4 author groups but three share Nicholas Vincent, so effectively one research team; outside, the Nightshade team extends the poisoning lever. In practice there are ad hoc uses (Reddit 2023 blackout, Nightshade 2024 downloads) but no institution, law or standard that organises data leverage. Not 3: fewer than 3 independent extending groups."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The card is internally inconsistent. Its origin (Vincent, Hecht & Sen 2019) is a strike-only paper; the full three-lever 'data leverage' framework is Vincent et al. Dec 2020. If a strike-only statement counts as origin, an earlier one exists: Arrieta Ibarra, Goff, Jimenez Hernandez, Lanier & Weyl, Brookings TechTank, 21 Feb 2018, say data labor unions can 'credibly call a powerful strike' as part of collective bargaining with tech firms (opened). This predates the card's Posner-Weyl ProMarket precursor (25 Apr 2018, opened, quote confirmed). The 2019 paper itself cites Arrieta Ibarra et al. 2018 and Posner & Weyl 2018 for the strike idea (opened), so it tests rather than originates it. The poisoning lever has a pre-2019 statement as pressure on firms: Howe & Nissenbaum (c.2017, opened) fra"
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "Card leaves cross_field empty and says the strike idea draws on labour action 'within this field'. The 2018 source explicitly transfers the labour-union strike from labour economics/industrial relations to data, and the poisoning lever comes from adversarial machine learning (Barreno et al. 2006, cited in the Data Leverage paper as the definition of data poisoning, opened via its related work) and privacy obfuscation (Brunton & Nissenbaum 2015). Suggest cross_field: 'labour relations (union strikes); adversarial ML (data poisoning)'."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued for merging into K-0267 Data as labour, since the earliest strike statements (Arrieta Ibarra et al. 2018; Posner & Weyl 2018) sit inside the data-as-labour frame. Against: the poisoning lever (AdNauseam) and conscious data contribution have nothing to do with wages, and the Data Leverage paper explicitly widens beyond the labour frame. Separate card is defensible; the boundary note should say the strike lever was born inside data-as-labour."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Axios (opened): 12 Jun 2023, thousands of subreddits went private for 48+ hours over charging for API/data access - real, but the protesters were moderators and app developers, and Reddit won. Artnet (opened): Nightshade released 18 Jan 2024, 250,000+ downloads in five days; article frames it as poisoning models trained without consent and says nothing about bargaining or licensing, so it is the poisoning lever as deterrent, not organised leverage. Missed earlier ad hoc episodes: the 2015 Reddit blackout (cited as Matias 2016 in the Data Leverage paper, not opened) and AdNauseam (about 50,000 copies before Google banned it in Jan 2017, per Howe & Nissenbaum, opened). These add ad hoc uses but no institution, so 2 stands. Scholarly extension is still essentially one team (Vincent/Hecht)."
+  }
+ },
+ "earliest_known": {
+  "originator": "Imanol Arrieta Ibarra; Leonard Goff; Diego Jimenez Hernandez; Jaron Lanier; E. Glen Weyl",
+  "date": "2018-02-21",
+  "title": "",
+  "url": "https://www.brookings.edu/blog/techtank/2018/02/21/should-we-treat-data-as-labor-lets-open-up-the-discussion/",
+  "quote": "\"Data labor unions\" can work both as a force to credibly call a powerful strike as well as to certify data quality.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Nicholas Vincent; Brent Hecht; Shilad Sen",
+  "date": "2019-05 (WWW '19, The World Wide Web Conference)",
+  "title": "\"Data Strikes\": Evaluating the Effectiveness of a New Form of Collective Action Against Technology Companies",
+  "url": "https://par.nsf.gov/biblio/10109463"
+ }
+}

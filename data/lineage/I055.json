@@ -1,0 +1,127 @@
+{
+ "idea": "I055",
+ "concept": "K-0479",
+ "name": "Middleware for dominant platforms",
+ "definition": "A mechanism in which competing third-party services, chosen by each user, rank, filter, label or moderate the content of a dominant platform using that platform's data and user base, so that curation choices are spread across many providers rather than held by the platform.",
+ "boundary": {
+  "nearest": "K-0566 Protocols, not platforms",
+  "difference": "Protocols-not-platforms replaces the platform with open protocols and many clients; middleware leaves the dominant platform in place and layers user-chosen curation services on top of it, usually by regulatory mandate or API access."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Stephen Wolfram",
+  "date": "2019-06-25",
+  "title": "Testifying at the Senate about A.I.-Selected Content on the Internet (written testimony, US Senate Commerce subcommittee hearing 'Optimizing for Engagement')",
+  "url": "https://writings.stephenwolfram.com/2019/06/testifying-at-the-senate-about-a-i-selected-content-on-the-internet/",
+  "quote": "this final ranking doesn't have to be done by the same entity that sets up the infrastructure and extracts the features",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Opened. Wolfram proposes 'a single content platform but a variety of final ranking providers' and 'constraint providers' that users choose. The name 'middleware' and the competition-policy framing come from the Stanford Working Group on Platform Scale (Fukuyama, Richman, Goel, Schaake, Katz, Melamed), report dated 2020-11-17 (https://fsi.stanford.edu/node/29114, opened; the landing page itself does not define middleware). Fukuyama's ProMarket interview of 2020-12-04 (opened) defines it as 'a piece of software that sits on top of the existing platforms'."
+ },
+ "precursors": [
+  {
+   "originator": "Ethan Zuckerman et al., MIT Center for Civic Media",
+   "date": "2017-11-16",
+   "title": "Who filters your news? Why we built gobo.social",
+   "url": "https://ethanzuckerman.com/2017/11/16/who-filters-your-news-why-we-built-gobo-social/",
+   "note": "Opened. A working third-party aggregator of Twitter and Facebook posts 'with filters you control'. A single prototype tool rather than a proposed market of competing providers. Partial."
+  },
+  {
+   "originator": "Francis Fukuyama; Barak Richman; Ashish Goel; Marietje Schaake; Roberta Katz; Douglas Melamed",
+   "date": "2020-11-17",
+   "title": "Report of the Working Group on Platform Scale",
+   "url": "https://fsi.stanford.edu/node/29114",
+   "note": "Opened (landing page). Later than Wolfram but the source of the term 'middleware' and the version most of the graph cites. Listed here as the naming statement, not an earlier one."
+  }
+ ],
+ "origin_searches": [
+  "Fukuyama Stanford working group platform scale middleware report 2020",
+  "Stephen Wolfram Senate testimony 2019 third-party \"final ranking providers\" social media",
+  "Gobo MIT Center for Civic Media 2017 user-controlled filters social media aggregator Zuckerman",
+  "Bluesky labelers custom feeds third-party moderation launch 2024 middleware"
+ ],
+ "graph_earliest": {
+  "source": "PL63 Lemley, The Contradictions of Platform Regulation",
+  "date": "2021",
+  "note": "The graph starts in 2021 with Lemley (describes) and Keller (extends, 2021-07), after Wolfram 2019 and the Stanford 2020 report that named the idea. The graph has no proposing piece."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 5,
+  "extends": 4,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Stephen Wolfram (2019)",
+   "Stanford Working Group on Platform Scale / Fukuyama et al. (2020)",
+   "Zuckerman, MIT Center for Civic Media (Gobo, 2017)",
+   "Bluesky team (stackable moderation, 2024)"
+  ],
+  "note": "Graph groups: Lemley; Keller (2 pieces, one group); Doctorow; Balkin; DiResta & Reisman = 5. Extending groups: Keller, Balkin, DiResta/Reisman = 3."
+ },
+ "adoption": [
+  {
+   "name": "Bluesky stackable moderation: third-party labelers users subscribe to (Ozone)",
+   "place": "Bluesky / AT Protocol (global)",
+   "year": "2024",
+   "url": "https://bsky.social/about/blog/03-12-2024-stackable-moderation",
+   "note": "Opened, 2024-03-12: users can 'create and subscribe to additional moderation services on top of what Bluesky requires'. Applies on a new protocol-based network, not on a dominant incumbent platform, so it sits between this idea and protocols-not-platforms."
+  },
+  {
+   "name": "Gobo social media aggregator (research prototype)",
+   "place": "MIT Media Lab, United States",
+   "year": "2017",
+   "url": "https://ethanzuckerman.com/2017/11/16/who-filters-your-news-why-we-built-gobo-social/",
+   "note": "Opened. A pilot-scale third-party filter on top of Twitter and Facebook."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Stated 2019 (Wolfram), named 2020 (Stanford group), about 7 years old. Extended in the graph by 3 independent groups (Keller, Balkin, DiResta/Reisman) with 2 more describing, plus outside groups (Wolfram, Fukuyama et al.). Practice is limited to a prototype (Gobo 2017) and Bluesky's labelers (2024) on a new network; no dominant platform has been required to open to middleware, and the design (data access, privacy, business model, per Keller) is still changing. Not 4: no adoption on a dominant platform or in law."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Wolfram quote not reopened (card says opened). Earlier candidates tested: (a) Gobo 2017 (reopened): Zuckerman builds a third-party aggregator with filter 'modules' and hopes for decentralisation, but does not propose a market of competing providers or require platforms to open up; he expects platforms will not give control and points instead to 'public-service social media platforms'. Stays a partial precursor. (b) Reisman & Riley 2022 trace the lineage to Section 230's 1996 policy of encouraging technologies that 'maximize user control over what information is received' and to the 1997 'infomediary' concept; neither is a statement of user-chosen services curating a dominant platform's content (230 concerns user-side filtering software; infomediaries manage personal data). (c) ACCESS Act ("
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty cross_field is defensible. Possible source fields (user-side content-filtering software encouraged by 47 USC 230, 1996; 'infomediary' business model, 1997, per Reisman & Riley 2022) are related but not the same mechanism; the infomediary source was not opened (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: merge with K-0566 protocols-not-platforms, since Reisman & Riley list Masnick, Wolfram, Fukuyama and Dorsey together and Bluesky (the card's main adoption) is a protocol network. But the boundary (incumbent platform stays in place and is opened to third-party curators, often by mandate) is a real design difference that the policy literature (Fukuyama, Keller) keeps. Keep separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries not reopened except Gobo (confirmed as a prototype). Missed item: the ACCESS Act (US Senate, 2019) proposed a 'delegatability' requirement letting users authorise a third party to manage their content and settings via APIs on large platforms, supported by EFF and Mozilla (per Reisman & Riley 2022; bill text not opened). A legislative proposal, not enacted, so it adds uptake but no adoption. Score 3 stands: no dominant platform is required to open to middleware."
+  }
+ },
+ "earliest_known": {
+  "originator": "Stephen Wolfram",
+  "date": "2019-06-25",
+  "title": "Testifying at the Senate about A.I.-Selected Content on the Internet (written testimony, US Senate Commerce subcommittee hearing 'Optimizing for Engagement')",
+  "url": "https://writings.stephenwolfram.com/2019/06/testifying-at-the-senate-about-a-i-selected-content-on-the-internet/",
+  "quote": "this final ranking doesn't have to be done by the same entity that sets up the infrastructure and extracts the features",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

@@ -1,0 +1,159 @@
+{
+ "idea": "I053",
+ "concept": "K-0430",
+ "name": "Opinion-mapping wiki survey with group-informed consensus (Polis)",
+ "definition": "A mechanism for large-scale consultation: participants submit short statements and vote agree, disagree or pass on others' statements; dimensionality reduction and clustering map the opinion groups, and statements are ranked by group-informed consensus (high only when every group tends to agree), surfacing common ground rather than majority positions.",
+ "boundary": {
+  "nearest": "K-0437 LLM-augmented opinion mapping",
+  "difference": "The LLM variant adds language-model summarisation, statement generation and vote imputation on top of the same mapping; this idea is the statistical mapping and cross-group consensus score without LLMs."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Christopher T. Small, Michael Bjorkegren, Timo Erkkila, Lynette Shaw, Colin Megill",
+  "date": "2021",
+  "title": "Polis: Scaling Deliberation by Mapping High Dimensional Opinion Spaces (Recerca 26(2))",
+  "url": "https://Www.Gwern.net/doc/sociology/2021-small.pdf",
+  "quote": "is highest when all groups tend to agree with a comment in question",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Opened (accepted 29 April 2021). Quote defines group-informed consensus; the paper frames it as protection against 'tyranny of the majority'. This is the earliest public statement of the full mechanism I could verify; the tool itself dates from 2012-2014 (paper: 'initially developed in 2012'; GeekWire April 2014) and was used in vTaiwan from 2015, so the consensus metric may have been in use earlier than 2021, but no earlier written statement of it was found in four searches. The paper cites Salganik and Levy's wiki surveys and says Polis fits that definition, not that it borrowed from it."
+ },
+ "precursors": [
+  {
+   "originator": "Colin Megill, Mike Bjorkegren, Chris Small (pol.is startup)",
+   "date": "2014-04-17",
+   "title": "Startup Spotlight: Polis (GeekWire)",
+   "url": "https://www.geekwire.com/2014/startup-spotlight-polis/",
+   "note": "Opened: pol.is combines polling data with 'online machine learning (neural nets, clustering, dimensionality reduction)' and interactive visualisation. Opinion mapping stated; agree/disagree voting and cross-group consensus not described."
+  },
+  {
+   "originator": "Matthew J. Salganik and Karen E. C. Levy",
+   "date": "2012-02-02",
+   "title": "Wiki surveys: Open and quantifiable social data collection (arXiv 1202.0500; PLoS ONE 2015)",
+   "url": "https://arxiv.org/abs/1202.0500",
+   "note": "Opened: survey instrument modelled on Wikipedia where respondents supply content so the survey evolves. Partial: the wiki-survey part only, no opinion clustering or consensus."
+  }
+ ],
+ "origin_searches": [
+  "pol.is Colin Megill launched 2014 opinion clustering \"pol.is\" first launch Seattle",
+  "Salganik Levy \"Wiki surveys: Open and quantifiable social data collection\" 2012 arXiv",
+  "vTaiwan Uber regulation 2015 Polis consensus outcome adopted; Bowling Green Kentucky Polis 2018 civic engagement",
+  "Polis \"group-informed consensus\" Small Bjorkegren Erkkila Shaw Megill Recerca 2021 scaling deliberation"
+ ],
+ "graph_earliest": {
+  "source": "DL51 Liz Barry, vTaiwan: Public Participation Methods on the Cyberpunk Frontier of Democracy (describes)",
+  "date": "2016-08-11",
+  "note": "The graph's earliest piece is a 2016 description of practice, earlier than the 2021 written statement of the mechanism but later than the 2012-2014 tool and the 2012 wiki-survey precursor."
+ },
+ "uptake": {
+  "by_year": {
+   "2016": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2021": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 5,
+  "extends": 1,
+  "critiques": 1,
+  "outside_author_groups": [
+   "Salganik and Levy (2012, wiki surveys precursor)",
+   "Simonite, MIT Technology Review (2017, describes)",
+   "Computational Democracy Project case studies (describes practice)"
+  ],
+  "note": "Graph groups: Barry; Small (DL08 and DL09 same lead author); Suzman; Moats and Tseng (critique of the algorithm's role); Weyl, Tang and Plurality community."
+ },
+ "adoption": [
+  {
+   "name": "vTaiwan national consultations (first test: ride-sharing/Uber, Aug 2015); government asked g0v to build a national listening process",
+   "place": "Taiwan",
+   "year": "2015",
+   "url": "https://compdemocracy.org/case-studies/2014-vtaiwan/",
+   "note": "Opened (case study by the Polis developers). MIT Technology Review (opened) adds a 2016 online alcohol sales deadlock broken with Pol.is."
+  },
+  {
+   "name": "HiveMind consultations used to help create national policy",
+   "place": "New Zealand",
+   "year": "2016",
+   "url": "https://compdemocracy.org/case-studies",
+   "note": "Opened: 2016-2019."
+  },
+  {
+   "name": "Bowling Green town hall",
+   "place": "Kentucky, USA",
+   "year": "2018",
+   "url": "https://compdemocracy.org/case-studies",
+   "note": "Opened."
+  },
+  {
+   "name": "Klimarat (Austrian Climate Council) Polis process; recommendations submitted to Parliament July 2022",
+   "place": "Austria",
+   "year": "2022",
+   "url": "https://compdemocracy.org/case-studies",
+   "note": "Opened."
+  },
+  {
+   "name": "Makati Business Club consultations backed by city mayors, government staff trained to run Polis",
+   "place": "Philippines",
+   "year": "2020",
+   "url": "https://compdemocracy.org/case-studies",
+   "note": "Opened."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Tool from 2012-2014, mechanism written up 2021; 5 author groups in the graph but only 1 extension and 1 critique (Moats and Tseng), so academic extension is thin. Adoption is broad and long-running: Taiwan since 2015, New Zealand 2016-19, Kentucky 2018, Philippines 2020, Austria 2022 (all from the developers' case-study pages, opened). Scored 4 on 10 years of use in 5+ places; not 5 because it is not codified in law or official guidance and the evidence of use comes mainly from its makers."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Three searches; the third returned only post-2021 and undated pages, none opened as earlier. MIT Technology Review, 21 Aug 2018 (opened) describes the mechanism in practice before the 2021 paper: clustering 'people who have voted similarly' and people drafting 'comments that will win votes from both sides of a divide'. This states cross-group consensus as an emergent goal, not the group-informed consensus ranking metric, so it does not displace the 2021 written statement; it does strengthen the card's caveat that the mechanism was public well before 2021. The compdemocracy group-informed-consensus page (opened) gives no introduction date or earlier source. The Polis source code (open-sourced earlier) may contain the metric before 2021; not checked (unchecked)."
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty cross_field accepted. Wiki surveys (Salganik and Levy) are cited as fitting, not borrowed; dimensionality reduction and clustering come from statistics/ML, which is a method borrowing rather than the idea. Not searched further."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (merge with bridging-based ranking, e.g. Community Notes): bridging ranking is a later generalisation and uses matrix factorisation; keeping Polis separate with the LLM variant as nearest is reasonable."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Case-study URLs not reopened. MIT Technology Review 2018 (opened, independent journalism) confirms Taiwan use and outcomes (a set of seven comments with near-universal approval), which partly answers the card's concern that evidence comes mainly from the makers. 4 stands."
+  }
+ },
+ "earliest_known": {
+  "originator": "Christopher T. Small, Michael Bjorkegren, Timo Erkkila, Lynette Shaw, Colin Megill",
+  "date": "2021",
+  "title": "Polis: Scaling Deliberation by Mapping High Dimensional Opinion Spaces (Recerca 26(2))",
+  "url": "https://Www.Gwern.net/doc/sociology/2021-small.pdf",
+  "quote": "is highest when all groups tend to agree with a comment in question",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

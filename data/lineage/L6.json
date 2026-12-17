@@ -1,0 +1,165 @@
+{
+ "idea": "L6",
+ "concept": "K-0453",
+ "name": "Equitable interoperability",
+ "definition": "A regulatory mechanism: a regulator mandates that designated platforms let rivals interoperate on qualitatively equal, non-discriminatory terms, through APIs designed by a technical committee weighted towards entrants and neutral experts and approved by the regulator, backed by licensed access and escalating penalties up to divestiture.",
+ "merges": [
+  {
+   "concept": "K-0410",
+   "decision": "keep separate",
+   "reason": "Product-targeted compelled interoperability is a court or statutory antitrust remedy with negotiated terms and judicial or arbitral backstops; equitable interoperability is ex ante regulation with an entrant-heavy committee and regulator veto. Same authors, different institutional design."
+  },
+  {
+   "concept": "K-0423",
+   "decision": "keep separate",
+   "reason": "A broad family of interoperability and data-pooling remedies; it lacks the equal-terms standard and the committee governance that define this idea."
+  }
+ ],
+ "origin": {
+  "originator": "Rep. Mary Gay Scanlon (sponsor), US House Judiciary Committee",
+  "date": "2021-06-11",
+  "title": "ACCESS Act of 2021 (H.R. 3849)",
+  "url": "https://scanlon.house.gov/UploadedFiles/ACCESS_Act_-_Bill_Text.pdf",
+  "quote": "interconnect with the platform on fair and nondiscriminatory terms (Sec. 6(c)); FTC Technical Committee with the covered platform as nonvoting advisor (Sec. 7)",
+  "cross_field": "telecommunications regulation (common-carrier interconnection)",
+  "source_field_origin": {
+   "originator": "AT&T / US Department of Justice (Kingsbury Commitment)",
+   "date": "1913",
+   "title": "AT&T interconnection requirement for independent telephone companies",
+   "url": "https://cowles.yale.edu/sites/default/files/2023-09/p1848.pdf",
+   "note": "Cited by the authors with Hush-A-Phone, Carterfone and the FCC's 1975 equipment registration programme as the precedent line; known via their citation, not opened as a primary source."
+  },
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Fiona M. Scott Morton; Gregory S. Crawford; Jacques Cremer; David Dinielli; Amelia Fletcher; Paul Heidhues; Monika Schnitzer (Digital Regulation Project, Yale Tobin Center)",
+   "date": "2021-07-13",
+   "title": "Equitable Interoperability: the 'Super Tool' of Digital Platform Governance (Policy Discussion Paper No. 4)",
+   "url": "https://tobin.yale.edu/sites/default/files/2022-11/Digital%20Regulation%20Project%20-%20Equitable%20Interoperability%20-%20Discussion%20Paper%20No%204.pdf",
+   "note": "origin before adversarial check"
+  },
+  {
+   "originator": "UK Competition and Markets Authority",
+   "date": "2017-02-02",
+   "title": "Retail Banking Market Investigation Order 2017 (Open Banking)",
+   "url": "https://assets.publishing.service.gov.uk/media/6101219cd3bf7f044ee52340/retail-banking-explanatory-note.pdf",
+   "note": "Regulator-mandated open API standards built by an Implementation Entity chaired by a CMA-approved trustee, with CMA control of governance; the authors cite Open Banking. Sector-specific, no explicit equal-terms or entrant-majority committee."
+  },
+  {
+   "originator": "Sens. Mark Warner; Josh Hawley; Richard Blumenthal",
+   "date": "2019-10-22",
+   "title": "ACCESS Act (S.2658)",
+   "url": "https://www.warner.senate.gov/public/index.cfm/2019/10/senators-introduce-bipartisan-bill-to-encourage-competition-in-social-media",
+   "note": "Would require platforms over 100m US users to 'make their services interoperable with competing communications platforms'; the press release does not show the technical committee, which the authors cite from the 2021 House version (H.R. 3849)."
+  },
+  {
+   "originator": "Michael Kades; Fiona Scott Morton",
+   "date": "2020-09-23",
+   "title": "Interoperability as a competition remedy for digital networks (Washington Center for Equitable Growth)",
+   "url": "https://equitablegrowth.org/working-papers/interoperability-as-a-competition-remedy-for-digital-networks/",
+   "note": "Mandatory interoperability by FTC rulemaking or default order; no equal-terms standard or technical committee on the page. Graph lists it as a proposing piece."
+  }
+ ],
+ "origin_searches": [
+  "ACCESS Act 2019 S.2658 Warner Hawley interoperability \"technical committee\" FTC dominant platforms nondiscriminatory",
+  "\"Equitable Interoperability\" \"Super Tool\" Digital Regulation Project Tobin Center policy discussion paper July 2021",
+  "regulator-mandated open API standard dominant firms implementation entity challengers designed CMA Open Banking order 2017 (other field: retail banking)",
+  "Followed citations in Scott Morton et al. (cowles.yale.edu p1848): AT&T 1913 interconnection, Carterfone, FCC 1975 registration, Open Banking, H.R. 3849"
+ ],
+ "graph_earliest": {
+  "source": "PL56 Kades & Scott Morton, Interoperability as a competition remedy",
+  "date": "2020-09",
+  "note": "Graph earliest is a precursor that lacks the equal-terms standard and committee governance; the full mechanism first appears in the July 2021 paper. Telecom interconnection (1913 onward) and UK Open Banking (2017) are earlier source-field and sector precedents."
+ },
+ "uptake": {
+  "by_year": {
+   "2020": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2021": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 3,
+  "extends": 1,
+  "critiques": 0,
+  "note": "Groups: Kades-Scott Morton (2020); Scott Morton et al. (2021), which overlaps through Scott Morton; Bourreau/CERRE (2022). Only one group is independent of the originators. No candidates merged."
+ },
+ "adoption": [
+  {
+   "name": "EU Digital Markets Act, Arts 6(7) and 7 (gatekeeper interoperability duties)",
+   "place": "European Union",
+   "year": "2022",
+   "url": "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-under-digital-markets-act-facilitate-development-innovative-products-2025-03-19_en",
+   "note": "Ex ante mandated interoperability for designated gatekeepers, enforced by the Commission; no entrant-heavy technical committee or licensing regime."
+  },
+  {
+   "name": "European Commission specification decisions on Apple's interoperability (connected devices; request process)",
+   "place": "European Union",
+   "year": "2025",
+   "url": "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-under-digital-markets-act-facilitate-development-innovative-products-2025-03-19_en",
+   "note": "19 March 2025: the regulator itself specifies nine iOS features and a fair, timely request process, close to the regulator-controls-the-interface element."
+  },
+  {
+   "name": "UK Open Banking (CMA Retail Banking Order)",
+   "place": "United Kingdom",
+   "year": "2017",
+   "url": "https://assets.publishing.service.gov.uk/media/6101219cd3bf7f044ee52340/retail-banking-explanatory-note.pdf",
+   "note": "Predates the idea; sector precedent for regulator-controlled API standards through an implementation entity."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Full mechanism first stated July 2021 (5.4 years ago); 3 proposing or extending pieces from 3 groups, two of which share Fiona Scott Morton, so only one independent extender (Bourreau 2022) and no critiques in the graph. Mandated interoperability is codified in the DMA (2022) and applied in the Commission's 2025 Apple specification decisions, but the idea's distinctive parts (equal-terms standard, entrant-weighted committee, licensing, escalation to divestiture) are not adopted anywhere found. Borderline 2/3; scored 2 on author breadth. | Adversarial revision: The card undercounts adoption and groups. (1) DMA Art 6(7) requires OS gatekeepers to give third parties free access to 'the same hardware and software features' their own services use - this is the equal-terms core of the idea, codified in law, not just generic mandated interoperability. (2) The Commission itself specifies the interfaces in specification decisions, with third parties consulted on draft measures: Apple (March 2025) and a second the card missed, Alphabet/Google AI services (July ",
+  "first_pass_score": 2
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The mechanism in substance was publicly stated a month earlier in US legislation, which the originating paper itself credits ('proposed in legislation in the United States'; Cowles version note 29 cites H.R. 3849). H.R. 3849, ACCESS Act of 2021, introduced 11 June 2021 by Rep. Mary Gay Scanlon and advanced by House Judiciary on 23 June 2021: dominant platforms must let competing businesses interconnect 'on fair and nondiscriminatory terms'; an FTC Technical Committee of competing businesses, advocates, academics and NIST drafts standards, with the platform holding only a nonvoting advisory sea"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Telecom interconnection as source field is plausible: the Kingsbury Commitment letter (19 Dec 1913) had AT&T let non-competing independents interconnect with its long-distance network 'under certain conditions' (Wikipedia, opened); no nondiscrimination term is shown there, so the equal-terms element is better traced to later common-carrier rules (not checked). UK Open Banking (2017) as a sector precedent unchanged (not re-opened)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued the opposite for K-0410: both concepts share PL56 and PL08 and the same lead author, and the Tobin paper presents itself as building on Kades and Scott Morton 2020, so this could be one evolving idea. But K-0410 is a court-ordered remedy scoped to a product with negotiated terms, whereas L6 is ex ante regulation with an equal-terms standard and committee; the difference in institution is real. K-0423 is a broad family. Decisions hold, though note that if the origin moves to H.R. 3849, that bill sits between the two concepts."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "The card undercounts adoption and groups. (1) DMA Art 6(7) requires OS gatekeepers to give third parties free access to 'the same hardware and software features' their own services use - this is the equal-terms core of the idea, codified in law, not just generic mandated interoperability. (2) The Commission itself specifies the interfaces in specification decisions, with third parties consulted on draft measures: Apple (March 2025) and a second the card missed, Alphabet/Google AI services (July 2026), per the Commission's DMA portal. (3) With the revised origin, H.R. 3849 (passed House Judicia"
+  }
+ },
+ "earliest_known": {
+  "originator": "Rep. Mary Gay Scanlon (sponsor), US House Judiciary Committee",
+  "date": "2021-06-11",
+  "title": "ACCESS Act of 2021 (H.R. 3849)",
+  "url": "https://scanlon.house.gov/UploadedFiles/ACCESS_Act_-_Bill_Text.pdf",
+  "quote": "interconnect with the platform on fair and nondiscriminatory terms (Sec. 6(c)); FTC Technical Committee with the covered platform as nonvoting advisor (Sec. 7)",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Fiona M. Scott Morton; Gregory S. Crawford; Jacques Cremer; David Dinielli; Amelia Fletcher; Paul Heidhues; Monika Schnitzer (Digital Regulation Project, Yale Tobin Center)",
+  "date": "2021-07-13",
+  "title": "Equitable Interoperability: the 'Super Tool' of Digital Platform Governance (Policy Discussion Paper No. 4)",
+  "url": "https://tobin.yale.edu/sites/default/files/2022-11/Digital%20Regulation%20Project%20-%20Equitable%20Interoperability%20-%20Discussion%20Paper%20No%204.pdf"
+ },
+ "boundary": {
+  "nearest": "Product-targeted compelled interoperability (I035)",
+  "difference": "Equitable interoperability is an ex ante regime with equal terms and a technical committee; compelled interoperability is a case-by-case antitrust remedy."
+ }
+}

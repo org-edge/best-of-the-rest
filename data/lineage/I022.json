@@ -1,0 +1,155 @@
+{
+ "idea": "I022",
+ "concept": "K-0511",
+ "name": "Agile modular procurement for government software",
+ "definition": "A way of contracting government software in which the agency buys development team time through small, short modular contracts (often time-and-materials with a ceiling and a statement of objectives), keeps an empowered government product owner, owns the code openly, and checks quality sprint by sprint rather than overseeing milestone deliverables.",
+ "boundary": {
+  "nearest": "K-0519 Lifecycle funding",
+  "difference": "Lifecycle (product) funding is about how a service is budgeted over time; this idea is about how development work is contracted and overseen."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "UK Cabinet Office (Francis Maude), Government ICT Strategy",
+  "date": "2011-03-30",
+  "title": "Government to save millions on ICT (Government ICT Strategy launch)",
+  "url": "https://www.gov.uk/government/news/government-to-save-millions-on-ict",
+  "quote": "move away from big bang solutions delivered by the same large suppliers to a greater number of smaller and agile projects",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "US Congress (Clinger-Cohen Act, Pub. L. 104-106, title LII, s.5202(a))",
+   "date": "1996-02-10",
+   "title": "Modular contracting for information technology (now 41 U.S.C. 2308; FAR 39.103)",
+   "url": "https://www.law.cornell.edu/uscode/text/41/2308",
+   "note": "Opened: an agency's need 'is satisfied in successive acquisitions' of 'interoperable increments'. Modular, but says nothing about agile teams, product owners or open code."
+  }
+ ],
+ "origin_searches": [
+  "Clinger-Cohen Act 1996 section 5202 \"modular contracting\" FAR 39.103 information technology successive acquisitions",
+  "TechFAR Handbook 2014 agile development contracting product owner Digital Services Playbook USDS",
+  "California Child Welfare Digital Services modular procurement agile vendor pool 2016 CWS-CARES 18F",
+  "Followed citations: 18F California post (modular contracting, agile, open source); OMB 'Contracting Guidance to Support Modular Development' 2012 (found in search listing, not opened, unverified)"
+ ],
+ "graph_earliest": {
+  "source": "DG61 Mergel, Digital Service Teams: Challenges and Recommendations for Government",
+  "date": "2017-05",
+  "note": "The graph's earliest piece is three years after TechFAR 2014 and 21 years after statutory modular contracting; the graph's proposing piece is 18F's 2020 De-risking Guide, six years after TechFAR and four after the California procurement it draws on."
+ },
+ "uptake": {
+  "by_year": {
+   "2017": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2020": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 3
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 3,
+  "extends": 2,
+  "critiques": 0,
+  "outside_author_groups": [
+   "US Congress (Clinger-Cohen modular contracting)",
+   "OMB / USDS (TechFAR, Digital Services Playbook)",
+   "California Department of Social Services / CWDS",
+   "18F state and local practice"
+  ],
+  "note": "Graph proposing/extending groups: 18F (Hopson, Hart, Jaquith et al.), New America essay collection (Bruce, Dickerson, Nitze et al.), Bafundo. Seven further pieces only describe (Mergel, Lerner, Gupta, Pahlka, Jaquith testimony, Lewis, Boots). No critiques."
+ },
+ "adoption": [
+  {
+   "name": "Modular contracting requirement (Clinger-Cohen Act s.5202; 41 U.S.C. 2308; FAR 39.103)",
+   "place": "United States (federal)",
+   "year": "1996",
+   "url": "https://www.law.cornell.edu/uscode/text/41/2308",
+   "note": "Statutory basis for the modular half of the idea."
+  },
+  {
+   "name": "TechFAR Handbook and Digital Services Playbook",
+   "place": "United States (federal)",
+   "year": "2014",
+   "url": "https://obamawhitehouse.archives.gov/blog/2014/08/11/delivering-customer-focused-government-through-smarter-it",
+   "note": "Official guidance encouraging agile development contracts within the FAR."
+  },
+  {
+   "name": "California Child Welfare Services new system: modular agile procurement",
+   "place": "California, USA",
+   "year": "2016",
+   "url": "https://18f.gsa.gov/2016/03/22/helping-california-buy-a-new-child-welfare-system",
+   "note": "Replaced a 1,500-page contract with a 10-page statement of work plus 60 pages of mandatory terms; modular contracting, agile, user-centred design and open source, with 18F support."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Modular contracting has been US law since 1996 and agile contracting official US guidance since 2014 (TechFAR), with state adoption (California 2016) and continued advocacy. The graph is thin: 1 proposes and 2 extends from 3 groups (2020-2026), 0 critiques, plus 7 describing pieces; outside groups (OMB/USDS, California CWDS, 18F practice) bring it to 5+ groups over 10+ years. Meets 4 (adopted in 2+ places over 5+ years). Not 5: the graph's own sources (Lerner 2020, Lewis 2025, Bafundo 2026) say most government software is still bought in large milestone contracts, so it is not standard practice."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Two earlier official statements found. (1) UK Cabinet Office, Government ICT Strategy, 30 Mar 2011 (press release opened): commits to 'move away from big bang solutions delivered by the same large suppliers to a greater number of smaller and agile projects' and to 'breaking down contracts into smaller, more flexible projects', with an open-source procurement toolkit. That is agile plus modular contracting, three years before TechFAR. (2) US OMB (Jordan & VanRoekel), 'Contracting Guidance to Support Modular Development' with 'Modular Approaches for Information Technology', 14 Jun 2012 (both opened): links modular contracting to 'Modular and Agile Development Methodologies', discusses time-and-materials contracts and build iterations; no product owner or open code. Precursor: Kundra's 25 Poi"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. Agile methods come from commercial software practice, but contracting for them is a public-procurement idea first stated by governments (UK 2011, US 2012). Empty is defensible."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite: lifecycle/product funding (K-0519) and agile modular procurement travel together in nearly every source (18F, Pahlka), and could be one 'buy and fund software as a product' idea. But contracting and budgeting are governed by different rules and actors, and the boundary is stated clearly. Not clearly wrong."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Card adoptions not reopened. Missed adoptions: UK Government ICT Strategy 2011 (policy) and OMB modular/agile contracting guidance 2012 (US federal guidance, two years before TechFAR). UK Digital Outcomes and Specialists framework (blog of 27 Oct 2015, opened) lets buyers procure 'teams to build and support a digital service', but the page does not mention short contracts or agile as a requirement, so it is partial. These add a second country and lengthen the record (2011-2026), confirming 4. Not 5: card's own sources say large milestone contracts still dominate."
+  }
+ },
+ "earliest_known": {
+  "originator": "UK Cabinet Office (Francis Maude), Government ICT Strategy",
+  "date": "2011-03-30",
+  "title": "Government to save millions on ICT (Government ICT Strategy launch)",
+  "url": "https://www.gov.uk/government/news/government-to-save-millions-on-ict",
+  "quote": "move away from big bang solutions delivered by the same large suppliers to a greater number of smaller and agile projects",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "US Office of Management and Budget / US Digital Service (Cobert, VanRoekel, Park)",
+  "date": "2014-08-11",
+  "title": "TechFAR Handbook (with the Digital Services Playbook): 'Delivering customer-focused government through smarter IT'",
+  "url": "https://obamawhitehouse.archives.gov/blog/2014/08/11/delivering-customer-focused-government-through-smarter-it"
+ }
+}

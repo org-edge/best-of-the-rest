@@ -1,0 +1,145 @@
+{
+ "idea": "I047",
+ "concept": "K-0464",
+ "name": "Anti-circumvention enforcement of ex ante interoperability duties",
+ "definition": "A regulatory mechanism in which the regulator actively specifies how a gatekeeper must meet a mandated interoperability duty (request process, timelines, fees, permitted security limits) and prohibits behaviour that undermines compliance, on the premise that an unpoliced duty adds little beyond antitrust.",
+ "boundary": {
+  "nearest": "K-0520 Ex ante gatekeeper regulation",
+  "difference": "Ex ante regulation sets the duties; this idea is the specification and anti-circumvention machinery that polices how they are met."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "European Commission, Proposal for a Digital Markets Act, COM(2020) 842 final, Art. 11 and Art. 7",
+  "date": "2020-12-15",
+  "title": "(see source; title not recorded by the challenger)",
+  "url": "https://www.epant.gr/files/2021/DMA_PROPOSAL.pdf",
+  "quote": "ensure that the obligations of Articles 5 and 6 are fully and effectively complied with",
+  "cross_field": "telecommunications access regulation (analogue; borrowing not documented)",
+  "revised_by": "adversarial check",
+  "cross_field_note": "The telecom analogue is stronger and more explicit than Economides 1998. Ofcom's s155 consultation on BT's undertakings (30 June 2005, opened) states the premise outright. Price controls and non-discrimination duties only partly constrain BT, and Ofcom is 'particularly concerned about discrimination in relation to non-price terms' (para 4.12), which is hard to detect because of information asymmet"
+ },
+ "precursors": [
+  {
+   "originator": "European Commission (Microsoft case)",
+   "date": "2008-02-27",
+   "title": "EUR 899 million penalty for non-compliance with the 2004 interoperability remedy",
+   "url": "https://www.infoworld.com/article/2332436/update-eu-fines-microsoft-another-1-3-billion-for-antitrust-abuse.html",
+   "note": "Opened: fine for failing to license interoperability protocols at a reasonable price; shows an antitrust interoperability remedy needing policing of fees, but within antitrust, not ex ante."
+  },
+  {
+   "originator": "Jens-Uwe Franck and Martin Peitz",
+   "date": "2023-07-10",
+   "title": "The Digital Markets Act and the Whack-A-Mole Challenge (CRC TR 224 DP 439)",
+   "url": "https://www.wiwi.uni-bonn.de/bgsepapers/boncrc/CRCTR224_2023_439.pdf",
+   "note": "Opened: Art. 13 'aims to avoid the whack-a-mole problem'; proposes an effects-based test for circumvention. An extension after the origin rather than an earlier precursor; listed here because it is outside the graph."
+  }
+ ],
+ "origin_searches": [
+  "DMA Article 6(7) specification decision Apple interoperability March 2025 request process anti-circumvention Article 13",
+  "non-price discrimination sabotage access obligations regulator must police incumbent telecom unbundling Economides 1998 \"raising rivals' costs\" interconnection",
+  "Microsoft interoperability remedy 2004 compliance monitoring trustee 2008 fine unreasonable prices interoperability information enforcement lesson",
+  "Kerber Schweitzer 2017 \"Interoperability in the Digital Economy\" JIPITEC regulator specify standards enforcement Microsoft lessons",
+  "Digital Markets Act Article 13 anti-circumvention \"shall not engage in any behaviour that undermines effective compliance\" text Regulation 2022/1925"
+ ],
+ "graph_earliest": {
+  "source": "PL16 Furman et al., Unlocking digital competition (Digital Competition Expert Panel)",
+  "date": "2019-03-13",
+  "note": "Graph's earliest is a 'describes' piece predating the DMA; its proposing piece (Colangelo and Ribera Martinez, 2024-05) postdates the DMA's Art. 13 (2022). Kerber and Schweitzer 2017 (opened) urged caution about top-down interoperability mandates, so the idea is not in that earlier work."
+ },
+ "uptake": {
+  "by_year": {
+   "2019": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 1,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   }
+  },
+  "author_groups": 6,
+  "extends": 1,
+  "critiques": 0,
+  "outside_author_groups": [
+   "EU legislators (DMA Art. 13, 2022)",
+   "Franck and Peitz (2023)",
+   "European Commission DMA team (Apple specification decisions, 2025)",
+   "Economides (1998, telecom analogue)"
+  ],
+  "note": "Graph groups: Furman et al.; Bourreau; Ribera Martinez and Colangelo (one group); Dempsey and Stasi; de Streel et al. (CERRE); Privacy International. Only one group extends or proposes; the rest describe."
+ },
+ "adoption": [
+  {
+   "name": "Digital Markets Act Art. 13 anti-circumvention and Art. 8 specification",
+   "place": "European Union",
+   "year": "2022",
+   "url": "https://www.springlex.eu/en/packages/dma/dma-regulation/article-13/",
+   "note": "Opened (documentation copy of OJ L 265, 12.10.2022)."
+  },
+  {
+   "name": "Commission specification decisions on Apple iOS interoperability (connected devices; request-based process)",
+   "place": "European Union",
+   "year": "2025",
+   "url": "https://digital-markets-act.ec.europa.eu/developer-portal/interoperability/apple-specification-proceedings-interoperability-connected-devices-and-request-based-process_en",
+   "note": "Opened: proceedings opened 19 Sept 2024, decisions effective from 19 March 2025; fix response times, appeal and conciliation steps, development timelines and reporting."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Codified in the DMA (Sept 2022) and applied in the 2025 Apple specification decisions, so beyond a pilot; but only about four years old. Graph: 1 extending and 1 proposing piece from a single group (2024), 5 describing pieces, no critiques; outside, Franck and Peitz (2023) extend it. Fewer than 3 independent extending groups, and the shape (what counts as circumvention, fees, security limits) is still being fought over (CERRE 2026, Privacy International 2026). Held at 3 because of the law and enforcement, not 4."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Same originator, earlier date. The Commission's proposal COM(2020) 842 final of 15 Dec 2020 (opened) already contains Art. 11 Anti-circumvention. The gatekeeper must ensure Arts 5 and 6 are 'fully and effectively complied with' and must not undermine compliance by contractual, commercial or technical behaviour. Art. 11(3) bars degrading conditions. Art. 7 provides for a compliance dialogue and Commission decisions specifying measures (Recital 29: measures should 'consider circumvention risks'). The specification-plus-anti-circumvention machinery was therefore public in Dec 2020, not first in Sept 2022."
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "The telecom analogue is stronger and more explicit than Economides 1998. Ofcom's s155 consultation on BT's undertakings (30 June 2005, opened) states the premise outright. Price controls and non-discrimination duties only partly constrain BT, and Ofcom is 'particularly concerned about discrimination in relation to non-price terms' (para 4.12), which is hard to detect because of information asymmetry (5.9). Competition Act enforcement would be slow (5.10). It then specifies how the access duty must be met: 'equivalence of inputs' (2.2). That is the same premise and remedy for access duties in telecoms. Cross-field should name telecom access regulation with Ofcom 2005 as source_field_origin. Borrowing by DMA drafters is still undocumented."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "I argued for merging with K-0520 ex ante gatekeeper regulation, since Art. 11 is part of the same act. The card's split (duties versus the machinery that polices them) is defensible and the literature (Franck and Peitz) treats circumvention as a distinct problem. No merge."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries not re-opened. In-field counts are thin, as the card says. If the telecom precedent is counted as an adoption of the same idea (UK 2005), a 4 could be argued, but it is a different domain and duty, so 3 stands."
+  }
+ },
+ "earliest_known": {
+  "originator": "European Commission, Proposal for a Digital Markets Act, COM(2020) 842 final, Art. 11 and Art. 7",
+  "date": "2020-12-15",
+  "title": "",
+  "url": "https://www.epant.gr/files/2021/DMA_PROPOSAL.pdf",
+  "quote": "ensure that the obligations of Articles 5 and 6 are fully and effectively complied with",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "European Parliament and Council, Digital Markets Act",
+  "date": "2022-09-14",
+  "title": "Regulation (EU) 2022/1925 (Digital Markets Act), Article 13 Anti-circumvention",
+  "url": "https://www.springlex.eu/en/packages/dma/dma-regulation/article-13/"
+ }
+}

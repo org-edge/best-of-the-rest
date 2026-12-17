@@ -1,0 +1,157 @@
+{
+ "idea": "L3",
+ "concept": "K-0385",
+ "name": "Risk-limiting audit",
+ "definition": "A post-election statistical procedure that manually inspects a random sample of a trustworthy paper record and stops only when it gives strong evidence the reported outcome is right; otherwise it escalates to a full hand count, so the chance that a wrong outcome is certified is at most a preset risk limit.",
+ "merges": [
+  {
+   "concept": "K-0399",
+   "decision": "keep separate",
+   "reason": "Evidence-based elections is the wider framework (trustworthy paper record plus compliance audit plus RLA). The RLA is one component of it, so it is not a duplicate."
+  }
+ ],
+ "origin": {
+  "originator": "Philip B. Stark",
+  "date": "2008-06",
+  "title": "Conservative Statistical Post-Election Audits (Annals of Applied Statistics 2(2):550-581; received Oct 2007)",
+  "url": "https://www.stat.berkeley.edu/~stark/Preprints/conservativeElectionAudits07.pdf",
+  "quote": "The chance is at most \u03b1 that the procedure declares that the outcome is correct",
+  "cross_field": "",
+  "source_field_origin": null
+ },
+ "precursors": [
+  {
+   "originator": "Roy G. Saltman (National Bureau of Standards)",
+   "date": "1975-03",
+   "title": "Effective Use of Computing Technology in Vote-Tallying (NBSIR 75-687; reissued as NBS SP 500-30, 1978)",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication500-30.pdf",
+   "note": "Tabulates the number of precincts to recount for detection probabilities of 0.9, 0.99 and 0.999. This is a fixed-sample check of tallies, without the sequential escalation to a full count or the risk limit. Stark 2008 cites it."
+  },
+  {
+   "originator": "Philip B. Stark",
+   "date": "2010-04-20",
+   "title": "Testimony to California State Assembly Committee on Elections and Redistricting (AB 2023)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/ab2023-assembly-20-4-10.htm",
+   "note": "Not earlier, but it is Stark's own dating. He says he developed the idea and first methods in 2007 (California Post Election Audit Standards Working Group) and ran the first six RLAs in Marin, Santa Cruz and Yolo counties in 2008-2009. The phrase 'risk-limiting' does not appear in the 2008 paper, so the term likely dates from 2008-2009."
+  }
+ ],
+ "origin_searches": [
+  "Stark 2008 \"Conservative statistical post-election audits\" Annals of Applied Statistics risk-limiting full hand count",
+  "first use of term \"risk-limiting audit\" election history origin Stark 2007 California post-election audit standards working group",
+  "Saltman 1975 \"Effective Use of Computing Technology in Vote-Tallying\" statistical sample recount ballots",
+  "Followed citations: Stark 2008 reference list (Saltman 1975, Dopp & Stenger 2006, Rivest 2006, McCarthy et al. 2008)"
+ ],
+ "graph_earliest": {
+  "source": "EI22 RLA Working Group white paper; CN212 Stark & Wagner; EI02 Lindeman & Stark",
+  "date": "2012",
+  "note": "Four years after the origin (Stark 2008, idea dated 2007 by its author). The graph has no pre-2012 pieces."
+ },
+ "uptake": {
+  "by_year": {
+   "2012": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 3
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 5,
+  "extends": 6,
+  "critiques": 0,
+  "note": "Own links only. Lead-author groups: Lindeman (RLA WG), Stark, Appel, Hasen, Glazer. Stark co-authors 5 of the 6 extending pieces, so independent groups are effectively fewer. The graph has no critiques."
+ },
+ "adoption": [
+  {
+   "name": "California AB 2023 risk-limiting audit pilot programme",
+   "place": "California, USA",
+   "year": "2010",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/RLAwhitepaper12.pdf",
+   "note": "Pilots were 'framed by a state law (AB2023, 2010)', following county pilots in 2008-2009."
+  },
+  {
+   "name": "Colorado statewide risk-limiting audit",
+   "place": "Colorado, USA",
+   "year": "2017",
+   "url": "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2017/PR20171122ElectionAudit.html",
+   "note": "The first state to complete an RLA (Nov 2017 election). The legislature ordered RLAs in 2009 (C.R.S. 1-7-515)."
+  },
+  {
+   "name": "Statutory RLA requirements in seven US states (CO, GA, MD, NV, RI, TX, VA), with Connecticut to follow",
+   "place": "USA",
+   "year": "2026",
+   "url": "https://mapresearch.org/wp-content/uploads/2026/02/citations-risk-limiting-audits.pdf",
+   "note": "Statute citations, e.g. Va. Code 24.2-671.1, R.I. Gen. Laws 17-19-37.4, Ga. Code 21-2-498, NRS 293.394. Maryland and Texas laws are from 2025. Connecticut runs a pilot in 2026 and requires RLAs from 2027."
+  }
+ ],
+ "maturity": {
+  "score": 5,
+  "rationale": "RLAs are codified in statute in seven US states (MAP, June 2026), have run statewide since Colorado 2017 after California pilots from 2008-2010, and the National Academies 2018 report endorses them (graph EI16). Recent graph work (Stylish RLAs 2023, Stark 2024) refines the method rather than changing it. Caveat: the graph's author base is narrow (5 lead-author groups over 2012-2024, Stark on 5 of 6 extends, no critiques), so the 5 rests on legal codification, not breadth of literature."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Stark 2008 does state the idea. The opened PDF has 'The chance is at most \u03b1 that the procedure declares that the outcome is correct' (when a full hand count would find otherwise), and it escalates stage by stage until the outcome is confirmed or every precinct is hand-tallied. Closest earlier challenger: Howard Stanislevic, 'Random Auditing of E-Voting Systems: How Much is Enough?' (VoteTrustUSA, 9 Aug 2006, hosted by NIST). It sizes the sample for a confidence of detecting outcome-changing miscount, and step 9 says escalation 'should be repeated until the outcome is certain, up to and includi"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card claims no borrowing. A structural analogue exists in industrial acceptance sampling with rectifying inspection (sample a lot; rejected lots get 100% inspection; consumer's risk bounded). Dopp 2009 notes only that 'Fixed rate audits are commonly used in manufacturing'. I found no source showing RLA was borrowed from quality control, so the claim stands. The link is unchecked beyond one search."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Arguing the opposite: K-0399 shares 9 of L3's 13 graph links, and its description ends in 'statistical audits with a statutory risk limit', so the graph treats the two almost as one. In substance, though, evidence-based elections adds requirements (trustworthy paper record, compliance audit of custody) that an RLA presupposes but does not contain, and RLAs are run without the full framework (e.g. Colorado). Keep separate is right. The heavy link overlap means the two cards' uptake counts are not independent."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Counts match the graph (6 extends; lead groups Lindeman, Stark, Appel, Hasen, Glazer; no critiques), with the card's own caveat that Stark co-authors 5 of the 6. Adoption entries opened: Colorado SoS press release (22 Nov 2017) confirms 'the first state to complete' an RLA. The MAP citations PDF ('No updates required since June 5, 2026') confirms statutory RLA requirements in CO, GA, MD (HB 426, 2025), NV, RI, TX (SB 827, 2025) and VA, with Connecticut piloting in 2026 and requiring RLAs from 2027. It also lists permissive statutes (CA, OR, WA, OH manual) and pilots (IN, MI, NJ, PA), which the"
+  }
+ },
+ "earliest_known": {
+  "originator": "Philip B. Stark",
+  "date": "2008-06",
+  "title": "Conservative Statistical Post-Election Audits (Annals of Applied Statistics 2(2):550-581; received Oct 2007)",
+  "url": "https://www.stat.berkeley.edu/~stark/Preprints/conservativeElectionAudits07.pdf",
+  "quote": "The chance is at most \u03b1 that the procedure declares that the outcome is correct",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null,
+ "boundary": {
+  "nearest": "Evidence-based elections (I009)",
+  "difference": "A risk-limiting audit is one statistical check; evidence-based elections is the wider process that also requires a trustworthy paper record and a compliance audit."
+ }
+}

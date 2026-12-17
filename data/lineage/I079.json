@@ -1,0 +1,150 @@
+{
+ "idea": "I079",
+ "concept": "K-0008",
+ "name": "DPI sequencing (ID, then G2P payments, then registries and data exchange)",
+ "definition": "A design method for rolling out digital public infrastructure in a fixed order: first an inclusive foundational identity, then a payment rail whose early volume comes from government-to-person (G2P) transfers into ID-linked accounts, and only then social registries and a consented data-exchange layer.",
+ "boundary": {
+  "nearest": "K-0036 Rights-first sequencing for biometric ID",
+  "difference": "Rights-first sequencing orders legal preconditions (data protection, oversight, redress) before an ID system is built; this idea orders the technical building blocks themselves (ID, payments, data exchange) and says G2P flows should seed the payment rail."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Alan Gelb and Julia Clark (Center for Global Development), as reported by CGD",
+  "date": "2013-01-28",
+  "title": "Identification for Development: The Biometrics Revolution (CGD blog/podcast on WP 315)",
+  "url": "https://www.cgdev.org/blog/biometrics-revolution-alan-gelb-and-julia-clark",
+  "quote": "With no official identity, you can't access government services.",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Alan Gelb and Julia Clark (Center for Global Development)",
+   "date": "2013",
+   "title": "Identification for Development: The Biometrics Revolution (CGD Working Paper 315)",
+   "url": "https://www.cgdev.org/blog/biometrics-revolution-alan-gelb-and-julia-clark",
+   "note": "Surfaced in search as the early case for ID as a base for transfers and payments; not opened in this pass (unverified)."
+  },
+  {
+   "originator": "Kabir Kumar and Sanjay Jain (World Economic Forum)",
+   "date": "2016-03-15",
+   "title": "How India can close its digital divide",
+   "url": "https://weforum.org/stories/2016/03/how-india-can-close-its-digital-divide",
+   "note": "Opened. Lists India Stack layers identity, paperless, cashless, consent (data) in that order, but as architecture layers, not a rollout sequence; no G2P seeding. Later than the origin; recorded as a partial statement."
+  }
+ ],
+ "origin_searches": [
+  "sequencing digital public infrastructure identity first then government-to-person payments then data exchange origin",
+  "Nilekani identity, payments, data India Stack layers sequencing JAM trinity Jan Dhan Aadhaar Mobile 2014 Economic Survey",
+  "Gelb Clark 2013 Identification for Development biometrics revolution payments social transfers identification first",
+  "Economic Survey 2014-15 chapter 3 JAM Number Trinity Wiping every tear from every eye pdf",
+  "\"digital public infrastructure\" \"sequencing\" \"start with identity\" payments G2P registries data exchange countries should first",
+  "Opened: Gates Foundation DPI explainer (2023; says no set order, systems should exist simultaneously) and Cade & Homovich SIPA/WEF capstone (2025; argues data exchange, then ID, then payments)"
+ ],
+ "graph_earliest": {
+  "source": "DX26 ID4D Country Diagnostic: Sierra Leone (World Bank)",
+  "date": "2016",
+  "note": "About a year after the partial origin (Economic Survey, Feb 2015). The graph's only proposing piece (S01) is from 2026."
+ },
+ "uptake": {
+  "by_year": {
+   "2016": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 1,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 3,
+  "proposes": 1,
+  "extends": 2,
+  "critiques": 0,
+  "graph_author_groups": "World Bank ID4D (Safdar); H Heuristics; Kilbane (UNDP/India G20 playbook is describes only)",
+  "outside_author_groups": [
+   "Government of India Ministry of Finance (Economic Survey 2014-15)",
+   "Kumar & Jain (WEF 2016)",
+   "Gates Foundation (Hong 2023; no fixed order)",
+   "Cade & Homovich (Columbia SIPA for WEF 2025; contrary order: data exchange, ID, payments)",
+   "World Bank ID4D / G2Px programmes"
+  ],
+  "note": "Outside, the sequence is contested: Gates (2023) says there is no set order and the three systems should exist together; Cade & Homovich (2025) say traditional successes went data exchange, then ID, then payments, and cite Kenya and Brazil as payments-first."
+ },
+ "adoption": [
+  {
+   "name": "JAM (Jan Dhan-Aadhaar-Mobile) and Direct Benefit Transfer",
+   "place": "India",
+   "year": "2015",
+   "url": "https://www.indiabudget.gov.in/budget2015-2016/es2014-15/echapvol1-03.pdf",
+   "note": "Official policy linking Aadhaar to bank accounts as the base for subsidy transfers; this is the ID -> G2P stage. The later data-exchange stage was not verified from an opened source in this pass."
+  },
+  {
+   "name": "Fayda digital ID with G2Px-supported digital payments",
+   "place": "Ethiopia",
+   "year": "2025",
+   "url": "https://www.worldbank.org/en/results/2026/05/06/global-digital-public-infrastructure-program",
+   "note": "36.6 million registered on Fayda ID; 1.3 million households moved to digital payments. The page does not describe an order of rollout."
+  },
+  {
+   "name": "PhilSys national ID with bank account opening and digital benefit processing",
+   "place": "Philippines",
+   "year": "2026",
+   "url": "https://www.worldbank.org/en/results/2026/05/06/global-digital-public-infrastructure-program",
+   "note": "80 million enrolled in PhilSys, 8 million new bank accounts; benefit processing cut from four days to one. No explicit sequencing stated."
+  },
+  {
+   "name": "National Identity Number with National Social Safety Net cash transfers",
+   "place": "Nigeria",
+   "year": "2026",
+   "url": "https://www.worldbank.org/en/results/2026/05/06/global-digital-public-infrastructure-program",
+   "note": "Over 100 million NINs; over 8 million households supported. Pairs ID with G2P but does not show the data-exchange stage."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "Graph: 1 proposes (2026) and 2 extends (2016, 2026) from 3 author groups; the full three-stage sequence is first stated explicitly in the graph in 2026. Outside: only the ID -> G2P step has an official statement (India Economic Survey, 2015) and a practice record (India JAM/DBT; World Bank-supported ID plus G2P in Ethiopia, Philippines, Nigeria), but none of the opened sources prescribes the full order, and two (Gates 2023; Cade & Homovich 2025) reject a fixed ID-first order. A partly used, contested design heuristic rather than an established method."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The card's own origin is only partial (ID -> G2P step), and that partial step has earlier statements than the Economic Survey (Feb 2015). (1) CGD, 28 Jan 2013, reporting Gelb & Clark: post-earthquake Haiti might have gone much better if survivors had first been issued biometric ID and then given direct transfers (ID first, then G2P; conditional example; WP 315 itself not opened). (2) Government of India launched Direct Benefit Transfer on 1 Jan 2013, with enrolment requiring a bank account and an Aadhaar (Wikipedia, opened), i.e. ID-linked accounts for G2P in practice two years before the Survey. (3) CGAP/DFID 'Banking the Poor via G2P Payments' (press release 2 Feb 2010) states the G2P-seeding half: government payments could kick-start financial inclusion, 'the potential to use these paym"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. The G2P-seeding component comes from the financial-inclusion / microfinance field (CGAP 2010), which is arguably a cross-field source; suggest noting 'financial inclusion (CGAP, 2010)' as source field for the payments step. Otherwise no cross-field origin found."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: merge with K-0036 rights-first sequencing, since both prescribe a rollout order for ID-based DPI. Rejected: K-0036 orders legal safeguards before ID, this orders technical layers; they are complementary, not the same idea. Also K-0040 (central bank payment rail) is a component, not a duplicate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Score 2 upheld. Minor correction: the India adoption year should be 2013 (DBT launch 1 Jan 2013, 20 districts, Aadhaar plus bank account required; Wikipedia notes only 1 district managed the rollout at first), with JAM framing in 2015. Ethiopia/Philippines/Nigeria World Bank page not reopened (unchecked); as the card says, they show ID + G2P, not the ordered sequence. The full order is still contested (Rockefeller/Co-Develop 2021: no fixed order)."
+  }
+ },
+ "earliest_known": {
+  "originator": "Alan Gelb and Julia Clark (Center for Global Development), as reported by CGD",
+  "date": "2013-01-28",
+  "title": "Identification for Development: The Biometrics Revolution (CGD blog/podcast on WP 315)",
+  "url": "https://www.cgdev.org/blog/biometrics-revolution-alan-gelb-and-julia-clark",
+  "quote": "With no official identity, you can't access government services.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Government of India, Ministry of Finance (Economic Survey 2014-15, Chief Economic Adviser Arvind Subramanian), JAM Number Trinity chapter",
+  "date": "2015-02-27",
+  "title": "Economic Survey 2014-15, Vol. 1, Ch. 3: Wiping Every Tear from Every Eye: The JAM Number Trinity Solution",
+  "url": "https://www.indiabudget.gov.in/budget2015-2016/es2014-15/echapvol1-03.pdf"
+ }
+}

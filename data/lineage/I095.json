@@ -1,0 +1,133 @@
+{
+ "idea": "I095",
+ "concept": "K-0438",
+ "name": "Automated online deliberation at scale (deliberative voters)",
+ "definition": "A mechanism for scaling Deliberative Polling: small groups deliberate by video with software instead of a human moderator. The software runs a speaking queue and timed agenda, nudges quiet participants, flags incivility and has the group poll itself on moving on. The aim is to run many groups at once so that deliberation can reach mass publics before elections and produce more 'deliberative voters'.",
+ "boundary": {
+  "nearest": "K-0369 Deliberative Polling (in-person, human-moderated version it extends)",
+  "difference": "Deliberative Polling uses a random-sample mini-public with trained human moderators, meeting face to face; this idea replaces the moderator with an automated platform so the format can run online at scale, and targets the mass electorate rather than a representative microcosm. Unlike LLM opinion mapping (K-0437), participants still talk in real time in small groups."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Stanford Deliberative Democracy Lab and Crowdsourced Democracy Team (Fishkin, Siu, Goel et al.), reported by Stanford HAI",
+  "date": "2020-02-06",
+  "title": "A Moderator ChatBot for Civic Discourse (Stanford HAI news)",
+  "url": "https://hai.stanford.edu/news/moderator-chatbot-civic-discourse",
+  "quote": "The goal, in our dreams, is to have hundreds of thousands of groups all deliberating at the same time.",
+  "cross_field": "",
+  "source_field_origin": null,
+  "note": "Earliest public statement found of the automated moderator (speaking queue with 45-second turns, timed agenda, nudges, Perspective API toxicity checks with peer polling) together with the mass-scale aim. AI work funded by a 2018 HAI seed grant; the article does not tie it to elections. The explicit 'deliberative voters' claim for elections comes in Fishkin et al. (published online 3 Jan 2025), drawing on America in One Room: Climate and Energy (2021). No earlier peer-reviewed platform paper was opened."
+ },
+ "precursors": [
+  {
+   "originator": "Bruce Ackerman and James S. Fishkin",
+   "date": "2002",
+   "title": "Deliberation Day (Yale faculty scholarship; book 2004/2005)",
+   "url": "https://openyls.law.yale.edu/entities/publication/2cc32ca6-42b3-49a1-9b6a-872a68bb7e25",
+   "note": "Opened: 'Deliberation Day - a new national holiday. It will be held one week before major national elections.' This is mass deliberation before elections, but face to face with human moderators. The year 2002 comes from the Wikipedia reference list; the Yale page shows no year."
+  }
+ ],
+ "origin_searches": [
+  "Stanford Online Deliberation Platform automated moderator speaking queue nudges first described Fishkin Lerner Siu Goel paper",
+  "Ackerman Fishkin \"Deliberation Day\" national holiday before presidential elections citizens deliberate small groups 2002",
+  "\"Scaling Dialogue for Democracy\" automated deliberation \"deliberative voters\" Fishkin Bolotnyy Lerner Siu Bradburn",
+  "Followed citations in Fishkin et al. 2025 to Ackerman & Fishkin, Deliberation Day (2004)"
+ ],
+ "graph_earliest": {
+  "source": "DL56 Fishkin, Siu, Diamond, Bradburn, Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on 'America in One Room'",
+  "date": "2021-07-27",
+  "note": "About 17 months after the HAI description of the automated platform (Feb 2020) and about 19 years after Deliberation Day (2002)."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 3,
+  "proposes": 1,
+  "extends": 1,
+  "critiques": 0,
+  "graph_author_groups": "Fishkin/Siu et al. (Stanford, DL56 and DL07 counted as one group); Landemore; Revel",
+  "outside_author_groups": [
+   "Stanford HAI / Crowdsourced Democracy Team (Goel)",
+   "Ackerman (Deliberation Day)",
+   "Taiwan Ministry of Digital Affairs"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "America in One Room: Climate and Energy (AI-assisted Stanford Online Deliberation Platform)",
+   "place": "United States",
+   "year": "2021",
+   "url": "https://www.cambridge.org/core/product/969F1ECDAE76F682F1E61550DEDD891D/core-reader",
+   "note": "About 1,000 participants in 104 automated small groups (Sept 2021), with a follow-up in Oct 2022 before the midterms. The authors call it the largest Deliberative Poll to that date."
+  },
+  {
+   "name": "Online citizen deliberative assembly on AI and information integrity (Alignment Assemblies)",
+   "place": "Taiwan",
+   "year": "2024",
+   "url": "https://moda.gov.tw/en/major-policies/alignment-assemblies/2024-deliberative-assembly/1521",
+   "note": "Held 23 Mar 2024 by the Ministry of Digital Affairs on the platform built by Stanford's Deliberative Democracy Lab and Crowdsourced Democracy team, with automated speaking-time management. Stratified random sample (mini-public), not a mass public."
+  },
+  {
+   "name": "Stanford Online Deliberation Platform deployments",
+   "place": "40+ countries, including national Deliberative Polls in Chile, Canada and the US",
+   "year": "2026",
+   "url": "https://deliberation.stanford.edu/tools-resources/online-deliberation-platform",
+   "note": "As of fall 2026: over 50,000 unique users and 100,000 hours of deliberation in 40+ languages."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "The automated platform is in real use: about 1,000 participants in America in One Room 2021, a Taiwan government assembly in 2024, and 40+ countries with over 50,000 users by 2026. But the graph has only 3 groups (Fishkin's team proposing and describing, Landemore extending, Revel describing), and the defining aim of reaching mass publics before elections rests on one study (Fishkin et al. 2025). It is still a large mini-public, not a mass-scale deployment. Score: 3."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Re-opened HAI (6 Feb 2020): quote verified. The page says the work came from a 2018 HAI seed grant, had been used in classrooms, and was due to go live in Japan in Spring 2020; it gives no earlier public description. Fishkin's 'Democracy When the People Are Thinking' (lecture 27 Apr 2018, Proc. APS June 2019) speaks of 'some scaled-up institution of mass deliberation' but only with trained human moderators, and has no automated platform. The Stanford ODP page gives no first-pilot date. Not checked (quota): Stanford Brown Institute 2020-21 Magic Grant 'Self-Moderating Online Focus Groups and Deliberation', and Gelauff et al. 'Achieving parity with human moderators' (chapter). Either could hold an earlier description, though the grant is probably later. Only two searches run, so this is part"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim. Not tested (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite case: this could be an implementation variant of K-0369 Deliberative Polling, since the method and sampling are unchanged. The mass-electorate aim and moderator replacement are distinct enough to keep it separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Stanford ODP page re-opened: 'over 50,000 unique users', 'over 100,000 hours', '40+ countries, including for national Deliberative Polling events in Chile, Canada, and the United States', as of fall 2026. It describes no election-specific mass deployment. The Taiwan and America in One Room entries were not re-opened. Score 3 stands."
+  }
+ },
+ "earliest_known": {
+  "originator": "Stanford Deliberative Democracy Lab and Crowdsourced Democracy Team (Fishkin, Siu, Goel et al.), reported by Stanford HAI",
+  "date": "2020-02-06",
+  "title": "A Moderator ChatBot for Civic Discourse (Stanford HAI news)",
+  "url": "https://hai.stanford.edu/news/moderator-chatbot-civic-discourse",
+  "quote": "The goal, in our dreams, is to have hundreds of thousands of groups all deliberating at the same time.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

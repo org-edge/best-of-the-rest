@@ -1,0 +1,138 @@
+{
+ "idea": "I075",
+ "concept": "K-0566",
+ "name": "Protocols, not platforms",
+ "definition": "A design method for social media: put the shared layer (identity, posts, social graph, user data) on open protocols, so many competing clients, feeds and moderation services can be built on top and users can switch between them, moving control of speech from one firm to users and third parties.",
+ "boundary": {
+  "nearest": "K-0479 Middleware for dominant platforms",
+  "difference": "Middleware adds third-party filtering on top of existing proprietary platforms; protocols-not-platforms replaces the platform with an open protocol, so no single firm owns the data layer at all."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Mike Masnick (Techdirt; byline not visible in fetched copy)",
+  "date": "2015-07-17",
+  "title": "(see source; title not recorded by the challenger)",
+  "url": "https://www.techdirt.com/2015/07/17/protocols-instead-platforms-rethinking-reddit-twitter-moderation-free-speech/",
+  "quote": "individuals effectively get to choose whose filtering and discoverability system they prefer.",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Scott Hanselman",
+   "date": "2008-05-02",
+   "title": "RFC: OpenTweets - Why is Microblogging centralized?",
+   "url": "https://www.hanselman.com/blog/rfc-opentweets-why-is-microblogging-centralized",
+   "note": "Opened. 'I propose that we distribute Twitter into generalized spec for microblogging'. Architecture only (resilience, decentralisation); no moderation or speech argument."
+  },
+  {
+   "originator": "Anil Dash",
+   "date": "2009-12-18",
+   "title": "The Twitter API is Finished",
+   "url": "https://anildash.com/2009/12/18/the-twitter-api-is-finished/",
+   "note": "Opened. Describes Twitter's API becoming a de facto industry standard implemented by other services - protocol-like, not a proposal about control or moderation."
+  },
+  {
+   "originator": "W3C Social Web Incubator Group (eds. Harry Halpin; Mischa Tuffield)",
+   "date": "2010-12-06",
+   "title": "A Standards-based, Open and Privacy-aware Social Web (W3C Incubator Group Report)",
+   "url": "https://www.w3.org/2005/Incubator/socialweb/XGR-socialweb-20101206/",
+   "note": "Opened. Calls for open, royalty-free, decentralised social web standards and user control of data. Partial: no framing of moderation moving to users and third parties."
+  }
+ ],
+ "origin_searches": [
+  "Masnick \"protocols, not platforms\" earlier Techdirt post protocols instead of platforms social media decentralized before 2019",
+  "\"federated social web\" 2010 open protocol decentralized social network Prodromou OStatus StatusNet Twitter alternative many clients",
+  "\"Twitter should be a protocol\" OR \"Twitter as a protocol\" 2008 2009 blog open protocol many clients Dave Winer"
+ ],
+ "graph_earliest": {
+  "source": "PL53 Zvi Mowshowitz, Counterfactuals about Social Media",
+  "date": "2019-04-22",
+  "note": "Graph's earliest is four months before Masnick's essay (unverified, could not open). The protocol architecture goes back to 2008-2010 (Hanselman; W3C federated social web), which the graph misses."
+ },
+ "uptake": {
+  "by_year": {
+   "2019": {
+    "proposes": 2,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 5,
+  "extends": 2,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Hanselman (2008)",
+   "W3C Social Web Incubator Group (2010)",
+   "Twitter / Jack Dorsey (Bluesky funding, 2019)",
+   "Kleppmann; Graber et al., Bluesky Social PBC (AT Protocol, 2024)"
+  ],
+  "note": "Graph groups: Mowshowitz; Masnick; Yarvin; Doctorow; Keller = 5."
+ },
+ "adoption": [
+  {
+   "name": "Twitter funds 'Bluesky', an open decentralised standard for social media, building on Masnick's thinking",
+   "place": "Twitter, USA",
+   "year": "2019",
+   "url": "https://siliconangle.com/2019/12/11/twitter-says-will-fund-open-decentralized-social-network-standard",
+   "note": "Opened. Announced 11 Dec 2019; article says the move 'builds on thinking by Mike Masnick'."
+  },
+  {
+   "name": "Bluesky and the AT Protocol: third-party labelers (moderation services) and custom feed generators chosen by users",
+   "place": "Bluesky Social PBC (global)",
+   "year": "2023",
+   "url": "https://arxiv.org/html/2402.03239v2",
+   "note": "Opened. Private beta Feb 2023; about 10 million users by Oct 2024; 'tens of thousands of custom feeds'; cites Masnick."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "first_pass_score": 3,
+  "rationale": "Named 2019 (7 years), with protocol precursors from 2008-2010. Graph: 2 proposing and 2 extending pieces across 5 author groups 2019-2022; outside, Bluesky/AT Protocol (Kleppmann, Graber et al.) builds it at scale (about 10M users by 2024) after Twitter's 2019 funding. But adoption I could verify is one lineage (Bluesky), the design (composable moderation, data portability) is still changing, and no law or standard mandates it. Not 4: only one verified adopter in practice. | Adversarial revision: The card says 'only one verified adopter' (Bluesky) and 'no law or standard'. That misses ActivityPub: a W3C Recommendation since 23 Jan 2018, described by W3C as 'a decentralized social networking protocol' (opened). Per Wikipedia (opened; secondary), it is implemented by Mastodon (2017, about 8.7M users), Meta's Threads (2023; ActivityPub crossposting from 2024, two-way support still incomplete in 2025), Flipboard (2023) and WordPress (2023). Federated instances give moderation to many operators and users pick clients and servers - the idea in practice, with multiple independent adopters and"
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The same idea, with the same moderation/free-speech framing, appears on Techdirt four years before the Knight essay: 'Protocols Instead Of Platforms: Rethinking Reddit, Twitter, Moderation And Free Speech', URL dated 17 Jul 2015 (opened). It proposes splitting services into 'a protocol for the expression, which was open and distributed', with companies competing on filtering and discovery so that 'individuals effectively get to choose whose filtering and discoverability system they prefer'. That is the card's definition, including moderation moving to users and third parties. The fetched page did not show a byline; Techdirt files it in its protocols-not-platforms series and it is almost certainly Masnick, but authorship is not verified. The post itself says 'plenty of people have discussed"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty is defensible. The protocol idea comes from internet architecture (email, Usenet, RSS), which is arguably another field (network engineering); the 2015 post does not cite a specific source there, so I cannot name a source-field origin. Unchecked beyond this."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued for merging with K-0479 Middleware: the 2015 post keeps companies as filtering/discovery layers over an open expression protocol, which is close to middleware. Against: middleware leaves the proprietary data layer in place, protocols-not-platforms removes it. The distinction in the card holds."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "The card says 'only one verified adopter' (Bluesky) and 'no law or standard'. That misses ActivityPub: a W3C Recommendation since 23 Jan 2018, described by W3C as 'a decentralized social networking protocol' (opened). Per Wikipedia (opened; secondary), it is implemented by Mastodon (2017, about 8.7M users), Meta's Threads (2023; ActivityPub crossposting from 2024, two-way support still incomplete in 2025), Flipboard (2023) and WordPress (2023). Federated instances give moderation to many operators and users pick clients and servers - the idea in practice, with multiple independent adopters and an international standard, alongside Bluesky/AT Protocol. Not 5: no law mandates it, Threads' support is partial, and the largest platforms remain closed. ActivityPub's lineage is the W3C federated s"
+  }
+ },
+ "earliest_known": {
+  "originator": "Mike Masnick (Techdirt; byline not visible in fetched copy)",
+  "date": "2015-07-17",
+  "title": "",
+  "url": "https://www.techdirt.com/2015/07/17/protocols-instead-platforms-rethinking-reddit-twitter-moderation-free-speech/",
+  "quote": "individuals effectively get to choose whose filtering and discoverability system they prefer.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Mike Masnick",
+  "date": "2019-08-21",
+  "title": "Protocols, Not Platforms: A Technological Approach to Free Speech (Knight First Amendment Institute)",
+  "url": "https://knightcolumbia.org/content/protocols-not-platforms-a-technological-approach-to-free-speech"
+ }
+}

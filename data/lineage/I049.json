@@ -1,0 +1,137 @@
+{
+ "idea": "I049",
+ "concept": "K-0080",
+ "name": "Maximally fair panel selection (LEXIMIN)",
+ "definition": "A selection mechanism for citizens' assemblies: compute a probability distribution over all panels that meet the demographic quotas so that individual selection probabilities are as equal as possible (maximise the lowest probability, then the next, and so on), then draw one panel from it.",
+ "boundary": {
+  "nearest": "K-0001 Representative deliberative process",
+  "difference": "The deliberative process is the whole institution (recruitment, deliberation, recommendations); LEXIMIN is only the algorithm that draws the panel from the volunteer pool under quotas."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Bailey Flanigan, Paul Goelz, Anupam Gupta, Brett Hennig, Ariel D. Procaccia",
+  "date": "2021-08-04",
+  "title": "Fair algorithms for selecting citizens' assemblies (Nature 596)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/",
+  "quote": "LEXIMIN optimizes the well-established fairness measure leximin ... is optimized by maximizing the lowest selection probability, and then breaking ties",
+  "cross_field": "fair division / computational social choice",
+  "source_field_origin": {
+   "originator": "David Kurokawa, Ariel D. Procaccia, Nisarg Shah",
+   "date": "2015-06",
+   "title": "Leximin Allocations in the Real World (ACM EC'15)",
+   "url": "https://www.cs.cmu.edu/~dkurokaw/publications/leximin.pdf",
+   "quote": "Informally, the leximin mechanism first maximizes the minimum utility that any agent achieves."
+  },
+  "quote_note": "Opened. Nature paper received 15 Jan 2021, published 4 Aug 2021; the quote is two fragments from the same passage. Leximin itself comes from fair division (paper cites Moulin 2004 and Kurokawa, Procaccia and Shah 2015/2018); the application to panel selection probabilities is new here."
+ },
+ "precursors": [
+  {
+   "originator": "Bailey Flanigan, Paul Goelz, Anupam Gupta, Ariel Procaccia",
+   "date": "2020-06-18",
+   "title": "Neutralizing Self-Selection Bias in Sampling for Sortition (NeurIPS 2020)",
+   "url": "https://arxiv.org/abs/2006.10498",
+   "note": "Opened: develops 'a sampling algorithm that restores close-to-equal representation probabilities for all agents' (population-level fairness), not yet leximin over quota-feasible panels."
+  },
+  {
+   "originator": "David Kurokawa, Ariel D. Procaccia, Nisarg Shah",
+   "date": "2015-06",
+   "title": "Leximin Allocations in the Real World",
+   "url": "https://www.cs.cmu.edu/~dkurokaw/publications/leximin.pdf",
+   "note": "Opened: leximin mechanism for allocating classrooms to charter schools; the source-field statement of the fairness objective."
+  }
+ ],
+ "origin_searches": [
+  "Flanigan Goelz Gupta Hennig Procaccia leximin citizens' assembly selection arXiv 2020",
+  "\"Leximin allocations in the real world\" Kurokawa Procaccia Shah 2015 Spliddit",
+  "Sortition Foundation leximin algorithm adopted citizens' assembly selection panelot \"selection algorithm\" used by",
+  "sortition stratified random selection equal selection probability quotas algorithm before 2020 \"selection probabilities\" panel sortition foundation stratification"
+ ],
+ "graph_earliest": {
+  "source": "ST15 Flanigan, Kehne, Procaccia, Fair Sortition Made Transparent; SE05 Procaccia series",
+  "date": "2021-05",
+  "note": "The graph's earliest pieces (May 2021) are follow-ons that predate the Nature publication date but postdate its submission (Jan 2021); the proposing piece DP51 is the origin itself. The 2020 NeurIPS precursor is not in the graph."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 1,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 3,
+  "extends": 3,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Gabriel de Azevedo and Paul Goelz (Cornell), Maximally Random Sortition, arXiv 2604.02712 (2026; Goelz is an original co-author)"
+  ],
+  "note": "Graph lead-author groups: Flanigan (DP51, ST15), Procaccia (SE05, ST17), Ebadian/Shah (ST16), plus describer Harrison (Yale ISPS). All extending work comes from one research network around Procaccia; no critiques in the graph."
+ },
+ "adoption": [
+  {
+   "name": "Sortition Foundation panel selection (replaced its LEGACY algorithm with LEXIMIN; 40+ panels by June 2021)",
+   "place": "United Kingdom",
+   "year": "2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/",
+   "note": "Opened (Nature paper)."
+  },
+  {
+   "name": "Danish Board of Technology, Nexus, of by for*, Cascadia, Particitiz (reported users of LEXIMIN)",
+   "place": "Denmark, Germany, USA, Belgium",
+   "year": "2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/",
+   "note": "Opened (Nature paper lists the organisations)."
+  },
+  {
+   "name": "panelot.org public tool; 92 real instances from 8 organisations incl. MASS LBP (Canada) and newDemocracy Foundation (Australia)",
+   "place": "International",
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2604.02712",
+   "note": "Opened: authors state the Flanigan et al. algorithms 'are now widely used in practice, through an open-source tool and panelot.org'."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated 2021 (2020 precursor), borrowed from fair division (2015). Graph: 1 proposing and 3 extending pieces 2021-2022, about 3 lead-author groups but all one Procaccia network; no critiques. Adoption is the strong side: Sortition Foundation (40+ panels by 2021) and five other organisations in four countries, and 8 organisations including Canadian and Australian practitioners by 2026 via panelot.org. Not 5: not codified in law or official guidance, and the objective is still being revised (transparency, maximum-entropy variants)."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "No earlier statement of leximin (or maximin) over quota-feasible panels found. Nature paper reopened: received 15 Jan 2021, published 4 Aug 2021; the leximin definition is as quoted. Its prior work on panel selection (refs 27, 28) reconciles equal probabilities with representativeness but, per the paper, does not maximise the minimum probability. Searches did not turn up a pre-2021 arXiv version. Closest older analogue found is survey-sampling 'controlled selection' (Goodman and Kish 1950): choosing among preferred combinations of units 'while maintaining the assigned probability for each unit' (quoted via Statistics Canada, Survey Methodology 2014, opened). That is a probability distribution over constrained samples with fixed marginals, but it fixes the probabilities beforehand rather th"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Fair division / computational social choice is supported: the Nature paper cites Bogomolnaia and Moulin 2004 and Kurokawa, Procaccia and Shah for leximin (reopened). Suggest adding survey sampling (controlled selection, Goodman and Kish 1950) as an analogue with no evidence of borrowing; the Nature paper mentions stratified sampling but does not cite controlled selection."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite: merging with K-0001 or a generic 'stratified sortition' concept would hide the specific contribution, which is the fairness objective over panel distributions. Later variants (transparent rounding, maximum-entropy or 'maximally random' sortition) could be argued to be separate ideas or merged in, but they extend this objective, so leaving them as uptake is right."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Nature reopened: confirms 'more than 40 panels' by the Sortition Foundation and names Cascadia, the Danish Board of Technology and Nexus among users. Scientific American (Procaccia, opened; date unclear, possibly Nov 2022) adds that the Sortition Foundation used it for Scotland's climate assembly, a Jersey citizens' jury on assisted dying and an NHS advisory group, plus unnamed organisations in Germany, France and the US (including a Michigan panel). That shows government-commissioned use but the author is a co-originator, so it is not independent. Card's other adoption entries not re-opened (panelot/arXiv 2604.02712 accepted as stated). Not codified in law or guidance, so 4 holds."
+  }
+ },
+ "earliest_known": {
+  "originator": "Bailey Flanigan, Paul Goelz, Anupam Gupta, Brett Hennig, Ariel D. Procaccia",
+  "date": "2021-08-04",
+  "title": "Fair algorithms for selecting citizens' assemblies (Nature 596)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/",
+  "quote": "LEXIMIN optimizes the well-established fairness measure leximin ... is optimized by maximizing the lowest selection probability, and then breaking ties",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

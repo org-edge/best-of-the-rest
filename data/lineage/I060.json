@@ -1,0 +1,144 @@
+{
+ "idea": "I060",
+ "concept": "K-0022",
+ "name": "Interoperable cross-border trust layer for DPI",
+ "definition": "A mechanism by which jurisdictions legally and technically recognise each other's digital identities, electronic signatures, trust service providers and (more recently) payment and data-exchange rails, so that a credential or signature issued in one country is accepted in another, with the cryptography kept replaceable (crypto-agility) so that the layer survives broken algorithms.",
+ "boundary": {
+  "nearest": "K-0453 Equitable interoperability",
+  "difference": "Equitable interoperability concerns fair terms of access between systems and actors in general; this idea is the specific legal and technical mutual-recognition layer for identity, signatures, trust services and payments across borders."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "German Bundestag (Signaturgesetz, Art. 3 of the IuKDG)",
+  "date": "1997-07-22",
+  "title": "Gesetz zur digitalen Signatur (Signaturgesetz - SigG), \u00a715 Ausl\u00e4ndische Zertifikate",
+  "url": "https://sadaba.de/Archiv_Bund/GSBT_SigG_97.html",
+  "quote": "digitalen Signaturen nach diesem Gesetz gleichgestellt, soweit sie gleichwertige Sicherheit aufweisen",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "UNCITRAL",
+   "date": "2001-07-05",
+   "title": "UNCITRAL Model Law on Electronic Signatures",
+   "url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_signatures",
+   "note": "Opened. Contains provisions 'favouring the recognition of foreign certificates and electronic signatures' on substantive equivalence. A parallel global statement 19 months after the EU directive, not an earlier one; no earlier statement of cross-border trust-service recognition was found."
+  }
+ ],
+ "origin_searches": [
+  "Directive 1999/93/EC electronic signatures Community framework certification-service-providers recognition third countries Article 7",
+  "UNCITRAL Model Law on Electronic Signatures 2001 article 12 recognition of foreign certificates and electronic signatures",
+  "eIDAS mutual recognition notified electronic identification schemes mandatory 29 September 2018",
+  "Finland Estonia X-Road federation cross-border data exchange launched February 2018 Suomi.fi Data Exchange Layer"
+ ],
+ "graph_earliest": {
+  "source": "DX19 Cybernetica AS, Solving the Estonian ID-card Case",
+  "date": "2017-12",
+  "note": "The graph starts in 2017 with the Estonian ID-card (ROCA) crypto-agility case, 18 years after the EU's 1999 cross-border e-signature framework; it misses the EU and UNCITRAL legal origins."
+ },
+ "uptake": {
+  "by_year": {
+   "2017": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 5,
+  "extends": 2,
+  "critiques": 0,
+  "outside_author_groups": [
+   "EU legislature (Directive 1999/93/EC; eIDAS Regulation 910/2014)",
+   "UNCITRAL (Model Law on Electronic Signatures 2001; Model Law on Identity Management and Trust Services 2022)",
+   "ENISA (eIDAS cross-recognition, 2018)",
+   "Finland Population Register Centre and Estonia RIA (X-Road federation, 2018)"
+  ],
+  "note": "Graph groups: Cybernetica; NIIS; Eaves & Kedia (ADBI); Koppa; BIS Innovation Hub = 5. Extending: Cybernetica, BIS = 2. BIS Project Aperta (graph DX57) could not be opened in this run."
+ },
+ "adoption": [
+  {
+   "name": "Directive 1999/93/EC cross-border provision and recognition of certification services",
+   "place": "European Union",
+   "year": "1999",
+   "url": "https://www.legislation.gov.uk/eudr/1999/93/2008-12-11/data.pdf",
+   "note": "Opened; adopted 13 Dec 1999."
+  },
+  {
+   "name": "eIDAS mandatory mutual recognition of notified national eID schemes",
+   "place": "European Union",
+   "year": "2018",
+   "url": "https://www.enisa.europa.eu/news/enisa-news/cross-recognition-of-national-eid-schemes-in-the-eu",
+   "note": "Opened: from 29 Sept 2018 Member States 'will be obliged to recognise national systems of other MS'."
+  },
+  {
+   "name": "UNCITRAL Model Law on the Use and Cross-border Recognition of Identity Management and Trust Services",
+   "place": "Global (UN model law)",
+   "year": "2022",
+   "url": "https://www.unescap.org/sites/default/d8files/event-documents/UNCITRAL%20Model%20Law%20on%20the%20Use%20and%20Cross-border%20Recognition%20of%20Identity%20Management%20and%20Trust%20Services_0.pdf",
+   "note": "Opened: adopted 7 July 2022, endorsed by UNGA res. 77/101; 'Legally enabling the cross-border use of IdM and trust services is one of the main goals'."
+  },
+  {
+   "name": "Finland-Estonia federation of data exchange layers (Suomi.fi and X-Road)",
+   "place": "Finland and Estonia",
+   "year": "2018",
+   "url": "https://ria.ee/en/news/prc-finlands-and-estonias-data-exchange-layers-connected-one-another-7-february-rapid-exchange",
+   "note": "Opened: connected 7 Feb 2018; a cross-border trust federation for data exchange."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Core mutual recognition of signatures and trust services is 27 years old (EU 1999) and codified in EU law (eIDAS, eID recognition mandatory since 2018) and UN model laws (2001, 2022); cross-border federation is in use (Finland-Estonia 2018). The graph shows 5 groups (2 extending) from 2017. Not 5: the bundled DPI trust layer that adds payments and crypto-agility is still at pilot stage outside the EU (e.g. BIS projects, 2026), so for the idea as defined new work still changes its shape rather than only refining it."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Germany's Signaturgesetz of 22 July 1997 (SigG, Art. 3 IuKDG; text opened at sadaba.de) contains \u00a715 'Ausl\u00e4ndische Zertifikate': digital signatures verifiable with a certificate from another EU member state or EEA state are 'digitalen Signaturen nach diesem Gesetz gleichgestellt' where they have equivalent security, and \u00a715(2) extends this to other states by inter-state recognition agreements. That is cross-border legal recognition of foreign trust-service certificates 29 months before Directive 1999/93/EC, unilaterally rather than mutually. Malaysia's Digital Signature Act 1997 also appeared in results but its recognition provisions were not opened (unchecked). Recommend: origin = German SigG 1997 \u00a715 for the unilateral form; keep the EU Directive 1999 as the first mutual (binding) recogn"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim; not tested further."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: the definition bundles three things (legal mutual recognition, payment/data rails, crypto-agility) that have separate lineages, which is why the graph (crypto-agility, 2017) and the legal origin (1997/1999) are 18-20 years apart; a split into 'cross-border trust-service recognition' and 'crypto-agility of national eID' would be cleaner. Not clearly wrong, so upheld, but flagged."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries not reopened (search budget spent on origins). The earlier German law strengthens the legal-recognition core; the score-limiting factor (bundled payments and crypto-agility still at pilot stage) is unchanged. Unchecked: BIS Project Aperta."
+  }
+ },
+ "earliest_known": {
+  "originator": "German Bundestag (Signaturgesetz, Art. 3 of the IuKDG)",
+  "date": "1997-07-22",
+  "title": "Gesetz zur digitalen Signatur (Signaturgesetz - SigG), \u00a715 Ausl\u00e4ndische Zertifikate",
+  "url": "https://sadaba.de/Archiv_Bund/GSBT_SigG_97.html",
+  "quote": "digitalen Signaturen nach diesem Gesetz gleichgestellt, soweit sie gleichwertige Sicherheit aufweisen",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "European Parliament and Council of the EU",
+  "date": "1999-12-13",
+  "title": "Directive 1999/93/EC on a Community framework for electronic signatures",
+  "url": "https://www.legislation.gov.uk/eudr/1999/93/2008-12-11/data.pdf"
+ }
+}

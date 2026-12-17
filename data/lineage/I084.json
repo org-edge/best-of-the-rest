@@ -1,0 +1,143 @@
+{
+ "idea": "I084",
+ "concept": "K-0121",
+ "name": "Utility-style regulation of cloud computing",
+ "definition": "A regulatory mechanism that treats hyperscale cloud providers as a utility-like oligopoly and applies sector-specific rules to them: structural separation of business lines, non-discrimination (neutrality), data portability and interoperability, and designation as critical infrastructure with direct oversight.",
+ "boundary": {
+  "nearest": "K-0389 Structural separation of platforms and commerce",
+  "difference": "K-0389 applies one tool (separation) to digital platforms in general; this idea applies a full public-utility toolkit (separation plus neutrality, portability and critical-infrastructure oversight) to cloud computing specifically."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Reed Hundt",
+  "date": "2008-03-17",
+  "title": "Grid to the Twenty-First Century (review of Carr, The Big Switch), Democracy: A Journal of Ideas, No. 8",
+  "url": "https://democracyjournal.org/magazine/8/grid-to-the-twenty-first-century",
+  "quote": "will end up regulated like electricity and telephony before it",
+  "cross_field": "public utility and telecommunications regulation (1960s computer-utility debate)",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Douglas F. Parkhill",
+   "date": "1966",
+   "title": "The Challenge of the Computer Utility",
+   "url": "https://libcat.library.tamu.edu/Record/in00000210674/Description",
+   "note": "Library record surfaced in search; book not opened (unverified) for any regulatory proposal."
+  },
+  {
+   "originator": "US Federal Communications Commission",
+   "date": "1966",
+   "title": "Computer Inquiry I (regulatory and policy problems raised by the convergence of computers and communications)",
+   "url": "https://michiganlawreview.org/journal/the-fcc-computer-inquiry-interfaces-of-competitive-and-regulated-markets/",
+   "note": "Opened (Michigan Law Review note, 1972): confirms the 1966 inquiry into regulatory problems of computer services; whether it proposed utility treatment or separation is not stated on the page (partly unverified)."
+  },
+  {
+   "originator": "Manley R. Irwin",
+   "date": "1967",
+   "title": "The Computer Utility: Competition or Regulation?",
+   "url": "https://historyofcomputercommunications.info/assets/pdf/Manley Irwin - The Computer Utility_ Competition or Regulation_.pdf",
+   "note": "Could not be opened (site unreachable); unverified."
+  }
+ ],
+ "origin_searches": [
+  "Parkhill 1966 \"The Challenge of the Computer Utility\" regulation public utility computing FCC Computer Inquiry 1966 regulate data processing as utility",
+  "\"cloud computing\" \"public utility\" regulation proposal hyperscalers structural separation neutrality first argued 2010 OR 2011 OR 2012 law review",
+  "ESAs designate critical ICT third-party providers DORA list November 2025 Amazon Web Services Google Cloud Microsoft",
+  "UK critical third parties regime Financial Services and Markets Act 2023 HM Treasury designation cloud providers",
+  "Followed citations: Werbach 2011 (1960s computer-utility vision, FCC convergence agenda)"
+ ],
+ "graph_earliest": {
+  "source": "PL02 Khan, The Separation of Platforms and Commerce",
+  "date": "2019-05",
+  "note": "Eight years after the cloud-specific origin (Werbach 2011) and about 52 years after the computer-utility debate (Baran 1967). Khan addresses platforms generally; the cloud-specific toolkit appears in the graph only in 2025."
+ },
+ "uptake": {
+  "by_year": {
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 4,
+  "proposes": 0,
+  "extends": 4,
+  "critiques": 0,
+  "graph_author_groups": "Khan; Foti (OGP); Brennan, Kak & Myers West (AI Now); Ramzanali (Vanderbilt Policy Accelerator)",
+  "outside_author_groups": [
+   "Werbach",
+   "Baran (RAND)",
+   "Parkhill (unverified)",
+   "FCC Computer Inquiry",
+   "EU legislator (Data Act; DORA)",
+   "UK HM Treasury / Bank of England / FCA"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "Designation of critical ICT third-party providers under the Digital Operational Resilience Act",
+   "place": "European Union",
+   "year": "2025",
+   "url": "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-designate-critical-ict-third-party-providers",
+   "note": "ESAs published the list of designated CTPPs on 18 Nov 2025; the press page does not itself name the providers (list in linked PDF, not opened). Critical-infrastructure-style oversight element only."
+  },
+  {
+   "name": "Critical Third Parties regime (first designations)",
+   "place": "United Kingdom",
+   "year": "2026",
+   "url": "https://www.gov.uk/government/news/uk-financial-system-strengthened-with-new-safeguards-for-major-technology-providers",
+   "note": "Under FSMA 2023; Microsoft, Google Cloud, AWS and Oracle designated from 13 July 2026, with oversight by the financial regulators."
+  },
+  {
+   "name": "Data Act cloud switching and portability rules",
+   "place": "European Union",
+   "year": "2025",
+   "url": "https://www.cooley.com/news/insight/2025/2025-09-08-paas-iaas-or-saas-be-aware-new-switching-rules-will-become-applicable-in-eu",
+   "note": "Apply from 12 Sept 2025: switching within set notice and transition periods, open interfaces, and all switching and egress charges eliminated from 12 Jan 2027. Portability/interoperability element."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Graph: 4 extending groups (Khan 2019; Foti, AI Now and Ramzanali in 2025). Outside: framed for cloud by Werbach (2011), with roots in the 1960s computer-utility debate (Baran 1967). Parts are now law: critical-provider designation and oversight in the EU (DORA, 2025) and UK (CTP regime, 2026), and portability/switching duties in the EU Data Act (2025). But no jurisdiction treats cloud as a full utility (no structural separation or neutrality rule found), and the package is still being assembled. Hence 3, not 4."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Earlier cloud-specific statement found: Reed Hundt (former FCC chairman), reviewing Carr's The Big Switch in Democracy Journal (17 Mar 2008, opened), argues utility-scale data centres will be regulated like electricity and telephony, that 'The real question is not whether regulation will occur', that government 'will either own or tightly regulate the data centers', and warns against a network/data-centre owner pricing a competitor's adjacent services higher (non-discrimination). Carr's Rough Type post of 20 Mar 2008 (opened) confirms Hundt's argument and disagrees. That predates Werbach 2011 by three years and is closer to the card's definition (utility regulation plus non-discrimination) than Werbach's 'can function as public utilities'. Werbach 2011 (proof opened) confirmed: FCC should "
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card's cross_field (public utility / telecom regulation; 1960s computer-utility debate, Baran 1967) is consistent with Hundt 2008, who explicitly argues from the electricity and telephony precedents. Baran RAND page not reopened (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: merge with K-0389 (structural separation of platforms and commerce, Khan 2019), since the graph's earliest piece for this card is Khan, a general-platform paper. Rejected: the card's bundle (critical-infrastructure designation, portability/switching, neutrality) is cloud-specific and adopted through different instruments (DORA, CTP regime, Data Act). But counting Khan 2019 as an 'extends' of the cloud idea is generous."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "UK CTP designation confirmed (gov.uk, opened, published 10 July 2026): Microsoft, Google Cloud, AWS and Oracle designated from 13 July 2026. ESMA page (opened, 18 Nov 2025) confirms CTPP designation but names no providers (PDF not opened; whether hyperscalers are on the list is unchecked). Data Act/Cooley page not reopened (unchecked). Missed, still-pending steps toward utility-like conduct rules: the European Commission opened three DMA market investigations on 18 Nov 2025, two on whether AWS and Microsoft Azure should be designated gatekeepers for cloud, one on interoperability and data access obstacles (opened); the UK CMA cloud market investigation led to an SMS investigation into Microsoft's business software from May 2026, with AWS not referred after voluntary commitments on interope"
+  }
+ },
+ "earliest_known": {
+  "originator": "Reed Hundt",
+  "date": "2008-03-17",
+  "title": "Grid to the Twenty-First Century (review of Carr, The Big Switch), Democracy: A Journal of Ideas, No. 8",
+  "url": "https://democracyjournal.org/magazine/8/grid-to-the-twenty-first-century",
+  "quote": "will end up regulated like electricity and telephony before it",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Kevin Werbach",
+  "date": "2011",
+  "title": "The Network Utility (Duke Law Journal 60: 1761-1840)",
+  "url": "https://scholarship.law.duke.edu/dlj/vol60/iss8/3"
+ }
+}

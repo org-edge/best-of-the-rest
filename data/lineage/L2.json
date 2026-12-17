@@ -1,0 +1,163 @@
+{
+ "idea": "L2",
+ "concept": "K-0005",
+ "name": "Hourglass model (public rails, private innovation)",
+ "definition": "A DPI design method in which the state provides (or mandates) a thin, minimal layer of open public protocols and registries at the narrow waist, and many competing private and public service providers build applications above it on equal terms.",
+ "merges": [
+  {
+   "concept": "K-0022",
+   "decision": "keep separate",
+   "reason": "Cross-border mutual recognition of identities, signatures and payments (trust interoperability) is a different design problem from the layered public-protocol/private-provider structure."
+  }
+ ],
+ "origin": {
+  "originator": "Unique Identification Authority of India (Planning Commission, chair Nandan Nilekani)",
+  "date": "2010-04",
+  "title": "UIDAI Strategy Overview",
+  "url": "https://PRSINDIA.org/files/bills_acts/bills_parliament/2010/UIDAI_STRATEGY_OVERVIEW.pdf",
+  "quote": "The UID will only guarantee identity, not rights, benefits or entitlements.",
+  "cross_field": "Internet architecture (network protocol design)",
+  "source_field_origin": {
+   "originator": "National Research Council, Computer Science and Telecommunications Board (NRENAISSANCE Committee, chair Leonard Kleinrock)",
+   "date": "1994",
+   "title": "Realizing the Information Future: The Internet and Beyond, ch. 2 'The Open Data Network'",
+   "url": "https://www.nationalacademies.org/read/4755/chapter/4",
+   "quote": "to see the layer stack as an hourglass, with the bearer service at the narrow waist of the hourglass"
+  },
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Nandan Nilekani (India Stack / iSPIRT presentation)",
+   "date": "2016-10",
+   "title": "India Stack - a detailed presentation",
+   "url": "https://www.slideshare.net/slideshow/india-stack-a-detailed-presentation/69015266",
+   "note": "origin before adversarial check"
+  },
+  {
+   "originator": "Vishal Krishna (YourStory)",
+   "date": "2016-07-08",
+   "title": "India Stack - A change agent for government, startups and corporates to serve citizens",
+   "url": "https://yourstory.com/2016/07/india-stack",
+   "note": "Reports the Aadhaar open API policy (said to be 'conceived around 2012') that would let private technology solutions build on top. This is earlier reporting of the policy without the layered design framing; the 2012 date was not verified."
+  },
+  {
+   "originator": "Anit Mukherjee; Alan Gelb (CGD)",
+   "date": "2017-10-19",
+   "title": "Aadhaar technology evolves: solving global problems through societal platforms",
+   "url": "https://www.cgdev.org/blog/aadhar-technology-evolves-solving-global-problems-through-societal-platforms",
+   "note": "Describes a public-good platform in three layers: shared infrastructure, an innovation layer for varied solutions, and a level playing field for private firms."
+  },
+  {
+   "originator": "Ranjit Singh",
+   "date": "2018-11-25",
+   "title": "From Pipes to Platforms: Designing a Country Scale Project (ECSAS presentation)",
+   "url": "https://thedocs.worldbank.org/en/doc/5fdfbc4891d5c9f0942f7e0f86a72e05-0050062025/original/Abhishek-Sankritik-Digital-public-infrastructure.pdf",
+   "note": "The earliest explicit comparison of India Stack with the internet hourglass that I found. It is cited as the source of Figure 1 in the World Bank WDR 2025 background paper (url given). The Singh slides themselves were not opened (url not reachable)."
+  }
+ ],
+ "origin_searches": [
+  "\"hourglass\" digital public infrastructure thin public layer private innovation origin India Stack Pramod Varma",
+  "\"Realizing the Information Future\" 1994 open data network hourglass bearer service",
+  "\"minimalist\" public digital infrastructure open protocols \"market\" innovation on top \"hourglass\" G20 2023 DPI framework",
+  "Ranjit Singh \"From Pipes to Platforms\" India Stack hourglass narrow waist",
+  "iSPIRT India Stack \"hourglass\" 2016 OR 2017 open APIs market players build on top",
+  "Nilekani Aadhaar \"platform\" government builds minimal layer private sector builds applications \"Rebooting India\" 2015 open API",
+  "Followed citations: World Bank WDR 2025 background paper (Sankritik) Figure 1 source Singh 2018"
+ ],
+ "graph_earliest": {
+  "source": "S10 Turrin, India's Digital Public Infrastructure is a Blueprint for Global Success",
+  "date": "2024-02-29",
+  "note": "Eight years after the DPI origin (2016) and 30 years after the source-field origin (NRC 1994). Every piece in the graph sample is from 2024-2026."
+ },
+ "uptake": {
+  "by_year": {
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 1,
+    "describes": 2
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 4,
+  "extends": 5,
+  "critiques": 1,
+  "note": "Own links only. Groups: Ward (3 of the 5 extends), Sankritik & Shetty (World Bank), Copestake et al. (IMF), Deshmukh & Diepeveen (critique)."
+ },
+ "adoption": [
+  {
+   "name": "Unified Payments Interface (UPI)",
+   "place": "India",
+   "year": "2016",
+   "url": "https://www.suerf.org/wp-content/uploads/2024/08/SUERF-Policy-Note-355_-Frost-et-al-1.pdf",
+   "note": "Open-architecture rail run by non-profit NPCI. Third-party app providers (Google Pay, PhonePe and others) compete on it, with a 30% volume cap per provider."
+  },
+  {
+   "name": "Pix instant payments",
+   "place": "Brazil",
+   "year": "2020",
+   "url": "https://www.bis.org/publ/bisbull52.htm",
+   "note": "The central bank acts as infrastructure provider and rule setter. Public infrastructure promotes competition and interoperability between payment platforms."
+  },
+  {
+   "name": "Open Network for Digital Commerce (ONDC)",
+   "place": "India",
+   "year": "2022",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1814143",
+   "note": "Open specifications and protocols not tied to any platform. Buyers and sellers use any compatible app through shared registries and gateways."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "In practice the design is well established: UPI (2016), Pix (2020) and ONDC (2022) all run as public rails with competing private apps. The written idea is thin, though. The graph has 4 author groups, all 2024-2026 (5 extends, of which 3 are by one author, plus 1 critique), below the rubric's 5+ groups over 5+ years for a 4. The DPI framing (hourglass versus 'minimalist building blocks' versus 'societal platform') is still changing shape. On adoption alone it would score 4; as a documented design method it scores 3. | Adversarial revision: Adoption check: UPI is confirmed (SUERF Policy Note 355, Aug 2024: launched 2016, run by non-profit NPCI, 'open architecture', 'different firms compete in the same system', 30% app cap). Pix is only partly confirmed: BIS Bulletin 52 (23 Mar 2022) has the central bank as 'infrastructure provider and rule setter' promoting competition between payment platforms, but does not say outright that private PSPs build on it. ONDC is overstated: PIB 6 Apr 2022 gives open protocols and any compatible app as",
+  "first_pass_score": 3
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The card's origin deck (slideshare 'indiastack') does state the idea. Slide 6 is titled 'Aadhaar Hourglass Architecture' ('Identity as a utility, an enabler', 'Allows innovation on all sides', 'Minimal'), and slide 56 has 'Level playing field'. But the deck has no visible date. Image paths suggest 2016-11-15, not 2016-10, and the uploader is 'indiastack', not Nilekani personally. Earlier statements of the substance: (1) UIDAI Strategy Overview (Planning Commission, April 2010) defines a deliberately narrow public identity layer that others build on: 'The UID will only guarantee identity, not r"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "The 'hourglass' label is borrowed from internet architecture. The India Stack deck explicitly titles a slide 'Aadhaar Hourglass Architecture', and NRC 1994 ch.2 does picture the layer stack as an hourglass with the bearer service at the narrow waist. I could only get a paraphrase of the NRC page, so the card's verbatim quote is unverified. Caveat: the substance (government provides the platform, outsiders build applications) has a second source in e-government and software platforms: O'Reilly's 'Government as a Platform' (2009-2010), built on the operating-system/SDK analogy, with roots that M"
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Arguing the opposite: K-0022's cross-border trust layer could be read as the hourglass applied across countries (a shared waist of mutually recognised identity and signatures). Its graph pieces (Cybernetica, X-Road, Project Aperta) are about interoperability and mutual recognition, not about a thin public layer with competing private providers above it. Keep separate stands. X-Road (launched 2001, per Wikipedia) is a possible early practice instance of a public exchange layer, but the source I opened names only public-administration use, so it is not counted as an adoption of this idea."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "Adoption check: UPI is confirmed (SUERF Policy Note 355, Aug 2024: launched 2016, run by non-profit NPCI, 'open architecture', 'different firms compete in the same system', 30% app cap). Pix is only partly confirmed: BIS Bulletin 52 (23 Mar 2022) has the central bank as 'infrastructure provider and rule setter' promoting competition between payment platforms, but does not say outright that private PSPs build on it. ONDC is overstated: PIB 6 Apr 2022 gives open protocols and any compatible app as the intended design, in future tense, so 2022 is launch intent, not proven operation. The card miss"
+  }
+ },
+ "earliest_known": {
+  "originator": "Unique Identification Authority of India (Planning Commission, chair Nandan Nilekani)",
+  "date": "2010-04",
+  "title": "UIDAI Strategy Overview",
+  "url": "https://PRSINDIA.org/files/bills_acts/bills_parliament/2010/UIDAI_STRATEGY_OVERVIEW.pdf",
+  "quote": "The UID will only guarantee identity, not rights, benefits or entitlements.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Nandan Nilekani (India Stack / iSPIRT presentation)",
+  "date": "2016-10",
+  "title": "India Stack - a detailed presentation",
+  "url": "https://www.slideshare.net/slideshow/india-stack-a-detailed-presentation/69015266"
+ },
+ "boundary": {
+  "nearest": "Government as a platform (I003)",
+  "difference": "The hourglass model keeps the public layer minimal and leaves services to private innovators; government-as-a-platform also covers the state building its own services on shared components."
+ }
+}

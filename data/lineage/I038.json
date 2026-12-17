@@ -1,0 +1,139 @@
+{
+ "idea": "I038",
+ "concept": "K-0122",
+ "name": "Compute know-your-customer requirements",
+ "definition": "A mechanism requiring cloud and compute providers to identify, verify and risk-assess customers who rent large amounts of compute (and keep records or report on them), so that the state can see and if needed restrict who trains powerful AI models.",
+ "boundary": {
+  "nearest": "K-0120 Training compute thresholds",
+  "difference": "Compute thresholds trigger obligations by the size of a model's training run and fall on the developer; compute KYC puts the duty on the compute provider and triggers on who the customer is and how much compute they rent."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Brad Smith (Microsoft)",
+  "date": "2023-05-25",
+  "title": "How do we best govern AI? (Governing AI: A Blueprint for the Future)",
+  "url": "https://blogs.microsoft.com/on-the-issues/2023/05/25/how-do-we-best-govern-ai/",
+  "quote": "\"know the cloud\" on which their models are developed and deployed ... should \"know the customers\" that are accessing it",
+  "cross_field": "financial regulation (bank know-your-customer / anti-money-laundering)",
+  "source_field_origin": {
+   "originator": "FinCEN, OCC, Federal Reserve, FDIC, OTS, NCUA (implementing USA PATRIOT Act s.326)",
+   "date": "2003-05-09",
+   "title": "Customer Identification Programs for Banks, Savings Associations, Credit Unions and Certain Non-Federally Regulated Banks (final rule, 68 FR)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2003-05-09/html/03-11019.htm",
+   "quote": "The final rule provides that a bank's CIP must include risk-based procedures for verifying the identity of each customer",
+   "note": "Opened. Earlier bank KYC history (Bank Secrecy Act era) not traced; this is the codified CIP form that compute KYC copies by name."
+  },
+  "quote_note": "Opened. Microsoft's 'KY3C' (know your cloud, customer, content), explicitly modelled on bank KYC. Egan and Heim (GovAI, arXiv 2310.13625, Oct 2023, opened) cite this blueprint as the call for a KYC programme and then give the first full proposal that compute providers run KYC for frontier AI."
+ },
+ "precursors": [
+  {
+   "originator": "US President (Executive Order 13984)",
+   "date": "2021-01-19",
+   "title": "Taking Additional Steps To Address the National Emergency With Respect to Significant Malicious Cyber-Enabled Activities",
+   "url": "https://www.bis.gov/press-release/commerce-proposes-rule-advance-u.s.-national-security-interests-implement-biden-harris-administrations-ai",
+   "note": "Opened via the BIS release, which says EO 13984 directs Commerce to propose KYC rules for IaaS providers. Partial: aimed at malicious cyber actors, not at customers renting compute to train AI."
+  },
+  {
+   "originator": "Janet Egan; Lennart Heim (GovAI)",
+   "date": "2023-10",
+   "title": "Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers",
+   "url": "https://arxiv.org/html/2310.13625v1",
+   "note": "Opened. Not a precursor but the fuller statement after Microsoft: the US government should ensure compute providers implement KYC schemes. Also cites Dohmen et al. (Jun 2023) and Fist/Heim/Schneider (Jun 2023), not opened."
+  }
+ ],
+ "origin_searches": [
+  "\"know-your-customer\" compute providers frontier AI Egan Heim 2023 GovAI",
+  "Microsoft \"Governing AI: A Blueprint for the Future\" May 2023 KY3C know your customer cloud highly capable models",
+  "Federal Register January 2024 proposed rule IaaS customer identification program \"large AI models\" foreign persons training Executive Order 13984 14110",
+  "origin of \"know your customer\" banking rules history Bank Secrecy Act customer identification program USA PATRIOT Act section 326"
+ ],
+ "graph_earliest": {
+  "source": "AG43 Thierer, Microsoft's New AI Regulatory Framework & the Coming Battle over Computational Control",
+  "date": "2023-05-29",
+  "note": "A critique four days after the Microsoft origin; the graph holds neither Microsoft's blueprint nor Egan/Heim, nor the 2021 EO 13984 precursor."
+ },
+ "uptake": {
+  "by_year": {
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 7,
+  "extends": 1,
+  "critiques": 2,
+  "outside_author_groups": [
+   "Microsoft (Brad Smith)",
+   "Egan & Heim (GovAI)",
+   "US Department of Commerce / BIS"
+  ],
+  "note": "Graph groups: Thierer; Hendrycks et al.; Sastry/Heim/Belfield et al.; Newcomb; Jones; Ramzanali; Tech Dispatch. Only one extending piece (Sastry et al., sharing Heim with Egan/Heim outside)."
+ },
+ "adoption": [
+  {
+   "name": "Executive Order 14110, s.4.2(c): record-keeping by IaaS providers when foreign persons train large AI models",
+   "place": "United States",
+   "year": "2023",
+   "url": "https://www.bis.gov/press-release/commerce-proposes-rule-advance-u.s.-national-security-interests-implement-biden-harris-administrations-ai",
+   "note": "Opened via BIS release (EO dated 30 Oct 2023). Later status of the EO not checked here."
+  },
+  {
+   "name": "Commerce/BIS proposed rule: Customer Identification Programs for US IaaS providers and foreign resellers, with AI-training record-keeping",
+   "place": "United States",
+   "year": "2024",
+   "url": "https://www.bis.gov/press-release/commerce-proposes-rule-advance-u.s.-national-security-interests-implement-biden-harris-administrations-ai",
+   "note": "Opened; press release 29 Jan 2024. A proposed rule; whether it was finalised was not checked."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "First stated for AI compute in May 2023 (3.5 years ago), borrowed from bank KYC (2003 CIP rule) and from a 2021 cyber-security IaaS order. Graph: 1 extend vs 2 critiques (contested), 7 groups mostly describing; outside, GovAI gave the full proposal. Uptake is a US executive directive and a 2024 proposed rule, not a settled final rule in 2+ places: under ~5 years old, pilots/proposals at most."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "I found nothing earlier than Microsoft's May 2023 statement for AI compute. Egan and Heim (opened) credit only Microsoft and unnamed 'AI researchers'. They cite Dohmen et al. and Fist/Heim/Schneider (both June 2023) for cloud access controls, not for KYC. A June 2024 literature review (opened) cites no KYC-for-compute proposal before May 2023; its only KYC mention is for chip vendors (Romney et al., 2024). Lawfare (opened) confirms that the January 2021 IaaS KYC order was cyber-motivated, following SolarWinds. Shavit (2023) was not opened. The unnamed 'AI researchers' in Egan and Heim could point to an earlier statement; unchecked."
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Microsoft's KY3C is explicitly modelled on bank KYC, so the bank KYC source holds. The 2003 CIP rule was not re-opened. The 2021 cyber IaaS order is a second, adjacent source field (cybersecurity). The card lists it as a precursor; it could also be named here."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "I argued for merging with K-0120 (training compute thresholds), since the 2024 NPRM ties the KYC reporting to large training runs. But the duty-holder (provider) and the trigger (customer identity) differ, so keep them separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "The score stands, but both adoption entries overstate. (1) EO 14110 was revoked on President Trump's first day in office, 20 Jan 2025 (Gibson Dunn, opened). Gibson Dunn also lists the IaaS NPRM among rules affected by the regulatory freeze and says it 'relied significantly on the Biden AI EO'. (2) ETO AGORA (opened; text collected 18 Mar 2025) still shows the rule as proposed, not finalised. Mark the EO entry as revoked in 2025 and the NPRM as never finalised as of the latest source; whether it was formally withdrawn is unchecked. With no adoption in force, 2 is the ceiling. A drop to 1 is arguable if the rubric reserves 2 for live proposals."
+  }
+ },
+ "earliest_known": {
+  "originator": "Brad Smith (Microsoft)",
+  "date": "2023-05-25",
+  "title": "How do we best govern AI? (Governing AI: A Blueprint for the Future)",
+  "url": "https://blogs.microsoft.com/on-the-issues/2023/05/25/how-do-we-best-govern-ai/",
+  "quote": "\"know the cloud\" on which their models are developed and deployed ... should \"know the customers\" that are accessing it",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

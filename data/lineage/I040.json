@@ -1,0 +1,127 @@
+{
+ "idea": "I040",
+ "concept": "K-0218",
+ "name": "Task-based AI exposure index",
+ "definition": "A design method that scores each occupational task (or ability) in a job taxonomy such as O*NET for how far AI can perform or assist it, by expert rubric, patent text matching or LLM raters, and aggregates the task scores to occupations and then to labour markets by employment weights.",
+ "boundary": {
+  "nearest": "K-0219 Augmentation vs automation exposure (dropped)",
+  "difference": "That concept classifies exposure as substituting or complementing labour; this idea is the scoring-and-aggregation method itself. It also differs from occupation-level automation probabilities (Frey and Osborne), which rate whole occupations rather than their tasks."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Erik Brynjolfsson; Tom Mitchell",
+  "date": "2017-12 (Science 358(6370); MIT IDE summary dated 2017-12-28)",
+  "title": "What can machine learning do? Workforce implications",
+  "url": "https://ide.mit.edu/insights/what-can-machine-learning-do-workforce-implications/",
+  "quote": "21-item Rubric to determine Suitability for Machine Learning (SML)",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Opened the MIT IDE summary, not the Science article. The task-level scoring and aggregation is confirmed at the Stanford Digital Economy Lab's SML rubric page (opened): 'using a rubric that scores each task on 23 different criteria' and 'Aggregating these measures to the job level'. Applied to all O*NET tasks in Brynjolfsson, Mitchell and Rock, AEA Papers and Proceedings, May 2018 (not opened). Felten, Raj and Seamans (AEA P&P 108:54-57, May 2018, abstract opened at IDEAS/RePEc) independently link AI advances to O*NET abilities and aggregate to occupations, the basis of the AIOE score.",
+  "cross_field_note": "Leaving this empty misses the task-based technology-exposure method from the computerisation literature. Autor, Levy and Murnane (NBER WP 8337, 2001; QJE 118(4), 2003; NBER page opened) measure the routine and non-routine task content of occupations from the Dictionary of Occupational Titles and link it to computer substitution. That is the same 'score tasks by technology substitutability, aggrega"
+ },
+ "precursors": [
+  {
+   "originator": "Carl Benedikt Frey; Michael A. Osborne",
+   "date": "2013-09-01",
+   "title": "The Future of Employment: How susceptible are jobs to computerisation?",
+   "url": "https://www.oxfordmartin.ox.ac.uk/publications/the-future-of-employment",
+   "note": "Opened. Estimates 'the probability of computerisation for 702 detailed occupations' using O*NET variables. Partial: scored at occupation level (expert-labelled occupations), not task by task."
+  },
+  {
+   "originator": "Edward W. Felten; Manav Raj; Robert Seamans",
+   "date": "2018-05",
+   "title": "A Method to Link Advances in Artificial Intelligence to Occupational Abilities (AEA Papers and Proceedings 108)",
+   "url": "https://ideas.repec.org/a/aea/apandp/v108y2018p54-57.html",
+   "note": "Opened (abstract). Not earlier than the origin; a near-simultaneous second statement scoring abilities rather than tasks, which later became the AIOE index."
+  }
+ ],
+ "origin_searches": [
+  "Brynjolfsson Mitchell 2017 Science \"What can machine learning do\" suitability for machine learning rubric tasks O*NET occupations",
+  "Felten Raj Seamans 2018 \"A Method to Link Advances in Artificial Intelligence to Occupational Abilities\" AEA Papers and Proceedings",
+  "Frey Osborne 2013 \"The Future of Employment: How Susceptible Are Jobs to Computerisation\" 702 occupations O*NET"
+ ],
+ "graph_earliest": {
+  "source": "BS02 Michael Webb, The Impact of Artificial Intelligence on the Labor Market",
+  "date": "2019-11",
+  "note": "Webb's patent-text task matching extends the method about two years after Brynjolfsson and Mitchell (2017) and Felten et al. (2018), which the graph does not hold; Frey and Osborne (2013) is also missing."
+ },
+ "uptake": {
+  "by_year": {
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 7,
+  "extends": 6,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Brynjolfsson & Mitchell (MIT/Stanford, 2017)",
+   "Felten, Raj & Seamans (2018; AIOE)",
+   "Frey & Osborne (precursor, 2013)",
+   "UK Department for Education (2023 application)"
+  ],
+  "note": "Graph groups: Webb; Eloundou/Manning/Mishkin/Rock (OpenAI-led, LLM raters); Gmyrek/Berg/Bescond (ILO); Cazzaniga et al. (IMF); Acemoglu; Brynjolfsson/Chandar/Chen (same lead as the origin); Hyman et al. (NY Fed). Six extending groups 2019-2025."
+ },
+ "adoption": [
+  {
+   "name": "The impact of AI on UK jobs and training (AIOE-based exposure of UK occupations and training routes)",
+   "place": "United Kingdom, Department for Education",
+   "year": "2023",
+   "url": "https://assets.publishing.service.gov.uk/media/656856b8cc1ec500138eef49/Gov.UK_Impact_of_AI_on_UK_Jobs_and_Training.pdf",
+   "note": "Opened: 'The methodology broadly follows the approach described by Felten et al to create an AI Occupational Exposure (AIOE) score'. Published 28 Nov 2023 (gov.uk page opened)."
+  }
+ ],
+ "adoption_note": "The ILO (2023) and IMF (2024) applications are graph pieces counted under uptake; the ILO page could not be opened from here. A Greater London Authority 2026 report on workforce exposure appeared in search but redirected to a maintenance page and was not opened.",
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated in Dec 2017 (9 years), with Frey and Osborne 2013 as occupation-level precursor. Graph: 6 extends and 0 critiques from 6 extending groups over 2019-2025, plus Felten et al. outside; the method moved from expert rubrics to patents to LLM raters. Used by international organisations (ILO 2023, IMF 2024, in graph) and by a national government (UK DfE 2023, opened). Not 5: no official statistical standard, and scoring choices still vary widely."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Two 2016 papers scored automation exposure below the occupation level before Brynjolfsson and Mitchell (Dec 2017), but neither scores tasks from AI capability, so the origin holds with two added precursors. (a) Brandes and Wattenhofer, arXiv 1604.08823, April 2016 (opened). 'We use a linear program to assign probabilities to tasks': O*NET tasks get computerisation probabilities consistent with occupation-level aggregation. But the task scores are back-solved from Frey-Osborne's job probabilities, not rated directly. (b) Arntz, Gregory and Zierahn, OECD SEM WP 189, May 2016 (abstract opened). They criticise the occupation-based approach and 'take into account the heterogeneity of workers' tasks within occupations', finding 9% of jobs automatable. But they use worker-level PIAAC task data an"
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "Leaving this empty misses the task-based technology-exposure method from the computerisation literature. Autor, Levy and Murnane (NBER WP 8337, 2001; QJE 118(4), 2003; NBER page opened) measure the routine and non-routine task content of occupations from the Dictionary of Occupational Titles and link it to computer substitution. That is the same 'score tasks by technology substitutability, aggregate by occupation employment' design, applied to computers rather than AI. Brynjolfsson-Mitchell transfer it to ML. Suggested cross_field: labour economics of computerisation (routine-task intensity), source_field_origin Autor, Levy and Murnane 2001/2003."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "I argued for merging with K-0219 (augmentation vs automation). It is defensibly separate: classification versus a scoring method. I also argued for merging with the routine-task-intensity index; that is a different technology, so record it as a source field rather than a merge."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Also supporting 4: OECD's own 2016 working paper (opened) applies a task-based automation measure across 21 countries, an early international-organisation use. The UK DfE 2023 and ILO/IMF entries were not re-opened. No official statistical standard exists, so not 5."
+  }
+ },
+ "earliest_known": {
+  "originator": "Erik Brynjolfsson; Tom Mitchell",
+  "date": "2017-12 (Science 358(6370); MIT IDE summary dated 2017-12-28)",
+  "title": "What can machine learning do? Workforce implications",
+  "url": "https://ide.mit.edu/insights/what-can-machine-learning-do-workforce-implications/",
+  "quote": "21-item Rubric to determine Suitability for Machine Learning (SML)",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

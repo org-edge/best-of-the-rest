@@ -1,0 +1,142 @@
+{
+ "idea": "I016",
+ "concept": "K-0386",
+ "name": "Software independence",
+ "definition": "A design property required of voting systems: an undetected change or error in the software cannot cause an undetectable change in the election outcome, usually achieved by a voter-verified paper record that can be audited independently of the software.",
+ "boundary": {
+  "nearest": "K-0380 Minimal requirements for evidence-based elections",
+  "difference": "Evidence-based elections is a full set of requirements (software independence plus ballot accounting, compliance audits, risk-limiting audits and so on) for showing the reported winner really won; software independence is the single equipment property that makes such evidence possible."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Roy G. Saltman (National Bureau of Standards)",
+  "date": "1988-10",
+  "title": "Accuracy, Integrity, and Security in Computerized Vote-Tallying (NBS Special Publication 500-158)",
+  "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication500-158.pdf",
+  "quote": "no recount independent of the machine is possible",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Rebecca Mercuri",
+   "date": "2002-10",
+   "title": "A Better Ballot Box? (IEEE Spectrum)",
+   "url": "https://courses.cs.duke.edu/cps182s/spring05/readings/evoting.pdf",
+   "note": "Opened. Proposes 'a voter-verified physical audit trail for use in recounts' as an independent check on electronic voting, and says she described the method 'over a decade ago' (early 1990s statement not found or opened). States the mechanism, not the general property."
+  },
+  {
+   "originator": "NIST / Technical Guidelines Development Committee",
+   "date": "2005",
+   "title": "Voluntary Voting System Guidelines 2005, informative material on independent verification (IV/IDV) systems",
+   "url": "https://nist.gov/system/files/si-in-voting.pdf",
+   "note": "UNVERIFIED: not opened; described by Rivest & Wack 2006 (URL is the citing paper). Independent dual verification records as a voluntary option, before the property was named."
+  }
+ ],
+ "origin_searches": [
+  "Rivest Wack 2006 \"software independence\" definition \"undetected change or error in its software cannot cause an undetectable change\"",
+  "Rebecca Mercuri voter verified paper ballot 1992 electronic vote tabulation checks and balances dissertation 2001",
+  "VVSG 2.0 principle software independence requirement EAC adopted 2021",
+  "state election law requires voting system \"software independent\" statute OR rule",
+  "Followed citations: Rivest & Wack 2006 (VVPAT, VVSG 2005 IV/IDV, Chaum 2004, Neff 2004, Jones on parallel testing); Mercuri 2002 (her earlier proposal 'over a decade ago')"
+ ],
+ "graph_earliest": {
+  "source": "CN109 Rivest & Wack, On the notion of 'software independence' in voting systems",
+  "date": "2006-07",
+  "note": "The graph's earliest piece is the origin. The graph misses Mercuri's voter-verified paper trail (2002, and her earlier 1990s work) and the VVSG 2005 IV material."
+ },
+ "uptake": {
+  "by_year": {
+   "2006": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2012": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2016": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 3
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 2,
+  "extends": 1,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Mercuri",
+   "US Election Assistance Commission (VVSG 2.0)",
+   "Rivest (later 'On the notion of software independence' revision, Riv08b; seen in search, not opened)"
+  ],
+  "note": "Graph proposing/extending groups: Rivest & Wack; Stark (Stark & Wagner 2012 extends; Lindeman & Stark 2012 describes). Six more groups describe it (Winston, Schneier x2, National Academies 2018, Peachy Progressive, Zetter, Rescorla). The low extend count reflects that the idea is settled and is mostly cited, not reworked."
+ },
+ "adoption": [
+  {
+   "name": "Voluntary Voting System Guidelines 2.0",
+   "place": "United States (Election Assistance Commission)",
+   "year": "2021",
+   "url": "https://www.eac.gov/news/2021/02/10/us-election-assistance-commission-adopts-new-voluntary-voting-system-guidelines-20",
+   "note": "Adopted unanimously 10 Feb 2021; lists software independence under improved cybersecurity requirements and 'supports various audit methods supporting software independence'. Also listed in the EAC's VVSG 2 Major Updates sheet (https://www.eac.gov/sites/default/files/TestingCertification/VVSG_2_Major_Updates.pdf, opened)."
+  }
+ ],
+ "maturity": {
+  "score": 5,
+  "rationale": "Named and defined in 2006 (Rivest & Wack, for NIST), codified as a requirement in the US federal voting system standard VVSG 2.0 (EAC, 2021). In the graph it is mostly described (9 describing pieces, 1 extend by Stark & Wagner, 0 critiques), as settled ideas are: new work (evidence-based elections, risk-limiting audits) builds on it rather than changing it. Caveat: VVSG is voluntary and binds only states that require federal certification; no state law requirement was verified, and only one adoption source was opened."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Earlier statement in substance found. Roy G. Saltman, 'Accuracy, Integrity, and Security in Computerized Vote-Tallying', NBS Special Publication 500-158 (National Bureau of Standards, NIST's predecessor), 1988 (opened, first part). It requires that the result be checkable independently of the tallying software. It is 'possible, with a recount, to duplicate the result of an election' (s1.7.1); it recommends 'a manual recount of at least one percent of the ballots of each contest' (s1.8.5); and it singles out DREs because 'no recount independent of the machine is possible' (s1.7.5). It also lists undiscoverable frauds through altered programs and hidden code (s2.9.2). That is the property (software errors or tampering must not change an outcome undetectably, ensured by an independent record "
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Origin is in computer science/election administration at NBS, as is the 2006 naming, so no cross-field borrowing is shown. Saltman frames the checks as 'internal controls' and 'audit trails', vocabulary from accounting/EDP auditing, which suggests an audit-practice source. I did not verify that link (unchecked), so I would not change the card on it."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (merge into K-0380 evidence-based elections): Saltman 1988 bundles independence, recounts and audit trails into one set of requirements, much as evidence-based elections does, which suggests the property and the package grew together. But the card's boundary (one equipment property vs the full evidence framework) is clear, and VVSG 2.0 codifies the property on its own. Keep separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "EAC release (opened): VVSG 2.0 approved unanimously on 10 Feb 2021; it lists 'Software independence' under cybersecurity requirements and 'supports various audit methods supporting software independence'. That meets 5 (codified in an official standard). Context for the card's caveat: the EAC's own 2025 overview (opened, partial) says 41 states 'require some aspect of the federal testing and certification program'. It does not say how many require VVSG 2.0 specifically or mention software independence by name, so binding reach is unconfirmed. One search for a state statute using the term found none (unchecked beyond that). The 1988 NBS report recommending 1% manual recounts adds an early official-guidance strand. Score 5 stands."
+  }
+ },
+ "earliest_known": {
+  "originator": "Roy G. Saltman (National Bureau of Standards)",
+  "date": "1988-10",
+  "title": "Accuracy, Integrity, and Security in Computerized Vote-Tallying (NBS Special Publication 500-158)",
+  "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication500-158.pdf",
+  "quote": "no recount independent of the machine is possible",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Ronald L. Rivest; John P. Wack (NIST)",
+  "date": "2006-07-28",
+  "title": "On the notion of 'software independence' in voting systems (draft paper for the TGDC/NIST)",
+  "url": "https://nist.gov/system/files/si-in-voting.pdf"
+ }
+}

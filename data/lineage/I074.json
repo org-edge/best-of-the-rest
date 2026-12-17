@@ -1,0 +1,127 @@
+{
+ "idea": "I074",
+ "concept": "K-0563",
+ "name": "Voter-roll accuracy through cross-database matching and proof of citizenship",
+ "definition": "An operational concept for maintaining voter rolls: election offices check registrations against other government records (driver licences, Social Security, death records, immigration status, court jury records) and require documentary proof of citizenship before someone can register.",
+ "boundary": {
+  "nearest": "K-0509 Photo voter identification",
+  "difference": "Photo ID checks identity at the polling station when the vote is cast; this idea works on the registration list itself, before and between elections, by matching records and checking citizenship at the point of registration."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Commission on Federal Election Reform (Carter-Baker Commission; co-chairs Jimmy Carter and James A. Baker III)",
+  "date": "2005-09",
+  "title": "Building Confidence in U.S. Elections",
+  "url": "https://eac.gov/sites/default/files/eac_assets/1/6/Exhibit M.PDF",
+  "quote": "all states should use their best efforts to obtain proof of citizenship before registering voters.",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Opened (EAC copy of the report). The same report combines the elements: Rec. 2.6.2 'electronic matching of death records, drivers licenses, local tax rolls, and felon records'; Rec. 2.6.3 courts to give election offices lists of people who declare non-citizenship when summoned for jury duty; Rec. 2.2.3 interstate distributed database. It is the earliest statement found that joins cross-database matching (incl. jury records) with proof of citizenship. Each half has an earlier partial source (see precursors)."
+ },
+ "precursors": [
+  {
+   "originator": "U.S. Congress",
+   "date": "2002-10-29",
+   "title": "Help America Vote Act of 2002, sec. 303 (42 U.S.C. 15483)",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2008-title42/html/USCODE-2008-title42-chap146-subchapIII-partA-sec15483.htm",
+   "note": "Opened. Requires statewide lists, matching with the motor vehicle database, verification via the Commissioner of Social Security, and coordination with state death records. Matching half only; no proof of citizenship."
+  },
+  {
+   "originator": "Arizona voters (Proposition 200, Arizona Taxpayer and Citizen Protection Act)",
+   "date": "2004-11-02",
+   "title": "Arizona Proposition 200 (2004)",
+   "url": "https://ballotpedia.org/Arizona_Taxpayer_and_Citizen_Protection,_Proposition_200_(2004)",
+   "note": "Opened (Ballotpedia). Required 'evidence of United States citizenship when registering to vote'; passed 55.6%. Proof-of-citizenship half only."
+  }
+ ],
+ "origin_searches": [
+  "Carter-Baker Commission 2005 \"Building Confidence in U.S. Elections\" voter registration lists jury citizenship death records proof of citizenship recommendation",
+  "Arizona Proposition 200 2004 documentary proof of citizenship to register to vote Arizona v. Inter Tribal Council",
+  "Help America Vote Act 2002 section 303 computerized statewide voter registration list verification motor vehicle Social Security match death records"
+ ],
+ "graph_earliest": {
+  "source": "EI23 The Heritage Foundation, Does Your Vote Count?",
+  "date": "2025-09",
+  "note": "Graph's earliest piece (2025) is 20 years after the Carter-Baker origin and 23 after HAVA; the graph sample is entirely from the 2025-26 SAVE Act debate."
+ },
+ "uptake": {
+  "by_year": {
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 3,
+    "describes": 0
+   }
+  },
+  "author_groups": 5,
+  "extends": 1,
+  "critiques": 3,
+  "outside_author_groups": [
+   "U.S. Congress (HAVA 2002)",
+   "Arizona Proposition 200 sponsors (2004)",
+   "Commission on Federal Election Reform (Carter-Baker, 2005)",
+   "USCIS / DHS (SAVE voter verification, 2025)"
+  ],
+  "note": "Graph groups: Heritage; methowbb forum posters; Beckel & McNulty; Ryan (More Evidence); Jurski = 5. Critiques outnumber extensions in the graph."
+ },
+ "adoption": [
+  {
+   "name": "Help America Vote Act sec. 303: statewide list matched with motor-vehicle, Social Security and death records",
+   "place": "United States (federal law)",
+   "year": "2002",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2008-title42/html/USCODE-2008-title42-chap146-subchapIII-partA-sec15483.htm",
+   "note": "Opened. Matching is mandatory federal law."
+  },
+  {
+   "name": "Arizona Proposition 200 documentary proof of citizenship to register",
+   "place": "Arizona, USA",
+   "year": "2004",
+   "url": "https://ballotpedia.org/Arizona_Taxpayer_and_Citizen_Protection,_Proposition_200_(2004)",
+   "note": "Opened. Struck down for the federal form in Arizona v. Inter Tribal Council (2013) as preempted by the NVRA."
+  },
+  {
+   "name": "USCIS SAVE overhaul for voter verification: Social Security number lookups, bulk cases, no fee",
+   "place": "United States (DHS/USCIS with SSA; used by states)",
+   "year": "2025",
+   "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/3e1a3ca",
+   "note": "Opened. USCIS bulletin, 22 May 2025, under Executive Order 14248; supports checking citizenship of people on voter rolls and applicants. No counts given."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated as a package in 2005 (21 years), with matching codified in HAVA 2002 and proof of citizenship adopted by Arizona 2004 and federal SAVE tooling in 2025. The matching half is standard practice (score 5 alone), but the proof-of-citizenship half is contested: struck down for federal forms in 2013, and in the graph critiques (3) outnumber extensions (1) across 5 groups. So adopted in 2+ places but not standard as a whole."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Each half has earlier statements than the card lists, but none found joins them before Carter-Baker 2005, so the package origin stands. New precursors: (1) Citizenship check by cross-database matching: Rep. Horn's Voter Eligibility Verification Act, H.R. 1428, introduced 24 Apr 1997 (opened), would have had the Attorney General and SSA run a system letting election officials verify a registrant's citizenship by comparing name and SSN against SSA records, with INS alien-number checks for non-confirmations - essentially the 2025 SAVE-SSA design 28 years early. It failed on 12 Feb 1998 under suspension of the rules, 210-200, short of two-thirds (roll call 17, opened). H.R. 3485 (Mar 1998) carried a similar SSN-based citizenship pilot (CRS 98-273, opened). (2) Documentary proof of citizenship:"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty is reasonable: record linkage is generic administrative practice, and the citizenship-verification tooling (SAVE) came from immigration/benefits administration (1986-87), but I did not verify SAVE's origin here, so unchecked."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued the opposite: the card bundles two separable ideas - (a) list maintenance by record matching, which is uncontested standard practice under HAVA, and (b) documentary proof of citizenship, which is contested and legally constrained (ITCA 2013). Their histories differ (matching 2002 law; DPOC proposed 1997, adopted 2004) and their maturity differs (5 vs about 3). A split would give cleaner lineages and scores. But the graph sources (2025-26 SAVE Act debate) treat them as one package, and Carter-Baker joins them, so the card's single concept is defensible. Flag as a candidate split, not a clear error."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "USCIS bulletin (opened): 22 May 2025, SAVE lets state and local authorities 'input Social Security numbers to help verify U.S. citizenship', bulk submission, fees dropped from 1 Apr 2025 - supports the 2025 entry. HAVA and Prop 200 entries rely on the card's openings (not re-opened). The 1997-98 failure of H.R. 1428 shows the citizenship-matching element was contested for decades, which fits 4 for the package rather than 5. Other state proof-of-citizenship laws (e.g., Kansas, recent state laws) not checked within budget; they would strengthen 'adopted in 2+ places' but not move the score to 5 given the legal contest."
+  }
+ },
+ "earliest_known": {
+  "originator": "Commission on Federal Election Reform (Carter-Baker Commission; co-chairs Jimmy Carter and James A. Baker III)",
+  "date": "2005-09",
+  "title": "Building Confidence in U.S. Elections",
+  "url": "https://eac.gov/sites/default/files/eac_assets/1/6/Exhibit M.PDF",
+  "quote": "all states should use their best efforts to obtain proof of citizenship before registering voters.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

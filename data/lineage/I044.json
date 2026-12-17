@@ -1,0 +1,119 @@
+{
+ "idea": "I044",
+ "concept": "K-0293",
+ "name": "Science sleuthing (independent integrity detection)",
+ "definition": "A mechanism of research self-correction in which researchers outside the journal and the authors' institution systematically screen published papers for image manipulation, duplicated or fabricated data, plagiarism and paper-mill output, and report findings publicly or to journals, often on platforms such as PubPeer or in paid error-detection programmes.",
+ "boundary": {
+  "nearest": "K-0297 Strengthen-not-abolish peer review",
+  "difference": "That idea puts integrity checks inside the journal's own review before or at publication; sleuthing is done after publication by outsiders with no formal role."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Walter W. Stewart and Ned Feder (NIH)",
+  "date": "1987-01-15",
+  "title": "The Integrity of the Scientific Literature (Nature 325:207)",
+  "url": "https://zenodo.org/record/1233053",
+  "quote": "John Darsee was found to have fabricated much of the data",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Opened via the Zenodo record (abstract as rendered by the fetch tool). The abstract describes two outside NIH scientists examining over 100 articles co-authored by Darsee to check errors and lapses by referees, editors and coauthors, and recommends a random audit of published papers. The verbatim sentence stating the method was not retrieved; the quote shows only the triggering case. CS Monitor (27 Jan 1987, opened) confirms the paper analysed 109 papers by Darsee and 47 coauthors and was delayed three years by libel threats."
+ },
+ "precursors": [
+  {
+   "originator": "Oliver Gillie (Sunday Times)",
+   "date": "1976-10-24",
+   "title": "Front-page charge of fraud against the late Sir Cyril Burt",
+   "url": "https://www.skeptic.org.uk/2026/06/from-the-archives-the-cyril-burt-affair-and-historic-accusations-of-fraud/",
+   "note": "Opened (secondary account). An outsider exposing fabricated data after doubts from Leon Kamin and Arthur Jensen; Kamin's first date unverified. Single case, by a journalist, not systematic screening."
+  }
+ ],
+ "origin_searches": [
+  "Stewart Feder 1987 Nature \"The integrity of the scientific literature\" Darsee coauthors fraud busters NIH",
+  "Bik Casadevall Fang 2016 mBio prevalence inappropriate image duplication 20,621 papers",
+  "history of data sleuths outside researchers detecting fabricated data Cyril Burt Kamin 1974 statistical detection of fraud precursors"
+ ],
+ "graph_earliest": {
+  "source": "SP59 Perron, Hiltz-Perron and Victor, Revealed: The inner workings of a paper mill (Retraction Watch)",
+  "date": "2021-12-20",
+  "note": "The graph begins 34 years after Stewart and Feder and five years after Bik, Casadevall and Fang's 2016 screen of 20,621 papers (mBio, opened); it holds only the paper-mill era."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 2
+   }
+  },
+  "author_groups": 7,
+  "extends": 4,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Stewart and Feder (NIH, 1987)",
+   "Bik, Casadevall and Fang (mBio, 2016)",
+   "PubPeer founders incl. Brandon Stell (2012-)",
+   "Elson et al., ERROR project, University of Bern (2024-)"
+  ],
+  "note": "Graph groups: Perron et al.; Meyerowitz-Katz; Heathers; Dr Jo; Aquarius, Bik et al.; Richardson, Byrne, Amaral et al.; Newfield. Bik appears in the graph (2025) and outside (2016): counted once overall."
+ },
+ "adoption": [
+  {
+   "name": "PubPeer post-publication commenting platform",
+   "place": "International",
+   "year": "2012",
+   "url": "https://en.wikipedia.org/wiki/PubPeer",
+   "note": "Opened: launched 2012; comments led to corrections and some retractions; co-founder Brandon Stell received an Einstein Foundation integrity award in Nov 2024."
+  },
+  {
+   "name": "ERROR bug-bounty programme for published papers",
+   "place": "University of Bern, Switzerland",
+   "year": "2024",
+   "url": "https://dig.psy.unibe.ch/research/current_projects/error_estimating_the_reliability_and_robustness_of_research/index_eng.html",
+   "note": "Opened: Feb 2024 to Jan 2028, CHF 250K; investigators paid a base rate plus a severity-dependent bonus."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Systematic outsider auditing stated by Stewart and Feder in 1987; large-scale image screening by Bik et al. in 2016. Graph: 4 extending pieces by 4 groups (2021-2025), no critiques, plus outside groups (Stewart/Feder, Bik et al., PubPeer, ERROR): over 5 groups across decades. In practice: PubPeer (2012-) and the funded ERROR bounty (2024). Not 5: sleuthing remains unpaid or ad hoc for most (Heathers 2024 asks how to fund it), and no law or standard requires journals to act on outside reports."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Three differently phrased searches found no earlier systematic outsider screening of the literature. Fisher on Mendel (1936), Kamin and Gillie on Burt (1970s) and Broad and Wade (1982) appear in the results but are single cases or journalism, and none was opened. The origin stands, but the card's quote is poor: it states only the Darsee case. The Zenodo abstract (re-opened) recommends 'a random study of published papers' to measure how widespread poor practices are. That phrase states the method and should replace the quote. Fisher 1936 remains unchecked as a possible earlier statistical-detection precursor."
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty is right: research integrity within biomedicine and science policy."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "I argued for merging with K-0297 (in-journal integrity checks), since the same tools (image forensics, paper-mill screens) are used by both. The boundary on who checks and when (outsiders, after publication) is real and matters for incentives. No merge."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries not re-opened (budget). The PubPeer and ERROR entries are plausible, and the counts (4 graph groups plus 4 outside, 1987-2025) support 4. Unchecked: the Problematic Paper Screener and similar tools as further adoptions. Not 5, for the card's reasons."
+  }
+ },
+ "earliest_known": {
+  "originator": "Walter W. Stewart and Ned Feder (NIH)",
+  "date": "1987-01-15",
+  "title": "The Integrity of the Scientific Literature (Nature 325:207)",
+  "url": "https://zenodo.org/record/1233053",
+  "quote": "John Darsee was found to have fabricated much of the data",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

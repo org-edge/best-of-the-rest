@@ -1,0 +1,125 @@
+{
+ "idea": "I082",
+ "concept": "K-0093",
+ "name": "Mixed lot-and-election selection",
+ "definition": "A selection mechanism for office holders that combines voting and random draw, either by drawing lots from a pool of elected or approved candidates or by alternating lot rounds and approval-vote rounds, so that no faction can control the outcome and unsuitable people are screened out.",
+ "boundary": {
+  "nearest": "K-0013 Sortition legislative chamber",
+  "difference": "A sortition chamber fills a whole body by pure lot from the population; this mechanism chooses individual officers by a mix of vote and lot, with the vote acting as a quality or acceptability filter."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Solon of Athens, as recorded by Aristotle (Athenaion Politeia)",
+  "date": "c. 594 BCE (reform attributed to Solon; recorded c. 330 BCE)",
+  "title": "The Athenian Constitution, Part 8 (trans. Frederic G. Kenyon)",
+  "url": "https://classics.mit.edu/Aristotle/athenian_const.mb.txt",
+  "quote": "The elections to the various offices Solon enacted should be by lot, out of candidates selected by each of the tribes.",
+  "cross_field": "",
+  "source_field_origin": null,
+  "note": "Earliest public statement found of lot from pre-elected candidates (klerosis ek prokriton). The attribution to Solon is Aristotle's, written about 260 years later; the earliest surviving text is therefore c. 330 BCE."
+ },
+ "precursors": [],
+ "origin_searches": [
+  "Aristotle Constitution of Athens 8.1 Solon archons \"by lot out of a body previously selected\" klerosis ek prokriton",
+  "Venice doge election 1268 procedure alternating lot and vote rounds Mowbray Gollmann \"Electing the Doge of Venice\"",
+  "Florence 1328 scrutiny squittinio imborsazione election then lot officeholders sortition combined election history"
+ ],
+ "graph_earliest": {
+  "source": "ST23 Parker, Randomness and Legitimacy in Selecting Democratic Representatives",
+  "date": "2011-12",
+  "note": "About 2,600 years after the origin; the graph holds only modern analysis and description of the historical uses."
+ },
+ "uptake": {
+  "by_year": {
+   "2011": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 2,
+  "proposes": 0,
+  "extends": 2,
+  "critiques": 0,
+  "graph_author_groups": "Parker; Cirone & Van Coppenolle (Jones and Bouricius describe only)",
+  "outside_author_groups": [
+   "Aristotle (Athenaion Politeia)",
+   "Mowbray & Gollmann (security analysis of the Venetian protocol, 2007)",
+   "Brown University Florentine Renaissance Resources (Tratte project)"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "Klerosis ek prokriton for Athenian magistracies",
+   "place": "Athens",
+   "year": "c. 594 BCE",
+   "url": "https://classics.mit.edu/Aristotle/athenian_const.mb.txt",
+   "note": "Lot among candidates pre-selected by each tribe, per Aristotle."
+  },
+  {
+   "name": "Election of the Doge (ten alternating lot and approval rounds)",
+   "place": "Republic of Venice",
+   "year": "1268",
+   "url": "https://gwern.net/doc/cs/security/2007-mowbray.pdf",
+   "note": "Used 1268-1797; colleges reduced by lot and enlarged by election; Mowbray & Gollmann (2007) argue it gives minorities chances, favours popular candidates and resists corruption."
+  },
+  {
+   "name": "Scrutiny followed by drawing names from purses (tratte) for the highest offices",
+   "place": "Republic of Florence",
+   "year": "1328",
+   "url": "https://cds.library.brown.edu/projects/tratte/historicalOverview.html",
+   "note": "Periodic scrutinies approved eligible men; names drawn by lot from the approved purses."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "first_pass_score": 3,
+  "rationale": "Historically the mechanism was adopted for centuries in at least three polities (Athens, Venice 1268-1797, Florence from 1328), which on its own would fit 4. As a design for modern institutions it is not in use: the graph has 2 extending groups (Parker 2011; Cirone & Van Coppenolle 2026) plus describes, and outside work found is analysis of historical cases (Mowbray & Gollmann 2007). Scored 3 because current uptake is analysis and proposals, with no present-day adoption found. | Adversarial revision: The card scored 3 only because 'no present-day adoption' was found; two exist. (1) Coptic Orthodox papal election since 1957 (Wikipedia, opened): an assembly of about 1,000 votes, the top three go forward, and 'a blindfolded child pulls one of three cards from within a chalice'; last used 4 Nov 2012 (Tawadros II). That is lot among elected candidates, exactly klerosis ek prokriton. (2) Mexico's judicial election under the reform published 15 Sept 2024 (Wilson Center, opened): evaluation committees approve qualified candidates, then a public lottery narrows the pool to the number of open positi"
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Opened the MIT Classics text: Part 8 does say 'The elections to the various offices Solon enacted should be by lot, out of candidates selected by each of the tribes'; it also says that before Solon the Areopagus appointed officials by its own judgment, so no earlier Athenian mixed procedure is stated there. No earlier statement searched beyond this (unchecked for e.g. other Greek poleis or non-Greek sources)."
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. Religious practice is a parallel field (Acts 1:23-26 Matthias: two nominated, then lot; Coptic papal election), but none predates Solon; not checked by search beyond the Coptic case."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Strongest opposite argument: merge with I005 / K-0877 'Threshold-plus-lottery selection among the qualified', since a vote used as an acceptability filter followed by lot is structurally a threshold lottery, and Mexico's 2024 judicial process (expert qualification, then lot) straddles both. Not clearly wrong to keep separate: this idea's filter is an election (political legitimacy, anti-faction) and its domain is office holders, and the Venetian alternating rounds have no counterpart in I005. Recommend an explicit cross-link."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "The card scored 3 only because 'no present-day adoption' was found; two exist. (1) Coptic Orthodox papal election since 1957 (Wikipedia, opened): an assembly of about 1,000 votes, the top three go forward, and 'a blindfolded child pulls one of three cards from within a chalice'; last used 4 Nov 2012 (Tawadros II). That is lot among elected candidates, exactly klerosis ek prokriton. (2) Mexico's judicial election under the reform published 15 Sept 2024 (Wilson Center, opened): evaluation committees approve qualified candidates, then a public lottery narrows the pool to the number of open positions, then branch approval and popular vote on 1 June 2025. Binding, national, current. With centuries of historical use (Athens, Venice 1268-1797, Florence 1328) plus these current uses, 4 fits. Not 5"
+  }
+ },
+ "earliest_known": {
+  "originator": "Solon of Athens, as recorded by Aristotle (Athenaion Politeia)",
+  "date": "c. 594 BCE (reform attributed to Solon; recorded c. 330 BCE)",
+  "title": "The Athenian Constitution, Part 8 (trans. Frederic G. Kenyon)",
+  "url": "https://classics.mit.edu/Aristotle/athenian_const.mb.txt",
+  "quote": "The elections to the various offices Solon enacted should be by lot, out of candidates selected by each of the tribes.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

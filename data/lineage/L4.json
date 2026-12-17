@@ -1,0 +1,184 @@
+{
+ "idea": "L4",
+ "concept": "K-0376",
+ "name": "Bottom-up data trusts",
+ "definition": "An institution in which data subjects pool the rights they hold over their personal data into an express legal trust whose independent trustees owe them undivided fiduciary loyalty and negotiate data use with controllers; many competing trusts with different terms let people choose and exit.",
+ "merges": [
+  {
+   "concept": "K-0814",
+   "decision": "keep separate",
+   "reason": "The ODI definition is a generic data-trust structure (any trustors, any purpose, six design characteristics) and does not require data subjects as settlors or an ecosystem of competing trusts."
+  },
+  {
+   "concept": "K-0176",
+   "decision": "keep separate",
+   "reason": "Sector trusts that supply data for public AI with revenue sharing are a use of trusts for data supply, not the subject-led, competing-trust mechanism."
+  },
+  {
+   "concept": "K-0967",
+   "decision": "keep separate",
+   "reason": "Hall-Pesenti data trusts are explicitly not legal trusts but repeatable sharing frameworks between organisations; Delacroix and Lawrence contrast their idea with this one."
+  },
+  {
+   "concept": "K-0596",
+   "decision": "keep separate",
+   "reason": "A statutory duty on firms to negotiate with trusts is a complementary legal mandate layered on data trusts, not the trust mechanism itself."
+  }
+ ],
+ "origin": {
+  "originator": "Neil D. Lawrence",
+  "date": "2016-06-03",
+  "title": "Data trusts could allay our privacy fears (The Guardian Media & Tech Network op-ed; reposted on inverseprobability.com)",
+  "url": "https://inverseprobability.com/2016/06/03/data-trusts",
+  "quote": "An ecosystem of data trusts would have the advantage of providing individual choice",
+  "cross_field": "trust law and mutual societies",
+  "source_field_origin": {
+   "note": "Borrows the trust of English equity and the model of 19th-century voluntary mutual land societies, which Lawrence cites as the analogy; the trust has no single modern originator.",
+   "url": "https://inverseprobability.com/2016/06/03/data-trusts"
+  }
+ },
+ "precursors": [
+  {
+   "originator": "Lilian Edwards",
+   "date": "2004",
+   "title": "The Problem with Privacy, 18 International Review of Law, Computers & Technology",
+   "url": "https://core.ac.uk/download/286714119.pdf",
+   "note": "Delacroix and Lawrence credit Edwards as first to see trusts as a way to manage personal data given in small contributions, but as an implied trust with collectors as trustees (no undivided loyalty). Seen via their citation, not opened directly."
+  },
+  {
+   "originator": "Ernst Hafen; Donald Kossmann; Angela Brand",
+   "date": "2014",
+   "title": "Health data cooperatives - citizen empowerment, Methods of Information in Medicine 53(2)",
+   "url": "https://cris.maastrichtuniversity.nl/en/publications/health-data-cooperatives-citizen-empowerment/",
+   "note": "Citizens pool health data in cooperatives 'solely owned and controlled by their members': collective, subject-controlled pooling, but cooperative rather than trust form."
+  },
+  {
+   "originator": "Jack M. Balkin",
+   "date": "2016",
+   "title": "Information Fiduciaries and the First Amendment, 49 UC Davis Law Review 1183",
+   "url": "https://core.ac.uk/download/286714119.pdf",
+   "note": "Fiduciary duties placed on data collectors themselves; Delacroix and Lawrence treat it as a contrasting approach. Seen via their citation."
+  }
+ ],
+ "origin_searches": [
+  "Neil Lawrence 2016 Guardian \"data trusts\" could allay our privacy fears",
+  "personal data held in trust trustees fiduciary pooled data subjects proposal before 2016 \"data trust\" OR \"information trust\" OR \"data cooperative\"",
+  "Hafen Kossmann Brand 2014 \"health data cooperatives\" citizen-controlled pooling personal data (other field: health informatics)",
+  "Followed citations in Delacroix & Lawrence (core.ac.uk/download/286714119.pdf): Lawrence 2016, Edwards 2004, Balkin 2016, Hall-Pesenti 2017"
+ ],
+ "graph_earliest": {
+  "source": "DA06 Delacroix & Lawrence, Bottom-up data Trusts",
+  "date": "2018",
+  "note": "Graph earliest is the 2018 SSRN/IDPL paper; the public origin is Lawrence's 2016 op-ed, which that paper itself cites as the first public suggestion."
+ },
+ "uptake": {
+  "by_year": {
+   "2018": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 3
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 1,
+    "describes": 2
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   }
+  },
+  "author_groups": 6,
+  "extends": 3,
+  "critiques": 2,
+  "note": "Groups among proposing/extending/critiquing pieces: Delacroix-Lawrence; McFarlane; Prewitt; Ada Lovelace Institute/AI Council; Porcaro; Jonker. No candidates merged, so only K-0376 links counted."
+ },
+ "adoption": [
+  {
+   "name": "Data Trusts Initiative (University of Cambridge; funds and supports bottom-up data trust pilots)",
+   "place": "UK",
+   "year": "2022",
+   "url": "https://www.cst.cam.ac.uk/node/4728871",
+   "note": "Announced first pilots 15 March 2022; McGovern Foundation funding. Led by the originators."
+  },
+  {
+   "name": "Brixham Data Trust (pilot)",
+   "place": "Brixham, Devon, UK",
+   "year": "2022",
+   "url": "https://www.cst.cam.ac.uk/node/4728871",
+   "note": "Community exercises data rights and decides collectively on local data use."
+  },
+  {
+   "name": "Born in Scotland Data Trust (pilot)",
+   "place": "Scotland, UK",
+   "year": "2022",
+   "url": "https://edinburgh-pregnancy-research.ed.ac.uk/current-studies/born-in-scotland-data-trust",
+   "note": "Participants pool data rights; trustees decide data use for a birth cohort; still a pilot in 2025, legal constitution not stated."
+  },
+  {
+   "name": "EU Data Governance Act, Art. 12(m) data intermediation services",
+   "place": "European Union",
+   "year": "2022",
+   "url": "https://prighter.com/resources/laws/data-governance-act/articles/article-12",
+   "note": "Adjacent codification: intermediaries serving data subjects 'shall act in the data subjects' best interest'; a loyalty duty for intermediaries, not a trust mandate."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "First stated 2016 (Lawrence), elaborated 2018; extended by 3 groups independent of the originators (McFarlane 2019, Prewitt 2021, Ada Lovelace/AI Council 2021) and critiqued by 2 (Porcaro 2021, Jonker 2024); six groups in all. Practice is at pilot stage (Brixham and Born in Scotland pilots via the Data Trusts Initiative, 2022) with only an adjacent best-interest duty in the EU DGA; no operating, legally constituted bottom-up trust confirmed. Still changing shape, so 3 not 4. | Adversarial revision: The card counts the Ada Lovelace Institute/AI Council report (2021) as an independent extender, but the report's listed authors include the Data Trusts Initiative, the originators' own initiative (Lawrence's lab lists it as 'The Ada Lovelace Institute, The AI Council, The Data Trusts Initiative'), and Delacroix spoke at its launch. Under the protocol it belongs to the originator group. That leaves two independent extenders in the graph (McFarlane 2019, Prewitt 2021) plus two critics, short of th",
+  "first_pass_score": 3
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Opened the Lawrence 2016 post: it states the idea ('Data subjects would pool their data forming a trust, stipulating conditions under which data could be shared'; trustees as 'guardians of individual interests'; 'an ecosystem of data trusts'), dated 3 June 2016. It does not use the word 'fiduciary'; the undivided-loyalty element is added in the 2018 Delacroix-Lawrence paper, which itself calls the 2016 piece the first public suggestion. No earlier statement of subject-settled competing legal trusts found. Closest earlier substance, to add as a precursor: the 'infomediary' (Hagel and Rayport, H"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Lawrence's post does frame data trusts as mutuals and cites 19th-century land societies ('Land societies were an early form of mutual'), and the trust of equity is the legal form. A second source field the card omits: marketing/e-commerce (the 1997-1999 infomediary), which anticipated the consumer-side data agent but not the trust form."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued the opposite for each. K-0814 (ODI 2018 definition): it postdates Lawrence and is a generic trust test that admits organisation-settled trusts; the ODI's own pilots were not subject-led, so keep separate holds. K-0967 (Hall-Pesenti): the Delacroix-Lawrence paper (footnote 49) explicitly contrasts that 'repeatable framework' usage. K-0176 and K-0596 are uses of or mandates layered on trusts. No evidence that any decision is wrong."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "The card counts the Ada Lovelace Institute/AI Council report (2021) as an independent extender, but the report's listed authors include the Data Trusts Initiative, the originators' own initiative (Lawrence's lab lists it as 'The Ada Lovelace Institute, The AI Council, The Data Trusts Initiative'), and Delacroix spoke at its launch. Under the protocol it belongs to the originator group. That leaves two independent extenders in the graph (McFarlane 2019, Prewitt 2021) plus two critics, short of the '3+ independent groups' needed for 3. Practice is still pilots only: the March 2022 DTI announceme"
+  }
+ },
+ "earliest_known": {
+  "originator": "Neil D. Lawrence",
+  "date": "2016-06-03",
+  "title": "Data trusts could allay our privacy fears (The Guardian Media & Tech Network op-ed; reposted on inverseprobability.com)",
+  "url": "https://inverseprobability.com/2016/06/03/data-trusts",
+  "quote": "An ecosystem of data trusts would have the advantage of providing individual choice",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null,
+ "boundary": {
+  "nearest": "Information fiduciaries (I019)",
+  "difference": "Data trusts pool data under an independent trustee chosen by data subjects; information fiduciaries put loyalty duties on the firms that hold the data."
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "idea": "I072",
+ "concept": "K-0553",
+ "name": "Rough consensus as absence of unaddressed objections",
+ "definition": "A group decision rule: the chair judges rough consensus by whether every technical objection has been considered and answered with reasons (not necessarily accommodated), weighing arguments rather than counting heads, with hums used to open rather than settle discussion.",
+ "boundary": {
+  "nearest": "K-0387 Multistakeholderism as structured contestation",
+  "difference": "That is a description of how internet governance works; this is a specific decision rule for when a working group has decided."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "World Wide Web Consortium (W3C Process Document)",
+  "date": "2003-06-18",
+  "title": "W3C Process Document, section 3.3 Consensus",
+  "url": "https://www.w3.org/2003/06/Process-20030618/policies.html",
+  "quote": "dissenters cannot stop a group's work simply by saying that they cannot live with the decision.",
+  "cross_field": "Quaker (Religious Society of Friends) voteless decision practice",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "David Clark",
+   "date": "1992",
+   "title": "IETF plenary presentation ('We reject: kings, presidents and voting. We believe in: rough consensus and running code')",
+   "url": "https://www.rfc-editor.org/rfc/rfc7282.html",
+   "note": "Verified only as cited in RFC 7282; primary slides not opened. Coins 'rough consensus' without the objections-addressed test. Partial."
+  },
+  {
+   "originator": "IETF (RFC 1603)",
+   "date": "1994",
+   "title": "IETF Working Group Guidelines and Procedures",
+   "url": "https://www.rfc-editor.org/rfc/rfc7282.html",
+   "note": "Verified only as cited in RFC 7282: described rough consensus as the 'dominant view'. The opposite of the head-count-free test; primary not opened."
+  },
+  {
+   "originator": "IETF (RFC 2418 / BCP 25)",
+   "date": "1998",
+   "title": "IETF Working Group Guidelines and Procedures",
+   "url": "https://www.rfc-editor.org/rfc/rfc7282.html",
+   "note": "Verified as cited in RFC 7282 ('51% of the working group does not qualify as \"rough consensus\"') and in draft-nottnick-ietf-decisions-01; primary not opened."
+  },
+  {
+   "originator": "W3C",
+   "date": "2005-10-14",
+   "title": "W3C Process Document: Consensus and dissent",
+   "url": "https://w3.org/2005/10/Process-20051014/policies.html",
+   "note": "Opened. Consensus when support exists and 'nobody in the set registers a Formal Objection'; 'Dissenters cannot stop a group's work simply by saying that they cannot live with a decision.' A parallel objection-based rule, but keyed to formal objections rather than reasoned answers. Partial."
+  }
+ ],
+ "origin_searches": [
+  "RFC 2418 IETF Working Group Guidelines 1998 \"rough consensus\" definition chair determine consensus humming",
+  "David Clark 1992 \"We reject: kings, presidents and voting. We believe in: rough consensus and running code\" IETF plenary origin",
+  "consensus as absence of sustained objection decision rule origin standards bodies ISO \"sustained opposition\" OR \"lack of sustained opposition\" OR W3C \"formal objection\" history"
+ ],
+ "graph_earliest": {
+  "source": "IG26 Pete Resnick, On Consensus and Humming in the IETF",
+  "date": "2013-01-28",
+  "note": "The graph's earliest piece is the origin (draft stage). It lacks Clark 1992, RFC 1603, RFC 2418 and the W3C 2005 Process as precursors."
+ },
+ "uptake": {
+  "by_year": {
+   "2013": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2017": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 4,
+  "extends": 2,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Mark Nottingham, 'Consensus in Internet Standards' (blog, 2024-05-24, opened)",
+   "W3C Process (2005, parallel rule)"
+  ],
+  "note": "Graph groups: Resnick (IG26; IG80 co-authored with Nottingham counted with him); Woods; Huston; Bernstein = 4. Bernstein (2025) is tagged extends but argues the IETF has abandoned the rule's protections for dissent, so in substance it is closer to a critique of practice than of the rule."
+ },
+ "adoption": [
+  {
+   "name": "RFC 7282 (Informational) as IETF chairs' reference for judging rough consensus",
+   "place": "IETF (international)",
+   "year": "2014",
+   "url": "https://www.rfc-editor.org/rfc/rfc7282.html",
+   "note": "Opened. Informational status, not a BCP; quoted by Nottingham (2024) as practice."
+  },
+  {
+   "name": "draft-nottnick-ietf-decisions-01, proposed BCP updating RFC 2418 section 3.3 ('Following [RFC7282]')",
+   "place": "IETF (international)",
+   "year": "2026",
+   "url": "https://datatracker.ietf.org/doc/html/draft-nottnick-ietf-decisions-01",
+   "note": "Opened. Individual draft, 'no formal standing'; says it articulates 'existing practices'. Proposed codification, not yet adopted."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "first_pass_score": 3,
+  "rationale": "Stated in 2013 (RFC 7282, 2014), building on the IETF's 1992-1998 rough-consensus norm; about 13 years old. In the graph, 4 author groups with 2 extends and 0 tagged critiques (Bernstein 2025 contests practice). Used as the IETF's working reference since 2014, but only as an Informational RFC; codification as BCP is a 2026 individual draft without standing, and adoption beyond the IETF was not verified (W3C uses a parallel formal-objection rule from 2005). Still changing shape, so 3 rather than 4. | Adversarial revision: Counting the W3C form, the rule has been in official process documents of two major standards bodies for 20+ years (W3C Process since at least 2003, continued in 2005 and later; IETF working practice via RFC 7282 since 2014, with a 2026 draft to codify it as BCP). Extended by 5+ groups over 5+ years (Resnick, Nottingham, Woods, Huston, Bernstein, W3C). Meets 4. Not 5: at the IETF it is still Informational, and Bernstein contests practice. Adoption outside standards bodies (WebAssembly CG consensus page, MediaWiki governance RFC) surfaced in search but could not be opened: unchecked."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The core rule (decide by whether objections have been duly considered, not accommodated or counted; the chair judges; dissenters cannot block by saying they cannot live with it) was in the W3C Process Document of 18 June 2003 (opened), ten years before Resnick: it 'requires Chairs to ensure that groups consider all legitimate views and objections'; once 'the legitimate concerns of the dissenters have received due consideration as far as is possible and reasonable', objections are recorded and the group moves on; and 'dissenters cannot stop a group's work simply by saying that they cannot live with the decision'. The card lists only the 2005 W3C version as a 'parallel' rule. Differences: W3C labels this a decision with dissent rather than consensus, asks for minimum active-support threshold"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Quaker source (Sheeran 1983) remains as RFC 7282 cites it, book unverified. But a within-field standards lineage (ISO Guide 2 1986, W3C 2003) is a strong alternative source, so 'cross-field' should be read as one inspiration, not the sole origin."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Argued the opposite: the W3C objection-handling rule could be merged in as the same idea. With the origin revised to W3C 2003 that is effectively what happens; no separate concept needed."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "Counting the W3C form, the rule has been in official process documents of two major standards bodies for 20+ years (W3C Process since at least 2003, continued in 2005 and later; IETF working practice via RFC 7282 since 2014, with a 2026 draft to codify it as BCP). Extended by 5+ groups over 5+ years (Resnick, Nottingham, Woods, Huston, Bernstein, W3C). Meets 4. Not 5: at the IETF it is still Informational, and Bernstein contests practice. Adoption outside standards bodies (WebAssembly CG consensus page, MediaWiki governance RFC) surfaced in search but could not be opened: unchecked."
+  }
+ },
+ "earliest_known": {
+  "originator": "World Wide Web Consortium (W3C Process Document)",
+  "date": "2003-06-18",
+  "title": "W3C Process Document, section 3.3 Consensus",
+  "url": "https://www.w3.org/2003/06/Process-20030618/policies.html",
+  "quote": "dissenters cannot stop a group's work simply by saying that they cannot live with the decision.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Pete Resnick",
+  "date": "2013-01-28 (draft-resnick-on-consensus-00, per graph; -01 opened, dated 2013-02-13; published as RFC 7282 in June 2014)",
+  "title": "On Consensus and Humming in the IETF (draft-resnick-on-consensus, later RFC 7282)",
+  "url": "https://www.ietf.org/archive/id/draft-resnick-on-consensus-01.txt"
+ }
+}

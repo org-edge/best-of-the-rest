@@ -1,0 +1,126 @@
+{
+ "idea": "I031",
+ "concept": "K-0116",
+ "name": "Tort liability as AI governance",
+ "definition": "A governance mechanism that relies on negligence, strict and products liability (possibly with punitive damages) to make AI developers bear the expected cost of harms their systems cause, so that liability exposure gives them incentives to manage risk, in place of or ahead of ex ante regulation.",
+ "boundary": {
+  "nearest": "K-0118 Regulation-tort complementarity; K-0117 Mandatory AI liability insurance",
+  "difference": "This idea is about tort liability itself as the incentive instrument; K-0118 concerns how tort interacts with regulation, and K-0117 adds a compulsory insurance layer on top of liability."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Matthew U. Scherer",
+  "date": "2015-05-31 (SSRN; published Harvard JOLT 29(2), 2016)",
+  "title": "Regulating Artificial Intelligence Systems: Risks, Challenges, Competencies, and Strategies",
+  "url": "https://papers.ssrn.com/abstract=2609777",
+  "quote": "concludes with a proposal for an indirect form of AI regulation based on differential tort liability",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Abstract opened at SSRN (written 30 May 2015, posted 31 May 2015). Scherer's design ties lighter liability to certified systems; it is the earliest found statement of tort liability as an AI regulatory instrument rather than only a compensation question."
+ },
+ "precursors": [
+  {
+   "originator": "Leon E. Wein",
+   "date": "1992 (Fall)",
+   "title": "The Responsibility of Intelligent Artifacts: Toward an Automation Jurisprudence (Harvard JOLT vol. 6)",
+   "url": "https://jolt.law.harvard.edu/assets/articlePDFs/v06/06HarvJLTech103.pdf",
+   "note": "Opened (first 100k chars). Argues unattended intelligent artifacts should be subject to liability independent of human masters; liability of the machine, not developer incentives. Partial."
+  },
+  {
+   "originator": "David C. Vladeck",
+   "date": "2014-03-01",
+   "title": "Machines Without Principals: Liability Rules and Artificial Intelligence (Washington Law Review 89(1))",
+   "url": "https://core.ac.uk/download/267980291.pdf",
+   "note": "Opened. Asks whether creators of thinking machines should be held strictly liable and proposes inferring defect for untraceable accidents; framed as allocating loss, not as a governance mechanism. Partial."
+  }
+ ],
+ "origin_searches": [
+  "earliest proposal tort liability artificial intelligence developers incentives risk Karnow 1996 Liability for Distributed Artificial Intelligences",
+  "Scherer 2016 Regulating Artificial Intelligence Systems tort liability certification incentives Harvard Journal of Law & Technology",
+  "Vladeck 2014 Machines Without Principals liability rules artificial intelligence strict liability autonomous"
+ ],
+ "graph_earliest": {
+  "source": "AG61 van der Merwe; Ramakrishnan; Anderljung, Tort Law and Frontier AI Governance (Lawfare)",
+  "date": "2024-05-24",
+  "note": "The graph starts nine years after Scherer 2015 and misses Vladeck 2014 and Weil's earlier law-review work; it only holds the frontier-AI/catastrophic-risk wave of 2024-2026."
+ },
+ "uptake": {
+  "by_year": {
+   "2024": {
+    "proposes": 0,
+    "extends": 4,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 5,
+  "extends": 7,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Matthew Scherer (origin)",
+   "David Vladeck (precursor)",
+   "Leon Wein (precursor)",
+   "EU legislator (revised Product Liability Directive)"
+  ],
+  "note": "Graph extending groups: van der Merwe/Ramakrishnan/Anderljung; Gabriel Weil (4 pieces: CN215, SE01, AG63, AG36); Kierans et al.; Stevie Cline = 4. One describing group (Fathom). No critiques in the graph."
+ },
+ "adoption": [
+  {
+   "name": "Revised Product Liability Directive (EU) 2024/2853, extending strict product liability to software and AI systems",
+   "place": "European Union",
+   "year": "2024",
+   "url": "https://www.lw.com/en/insights/2024/12/New-EU-Product-Liability-Directive-Comes-Into-Force",
+   "note": "Opened: in force 9 Dec 2024, transposition by 9 Dec 2026; covers standalone AI systems and AI components. Compensation-focused law, but it is the liability incentive applied to AI developers."
+  },
+  {
+   "name": "Garcia v. Character Technologies (M.D. Fla.) ruling that a chatbot app is a product for product liability and negligence claims",
+   "place": "United States (Florida)",
+   "year": "2025",
+   "url": "https://blog.ericgoldman.org/archives/2025/05/addiction-lawsuit-against-character-ai-can-proceed-garcia-v-character-technologies.htm",
+   "note": "Opened: 21 May 2025 order letting product liability and negligence claims against an AI developer proceed; a trial-level ruling, not settled law."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated as a governance tool by Scherer in 2015 (11 years), with 1992 and 2014 precursors. Graph: 7 extends from 4 groups 2024-2026, 0 critiques; outside, Scherer, Vladeck and EU legislators add more. Adopted in practice in 2+ places: EU PLD 2024/2853 covers AI software, and US courts are applying product liability to AI developers (Garcia 2025). Not 5: the frontier-risk variants (strict liability for catastrophic harm, punitive damages) remain proposals and are still changing shape."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Scherer abstract re-opened (written 30 May 2015, posted 31 May 2015): it 'proposes an indirect form of AI regulation based on differential tort liability'. Earlier candidates tried: Mykytyn, Mykytyn & Slinkman 1990 (MIS Quarterly 14(1), opened abstract) treat product liability and negligence for expert systems as a legal risk for developers to forestall, not as a regulatory instrument; Allen & Widdison 1996 (Harvard JOLT 9, opened) make an incentive argument but for contract attribution, not tort. Gerstner 1993 (Santa Clara L. Rev. 33:239) found but only metadata visible, so whether it argues liability as an incentive is unchecked. Karnow 1996 (Berkeley Tech LJ) could not be opened (host blocked); from its title and its role in Koops et al. it likely argues tort fails and proposes a regist"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty claim. The general idea that tort liability deters harm and substitutes for ex ante regulation is standard law-and-economics (e.g. the Calabresi/Shavell tradition), so the idea is arguably an application of an older general legal theory to AI rather than an AI-specific invention. Not searched within quota; flag for the reader, not a revision."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued for merging with K-0117 (mandatory insurance): insurance schemes like Karnow's are built on liability, but they add a compulsory layer and are often proposed because tort is thought to fail, so the separation holds. Argued for merging with K-0118 (complementarity): K-0118 is about the interaction, so separate. No merge decisions to overturn."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries not re-opened (quota); card says both were opened. Caveat: the EU PLD 2024/2853 is a compensation statute and the Garcia ruling is a trial-level motion decision, so 'adopted in practice' rests on general product liability law reaching AI rather than on liability deliberately chosen as an AI governance instrument. That argues for 3-4; with two places and an in-force statute, 4 is defensible. Missing check: whether the EU AI Liability Directive proposal (2022) was withdrawn, which would be a counter-signal (not checked)."
+  }
+ },
+ "earliest_known": {
+  "originator": "Matthew U. Scherer",
+  "date": "2015-05-31 (SSRN; published Harvard JOLT 29(2), 2016)",
+  "title": "Regulating Artificial Intelligence Systems: Risks, Challenges, Competencies, and Strategies",
+  "url": "https://papers.ssrn.com/abstract=2609777",
+  "quote": "concludes with a proposal for an indirect form of AI regulation based on differential tort liability",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

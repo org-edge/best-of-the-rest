@@ -1,0 +1,232 @@
+{
+ "idea": "L1",
+ "concept": "K-0367",
+ "name": "Partial randomisation in grant funding",
+ "definition": "A funding mechanism in which peer review sorts proposals into clear winners (funded directly), clear rejects, and a middle band of fundable or indistinguishable proposals among which awards are made by lottery.",
+ "merges": [
+  {
+   "concept": "K-0877",
+   "decision": "keep separate",
+   "reason": "General threshold-plus-lottery selection across admissions, hiring and posts; L1 is the grant-funding instance with a directly funded top band, so K-0877 is the parent family, not a duplicate."
+  },
+  {
+   "concept": "K-0881",
+   "decision": "keep separate",
+   "reason": "Generic allocation by lot among qualified applicants for any scarce good (housing, jobs, places); broader than grant funding and lacks the direct-fund top band (K-0881 and K-0877 look like duplicates of each other)."
+  },
+  {
+   "concept": "K-0880",
+   "decision": "keep separate",
+   "reason": "A specific statistical refinement (Bayesian expected-rank model defining the lottery band by credible-interval overlap) of L1, i.e. a sub-method rather than the same idea."
+  },
+  {
+   "concept": "K-0316",
+   "decision": "keep separate",
+   "reason": "Randomises reviewer assignment to block collusion, not the funding decision itself."
+  }
+ ],
+ "origin": {
+  "originator": "Gerald Goodhardt (discussant of C. Boyle, Royal Statistical Society)",
+  "date": "1997-07-09 (meeting); published 1998, The Statistician 47(2)",
+  "title": "see url",
+  "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf",
+  "quote": "the remainder should be allocated by means of a lottery among the remaining top-graded projects",
+  "cross_field": "selection by lot (general; Boyle 1997), with admissions precedent (Dutch medical-school lottery, 1975)",
+  "source_field_origin": null,
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Elise S. Brezis",
+   "date": "2006-06",
+   "title": "Focal Randomization: An optimal mechanism for the evaluation of R&D (DEGIT conference paper c011_035; journal version Science and Public Policy 34(10):691-698, Dec 2007)",
+   "url": "https://ideas.repec.org/p/deg/conpap/c011_035.html",
+   "note": "origin before adversarial check"
+  },
+  {
+   "originator": "Daniel S. Greenberg",
+   "date": "1998-02-28",
+   "title": "Chance and grants (The Lancet 351:686)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9500372/",
+   "note": "Full lottery for grants (no top band). PubMed has no abstract; the content is per Wikipedia 'Funding by lottery'. Greenberg repeated it in 2008 (Chronicle of Higher Education), which Fang & Casadevall 2016 cite as prior proposal."
+  },
+  {
+   "originator": "Conall Boyle",
+   "date": "1987-05-13",
+   "title": "Proposed Social Invention: Random Selection",
+   "url": "https://www.conallboyle.com/lottery/SocialInvention_Randomselection.pdf",
+   "note": "General lottery among qualified applicants for scarce goods (graph merge candidate K-0881). Not opened in this pass. A broader parent idea, not specific to grants."
+  },
+  {
+   "originator": "Ferric C. Fang; Arturo Casadevall",
+   "date": "2016-04-12",
+   "title": "Research Funding: the Case for a Modified Lottery",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959526",
+   "note": "The graph's earliest piece. It popularised the 'modified lottery' (threshold then lottery) and cites only Greenberg 2008 as a prior proposer, not Brezis."
+  }
+ ],
+ "origin_searches": [
+  "Brezis 2007 \"focal randomisation\" optimal mechanism evaluation R&D projects",
+  "Greenberg 1998 Lancet \"chance of a lifetime\" lottery research grants",
+  "earliest proposal fund top proposals directly, random draw among middle-ranked grant applications history",
+  "history of proposals to allocate research grants by lottery among acceptable applications before 2000",
+  "Followed citations: Fang & Casadevall 2016 reference list (Greenberg 2008); Wikipedia 'Funding by lottery' history section (Greenberg 1998, Brezis 2007, Gillies 2014)"
+ ],
+ "graph_earliest": {
+  "source": "RS01 Fang & Casadevall, Research Funding: the Case for a Modified Lottery",
+  "date": "2016-04-12",
+  "note": "About 10 years after the origin (Brezis 2006/2007). The graph misses Brezis and Greenberg. Merge candidate K-0881 includes Boyle 1987, which is the generic parent idea."
+ },
+ "uptake": {
+  "by_year": {
+   "2016": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 4
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 0,
+    "describes": 5
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 16,
+  "extends": 15,
+  "critiques": 2,
+  "note": "Own links only, since no merges. Groups are counted by lead author. Osterloh & Frey 2020 and Berger, Osterloh & Rost 2020 are counted as one group because they share Osterloh. Critiques: Daniel 2018 and Shaw 2024."
+ },
+ "adoption": [
+  {
+   "name": "Health Research Council of New Zealand: Explorer Grants",
+   "place": "New Zealand",
+   "year": "2013",
+   "url": "https://www.hrc.govt.nz/node/13730",
+   "note": "HRC says it is the first major government funder to use a lottery (Explorer Grants). The page gives no start year; 2013 is the start of the surveyed applicant cohort (Liu et al. 2020). Nature Index reports an annual HRC lottery by 2015."
+  },
+  {
+   "name": "Volkswagen Foundation: 'Experiment!' partially randomised procedure",
+   "place": "Germany",
+   "year": "2017",
+   "url": "https://volkswagenstiftung.de/en/partially-randomized-procedure-lottery-and-peer-review",
+   "note": "A jury picks some projects. The rest are drawn by lot from eligible, suitable applications."
+  },
+  {
+   "name": "Science for Technological Innovation National Science Challenge",
+   "place": "New Zealand",
+   "year": "2015",
+   "url": "https://www.nature.com/nature-index/news/science-funders-gamble-on-grant-lotteries",
+   "note": "Panels agree which applications are good enough, then those go into a lottery."
+  },
+  {
+   "name": "Swiss National Science Foundation: drawing lots as tie-breaker",
+   "place": "Switzerland",
+   "year": "2021",
+   "url": "https://snf.ch/en/JyifP2I9SUo8CPxI/news/news-210331-drawing-lots-as-a-tie-breaker",
+   "note": "Piloted in Postdoc.Mobility 2018-2020, then allowed in all schemes from 2021 for proposals near the funding line that cannot be separated. A narrow tie-break variant."
+  },
+  {
+   "name": "British Academy / Leverhulme Small Research Grants partial randomisation trial",
+   "place": "United Kingdom",
+   "year": "2022",
+   "url": "https://www.thebritishacademy.ac.uk/news/partial-randomisation-trial-extended-small-research-grants/",
+   "note": "Applications that pass a quality threshold are funded by lottery. Trial 2022-2025, extended to 2028 in April 2025."
+  },
+  {
+   "name": "University of Leeds Research Culture fund (partially randomised approach)",
+   "place": "United Kingdom",
+   "year": "2023",
+   "url": "https://eprints.whiterose.ac.uk/208005/1/UoL%20RC%20PRA%20case%20study%202024.pdf",
+   "note": "Applications meeting all criteria were funded directly, the 5-of-6 band went to a random draw, and the rest were rejected. This is the exact three-band design."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Extended by 16 lead-author groups from 2016 to 2026 (15 extends, 2 critiques) and adopted by at least six funders in four countries since about 2013 (HRC NZ, SfTI, Volkswagen Foundation 2017, SNSF 2021 all schemes, British Academy 2022-2028, Leeds 2023). Not yet a 5: about a dozen funders use it, mostly as trials or for small schemes, it is not codified as standard practice, and design variants (tie-break, fundable pool, Bayesian band) are still in flux."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Brezis is confirmed as stating the idea (RePEc DEGIT c011_035, June 2006: top-ranked by all reviewers adopted, valueless rejected, divergent rankings randomised). But an earlier grant-specific statement exists: Gerald Goodhardt, in the printed discussion of Boyle's RSS paper (read 9 July 1997, published The Statistician 47(2):291-321, 1998), proposed allocating ~80% of research money 'as at present' by peer review and the remainder by lottery among the remaining top-graded projects, citing ESRC 1995 figures (522 top-grade applications, 225 funded). That is the directly-funded top band plus a l"
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "Card says no cross-field borrowing. But the first grant statement (Goodhardt 1997) came as an application of Boyle's general selection-by-lot paper, which already set out the three-band design for personnel and school selection: candidates well above the cut are accepted, those well below rejected, and 'those who fall close to the cut-off line go forward to a lottery' (eleven-plus example: top 5% automatic, middle 40% lottery, bottom 55% out). An independent practice precedent in admissions: Dutch medical school weighted lottery from 1975, with applicants at pu-GPA 8.0+ 'exempted from the lott"
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Arguing the opposite for K-0877: the grant version arose in the discussion of Boyle's general threshold-lottery paper, and three of the card's six adoptions (HRC NZ, SfTI, British Academy) are threshold-then-full-lottery with no directly funded top band (British Academy page: 'Applications that meet the quality threshold are then randomly allocated funding'; Nature Index 2019 on SfTI: screened to a minimum standard then drawn). By the card's own definition those belong to K-0877/K-0881, not L1. That is an inconsistency in the adoption list rather than proof that the merge decision is wrong, so"
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Count check: the 15 extends and 16 lead-author groups (14 extending, with Osterloh merged, plus the Daniel and Shaw critiques) match the graph links. But Pluchino 2018 (talent vs luck) and Orzel 2024 (academic hiring) extend the general lottery idea, not grant partial randomisation, so about 12-13 groups is fairer, which still clears 5+. Adoption entries opened: HRC page confirms a lottery for Explorer Grants but gives no start year or design. Nature Index (25 Nov 2019) dates HRC's annual lottery to 2015, not 2013, and SfTI to 2015. Both are threshold-only lotteries. Volkswagen: jury picks som"
+  }
+ },
+ "earliest_known": {
+  "originator": "Gerald Goodhardt (discussant of C. Boyle, Royal Statistical Society)",
+  "date": "1997-07-09 (meeting); published 1998, The Statistician 47(2)",
+  "title": "see url",
+  "url": "https://www.conallboyle.com/lottery/Boyle1998RSSStatistician.pdf",
+  "quote": "the remainder should be allocated by means of a lottery among the remaining top-graded projects",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Elise S. Brezis",
+  "date": "2006-06",
+  "title": "Focal Randomization: An optimal mechanism for the evaluation of R&D (DEGIT conference paper c011_035; journal version Science and Public Policy 34(10):691-698, Dec 2007)",
+  "url": "https://ideas.repec.org/p/deg/conpap/c011_035.html"
+ },
+ "boundary": {
+  "nearest": "Threshold lottery among the qualified (I005)",
+  "difference": "L1 funds a top band directly and draws lots only near the cut-off; the threshold lottery draws among all who pass the bar."
+ }
+}

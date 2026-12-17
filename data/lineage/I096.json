@@ -1,0 +1,128 @@
+{
+ "idea": "I096",
+ "concept": "K-0459",
+ "name": "Inherent public values make-or-buy test",
+ "definition": "A design method for deciding whether government builds or buys technology. It replaces the 'inherently governmental function' test with one asking whether a component touches inherent public values or interests. The test follows lifecycle planning on public values and needs. Linchpin govtech components are built and kept in-house, and lock-in is limited through required interoperability and modularity.",
+ "boundary": {
+  "nearest": "K-0511 Agile modular procurement (how to buy, not whether to make or buy)",
+  "difference": "Agile modular procurement governs how a purchase is structured (small, iterative, modular contracts). This idea governs the prior decision of what government must make or keep in-house, using a public-values test instead of the narrow inherently-governmental-function line."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Julie E. Cohen, Brenda Dvoskin, Nina-Simone Edwards, Meg Leta Jones, Paul Ohm, Smitha Krishna Prasad (Georgetown Law Tech Institute)",
+  "date": "2024-09",
+  "title": "Provisioning Digital Tools and Systems for Government Use (Preliminary Concept Paper)",
+  "url": "https://www.law.georgetown.edu/tech-institute/wp-content/uploads/sites/42/2025/05/final-draft_Tech_Provisioning_24-7-1.pdf",
+  "quote": "we suggest replacing the IGF construct with a broader test focusing on 'inherent public values'",
+  "cross_field": "",
+  "source_field_origin": null,
+  "note": "Opened: also calls for lifecycle planning 'focused on public values and needs', building 'certain linchpin components of govtech infrastructure in-house', and interoperability and modularity requirements. No earlier statement of a public-values replacement for the IGF test was found. Same as the graph's proposing piece (DG11)."
+ },
+ "precursors": [
+  {
+   "originator": "US Office of Federal Procurement Policy (OMB)",
+   "date": "2011-09-12",
+   "title": "Policy Letter 11-01, Performance of Inherently Governmental and Critical Functions (as summarised by CRS R42039)",
+   "url": "https://www.everycrsreport.com/reports/R42039.html",
+   "note": "Opened (CRS): adds 'critical functions' beyond inherently governmental ones. Agencies must keep 'sufficient internal capability' to control mission and operations, and must insource if they over-rely on contractors. This widens the IGF test toward control, but not toward public values."
+  },
+  {
+   "originator": "Deirdre K. Mulligan and Kenneth A. Bamberger",
+   "date": "2019",
+   "title": "Procurement as Policy: Administrative Process for Machine Learning (Berkeley Technology Law Journal 34(3): 773-852)",
+   "url": "https://par.nsf.gov/biblio/10214677-procurement-policy-administrative-process-machine-learning",
+   "note": "Opened (abstract): procured ML systems embed policy with little agency or outside expertise, and 'processes suitable for substantive administrative determinations should be used'. Cited by Cohen et al. Addresses process for buying, not a make-or-buy test. Year inferred from volume 34; not stated on the page."
+  }
+ ],
+ "origin_searches": [
+  "\"inherently governmental\" test inadequate for government technology outsourcing \"public values\" procurement as policy Mulligan Bamberger 2019",
+  "Mulligan Bamberger \"Procurement as Policy: Administrative Process for Machine Learning\" Berkeley Technology Law Journal 2019",
+  "OFPP Policy Letter 11-01 \"critical functions\" \"inherently governmental\" definition 2011 Federal Register agencies retain in-house",
+  "\"inherent public values\" government technology make or buy in-house test adopted policy",
+  "Followed citations in Cohen et al. 2024 to OMB Circular A-76 (1983), OFPP Act Amendments 1979, Short 2023, Mulligan & Bamberger 2019"
+ ],
+ "graph_earliest": {
+  "source": "DG36 Jared Knowles, The invisible tech monopolies holding back democracy",
+  "date": "2022-07-21",
+  "note": "Two years before the origin. Knowles describes the vendor lock-in problem the idea answers, not the public-values test itself."
+ },
+ "uptake": {
+  "by_year": {
+   "2022": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 4,
+  "proposes": 1,
+  "extends": 0,
+  "critiques": 0,
+  "graph_author_groups": "Knowles; Cohen et al. (Georgetown); Geyiktepe (HKS); Tinline (New Statesman)",
+  "outside_author_groups": [
+   "Pahlka & Greenway (Niskanen Center, Jan 2025: update the A-76 'inherently governmental' line for digital work; independent, does not cite Cohen et al.)",
+   "Mulligan & Bamberger (precursor)",
+   "US OFPP (precursor)",
+   "UK Cabinet Office (PPN 024)"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "PPN 024: Public Interest Test and insourcing strategy",
+   "place": "United Kingdom",
+   "year": "2026",
+   "url": "https://www.gov.uk/government/publications/ppn-024-the-public-interest-test-and-insourcing-strategy/insourcing-and-the-public-interest-test-guidance-note-html",
+   "note": "Published 17 Jun 2026: a mandatory pre-procurement make-or-buy test for services over GBP 1m (value for money, social value, market impact, then in-house capability), covering digital projects. It is a related public-interest make-or-buy test, not the 'inherent public values' test or the linchpin in-house rule, and it is not derived from Cohen et al."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "Proposed in Sept 2024 in a preliminary concept paper (Cohen et al.), so just over 2 years old. In the graph, one group proposes it and three describe it; none extends or critiques it. Outside, Pahlka & Greenway (2025) independently argue for updating the inherently-governmental line for digital work. The UK's PPN 024 (2026) brings in a neighbouring public-interest make-or-buy test, but no government uses the inherent-public-values test itself. Score: 2."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Re-opened Cohen et al.: cover dated September 2024, 'Preliminary Concept Paper'. Full sentence: 'Even absent legislation, we suggest replacing the IGF construct with a broader test focusing on \"inherent public values\" or \"inherent public interests.\"' No citation is attached to it. Candidates checked: Verkuil, Outsourcing Sovereignty (2007; only the chapter summary opened, which does not show a public-values test, so unchecked); Pahlka & Greenway (Niskanen, 13 Jan 2025, later, and they reframe without a formal test); a CACM opinion piece (c.2025, undated) arguing for in-house technologists with no component test. Unopened leads: Michaels, 'Privatization's Pretensions' (U Chi L Rev 77) and Pierce (GWLR 76), both on the IGF line, and older scholarship like Freeman/Minow. A broader public-valu"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim. Arguably the source field is the privatization/outsourcing literature in administrative law (Verkuil 2007, Freeman & Minow 2009) and Bozeman's public-value failure. Not verified (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite case: the linchpin-in-house and interoperability parts overlap with agile modular procurement and digital-sovereignty ideas. The make-or-buy test is the core, and it is distinct."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Possible missed adoption: an Estonian government guide, 'Selection of owner and provider of a digital service' (digiriik.eesti.ee, file dated 2026-02), and NSW Digital's 'Buy, build or borrow?' turned up in search. Neither could be opened (Estonian PDF fetch failed, NSW not tried), so whether they use a public-values test is unchecked. PPN 024 not re-opened. Score 2 stands pending those."
+  }
+ },
+ "earliest_known": {
+  "originator": "Julie E. Cohen, Brenda Dvoskin, Nina-Simone Edwards, Meg Leta Jones, Paul Ohm, Smitha Krishna Prasad (Georgetown Law Tech Institute)",
+  "date": "2024-09",
+  "title": "Provisioning Digital Tools and Systems for Government Use (Preliminary Concept Paper)",
+  "url": "https://www.law.georgetown.edu/tech-institute/wp-content/uploads/sites/42/2025/05/final-draft_Tech_Provisioning_24-7-1.pdf",
+  "quote": "we suggest replacing the IGF construct with a broader test focusing on 'inherent public values'",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

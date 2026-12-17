@@ -1,0 +1,161 @@
+{
+ "idea": "I013",
+ "concept": "K-0285",
+ "name": "AI-assisted peer review",
+ "definition": "A mechanism for scholarly review in which AI systems (now mainly LLMs) do defined parts of the work for authors, reviewers and editors (screening and integrity checks, reviewer matching, feedback on drafts or on reviews, a labelled AI review) while human experts keep the accept/reject judgement.",
+ "boundary": {
+  "nearest": "K-0297 Strengthen-not-abolish peer review",
+  "difference": "Strengthen-not-abolish is a broader reform package of which automated checks are one part; this idea is the specific mechanism of putting AI tools into review tasks with a human retaining the decision, and it is not tied to any position on keeping or replacing journals."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Ben-Ami Lipetz",
+  "date": "1991 (received 1990-02)",
+  "title": "Implications of new technology for the reviewing process (Information Processing & Management 27(1):129-133)",
+  "url": "https://datalearner.com/academic/journal-papers/0306-4573/volumes-and-issues/97/paper-detail/90465",
+  "quote": "there are various ways in which technology might be applied to assist and supplement the human reviewer",
+  "cross_field": "",
+  "revised_by": "adversarial check",
+  "cross_field_note": "The card leaves cross_field empty and treats the line as AI/computer science. The earliest statement found (Lipetz 1991) is from information science (IP&M), and the first deployed tools came from publishing (Frontiers AIRA; StatReviewer, seen in search for BMC/Aries 2016-2018, not opened). So the idea starts in information science and moves into ML/AI conferences only in 2017-2025. Suggest cross_f"
+ },
+ "precursors": [
+  {
+   "originator": "Susan T. Dumais; Jakob Nielsen",
+   "date": "1992",
+   "title": "Automating the assignment of submitted manuscripts to reviewers (SIGIR 1992)",
+   "url": "https://core.ac.uk/download/83929011.pdf",
+   "note": "UNVERIFIED: not opened; cited by Price & Flach 2017 as the pioneering work on automated reviewer assignment (URL is the citing paper). Partial: automates matching only, not assessment."
+  },
+  {
+   "originator": "Seth Hettich; Michael J. Pazzani",
+   "date": "2006",
+   "title": "Mining for proposal reviewers: lessons learned at the National Science Foundation (Revaide, KDD 2006)",
+   "url": "https://core.ac.uk/download/83929011.pdf",
+   "note": "UNVERIFIED: not opened; described in Price & Flach 2017 as an NSF tool that annotated proposals to support, not replace, the manual process (URL is the citing paper)."
+  },
+  {
+   "originator": "Alberto Bartoli et al.",
+   "date": "2016",
+   "title": "Your paper has been accepted, rejected, or whatever: automatic generation of scientific paper reviews",
+   "url": "https://arxiv.org/pdf/2102.00176",
+   "note": "UNVERIFIED: not opened; cited by Yuan et al. 2021 as earlier automatic review generation (URL is the citing paper). Framed as a threat demonstration, not as assistance."
+  }
+ ],
+ "origin_searches": [
+  "\"Can we automate scientific reviewing\" Yuan Liu Neubig 2021",
+  "computational support for academic peer review Price Flach 2017 Communications ACM",
+  "ICLR 2025 review feedback agent LLM reviewers randomized study",
+  "AAAI-26 AI-assisted peer review pilot AI-generated review",
+  "publisher AI review assistant tool for editors deployed Frontiers AIRA quality checks manuscripts",
+  "Followed citations: Price & Flach 2017 (Dumais & Nielsen 1992, Revaide/Hettich & Pazzani 2006, Toronto Paper Matching System 2010-13); Yuan et al. 2021 (Bartoli 2016, Kang 2018, Wang 2020)"
+ ],
+ "graph_earliest": {
+  "source": "SP17 Shah, An Overview of Challenges, Experiments, and Computational Solutions in Peer Review",
+  "date": "2022",
+  "note": "The graph's earliest piece (a describes) is five years after the origin. The graph misses Price & Flach 2017, Yuan et al. 2021 and the 1992-2016 reviewer-assignment and review-generation precursors, and starts the extending line only with LLM-era work in 2023."
+ },
+ "uptake": {
+  "by_year": {
+   "2022": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 5,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 9,
+  "extends": 9,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Price & Flach (Bristol)",
+   "Yuan, Liu & Neubig (CMU)",
+   "ICLR 2025 organisers (review feedback agent)",
+   "AAAI-26 AI review pilot team",
+   "Frontiers (AIRA)"
+  ],
+  "note": "Graph extending groups: Liu & Shah; Liang/Zou et al.; Kim, Lee & Lee; Poldrack; Wei/van der Schaar et al.; Frey; Gans; Rosenthal; Kim S/Welleck/Neubig. Shah's 2022 survey is a describes from the same group as Liu & Shah. No graph piece is coded critiques, although Rosenthal and Gans raise concerns while extending."
+ },
+ "adoption": [
+  {
+   "name": "Frontiers AIRA (Artificial Intelligence Review Assistant)",
+   "place": "Frontiers journals (Switzerland, international)",
+   "year": "2020",
+   "url": "https://www.frontiersin.org/news/2020/07/01/artificial-intelligence-to-help-meet-global-demand-for-high-quality-objective-peer-review-in-publishing",
+   "note": "Checks language, figure integrity, plagiarism and conflicts of interest for editors and reviewers; 'the final say is always made by a human'."
+  },
+  {
+   "name": "ICLR 2025 review feedback agent",
+   "place": "ICLR conference (international, OpenReview)",
+   "year": "2024",
+   "url": "https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/",
+   "note": "Randomised pilot giving optional LLM feedback on about 19-22k reviews (deadline Nov 2024); the system made no changes itself, reviewers chose; 26.6% updated reviews."
+  },
+  {
+   "name": "AAAI-26 AI Review Pilot",
+   "place": "AAAI conference (international)",
+   "year": "2025",
+   "url": "https://arxiv.org/abs/2604.13940",
+   "note": "Every main-track submission (22,977) received one clearly identified AI review alongside human reviews."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated as AI support for review by 2017 (Price & Flach) and for generated reviews by 2021 (Yuan et al.); the graph has 9 extends from 9 author groups over 2023-2026 with 0 critiques, plus outside groups. Adopted in practice at Frontiers (AIRA, 2020), ICLR 2025 (randomised feedback agent) and AAAI-26 (an AI review for every paper). This meets 4 (5+ groups over 5+ years, 2+ adoptions). Not 5: practice is pilots and single venues, the form (feedback agent vs labelled AI review vs screening) is still changing fast, and no standard or guidance codifies it."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Earlier statement found. Ben-Ami Lipetz, 'Implications of new technology for the reviewing process', Information Processing & Management 27(1):129-133 (received Feb 1990, published 1991; bibliographic data from IR Anthology, opened). The text shown on the datalearner record (opened; a reproduction, not the publisher PDF) rejects replacing reviewers, says technology cannot yet replace human reviewers, and proposes that technology 'assist and supplement the human reviewer', including automated identification of the parts of a manuscript that correspond to elements of scientific method. That is the card's idea (machine support for defined review tasks, human keeps the judgement), 26 years before Price & Flach 2017 and a year before the Dumais & Nielsen 1992 precursor, which covers matching on"
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "The card leaves cross_field empty and treats the line as AI/computer science. The earliest statement found (Lipetz 1991) is from information science (IP&M), and the first deployed tools came from publishing (Frontiers AIRA; StatReviewer, seen in search for BMC/Aries 2016-2018, not opened). So the idea starts in information science and moves into ML/AI conferences only in 2017-2025. Suggest cross_field = 'information science (Lipetz 1991)'."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (fold into K-0297 strengthen-not-abolish peer review): Lipetz 1991 itself frames technology as a way to keep and strengthen review rather than abandon it, which links the two. But the card's boundary holds: the mechanism (AI does defined review tasks, human decides) is used by people with no stance on journal reform, e.g. AAAI and ICLR pilots. Keep separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries checked. ICLR blog (opened): randomised, feedback given to reviews, 'the system did not make any direct changes', 26.6% of reviewers updated; the blog's own counts are inconsistent (18,946 in text vs 22,467 in Figure 1), so the card's 'about 19-22k' is fair. AAAI-26 (arXiv 2604.13940, opened): 'every main-track submission at AAAI-26 received one clearly identified AI review', 22,977 papers. Frontiers AIRA URL not reopened (unchecked). Possible missed adoption: StatReviewer (Aries/BMC, around 2016-2018; seen in search results only, unchecked). Against a higher score: official guidance goes the other way in places. The NIH (NOT-OD-23-149, 23 June 2023, opened) 'prohibits NIH scientific peer reviewers from using natural language processors, large language models' in grant rev"
+  }
+ },
+ "earliest_known": {
+  "originator": "Ben-Ami Lipetz",
+  "date": "1991 (received 1990-02)",
+  "title": "Implications of new technology for the reviewing process (Information Processing & Management 27(1):129-133)",
+  "url": "https://datalearner.com/academic/journal-papers/0306-4573/volumes-and-issues/97/paper-detail/90465",
+  "quote": "there are various ways in which technology might be applied to assist and supplement the human reviewer",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Simon Price; Peter A. Flach",
+  "date": "2017-03",
+  "title": "Computational Support for Academic Peer Review: A Perspective from Artificial Intelligence (Communications of the ACM 60(3))",
+  "url": "https://core.ac.uk/download/83929011.pdf"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "idea": "I051",
+ "concept": "K-0124",
+ "name": "CERN for AI",
+ "definition": "An institution: a multinational, publicly funded AI research organisation, modelled on CERN, in which member states pool money, compute, data and researchers in shared facilities to do AI research as a public good.",
+ "boundary": {
+  "nearest": "K-0123 Public AI",
+  "difference": "Public AI is national (or community) public AI infrastructure and models; a CERN for AI is a single pooled lab owned jointly by several states."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Gary Marcus (interview)",
+  "date": "2017-04-01",
+  "title": "Discussing the limits of artificial intelligence (TechCrunch)",
+  "url": "https://techcrunch.com/2017/04/01/discussing-the-limits-of-artificial-intelligence/",
+  "quote": "an international consortium kind of like we had for CERN, the large hadron collider",
+  "cross_field": "particle physics (institutional model)",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [],
+ "later_key_statements": [
+  {
+   "originator": "CLAIRE (Confederation of Laboratories for AI Research in Europe)",
+   "date": "2018",
+   "title": "CLAIRE vision document",
+   "url": "https://futurium.ec.europa.eu/system/files/ged/claire-vision.pdf",
+   "note": "Opened: 'Our vision for CLAIRE is in part inspired by the extremely successful model of CERN'; proposes a distributed 'CERN for AI' with a central hub. Supporter list dated 3 Sept 2018."
+  }
+ ],
+ "origin_searches": [
+  "Gary Marcus 2017 New York Times \"CERN for AI\" artificial intelligence is stuck",
+  "\"CERN for artificial intelligence\" proposal earliest 2016 OR 2015 OR 2014 international AI laboratory",
+  "\"like CERN\" international collaboration artificial intelligence research proposal 2016 OR 2015 public good open AI lab multinational",
+  "European Commission RAISE Resource for AI Science in Europe pilot launched \"CERN for AI\" 2025"
+ ],
+ "graph_earliest": {
+  "source": "AG07 Hendrycks, Mazeika, Woodside, An Overview of Catastrophic AI Risks",
+  "date": "2023-06-21",
+  "note": "Graph starts six years after Marcus (2017) and five after CLAIRE (2018); neither is in the graph."
+ },
+ "uptake": {
+  "by_year": {
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   }
+  },
+  "author_groups": 6,
+  "extends": 1,
+  "critiques": 1,
+  "outside_author_groups": [
+   "Gary Marcus (2017)",
+   "CLAIRE, Hoos and colleagues (2018-2020)",
+   "Centre for Future Generations, Building CERN for AI (2024-2025)",
+   "RAND, Sargent, Lee, Murphy, Zafar (2025)"
+  ],
+  "note": "Graph groups: Hendrycks; Ho et al.; Public AI Network; Lichfield; Tan et al.; Segerie (critique, argues for an IAEA instead). Most graph pieces only describe."
+ },
+ "adoption": [
+  {
+   "name": "European Commission AI White Paper calls for a 'lighthouse centre of research, innovation and expertise' after CLAIRE lobbying",
+   "place": "European Union",
+   "year": "2020",
+   "url": "https://www.timeshighereducation.com/news/scientists-split-europe-paves-way-cern-of-ai",
+   "note": "Opened: policy intent only, not an institution."
+  },
+  {
+   "name": "RAISE (Resource for AI Science in Europe) pilot: virtual institute pooling AI capabilities, compute, data and funding, EUR 107m under Horizon Europe",
+   "place": "European Union",
+   "year": "2025",
+   "url": "https://era.gv.at/news-items/commission-launches-raise-virtual-institute-to-drive-ai-breakthroughs-in-science/",
+   "note": "Opened: unveiled 4 Nov 2025. The page does not call it a CERN for AI; it is EU-funded and virtual, not a treaty-based pooled lab. Partial match."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Stated 2017 (Marcus), developed by CLAIRE 2018 and later by Ho et al. 2023, CFG and RAND 2025, so 3+ independent groups; graph has 6 groups but only 1 extension and 1 critique (contested) and mostly descriptions. In practice only partial steps: the EU 2020 White Paper 'lighthouse centre' and the 2025 RAISE pilot. RAND (2025) notes 'numerous overlapping and competing descriptions', so the shape is still changing. Generous 3; no treaty-based pooled lab exists."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Same originator, earlier date. TechCrunch interview published 1 Apr 2017 (opened) has Marcus proposing 'an international consortium kind of like we had for CERN, the large hadron collider' for AI, about four months before the July 2017 NYT op-ed. No earlier proposer found in three searches (searches for 2013-2016 'CERN for AI' returned only CERN's own AI activities). The NYT op-ed itself still was not opened directly. The CFG report (opened) gives no pre-2024 history and notes von der Leyen 'has recently proposed' a 'CERN-like institution for AI', which the card does not list as a later key statement. Fourth search (2015-16, named AI figures) found nothing earlier. It did surface the ELLIS open letter (24 Apr 2018, opened), which proposes an intergovernmental AI institute modelled on EMBL,"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Particle physics as the institutional model is explicit in Marcus's own words (CERN, the LHC). CERN's 1954 founding date still not confirmed from an opened source (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (merge with K-0123 public AI): many 'CERN for AI' pieces really argue for public compute or models, and RAISE is closer to public AI infrastructure than to a treaty lab. But the multinational pooled-institution feature is distinct and is what the critique (IAEA instead) targets, so separate is defensible. ELLIS (2018, EMBL-model intergovernmental AI lab) is the same institution type under a different template; consider adding it as a later key statement or merging the 'EMBL for AI' variant into this idea rather than treating it as separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption URLs not reopened (unchecked). The von der Leyen proposal (CFG report, opened; date not stated on the page) adds top-level EU political endorsement, which supports keeping 3 rather than lowering to 2, but no treaty-based pooled lab exists, so not 4."
+  }
+ },
+ "earliest_known": {
+  "originator": "Gary Marcus (interview)",
+  "date": "2017-04-01",
+  "title": "Discussing the limits of artificial intelligence (TechCrunch)",
+  "url": "https://techcrunch.com/2017/04/01/discussing-the-limits-of-artificial-intelligence/",
+  "quote": "an international consortium kind of like we had for CERN, the large hadron collider",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Gary Marcus",
+  "date": "2017-07-29",
+  "title": "Artificial Intelligence Is Stuck. Here's How to Move It Forward (New York Times op-ed)",
+  "url": "https://new-savanna.blogspot.com/2017/07/gary-marcus-is-skeptical-of-ai-however.html?m=1"
+ }
+}

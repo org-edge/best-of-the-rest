@@ -1,0 +1,143 @@
+{
+ "idea": "I057",
+ "concept": "K-0504",
+ "name": "Voter fraud as knowing ineligible voting, measured as a substantiated rate",
+ "definition": "An operational concept that restricts 'voter fraud' to ballots cast by people who know they are ineligible (or vote twice, or impersonate), separates it from clerical, matching, voter and official errors, and reports substantiated cases as a share of ballots cast so that claims can be compared on a common scale.",
+ "boundary": {
+  "nearest": "K-0563 Voter-roll accuracy through cross-database matching",
+  "difference": "Roll matching is a maintenance mechanism that flags possible ineligible registrations; this idea is a definition and a measurement rule that counts only substantiated, knowing illegal votes and expresses them as a rate, and it treats unconfirmed matches as errors, not fraud."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Brennan Center for Justice at NYU School of Law (probably Justin Levitt; no author named)",
+  "date": "2006-09 (last-updated date; first version unchecked)",
+  "title": "The Truth About 'Voter Fraud' (Voting Rights & Elections Series)",
+  "url": "https://www.brennancenter.org/sites/default/files/legacy/d/download_file_38347.pdf",
+  "quote": "often conflated with other forms of election irregularities",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Lori Minnite; David Callahan (Demos)",
+   "date": "2003",
+   "title": "Securing the Vote: An Analysis of Election Fraud",
+   "url": "https://www.demos.org/sites/default/files/publications/EDR_-_Securing_the_Vote.pdf",
+   "note": "Opened. Defines election fraud as 'the corruption of the process by which votes are cast and counted' and separates deliberate wrongdoing from errors and antiquated systems; cites Oregon's 2,057 referred cases 'out of tens of millions of votes cast' but computes no rate. Partial."
+  },
+  {
+   "originator": "US Election Assistance Commission (consultants Tova Wang and Job Serebrov; final report by EAC)",
+   "date": "2006-12",
+   "title": "Election Crimes: An Initial Review and Recommendations for Future Study",
+   "url": "https://WWW.EAC.GOV/sites/default/files/eac_assets/1/1/2006 Election Crimes Report.pdf",
+   "note": "Opened. Defines election crimes as 'intentional acts or willful failures to act, prohibited by state or federal law'; intent-based but covers officials and others too, and gives no rate. Partial."
+  },
+  {
+   "originator": "Lorraine C. Minnite (Project Vote)",
+   "date": "2007-03-05",
+   "title": "The Politics of Voter Fraud",
+   "url": "https://www.projectvote.org/press-releases/new-report-examines-the-politics-of-voter-fraud/",
+   "note": "Opened (press release). Defines voter fraud as 'the intentional corruption of the voting process by voters', says partisans 'exploit administrative errors' to suggest fraud, and counts 24 federal convictions 2002-2005; no per-ballot rate. The closest precursor, eight months before Levitt."
+  }
+ ],
+ "origin_searches": [
+  "Minnite Callahan \"Securing the Vote\" Demos 2003 election fraud analysis",
+  "Minnite \"The Politics of Voter Fraud\" Project Vote 2007 definition \"intentional\" corruption ineligible",
+  "EAC 2006 \"Election Crimes: An Initial Review and Recommendations\" definition of election fraud",
+  "Georgia Secretary of State 2024 citizenship audit 20 noncitizens voter rolls 8.2 million"
+ ],
+ "graph_earliest": {
+  "source": "EI15 Justin Levitt, The Truth About Voter Fraud",
+  "date": "2007-11-09",
+  "note": "The graph's earliest piece is the origin of the full idea; it misses the partial precursors by Minnite/Callahan (2003), the EAC (Dec 2006) and Minnite (Mar 2007)."
+ },
+ "uptake": {
+  "by_year": {
+   "2007": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 6,
+  "extends": 2,
+  "critiques": 1,
+  "outside_author_groups": [
+   "Minnite (Demos 2003 with Callahan; Project Vote 2007; same lead author as graph EI61)",
+   "US Election Assistance Commission (2006)",
+   "Georgia Secretary of State (2024 citizenship audit)"
+  ],
+  "note": "Graph groups: Levitt; Minnite; Taylor; West; Tin Foil Matt; Voss = 6. Extending: Minnite, Taylor = 2. Critique: Tin Foil Matt (2024)."
+ },
+ "adoption": [
+  {
+   "name": "EAC working definition of election crimes as intentional or willful acts",
+   "place": "United States (federal)",
+   "year": "2006",
+   "url": "https://WWW.EAC.GOV/sites/default/files/eac_assets/1/1/2006 Election Crimes Report.pdf",
+   "note": "Opened. Official intent-based definition, but no rate; adopts the definitional half only."
+  },
+  {
+   "name": "Georgia citizenship audit reporting confirmed noncitizen registrants against total registrants",
+   "place": "Georgia, United States",
+   "year": "2024",
+   "url": "https://www.wabe.org/georgia-citizenship-audit-finds-few-noncitizens-on-voter-rolls/",
+   "note": "Opened (WABE, 2024-10-23): 20 confirmed noncitizens of 8.2 million registered voters, 156 more under investigation; none had voted in Nov 2024. Reports substantiated cases against a base, though of registrations rather than ballots."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Full form stated 2007 (Levitt), 19 years old, with partial statements from 2003. The graph has 6 author groups but only 2 extending (Minnite 2020, Taylor 2020) and 1 critique; outside, Minnite's earlier reports and the EAC's intent-based definition. Practice is partial: the EAC (2006) uses an intent-based definition and states such as Georgia (2024) report substantiated cases against a base, but no law or standard fixes the definition or a rate measure, and the term stays politically contested. Not 4: fewer than 5 extending groups found and adoption only of parts of the idea."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The full idea appears 14 months earlier in a Brennan Center brief 'The Truth About \"Voter Fraud\"' (Voting Rights & Elections Series, 'Last Updated September 2006'; no author named, opened). It treats voter fraud as voting more than once, impersonation, or voting while knowing one is ineligible; separates it from honest mistakes by officials or voters, technology glitches and others' misconduct, saying these are 'often conflated with other forms of election irregularities'; and gives per-vote rates (Washington 2004 about 0.0009%, Ohio 2004 0.00004%). All three parts are present, so Levitt Nov 2007 is an expanded version, likely from the same institution (Levitt was a Brennan Center contact on the Sept 2005 Carter-Baker rebuttal, opened). An earlier 'Last Updated' date implies prior versions"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim; none found."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: merge with K-0563 roll matching, since both concern ineligible voters. The definition-plus-rate measure is distinct from a maintenance mechanism; keep separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries not reopened. Moving the origin to 2006 adds one year (20 years old) without changing the score. Practice still adopts only parts of the idea."
+  }
+ },
+ "earliest_known": {
+  "originator": "Brennan Center for Justice at NYU School of Law (probably Justin Levitt; no author named)",
+  "date": "2006-09 (last-updated date; first version unchecked)",
+  "title": "The Truth About 'Voter Fraud' (Voting Rights & Elections Series)",
+  "url": "https://www.brennancenter.org/sites/default/files/legacy/d/download_file_38347.pdf",
+  "quote": "often conflated with other forms of election irregularities",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Justin Levitt (Brennan Center for Justice)",
+  "date": "2007-11-09",
+  "title": "The Truth About Voter Fraud",
+  "url": "https://www.brennancenter.org/sites/default/files/legacy/The Truth About Voter Fraud.pdf"
+ }
+}

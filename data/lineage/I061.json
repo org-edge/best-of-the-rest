@@ -1,0 +1,139 @@
+{
+ "idea": "I061",
+ "concept": "K-0040",
+ "name": "Central bank as owner-operator of a fast payment rail",
+ "definition": "An institutional design in which the central bank itself leads, regulates, oversees, operates and owns the rulebook of a national retail instant payment system, mandates participation by large institutions and prices the service at or near cost, instead of leaving the rail to a bank-owned consortium.",
+ "boundary": {
+  "nearest": "K-0008 DPI sequencing",
+  "difference": "DPI sequencing is about where a payment rail sits in the rollout order of ID, payments and data layers; this idea is about who owns and runs the rail (the central bank, with mandated participation) regardless of order."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Banco de M\u00e9xico (CoDi on SPEI), as reported by BBVA Mexico",
+  "date": "2019-03-25",
+  "title": "CoDi, la plataforma interbancaria que fomentar\u00e1 la inclusi\u00f3n financiera en M\u00e9xico",
+  "url": "https://www.bbva.com/es/mx/codi-la-plataforma-interbancaria-que-fomentara-la-inclusion-financiera-en-mexico/",
+  "quote": "administrada por Banxico (banks with more than 3,000 accounts must be operating on the platform by end-September 2019; paraphrase)",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Banco de M\u00e9xico",
+   "date": "2004-08",
+   "title": "SPEI (Sistema de Pagos Electr\u00f3nicos Interbancarios) start of operation; chronology of payment systems",
+   "url": "https://www.banxico.org.mx/payment-systems/chronology-of-payment-systems.html",
+   "note": "Opened. Central-bank-run real-time interbank system that 'began operating and substituted SPEUA' in Aug 2004 and refers to a MXN 1.00 fee Banco de M\u00e9xico charged banks. Partial: the page does not state mandated participation or the full regulator-operator-rulebook bundle."
+  },
+  {
+   "originator": "BIS Committee on Payments and Market Infrastructures (CPMI)",
+   "date": "2016-11-08",
+   "title": "Fast payments - Enhancing the speed and availability of retail payments (press release)",
+   "url": "https://www.bis.org/press/p161108.htm",
+   "note": "Opened. States central banks can contribute to fast payments as catalysts and as operators and overseers. General role menu, not the owner-operator-with-mandate design."
+  }
+ ],
+ "origin_searches": [
+  "Banco Central do Brasil 2018 comunicado pagamentos instant\u00e2neos papel do Banco Central operador participa\u00e7\u00e3o obrigat\u00f3ria",
+  "Resolu\u00e7\u00e3o BCB n\u00ba 1 2020 Pix participa\u00e7\u00e3o obrigat\u00f3ria institui\u00e7\u00f5es mais de 500 mil contas tarifa custo",
+  "Banco de M\u00e9xico SPEI 2004 central bank operates real-time retail payment system banks required to participate",
+  "CPMI 2016 Fast payments enhancing speed availability retail payments central bank role operator catalyst overseer",
+  "Bre-B Banco de la Rep\u00fablica operador sistema de pagos inmediatos participaci\u00f3n obligatoria entidades decreto 1692 2020"
+ ],
+ "graph_earliest": {
+  "source": "DX28 World Bank, Fast Payments Toolkit Case Study: Brazil (Pix)",
+  "date": "2022-05",
+  "note": "The graph's earliest piece is a 2022 descriptive case study, about 3.5 years after the BCB's Dec 2018 communiqu\u00e9 and 18 years after Mexico's central-bank-run SPEI. All graph pieces concern Pix."
+ },
+ "uptake": {
+  "by_year": {
+   "2022": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 2
+   }
+  },
+  "author_groups": 5,
+  "extends": 1,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Banco Central do Brasil (Communiqu\u00e9 32,927, 2018; Resolution BCB 1, 2020)",
+   "Banco de M\u00e9xico (SPEI, 2004)",
+   "BIS CPMI (Fast payments report, 2016)",
+   "Banco de la Rep\u00fablica, Colombia (Bre-B, 2023-2025)"
+  ],
+  "note": "Graph groups: World Bank; Tombini (BIS); Gonzalez/Ma/Zeng; Krugman; Duarte/Almeida (BCB) = 5. Only Krugman 2025 is tagged extends; the rest describe."
+ },
+ "adoption": [
+  {
+   "name": "Pix, operated by Banco Central do Brasil with mandatory participation for institutions above 500,000 active accounts",
+   "place": "Brazil",
+   "year": "2020",
+   "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Pix_Regulation/Resolution_BCB_1.pdf",
+   "note": "Opened. Resolution BCB No. 1 of 12 Aug 2020, effective 1 Sep 2020; Pix launched Nov 2020."
+  },
+  {
+   "name": "SPEI, Banco de M\u00e9xico's interbank electronic payment system",
+   "place": "Mexico",
+   "year": "2004",
+   "url": "https://www.banxico.org.mx/payment-systems/chronology-of-payment-systems.html",
+   "note": "Opened. Central-bank-run real-time system; mandatory participation not confirmed on the page. Partial match."
+  },
+  {
+   "name": "Bre-B interoperable instant payments, core infrastructure (DICE directory, MOL settlement) operated by Banco de la Rep\u00fablica under rules it issues",
+   "place": "Colombia",
+   "year": "2025",
+   "url": "https://www.banrep.gov.co/es/node/65614/printable/print",
+   "note": "Opened. Rule-making power from art. 104, Ley 2294 de 2023; full operation 6 Oct 2025; 218 entities interoperating by Jan 2026. Explicit mandate on participants not confirmed on the page."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "First stated in full for Pix in Dec 2018 (mandate added 2020), so about 6-8 years old; central-bank operation alone dates to SPEI 2004. In the graph 5 author groups but only 1 extends (Krugman 2025); the rest describe Pix. In practice: Brazil (Pix, full model with mandate), Mexico (SPEI, operator only) and Colombia (Bre-B 2025, operator and rule-maker). Not 4: the full bundle with mandate is confirmed in only one jurisdiction and the design is still being copied and adapted; not codified in international standards."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "The card's own origin (BCB Communiqu\u00e9 32,927, Dec 2018) lacks the mandate, which it dates to Resolution BCB 1 (Aug 2020). Mexico had the full bundle first: CoDi, a request-to-pay layer on SPEI 'administrada por Banxico', with banks above 3,000 accounts required to be operating on it by end-Sept 2019 (BBVA Mexico, 25 Mar 2019, opened; mandate is BBVA's paraphrase, not a Banxico primary text). Banxico's CoDi status page (opened, updated 10 Jul 2026) confirms a list of 'Participantes en el SPEI obligados' but gives no criterion or date. Recommend: keep BCB Dec 2018 as the earliest statement of operator+rulebook for a new rail, but record Banco de M\u00e9xico (CoDi/SPEI, 2019) as the first central-bank-operated retail fast-payment rail with mandated participation, about 17 months before Pix's manda"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim; none found."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: the idea could be merged into a broader 'central bank as payment-system operator' lineage running from RTGS/SPEI (2004), since operator status is the old part and only the mandate is new. But the boundary (ownership and mandated participation in a retail instant rail) is distinct enough; not clearly wrong."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption entries: Brazil Resolution BCB 1 not reopened. Missed adoption: Mexico's SPEI entry should be upgraded from 'operator only' to the full bundle with mandate (CoDi, 2019), so the full model is adopted in 2 places, not 1. Score stays 3 because extension in the graph is thin (1 extends; the rest describe) and 4 needs 5+ extending groups. Costa Rica SINPE M\u00f3vil is a further central-bank-operated retail rail but mandate not shown (partial)."
+  }
+ },
+ "earliest_known": {
+  "originator": "Banco Central do Brasil (Board of Governors)",
+  "date": "2018-12-21",
+  "title": "Communiqu\u00e9 No. 32,927: guidelines for the instant payments ecosystem in Brazil",
+  "url": "https://www.bcb.gov.br/content/financialstability/Communiques_ps_docs/Communique_32927.pdf",
+  "as_of": "2026-12-17",
+  "note": "Earliest known statement of the owner-operator model (BCB, Dec 2018); the mandatory-participation element first appears in Mexico (CoDi, 2019), shown as the later key statement."
+ },
+ "later_key_statement": {
+  "originator": "Banco de M\u00e9xico (CoDi on SPEI), as reported by BBVA Mexico",
+  "date": "2019-03-25",
+  "title": "CoDi, la plataforma interbancaria que fomentar\u00e1 la inclusi\u00f3n financiera en M\u00e9xico",
+  "url": "https://www.bbva.com/es/mx/codi-la-plataforma-interbancaria-que-fomentara-la-inclusion-financiera-en-mexico/"
+ }
+}

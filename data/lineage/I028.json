@@ -1,0 +1,130 @@
+{
+ "idea": "I028",
+ "concept": "K-0134",
+ "name": "Compute governance",
+ "definition": "A governance mechanism that controls AI development through the computing hardware and training runs it depends on: tracking chips and clusters, restricting their sale or export, licensing or reporting large training runs, and attaching obligations to compute thresholds, exploiting the fact that compute is measurable, excludable and made by few firms.",
+ "boundary": {
+  "nearest": "K-0122 Compute KYC; K-0120 Training compute thresholds",
+  "difference": "Those are specific levers (customer identification by cloud providers; regulatory thresholds in FLOP); compute governance is the overall approach of using hardware and compute as the point of control, which includes them as well as export controls and chip monitoring."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Tim Hwang",
+  "date": "2018-03-23",
+  "title": "Computational Power and the Social Impact of Artificial Intelligence (arXiv:1803.08971)",
+  "url": "https://arxiv.org/abs/1803.08971v1",
+  "quote": "the potential role of hardware as a lever for policy action in the space",
+  "cross_field": "national-security export controls (high-performance computing)",
+  "source_field_origin": null,
+  "quote_note": "Opened (abstract and PDF to Part III). Hwang also writes that 'Export controls in high-performance computing have been one important way these concerns have manifested as policy' and that 'National policies depend critically on what can be practically controlled by a state.' Sastry, Heim, Belfield et al. 2024 (graph AG02, opened) credit Hwang as 'among the first to highlight its significance'. The HPC export-control source practice is described by Hwang but no primary source for it was opened, so source_field_origin is null."
+ },
+ "precursors": [],
+ "origin_searches": [
+  "Tim Hwang 2018 \"Computational Power and the Social Impact of Artificial Intelligence\" hardware policy lever governance",
+  "earliest proposal regulate artificial intelligence by controlling computing hardware chips monitoring supercomputers arms control analogy",
+  "before 2018 proposal limit or monitor computing hardware to control dangerous AI development \"hardware\" regulation superintelligence Shulman OR Bostrom OR Yudkowsky",
+  "EU AI Act Article 51 general-purpose AI systemic risk presumption 10^25 FLOPs training compute threshold"
+ ],
+ "graph_earliest": {
+  "source": "CN308 Whittlestone and Clark, Why and How Governments Should Monitor AI Development",
+  "date": "2021-08",
+  "note": "The graph's earliest piece is 3.5 years after Hwang 2018 and only describes the idea; the graph's proposing piece (AG02) is from 2024, six years after the origin."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 1,
+    "extends": 1,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 5,
+  "extends": 3,
+  "critiques": 2,
+  "outside_author_groups": [
+   "Tim Hwang",
+   "European Union (AI Act legislators)",
+   "US Department of Commerce (export controls) / White House (EO 14110)"
+  ],
+  "note": "Graph groups among proposing/extending/critiquing pieces: Sastry/Heim/Belfield et al. (AG02; Belfield's 2025 AG18 counted with it since he co-authored AG02), Lehdonvirta/Wu/Hawkins, Reuel/Bucknall/Casper et al., Thierer, Newcomb. Counting Belfield separately gives 6."
+ },
+ "adoption": [
+  {
+   "name": "US export controls on advanced AI chips and chipmaking equipment to China",
+   "place": "United States",
+   "year": "2022",
+   "url": "https://arxiv.org/html/2402.08797v1",
+   "note": "Opened (as reported in Sastry et al.): rules of 7 Oct 2022, updated 17 Oct 2023."
+  },
+  {
+   "name": "Executive Order 14110 reporting for models above 10^26 operations and large clusters",
+   "place": "United States",
+   "year": "2023",
+   "url": "https://arxiv.org/html/2402.08797v1",
+   "note": "Opened (as reported in Sastry et al.): order of 30 Oct 2023. Current status of the order not checked."
+  },
+  {
+   "name": "EU AI Act Article 51(2): presumption of systemic risk above 10^25 FLOP of training compute",
+   "place": "European Union",
+   "year": "2024",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-51",
+   "note": "Opened: Regulation (EU) 2024/1689."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated in 2018 (over 8 years). The graph has 1 proposes, 3 extends and 2 critiques from 5 groups between 2023 and 2025, and outside it the idea is in law in two jurisdictions: US chip export controls (2022) and compute reporting (2023), and the EU AI Act's 10^25 FLOP threshold (2024). Codified but still changing shape (thresholds, chip-location verification and critiques of its reach are live debates), so 4 rather than 5."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Attack 1: Shulman 2009/2011 (abstract opened). It treats hardware only as an input that makes AI hard to verify ('incredibly intrusive monitoring of scientific personnel and computers'), not as a lever, so not earlier. Attack 2: Brundage et al., The Malicious Use of AI (20 Feb 2018, a month before Hwang; opened in part). It says hardware concentration 'makes the hardware ecosystem more comprehensible and governable' and that cloud stacks may be 'another point of control'. But its hardware examples are mainly drones, and it does not propose governing AI development through compute. Add it as a partial precursor. Hwang 2018 is still the first found statement of compute as the policy lever for AI. Sastry et al. (reopened) confirm Hwang 'was among the first to highlight its significance'. The "
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Confirmed, and source_field_origin can now be filled. US export controls on high-performance computers used performance thresholds and know-your-customer duties long before AI. Arms Control Today, March 1997 (opened): the limit 'rose slowly, from 80 MTOPS in 1992 to 260 MTOPS in early 1994'. Licensing depends on end use and end user, and 'The law requires the exporter to know the customer.' That is the direct template for training-compute thresholds and compute KYC. Suggested source_field_origin: US HPC export controls (by 1992), url https://www.armscontrol.org/act/1997-03/arms-control-today/us-investigating-computer-exports-russian-nuclear-weapons-labs."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued for merging with compute KYC (K-0122) and training compute thresholds (K-0120): they are the levers that were actually adopted. But the umbrella-versus-lever boundary is coherent. No merge."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Correction: EO 14110 was revoked. The Federal Register entry for the January 2025 order 'Removing Barriers to American Leadership in AI' (EO 14179; opened) refers to 'the revoked Executive Order 14110 of October 30, 2023'. The US compute-reporting adoption is therefore historical, 2023-2025, not current. Still in force: the US chip export controls (Oct 2022, updated Oct 2023; per Sastry et al., reopened; their current form was not checked) and EU AI Act Art. 51(2), with its presumption above 10^25 FLOP (reopened). Still codified in at least one major jurisdiction and in export law, so 4 holds. The rationale should note the revocation as evidence the idea is still changing shape."
+  }
+ },
+ "earliest_known": {
+  "originator": "Tim Hwang",
+  "date": "2018-03-23",
+  "title": "Computational Power and the Social Impact of Artificial Intelligence (arXiv:1803.08971)",
+  "url": "https://arxiv.org/abs/1803.08971v1",
+  "quote": "the potential role of hardware as a lever for policy action in the space",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

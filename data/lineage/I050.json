@@ -1,0 +1,145 @@
+{
+ "idea": "I050",
+ "concept": "K-0120",
+ "name": "Training compute thresholds",
+ "definition": "A regulatory trigger: AI models whose training used more than a fixed amount of compute (e.g. 10^25 or 10^26 floating-point operations) fall into a category that carries obligations such as reporting, evaluation, safety frameworks or presumed systemic risk.",
+ "boundary": {
+  "nearest": "K-0134 Compute governance; K-0128 Systemic risk category for GPAI",
+  "difference": "Compute governance is the wider approach of using chips and data centres as levers (tracking, export controls, verification); a compute threshold is the specific scoping rule that uses a training-FLOP number to decide which models are regulated. The systemic-risk category is one legal category that a threshold can trigger."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Lennart Heim and Markus Anderljung (Centre for the Governance of AI)",
+  "date": "2022-08-05",
+  "title": "UK Future of Compute Review - Call for Evidence - GovAI Response",
+  "url": "https://cdn.governance.ai/UK_Future_of_Compute_Review_-_Call_for_Evidence_-_GovAI_Response.pdf",
+  "quote": "the amount of compute could become a particularly important factor that determines the regulatory burdens",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "US Department of Commerce export controls on high-performance computers",
+   "date": "1994",
+   "title": "GAO/NSIAD-98-196 Export Controls: Information on the Decision to Revise High Performance Computer Controls (Sept 1998)",
+   "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-98-196/pdf/GAOREPORTS-NSIAD-98-196.pdf",
+   "note": "Opened: licences required for computers above 1,500 MTOPS in FY1994-95, raised to 2,000 MTOPS with tiers at 7,000 and 10,000 MTOPS in Jan 1996. Analogous hardware-performance threshold for a regulatory obligation; no evidence AI compute-threshold authors borrowed it, so not marked cross-field. When MTOPS controls began is not stated."
+  },
+  {
+   "originator": "Sam Altman, Greg Brockman, Ilya Sutskever (OpenAI)",
+   "date": "2023-05-22",
+   "title": "Governance of superintelligence",
+   "url": "https://openai.com/index/governance-of-superintelligence/",
+   "note": "Opened: efforts above a capability or compute-resource threshold should be subject to an international authority (paraphrase; fetch tool would not give verbatim). Later than Shavit."
+  }
+ ],
+ "origin_searches": [
+  "earliest proposal training compute threshold regulate AI models FLOP threshold licensing 2023 Altman \"Governance of superintelligence\" compute threshold",
+  "export controls high-performance computers MTOPS threshold 1990s composite theoretical performance Wassenaar",
+  "Shavit 2023 \"What does it take to catch a Chinchilla\" verifying rules on large-scale neural network training compute threshold",
+  "2021 OR 2022 proposal regulate AI systems trained with more than X FLOPs \"compute threshold\" reporting requirement before Executive Order 14110",
+  "California SB 53 signed frontier model 10^26 FLOPs definition Transparency in Frontier Artificial Intelligence Act"
+ ],
+ "graph_earliest": {
+  "source": "AG01 Anderljung, Barnhart, Korinek et al., Frontier AI Regulation",
+  "date": "2023-07-06",
+  "note": "Graph starts about 3.5 months after Shavit (March 2023); Shavit and the OpenAI post are not in the graph."
+ },
+ "uptake": {
+  "by_year": {
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 2,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 6,
+  "extends": 2,
+  "critiques": 3,
+  "outside_author_groups": [
+   "Yonadav Shavit (2023)",
+   "OpenAI leadership: Altman, Brockman, Sutskever (2023)",
+   "Heim and Koessler, GovAI, Training Compute Thresholds (2024)",
+   "Pistillo, Van Arsdale, Heim, Winter, LawAI (2025)"
+  ],
+  "note": "Graph groups: Anderljung; Sastry; Hooker; Reuel; Carey; Bara (describer). Critiques outnumber extensions in the graph."
+ },
+ "adoption": [
+  {
+   "name": "Executive Order 14110: reporting for models trained above 10^26 operations (later revoked)",
+   "place": "United States",
+   "year": "2023",
+   "url": "https://law-ai.org/the-role-of-compute-thresholds-for-ai-governance/",
+   "note": "Opened: 'the first living example of a compute threshold'; BIS proposed reporting rules in 2024."
+  },
+  {
+   "name": "EU AI Act Article 51: GPAI models presumed to have systemic risk above 10^25 FLOP",
+   "place": "European Union",
+   "year": "2024",
+   "url": "https://law-ai.org/the-role-of-compute-thresholds-for-ai-governance/",
+   "note": "Opened (secondary source); Regulation 2024/1689."
+  },
+  {
+   "name": "California SB 53, Transparency in Frontier Artificial Intelligence Act: frontier model = trained with more than 10^26 operations",
+   "place": "California, USA",
+   "year": "2025",
+   "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/",
+   "note": "Opened: signed 29 Sept 2025. Earlier SB 1047 (2024) used the same threshold but was vetoed."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "First stated March 2023 (Shavit), so under 4 years old, yet already codified: EO 14110 (2023, revoked), EU AI Act Art. 51 (2024), California SB 53 (2025). Graph: 6 author groups but only 2 extending pieces against 3 critiques (Hooker, Reuel et al., Carey), so contested. Meets 5 on codification, held at 4 because the numbers and the proxy itself are disputed and being revised, and US federal use was withdrawn."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Two earlier statements than Shavit (20 Mar 2023), both opened. (1) Heim and Anderljung (GovAI), response to the UK Future of Compute Review call for evidence, 5 Aug 2022: 'the amount of compute could become a particularly important factor that determines the regulatory burdens', and Recommendation 4 proposes tiers where 'access to larger amounts of compute comes with additional review requirements'. No number and the tiers are framed within a public compute fund, so it is a general early statement of compute as the regulatory scoping trigger. (2) OpenAI, Planning for AGI and beyond, 24 Feb 2023: 'major world governments have insight about training runs above a certain scale' (scale-based reporting trigger, compute not named as FLOP). Shavit remains the earliest found to define a FLOP thres"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty and lists 1990s MTOPS export-control thresholds as an unborrowed analogue. Nothing found showing AI-governance authors borrowed from export-control performance thresholds, so empty stands. Not searched further (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (merge into K-0134 compute governance): compute governance includes chip tracking and export controls that do not use a training-FLOP trigger, and thresholds are now a distinct legal device (EU AI Act Art. 51), so separate is right."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Card's adoption URLs not reopened (unchecked); entries plausible. Missed adoption: New York RAISE Act, signed 19 Dec 2025 (DLA Piper, opened), defines a frontier model as one 'trained using greater than 10^26 integer or floating-point operations, with compute costs exceeding $100 million' (article's summary, statute not opened); search results indicate a 2026 amendment aligning it with California (not opened). That makes three jurisdictions with a threshold in force (EU, California, New York). Moving the origin to Aug 2022 does not change the score. Arguments for 5 (codified law in several jurisdictions) are offset by the contested proxy and the revoked US federal use, as the card says; 4 is upheld but it is a borderline 4/5."
+  }
+ },
+ "earliest_known": {
+  "originator": "Lennart Heim and Markus Anderljung (Centre for the Governance of AI)",
+  "date": "2022-08-05",
+  "title": "UK Future of Compute Review - Call for Evidence - GovAI Response",
+  "url": "https://cdn.governance.ai/UK_Future_of_Compute_Review_-_Call_for_Evidence_-_GovAI_Response.pdf",
+  "quote": "the amount of compute could become a particularly important factor that determines the regulatory burdens",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Yonadav Shavit",
+  "date": "2023-03-20",
+  "title": "What does it take to catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring",
+  "url": "https://arxiv.org/abs/2303.11341"
+ }
+}

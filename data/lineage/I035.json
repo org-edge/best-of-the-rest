@@ -1,0 +1,135 @@
+{
+ "idea": "I035",
+ "concept": "K-0410",
+ "name": "Product-targeted compelled interoperability as an antitrust remedy",
+ "definition": "An antitrust remedy in which a court, competition authority or statute compels a dominant firm to provide interoperability (interface or protocol disclosure, dynamic access, or data portability) for its dominant product only, in place of structural breakup, preferably on negotiated terms with judicial, trustee or arbitral backstops.",
+ "boundary": {
+  "nearest": "K-0423 Interoperability and information pooling remedies",
+  "difference": "K-0423 covers broad compelled interoperability and data pooling across markets; this idea is limited to the dominant product of one firm and is chosen as an alternative to breakup."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "European Commission and IBM (undertaking settling the Article 86 System/370 case)",
+  "date": "1984-08 (reported 3 Aug 1984)",
+  "title": "IBM, European Community reach compromise on antitrust issue (Christian Science Monitor report of the IBM undertaking)",
+  "url": "https://www.csmonitor.com/layout/set/amphtml/1984/0803/080355.html",
+  "quote": "IBM, European Community reach compromise on antitrust issue",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Quote is the report's headline; the body (opened) says IBM agreed to supply interface information on its System/370 to competitors at 'reasonable cost' within a set period after announcing a product. This is the earliest found instance of a negotiated, product-specific interoperability remedy. It is a practice instance; the earliest scholarly framing found is Kades & Scott Morton 2020 (in the graph) and Hovenkamp 2023 (product-targeted remedy in place of breakup).",
+  "cross_field_note": "Should not be empty: the access-instead-of-dissolution remedy pattern comes from railroad and utility antitrust (Terminal Railroad 1912; the later essential-facilities doctrine), and was carried into computing via IBM 1984 and Microsoft. Suggested cross_field: 'Railroad/utility essential-facilities remedies (US v. Terminal Railroad Ass'n, 1912)'. Telecom interconnection (e.g. Carterfone) is a like"
+ },
+ "precursors": [],
+ "origin_searches": [
+  "Microsoft antitrust 2002 final judgment interoperability API disclosure remedy instead of breakup; EU Commission 2004 Microsoft decision interoperability information work group server",
+  "IBM undertaking 1984 European Commission disclose interface information System/370 interoperability antitrust settlement",
+  "European Commission specification decisions Apple interoperability Article 6(7) DMA March 2025 connected devices iOS"
+ ],
+ "graph_earliest": {
+  "source": "PL56 Kades; Scott Morton, Interoperability as a competition remedy for digital networks",
+  "date": "2020-09",
+  "note": "The graph begins 36 years after the IBM undertaking and 18 years after the US Microsoft remedy, both of which it misses; it holds only the digital-platform wave."
+ },
+ "uptake": {
+  "by_year": {
+   "2020": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 8,
+  "extends": 4,
+  "critiques": 2,
+  "outside_author_groups": [
+   "European Commission (IBM 1984; Microsoft 2004; DMA specification decisions)",
+   "US District Court for D.C. (Microsoft remedy 2002)"
+  ],
+  "note": "Graph extending groups: Kades/Scott Morton; Scott Morton/Crawford/Cremer et al. (different lead author, overlapping membership); Stoltz (EFF); Hovenkamp = 4. Critiquing groups: Mueller; Colangelo/Ribera Martinez = 2. Describing: Hodgson (Matrix); Balkin = 2."
+ },
+ "adoption": [
+  {
+   "name": "US v. Microsoft remedy: compelled disclosure of Windows APIs and licensing of client-server protocols; structural breakup dropped",
+   "place": "United States (D.D.C.)",
+   "year": "2002",
+   "url": "https://cyber.harvard.edu/msdoj/2002/summary.pdf",
+   "note": "Opened: executive summary of 1 Nov 2002 remedy ruling; reasonable royalty permitted; plaintiffs did not persist with dissolution."
+  },
+  {
+   "name": "European Commission Microsoft decision (COMP/C-3/37.792)",
+   "place": "European Union",
+   "year": "2004",
+   "url": "https://FSFE.org/activities/ms-vs-eu/CEC-C-2004-900-final.pdf",
+   "note": "Opened: decision dated 24 March 2004. The interoperability remedy section (work group server protocols) lies beyond the part read, so its terms are not confirmed from this source."
+  },
+  {
+   "name": "DMA Article 6(7) specification proceedings requiring Apple to provide iOS interoperability for connected devices and a request-based process",
+   "place": "European Union",
+   "year": "2025",
+   "url": "https://digital-markets-act.ec.europa.eu/businesses-portal/interoperability/apple-specification-proceedings-interoperability-connected-devices-and-request-based-process_en",
+   "note": "Opened: proceedings opened 19 Sep 2024; nine iOS features and a request process with conciliation; implementation deadlines May-July 2025. Statutory, ex ante form of the remedy."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "In practice since 1984 (IBM undertaking), then US Microsoft 2002, EC Microsoft 2004 and DMA specification decisions 2024-25: adopted in 2+ places over decades. Graph: 4 extending and 2 critiquing groups 2020-2025, so the theory is still contested. Not 5: the product-targeted, negotiated-with-backstop design (Hovenkamp 2023) is not standard; remedies remain case-by-case and critiques of forced interoperability continue."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Strong precursor found but not the same idea: United States v. Terminal Railroad Association, 224 U.S. 383 (1912) (opened, Cornell LII). The Court rejected immediate dissolution and ordered a plan admitting any railroad to joint ownership or use of the terminal facilities on equal terms, with dissolution as the fallback: 'That remedy may be necessary unless one equally adequate can be applied.' That is the structure of compelled access to a dominant firm's bottleneck in place of breakup, with a judicial backstop, 72 years before IBM 1984. It concerns physical facilities, not interface or protocol interoperability of a product, so it is recorded as a precursor (essential facilities) rather than as the origin. US v IBM (1969-82, Cambridge chapter opened) sought divestiture and was withdrawn "
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "Should not be empty: the access-instead-of-dissolution remedy pattern comes from railroad and utility antitrust (Terminal Railroad 1912; the later essential-facilities doctrine), and was carried into computing via IBM 1984 and Microsoft. Suggested cross_field: 'Railroad/utility essential-facilities remedies (US v. Terminal Railroad Ass'n, 1912)'. Telecom interconnection (e.g. Carterfone) is a likely further parallel but unchecked."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued to merge with K-0423 (broad interoperability remedies). The product-targeted plus alternative-to-breakup boundary is thin in practice: IBM 1984, Microsoft 2002/2004 and DMA 6(7) are all used as instances here, and they would equally be instances of K-0423. The split stays defensible on the boundary as written, but the reviewer should confirm that K-0423's adoptions do not duplicate these."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Missed outside critique: Litan, Noll, Nordhaus & Scherer's 2000 remedies amicus brief in US v. Microsoft (opened) discusses API disclosure as a conduct remedy and rejects it in favour of divestiture, arguing conduct remedies 'do not fundamentally change the incentives and means of the monopolist'. The contest therefore dates from 2000, not 2022, and the critique count should include it. The EC Microsoft 2004 interoperability terms remain unconfirmed by the card's source; this search surfaced reports but they were not opened (Register link redirected). Adoption in the US, EU and the DMA over decades supports 4; sustained critique blocks 5."
+  }
+ },
+ "earliest_known": {
+  "originator": "European Commission and IBM (undertaking settling the Article 86 System/370 case)",
+  "date": "1984-08 (reported 3 Aug 1984)",
+  "title": "IBM, European Community reach compromise on antitrust issue (Christian Science Monitor report of the IBM undertaking)",
+  "url": "https://www.csmonitor.com/layout/set/amphtml/1984/0803/080355.html",
+  "quote": "IBM, European Community reach compromise on antitrust issue",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

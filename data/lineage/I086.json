@@ -1,0 +1,128 @@
+{
+ "idea": "I086",
+ "concept": "K-0147",
+ "name": "EU AI Act risk-tier classification",
+ "definition": "A regulatory mechanism that sorts AI systems by the risk of their intended use into prohibited (unacceptable), high-risk (conformity duties before market), limited-risk (transparency duties) and minimal-risk (free use) tiers, with a separate regime for general-purpose AI models.",
+ "boundary": {
+  "nearest": "K-0120 Training compute thresholds",
+  "difference": "Compute thresholds trigger obligations by model size (used inside the GPAI regime for systemic risk); the risk tiers trigger obligations by the use an AI system is put to."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "European Commission",
+  "date": "2021-04-21",
+  "title": "Proposal for a Regulation laying down harmonised rules on artificial intelligence (Artificial Intelligence Act); press release 'Europe fit for the Digital Age'",
+  "url": "https://single-market-economy.ec.europa.eu/news/europe-fit-digital-age-commission-proposes-new-rules-and-actions-excellence-and-trust-artificial-2021-04-21_en",
+  "quote": "Unacceptable risk ... clear threat to the safety, livelihoods and rights of people ... High-risk ... Limited risk ... Minimal risk",
+  "cross_field": "",
+  "source_field_origin": null,
+  "note": "First statement of the four-tier split. The separate GPAI regime was added during the 2023 trilogue and is in the final Regulation (EU) 2024/1689. The tiered, harm-graded idea itself comes from the German Data Ethics Commission's five-level scale (2019)."
+ },
+ "precursors": [
+  {
+   "originator": "German Data Ethics Commission (Datenethikkommission)",
+   "date": "2019-10-23",
+   "title": "Opinion of the Data Ethics Commission (risk-adapted regulation: five levels of criticality)",
+   "url": "https://algorithmwatch.org/en/germanys-data-ethics-commission-releases-75-recommendations-with-eu-wide-application-in-mind",
+   "note": "Opened (AlgorithmWatch report, 24 Oct 2019): five-point scale from no regulation for low-harm systems to full or partial bans for 'unwarranted harm' systems. The graded-tier concept with a prohibited top tier, before the Commission."
+  },
+  {
+   "originator": "European Commission",
+   "date": "2020-02-19",
+   "title": "White Paper on Artificial Intelligence: A European approach to excellence and trust (COM(2020) 65)",
+   "url": "https://cms.law/en/int/legal-updates/high-risk-ai-a-european-approach-to-excellence-and-trust",
+   "note": "Opened (CMS summary): binary split only, high-risk (sector plus intended use, both limbs) versus everything else with a voluntary label; no prohibited or transparency tier yet."
+  }
+ ],
+ "origin_searches": [
+  "German Data Ethics Commission 2019 criticality pyramid five levels algorithmic systems risk-based regulation",
+  "European Commission proposal 21 April 2021 Artificial Intelligence Act unacceptable risk high risk limited risk minimal risk press release",
+  "White Paper on Artificial Intelligence February 2020 \"high-risk\" AI applications risk-based approach two cumulative criteria sector",
+  "Brazil PL 2338/2023 AI bill excessive risk high risk classification modeled on EU AI Act Senate approved December 2024"
+ ],
+ "graph_earliest": {
+  "source": "AG08 Veale and Zuiderveen Borgesius, Demystifying the Draft EU Artificial Intelligence Act",
+  "date": "2021-07",
+  "note": "Three months after the Commission proposal (2021-04); a critique, not the origin. The graph has no piece for the 2019 German or 2020 White Paper precursors."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   }
+  },
+  "author_groups": 4,
+  "proposes": 0,
+  "extends": 0,
+  "critiques": 1,
+  "graph_author_groups": "Veale & Zuiderveen Borgesius; Casalegno; Zhou; Moltzau",
+  "outside_author_groups": [
+   "German Data Ethics Commission",
+   "European Commission (White Paper 2020; proposal 2021)",
+   "EU co-legislators (Regulation 2024/1689)",
+   "Brazilian Senate (PL 2338/2023)"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+   "place": "European Union",
+   "year": "2024",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "note": "In force 1 Aug 2024; prohibitions apply from 2 Feb 2025; GPAI rules from 2 Aug 2025; transparency rules from 2 Aug 2026; high-risk rules moved by the Digital Omnibus to 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I)."
+  },
+  {
+   "name": "Bill No. 2,338/2023 (AI regulatory framework), approved by the Senate",
+   "place": "Brazil",
+   "year": "2024",
+   "url": "https://www.mattosfilho.com.br/en/unico/framework-artificial-intelligence-senate/",
+   "note": "Senate approved 10 Dec 2024; bans 'excessive-risk' and conditions 'high-risk' systems on the same tiered logic. Still a bill (not checked whether enacted)."
+  }
+ ],
+ "maturity": {
+  "score": 5,
+  "rationale": "Codified in EU law (Regulation 2024/1689), with the prohibited and GPAI tiers already in application (2025) and transparency from Aug 2026; copied in Brazil's Senate-passed bill (2024). Graph: 4 groups, 1 critique, 0 extensions, consistent with a fixed legal text that later work only describes or refines. Caveat: the high-risk tier itself does not apply until Dec 2027 / Aug 2028 after the Digital Omnibus, so the core tier is codified but not yet in force."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "The four-tier split (unacceptable / high / limited / minimal) as one scheme still dates to the Commission proposal of 21 April 2021; I found no earlier statement of that exact scheme. But the card's note credits the graded-tier idea with a prohibited top tier to the German Data Ethics Commission (Oct 2019). An earlier statement exists: Krafft and Zweig's report for the German consumer federation vzbv, dated 22 January 2019 (opened). It sets out five regulation classes, 0 to 4, with cumulative requirements. Class 4 is 'Keine ADM-Systeme': systems there 'sollten aufgrund eines zu hohen Risikos entweder gar nicht eingesetzt werden' (should not be used at all because the risk is too high). Zweig sat on the Data Ethics Commission, so its criticality pyramid probably comes from this work (inferr"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card empty. Risk-tiered conformity assessment comes from EU product-safety law (the New Legislative Framework, used for medical devices and machinery) and is a plausible cross-field source. Not opened, so unchecked."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Merging with the general 'risk-based regulation' of the precursors would lose the specific four-tier, use-based design and the GPAI regime. The boundary with compute thresholds (K-0120) is clear."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Brazil's bill is still not law. As of 25 March 2026 the Chamber's special committee had not set a vote, and a vote, if any, was expected only after the elections (Teletime, opened). The card already marks it 'still a bill', which is correct. The score of 5 rests on EU codification alone, and the card itself notes the caveat that the high-risk tier is delayed. The EU timeline URL was not reopened."
+  }
+ },
+ "earliest_known": {
+  "originator": "European Commission",
+  "date": "2021-04-21",
+  "title": "Proposal for a Regulation laying down harmonised rules on artificial intelligence (Artificial Intelligence Act); press release 'Europe fit for the Digital Age'",
+  "url": "https://single-market-economy.ec.europa.eu/news/europe-fit-digital-age-commission-proposes-new-rules-and-actions-excellence-and-trust-artificial-2021-04-21_en",
+  "quote": "Unacceptable risk ... clear threat to the safety, livelihoods and rights of people ... High-risk ... Limited risk ... Minimal risk",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

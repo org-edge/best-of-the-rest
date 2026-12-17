@@ -1,0 +1,117 @@
+{
+ "idea": "I064",
+ "concept": "K-0128",
+ "name": "Systemic risk as a legal category for GPAI",
+ "definition": "A legal designation, created in the EU AI Act, by which general-purpose AI models with high-impact capabilities are classed as 'general-purpose AI models with systemic risk' and carry extra duties (evaluation, risk assessment and mitigation, incident reporting, cybersecurity), on the model of systemic-risk designations in financial regulation and the Digital Services Act.",
+ "boundary": {
+  "nearest": "K-0120 Training compute thresholds",
+  "difference": "Compute thresholds are the trigger (10^25 FLOP presumption) used to place a model in the category; this idea is the category itself and the regulatory logic of designating models by their potential system-wide impact, whatever the trigger."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "J. Scott Marcus (Bruegel)",
+  "date": "2023-07-19",
+  "title": "Adapting the European Union AI Act to deal with generative artificial intelligence",
+  "url": "https://bruegel.org/analysis/adapting-european-union-ai-act-deal-generative-artificial-intelligence",
+  "quote": "A distinction could therefore be made between systemically important and non-systemically important FMs",
+  "cross_field": "financial regulation (systemic risk, systemically important institutions) and platform regulation (DSA systemic risks)",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Kevin Werbach; David Zaring",
+   "date": "2022-05-25",
+   "title": "Systemically Important Technology (Oxford Business Law Blog)",
+   "url": "https://blogs.law.ox.ac.uk/business-law-blog/blog/2022/05/systemically-important-technology",
+   "note": "Opened. Proposes 'Systemically Important Network Institutions' designated on the Dodd-Frank SIFI model. Targets tech firms (cloud, network, enterprise software), not AI models; a partial cross-field precursor."
+  },
+  {
+   "originator": "Stanford CRFM",
+   "date": "2023-12-01",
+   "title": "Towards compromise: A concrete two-tier proposal for foundation models in the EU AI Act",
+   "url": "https://crfm.stanford.edu/2023/12/01/ai-act-compromise.html",
+   "note": "Unverified: found in search results, not opened. A contemporaneous two-tier proposal during the trilogue, after the Council note."
+  }
+ ],
+ "origin_searches": [
+  "European Commission December 2023 Q&A AI Act political agreement general-purpose AI models with systemic risk 10^25 FLOPs",
+  "origin of systemic risk tier foundation models AI Act trilogue November 2023 Spanish presidency high impact tiered approach DSA VLOP analogy",
+  "systemically important AI models analogy financial SIFI designation proposal paper 2021 2022 general purpose AI regulation"
+ ],
+ "graph_earliest": {
+  "source": "AG42 Francesco Casalegno, The EU AI Act - A Complete Guide",
+  "date": "2024-07-14",
+  "note": "The graph's earliest piece is a July 2024 explainer, about 8 months after the Council's Nov 2023 note introduced the term; it misses the trilogue documents and the Werbach & Zaring SIFI-analogy precursor."
+ },
+ "uptake": {
+  "by_year": {
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 2,
+    "describes": 2
+   }
+  },
+  "author_groups": 5,
+  "extends": 0,
+  "critiques": 2,
+  "outside_author_groups": [
+   "Council of the EU Spanish Presidency (Nov 2023 note)",
+   "European Commission / Commissioner Breton (Dec 2023 statement)",
+   "Cornelia Kutterer (Jan 2024 analysis)",
+   "Werbach & Zaring (2022 SIFI-analogy precursor)"
+  ],
+  "note": "Graph groups: Casalegno; Griffin; Patel; Uuk; Carey = 5. Griffin critiques the DSA's systemic-risk approach (the source-field model) and Carey critiques the GPAI category. Contested: critiques (2) exceed extends (0) in the graph."
+ },
+ "adoption": [
+  {
+   "name": "EU AI Act Article 51, Classification of General-Purpose AI Models as General-Purpose AI Models with Systemic Risk (presumption above 10^25 training FLOP)",
+   "place": "European Union",
+   "year": "2024 (in force; Article 51 applies from 2 Aug 2025)",
+   "url": "https://artificialintelligenceact.eu/article/51/",
+   "note": "Opened. Codified in EU law."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "First stated in Nov 2023 (3 years old). Codified in EU law (AI Act Art. 51, applying from Aug 2025) with a Code of Practice described in the graph (Patel, Uuk, July 2025). In the graph 5 groups, 0 extending and 2 critiquing pieces. Codification would point to 5, but it is one jurisdiction, under 5 years old, and contested in the graph (Carey 2025 critiques the category; critiques exceed extends), so it is not yet settled practice: scored 3."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "J. Scott Marcus (Bruegel Analysis 24/2023, 19 July 2023, opened) proposed separating 'systemic foundation models (SFMs)' from others, in line with the DSA's VLOP/VLOSE designation, four months before the Council's 28 Nov 2023 note. Taylor Wessing (Nov 2023, opened) also reports that the Commission's 19 Nov 2023 compromise text already subjected models posing 'systemic risk', measured by compute, to extra obligations, also before the Council note. Recommend origin = Marcus/Bruegel July 2023 (proposal) and Commission compromise 19 Nov 2023 (first legislative text, per secondary source). Stanford CRFM 1 Dec 2023 still unopened."
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Supported: Marcus explicitly models the category on the DSA ('in line with the approach taken by the EU Digital Services Act (DSA)') and uses the financial-regulation term 'systemically important'."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: the category is inseparable from its compute trigger (K-0120) in law, since Art. 51 defines it by the presumption; but the card's boundary (category vs trigger) is coherent, and the Bruegel proposal shows the category was argued independently of compute."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Art. 51 adoption entry not reopened. Origin moving to July 2023 leaves age at ~3.4 years, under the 5 needed for 4. Codified in one jurisdiction but contested; 3 stands. No other jurisdiction's equivalent category was searched (unchecked)."
+  }
+ },
+ "earliest_known": {
+  "originator": "J. Scott Marcus (Bruegel)",
+  "date": "2023-07-19",
+  "title": "Adapting the European Union AI Act to deal with generative artificial intelligence",
+  "url": "https://bruegel.org/analysis/adapting-european-union-ai-act-deal-generative-artificial-intelligence",
+  "quote": "A distinction could therefore be made between systemically important and non-systemically important FMs",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Council of the EU, Spanish Presidency",
+  "date": "2023-11-28",
+  "title": "Presidency note 16097/23 preparing the AI Act trilogue: general-purpose AI models and governance",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16097-2023-INIT/en/pdf"
+ }
+}

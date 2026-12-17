@@ -1,0 +1,126 @@
+{
+ "idea": "I083",
+ "concept": "K-0118",
+ "name": "Regulation-tort complementarity",
+ "definition": "A governance concept for AI (and other hazardous activities) in which ex ante regulation sets baseline duties of care, ex post tort liability enforces them and can demand more, and regulatory compliance counts as evidence of reasonable care rather than a safe harbour.",
+ "boundary": {
+  "nearest": "K-0116 Tort liability as AI governance",
+  "difference": "K-0116 makes tort the main or sole instrument (e.g. strict liability, punitive damages); this idea pairs tort with regulation and specifies how they interact, especially that compliance is not a full defence."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Frank Pasquale",
+  "date": "2019-11",
+  "title": "Data-Informed Duties in AI Development (Columbia Law Review 119(7))",
+  "url": "https://www.columbialawreview.org/wp-content/uploads/2019/11/Pasquale-Data_informed_duties_in_AI_development.pdf",
+  "quote": "Preserving the complementarity of tort law and regulation in this way",
+  "cross_field": "law and economics of accident law (liability versus safety regulation)",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "American Law Institute",
+   "date": "1965",
+   "title": "Restatement (Second) of Torts s.288C (compliance with a statute or regulation does not prevent a finding of negligence)",
+   "url": "https://core.ac.uk/download/62546698.pdf",
+   "note": "Common-law doctrine behind 'compliance is evidence, not a safe harbour'. The opened source cites the 1965 Restatement and quotes s.288B but not s.288C; the s.288C text was not verified (unverified)."
+  },
+  {
+   "originator": "Steven Shavell",
+   "date": "1983-10",
+   "title": "Liability for Harm Versus Regulation of Safety (NBER WP 1218; J. Legal Studies 1984)",
+   "url": "https://www.nber.org/papers/w1218",
+   "note": "Opened. Treats liability and regulation as alternatives suited to different activities; the joint-use result comes in the companion paper (source-field origin)."
+  },
+  {
+   "originator": "Mackenzie Arnold (Legal Priorities Project)",
+   "date": "2023-11-08",
+   "title": "Statement to the US Senate AI Insight Forum: Privacy and Liability",
+   "url": "https://www.schumer.senate.gov/download/mackenzie-arnold_-statement?download=1",
+   "note": "Opened. Pairs federal AI duties with state tort liability and argues against preemption, but does not state that compliance is not a safe harbour."
+  }
+ ],
+ "origin_searches": [
+  "Shavell 1984 \"Liability for Harm versus Regulation of Safety\" joint use of liability and regulation optimal complement",
+  "Restatement (Second) of Torts s.288C \"Compliance with a legislative enactment or an administrative regulation does not prevent a finding of negligence\"",
+  "artificial intelligence liability regulation \"complement\" tort \"regulatory compliance\" evidence not safe harbor frontier AI 2023 paper",
+  "AI law compliance with safety framework does not shield from tort liability, California SB 53 2025 OR EU Product Liability Directive 2024 compliance not exempt"
+ ],
+ "graph_earliest": {
+  "source": "AG61 van der Merwe, Ramakrishnan & Anderljung, Tort Law and Frontier AI Governance",
+  "date": "2024-05-24",
+  "note": "Same as the AI-field origin; the source-field origin (Shavell 1984) and the common-law doctrine (Restatement 1965) are 40-60 years earlier."
+ },
+ "uptake": {
+  "by_year": {
+   "2024": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 2,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 2,
+  "proposes": 1,
+  "extends": 0,
+  "critiques": 2,
+  "graph_author_groups": "van der Merwe/Ramakrishnan/Anderljung; Weil (two critiques, one group); Kierans et al. describe only",
+  "outside_author_groups": [
+   "Shavell (law and economics)",
+   "American Law Institute (Restatement)",
+   "Arnold (Legal Priorities Project)",
+   "EU legislator (Product Liability Directive 2024)"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "Revised Product Liability Directive (covers software and AI)",
+   "place": "European Union",
+   "year": "2024",
+   "url": "https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/product-risks-today-how-the-new-product-liability-directive-turns-ai-act-complia-102mpu2",
+   "note": "Defect is judged by the safety a person is entitled to expect or that Union or national law requires; non-compliance with mandatory safety requirements raises a presumption of defect. Transposition due 9 Dec 2026. The page does not say whether compliance excludes liability."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "As an AI-governance idea it is about 2.5 years old (2024): the graph has 1 proposing group and 2 critiques from one other group (Weil, who wants tort at the centre), so the idea is contested in the graph. The underlying doctrine is old and settled in tort law (Shavell 1984; Restatement 1965, s.288C unverified), and the EU's 2024 Product Liability Directive ties liability to safety law in a compatible way, but no AI statute found yet adopts the full 'compliance is evidence, not a safe harbour' rule explicitly."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Earlier AI-specific statement found: Frank Pasquale, 'Data-Informed Duties in AI Development', Columbia Law Review 119 (Nov 2019, opened), argues for 'preserving the complementarity of tort law and regulation', says agency standards 'should inform judicial determinations of standards of care' and that federal standards 'may... become part of the standard of care'. That is the core (regulation sets baseline duties, tort enforces; regulation informs care, rather than displacing tort) about 4.5 years before van der Merwe et al. 2024. Pasquale does not explicitly say compliance is not a safe harbour; that element remains first stated (for AI) in the 2024 Lawfare piece, as the card has it. Recommend origin Pasquale 2019 for the AI field, with Lawfare 2024 as the first full statement including t"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "NBER w1220 page (opened) confirms Shavell (Rand J. Econ. 15(2), Summer 1984): regulation alone fails for lack of regulator knowledge, liability alone for dilution (not sued, unable to pay), and joint use is generally socially advantageous. Cross-field origin correct. Restatement s.288C still not opened (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: fold into K-0116 tort liability as AI governance, since Weil's critiques in the graph are about the same tort-centred design question. Rejected: this idea is specifically about the interaction rule (compliance as evidence, not safe harbour), which K-0116 does not specify. Also check K-0639 (conditional platform immunity tied to a duty of care), which is the inverse design (compliance does buy immunity) and should stay separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "PLD adoption entry needs a correction rather than a score change. CMS (opened) says the 2024 PLD keeps a compliance exemption in Article 11 but broadens it: the producer is exempt where 'the defect is due to compliance with legal requirements (no longer limited to \"mandatory\" regulations)', while Article 10 presumes defectiveness where a product 'does not comply with mandatory product safety requirements'. So the PLD fits the 'regulation sets the floor, tort enforces' half, and its exemption is narrow (the defect must be caused by the legal requirement itself), not a general safe harbour, but it is not an explicit 'compliance is only evidence' rule either. Directive dated 23 Oct 2024 (EUR-Lex metadata, opened); Article 11 text itself not opened on EUR-Lex (unchecked). With Pasquale 2019 ad"
+  }
+ },
+ "earliest_known": {
+  "originator": "Frank Pasquale",
+  "date": "2019-11",
+  "title": "Data-Informed Duties in AI Development (Columbia Law Review 119(7))",
+  "url": "https://www.columbialawreview.org/wp-content/uploads/2019/11/Pasquale-Data_informed_duties_in_AI_development.pdf",
+  "quote": "Preserving the complementarity of tort law and regulation in this way",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Matthew van der Merwe, Ketan Ramakrishnan, Markus Anderljung",
+  "date": "2024-05-24",
+  "title": "Tort Law and Frontier AI Governance (Lawfare)",
+  "url": "https://www.lawfaremedia.org/article/tort-law-and-frontier-ai-governance"
+ }
+}

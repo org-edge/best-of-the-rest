@@ -1,0 +1,24 @@
+name: Earlier source for an idea
+description: Know an earlier statement of a key idea, a missed adoption, or a maturity score you disagree with?
+title: "[Lineage] "
+labels: [lineage]
+body:
+  - type: markdown
+    attributes:
+      value: "Origins are the earliest statement we have found so far, not a claim about who was first. Corrections are welcome and are checked the same way as everything else."
+  - type: input
+    id: idea
+    attributes: {label: Idea id, description: "From data/ideas.csv, e.g. I014"}
+    validations: {required: true}
+  - type: dropdown
+    id: what
+    attributes: {label: What are you adding or correcting?, options: [Earlier statement of the idea, Missed adoption in practice, Adoption listed wrongly, Maturity score, Borrowed-from field, The idea should be merged or split]}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Source, description: "Link, plus author, title and date"}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: What it shows, description: "A short quote (under 30 words) and why it states the same idea, not just the same topic."}
+    validations: {required: true}

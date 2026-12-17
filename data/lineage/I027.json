@@ -1,0 +1,156 @@
+{
+ "idea": "I027",
+ "concept": "K-0086",
+ "name": "Internet voting",
+ "definition": "A voting mechanism in which voters in public elections cast and return their ballots remotely over the internet (or another public computer network) from their own devices, rather than on paper or at supervised polling-place machines.",
+ "boundary": {
+  "nearest": "K-0399 Evidence-based elections",
+  "difference": "Evidence-based elections is a standard requiring a voter-verified paper record and audits; internet voting is a channel for casting ballots that generally cannot produce such a record, which is the basis of most critiques of it."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Leonard H. Zacks; Charles Wesley Harris (RAND)",
+  "date": "1971",
+  "title": "(see source; title not recorded by the challenger)",
+  "url": "https://www.rand.org/pubs/papers/P4561.html",
+  "quote": "a two-way, CATV-based remote voting system permitting direct citizen participation in city council proceedings",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Leonard H. Zacks; Charles Wesley Harris (RAND)",
+   "date": "1971",
+   "title": "The Instant Referendum: A CATV Based Direct Democratic Legislative Structure for Local Government (RAND P-4561)",
+   "url": "https://www.rand.org/pubs/papers/P4561.html",
+   "note": "Abstract opened: remote voting from home via two-way cable TV, addressing voter identification and ballot stuffing. Partial: a cable network, not the internet or computer networks."
+  }
+ ],
+ "origin_searches": [
+  "history of internet voting earliest proposal remote electronic voting over computer network 1980s 1990s first",
+  "Chaum 1981 \"Untraceable electronic mail, return addresses, and digital pseudonyms\" elections remote voting",
+  "1970s proposal citizens vote from home by computer terminal or cable TV \"electronic voting\" teledemocracy Qube Etzioni MINERVA"
+ ],
+ "graph_earliest": {
+  "source": "EI16 National Academies, Securing the Vote",
+  "date": "2018-09-06",
+  "note": "The graph starts 37 years after Chaum's 1981 statement and 18 years after the first binding use (Arizona 2000), and with critiques; it has no early proposing pieces."
+ },
+ "uptake": {
+  "by_year": {
+   "2018": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 2,
+    "describes": 0
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 4,
+    "describes": 0
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 9,
+  "extends": 1,
+  "critiques": 7,
+  "outside_author_groups": [
+   "David Chaum",
+   "Zacks and Harris (RAND)",
+   "Alvarez and Hall (Brookings, Point, Click and Vote)",
+   "ACE Electoral Knowledge Network"
+  ],
+  "note": "Graph groups: NASEM committee, Jefferson (Verified Voting), Appel/Stark, Zetter, Park/Specter/Narula/Rivest, Schneier, Rescorla, Yaksetig, Snyder. Critiques dominate (7 of 9 pieces)."
+ },
+ "adoption": [
+  {
+   "name": "Arizona Democratic presidential primary",
+   "place": "Arizona, USA",
+   "year": "2000",
+   "url": "https://www.brookings.edu/wp-content/uploads/2016/07/pointclickandvote_chapter.pdf",
+   "note": "Opened: first state to use the internet as a mode of voting."
+  },
+  {
+   "name": "Federal Voting Assistance Program overseas internet ballots",
+   "place": "USA (overseas voters)",
+   "year": "2000",
+   "url": "https://www.brookings.edu/wp-content/uploads/2016/07/pointclickandvote_chapter.pdf",
+   "note": "Opened: 84 overseas ballots cast over the internet and counted in the 2000 general election."
+  },
+  {
+   "name": "Ontario municipal elections",
+   "place": "Ontario, Canada (12 municipalities)",
+   "year": "2003",
+   "url": "https://aceproject.org/ace-en/focus/e-voting/historical-overview",
+   "note": "Opened: remote internet voting in legally binding municipal elections."
+  },
+  {
+   "name": "Geneva internet voting in national referendum",
+   "place": "Canton of Geneva, Switzerland",
+   "year": "2004",
+   "url": "https://aceproject.org/ace-en/focus/e-voting/historical-overview",
+   "note": "Opened: voters from four municipalities voted electronically."
+  },
+  {
+   "name": "Estonia internet voting (i-voting)",
+   "place": "Estonia",
+   "year": "2005",
+   "url": "https://aceproject.org/ace-en/focus/e-voting/historical-overview",
+   "note": "Opened: used in 2005 municipal elections."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "The idea is 45 years old (Chaum 1981) and has been used in binding public elections in at least 4 places since 2000 (Arizona, US overseas voters, Ontario, Geneva, Estonia). The graph has 9 groups but 7 critiques against 1 extend, and the security consensus (NASEM 2018, Park et al. 2020) argues against it, so it is not standard practice and not a 5. Mature but contested."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Chaum 1981 is a cryptographic protocol for verifiable ballots sent as messages. As the card concedes, it is not a proposal that voters in public elections vote remotely, and that is the core of the card's own definition. The card's precursor, RAND P-4561 (1971, abstract reopened), is a proposal for public votes cast remotely from home over a public network in place of polling: a 'two-way, CATV-based remote voting system permitting direct citizen participation in city council proceedings', and it addresses voter identification and ballot stuffing. The card's definition explicitly allows 'or another public computer network'. The cable network is not the internet, but in substance this is remote networked voting in public decisions, 10 years before Chaum. Recommend Zacks and Harris 1971 as or"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty; nothing contrary found."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued for merging with evidence-based elections (K-0399): the graph's pieces are mostly critiques framed by that standard. But one is a voting channel and the other is an assurance standard, so keep them separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Brookings (reopened): Arizona 2000 was the 'first state to use the Internet as a mode of voting'. 84 overseas online ballots were counted in the 2000 general election, but this passage does not name FVAP (Chapter 7 does). The Clinton memo was 17 Dec 1999. ACE (reopened): binding uses in Ontario 2003 (12 municipalities), Geneva 2004 (4 municipalities) and Estonia 2005 (municipal). Arizona 2000 was a party primary, not a state-run election, a slight overstatement of 'binding public'. Score 4 stands: long-running national use in Estonia, against a security consensus."
+  }
+ },
+ "earliest_known": {
+  "originator": "Leonard H. Zacks; Charles Wesley Harris (RAND)",
+  "date": "1971",
+  "title": "",
+  "url": "https://www.rand.org/pubs/papers/P4561.html",
+  "quote": "a two-way, CATV-based remote voting system permitting direct citizen participation in city council proceedings",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "David L. Chaum",
+  "date": "1981-02 (Communications of the ACM 24(2))",
+  "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms",
+  "url": "https://people.csail.mit.edu/rivest/voting/papers/Chaum-UntraceableElectronicMailReturnAddressesAndDigitalPseudonyms.txt"
+ }
+}

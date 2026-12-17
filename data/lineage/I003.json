@@ -1,0 +1,184 @@
+{
+ "idea": "I003",
+ "concept": "K-0021",
+ "name": "Government as a platform",
+ "definition": "A design method in which government provides shared data, APIs and reusable service components (identity, payments, notifications, registers) as infrastructure, so that agencies and outside parties build services on them, rather than government building and gatekeeping every service end to end.",
+ "boundary": {
+  "nearest": "K-0005 Hourglass model",
+  "difference": "The hourglass model is one specific DPI layering (thin public protocol waist, competing private apps above). Government as a platform is the broader role-for-government doctrine, often realised as shared internal components (GOV.UK Pay, Notify) used mainly by public agencies."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Estonian government (X-tee / X-Road project)",
+  "date": "2000 (pilot shown); 2001-12-17 (national deployment)",
+  "title": "X-Road history",
+  "url": "https://x-road.global/xroad-history",
+  "quote": "(paraphrase of page) vision of 24/7 access to the state databases as a single unit, for citizens, state officials and entrepreneurs within their mandates",
+  "cross_field": "software industry (Web 2.0 / computing-platform strategy)",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "David G. Robinson; Harlan Yu; William P. Zeller; Edward W. Felten",
+   "date": "2008-05-28",
+   "title": "Government Data and the Invisible Hand (SSRN 1138083)",
+   "url": "https://papers.ssrn.com/abstract=1138083",
+   "note": "Argues the executive branch should focus on \"creating a simple, reliable and publicly accessible infrastructure that exposes the underlying data\" and let others build sites. Data-only; no shared-service platform."
+  },
+  {
+   "originator": "Ethan Zuckerman (reporting O'Reilly talk)",
+   "date": "2009-07-03",
+   "title": "Tim O'Reilly on Government 2.0",
+   "url": "https://ethanzuckerman.com/2009/07/03/tim-oreilly-on-government-20/",
+   "note": "Earliest dated record found of the phrase as O'Reilly's definition of government 2.0."
+  },
+  {
+   "originator": "Estonian government (X-tee / X-Road)",
+   "date": "2001-12-17",
+   "title": "X-Road national deployment",
+   "url": "https://x-road.global/xroad-history",
+   "note": "A shared data-exchange layer in practice before the label; later cited as the model GaaP case (Margetts & Naumann 2017, graph DG01)."
+  }
+ ],
+ "origin_searches": [
+  "Tim O'Reilly \"government as a platform\" 2009 OR 2010 origin first used Gov 2.0",
+  "\"government as a platform\" 2008 OR 2007 earliest use phrase David Robinson \"Government Data and the Invisible Hand\" provide data infrastructure",
+  "O'Reilly 2008 \"government as platform\" OR \"government as a platform\" Radar post Obama \"platform\" Apps for Democracy",
+  "O'Reilly \"What Is Web 2.0\" 2005 \"The Web As Platform\"",
+  "Estonia X-Road launched 2001 data exchange layer platform government services; Italy PagoPA platform government as a platform"
+ ],
+ "graph_earliest": {
+  "source": "DG67 Martha Lane Fox, Directgov 2010 and beyond (letter to Francis Maude)",
+  "date": "2010-10-14",
+  "note": "About a year after the origin (O'Reilly 2009). The letter extends the idea into a UK central-team mandate."
+ },
+ "uptake": {
+  "by_year": {
+   "2010": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2015": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2017": {
+    "proposes": 0,
+    "extends": 4,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 4,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 0
+   }
+  },
+  "author_groups": 12,
+  "extends": 17,
+  "critiques": 1,
+  "proposes": 0,
+  "graph_author_groups": "Lane Fox; Loosemore; Bracken; Margetts & Naumann; Brown/Fishenden/Thompson/Venters (with Thompson & Venters 2021); Eaves; Verhulst; Pope (incl. Pope & Weiss); Cordella & Paletti; Dunleavy & Margetts; Locke; Edwards & Chauhan-Train",
+  "outside_author_groups": [
+   "O'Reilly",
+   "Robinson, Yu, Zeller & Felten",
+   "Zuckerman",
+   "UK GDS GaaP team",
+   "Estonia / NIIS (X-Road)"
+  ],
+  "note": "Graph counts from own links (proposes/extends/critiques groups; co-authors and repeat lead authors counted once). Outside groups are those found by search, counted separately."
+ },
+ "adoption": [
+  {
+   "name": "UK Government as a Platform programme (GOV.UK Pay, Notify, Verify, PaaS)",
+   "place": "United Kingdom",
+   "year": "2015",
+   "url": "https://governmentasaplatform.blog.gov.uk/2018/03/12/3-years-on",
+   "note": "Programme launched 2015 (Bracken, graph DG70); by 12 Mar 2018 over 200 government services used the common platforms."
+  },
+  {
+   "name": "X-Road data exchange layer",
+   "place": "Estonia, Finland (Suomi.fi 2015), Faroe Islands and El Salvador (2016), others",
+   "year": "2001",
+   "url": "https://x-road.global/xroad-history",
+   "note": "Shared government data layer; open-sourced 2015-16, run by NIIS since 2018; dozens of implementations."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Graph: 17 extends and 1 critique from about 12 author groups over 2010-2025 (Pope, Margetts, Brown/Thompson/Venters, Cordella & Paletti, Eaves, Bracken, Loosemore, Dunleavy & Margetts, Verhulst, Locke and others). Adopted in practice in the UK (200+ services on common platforms by 2018) and through X-Road in Estonia, Finland and others. Not yet 5: the term itself is contested inside its home community (Loosemore 2024, \"Leaving the metaphors behind\"; Pope on who pays) and new work still redefines its scope (DPI, public data infrastructure)."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "No earlier written statement of the named doctrine was found. Before 2009 there are only data-only versions: Power of Information review (7 June 2007, open formats and reuse), W3C eGov workshop (18-19 June 2007: 'giving independent service creators open data leverages their energy'), Robinson et al. 2008 (already a precursor), and Malamud's EDGAR (1993, public access to SEC data). None includes shared service components. O'Reilly's 'since 2008' deck could not be fetched, so a 2008 first use is still unchecked. The revision: the card treats Estonia's X-Road only as a precursor, yet it is an earlier statement of the idea in practice, and this pilot accepts practice as origin elsewhere (I005 uses the 1972 Dutch lottery). The X-tee pilot was shown publicly in 2000, the draft project went to go"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "The software-platform borrowing is supported: Margetts & Naumann describe GaaP as O'Reilly's transfer of platform thinking and cite Zittrain on generativity. They also tie it to Osborne & Gaebler's 'steering not rowing' (1992), a public-administration root that could be listed as a second, in-field source. The 2005 'What Is Web 2.0' source was not reopened (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges recorded. The opposite case is merging with K-0005 Hourglass model or DPI. The boundary correctly treats hourglass as one specific layering and GaaP as the broader doctrine. No evidence that a merge was missed."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "UK adoption confirmed: the GaaP blog (12 Mar 2018) says 'Our common platforms are now used by over 200 government services' and dates GaaP to the 29 March 2015 announcement. X-Road is confirmed as deployed in 2001, open-sourced, and implemented by dozens of countries. The case for 5 is that platform doctrine is now in official strategies and in DPI frameworks, but that would double-count the DPI idea, and the card's point that the term is contested inside its own community stands. Keep 4."
+  }
+ },
+ "earliest_known": {
+  "originator": "Estonian government (X-tee / X-Road project)",
+  "date": "2000 (pilot shown); 2001-12-17 (national deployment)",
+  "title": "X-Road history",
+  "url": "https://x-road.global/xroad-history",
+  "quote": "(paraphrase of page) vision of 24/7 access to the state databases as a single unit, for citizens, state officials and entrepreneurs within their mandates",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Tim O'Reilly",
+  "date": "2009 (talk reported 2009-07-03; own essay 2009-09-04)",
+  "title": "Gov 2.0: It's All About The Platform (TechCrunch)",
+  "url": "https://techcrunch.com/2009/09/04/gov-20-its-all-about-the-platform/?guccounter=1"
+ }
+}

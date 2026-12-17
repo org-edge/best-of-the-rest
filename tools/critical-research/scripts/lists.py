@@ -268,11 +268,25 @@ def build(gdir, out, ann_path=None):
                 by = (byline(C["main"]) if C["main"] in work and authors.get(C["main"]) else "") or (", ".join(common[:3]) if common else byline(C["texts"][0]))
                 L.append(f"| {cell(C['title'])} | {cell(by)} | {i} | {h} | {e} | {cell('; '.join(parts))} |")
             L.append("")
+        ideas_path = os.path.join(out, "data", "ideas.csv")
+        if os.path.exists(ideas_path):
+            tid = [r for r in csv.DictReader(open(ideas_path)) if t in r["topics"].split(",")]
+            if tid:
+                L.append("## Key ideas\n\nThe institutions, mechanisms and methods this field's writing keeps returning to, traced back to the "
+                         "earliest statement we have found so far (as of 17 Dec 2026) and scored for maturity: 1–2 emerging, 3 evolving, 4–5 mature. "
+                         "Each origin was challenged by a separate check that tried to find an earlier one. These are the earliest known statements, "
+                         "not claims about who was first: if you know an earlier source, [tell us](../../issues/new?template=earlier-source.yml).\n")
+                L.append("| Idea | Earliest known statement | Later key statement | Borrowed from | Maturity | Record |\n|---|---|---|---|---|---|")
+                for r in sorted(tid, key=lambda r: (-int(r["maturity_score"]), r["name"])):
+                    mat = f"{r['maturity_score']} {r['maturity_class']}" + (" (contested)" if r["contested"] == "True" else "")
+                    ek = f"[{r['earliest_known']}]({r['earliest_known_url']})" if r["earliest_known_url"] else r["earliest_known"]
+                    L.append(f"| {cell(r['name'])} | {cell(ek)} | {cell(r['later_key_statement'] or '–')} | {cell(r['cross_field'] or '–')} | {mat} | [{r['idea_id']}](../{r['record']}) |")
+                L.append("")
         L.append("## Protagonists\n\nThe people whose work this field's writing cites most, counted by distinct citing pieces. "
                  "Used to find work, never to score it.\n")
         L.append("| Person | Citing pieces | Key works |\n|---|---|---|")
         for n in prots:
-            ws = sorted(pw[n] & set(citers), key=lambda w: -cites[w])[:3]
+            ws = sorted(pw[n] & set(citers), key=lambda w: (-cites[w], str(w)))[:3]
             L.append(f"| {cell(n)} | {len(pc[n])} | " + cell("; ".join(link(w) for w in ws)) + " |")
         if insts:
             L.append("\n**Institutions most cited:** " + "; ".join(f"{n} ({len(ic[n])})" for n in insts) + ".\n")
@@ -297,7 +311,7 @@ def build(gdir, out, ann_path=None):
     I = ["# Best of the rest: open reading lists\n",
          "A curated list of the best thinking within a topic domain, including hidden gems, scored against a structured rubric: "
          "originality and grounding of the idea, how it would work, and whether the evidence holds. Each topic lists the canon, the hidden gems, "
-         "runners-up and the people doing the work. The first domain is governance. "
+         "runners-up, the key ideas (traced to the earliest known statement and scored for maturity) and the people doing the work. The first domain is governance. "
          "Every scored pick is judged on the idea, the how and the evidence, never on author, venue or popularity, "
          "and every score links to the sources behind it.\n", "## Topics\n"]
     for root in [t for t, x in topics.items() if x["parent"] == "gov"]:

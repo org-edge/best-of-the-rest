@@ -1,0 +1,152 @@
+{
+ "idea": "I034",
+ "concept": "K-0392",
+ "name": "Election forensics (statistical fraud detection from results)",
+ "definition": "A design method that detects electoral manipulation from the statistical shape of unit-level (precinct or region) results, such as the joint distribution of turnout and vote share, digit patterns or integer-percentage spikes, rather than from observing polling stations or recounting ballots.",
+ "boundary": {
+  "nearest": "K-0385 Risk-limiting audit",
+  "difference": "A risk-limiting audit checks reported outcomes against the paper ballot record by sampling; election forensics infers anomalies from the distribution of reported numbers alone and can flag but not prove or correct fraud."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Alexander Sobyanin; Vladimir Sukhovolskii",
+  "date": "1994 (newspaper articles and report on the 12 Dec 1993 Russian election and referendum)",
+  "title": "Analyses of the December 1993 Russian vote (Sobyanin 1994a, 1994b; Sobyanin & Sukhovolskii 1994), as cited by Myagkov 1997",
+  "url": "https://thesis.library.caltech.edu/13832/7/myagkov-mg-1997.pdf",
+  "quote": "the main implication of the model is that T should be positively correlated with both Tfor and Tag.",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Primary Sobyanin texts (Russian, 1994) were not found online. The quote is from Myagkov's 1997 Caltech thesis (opened), ch. 4, describing the turnout/vote-share model built on Sobyanin's work, which it cites as Sobyanin 1994a,b and Sobyanin & Sukhovolskii 1994. Filippov & Ordeshook 1996 (https://authors.library.caltech.edu/80510, opened) confirm that Sobyanin's 1993 turnout-vs-vote-share method existed by then and call it 'the most promising for further development'. Origin date is therefore secondary-sourced."
+ },
+ "precursors": [
+  {
+   "originator": "V. B. Isakov",
+   "date": "1995-03-28",
+   "title": "\u0424\u0430\u043b\u044c\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f \u0432\u0435\u043a\u0430 (The Falsification of the Century)",
+   "url": "https://pravo.hse.ru/data/2011/12/01/1270894350/1995_%D0%A4%D0%B0%D0%BB%D1%8C%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%D0%B5%D0%BA%D0%B0.pdf",
+   "note": "Opened. Infers ballot stuffing in the 12 Dec 1993 vote by comparing registered voters, ballots issued and invalid-ballot rates across 1990-1993 votes. Contemporaneous rather than earlier; aggregate comparison, not unit-level distributions. Partial."
+  },
+  {
+   "originator": "Mikhail Filippov; Peter C. Ordeshook",
+   "date": "1996-04",
+   "title": "Fraud or Fiction: Who Stole What in Russia's December 1993 Elections (Caltech SSWP 963)",
+   "url": "https://authors.library.caltech.edu/80510",
+   "note": "Opened. A critical reassessment of Sobyanin's method (aggregation error, omitted variables); evidence the method was in circulation by 1994-95. Listed as a critique, not an earlier statement."
+  }
+ ],
+ "origin_searches": [
+  "Sobyanin Sukhovolsky 1993 referendum statistical analysis turnout vote share fraud detection origin of election forensics",
+  "\u0421\u043e\u0431\u044f\u043d\u0438\u043d \u0421\u0443\u0445\u043e\u0432\u043e\u043b\u044c\u0441\u043a\u0438\u0439 \u0414\u0435\u043c\u043e\u043a\u0440\u0430\u0442\u0438\u044f, \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u043d\u0430\u044f \u0444\u0430\u043b\u044c\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f\u043c\u0438 1995 \u0432\u044b\u0431\u043e\u0440\u044b 1993 \u044f\u0432\u043a\u0430",
+  "USAID Election Forensics Toolkit Hicken Mebane guidebook 2017 election observers"
+ ],
+ "graph_earliest": {
+  "source": "EI58 Alvarez; Hall; Hyde, Introduction: Studying Election Fraud",
+  "date": "2008",
+  "note": "The graph's earliest piece is a 2008 descriptive overview, 14 years after Sobyanin's 1994 analyses; its earliest extending piece is Klimek et al. 2012. It misses the Russian 1990s origin and the Myagkov/Ordeshook/Mebane lineage."
+ },
+ "uptake": {
+  "by_year": {
+   "2008": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2011": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2012": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2014": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 8,
+  "extends": 2,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Sobyanin & Sukhovolskii (origin)",
+   "Filippov & Ordeshook (critique, 1996)",
+   "Myagkov (1997; later Myagkov/Ordeshook/Shakin)",
+   "V. B. Isakov (1995)",
+   "Hicken / Mebane, University of Michigan (USAID toolkit)",
+   "Democracy International (USAID guide, 2015)"
+  ],
+  "note": "Graph extending groups: Klimek et al.; Ray Lutz = 2. Describing groups: Alvarez/Hall/Hyde; Birch; Norris et al.; Shylock Holmes; Eggers/Garro/Grimmer; Armitage = 6. EI56 (Eggers et al.) is tagged describes but largely debunks misuse of forensics claims."
+ },
+ "adoption": [
+  {
+   "name": "USAID-funded Election Forensics Toolkit using subnational data to detect anomalies (University of Michigan, PI Allen Hicken)",
+   "place": "United States (for international programmes)",
+   "year": "2014",
+   "url": "https://cps.isr.umich.edu/projects/development-of-an-election-forensics-toolkit-using-subnational-data-to-detect-anomalies/",
+   "note": "Opened: project 1 Sep 2014 - 31 Aug 2015, funded via USAID/IIE; countries of use not stated on the page."
+  },
+  {
+   "name": "USAID decision-maker's guide covering election forensics alongside parallel vote tabulation; ISFED use in Georgia",
+   "place": "Georgia (ISFED, 2014 local elections); Ukraine 2004 analyses cited",
+   "year": "2015",
+   "url": "https://democracyinternational.com/media/Assessing and Verifying Election Results, A Decision-Maker's Guide to Parallel Vote Tabulation and Other Tools.pdf",
+   "note": "Opened: April 2015 guide by Democracy International for USAID. It cites uses but calls forensics 'a limited tool' that cannot verify or overturn results."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated by 1994 (32 years). Extended by many groups: in the graph Klimek et al. 2012 and Lutz 2025 (2 extending, 6 describing groups); outside, Sobyanin, Filippov & Ordeshook, Myagkov, Mebane/Hicken. Used in practice by a USAID programme (2014-15) and civil-society monitors (ISFED Georgia 2014). Not 5: official guidance treats it as a screening tool that cannot verify results, so it is not codified as a standard of proof."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Tried Mexico 1988 as an earlier case: Cant\u00fa's 2019 APSR paper on 1988 (opened) cites no contemporaneous 1988 statistical analysis of casilla results, and 'Radiograf\u00eda del fraude' (1988) could not be confirmed as a distributional analysis; unchecked. Klimek et al. 2012 (opened) cite Sukhovolsky & Sobyanin 1994 as the earliest vote/turnout distribution work, with only Benford 1938 earlier (not about elections). The date is corroborated independently: Green Left Weekly, 25 May 1994 (opened), reports that the Sobyanin group's findings appeared in Izvestia on 4 May 1994. They estimated about 9 million fraudulent votes and turnout of 46.1% against a reported 54.8%, by studying returns at every level in selected regions and extrapolating. Buzin 2019 (opened) gives the main published form as Sobya"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty claim, but the digit-pattern branch in the definition probably comes from data-fraud detection in statistics and accounting (Benford-based tests; Varian 1972, American Statistician 26(3), is often credited with suggesting Benford's law to detect falsified data). The Varian reference was found, but its content was not opened, so this is unchecked. If confirmed, cross_field should name statistics/forensic accounting for the digit-test component."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued to merge with risk-limiting audits (K-0385): both verify results, but the card's boundary is sound (paper record vs distribution of reported numbers). No merge decisions."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoptions not re-opened (quota). Counter-points: EI56 (Eggers, Garro & Grimmer) is tagged 'describes' but, by the card's own note, largely debunks misuse of forensics claims; it should arguably count as a critique (critiques 1, not 0). The Democracy International guide calls forensics 'a limited tool'. Both argue for 3 rather than 4. Adoption by USAID-funded tools and civil-society monitors over 30 years still supports 4 on the protocol's 'used in 2+ places' test. Kept at 4, with a note to retag EI56."
+  }
+ },
+ "earliest_known": {
+  "originator": "Alexander Sobyanin; Vladimir Sukhovolskii",
+  "date": "1994 (newspaper articles and report on the 12 Dec 1993 Russian election and referendum)",
+  "title": "Analyses of the December 1993 Russian vote (Sobyanin 1994a, 1994b; Sobyanin & Sukhovolskii 1994), as cited by Myagkov 1997",
+  "url": "https://thesis.library.caltech.edu/13832/7/myagkov-mg-1997.pdf",
+  "quote": "the main implication of the model is that T should be positively correlated with both Tfor and Tag.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

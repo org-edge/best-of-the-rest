@@ -1,0 +1,136 @@
+{
+ "idea": "I041",
+ "concept": "K-0221",
+ "name": "Cash-transfer payment design (lump sum vs monthly vs long-horizon)",
+ "definition": "A design method for cash-transfer programmes holding that the timing, size and promised duration of payments (one lump sum, regular monthly instalments, or a guaranteed long-horizon stream) change what recipients do with the money, so these parameters are chosen and tested deliberately rather than fixing only the total amount.",
+ "boundary": {
+  "nearest": "K-0220 Universal basic income",
+  "difference": "UBI is the decision to pay everyone unconditionally; this idea concerns how any transfer is scheduled and how long it is promised, and applies equally to targeted, conditional or tax-credit transfers."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Felipe Barrera-Osorio; Marianne Bertrand; Leigh L. Linden; Francisco Perez-Calle",
+  "date": "2008-03 (NBER WP 13890)",
+  "title": "(see source; title not recorded by the challenger)",
+  "url": "https://nber.org/system/files/working_papers/w13890/w13890.pdf",
+  "quote": "the second treatment (savings treatment) varied the timing of the distributions to students' families.",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Hersh M. Shefrin; Richard H. Thaler",
+   "date": "1988-10",
+   "title": "The Behavioral Life-Cycle Hypothesis (Economic Inquiry 26(4))",
+   "url": "https://ideas.repec.org/a/oup/ecinqu/v26y1988i4p609-43.html",
+   "note": "Opened (abstract): 'The temptation to spend is assumed to be greatest for current income and least for future income.' Theoretical basis for why the form of a payment changes its use; not about transfer programmes."
+  },
+  {
+   "originator": "Jennifer L. Romich; Thomas Weisner",
+   "date": "2000-12",
+   "title": "How Families View and Use the EITC: Advance Payment versus Lump Sum Delivery (National Tax Journal 53(4))",
+   "url": "https://ideas.repec.org/a/ntj/journl/v53y2000i4p1245-66.html",
+   "note": "Opened (abstract): ethnographic study of 42 families' choice between lump-sum and advance EITC delivery, using the behavioral life-cycle model. First statement found applying payment timing to a transfer programme, but observational and qualitative."
+  }
+ ],
+ "origin_searches": [
+  "Haushofer Shapiro GiveDirectly randomized lump-sum versus monthly transfers 2013 working paper \"monthly\" \"lump-sum\"",
+  "Romich Weisner 2000 \"How families view and use the EITC\" advance payment versus lump sum delivery",
+  "Shefrin Thaler 1988 \"The Behavioral Life-Cycle Hypothesis\" mental accounts lump-sum bonus marginal propensity to consume"
+ ],
+ "graph_earliest": {
+  "source": "BS05 Imbens, Rubin & Sacerdote, Estimating the Effect of Unearned Income ... Lottery Players",
+  "date": "1999-03",
+  "note": "The graph's earliest piece only describes the effect of unearned (lottery) income, paid as annual instalments, without testing timing; it misses Shefrin-Thaler 1988, Romich-Weisner 2000 and the 2013 Haushofer-Shapiro RCT."
+ },
+ "uptake": {
+  "by_year": {
+   "1999": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2023": {
+    "proposes": 1,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 5,
+  "extends": 5,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Haushofer & Shapiro (2013)",
+   "Romich & Weisner (2000)",
+   "Shefrin & Thaler (1988, theory)",
+   "US Treasury/IRS (2021 monthly Child Tax Credit)"
+  ],
+  "note": "Graph groups: Imbens/Rubin/Sacerdote; Banerjee/Niehaus/Suri (2019 and 2023 papers share the lead and count once); GiveDirectly (two posts, one group); Vivalt et al.; Balakrishnan et al. Independent extending groups: 4."
+ },
+ "adoption": [
+  {
+   "name": "Advance monthly payments of the expanded Child Tax Credit (American Rescue Plan)",
+   "place": "United States",
+   "year": "2021",
+   "url": "https://www.irs.gov/newsroom/irs-treasury-announce-families-of-88-percent-of-children-in-the-us-to-automatically-receive-monthly-payment-of-refundable-child-tax-credit",
+   "note": "Opened (IR-2021-113, 17 May 2021): 'the first monthly payment of the expanded and newly-advanceable Child Tax Credit' from 15 Jul 2021. A deliberate shift from annual lump sum to monthly, for 2021 only."
+  },
+  {
+   "name": "EITC advance payment option vs lump-sum refund",
+   "place": "United States",
+   "year": "2000",
+   "url": "https://ideas.repec.org/a/ntj/journl/v53y2000i4p1245-66.html",
+   "note": "Opened (abstract describes families choosing between the two delivery modes). The start and end years of the advance option were not checked here; 2000 is the study year."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "First tested in 2013 (13 years), on 1988 theory and a 2000 qualitative precursor. Graph: 1 proposes and 5 extends, 0 critiques, from 4 independent extending groups (2019-2024) across Kenya and US guaranteed-income trials; the long-horizon arm is a 2017-era addition, so the idea is still changing shape. Adopted in practice at least in the 2021 monthly US Child Tax Credit, which was not renewed. Not 4: adoption is in one country and temporary."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "A randomised test of transfer timing came five years before Haushofer-Shapiro. Barrera-Osorio, Bertrand, Linden and Perez-Calle, NBER WP 13890, March 2008 (opened), studied Bogota's conditional education transfer. One arm kept the standard bi-monthly payments; a 'savings treatment' paid two-thirds immediately and deferred the rest to a lump sum at re-enrolment. The authors conclude there is 'much to gain in designing CCTs that better take into account the savings constraints'. That is the design claim that timing changes use, tested deliberately, before 2013. Haushofer-Shapiro remain the first randomised lump-sum vs monthly test of an unconditional transfer, and Banerjee-Niehaus-Suri add the long-horizon arm. The advance EITC (1979-2010) also shows the policy choice existed long before. Ne"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Empty is right: development and public economics throughout. Shefrin-Thaler is a theory source in behavioural economics, within economics."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "I argued for merging with UBI (K-0220), since the long-horizon arm exists only in UBI trials. The Bogota CCT and the EITC cases show the idea applies to conditional and tax-credit transfers too, so the boundary holds."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "The score stands, but the adoption entry and the rationale need correcting. Holt (Brookings, Dec 2015, opened): the advance EITC option ran 'from 1979 to 2010', not 2000. Its use 'never exceeded 2 percent' of claimants. Canada's WITB has had an advance option since 2008 (0.06% use in 2013), and Chicago ran a 2014 pilot of quarterly EITC payments to 343 households. So the rationale 'adoption is in one country and temporary' is wrong: timing options were adopted in two countries over decades. The case for 3 rather than 4 should instead rest on very low take-up, the 2010 repeal, the 2021 CTC not being renewed, and the long-horizon design still being experimental. A 4 is arguable but not clearly warranted."
+  }
+ },
+ "earliest_known": {
+  "originator": "Felipe Barrera-Osorio; Marianne Bertrand; Leigh L. Linden; Francisco Perez-Calle",
+  "date": "2008-03 (NBER WP 13890)",
+  "title": "",
+  "url": "https://nber.org/system/files/working_papers/w13890/w13890.pdf",
+  "quote": "the second treatment (savings treatment) varied the timing of the distributions to students' families.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Johannes Haushofer; Jeremy Shapiro",
+  "date": "2013-11-15 (working paper; QJE 131(4), 2016)",
+  "title": "Household Responses to Income Changes: Evidence from an Unconditional Cash Transfer Program in Kenya",
+  "url": "https://www.povertyactionlab.org/evaluation/unconditional-cash-transfers-kenya"
+ }
+}

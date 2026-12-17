@@ -1,0 +1,142 @@
+{
+ "idea": "L5",
+ "concept": "K-0645",
+ "name": "Adversarial interoperability (competitive compatibility)",
+ "definition": "An operational concept and policy aim: new entrants build products that plug into incumbents' products or services without permission (reverse engineering, scraping, compatible parts), and the law is changed to restore room for such unpermitted compatibility as a check on platform concentration.",
+ "merges": [
+  {
+   "concept": "K-0423",
+   "decision": "keep separate",
+   "reason": "Compelled interoperability and data pooling are imposed on the incumbent by a court or regulator, whereas adversarial interoperability works without the incumbent's consent or any mandate."
+  },
+  {
+   "concept": "K-0410",
+   "decision": "keep separate",
+   "reason": "Product-targeted compelled interoperability is a remedy ordered against the dominant firm; adversarial interoperability is unauthorised entry plus removal of legal barriers to it."
+  },
+  {
+   "concept": "K-0464",
+   "decision": "keep separate",
+   "reason": "This concerns enforcing gatekeepers' ex ante interoperability duties against evasion (as under the DMA), not legal room for unpermitted interoperators."
+  }
+ ],
+ "origin": {
+  "originator": "Cory Doctorow (Electronic Frontier Foundation)",
+  "date": "2019-06-07",
+  "title": "Adversarial Interoperability: Reviving an Elegant Weapon From a More Civilized Age to Slay Today's Monopolies",
+  "url": "https://www.eff.org/deeplinks/2019/06/adversarial-interoperability-reviving-elegant-weapon-more-civilized-age-slay",
+  "quote": "Adversarial interoperability converts market dominance from an unassailable asset to a liability.",
+  "cross_field": "",
+  "source_field_origin": null
+ },
+ "precursors": [
+  {
+   "originator": "Pamela Samuelson; Suzanne Scotchmer",
+   "date": "2002-05",
+   "title": "The Law and Economics of Reverse Engineering, 111 Yale L.J. 1575",
+   "url": "https://yalelawjournal.org/index.php/article/the-law-and-economics-of-reverse-engineering",
+   "note": "Legal-economic case that reverse engineering (incl. for interoperability) is an accepted, beneficial practice and a critique of anti-circumvention rules; no platform-concentration framing or the term."
+  },
+  {
+   "originator": "Council of the European Communities",
+   "date": "1991",
+   "title": "Software Directive 91/250/EEC, Art. 6 (decompilation for interoperability)",
+   "url": "https://eur-lex.europa.eu/eli/dir/1991/250/oj",
+   "note": "Codified a right to decompile for interoperability without the rightholder's permission. Known from the literature; URL not opened in this pass, so treat as unverified."
+  },
+  {
+   "originator": "Cory Doctorow",
+   "date": "2019-10-02",
+   "title": "Adversarial Interoperability (EFF)",
+   "url": "https://www.eff.org/deeplinks/2019/10/adversarial-interoperability",
+   "note": "Fuller restatement that the graph treats as the proposal; four months after the June 2019 first use."
+  }
+ ],
+ "origin_searches": [
+  "\"adversarial interoperability\" before 2019 earliest use term",
+  "Doctorow 2018 \"adversarial interoperability\" OR \"adversarial compatibility\" boingboing",
+  "Samuelson Scotchmer 2002 \"Law and Economics of Reverse Engineering\" interoperability competition (other phrasing: lawful reverse engineering for compatibility)",
+  "\"competitive compatibility\" OR \"adversarial interoperability\" law enacted OR regulator OR court 2023 2024 2025"
+ ],
+ "graph_earliest": {
+  "source": "PL40 Doctorow, Adversarial Interoperability (EFF)",
+  "date": "2019-10-02",
+  "note": "Same originator; earliest public use found is Doctorow's EFF post of 7 June 2019. No earlier use of the term was found; the practice itself (Hayes modems, Samba, IBM PC clones) is much older."
+ },
+ "uptake": {
+  "by_year": {
+   "2019": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 4,
+  "extends": 5,
+  "critiques": 0,
+  "note": "Groups: Doctorow (PL40, PL41, PL70); Lemley (IG70); Stoltz (PL83, EFF colleague of the originator); Techdirt/likely Masnick (PL71). No candidates merged."
+ },
+ "adoption": [
+  {
+   "name": "Canada Bill C-294 (Copyright Act s. 41.12 amendment: circumvention of TPMs for interoperability)",
+   "place": "Canada",
+   "year": "2024",
+   "url": "https://www.nortonrosefulbright.com/en-ca/knowledge/publications/345a0ca9/recent-amendments-to-canadian-copyright-act",
+   "note": "Royal assent 7 Nov 2024; lets a person circumvent a technological protection measure to make a program or device interoperable, i.e. restores legal room for unpermitted interoperability. Companion Bill C-244 does the same for repair."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Named in June 2019 (7.5 years ago); 5 extending pieces from 4 author groups (3 besides the originator: Lemley 2020, Stoltz 2022, Techdirt 2025), no critiques in the graph. One clear adoption that restores legal room for unpermitted interoperability (Canada C-294, 2024); elsewhere policy has gone to mandated interoperability (DMA) instead. Meets 3 (3+ independent groups, one adoption) but not 4 (needs 5+ groups and 2+ places)."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Opened the claimed origin: Doctorow, EFF Deeplinks, 7 June 2019; it defines the idea (interoperating without the incumbent's cooperation via reverse engineering), calls for reforming CFAA, DMCA s.1201 and patent law, credits no earlier source, and contains the quoted sentence verbatim. No earlier use of the term found (search returned only a 2020 post and unrelated ML papers). Earlier partial statements to add as precursors: (a) legal room for unpermitted interoperability was already codified in 17 U.S.C. 1201(f) (DMCA, 1998), which permits circumvention to achieve interoperability of an 'inde"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. Arguable alternative: the legal half comes from software copyright law (reverse-engineering exceptions: EU 1991 directive, US 1201(f) 1998), which Doctorow repurposes for antitrust ends. Same broad tech-law domain, so empty is defensible."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued the opposite: the graph itself links Doctorow PL40 to K-0423 as 'extends', and Stoltz's 2022 EFF piece treats interoperability as an antitrust remedy, so the two blur in the literature. But the defining feature here is absence of consent or mandate, which K-0423, K-0410 and K-0464 all lack (they are imposed duties). Ofcom 2023 also draws this line, treating adversarial interoperability as unilateral third-party work distinct from mandated interoperability. Decisions hold."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Upheld with caveats. Author groups: Stoltz is an EFF colleague of the originator and the Techdirt byline is unconfirmed, so independence rests on Lemley plus two soft cases. The Canada C-294 adoption is real (royal assent 7 Nov 2024; new s.41.12(1) lets owners/licensees and manufacturers circumvent TPMs to make a program or device interoperable 'with any other program, device or component'), but it is overstated as adoption of THIS idea: it widens a pre-existing interoperability exception of the same kind as US 1201(f) (1998), and no source opened shows it relies on the concept. Missed regulat"
+  }
+ },
+ "earliest_known": {
+  "originator": "Cory Doctorow (Electronic Frontier Foundation)",
+  "date": "2019-06-07",
+  "title": "Adversarial Interoperability: Reviving an Elegant Weapon From a More Civilized Age to Slay Today's Monopolies",
+  "url": "https://www.eff.org/deeplinks/2019/06/adversarial-interoperability-reviving-elegant-weapon-more-civilized-age-slay",
+  "quote": "Adversarial interoperability converts market dominance from an unassailable asset to a liability.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null,
+ "boundary": {
+  "nearest": "Product-targeted compelled interoperability (I035)",
+  "difference": "Adversarial interoperability is unpermitted compatibility built by rivals; compelled interoperability is ordered by a court or regulator."
+ }
+}

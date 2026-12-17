@@ -1,0 +1,220 @@
+{
+ "idea": "I005",
+ "concept": "K-0877",
+ "name": "Threshold-plus-lottery selection among the qualified",
+ "definition": "A mechanism for allocating scarce places (admissions, jobs, posts, grants): assess applicants only against a qualification bar, then choose at random among all who clear it, optionally with tickets weighted by score.",
+ "boundary": {
+  "nearest": "K-0367 Partial randomisation in grant funding",
+  "difference": "K-0367 is the grant-funding instance with three bands (clear winners funded directly, lottery only in the grey zone, rest rejected); this idea is the general family across domains and does not require a directly selected top band."
+ },
+ "merges": [
+  {
+   "concept": "K-0881",
+   "decision": "merge",
+   "reason": "Pre-decided merge: K-0881 (allocation by lot among qualified applicants for any scarce good) is the same mechanism under another label; the earlier pilot flagged K-0877/K-0881 as duplicates."
+  }
+ ],
+ "origin": {
+  "originator": "Republic of Florence (scrutiny + tratta)",
+  "date": "1328",
+  "title": "Florentine office selection: scrutiny then sortition from the borse",
+  "url": "https://cds.library.brown.edu/projects/tratte/historicalOverview.html",
+  "quote": "The extractions among candidates deemed eligible continued until the right number of office holders was \"seated\".",
+  "cross_field": "",
+  "revised_by": "adversarial check",
+  "cross_field_note": "The card has no cross-field link, but the mechanism's oldest form is in political office selection (Florence 1328, scrutiny then lot), centuries before it reached admissions (Wolff 1964, Netherlands 1972), jobs (Hapgood 1975) and grants (1997 onward). Suggest cross_field = 'selection of public officials by scrutiny and lot (Italian city-republics)', source_field_origin = Florence 1328. Direct borr"
+ },
+ "precursors": [
+  {
+   "originator": "Robert Paul Wolff",
+   "date": "undated (1960s; book The Ideal of the University 1969)",
+   "title": "The College as Rat-Race: Admissions and Anxieties (Dissent)",
+   "url": "https://www.dissentmagazine.org/wp-content/uploads/Pdf-16.pdf",
+   "note": "Proposes \"assigning high school graduates to colleges at random\" as his personal preference: a lottery above the graduation bar. The PDF shows no date; year unverified, possibly earlier than 1972."
+  },
+  {
+   "originator": "David Hapgood; Divine",
+   "date": "1975; 1976",
+   "title": "Chances of a Lifetime (Working Papers for a New Society 3); Women in the Academy (J. Law & Education 5)",
+   "url": "https://tannerlectures.org/wp-content/uploads/sites/105/2024/06/Elster88.pdf",
+   "note": "Cited by Elster (Tanner Lectures 1988) for \"employers should use lotteries to choose among minimally qualified applicants for jobs\". Primary texts not opened (unverified)."
+  },
+  {
+   "originator": "Henry T. Greely",
+   "date": "1977",
+   "title": "The Equality of Allocation by Lot (Harvard CR-CL Law Review 12)",
+   "url": "https://www.conallboyle.com/lottery/Chapter3.pdf",
+   "note": "Boyle cites Greely on Yale Law School: ranking marginal candidates is a \"pretense\"; random selection fairest and cheapest. Primary not opened (unverified)."
+  },
+  {
+   "originator": "Conall Boyle",
+   "date": "1987-05-13",
+   "title": "Proposed Social Invention: Random Selection (graph RS27, proposes)",
+   "url": "https://www.conallboyle.com/lottery/SocialInvention_Randomselection.pdf",
+   "note": "Graph earliest piece. Could not be opened in this session (unverified here)."
+  }
+ ],
+ "origin_searches": [
+  "Dutch medical school weighted lottery introduced 1972 1975 numerus fixus \"gewogen loting\" grades weighted chances history",
+  "proposal college admissions lottery among qualified applicants 1960s OR 1970s Astin OR \"Robert Klitgaard\" OR \"Alexander Astin\" random selection above threshold",
+  "Robert Paul Wolff 1969 \"The Ideal of the University\" admissions lottery qualified applicants random",
+  "Greely 1977 \"The Equality of Allocation by Lot\" Harvard Civil Rights-Civil Liberties Law Review",
+  "Followed citations: Boyle ch.3 (Greely 1977, Hofstee 1983); Elster 1988 Tanner Lectures note 58 (Hapgood 1975, Divine 1976)"
+ ],
+ "graph_earliest": {
+  "source": "RS27 Conall Boyle, Proposed Social Invention: Random Selection",
+  "date": "1987-05-13",
+  "note": "15 years after the Dutch weighted lottery (1972) and after Hapgood (1975) and Greely (1977) proposals."
+ },
+ "uptake": {
+  "by_year": {
+   "1987": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "1997": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2007": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2017": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2022": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 1,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 14,
+  "extends": 11,
+  "critiques": 3,
+  "proposes": 1,
+  "graph_author_groups": "Boyle (2); Sutton Trust; Holloway; Rodriguez; Deming; Caplan; Orzel; Reilly; Melman; Ward; Millerd; Schindele; Andre (2); Shaw",
+  "outside_author_groups": [
+   "Dutch government (numerus fixus)",
+   "Boyle",
+   "Wolff",
+   "Hapgood; Divine (via Elster)",
+   "Greely",
+   "Elster",
+   "British Academy",
+   "University of Leeds"
+  ],
+  "note": "Graph counts from own links (proposes/extends/critiques groups; co-authors and repeat lead authors counted once). Outside groups are those found by search, counted separately."
+ },
+ "adoption": [
+  {
+   "name": "Weighted lottery for numerus fixus programmes (medicine, dentistry, veterinary)",
+   "place": "Netherlands",
+   "year": "1972",
+   "url": "https://www.conallboyle.com/lottery/Chapter3.pdf",
+   "note": "Weighted by school-leaving grades; after the Drenth report top scorers were admitted directly. Ended in 2017 per graph RS13 (Wouters et al.)."
+  },
+  {
+   "name": "British Academy / Leverhulme Small Research Grants partial randomisation",
+   "place": "United Kingdom",
+   "year": "2022",
+   "url": "https://www.thebritishacademy.ac.uk/news/partial-randomisation-trial-extended-small-research-grants/",
+   "note": "Fellows assess against a quality threshold; applications meeting it are funded by lottery. Trial 2022-25, extended to 2028 (16 Apr 2025)."
+  },
+  {
+   "name": "University of Leeds Research Culture fund",
+   "place": "United Kingdom",
+   "year": "2023",
+   "url": "https://eprints.whiterose.ac.uk/208005/1/UoL%20RC%20PRA%20case%20study%202024.pdf",
+   "note": "Six binary criteria; all-yes funded directly, 5-of-6 into a random draw; 6 of 25 entered the pool."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Graph: 1 propose, 11 extends and 3 critiques from 14 author groups over 1987-2026 (Boyle, Sutton Trust, Orzel, Deming, Andre, Shaw, Millerd, Ward and others). Outside: in use since 1972 in Dutch medical admissions (until 2017), now in UK grant funding (British Academy 2022-2028, Leeds 2023). Not 5: it remains a minority practice in each domain, the Dutch scheme was abolished, and critiques (Caplan, Reilly, Holloway) are live."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Two earlier statements. (1) In practice, Florence from 1328: candidates for the highest offices first had to pass a scrutiny, in which commissions voted on proposed names, and the approved names went into purses (borse) from which office-holders were drawn by lot. Scrutinies were redone about every five years (Brown Univ. Tratte project; Wikipedia Sortition: scrutiny used 'for over a century starting in 1328'). That is a qualification bar followed by a lottery for scarce posts. The exact Florentine vote threshold (often said to be two-thirds) was NOT confirmed in any page opened. Venice's Doge protocol (1268) mixes lot with approval thresholds, but there lot picks electors, not office-holders, so it is not this idea. (2) Named modern author, before 1972: Robert Paul Wolff, 'The College as "
+  },
+  "cross_field": {
+   "verdict": "revised",
+   "note": "The card has no cross-field link, but the mechanism's oldest form is in political office selection (Florence 1328, scrutiny then lot), centuries before it reached admissions (Wolff 1964, Netherlands 1972), jobs (Hapgood 1975) and grants (1997 onward). Suggest cross_field = 'selection of public officials by scrutiny and lot (Italian city-republics)', source_field_origin = Florence 1328. Direct borrowing by the Dutch designers from Florence is not shown (unchecked), so this may be convergent reinvention rather than transfer."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Arguing the opposite: K-0881 ('set published minimum criteria, then allocate places, jobs, housing or grants by lottery among all who meet them, optionally weighting odds') is word for word the same mechanism as K-0877. No reason to separate them. The more real risk is with K-0367: some K-0367 adoptions (British Academy, threshold then full lottery) fit this idea's definition better, as the L1 challenge also noted."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Missed adoption: the US Diversity Immigrant Visa, created by the Immigration Act of 1990. Entrants need a high-school education or two years of qualifying work, and 'potential visa recipients are randomly selected from the pool of qualified entries' (American Immigration Council). It is statutory and has run every year since the 1990s. Near-adoption missed: Italy's 2025-26 constitutional reform would have filled the judicial councils (CSM) by lot from qualified pools (two-thirds working magistrates, one-third lay members from a parliament-nominated list), but voters rejected it on 22-23 March 2026 (No 53.75%). Arguing for 5: the mechanism has been codified in law at least twice (Dutch numerus fixus 1972-2017; US DV since 1990), which meets the letter of 'codified in law'. Against: in each "
+  }
+ },
+ "earliest_known": {
+  "originator": "Republic of Florence (scrutiny + tratta)",
+  "date": "1328",
+  "title": "Florentine office selection: scrutiny then sortition from the borse",
+  "url": "https://cds.library.brown.edu/projects/tratte/historicalOverview.html",
+  "quote": "The extractions among candidates deemed eligible continued until the right number of office holders was \"seated\".",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Dutch government and parliament (numerus fixus weighted lottery for medicine, dentistry and veterinary studies); documented by Conall Boyle",
+  "date": "1972",
+  "title": "Dutch weighted lottery for university places, as described in Boyle, Lotteries for Education, chapter 3",
+  "url": "https://www.conallboyle.com/lottery/Chapter3.pdf"
+ }
+}

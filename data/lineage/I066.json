@@ -1,0 +1,125 @@
+{
+ "idea": "I066",
+ "concept": "K-0445",
+ "name": "Switching-cost decomposition for scoping data portability",
+ "definition": "A design method for scoping data portability rules: decompose platform lock-in into lock-in from non-data features, market-inherent switching costs (network effects, personalisation) and artificially raised switching costs (stored passwords, settings, content), recognise that one-off portability removes mainly the last, and route the rest (including secondary, observed or inferred data) to interoperability or data pooling.",
+ "boundary": {
+  "nearest": "K-0410 Product-targeted compelled interoperability",
+  "difference": "Compelled interoperability scopes which products must interoperate; this method scopes what portability can and cannot do by sorting switching costs by source, and only points to interoperability for the residue."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Jiawei Zhang",
+  "date": "2023 (Spring; Harvard JOLT vol. 36 no. 2)",
+  "title": "The Paradox of Data Portability and Lock-In Effects",
+  "url": "https://jolt.law.harvard.edu/assets/articlePDFs/v36/Zhang-The-Paradox-of-Data-Portability-and-Lock-In-Effects.pdf",
+  "quote": "divides switching costs into two subsets, \"market-inherent switching costs\" and \"artificially raised switching costs.\"",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Opened. Zhang also states 'data portability is not capable of solving lock-in effects created by non-data-based features' and that portability's main function is 'removing data-based ARSCs'. He builds the inherent-versus-strategic split on Edlin & Harris (2013), listed as a precursor. The same field (competition law and economics), so not cross-field."
+ },
+ "precursors": [
+  {
+   "originator": "Aaron S. Edlin; Robert G. Harris",
+   "date": "2013",
+   "title": "The Role of Switching Costs in Antitrust Analysis: A Comparison of Microsoft and Google (15 Yale J.L. & Tech. 169)",
+   "url": "https://core.ac.uk/download/72834518.pdf",
+   "note": "Opened. Distinguishes inherent switching costs (from the product or market) from strategic ones firms create or raise, and names data portability as a determinant of switching costs. Supplies the decomposition but not the portability-scoping method."
+  },
+  {
+   "originator": "Barbara Engels",
+   "date": "2016-06-11",
+   "title": "Data portability among online platforms (Internet Policy Review)",
+   "url": "https://policyreview.info/articles/analysis/data-portability-among-online-platforms",
+   "note": "Opened. Notes users may not switch because 'their friends are not coming with them' and that interoperability 'goes further than data portability'; does not decompose switching costs or route the residue to interoperability. Partial."
+  },
+  {
+   "originator": "OECD Competition Committee",
+   "date": "2021-05-07",
+   "title": "Data portability, interoperability and digital platform competition - Background Note (DAF/COMP(2021)5)",
+   "url": "https://one.oecd.org/document/DAF/COMP(2021)5/en/pdf",
+   "note": "Opened. 'When network effects play an important role, however, data portability may have a limited effect without interoperability.' Lists content left behind and loss of network effects as switching costs, without a formal taxonomy. Partial."
+  }
+ ],
+ "origin_searches": [
+  "data portability only reduces artificial switching costs not network effects lock-in interoperability needed paper 2016 2019 Engels Cr\u00e9mer",
+  "Klemperer switching costs artificial versus real or natural switching costs distinction competition policy",
+  "Edlin Harris 2013 The Role of Switching Costs in Antitrust Analysis Yale Journal of Law and Technology inherent strategic switching costs",
+  "regulator report data portability insufficient network effects distinguish switching costs recommend interoperability CMA OECD 2021 data portability interoperability competition"
+ ],
+ "graph_earliest": {
+  "source": "PL53 Zvi Mowshowitz, Counterfactuals about Social Media",
+  "date": "2019-04-22",
+  "note": "The graph's earliest piece (2019) predates the origin (Zhang 2023) but only describes lock-in; the graph correctly marks Zhang as the proposer. It misses Edlin & Harris 2013, Engels 2016 and the OECD 2021 note."
+ },
+ "uptake": {
+  "by_year": {
+   "2019": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2023": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 5,
+  "extends": 0,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Edlin & Harris (2013, precursor)",
+   "Barbara Engels (2016, precursor)",
+   "OECD Competition Committee (2021, precursor)"
+  ],
+  "note": "Graph groups: Mowshowitz; Unger; Scott Morton/Crawford/Cr\u00e9mer et al.; Zhang; Belleflamme = 5. Only Zhang proposes; no graph piece extends or critiques the decomposition."
+ },
+ "adoption": [],
+ "adoption_note": "No institution, law or standard found that scopes portability by this decomposition. The OECD 2021 background note (opened) reasons in a related way but is a discussion paper, not an adoption.",
+ "maturity": {
+  "score": 2,
+  "rationale": "Stated in full by one author (Zhang, 2023, about 3.5 years ago) on foundations from Edlin & Harris 2013, with related partial statements by Engels 2016 and the OECD 2021. In the graph 5 groups but only the proposer engages it (0 extends, 0 critiques). No adoption in practice found. Above 1 because the components have several independent author groups; below 3 for lack of extension or any pilot."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Strongest earlier find: Inge Graef, 'Mandating portability and interoperability in online social networks', Telecommunications Policy 39(6), 2015 (opened via KU Leuven Lirias). Graef separates lock-in from accumulated data and from social connections, says 'Data portability may therefore not be sufficient for addressing the switching costs and lock-in', and treats interoperability as the way to address social lock-in. That states the routing logic (portability for data, interoperability for the network residue) 8 years before Zhang and a year before Engels, but without Zhang's market-inherent versus artificially-raised taxonomy or the non-data-features category. Recommend adding Graef 2015 as the closest precursor (closer than Engels 2016); origin of the full decomposition method stays Zha"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim; Graef is also competition/telecoms law."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: Graef's portability-versus-interoperability scoping could justify merging with K-0410 compelled interoperability; but Zhang's method is about sorting switching costs, which K-0410 does not do. Not clearly wrong."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "No adoption found (not searched further). Graef 2015 adds an independent precursor group but no extension of Zhang's method; 2 stands."
+  }
+ },
+ "earliest_known": {
+  "originator": "Jiawei Zhang",
+  "date": "2023 (Spring; Harvard JOLT vol. 36 no. 2)",
+  "title": "The Paradox of Data Portability and Lock-In Effects",
+  "url": "https://jolt.law.harvard.edu/assets/articlePDFs/v36/Zhang-The-Paradox-of-Data-Portability-and-Lock-In-Effects.pdf",
+  "quote": "divides switching costs into two subsets, \"market-inherent switching costs\" and \"artificially raised switching costs.\"",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

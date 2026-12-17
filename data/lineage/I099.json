@@ -1,0 +1,134 @@
+{
+ "idea": "I099",
+ "concept": "K-0545",
+ "name": "Human rights considerations for protocol design",
+ "definition": "A design method for technical standards: a voluntary questionnaire that guides protocol authors to check how protocol properties (connectivity, confidentiality, censorship resistance, decentralisation and others) affect human rights. It is modelled on the security and privacy considerations sections of IETF documents.",
+ "boundary": {
+  "nearest": "K-0036 Rights-first sequencing for biometric ID",
+  "difference": "Rights-first sequencing sets legal preconditions before a government ID system is deployed. This idea is a design-time questionnaire for authors of internet protocols and standards."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Avri Doria, Niels ten Oever, Joana Varon",
+  "date": "2014-10-27",
+  "title": "Proposal for research on human rights protocol considerations (draft-doria-hrpc-proposal-00)",
+  "url": "https://datatracker.ietf.org/doc/draft-doria-hrpc-proposal/00/",
+  "quote": "In a manner similar to the work done for RFC 6973 ... the creation of a set of recommended considerations for the protection of applicable human rights",
+  "cross_field": "",
+  "source_field_origin": null,
+  "note": "Opened. Proposes research that could lead to human-rights considerations modelled on RFC 6973. The questionnaire itself appears in the HRPC drafts that became RFC 8280 (draft 2016-03, RFC Oct 2017) and was updated in RFC 9620 (2024)."
+ },
+ "precursors": [
+  {
+   "originator": "Cooper et al. (IAB)",
+   "date": "2013-07",
+   "title": "RFC 6973, Privacy Considerations for Internet Protocols",
+   "url": "https://datatracker.ietf.org/doc/draft-doria-hrpc-proposal/00/",
+   "note": "Unverified (RFC 6973 not opened directly). It is the template named in the origin draft, which was opened. It covers privacy only."
+  }
+ ],
+ "origin_searches": [
+  "draft-doria-hrpc human rights protocol considerations IRTF research group proposal 2014 Avri Doria",
+  "earliest proposal human rights impact assessment technical standards internet protocols design before 2014 \"values in design\" standards bodies",
+  "\"human rights considerations\" section in IETF RFC or W3C specification adopted practice HRPC review team protocol reviews",
+  "W3C TAG Ethical Web Principles statement published human rights"
+ ],
+ "graph_earliest": {
+  "source": "IG24 ten Oever & Cath, Research into Human Rights Protocol Considerations (RFC 8280)",
+  "date": "2016-03-17",
+  "note": "The graph dates the first draft; the -00 research proposal by Doria, ten Oever and Varon is about 17 months earlier (Oct 2014)."
+ },
+ "uptake": {
+  "by_year": {
+   "2016": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2021": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 2,
+  "proposes": 1,
+  "extends": 2,
+  "critiques": 0,
+  "graph_author_groups": "ten Oever (with Cath; later solo); Appelquist",
+  "outside_author_groups": [
+   "Doria, ten Oever, Varon (2014 proposal)",
+   "Grover & ten Oever (RFC 9620, 2024; same lead author group as RFC 8280)",
+   "OHCHR (A/HRC/53/42, 2023)",
+   "W3C TAG (Ethical Web Principles, 2024)"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "RFC 8280 / RFC 9620 human rights protocol considerations questionnaire (IRTF HRPC Research Group)",
+   "place": "IRTF / IETF (international)",
+   "year": "2024",
+   "url": "https://www.rfc-editor.org/rfc/rfc9620.html",
+   "note": "Opened: Informational, IRTF stream; 'not an IETF product and is not a standard'. It offers 'guidance for document authors in the form of a questionnaire about protocols' and updates RFC 8280."
+  },
+  {
+   "name": "OHCHR report on human rights and technical standard-setting (A/HRC/53/42)",
+   "place": "UN Human Rights Council",
+   "year": "2023",
+   "url": "https://digitallibrary.un.org/record/4031373/files/A_HRC_53_42-EN.pdf",
+   "note": "Opened: recommends standard-setting bodies 'put in place adequate human rights due diligence processes'; cites RFC 8280 in footnotes. This is a recommendation, not use."
+  },
+  {
+   "name": "W3C Statement: Ethical Web Principles",
+   "place": "W3C (international)",
+   "year": "2024",
+   "url": "https://www.w3.org/TR/2024/STMT-ethical-web-principles-20241212/",
+   "note": "Opened: W3C Statement of 12 Dec 2024 putting 'internationally recognized human rights at the core of the web platform'. It guides spec review but is not a required questionnaire; a neighbouring adoption."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "Proposed in Oct 2014, with the questionnaire in RFC 8280 (2017) and updated in RFC 9620 (2024), so 12 years old. The graph has 2 author groups (ten Oever's, and Appelquist extending to W3C). Outside, OHCHR (2023) and the W3C TAG (2024) take up the aim. The questionnaire exists as IRTF informational guidance, but it is voluntary and not an IETF standard or required review. W3C adopted principles, not the questionnaire. There is real but limited uptake by few independent groups. Score: 3."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Earlier partial statement found, same author family: Joy Liddicoat and Avri Doria, 'Human Rights and Internet Protocols: Comparing Processes and Principles' (Internet Society; undated, file code 20121213 suggests Dec 2012; opened, https://cfdev.internetsociety.org/wp-content/uploads/2017/08/Human20Rights20and20Internet20Protocols-20Comparing20Processes20and20Principles.pdf). It says a human rights impact assessment 'whenever Internet policies are being developed' should be explored further, and that advocates 'could offer technical community some impact assessments'. It has no considerations section or questionnaire for protocol authors, so the 2014 proposal remains the origin of this idea. Recommend adding as precursor. RFC 8280's literature review (opened, draft -06) also cites Brown et "
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. The idea is explicitly modelled on IETF security and privacy considerations (RFC 6973), which is the same field. Value-sensitive design (Friedman, Nissenbaum) is a plausible cross-field source but no opened source shows the HRPC authors borrowing it: unchecked."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (merge with a general 'human rights due diligence for standard-setting' idea as in OHCHR 2023): OHCHR recommends processes, this card is a specific author-facing questionnaire. Keep separate."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Adoption URLs not re-opened (unchecked). Nothing found that overstates or adds adoption. Score 3 stands."
+  }
+ },
+ "earliest_known": {
+  "originator": "Avri Doria, Niels ten Oever, Joana Varon",
+  "date": "2014-10-27",
+  "title": "Proposal for research on human rights protocol considerations (draft-doria-hrpc-proposal-00)",
+  "url": "https://datatracker.ietf.org/doc/draft-doria-hrpc-proposal/00/",
+  "quote": "In a manner similar to the work done for RFC 6973 ... the creation of a set of recommended considerations for the protection of applicable human rights",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

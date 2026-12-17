@@ -1,0 +1,114 @@
+{
+ "idea": "I063",
+ "concept": "K-0117",
+ "name": "Mandatory AI liability insurance",
+ "definition": "A regulatory mechanism that requires developers (or operators) of risky AI systems, in current proposals frontier AI developers, to hold liability insurance or other financial security, so that victims can be paid beyond the firm's own solvency and insurers' risk-based premiums and underwriting act as a private check on safety.",
+ "boundary": {
+  "nearest": "K-0116 Tort liability as AI governance",
+  "difference": "Tort liability assigns who pays for AI harms; this idea adds a compulsory duty to insure or post security so the liability is collectible and so insurers price and police the risk."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Nevada Legislature (NRS 482A.060); first in Nevada DMV draft regulation R084-11",
+  "date": "2013 (statute); 2011-10-06 (draft regulation)",
+  "title": "NRS 482A.060 Testing of autonomous vehicles: proof of insurance or surety bond",
+  "url": "https://law.justia.com/codes/nevada/2014/chapter-482a/statute-482a.060/",
+  "quote": "Submit to the Department proof of insurance or self-insurance acceptable to the Department in the amount of $5,000,000",
+  "cross_field": "tort and insurance law for hazardous activities (motor vehicle compulsory insurance)",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "EU Expert Group on Liability and New Technologies (as cited by Faure & Li 2022)",
+   "date": "2019",
+   "title": "Liability for Artificial Intelligence and other emerging digital technologies",
+   "url": "https://cris.maastrichtuniversity.nl/ws/portalfiles/portal/185498922/Faure-2022-Artificial-Intelligence-and-_Compulsory_-Insurance.pdf",
+   "note": "Secondary: the Expert Group report itself was not opened. Per Faure & Li, it suggested mandatory liability insurance where harm is frequent or severe and operators may not be able to pay. Later than the 2017 origin; an elaboration, not a precursor in time."
+  },
+  {
+   "originator": "Michael Faure; Shu Li",
+   "date": "2022-04-01",
+   "title": "Artificial Intelligence and (Compulsory) Insurance (Journal of European Tort Law 13(1))",
+   "url": "https://cris.maastrichtuniversity.nl/ws/portalfiles/portal/185498922/Faure-2022-Artificial-Intelligence-and-_Compulsory_-Insurance.pdf",
+   "note": "Opened. Critiques the EU's broad mandatory insurance for high-risk AI (EP resolution 2020/2014(INL)); argues mandatory financial security should be 'technology-specific'. Bridges the EU robot/high-risk proposals and the later frontier-AI proposals."
+  }
+ ],
+ "origin_searches": [
+  "European Parliament 2017 resolution Civil Law Rules on Robotics compulsory insurance scheme robots compensation fund",
+  "Weil Tort Law as a Tool for Mitigating Catastrophic Risk from Artificial Intelligence liability insurance requirement frontier AI 2024",
+  "compulsory liability insurance for advanced AI developers insurers as regulators proposal before 2024 AI liability insurance mandate",
+  "enacted law requires AI developers carry liability insurance 2026 frontier model insurance requirement state bill passed"
+ ],
+ "graph_earliest": {
+  "source": "AG61 van der Merwe; Ramakrishnan; Anderljung, Tort Law and Frontier AI Governance",
+  "date": "2024-05-24",
+  "note": "The graph starts in 2024 with the frontier-AI tort debate; it misses the EU line (EP 2017 robotics resolution, 2019 Expert Group, EP 2020 resolution, Faure & Li 2022) and Weil's Jan 2024 SSRN paper."
+ },
+ "uptake": {
+  "by_year": {
+   "2024": {
+    "proposes": 0,
+    "extends": 3,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 3,
+  "extends": 4,
+  "critiques": 0,
+  "outside_author_groups": [
+   "European Parliament (2017 robotics resolution; 2020/2014(INL) as cited by Faure & Li)",
+   "EU Expert Group on Liability and New Technologies (2019, secondary)",
+   "Faure & Li (2022, critical)",
+   "Beier & MacCarthy (Brookings, Dec 2026)",
+   "Bengio & Lessig (Economist, Oct 2026, cited by Brookings; not opened)",
+   "Rep. Lori Trahan, CLAIM Act (cited by Brookings; not opened)"
+  ],
+  "note": "Graph groups: van der Merwe/Ramakrishnan/Anderljung; Weil (3 pieces); Cline = 3."
+ },
+ "adoption": [],
+ "adoption_note": "No enacted mandate found. The Illinois Artificial Intelligence Safety Measures Act (signed July 2026; https://insurancejournal.com/news/midwest/2026/07/09/876930.htm, opened) imposes frameworks, audits and incident reports but no insurance duty. Brookings (Dec 2026, opened) still treats it as a proposal for Congress.",
+ "maturity": {
+  "score": 3,
+  "first_pass_score": 2,
+  "rationale": "First stated for robots in Feb 2017 and for frontier developers in 2024. In the graph 3 groups (4 extending pieces, 3 of them Weil); outside, EU institutions, Faure & Li, Brookings authors and Bengio/Lessig. No adoption: EU proposals were not enacted and the 2026 Illinois frontier law has no insurance duty. Not 3 for lack of any pilot or adoption. | Adversarial revision: The card's 'no adoption' is wrong for the technology-specific form: Nevada (insurance/bond duty on AV testers, 2011 draft reg, statute 2013) and UK AEVA 2018 (insurer liability for self-driving accidents under compulsory motor insurance) are adoptions in 2 places. Extended by 3+ groups (Weil, van der Merwe et al., Faure & Li, EU institutions). No adoption for general or frontier AI, and the frontier form is still changing shape, so 3, not 4. The Illinois 2026 adoption_note was not reopened."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Nevada required financial security from developers testing autonomous (AI-driven) vehicles years before the EP 2017 resolution. The Nevada DMV draft regulation LCB File R084-11 (dated 6 Oct 2011, opened) requires testers to keep liability insurance and post a $1,000,000 surety bond or deposit (paraphrased by the fetch; exact text and adoption date not confirmed). NRS 482A.060 (added 2013, opened via Justia 2014) requires, before testing, 'proof of insurance or self-insurance acceptable to the Department in the amount of $5,000,000' or a $5m bond. This is a compulsory insurance/financial-security duty on developers of a risky AI system, i.e. the idea in its technology-specific form. Recommend origin = Nevada DMV 2011 (draft reg) / Nevada Legislature 2013 (statute); keep EP 2017 as the first"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Strengthened: the earliest adoptions sit inside motor-vehicle compulsory insurance (Nevada AV testing rules; UK Automated and Electric Vehicles Act 2018 s.2(1), opened: where an automated vehicle driving itself causes an accident and 'the vehicle is insured ... the insurer is liable for that damage'). Source-field originator (first motor insurance laws) still not searched."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite argument: AV insurance mandates are 'motor insurance extended', not 'AI liability insurance', so should be a separate lineage. But the card's definition ('developers (or operators) of risky AI systems') covers them, and Faure & Li (cited by the card) argue exactly for technology-specific mandates; better kept in."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "The card's 'no adoption' is wrong for the technology-specific form: Nevada (insurance/bond duty on AV testers, 2011 draft reg, statute 2013) and UK AEVA 2018 (insurer liability for self-driving accidents under compulsory motor insurance) are adoptions in 2 places. Extended by 3+ groups (Weil, van der Merwe et al., Faure & Li, EU institutions). No adoption for general or frontier AI, and the frontier form is still changing shape, so 3, not 4. The Illinois 2026 adoption_note was not reopened."
+  }
+ },
+ "earliest_known": {
+  "originator": "Nevada Legislature (NRS 482A.060); first in Nevada DMV draft regulation R084-11",
+  "date": "2013 (statute); 2011-10-06 (draft regulation)",
+  "title": "NRS 482A.060 Testing of autonomous vehicles: proof of insurance or surety bond",
+  "url": "https://law.justia.com/codes/nevada/2014/chapter-482a/statute-482a.060/",
+  "quote": "Submit to the Department proof of insurance or self-insurance acceptable to the Department in the amount of $5,000,000",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "European Parliament",
+  "date": "2017-02-16",
+  "title": "Resolution with recommendations to the Commission on Civil Law Rules on Robotics (2015/2103(INL))",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1477231"
+ }
+}

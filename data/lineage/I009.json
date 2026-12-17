@@ -1,0 +1,176 @@
+{
+ "idea": "I009",
+ "concept": "K-0399",
+ "name": "Evidence-based elections (trustworthy paper record, compliance audit, risk-limiting audit)",
+ "definition": "A design method for running elections in which officials must produce public, convincing evidence that the reported winners really won: keep a trustworthy voter-verified (ideally hand-marked) paper record, run a compliance audit showing that record was kept intact (custody, ballot accounting), then run a risk-limiting audit against it with a stated risk limit.",
+ "boundary": {
+  "nearest": "K-0385 Risk-limiting audit",
+  "difference": "An RLA is one statistical component; evidence-based elections is the whole process, which makes the RLA meaningful only after a compliance audit has shown the paper record is trustworthy (evidence = auditability + auditing). K-0380 is a test for voting technology rather than the official process."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Mark Lindeman, Mark Halvorson, Pamela Smith, Lynn Garland, Vittorio Addona, Dan McCrea (eds), ElectionAudits.org",
+  "date": "2008-09",
+  "title": "Principles and Best Practices for Post-Election Audits",
+  "url": "https://www.amstat.org/docs/default-source/amstat-documents/bestpracticesfinal_0-2008.pdf",
+  "quote": "Post-election audits reduce the risk of confirming an incorrect outcome.",
+  "cross_field": "",
+  "revised_by": "adversarial check"
+ },
+ "precursors": [
+  {
+   "originator": "Josh Benaloh; Douglas Jones; Eric L. Lazarus; Mark Lindeman; Philip B. Stark",
+   "date": "2011-05",
+   "title": "SOBA: Secrecy-preserving Observable Ballot-level Audit (arXiv 1105.5803; EVT/WOTE 2011)",
+   "url": "https://arxiv.org/pdf/1105.5803v2.pdf",
+   "note": "Opened. Already states the two-stage design: 'compliance audits should always be required' and 'If the election passes the compliance audit, a risk-limiting audit can then assess the accuracy of the reported result'. Lacks the 'evidence-based elections' framing and name."
+  },
+  {
+   "originator": "Philip B. Stark",
+   "date": "2009-10-19",
+   "title": "The Status and Near Future of Post-Election Auditing (position paper)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/auditingPosition09.htm",
+   "note": "Opened. Calls for voter-verified paper, meticulous chain of custody, and audits that limit the risk of certifying a wrong outcome: all elements, as advocacy, without the compliance-audit step named."
+  },
+  {
+   "originator": "Ronald L. Rivest; John Wack",
+   "date": "2006",
+   "title": "On the notion of 'software independence' in voting systems (NIST draft)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf",
+   "note": "UNVERIFIED: not opened; known only from Stark & Wagner 2012's reference list (URL is the citing paper). Supplies the requirement that an undetected software error cannot change an outcome undetectably."
+  },
+  {
+   "originator": "Philip B. Stark",
+   "date": "2008",
+   "title": "Conservative statistical post-election audits (Annals of Applied Statistics)",
+   "url": "https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf",
+   "note": "UNVERIFIED: not opened; cited by Stark & Wagner 2012 as the first risk-limiting audit method (URL is the citing paper). The RLA component, which is the K-0385 neighbour."
+  }
+ ],
+ "origin_searches": [
+  "Stark Wagner \"Evidence-Based Elections\" 2012 IEEE Security Privacy \"compliance audit\" \"risk-limiting audit\" earliest",
+  "\"resilient canvass\" OR \"strongly software independent\" OR \"audit trail\" elections must provide evidence outcome correct Stark 2009 2010 \"compliance audit\" first proposed",
+  "NCSL risk-limiting audits states that require statute (adoption search, also used to check for pre-2012 statutory statements)",
+  "Followed citations: Stark & Wagner 2012 reference list (Rivest & Wack 2006; Stark 2008-2010; Hall et al. 2009; Lindeman & Stark 2012); opened SOBA 2011 and Stark 2009 position paper"
+ ],
+ "graph_earliest": {
+  "source": "CN212 Stark & Wagner, Evidence-Based Elections; EI22 RLA Working Group white paper",
+  "date": "2012",
+  "note": "The graph's earliest piece is the origin itself. It misses the SOBA 2011 and Stark 2009 precursors."
+ },
+ "uptake": {
+  "by_year": {
+   "2012": {
+    "proposes": 1,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2016": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2018": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2019": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2020": {
+    "proposes": 0,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2023": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 0
+   }
+  },
+  "author_groups": 6,
+  "extends": 7,
+  "critiques": 0,
+  "outside_author_groups": [
+   "Benaloh, Jones, Lazarus, Lindeman & Stark (SOBA)",
+   "Rivest & Wack",
+   "Colorado legislature / Secretary of State",
+   "16 US states conducting RLAs (MAP survey)"
+  ],
+  "note": "Own links only. Groups by lead author: RLA Working Group (Lindeman ed.), Stark (2012 and 2024), National Academies, Appel (2018 and Appel & Stark 2020), Zetter, Glazer et al. 2023. No critiques in the graph."
+ },
+ "adoption": [
+  {
+   "name": "Colorado statewide risk-limiting audits (C.R.S. 1-7-515)",
+   "place": "Colorado, USA",
+   "year": "2017",
+   "url": "https://www.route-fifty.com/tech-data/2017/12/colorado-risk-limiting-audits/144502/",
+   "note": "Law passed 2009 with delayed implementation; first statewide RLA after the November 2017 election."
+  },
+  {
+   "name": "Statutory RLA requirements in seven US states (Colorado, Georgia, Maryland, Nevada, Rhode Island, Texas, Virginia); four more allow RLAs and four run pilots",
+   "place": "United States",
+   "year": "2026",
+   "url": "https://mapresearch.org/wp-content/uploads/2026/02/citations-risk-limiting-audits.pdf",
+   "note": "Movement Advancement Project statute survey (Feb 2026). Covers the RLA component; whether each state also requires a compliance audit and hand-marked paper was not checked."
+  }
+ ],
+ "maturity": {
+  "score": 4,
+  "rationale": "Stated in 2011-2012 and extended by 6 groups over 12 years in the graph (7 extends, 0 critiques), including the 2018 National Academies report. The audit component is codified by statute in 7 US states and used in 16 (Colorado statewide since 2017). Not a 5 because the full method (compliance audit plus trustworthy hand-marked paper) is not yet standard practice: many jurisdictions audit without a compliance audit or rely on ballot-marking devices, which Stark and Appel argue undermines the evidence."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "revised",
+   "note": "Principles and Best Practices for Post-Election Audits (ElectionAudits.org, September 2008; executive editors Mark Lindeman, Mark Halvorson, Pamela Smith, Lynn Garland, Vittorio Addona, Dan McCrea; statistical principles endorsed by the American Statistical Association; opened) already states all three elements as one design: audits should ideally use voter-marked, voter-verified paper ballots, with auditability a criterion when choosing voting technology; chain of custody and ballot accounting/reconciliation are prerequisites for the audit; and audits should be risk-limiting, escalating to a full count if needed. It lacks the named 'compliance audit' stage and the 'evidence = auditability + auditing' framing, which remain Stark & Wagner 2012 (and SOBA 2011). Recommend listing the 2008 Pri"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. Reopened Stark & Wagner 2012: it does not cite financial auditing; it compares compliance-audit evidence to legal evidence ('much like legal evidence') and uses 'beyond reasonable doubt'. So no explicit cross-field borrowing is claimed. The term 'compliance audit' and the risk-based sampling logic plausibly come from financial auditing, but that was not verified (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (merge with K-0385 RLA): the card's adoption evidence is entirely RLA statutes, i.e. the neighbour, which suggests the two ideas are not separated in practice. But the paper explicitly makes the RLA conditional on a compliance audit, and the boundary is principled. Keep separate, but adoption evidence should be restricted to jurisdictions that also mandate the compliance elements (see maturity)."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "MAP survey reopened: statute requires RLAs in Colorado, Georgia, Maryland, Nevada, Rhode Island, Texas, Virginia (Connecticut from 2027 after a 2026 pilot); allowed in California, Oregon, Washington; pilots in Indiana, Michigan, New Jersey; the page's only date line is 'No updates required since June 5, 2026', not Feb 2026 as the card says; it says nothing about compliance audits. Partial evidence the compliance stage is also adopted: Washington WAC 434-261-116 (amended, effective 28 Oct 2023) requires a ballot manifest independent of the voting system, a count check of cast vote records against the manifest, and documented 'uninterrupted chain-of-custody for each ballot storage container' before the RLA; Georgia Rule 183-1-15-.04 requires a ballot manifest and chain of custody during the "
+  }
+ },
+ "earliest_known": {
+  "originator": "Mark Lindeman, Mark Halvorson, Pamela Smith, Lynn Garland, Vittorio Addona, Dan McCrea (eds), ElectionAudits.org",
+  "date": "2008-09",
+  "title": "Principles and Best Practices for Post-Election Audits",
+  "url": "https://www.amstat.org/docs/default-source/amstat-documents/bestpracticesfinal_0-2008.pdf",
+  "quote": "Post-election audits reduce the risk of confirming an incorrect outcome.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": {
+  "originator": "Philip B. Stark; David A. Wagner",
+  "date": "2012",
+  "title": "Evidence-Based Elections (IEEE Security & Privacy, special issue on electronic voting; preprint dated 8 May 2012)",
+  "url": "https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf"
+ },
+ "merged_ideas": [
+  {
+   "idea": "I091",
+   "name": "Minimal requirements for evidence-based elections",
+   "reason": "Same origin (Stark & Wagner 2012); the minimal requirements test is the same idea stated as a checklist (Park et al. 2020)."
+  }
+ ]
+}

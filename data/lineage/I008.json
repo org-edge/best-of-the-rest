@@ -1,0 +1,143 @@
+{
+ "idea": "I008",
+ "concept": "K-0123",
+ "name": "Public AI",
+ "definition": "An institution in which AI infrastructure (compute, open datasets, open models and inference services) is publicly funded, owned or governed and run for public purposes and universal access, as an alternative to relying on privately owned frontier AI.",
+ "boundary": {
+  "nearest": "K-0199 Public option (and K-0124 CERN for AI)",
+  "difference": "The public option is a generic public competitor in any market; CERN for AI is a single pooled international research lab. Public AI is the broader claim that the AI stack itself (data, compute, models, access) should exist as public infrastructure, whether delivered as a public option, a national model or a research resource."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Ben Gansky; Michael Martin; Ganesh Sitaraman",
+  "date": "2019-11-10",
+  "title": "Artificial Intelligence Is Too Important to Leave to Google and Facebook Alone (New York Times op-ed)",
+  "url": "https://aitopics.org/tag/google and facebook alone",
+  "quote": "Our proposal has three components: The first is a public data pool that would make data accessible to registered users.",
+  "cross_field": "",
+  "source_field_origin": null,
+  "quote_note": "Quote from the aitopics excerpt of the NYT op-ed (excerpt page does not name authors; authors and the full three-part proposal, public data pool, public R&D funding and non-defence public AI development, confirmed from the UNAM LET summary https://let.iiec.unam.mx/print/2571). Cited as the earliest public-AI proposal by Vincent, Bau, Schwettmann & Tan 2023. The NYT original was not opened directly. The 'public AI' / 'AI public option' label itself is Schneier, Farrell & Sanders, Slate, 21 Apr 2023."
+ },
+ "precursors": [
+  {
+   "originator": "Bruce Schneier; Henry Farrell; Nathan E. Sanders",
+   "date": "2023-04-21",
+   "title": "How Artificial Intelligence Can Aid Democracy (Slate)",
+   "url": "https://slate.com/technology/2023/04/ai-public-option.html",
+   "note": "Opened. Not a precursor in time but the naming event: 'This future requires an A.I. public option.' Cites no earlier public-AI proposal. Followed by Schneier & Sanders, Foreign Policy, 12 Jun 2023 (opened)."
+  },
+  {
+   "originator": "Stanford HAI (Etchemendy; Li) / National Research Cloud proposal",
+   "date": "2020",
+   "title": "National Research Cloud / National AI Research Resource proposals",
+   "url": "https://hai.stanford.edu/blog/national-research-cloud-ensuring-continuation-american-innovation",
+   "note": "UNVERIFIED: page returned no content when opened. Public compute and data for academic AI research only; a narrower precursor that later became the NAIRR pilot."
+  }
+ ],
+ "origin_searches": [
+  "\"public AI\" OR \"public option for AI\" earliest proposal publicly owned AI models compute 2023 Schneier Sanders",
+  "2023 Slate \"AI public option\" article government-built large language model",
+  "proposal before 2022 publicly owned artificial intelligence infrastructure national research cloud / public compute / nationalise AI",
+  "Gansky Martin Sitaraman 2019 New York Times op-ed artificial intelligence public option research consortium",
+  "Followed citations: Vincent, Bau, Schwettmann & Tan 2023 'An Alternative to Regulation: The Case for Public AI' (cites Gansky et al. 2019 as earliest); Schneier & Sanders 2023 (links Slate 2023)"
+ ],
+ "graph_earliest": {
+  "source": "CN110 Ahmed & Wahed, The De-democratization of AI (compute divide)",
+  "date": "2020-10",
+  "note": "Describes the compute divide, not public AI itself. The earliest graph piece that states the idea is AG64 Schneier 2024-03; the origin (Gansky, Martin & Sitaraman 2019) and the 2023 Slate/Foreign Policy/Vincent et al. pieces are missing from the graph."
+ },
+ "uptake": {
+  "by_year": {
+   "2020": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2024": {
+    "proposes": 1,
+    "extends": 2,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 5,
+    "critiques": 1,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 9,
+  "extends": 8,
+  "critiques": 1,
+  "outside_author_groups": [
+   "Gansky, Martin & Sitaraman (2019)",
+   "Schneier, Farrell & Sanders (2023)",
+   "Vincent, Bau, Schwettmann & Tan (2023)",
+   "Stanford HAI (NRC, unverified)",
+   "Swiss AI Initiative (EPFL, ETH, CSCS)",
+   "TNO / NFI / SURF"
+  ],
+  "note": "Own links only. The Public AI Network white paper appears twice (proposes and extends) and is counted once as a group. Groups: Schneier, Public AI Network, Sitaraman & Parek, Tan et al. 2025, Lewis, Appelbaum, Read, AI Now (critique), SolidAngle. Sitaraman and Tan also appear among outside groups."
+ },
+ "adoption": [
+  {
+   "name": "GPT-NL open Dutch language model",
+   "place": "Netherlands",
+   "year": "2023",
+   "url": "https://www.tno.nl/en/newsroom/2023/11/netherlands-starts-realisation-gpt-nl/",
+   "note": "Announced 2 Nov 2023; EUR 13.5m from the Ministry of Economic Affairs and Climate Policy; built by non-profits TNO, NFI and SURF for digital sovereignty."
+  },
+  {
+   "name": "National AI Research Resource (NAIRR) pilot",
+   "place": "United States",
+   "year": "2024",
+   "url": "https://www.nsf.gov/news/democratizing-future-ai-rd-nsf-launch-national-ai",
+   "note": "Launched 24 Jan 2024 by NSF: public access to compute, data, models and training for US researchers and educators. A pilot, and research-only."
+  },
+  {
+   "name": "Apertus fully open multilingual LLM (Swiss AI Initiative)",
+   "place": "Switzerland",
+   "year": "2025",
+   "url": "https://ai.epfl.ch/?p=16335",
+   "note": "Released 2 Sep 2025 by EPFL, ETH Zurich and CSCS with open weights, data and recipes, trained on the public Alps supercomputer; described as 'built by public institutions, for the public interest'."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "rationale": "First stated in 2019 (Gansky, Martin & Sitaraman), named in 2023 (Schneier et al.), and extended by 9 groups in the graph, almost all 2024-2026 (8 extends, 1 critique by AI Now). Real but early adoption: GPT-NL (2023), NAIRR pilot (2024), Apertus (2025). Not yet 4: the graph's extending work is concentrated in about two years, the term's scope (public option vs public infrastructure vs commons governance) is still being contested, and adoptions are pilots or single models rather than standing institutions."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Origin re-opened via the UNAM LET summary (the NYT original was again not opened directly): Gansky, Martin & Sitaraman, NYT 10 Nov 2019, propose a public data source, public R&D funding and state AI development beyond the military so the public sector and startups can compete. Three earlier partial statements were found; none states the full idea, so the origin stands, but they should be listed as precursors. (1) Nick Srnicek, Guardian, 30 Aug 2017 ('We need to nationalise Google, Facebook and Amazon', opened via newssniffer): explicitly framed around AI-firm power ('Tinkering with minor regulations while AI firms amass power won't do') and argues for public ownership of the platforms as digital infrastructure; it is nationalisation of incumbents, not building a public AI stack as an alter"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Card leaves cross_field empty. Srnicek's argument borrows the natural-monopoly/public-utility tradition (railways, utilities) and Schneier et al. borrow the 'public option' from US health policy, but these are framings rather than a distinct source-field mechanism; no source-field origin was searched (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Arguing the opposite (that K-0199 Public option and K-0124 CERN for AI should be merged): the card's 'broader claim' boundary is fuzzy, since its own naming event is literally 'an A.I. public option' (K-0199 territory), and its NAIRR adoption is a pooled research resource (closer to K-0124). Not clearly wrong, because the card's definition covers the whole stack whoever delivers it, but the neighbour links should be checked for double counting."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "Score 3 holds. Missed adoption: Singapore's government-led SEA-LION LLM, described as 'open-sourced' and a 'Singapore government-led initiative' (Context, Feb 2024, opened); funding amount not confirmed (IMDA programme page returned no content). Other likely missed adoptions (EU AI Factories, Spain ALIA, AI Sweden GPT-SW3, IndiaAI compute, UK AI Research Resource) were not searched (unchecked). More adoptions would push toward the protocol's '2+ places' for 4, which the card already meets (NL, US, CH); the reason to stay at 3 is that the extending groups span only about 2 years (2024-2026), short of the '5+ years' required for 4. The card's adoption URLs were not reopened (unchecked)."
+  }
+ },
+ "earliest_known": {
+  "originator": "Ben Gansky; Michael Martin; Ganesh Sitaraman",
+  "date": "2019-11-10",
+  "title": "Artificial Intelligence Is Too Important to Leave to Google and Facebook Alone (New York Times op-ed)",
+  "url": "https://aitopics.org/tag/google and facebook alone",
+  "quote": "Our proposal has three components: The first is a public data pool that would make data accessible to registered users.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

@@ -1,6 +1,6 @@
 # Best of the rest: open reading lists
 
-A curated list of the best thinking within a topic domain, including hidden gems, scored against a structured rubric: originality and grounding of the idea, how it would work, and whether the evidence holds. Each topic lists the canon, the hidden gems, runners-up and the people doing the work. The first domain is governance. Every scored pick is judged on the idea, the how and the evidence, never on author, venue or popularity, and every score links to the sources behind it.
+A curated list of the best thinking within a topic domain, including hidden gems, scored against a structured rubric: originality and grounding of the idea, how it would work, and whether the evidence holds. Each topic lists the canon, the hidden gems, runners-up, the key ideas (traced to the earliest known statement and scored for maturity) and the people doing the work. The first domain is governance. Every scored pick is judged on the idea, the how and the evidence, never on author, venue or popularity, and every score links to the sources behind it.
 
 ## Topics
 

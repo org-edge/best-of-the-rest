@@ -1,0 +1,121 @@
+{
+ "idea": "I094",
+ "concept": "K-0437",
+ "name": "LLM-augmented opinion mapping with human-in-the-loop safeguards",
+ "definition": "A mechanism for large-scale online deliberation: LLMs topic-model and summarise participant comments, draft candidate consensus statements and impute missing votes on platforms like Polis, under safeguards: participants review machine outputs, machine content is disclosed, and simulated participants never replace real ones.",
+ "boundary": {
+  "nearest": "K-0430 Polis opinion mapping (the base platform without LLMs)",
+  "difference": "Polis clusters participants from their votes on short statements using classical statistics; this idea adds generative LLM functions (summaries, topic labels, consensus drafts, vote prediction) together with explicit human-in-the-loop and disclosure rules governing them."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Christopher T. Small, Ivan Vendrov, Esin Durmus, et al., Colin Megill",
+  "date": "2023-06-20",
+  "title": "Opportunities and Risks of LLMs for Scalable Deliberation with Polis (arXiv 2306.11932)",
+  "url": "https://arxiv.org/abs/2306.11932",
+  "quote": "We strongly advocate that vote prediction be used only to amplify participants' voices, never to replace them.",
+  "cross_field": "",
+  "source_field_origin": null,
+  "note": "Opened (arXiv HTML): covers topic identification, summaries, vote prediction for missing data, showing summaries back to participants for review, and disclosure of LLM content. This is the earliest statement found that joins LLM functions with the safeguards. The graph also records it as the proposing piece."
+ },
+ "precursors": [
+  {
+   "originator": "Michiel A. Bakker et al. (DeepMind)",
+   "date": "2022-11-28",
+   "title": "Fine-tuning language models to find agreement among humans with diverse preferences (arXiv 2211.15006; NeurIPS 2022)",
+   "url": "https://arxiv.org/abs/2211.15006v1",
+   "note": "Opened: fine-tunes a 70B LLM 'to generate statements that maximize the expected approval for a group of people'. Covers the consensus-drafting function only, with no opinion-mapping platform or participant safeguards."
+  },
+  {
+   "originator": "Bilich et al. 2019; Konya et al. 2022 (Remesh)",
+   "date": "2019",
+   "title": "Text-embedding latent factor models to infer opinions without votes (as cited by Small et al.)",
+   "url": "https://arxiv.org/html/2306.11932v1",
+   "note": "Seen only as cited in Small et al.; not opened (unverified). Vote-imputation precursor without LLMs."
+  }
+ ],
+ "origin_searches": [
+  "Small Vendrov Durmus Megill 2023 \"Opportunities and Risks of LLMs for Scalable Deliberation with Polis\" vote imputation human-in-the-loop recommendations",
+  "Bakker 2022 \"Fine-tuning language models to find agreement among humans with diverse preferences\" consensus statements DeepMind",
+  "Taiwan Ministry of Digital Affairs alignment assembly 2023 Polis \"Talk to the City\" LLM report deliberation",
+  "Followed citations in Small et al. 2023 to Bakker 2022 and Remesh (Bilich 2019; Konya 2022)"
+ ],
+ "graph_earliest": {
+  "source": "DL09 Small et al., Opportunities and Risks of LLMs for Scalable Deliberation with Polis",
+  "date": "2023-06",
+  "note": "Same as origin. A partial precursor (Bakker et al., consensus drafting) is seven months earlier."
+ },
+ "uptake": {
+  "by_year": {
+   "2023": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2025": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 2
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   }
+  },
+  "author_groups": 4,
+  "proposes": 1,
+  "extends": 0,
+  "critiques": 0,
+  "graph_author_groups": "Small/Megill et al. (Polis, Anthropic); Christiansen (Reboot Democracy); James (LessWrong); Jackson (Kettering Foundation)",
+  "outside_author_groups": [
+   "Bakker et al. (DeepMind, precursor)",
+   "Google Jigsaw (Sensemaker)",
+   "City of Bowling Green / Warren County, Kentucky"
+  ]
+ },
+ "adoption": [
+  {
+   "name": "'What Could BG Be?' community-plan engagement (Polis plus Google Jigsaw AI analysis)",
+   "place": "Bowling Green, Kentucky, USA",
+   "year": "2025",
+   "url": "https://www.technologyreview.com/2025/04/15/1115125/a-small-us-city-experiments-with-ai-to-find-out-what-residents-want/amp/",
+   "note": "Launched Feb 2025; 7,890 residents (about 10% of the population). A Jigsaw AI tool analysed agreement and disagreement, and volunteers moderated submissions under a published policy. The article does not describe participants reviewing AI outputs, so the safeguards are only partly evidenced."
+  }
+ ],
+ "maturity": {
+  "score": 3,
+  "first_pass_score": 2,
+  "rationale": "First stated in June 2023 (Small et al.), so about 3.5 years old. In the graph, one group proposes it and three later pieces (2025-26) describe it; none extends or critiques it. In practice there is one municipal pilot of Polis with LLM analysis (Bowling Green 2025), and the human-review safeguard is not clearly shown there. Score: 2. | Adversarial revision: The card understates practical uptake of the LLM opinion-mapping mechanism. Google's blog (22 Sept 2026): after Bowling Green, 'similar initiatives [are] underway' in Chattanooga, Riverside and Kitchener (Ontario), with a partner programme for more localities. Fortune (11 Dec 2026): Jigsaw and the Napolitan Institute ran Sensemaking in all 435 congressional districts for America 250 / We the People, and plan 30 more cities in the next year. Neither source shows the human-review or disclosure safeguards, so the full idea (mechanism plus safeguards) is still weakly evidenced. If the safeguards a"
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Main candidate for an earlier statement is AI Objectives Institute's Talk to the City: an LLM interface that 'aggregates responses and arranges similar arguments into clusters', tested on Polis data. Opened an archived page (gwern mirror). It has no date and no safeguards beyond a general mention of 'appropriate AI safety precautions', so it neither predates nor matches the safeguard element. A search for pre-June-2023 LLM+Polis work returned only Small et al. Only two origin searches were run (quota), so this is partial."
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "No cross-field claim. Not further tested (unchecked)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "No merges. Opposite case: the safeguards are what make this distinct from 'LLM sensemaking' in general, yet the deployments found do not show them. That suggests the graph may hold a broader 'LLM sensemaking for deliberation' concept that is the real unit of adoption. Not enough evidence to call the decision wrong."
+  },
+  "maturity": {
+   "verdict": "revised",
+   "note": "The card understates practical uptake of the LLM opinion-mapping mechanism. Google's blog (22 Sept 2026): after Bowling Green, 'similar initiatives [are] underway' in Chattanooga, Riverside and Kitchener (Ontario), with a partner programme for more localities. Fortune (11 Dec 2026): Jigsaw and the Napolitan Institute ran Sensemaking in all 435 congressional districts for America 250 / We the People, and plan 30 more cities in the next year. Neither source shows the human-review or disclosure safeguards, so the full idea (mechanism plus safeguards) is still weakly evidenced. If the safeguards are treated as defining, 2 can stand; on the mechanism, 3."
+  }
+ },
+ "earliest_known": {
+  "originator": "Christopher T. Small, Ivan Vendrov, Esin Durmus, et al., Colin Megill",
+  "date": "2023-06-20",
+  "title": "Opportunities and Risks of LLMs for Scalable Deliberation with Polis (arXiv 2306.11932)",
+  "url": "https://arxiv.org/abs/2306.11932",
+  "quote": "We strongly advocate that vote prediction be used only to amplify participants' voices, never to replace them.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

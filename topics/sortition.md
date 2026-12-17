@@ -83,6 +83,23 @@ Arguments that live in more than one text by the same author: a book that couldn
 | Against Elections | David Van Reybrouck | 2.5 | 2 | 4 | [Van Reybrouck, Against Elections: The Case for Democracy](https://www.penguin.co.uk/books/110/1104614/against-elections/9781847924223.html): cited but not available for analysis; [Against Elections? Interview with David Van Reybrouck](https://www.vice.com/en/article/against-elections-the-case-for-democracy/) (2016; 2.5/2/3) |
 | Fair and verifiable lotteries for citizens' assembly selection | Ariel Procaccia | 4 | 4 | 3 | [Fair Sortition Made Transparent](https://procaccia.info/wp-content/uploads/2021/05/transparent.pdf) (2021; 3.5/4/3); [Citizens' Assemblies Are Upgrading Democracy: Fair Algorithms Are Part of the Program](https://www.scientificamerican.com/article/citizens-assemblies-are-upgrading-democracy-fair-algorithms-are-part-of-the-program) (2022; 3.5/3/3) |
 
+## Key ideas
+
+The institutions, mechanisms and methods this field's writing keeps returning to, traced back to the earliest statement we have found so far (as of 17 Dec 2026) and scored for maturity: 1–2 emerging, 3 evolving, 4–5 mature. Each origin was challenged by a separate check that tried to find an earlier one. These are the earliest known statements, not claims about who was first: if you know an earlier source, [tell us](../../issues/new?template=earlier-source.yml).
+
+| Idea | Earliest known statement | Later key statement | Borrowed from | Maturity | Record |
+|---|---|---|---|---|---|
+| Representative deliberative process (mini-public) | [Robert A. Dahl (1970)](https://equalitybylot.com/2010/03/22/dahls-arguments-against-an-allotted-legislature/) | Peter C. Dienel (Bergische Universität Wuppertal), planning cell (Planungszelle) (1971) | – | 5 mature | [I001](../data/lineage/I001.json) |
+| Deliberative Polling | [James S. Fishkin (1988-08)](https://cyber.harvard.edu/fishkin.html) | – | – | 4 mature | [I045](../data/lineage/I045.json) |
+| Institutionalised deliberation | [Robert A. Dahl (1970)](https://equalitybylot.com/2010/03/22/dahls-arguments-against-an-allotted-legislature/) | Robert A. Dahl (1989) | – | 4 mature | [I010](../data/lineage/I010.json) |
+| Maximally fair panel selection (LEXIMIN) | [Bailey Flanigan, Paul Goelz, Anupam Gupta, Brett Hennig, Ariel D. Procaccia (2021-08-04)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/) | – | fair division / computational social choice | 4 mature | [I049](../data/lineage/I049.json) |
+| Mixed lot-and-election selection | [Solon of Athens, as recorded by Aristotle (Athenaion Politeia) (c. 594 BCE (reform attributed to Solon; recorded c. 330 BCE))](https://classics.mit.edu/Aristotle/athenian_const.mb.txt) | – | – | 4 mature | [I082](../data/lineage/I082.json) |
+| liquid democracy | [James C. Miller III (1969)](https://ideas.repec.org/a/kap/pubcho/v7y1969i1p107-113.html) | – | – | 3 evolving | [I081](../data/lineage/I081.json) |
+| Lottocracy: single-issue lottery-selected legislatures (SILLs) | [John Burnheim (1985 (Is Democracy Possible?), as summarised by Brian Martin, Social Anarchism 15, 1990)](https://bmartin.cc/pubs/90BRsa.html) | Alexander A. Guerrero (2014-01 (Aeon essay; quoted by The Dish on 2014-02-03 and Equality-by-Lot on 2014-02-04)) | – | 2 emerging (contested) | [I037](../data/lineage/I037.json) |
+| Multi-body sortition | [John Gastil; Robert Richards (2012 (ASA annual meeting draft))](https://ssc.wisc.edu/soc/faculty/pages/wright/ASA/Gastil%20and%20Richards%20Real%20Utopia%20Proposal%20--%20Random%20Assemblies.pdf) | Terrill G. Bouricius (2013-04-01 (Journal of Public Deliberation 9(1), Article 11)) | – | 2 emerging | [I030](../data/lineage/I030.json) |
+| Open democracy (Landemore) | [Hélène Landemore (2017-07 (Dædalus Summer 2017, vol. 146 no. 3))](https://amacad.org/sites/default/files/publication/downloads/06_landemore.pdf) | – | – | 2 emerging (contested) | [I026](../data/lineage/I026.json) |
+| Sortition legislative chamber | [H. L. Mencken (1926)](https://equalitybylot.com/2018/10/06/) | Ernest Callenbach; Michael Phillips (1985) | – | 2 emerging (contested) | [I006](../data/lineage/I006.json) |
+
 ## Protagonists
 
 The people whose work this field's writing cites most, counted by distinct citing pieces. Used to find work, never to score it.
@@ -91,14 +108,14 @@ The people whose work this field's writing cites most, counted by distinct citin
 |---|---|---|
 | Terry Bouricius | 12 | [Bouricius, Democracy Through Multi-Body Sortition (2013)](https://www.publicdeliberation.net/jpd/vol9/iss1/art11/); Bouricius, peeling strategy for incremental transfer of policy areas to sortition bodies |
 | Alexander Guerrero | 12 | [Guerrero, Against Elections: The Lottocratic Alternative (2014)](https://onlinelibrary.wiley.com/doi/10.1111/papa.12029); [Guerrero, Lottocracy: Democracy Without Elections (2024)](https://ndpr.nd.edu/reviews/lottocracy-democracy-without-elections) |
-| David Van Reybrouck | 9 | David Van Reybrouck, Against Elections; [David Van Reybrouck, Tegen verkiezingen (Against Elections)](https://www.debezigebij.nl/boek/tegen-verkiezingen/); [Against Elections? Interview with David Van Reybrouck](https://www.vice.com/en/article/against-elections-the-case-for-democracy/) |
+| David Van Reybrouck | 9 | David Van Reybrouck, Against Elections; [Against Elections? Interview with David Van Reybrouck](https://www.vice.com/en/article/against-elections-the-case-for-democracy/); [Van Reybrouck, Against Elections: The Case for Democracy](https://www.penguin.co.uk/books/110/1104614/against-elections/9781847924223.html) |
 | Bernard Manin | 8 | Manin, The Principles of Representative Government (1997) |
 | Cristina Lafont | 6 | Lafont, Democracy without Shortcuts (2020); [Lafont, Deliberation, Participation, and Democratic Legitimacy: Should Deliberative Mini-publics Shape Public Policy? (Journal of Political Philosophy 23(1))](https://philarchive.org/archive/LAFCDB) |
 | Oliver Dowlen | 6 | [Dowlen, The Political Potential of Sortition](https://www.imprint.co.uk/product/the-political-potential-of-sortition/); [Dowlen, Sortition and liberal democracy (Political Studies)](https://ideas.repec.org/a/bla/polstu/v57y2009i2p298-315.html) |
 | Ernest Callenbach | 6 | [Callenbach and Phillips, A Citizen Legislature (1985)](https://www.newdemocracy.com.au/2015/06/06/the-citizen-legislature-sortition/) |
 | Michael Phillips | 6 | [Callenbach and Phillips, A Citizen Legislature (1985)](https://www.newdemocracy.com.au/2015/06/06/the-citizen-legislature-sortition/) |
 | Ariel Procaccia | 5 | [Fair algorithms for selecting citizens' assemblies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/); [Fair Sortition Made Transparent](https://procaccia.info/wp-content/uploads/2021/05/transparent.pdf) |
-| Bailey Flanigan | 5 | [Fair algorithms for selecting citizens' assemblies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/); [Baharav and Flanigan, Fair, Manipulation-Robust, and Transparent Sortition](https://arxiv.org/abs/2406.15009); [Fair Sortition Made Transparent](https://procaccia.info/wp-content/uploads/2021/05/transparent.pdf) |
+| Bailey Flanigan | 5 | [Fair algorithms for selecting citizens' assemblies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/); [Fair Sortition Made Transparent](https://procaccia.info/wp-content/uploads/2021/05/transparent.pdf); [Baharav and Flanigan, Fair, Manipulation-Robust, and Transparent Sortition](https://arxiv.org/abs/2406.15009) |
 | Hélène Landemore | 5 | [Landemore, Open Democracy: Reinventing Popular Rule for the Twenty-First Century (2020)](https://press.princeton.edu/books/hardcover/9780691181998/open-democracy) |
 | Anupam Gupta | 5 | [Fair algorithms for selecting citizens' assemblies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387237/) |
 

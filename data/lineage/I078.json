@@ -1,0 +1,134 @@
+{
+ "idea": "I078",
+ "concept": "K-0880",
+ "name": "Bayesian ranking with an uncertainty-defined lottery band",
+ "definition": "A mechanism for funding decisions: fit a Bayesian hierarchical model to reviewer scores (adjusting for assessor strictness), rank proposals by expected rank, and send to a lottery only those proposals whose rank credible intervals overlap the funding line; proposals clearly above are funded and those clearly below are rejected.",
+ "boundary": {
+  "nearest": "K-0367 Partial randomisation in grant funding",
+  "difference": "Partial randomisation in general lets the panel judge which proposals are in the grey zone; here the grey zone is set statistically, by the uncertainty in each proposal's estimated rank relative to the funding line."
+ },
+ "merges": [],
+ "origin": {
+  "originator": "Rachel Heyard; Manuela Ott; Georgia Salanti; Matthias Egger",
+  "date": "2021-02 (arXiv 2102.09958; Statistics and Public Policy 9(1), July 2022)",
+  "title": "Rethinking the Funding Line at the Swiss National Science Foundation: Bayesian Ranking and Lottery",
+  "url": "https://ar5iv.labs.arxiv.org/html/2102.09958",
+  "quote": "In this article, we introduce a Bayesian hierarchical model for the evaluation process.",
+  "cross_field": "statistics (empirical Bayes ranking of schools and institutions)",
+  "source_field_origin": {
+   "originator": "Nan M. Laird; Thomas A. Louis",
+   "date": "1989-03",
+   "title": "Empirical Bayes Ranking Methods (Journal of Educational and Behavioral Statistics 14(1):29-46)",
+   "url": "https://ideas.repec.org/a/sae/jedbes/v14y1989i1p29-46.html",
+   "quote": "estimates that account for the uncertainty in the distribution of the ranks",
+   "note": "Opened (abstract). Cited by Heyard et al. as introducing expected rank; illustrated on school achievement data. Supplies the ranking method, not the lottery."
+  },
+  "quote_note": "Opened (ar5iv). The same paper says proposals whose credible intervals overlap the provisional funding line 'should be considered for inclusion into a lottery'. The core idea of a lottery band set by rank uncertainty (without the Bayesian model) is already in Graves, Barnett & Clarke 2011 (see precursors), which Heyard et al. do not cite in the text I could see; the Bayesian hierarchical, expected-rank, assessor-adjusted version is first stated here."
+ },
+ "precursors": [
+  {
+   "originator": "Nicholas Graves; Adrian G. Barnett; Philip Clarke",
+   "date": "2011-09-27",
+   "title": "Funding grant proposals for scientific research: retrospective analysis of scores by members of grant review panel (BMJ 343:d4797)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181233",
+   "note": "Opened. Bootstraps panel scores; classes proposals as 'sometimes funded' when the range in ranks straddles the funding line (about 29%); suggests 'funding based on a random draw for proposals that are difficult to discriminate'. Near-complete precursor: uncertainty-defined band + lottery, but bootstrap rather than Bayesian hierarchical model and no strictness adjustment."
+  },
+  {
+   "originator": "Ferric C. Fang; Arturo Casadevall",
+   "date": "2016",
+   "title": "Research funding: the case for a modified lottery (mBio)",
+   "url": "https://ar5iv.labs.arxiv.org/html/2102.09958",
+   "note": "Not opened directly; known from Heyard et al.'s citation (opened): select excellent proposals by peer review, then fund at random within budget. Partial: band set by judgement, not by rank uncertainty."
+  }
+ ],
+ "origin_searches": [
+  "Heyard Ott Salanti Egger Bayesian ranking lottery SNSF Statistics and Public Policy 2022 expected rank credible interval funding line",
+  "Graves Barnett Clarke 2011 BMJ \"Funding grant proposals for scientific research: retrospective analysis of scores by members of grant review panel\" lottery",
+  "Laird Louis 1989 \"Empirical Bayes ranking methods\" Journal of Educational Statistics expected rank",
+  "SNSF Bayesian ranking BR method adopted funding decisions lottery drawing lots proposals similar quality all funding schemes"
+ ],
+ "graph_earliest": {
+  "source": "RS05 Heyard; Ott; Salanti; Egger, Rethinking the Funding Line at the SNSF",
+  "date": "2021-02",
+  "note": "Graph's earliest piece is the origin of the Bayesian version; the graph misses Graves, Barnett & Clarke 2011, which already proposed a lottery for proposals whose rank range straddles the line."
+ },
+ "uptake": {
+  "by_year": {
+   "2021": {
+    "proposes": 1,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 0
+   },
+   "2024": {
+    "proposes": 0,
+    "extends": 0,
+    "critiques": 0,
+    "describes": 1
+   },
+   "2026": {
+    "proposes": 0,
+    "extends": 1,
+    "critiques": 1,
+    "describes": 1
+   }
+  },
+  "author_groups": 4,
+  "extends": 1,
+  "critiques": 1,
+  "outside_author_groups": [
+   "Graves; Barnett; Clarke (2011 precursor)",
+   "Fang; Casadevall (2016 modified lottery)",
+   "Laird; Louis (1989 source-field ranking method)",
+   "Swiss National Science Foundation (practice, 2021-22)"
+  ],
+  "note": "Graph groups: Heyard et al.; Feliciani/Luo/Shankar; Goldberg/Fanti/Shah (critique: proposes smooth partial lotteries for stability); Ward (one post, tagged both describes and extends; counted once as extends, once as describes) = 4."
+ },
+ "adoption": [
+  {
+   "name": "SNSF uses a Bayesian ranking method to build the ranked list of proposals; lottery an option when the funding line falls in an equal-quality group",
+   "place": "Swiss National Science Foundation, Switzerland",
+   "year": "2022",
+   "url": "https://snf.ch/en/Ns8kN6xZPsh1eL4R/news/evaluation-enhanced-and-standardised",
+   "note": "Opened (14 Apr 2022). The page does not say the Bayesian credible intervals define the lottery group; the National Research Council sets the line. Partial adoption."
+  },
+  {
+   "name": "SNSF allows drawing lots as a tie-breaker in all funding schemes",
+   "place": "Swiss National Science Foundation, Switzerland",
+   "year": "2021",
+   "url": "https://snf.ch/en/JyifP2I9SUo8CPxI/news/news-210331-drawing-lots-as-a-tie-breaker",
+   "note": "Opened (31 Mar 2021). Lottery for 'projects that are equally good from a scientific point of view'; no statistical band mentioned."
+  }
+ ],
+ "maturity": {
+  "score": 2,
+  "rationale": "Bayesian version stated 2021 (under 6 years), with a 2011 bootstrap precursor. Graph: 1 extension (Ward 2026) and 1 critique (Goldberg/Fanti/Shah 2026) across 4 groups - contested. One funder (SNSF) uses Bayesian ranking in practice from 2022 and lotteries from 2021, but its public pages do not show the credible-interval band defining the lottery. Not 3: fewer than 3 independent extending groups."
+ },
+ "adversarial": {
+  "origin": {
+   "verdict": "upheld",
+   "note": "Found a second near-precursor the card misses, covering the other half of the idea. Valen Johnson, 'Statistical analysis of the National Institutes of Health peer review system', PNAS 2008 (opened) uses 'a Bayesian hierarchical statistical model to describe the process by which raters scored grant applications', with reviewer bias terms (strictness adjustment), and reports posterior rank uncertainty at the payline (for one proposal, 'the posterior probability that it was better than the ninth-ranked proposal was estimated to be only 0.60'). It proposes funding the set with the highest posterior probability of containing the best proposals, not a lottery. So by 2011 both halves existed: Johnson 2008 (Bayesian hierarchical model, reviewer adjustment, rank uncertainty at the line) and Graves,"
+  },
+  "cross_field": {
+   "verdict": "upheld",
+   "note": "Laird & Louis 1989 is cited by Heyard et al. for Bayesian ranking (opened v1: 'Bayesian ranking methods (Laird and Louis, 1989) can be used to define funding lines'), so the statistics-to-funding transfer is real. Caveat: Johnson 2008 had already brought Bayesian hierarchical rating models into grant review, so the cross-field import predates Heyard et al. The card's cross_field is fine for the ranking method; it does not cover the lottery, which comes from within the funding field (Graves 2011; Fang & Casadevall 2016)."
+  },
+  "merges": {
+   "verdict": "upheld",
+   "note": "Argued for merging into K-0367 Partial randomisation, since SNSF's practice (opened) leaves the 'same quality' group to the Research Council, which is judgement-based partial randomisation. Against: the card's idea is the statistical definition of the band, which is a distinct mechanism and is what Goldberg/Fanti/Shah critique. Keep separate, but adoption evidence mostly belongs to K-0367 (see maturity)."
+  },
+  "maturity": {
+   "verdict": "upheld",
+   "note": "SNSF 14 Apr 2022 (opened): 'the SNSF uses a Bayesian ranking method that takes account of random fluctuations and other uncertainties'; the Research Council 'may make a random selection by drawing lots' when the funding line runs through a group of equal quality; the page does not say credible intervals define that group. SNSF 31 Mar 2021 (opened): lots only for proposals 'very close to the funding line' that 'cannot be differentiated any further based on objective criteria'; no Bayesian ranking or credible intervals mentioned. The 2021 page also notes a lottery pilot in Postdoc.Mobility from 2018 to 2020, which predates the Heyard et al. preprint (Feb 2021). So the 2021 adoption entry is partial randomisation (K-0367), not this idea, and should not count toward this card. Only the 2022 Ba"
+  }
+ },
+ "earliest_known": {
+  "originator": "Rachel Heyard; Manuela Ott; Georgia Salanti; Matthias Egger",
+  "date": "2021-02 (arXiv 2102.09958; Statistics and Public Policy 9(1), July 2022)",
+  "title": "Rethinking the Funding Line at the Swiss National Science Foundation: Bayesian Ranking and Lottery",
+  "url": "https://ar5iv.labs.arxiv.org/html/2102.09958",
+  "quote": "In this article, we introduce a Bayesian hierarchical model for the evaluation process.",
+  "as_of": "2026-12-17"
+ },
+ "later_key_statement": null
+}

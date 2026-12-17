@@ -1,5 +1,68 @@
 # Critical research skill — specification
 
+## v8 changes (ideas and lineage) — pilot passed; approved to scale 17 Dec 2026
+
+### Use case update
+A reader new to a domain wants to know its ideas, not just its texts: what each idea is, who put it forward first, how it has spread and whether it is settled practice or still emerging. The maintainer wants to see how ideas travel, including across fields, and whether the shape of an idea when it first appears says anything about whether it is later taken up. The v7 pilot showed that ideas can be extracted reliably one by one, but that "new" is rare and most progress is extension, so ideas are tracked as a lineage rather than judged only by a novelty threshold.
+
+### Specification
+- **Idea.** A concept node in the topic ontology that is an institution, mechanism, design method or operational concept (not a value or a topic label). Near-duplicate concepts are merged into one idea, with the merge logged (pilot finding: e.g. K-0877 and K-0881 are the same threshold-lottery idea).
+- **Origin.** The earliest public statement of the idea, found by a concept-first search outside the graph (at least two searches, in this field and others), not just the earliest piece in the graph. Recorded: originator, year, source URL, and whether it was borrowed from another field (`cross_field`: source field named). If the graph's earliest piece is later than the searched origin, both are shown.
+- **Boundary.** Each idea records what it is not: its nearest neighbour idea and the difference (pilot finding: some 'partial randomisation' adoptions were really the broader threshold lottery).
+- **Lineage.** Uptake is counted from the graph AND from outside search, recorded separately (pilot finding: the graph undercounts established ideas). From the graph's dated links: pieces that propose, extend, critique or describe the idea, by year; distinct author groups; first adoption in practice where a precedent exists (an institution or programme actually using it, with date and source).
+- **Maturity score (1–5) and class.**
+  - 1: first stated within about 2 years; one author group; no use in practice.
+  - 2: two or three author groups, or under about 5 years old; pilots at most.
+  - 3: extended by three or more independent author groups; at least one pilot or adoption; the idea is still changing shape (recent extensions alter it materially).
+  - 4: extended by five or more groups over five or more years; adopted in practice in two or more places.
+  - 5: standard practice: codified in law, standards or official guidance, or widely adopted; new work only refines it.
+  Class: 1–2 `emerging`, 3 `evolving`, 4–5 `mature`. Each score cites its counts and adoption sources. `contested` is a separate flag when critiques in the graph are at least as many as extensions.
+- **Adversarial check (mandatory).** A second, independent agent is given only the idea, the claimed origin, the merges and the maturity rationale, and tries to overturn them: find an earlier statement (in any field), show a merge joins distinct ideas, or show the maturity evidence is wrong. Each item is recorded as `upheld` or `revised`, with sources.
+- **Provenance wording.** Origins are shown as "Earliest known statement (as of <date>)", never as "first" or "invented by". Each idea page says the record is open to correction and links to a GitHub issue template for submitting an earlier source; accepted submissions go through the same adversarial check and are credited in the change log.
+- **Open data.** The ideas are published in the repository as key ideas: `data/ideas.csv` (one row per idea) and `data/lineage/<id>.json` (full record with sources, precursors, adoption, maturity rationale and the adversarial verdicts), under the same CC BY 4.0 licence.
+- **Display.** A per-topic "Ideas" section: idea, one-line description, origin (who, year, cross-field if so), maturity, adopted where, number of pieces, and a link to the clearest statement of it in the list. Each idea links to its lineage record. This complements the canon (texts) and best summaries (maps).
+- **Independence.** Maturity and uptake are reported, never fed into idea, how or evidence scores; uptake is not merit.
+- **Later (analysis, not display):** whether features at origin (cross-field, how and grounding of the first statement) are associated with later uptake. Reported with sample sizes and the coverage-bias caveat.
+
+### Exit tests (pilot on 6 ideas)
+- **L1 (origin):** for each idea the searched origin is documented with a source; where the graph's earliest piece differs, the gap is shown.
+- **L2 (merges):** every merge of near-duplicate concepts is logged and checked by a second scorer; no two distinct ideas are merged.
+- **L3 (maturity):** every score has a rationale citing counts and adoption sources; the maintainer agrees with the class for at least 5 of 6.
+- **L6 (adversarial):** every origin, merge and maturity score has been through the adversarial check; any revision is applied and shown with its source.
+- **L4 (traceability):** every lineage entry links to a dated source.
+- **L5 (independence):** graph scores unchanged.
+
+## v7 changes (innovations, pilot)
+
+### Use case update
+A reader, or an author, wants to find the genuinely new ideas in a field — a new institution, mechanism, design method or concept — even when they sit inside a piece that is mostly synthesis. Piece-level novelty can't do this: one score for the whole piece lets the evolved material wash out the new part, and a new idea that rests on misused evidence looks as good as one that rests on solid ground. v7 isolates each new idea a piece proposes and validates it on its own: is it new, does the piece say how it would work, and is it built on traceable foundations that aren't misused. It complements best summaries (v5): summaries are pieces that map the field well; innovations are ideas that move it.
+
+### Specification
+- **Innovation claim.** A proposal the piece itself puts forward that is specific enough to build, adopt or test: an institution, a mechanism, a design method or procedure, or a concept with operational content. Not a goal, a finding of fact, a critique or a restatement of a source. Up to 3 per piece, the most specific ones the piece presents as its own or develops beyond its sources; each with a short quote and location. A piece may have none.
+- **Novelty class (per claim).** From a concept-first prior-work search (at least two searches in other terms than the piece's own), counting only prior work dated before the piece's first_public:
+  - `new` (5): no precedent found in this field or any other;
+  - `transplant` (4): an established idea from another field, applied to this field for the first time as far as the search finds;
+  - `extension` (3): develops an idea already in this field, with a named new part;
+  - `known` (1–2): already in this field (2 if a minor variant).
+  Each claim records its nearest prior work with date and URL, and for `extension` the new part.
+- **Revised pieces (pilot finding).** A claim that first appears in a later revision of a piece is dated by that revision (`claim_first_public`), not by the piece's first publication, so a revision can't borrow an earlier date for a new idea.
+- **How (per claim).** Mechanism and resilience, 1–5, using the v3 anchors but judged for this idea only (its own objections, not the piece's).
+- **Grounding (per claim).** Anchoring 1–5 for the precedents the idea relies on, plus a foundations check: the 1–4 load-bearing premises the idea depends on, each with its source and a verdict (fits, overstated, misused, contradicted, unverifiable, superseded). Foundations are `solid` (all fit or superseded, each traceable to a source), `weak` (any overstated or unverifiable) or `failed` (any misused or contradicted).
+- **Status.** `validated` when novelty ≥ 4, how (mean of mechanism and resilience) ≥ 3, anchoring ≥ 3 and foundations solid; `needs how` when novelty ≥ 4 and foundations solid but how < 3; `needs grounding` when novelty ≥ 4 and anchoring < 3 or foundations weak; `rejected` when foundations failed; otherwise `not new`. Extensions are recorded but not listed in this release.
+- **Independence and blindness.** The innovation scorer reads the full text and is not shown the piece's existing scores, popularity or author status. Innovation results never change the piece's idea, how or evidence scores.
+- **Storage (pilot).** One JSON card per piece in `innovation_pilot/cards/<id>.I.json`; checked by `innov.py check` and tabled by `innov.py table`. No writes to graph.db until the pilot is approved.
+- **Display (after approval).** An "Innovations" section per topic listing each validated idea in one line, the piece it comes from, its class (new or transplant), how and anchoring scores, and a link to its card. Ideas needing how or grounding are listed beneath, labelled.
+
+### Exit tests (pilot of 50: 48 stratified from the graph plus the maintainer's two DPI posts, scored blind)
+- **I1 (extraction agreement):** a blind second scorer on 10 pieces identifies the same top claim (same idea in substance), or both find none, in at least 7 of 10.
+- **I2 (scoring agreement):** for matched claims, the novelty class matches in at least 70%, and how is within 1 point in at least 70%.
+- **I3 (controls):** at most 1 of the 7 listed summaries yields a validated innovation.
+- **I4 (recovers what novelty missed):** at least 3 pieces with piece-level novelty ≤ 3 yield a validated innovation; and not every piece with novelty ≥ 4 does (the measure is not a relabel).
+- **I5 (traceability):** every card passes `innov.py check`: each claim has a quote and location, a nearest prior work with date and URL (or a recorded search showing none), and every foundation has a source and a verdict.
+- **I6 (foundations bite):** no claim with a failed foundation is validated (enforced by the checker), and the pilot report lists any such claims.
+- **I7 (dating):** no prior work dated on or after the piece's first_public lowers a novelty class.
+- **I8 (independence):** idea, how and evidence scores in graph.db are identical before and after the pilot.
+
 ## v6 changes (collections)
 
 ### Use case update
